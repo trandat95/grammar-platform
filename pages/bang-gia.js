@@ -122,7 +122,7 @@ export default function BangGiaPage() {
               </div>
 
               <Link
-                href="/?tab=vip"
+                href="/?view=vip"
                 className="ds-focusable"
                 style={plan.recommended ? primaryCtaStyle : secondaryCtaStyle}
               >

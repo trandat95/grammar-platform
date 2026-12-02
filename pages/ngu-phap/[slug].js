@@ -83,7 +83,7 @@ export default function GrammarLessonSeoPage({
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link
-              href={`/?tab=practice&lessonId=${encodeURIComponent(lesson.id)}`}
+              href={`/?view=study&lessonId=${encodeURIComponent(lesson.id)}`}
               className="ds-focusable"
               style={primaryCtaStyle}
             >

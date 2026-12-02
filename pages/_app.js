@@ -31,13 +31,13 @@ export default function MyApp({ Component, pageProps }) {
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta name="application-name" content="GrammarPro.io.vn" />
         <meta name="theme-color" content="#06b6d4" />
-        <meta property="og:type" content="website" />
-        <meta property="og:site_name" content="GrammarPro.io.vn" />
-        <meta property="og:image" content="/og-grammarpro.png" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content="/og-grammarpro.png" />
+        <meta key="og:type" property="og:type" content="website" />
+        <meta key="og:site_name" property="og:site_name" content="GrammarPro.io.vn" />
+        <meta key="og:image" property="og:image" content="https://grammarpro.io.vn/og-grammarpro.png" />
+        <meta key="og:image:width" property="og:image:width" content="1200" />
+        <meta key="og:image:height" property="og:image:height" content="630" />
+        <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
+        <meta key="twitter:image" name="twitter:image" content="https://grammarpro.io.vn/og-grammarpro.png" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />

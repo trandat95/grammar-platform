@@ -199,17 +199,17 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 </Link>
               </li>
               <li>
-                <Link href="/?tab=diagnostic" style={footerLinkStyle}>
+                <Link href="/?view=diagnostic" style={footerLinkStyle}>
                   Chẩn đoán trình độ AI
                 </Link>
               </li>
               <li>
-                <Link href="/?tab=toeic" style={footerLinkStyle}>
+                <Link href="/toeic" style={footerLinkStyle}>
                   Luyện đề TOEIC Format Mới
                 </Link>
               </li>
               <li>
-                <Link href="/?tab=flashcards" style={footerLinkStyle}>
+                <Link href="/toeic/flashcards" style={footerLinkStyle}>
                   1.000 Từ vựng FSRS-4.5
                 </Link>
               </li>
