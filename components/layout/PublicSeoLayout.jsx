@@ -74,6 +74,9 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
               flexWrap: "wrap",
             }}
           >
+            <Link href="/ngu-phap" className="ds-focusable" style={navLinkStyle}>
+              Ngữ pháp
+            </Link>
             <Link href="/ve-chung-toi" className="ds-focusable" style={navLinkStyle}>
               Về chúng tôi
             </Link>
@@ -191,7 +194,7 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             <h2 style={footerHeadingStyle}>Học tập</h2>
             <ul style={footerListStyle}>
               <li>
-                <Link href="/" style={footerLinkStyle}>
+                <Link href="/ngu-phap" style={footerLinkStyle}>
                   12 Chuyên đề Ngữ pháp (53 bài)
                 </Link>
               </li>

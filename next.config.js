@@ -9,6 +9,9 @@ const nextConfig = {
         "./data/toeic/**/*",
         "./ETS_Corpus_Normalized_Enriched_Database/**/*",
       ],
+      "/sitemap.xml": [
+        "./data/ui/preview_data.json",
+      ],
     },
   },
   async headers() {
