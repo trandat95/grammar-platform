@@ -32,6 +32,9 @@ const PUBLIC_SEO_PAGES = [
   "pages/tu-vung-toeic/[slug].js",
   "pages/de-thi-toeic/index.js",
   "pages/de-thi-toeic/[slug].js",
+  "pages/cong-cu/phan-tich-cau.js",
+  "pages/top-loi-ngu-phap-nguoi-viet.js",
+  "pages/lich-thi-toeic.js",
 ];
 
 const OTHER_PUBLIC_FILES = [

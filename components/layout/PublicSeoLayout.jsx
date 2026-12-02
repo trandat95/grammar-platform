@@ -83,6 +83,9 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             <Link href="/de-thi-toeic" className="ds-focusable" style={navLinkStyle}>
               Đề TOEIC
             </Link>
+            <Link href="/cong-cu/phan-tich-cau" className="ds-focusable" style={navLinkStyle}>
+              Bóc tách câu
+            </Link>
             <Link href="/bang-gia" className="ds-focusable" style={navLinkStyle}>
               Bảng giá
             </Link>
@@ -214,6 +217,21 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
               <li>
                 <Link href="/tu-vung-toeic" style={footerLinkStyle}>
                   1.000 Từ vựng TOEIC (FSRS)
+                </Link>
+              </li>
+              <li>
+                <Link href="/cong-cu/phan-tich-cau" style={footerLinkStyle}>
+                  Bóc tách câu miễn phí
+                </Link>
+              </li>
+              <li>
+                <Link href="/top-loi-ngu-phap-nguoi-viet" style={footerLinkStyle}>
+                  Top 15 Bẫy Ngữ pháp
+                </Link>
+              </li>
+              <li>
+                <Link href="/lich-thi-toeic" style={footerLinkStyle}>
+                  Lịch thi & Chiến thuật TOEIC
                 </Link>
               </li>
             </ul>
