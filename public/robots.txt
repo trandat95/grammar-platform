@@ -1,0 +1,18 @@
+User-Agent: *
+Allow: /
+Allow: /ngu-phap
+Allow: /tu-vung-toeic
+Allow: /de-thi-toeic
+Allow: /cong-cu
+Allow: /ve-chung-toi
+Allow: /bang-gia
+Allow: /lien-he
+Allow: /dieu-khoan
+Allow: /bao-mat
+Allow: /lich-thi-toeic
+Allow: /top-loi-ngu-phap-nguoi-viet
+Disallow: /api/
+Disallow: /admin
+Disallow: /checkout
+
+Sitemap: https://grammarpro.io.vn/sitemap.xml
