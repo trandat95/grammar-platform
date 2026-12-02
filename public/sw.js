@@ -38,12 +38,13 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
-  // Never cache mutable sync, monetization, gamification, or admin APIs
+  // Never cache mutable sync, monetization, gamification, handoff, or admin APIs
   if (
     url.pathname.startsWith("/api/sync/") ||
     url.pathname.startsWith("/api/admin/") ||
     url.pathname.startsWith("/api/monetization/") ||
     url.pathname.startsWith("/api/gamification/") ||
+    url.pathname.startsWith("/api/handoff/") ||
     url.pathname === "/api/health"
   ) {
     return;
