@@ -77,8 +77,11 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             <Link href="/ngu-phap" className="ds-focusable" style={navLinkStyle}>
               Ngữ pháp
             </Link>
-            <Link href="/ve-chung-toi" className="ds-focusable" style={navLinkStyle}>
-              Về chúng tôi
+            <Link href="/tu-vung-toeic" className="ds-focusable" style={navLinkStyle}>
+              Từ vựng
+            </Link>
+            <Link href="/de-thi-toeic" className="ds-focusable" style={navLinkStyle}>
+              Đề TOEIC
             </Link>
             <Link href="/bang-gia" className="ds-focusable" style={navLinkStyle}>
               Bảng giá
@@ -204,13 +207,13 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 </Link>
               </li>
               <li>
-                <Link href="/toeic" style={footerLinkStyle}>
-                  Luyện đề TOEIC Format Mới
+                <Link href="/de-thi-toeic" style={footerLinkStyle}>
+                  20 Đề Mô phỏng TOEIC
                 </Link>
               </li>
               <li>
-                <Link href="/toeic/flashcards" style={footerLinkStyle}>
-                  1.000 Từ vựng FSRS-4.5
+                <Link href="/tu-vung-toeic" style={footerLinkStyle}>
+                  1.000 Từ vựng TOEIC (FSRS)
                 </Link>
               </li>
             </ul>

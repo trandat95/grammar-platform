@@ -1,9 +1,12 @@
 import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
+import { getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
+import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 
 /**
- * Milestone 5.1 + 5.2: Dynamic XML Sitemap (SSR with 24h Vercel Edge Cache)
- * - Zero Supabase query: reads static route registry + 53 grammar lesson slugs
+ * Milestone 5.1 + 5.2 + 5.3: Dynamic XML Sitemap (SSR with 24h Vercel Edge Cache)
+ * - Zero Supabase query: reads static route registries
+ * - Wave 1 rollout: 6 core + 54 grammar + 201 balanced vocab (up to 1,001 via SEO_VOCAB_SITEMAP_LIMIT) + 21 mock exams = 282 URLs
  */
 
 function escapeXml(value) {
@@ -36,17 +39,37 @@ ${urls}
 
 export async function getServerSideProps({ res }) {
   const lastmod = new Date().toISOString().split("T")[0];
-  const grammarSlugs = getAllGrammarLessonSlugs();
   const grammarRoutes = [
     { path: "/ngu-phap", changefreq: "weekly", priority: "0.9" },
-    ...grammarSlugs.map((slug) => ({
+    ...getAllGrammarLessonSlugs().map((slug) => ({
       path: `/ngu-phap/${slug}`,
       changefreq: "monthly",
       priority: "0.8",
     })),
   ];
 
-  const xml = generateSitemapXml([...CORE_SITEMAP_ROUTES, ...grammarRoutes], lastmod);
+  const vocabRoutes = [
+    { path: "/tu-vung-toeic", changefreq: "weekly", priority: "0.9" },
+    ...getSitemapVocabSlugs().map((slug) => ({
+      path: `/tu-vung-toeic/${slug}`,
+      changefreq: "monthly",
+      priority: "0.7",
+    })),
+  ];
+
+  const examRoutes = [
+    { path: "/de-thi-toeic", changefreq: "weekly", priority: "0.9" },
+    ...getAllMockExamSlugs().map((slug) => ({
+      path: `/de-thi-toeic/${slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+    })),
+  ];
+
+  const xml = generateSitemapXml(
+    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes],
+    lastmod
+  );
 
   res.setHeader("Content-Type", "application/xml; charset=utf-8");
   res.setHeader("Cache-Control", "public, s-maxage=86400, stale-while-revalidate=604800");
