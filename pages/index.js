@@ -39,7 +39,9 @@ const SmartPaywallModal = dynamic(() => import("../components/monetization/Smart
 const AccountProfileCard = dynamic(() => import("../components/auth/AccountProfileCard"), { ssr: false });
 const GrammarDiagnosticEngine = dynamic(() => import("../components/diagnostic/GrammarDiagnosticEngine"), { ssr: false });
 const AdminOverviewPanel = dynamic(() => import("../components/admin/AdminOverviewPanel"), { ssr: false });
+const AdminTrafficPanel = dynamic(() => import("../components/admin/AdminTrafficPanel"), { ssr: false });
 const AdminMonetizationPanel = dynamic(() => import("../components/admin/AdminMonetizationPanel"), { ssr: false });
+import { identifyTrafficUser, trackWebAction } from "../lib/analytics/traffic-tracker";
 const PedagogicalQualityDashboard = dynamic(() => import("../components/admin/PedagogicalQualityDashboard"), { ssr: false });
 const StepUpConfirmModal = dynamic(() => import("../components/admin/StepUpConfirmModal"), { ssr: false, loading: () => null });
 const ToeicHeroBanner = dynamic(() => import("../components/toeic/ToeicHeroBanner"), { ssr: false });
@@ -129,6 +131,18 @@ export default function Home() {
   // --- Auth & User State ---
   const [usersList, setUsersList] = useState(DEFAULT_USERS);
   const [currentUser, setCurrentUser] = useState(GUEST_USER); // Default: Guest (Not Admin!)
+
+  useEffect(() => {
+    if (currentUser?.id && currentUser.id !== "guest" && currentUser.id !== "u_guest") {
+      identifyTrafficUser(currentUser.id);
+    }
+  }, [currentUser?.id]);
+
+  useEffect(() => {
+    if (currentView) {
+      trackWebAction("switch_view", { view: currentView }, `/#${currentView}`);
+    }
+  }, [currentView]);
   const [activeAuthToken, setActiveAuthToken] = useState(null);
   const [adminActivityLogs, setAdminActivityLogs] = useState([]);
   const [accessPolicy, setAccessPolicy] = useState(DEFAULT_ACCESS_POLICY);
@@ -4539,6 +4553,7 @@ export default function Home() {
               >
                 {[
                   { id: "overview", icon: "tool-chart", label: "Tổng quan Vận hành" },
+                  { id: "traffic", icon: "trending", label: "Traffic & Dấu vết" },
                   { id: "users", icon: "users", label: `Quản lý Người dùng (${filteredAdminUsers.length})` },
                   { id: "policy", icon: "settings", label: `Chính sách Truy cập (v${adminPolicyForm.policyVersion || 1})` },
                   { id: "pedagogy", icon: "graduation", label: "Kiểm duyệt Sư phạm" },
@@ -4589,6 +4604,16 @@ export default function Home() {
                   />
                   <AdminMonetizationPanel authToken={activeAuthToken} isLight={isLight} />
                 </>
+              )}
+
+              {/* ========================================================= */}
+              {/* TAB 0B: TRAFFIC INTELLIGENCE & USER ACTIVITY FOOTPRINT    */}
+              {/* ========================================================= */}
+              {adminActiveTab === "traffic" && (
+                <AdminTrafficPanel
+                  authHeaders={adminAuthHeaders}
+                  isLight={isLight}
+                />
               )}
 
               {/* ========================================================= */}

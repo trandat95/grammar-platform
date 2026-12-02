@@ -1,11 +1,19 @@
 import Head from "next/head";
 import { useEffect } from "react";
+import { useRouter } from "next/router";
+import { initTrafficTracker } from "../lib/analytics/traffic-tracker";
 import "../styles/design-system.css";
 import "../styles/design-system-2026.css";
 import "../styles/toeic-ui-2026.css";
 import "../styles/pastel-glass-2026.css";
 
 export default function MyApp({ Component, pageProps }) {
+  const router = useRouter();
+
+  useEffect(() => {
+    initTrafficTracker(router);
+  }, [router]);
+
   useEffect(() => {
     if (typeof window !== "undefined" && "serviceWorker" in navigator) {
       navigator.serviceWorker
