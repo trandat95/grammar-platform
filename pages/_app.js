@@ -4,6 +4,7 @@ import { useRouter } from "next/router";
 import { initTrafficTracker } from "../lib/analytics/traffic-tracker";
 import { captureFirstTouchAttribution } from "../lib/analytics/seo-attribution";
 import InAppHandoffBanner from "../components/browser/InAppHandoffBanner";
+import ActiveTrialPill from "../components/monetization/ActiveTrialPill";
 import "../styles/design-system.css";
 import "../styles/design-system-2026.css";
 import "../styles/toeic-ui-2026.css";
@@ -69,6 +70,7 @@ export default function MyApp({ Component, pageProps }) {
       </Head>
       <InAppHandoffBanner />
       <Component {...pageProps} />
+      <ActiveTrialPill />
     </>
   );
 }

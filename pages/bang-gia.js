@@ -74,11 +74,11 @@ export default function BangGiaPage() {
       />
 
       <div style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
-        <header style={{ textAlign: "center", maxWidth: "720px", margin: "0 auto" }}>
-          <span style={badgeStyle}>HỌC PHÍ MINH BẠCH</span>
-          <h1 style={h1Style}>Học miễn phí nền tảng — Nâng cấp VIP khi cần bứt phá điểm số</h1>
+        <header style={{ textAlign: "center", maxWidth: "760px", margin: "0 auto" }}>
+          <span style={badgeStyle}>200 PHÚT ĐẦU DÙNG ĐỦ VIP · KHÔNG CẦN TRẢ TRƯỚC</span>
+          <h1 style={h1Style}>200 phút đầu dùng đủ tính năng VIP — Nâng cấp khi cần</h1>
           <p style={leadStyle}>
-            Trải nghiệm miễn phí 12 chuyên đề ngữ pháp, chẩn đoán trình độ và ôn từ vựng FSRS-4.5. Nâng cấp VIP bằng <strong>VietQR tự kích hoạt trong vài giây</strong>, <strong>không tự động gia hạn</strong>.
+            Mọi học viên đều có <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP (tối đa 60 phút/ngày; chưa đăng nhập dùng thử 45 phút). <strong>Ôn từ sắp quên FSRS-4.5, đọc 53 bài ngữ pháp & tra từ không bị trừ phút.</strong> Mua gói sớm được <strong>bảo lưu toàn bộ phút dư</strong>, thanh toán VietQR tự kích hoạt, không tự gia hạn.
           </p>
         </header>
 
@@ -133,27 +133,30 @@ export default function BangGiaPage() {
         </section>
 
         <section style={cardStyle}>
-          <h2 style={h2Style}>So sánh quyền lợi Miễn phí và VIP</h2>
+          <h2 style={h2Style}>So sánh 200 phút đầu, Miễn phí và Gói VIP</h2>
           <div style={{ overflowX: "auto" }}>
             <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem" }}>
               <thead>
                 <tr style={{ borderBottom: "1px solid var(--ds-border)", textAlign: "left" }}>
                   <th style={thStyle}>Tính năng</th>
-                  <th style={thStyle}>Miễn phí (0đ)</th>
+                  <th style={thStyle}>200 phút đầu (0đ)</th>
+                  <th style={thStyle}>Miễn phí sau đó</th>
                   <th style={thStyle}>Gói VIP</th>
                 </tr>
               </thead>
               <tbody>
                 {[
-                  ["12 Chuyên đề · 53 Bài Ngữ pháp & 8 Sơ đồ trực quan", "Đầy đủ", "Đầy đủ"],
-                  ["Ôn tập giãn cách FSRS-4.5 & 1.000 Từ vựng", "Đầy đủ", "Đầy đủ + Đồng bộ chuyên sâu"],
-                  ["Lời giải chi tiết 3 cấp độ (Cơ bản / Sơ cấp / Nâng cao)", "Cơ bản & Sơ cấp", "Mở khóa toàn bộ Nâng cao"],
-                  ["Chẩn đoán Error DNA & Ma trận 4 góc phần tư Tốc độ × Độ chính xác", "Xem tổng quan", "Mở khóa chi tiết + Câu hỏi sinh đôi"],
-                  ["Bộ 20 Đề Mô phỏng TOEIC Format Mới & Luyện nghe Dictation", "Chế độ trải nghiệm", "Mở khóa toàn bộ 20 đề & chấm điểm"],
-                  ["Cố vấn AI Study Coach & Xuất báo cáo học tập", "Giới hạn lượt", "Không giới hạn + Xuất báo cáo"],
-                ].map(([feature, freeVal, vipVal]) => (
+                  ["Thời gian học chủ động mỗi ngày", "Tối đa 60 phút", "Tối đa 20 phút", "Không giới hạn"],
+                  ["53 Bài Ngữ pháp, Sơ đồ & Ôn tập FSRS-4.5", "Không trừ phút", "Không trừ phút", "Không giới hạn"],
+                  ["Lời giải chi tiết 3 cấp độ & Sentence X-Ray", "Đầy đủ", "Cơ bản & Sơ cấp", "Đầy đủ"],
+                  ["Error DNA & Ma trận 4 góc phần tư", "Đầy đủ", "Xem tổng quan", "Đầy đủ + Câu sinh đôi"],
+                  ["20 Đề Mô phỏng TOEIC & Dictation", "Mở khóa trải nghiệm", "Chế độ cơ bản", "Toàn bộ 20 đề"],
+                  ["AI Study Coach", "15 lượt trải nghiệm", "Giới hạn cơ bản", "Không giới hạn"],
+                  ["Xuất báo cáo PDF & Email tuần", "—", "—", "Đầy đủ"],
+                ].map(([feature, trialVal, freeVal, vipVal]) => (
                   <tr key={feature} style={{ borderBottom: "1px solid var(--ds-border)" }}>
                     <td style={tdStyle}>{feature}</td>
+                    <td style={{ ...tdStyle, fontWeight: 600, color: "var(--ds-text-heading)" }}>{trialVal}</td>
                     <td style={{ ...tdStyle, color: "var(--ds-text-secondary)" }}>{freeVal}</td>
                     <td style={{ ...tdStyle, fontWeight: 700, color: "var(--ds-accent)" }}>{vipVal}</td>
                   </tr>
@@ -161,8 +164,8 @@ export default function BangGiaPage() {
               </tbody>
             </table>
           </div>
-          <p style={{ margin: "1rem 0 0", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-            * Mức giá thực tế có thể áp dụng thêm mã ưu đãi hoặc chương trình khuyến mãi đang chạy trong ứng dụng.
+          <p style={{ margin: "1rem 0 0", fontSize: "0.82rem", color: "var(--ds-text-secondary)", lineHeight: 1.6 }}>
+            * Chỉ tính phút khi bạn đang làm bài tập, luyện đề hoặc dùng X-Ray nâng cao. Ôn tập FSRS-4.5, đọc lý thuyết và tra từ điển không trừ phút. Mua gói VIP khi chưa dùng hết 200 phút sẽ giữ nguyên số phút còn lại.
           </p>
         </section>
 

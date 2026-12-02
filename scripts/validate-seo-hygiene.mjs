@@ -44,6 +44,7 @@ const OTHER_PUBLIC_FILES = [
   "components/seo/InlineMiniQuiz.jsx",
   "components/layout/PublicSeoLayout.jsx",
   "components/browser/InAppHandoffBanner.jsx",
+  "components/monetization/ActiveTrialPill.jsx",
 ];
 
 const HEX_COLOR_REGEX = /#[0-9a-fA-F]{3,8}\b/g;
