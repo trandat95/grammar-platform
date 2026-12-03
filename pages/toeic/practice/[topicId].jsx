@@ -109,8 +109,8 @@ export default function TopicPracticePage() {
   return (
     <>
       <Head>
-        <title>{topicInfo?.name_vi || topicId || 'Luyện Tập Chuyên Sâu'} (Sentence X-Ray) | Grammar Engine</title>
-        <meta name="description" content="Luyện tập ngữ pháp TOEIC qua lăng kính quang phổ câu Sentence X-Ray." />
+        <title>{topicInfo?.name_vi || topicId || 'Luyện Tập Chuyên Sâu'} (Sentence X-Ray) | GrammarPro</title>
+        <meta name="description" content="Luyện tập ngữ pháp TOEIC qua lăng kính quang phổ câu Sentence X-Ray trên GrammarPro." />
       </Head>
 
       <AppShell2026

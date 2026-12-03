@@ -167,6 +167,7 @@ export default function ToeicHubPage() {
       <Head>
         <title>TOEIC AI Adaptive &amp; Practice Hub | GrammarPro.io.vn</title>
         <meta name="description" content="Nền tảng luyện thi TOEIC thích ứng với 4.000 câu hỏi chuẩn hóa, Sentence X-Ray và Dictation Studio 540 tracks tại grammarpro.io.vn." />
+        <link rel="canonical" href="https://grammarpro.io.vn/toeic" />
       </Head>
 
       <AppShell2026

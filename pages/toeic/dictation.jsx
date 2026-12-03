@@ -28,6 +28,7 @@ export default function DictationPage() {
       <Head>
         <title>Phòng Nghe Chép Chính Tả (Dictation Studio 540 Tracks) | GrammarPro.io.vn</title>
         <meta name="description" content="Luyện nghe chép chính tả 540 tracks chuẩn TOEIC New Format 2026 với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
+        <link rel="canonical" href="https://grammarpro.io.vn/toeic/dictation" />
       </Head>
 
       <AppShell2026

@@ -25,8 +25,34 @@ export default function ToeicDiagnosticPage() {
   return (
     <>
       <Head>
-        <title>Kiểm Tra Năng Lực TOEIC 3 Chặng Thích Ứng (AI IRT 3PL) | Grammar Engine</title>
-        <meta name="description" content="Đánh giá năng lực ngữ pháp TOEIC chính xác theo mô hình IRT 3PL & Radar 6 trục năng lực." />
+        <title>Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Miễn Phí (AI IRT 3PL) | GrammarPro</title>
+        <meta
+          name="description"
+          content="Làm bài kiểm tra năng lực ngữ pháp và TOEIC thích ứng 3 chặng miễn phí không cần đăng nhập — trả ngay band điểm và Bản đồ Lỗi sai Error DNA tại GrammarPro."
+        />
+        <link rel="canonical" href="https://grammarpro.io.vn/toeic/diagnostic" />
+        <meta key="og:title" property="og:title" content="Kiểm Tra Trình Độ Tiếng Anh & TOEIC Miễn Phí (AI IRT 3PL) | GrammarPro" />
+        <meta
+          key="og:description"
+          property="og:description"
+          content="Đánh giá năng lực ngữ pháp & TOEIC miễn phí không cần đăng nhập theo mô hình IRT 3PL & Bản đồ Lỗi sai Error DNA."
+        />
+        <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/toeic/diagnostic" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LearningResource",
+              name: "Kiểm Tra Trình Độ Tiếng Anh & TOEIC Thích Ứng AI IRT 3PL",
+              description: "Bài kiểm tra đầu vào thích ứng miễn phí giúp xác định band điểm và bản đồ lỗ hổng ngữ pháp cá nhân.",
+              url: "https://grammarpro.io.vn/toeic/diagnostic",
+              inLanguage: "vi",
+              isAccessibleForFree: true,
+              educationalLevel: "Beginner to Advanced",
+            }),
+          }}
+        />
       </Head>
 
       <AppShell2026

@@ -98,6 +98,7 @@ export default function RemediationPlanPage() {
     <>
       <Head>
         <title>Lộ Trình Vá Lỗ Hổng Cá Nhân Hóa | GrammarPro.io.vn</title>
+        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <AppShell2026

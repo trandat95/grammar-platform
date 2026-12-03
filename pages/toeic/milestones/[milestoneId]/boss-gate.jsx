@@ -123,8 +123,9 @@ export default function BossGatePage() {
   return (
     <>
       <Head>
-        <title>Thi Vượt Trạm Boss Gate ({milestone?.title_vi || milestoneId}) | Grammar Engine</title>
-        <meta name="description" content="Kỳ thi vượt trạm Boss Gate mở khóa Milestone kế tiếp." />
+        <title>Thi Vượt Trạm Boss Gate ({milestone?.title_vi || milestoneId}) | GrammarPro</title>
+        <meta name="description" content="Kỳ thi vượt trạm Boss Gate mở khóa Milestone kế tiếp trên GrammarPro." />
+        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <AppShell2026

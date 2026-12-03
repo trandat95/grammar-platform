@@ -68,19 +68,6 @@
       "rationale": "Công cụ tương tác có lượng tìm kiếm cực lớn hàng tháng ở VN, tích hợp chẩn đoán điểm yếu Reading và dẫn trực tiếp vào /de-thi-toeic & 200 phút VIP."
     },
     {
-      "id": "FUNNEL-001",
-      "type": "interactive_funnel",
-      "title": "Trang đích Kiểm tra trình độ Tiếng Anh miễn phí không cần đăng nhập (5 câu Mini-Diagnostic)",
-      "target_keyword": "kiểm tra trình độ tiếng anh online miễn phí",
-      "target_path": "/kiem-tra-trinh-do-tieng-anh",
-      "search_intent": 95,
-      "vip_conversion": 95,
-      "ease_to_rank": 72,
-      "priority_score": 90,
-      "status": "planned",
-      "rationale": "Khắc phục lỗ hổng #1 so với PREP & toituhoctiengtrung.com: cho test 5 câu ngay không cần login, trả band điểm + Error DNA rồi dẫn vào 200 phút VIP."
-    },
-    {
       "id": "TOOL-003",
       "type": "lead_magnet_tool",
       "title": "Công cụ Tra nhanh 360 Động từ Bất quy tắc (V1–V2–V3 + Phát âm US/UK)",
