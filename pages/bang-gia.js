@@ -91,7 +91,7 @@ const FAQS = [
   {
     question: "200 phút đầu dùng thử VIP miễn phí hoạt động như thế nào?",
     answer:
-      "Ngay sau khi tạo tài khoản miễn phí (bằng Google 1 chạm hoặc Email), bạn tự động được nâng lên trải nghiệm đầy đủ tính năng VIP trong 200 phút học chủ động đầu tiên (tối đa 60 phút/ngày; khách chưa đăng nhập được dùng thử 45 phút). Hết 200 phút, tài khoản tự chuyển về gói Miễn phí mà không trừ bất kỳ khoản phí nào.",
+      "Ngay sau khi tạo tài khoản miễn phí bằng Email, bạn tự động được nâng lên trải nghiệm đầy đủ tính năng VIP trong 200 phút học chủ động đầu tiên (tối đa 60 phút/ngày; khách chưa đăng nhập được dùng thử 45 phút). Hết 200 phút, tài khoản tự chuyển về gói Miễn phí mà không trừ bất kỳ khoản phí nào.",
   },
   {
     question: "Sau khi hết 200 phút trải nghiệm, gói Miễn phí được học những gì?",

@@ -429,7 +429,7 @@ export default function MonetizationHub({
               <span>Tặng 200 phút đầu dùng đủ VIP miễn phí (0đ) ngay khi tạo tài khoản</span>
             </div>
             <div className="ge-mobile-hide-note" style={{ fontSize: "0.78rem", color: T.textSecondary, marginTop: "0.2rem", lineHeight: 1.45 }}>
-              Đăng nhập 1 chạm bằng Google hoặc Email để nhận ngay 200 phút trải nghiệm VIP (hết 200 phút tự về gói Miễn phí, không mất phí).
+              Đăng ký hoặc đăng nhập nhanh bằng Email để nhận ngay 200 phút trải nghiệm VIP (hết 200 phút tự về gói Miễn phí, không mất phí).
             </div>
           </div>
           <div className="ge-vip-guest-actions" style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
@@ -1215,7 +1215,7 @@ export default function MonetizationHub({
                       lineHeight: 1.5,
                     }}
                   >
-                    <strong>Bước 1/2 (1 chạm):</strong> Xác thực nhanh bằng <strong>Google</strong> hoặc <strong>Email</strong> để hệ thống tạo mã VietQR riêng gắn tự động với tài khoản của bạn.
+                    <strong>Bước 1/2:</strong> Đăng nhập hoặc tạo tài khoản <strong>Email</strong> để hệ thống tạo mã VietQR riêng gắn tự động với tài khoản của bạn.
                   </div>
                 )}
 
@@ -1229,7 +1229,7 @@ export default function MonetizationHub({
                       isLight={isLight}
                       onClick={() => requireGuestAuth()}
                     >
-                      Xác thực 1 chạm &amp; Mở mã VietQR →
+                      Đăng nhập / Đăng ký để mở mã VietQR →
                     </Button>
                   ) : (
                     <Button
