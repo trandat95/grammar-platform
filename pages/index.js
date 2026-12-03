@@ -2,7 +2,31 @@ import Head from "next/head";
 import dynamic from "next/dynamic";
 import { useState, useEffect, useMemo, useRef } from "react";
 import previewData from "../data/ui/preview_data.json";
-import quizData from "../data/ui/quiz_bank.json";
+import quizTopicsMeta from "../data/ui/quiz_topics_meta.json";
+
+// Milestone M7.1: Singleton lazy-loader for quiz_bank.json (3.69 MB) — only loaded when user opens Quiz
+let cachedQuizBank = null;
+let inflightQuizBankPromise = null;
+
+async function loadQuizBankOnce() {
+  if (cachedQuizBank) return cachedQuizBank;
+  if (!inflightQuizBankPromise) {
+    inflightQuizBankPromise = import("../data/ui/quiz_bank.json")
+      .then((mod) => {
+        const data = mod?.default || mod;
+        if (!data || !Array.isArray(data.topics)) {
+          throw new Error("Dữ liệu ngân hàng câu hỏi không hợp lệ.");
+        }
+        cachedQuizBank = data;
+        return cachedQuizBank;
+      })
+      .catch((err) => {
+        inflightQuizBankPromise = null;
+        throw err;
+      });
+  }
+  return inflightQuizBankPromise;
+}
 import { SyncManager } from "../lib/sync/sync-manager";
 import { SYNC_EVENT_TYPES } from "../lib/sync/sync-queue";
 import { StorageAdapter } from "../lib/sync/indexed-db";
@@ -13,7 +37,6 @@ import StructuredExplanation from "../components/explanation/StructuredExplanati
 import RemedialRecommendationCard from "../components/learning/RemedialRecommendationCard";
 import AcademicRichText, { stripMarkdownFormatting } from "../components/learning/AcademicRichText";
 import AcademicSectionBody from "../components/learning/AcademicSectionBody";
-import { buildAdaptiveQuestionSet } from "../lib/learning/adaptive-question-engine";
 import GamificationHub, { prefetchGamificationData } from "../components/gamification/GamificationHub";
 import MonetizationHub, { prefetchMonetizationData, invalidateMonetizationClientCache } from "../components/monetization/MonetizationHub";
 import AppShell2026 from "../components/ui-2026/AppShell2026";
@@ -364,6 +387,8 @@ export default function Home() {
   const [quizShowAnswers, setQuizShowAnswers] = useState({});
   const [adaptiveQuizMeta, setAdaptiveQuizMeta] = useState(null);
   const [adaptiveLoading, setAdaptiveLoading] = useState(false);
+  const [quizBankLoading, setQuizBankLoading] = useState(false);
+  const [quizBankError, setQuizBankError] = useState("");
   const [freeQuizShufflesUsed, setFreeQuizShufflesUsed] = useState(0);
   const [quizGateBanner, setQuizGateBanner] = useState(null);
   const questionFocusTimestampsRef = useRef({});
@@ -2403,7 +2428,7 @@ export default function Home() {
     return (userTracker.quizzesCompletedToday || 0) >= accessPolicy.freeDailyQuizLimit;
   }, [currentUser.role, userTracker.quizzesCompletedToday, accessPolicy.freeDailyQuizLimit]);
 
-  const startNewQuiz = (topicId = selectedQuizTopic, { isInitialLoad = false } = {}) => {
+  const startNewQuiz = async (topicId = selectedQuizTopic, { isInitialLoad = false } = {}) => {
     const isVipOrAdmin = currentUser?.role === "VIP" || currentUser?.role === "ADMIN";
     const isGuestUser = Boolean(!currentUser || currentUser.isGuest || currentUser.id === "guest");
 
@@ -2430,36 +2455,49 @@ export default function Home() {
         return;
       }
 
-      if (!isVipOrAdmin) {
-        if (freeQuizShufflesUsed >= FREE_MAX_QUIZ_SHUFFLES) {
-          setQuizGateBanner({
-            type: "free_limit_reached",
-            message:
-              "Bạn đã dùng hết 3/3 lượt trộn đề của tài khoản Miễn phí! 30 câu bẫy phân loại điểm 8–9+ (Câu 21 → 50) & Trộn đề AI không giới hạn đang bị khóa.",
-          });
-          openContextualSmartPaywall("milestone_100_q", {
-            title: "Đã Hết 3/3 Lượt Trộn Đề Miễn Phí!",
-            description:
-              "Nâng cấp VIP để mở khóa trọn vẹn 50 câu mỗi đề (thay vì 20 câu), xem giải thích bẫy tư duy 3 giây và Trộn đề mới / Đề Thích Ứng AI 50/30/20 không giới hạn!",
-          });
-          return;
-        }
-        const nextUsed = freeQuizShufflesUsed + 1;
-        setFreeQuizShufflesUsed(nextUsed);
-        try {
-          if (typeof window !== "undefined") {
-            localStorage.setItem(`grammar_free_quiz_shuffles_${currentUser.id}`, String(nextUsed));
-          }
-        } catch {}
-        const remain = Math.max(0, FREE_MAX_QUIZ_SHUFFLES - nextUsed);
+      if (!isVipOrAdmin && freeQuizShufflesUsed >= FREE_MAX_QUIZ_SHUFFLES) {
         setQuizGateBanner({
-          type: remain === 0 ? "free_last_shuffle" : "free_shuffle_used",
+          type: "free_limit_reached",
           message:
-            remain === 0
-              ? "Đây là lượt trộn đề miễn phí cuối cùng (3/3) của bạn! Muốn trộn thêm hoặc mở khóa Câu 21 → 50, hãy nâng cấp VIP."
-              : `Đã trộn bộ 20 câu mới! Tài khoản Miễn phí của bạn còn ${remain}/3 lượt trộn đề.`,
+            "Bạn đã dùng hết 3/3 lượt trộn đề của tài khoản Miễn phí! 30 câu bẫy phân loại điểm 8–9+ (Câu 21 → 50) & Trộn đề AI không giới hạn đang bị khóa.",
         });
+        openContextualSmartPaywall("milestone_100_q", {
+          title: "Đã Hết 3/3 Lượt Trộn Đề Miễn Phí!",
+          description:
+            "Nâng cấp VIP để mở khóa trọn vẹn 50 câu mỗi đề (thay vì 20 câu), xem giải thích bẫy tư duy 3 giây và Trộn đề mới / Đề Thích Ứng AI 50/30/20 không giới hạn!",
+        });
+        return;
       }
+    }
+
+    let quizData;
+    setQuizBankError("");
+    if (!cachedQuizBank) setQuizBankLoading(true);
+    try {
+      quizData = await loadQuizBankOnce();
+    } catch (err) {
+      setQuizBankError(err?.message || "Không thể tải ngân hàng câu hỏi. Vui lòng kiểm tra kết nối mạng và thử lại.");
+      return;
+    } finally {
+      setQuizBankLoading(false);
+    }
+
+    if (!isInitialLoad && !isVipOrAdmin) {
+      const nextUsed = freeQuizShufflesUsed + 1;
+      setFreeQuizShufflesUsed(nextUsed);
+      try {
+        if (typeof window !== "undefined") {
+          localStorage.setItem(`grammar_free_quiz_shuffles_${currentUser.id}`, String(nextUsed));
+        }
+      } catch {}
+      const remain = Math.max(0, FREE_MAX_QUIZ_SHUFFLES - nextUsed);
+      setQuizGateBanner({
+        type: remain === 0 ? "free_last_shuffle" : "free_shuffle_used",
+        message:
+          remain === 0
+            ? "Đây là lượt trộn đề miễn phí cuối cùng (3/3) của bạn! Muốn trộn thêm hoặc mở khóa Câu 21 → 50, hãy nâng cấp VIP."
+            : `Đã trộn bộ 20 câu mới! Tài khoản Miễn phí của bạn còn ${remain}/3 lượt trộn đề.`,
+      });
     }
 
     let pool = [];
@@ -2553,7 +2591,15 @@ export default function Home() {
     }
 
     const effectiveCount = isVipOrAdmin ? Math.max(count, 50) : 20;
-    const teaserPool = isVipOrAdmin ? [] : (quizData.topics.flatMap((t) => t.questions).slice(20, 23));
+    let teaserPool = [];
+    if (!isVipOrAdmin) {
+      try {
+        const qb = await loadQuizBankOnce();
+        teaserPool = qb.topics.flatMap((t) => t.questions).slice(20, 23);
+      } catch {
+        teaserPool = [];
+      }
+    }
 
     setAdaptiveLoading(true);
     try {
@@ -2576,6 +2622,7 @@ export default function Home() {
       let resultQuestions = json?.questions;
       let meta = json;
       if (!res.ok || !Array.isArray(resultQuestions) || resultQuestions.length === 0) {
+        const { buildAdaptiveQuestionSet } = await import("../lib/learning/adaptive-question-engine");
         meta = buildAdaptiveQuestionSet({
           count: effectiveCount,
           targetTopicId: topicId,
@@ -2603,6 +2650,7 @@ export default function Home() {
         window.scrollTo({ top: 0, behavior: "smooth" });
       }
     } catch {
+      const { buildAdaptiveQuestionSet } = await import("../lib/learning/adaptive-question-engine");
       const fallback = buildAdaptiveQuestionSet({
         count: effectiveCount,
         targetTopicId: topicId,
@@ -7730,7 +7778,7 @@ export default function Home() {
                           }}
                         >
                           <option value="ALL">Toàn bộ 12 Chương (Tổng hợp)</option>
-                          {quizData.topics.map((t) => (
+                          {(quizTopicsMeta.topics || []).map((t) => (
                             <option key={t.id} value={t.id}>
                               {isGuestUser ? "[Cần Login] " : ""}Chương {t.number}: {t.title_vi} ({t.question_count} câu)
                             </option>
@@ -7796,6 +7844,62 @@ export default function Home() {
                   </div>
                 );
               })()}
+
+              {/* Milestone M7.1: Lazy-Load Quiz Bank Loading & Error/Retry Banner */}
+              {quizBankLoading && (
+                <div
+                  role="status"
+                  style={{
+                    backgroundColor: T.card,
+                    border: `1px solid ${T.border}`,
+                    borderRadius: "10px",
+                    padding: "1.5rem",
+                    marginBottom: "1.5rem",
+                    textAlign: "center",
+                    color: T.textMuted,
+                    fontSize: "0.92rem",
+                    fontWeight: 600,
+                  }}
+                >
+                  Đang tải ngân hàng 2.939 câu hỏi trắc nghiệm...
+                </div>
+              )}
+
+              {quizBankError && !quizBankLoading && (
+                <div
+                  role="alert"
+                  style={{
+                    backgroundColor: T.card,
+                    border: "1px solid var(--ds-danger)",
+                    borderRadius: "10px",
+                    padding: "1.25rem 1.5rem",
+                    marginBottom: "1.5rem",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    flexWrap: "wrap",
+                    gap: "0.75rem",
+                  }}
+                >
+                  <div style={{ color: T.text, fontSize: "0.9rem", fontWeight: 600 }}>{quizBankError}</div>
+                  <button
+                    type="button"
+                    onClick={() => startNewQuiz(selectedQuizTopic, { isInitialLoad: activeQuizQuestions.length === 0 })}
+                    style={{
+                      padding: "0.5rem 1rem",
+                      borderRadius: "8px",
+                      border: "none",
+                      backgroundColor: "var(--ds-btn-primary)",
+                      color: "var(--ds-text-on-accent)",
+                      fontWeight: 700,
+                      fontSize: "0.85rem",
+                      cursor: "pointer",
+                    }}
+                  >
+                    Thử lại
+                  </button>
+                </div>
+              )}
 
               {/* Score Banner when Submitted */}
               {quizSubmitted && quizResults && (

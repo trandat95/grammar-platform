@@ -3041,6 +3041,19 @@ lib/toeic/data-science/
 
 ---
 
+## ⚡ 11.4. PHASE 7: TỐI ƯU HIỆU NĂNG, BUNDLE & CORE WEB VITALS (`M7.1 – M7.4`)
+
+> **Mục tiêu cốt lõi:** Giảm **~70–75% dung lượng JS tải lần đầu của Trang chủ `/`** (từ **`728 kB` → mục tiêu `< 230 kB` First Load JS**), loại bỏ `5,08 MB` JSON parse đồng bộ trên thiết bị di động, tối ưu Font/Cache/Ảnh Huy hiệu — **giữ nguyên 100% tính năng, giao diện & toàn vẹn dữ liệu sư phạm**.
+
+| Milestone | Phạm vi & Hạng mục kỹ thuật | Mục tiêu đo lường (Acceptance Criteria) | Trạng thái |
+| :--- | :--- | :--- | :---: |
+| **`M7.1`** | **Tách & Lazy-load `quiz_bank.json` (`3,69 MB`):** Sinh `data/ui/quiz_topics_meta.json` (~2 KB); chỉ tải `quiz_bank.json` khi người dùng thực sự mở Quiz; Singleton Promise cache, unwrap `default`, có loading state + error state + nút Retry. | Trang chủ `/` giảm **-276 kB** (`728 kB → 452 kB` First Load JS; `525 kB → 249 kB` Page Size); `0 KB` `quiz_bank` lúc mở `/`; bảo toàn 100% `2.939` câu hỏi. | `[x]` |
+| **`M7.2`** | **Tách & Lazy-load `preview_data.json` (`1,39 MB`):** Render Sidebar/danh sách bài bằng `preview_index.json` (~15 KB); **chỉ tải nội dung khi user chọn bài** (KHÔNG preload 1,39 MB bằng `requestIdleCallback`), tôn trọng `navigator.connection?.saveData`. | Trang chủ `/` giảm thêm **~140–160 kB** First Load JS; không tiêu tốn băng thông 4G khi user chưa mở Study. | `[ ]` |
+| **`M7.3`** | **Code-splitting có chọn lọc + Font `_document.js` + Cache 7 ngày:** Chỉ `ssr: false` cho tab phụ/browser-dependent (không tắt SSR hàng loạt ảnh hưởng SEO/CLS); chuyển Google Fonts sang `_document.js`; nâng `Cache-Control` `/assets/:path*` lên 7 ngày. | Trang chủ `/` đạt **`< 230 kB` First Load JS**; Lighthouse Mobile: LCP ≤ 2.5s, INP ≤ 200ms, CLS ≤ 0.1. | `[ ]` |
+| **`M7.4`** | **Tối ưu Ảnh Huy hiệu (`public/assets/badges/*.jpg` → `.webp` có fallback):** Giữ nguyên ảnh `.jpg` gốc làm backup, dùng `<picture>` WebP + JPG fallback, kiểm định visual regression trước khi dọn dẹp. | Tổng băng thông tab Thành tích giảm **>90%**, không giảm độ sắc nét hình ảnh. | `[ ]` |
+
+---
+
 ## 📋 12. NGUYÊN TẮC VẬN HÀNH DÀNH CHO AGENT / DEVELOPER (OPERATIONAL PROTOCOL)
 
 1. **Đọc tài liệu này đầu tiên:** Trong mọi lượt tương tác phát triển mới, agent phải đọc `ROADMAP_AND_ARCHITECTURE.md` để nắm đúng bối cảnh, kiến trúc và mục tiêu kế tiếp.

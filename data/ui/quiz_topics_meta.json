@@ -1,0 +1,79 @@
+{
+  "generated_at": "2026-12-03",
+  "total_topics": 12,
+  "total_questions": 2939,
+  "topics": [
+    {
+      "id": "a8a9cfd3-5e8a-5202-aa59-fb1626eb4f95",
+      "number": 1,
+      "title_vi": "Các thì",
+      "question_count": 225
+    },
+    {
+      "id": "e7cb4459-2d6b-50e4-ac27-bc6162cc4eec",
+      "number": 2,
+      "title_vi": "Sự phối hợp các thì",
+      "question_count": 100
+    },
+    {
+      "id": "bee1280f-94f5-5ce1-b3ff-0eba4f443e4f",
+      "number": 3,
+      "title_vi": "Mệnh đề và Cụm từ",
+      "question_count": 711
+    },
+    {
+      "id": "195395b3-a77f-53ef-8bb5-edeba18ed0d5",
+      "number": 4,
+      "title_vi": "Sự diễn tả về số lượng",
+      "question_count": 96
+    },
+    {
+      "id": "14808ff9-a994-5202-8615-0f860ced8d32",
+      "number": 5,
+      "title_vi": "Văn phong",
+      "question_count": 70
+    },
+    {
+      "id": "1bc607e3-4243-5592-810d-e8086708aeb8",
+      "number": 6,
+      "title_vi": "Dạng nhấn mạnh",
+      "question_count": 50
+    },
+    {
+      "id": "007d8332-967a-517e-8eda-4265fc562f56",
+      "number": 7,
+      "title_vi": "Từ loại",
+      "question_count": 804
+    },
+    {
+      "id": "8781d3c0-b83b-5520-9301-770293a8064e",
+      "number": 8,
+      "title_vi": "Từ vựng học",
+      "question_count": 345
+    },
+    {
+      "id": "f289fdf0-9522-5346-b439-79c99ae7d430",
+      "number": 9,
+      "title_vi": "Lời nói gián tiếp",
+      "question_count": 50
+    },
+    {
+      "id": "0554691f-2653-52bb-8d22-ac3cbc67c7b0",
+      "number": 10,
+      "title_vi": "Câu chủ động - Câu bị động",
+      "question_count": 135
+    },
+    {
+      "id": "c494a7cf-4136-51ba-a5f3-eb1b80b71c13",
+      "number": 11,
+      "title_vi": "Câu",
+      "question_count": 70
+    },
+    {
+      "id": "cf334fd8-00bc-5488-a03d-915a9dfeec3a",
+      "number": 12,
+      "title_vi": "Bài tập tổng hợp (Practice Test)",
+      "question_count": 283
+    }
+  ]
+}
