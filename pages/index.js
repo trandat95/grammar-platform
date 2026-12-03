@@ -2088,10 +2088,11 @@ export default function Home() {
 
   const handleServerEntitlementSync = (ent) => {
     if (!ent?.effectiveRole) return;
+    const normalizedRole = ent.hasVipAccess || ent.effectiveRole === "TRIAL_200M" ? "VIP" : ent.effectiveRole;
     setCurrentUser((prev) => {
       if (!prev || prev.isGuest || prev.role === "ADMIN") return prev;
-      if (prev.role === ent.effectiveRole) return prev;
-      const updated = { ...prev, role: ent.effectiveRole };
+      if (prev.role === normalizedRole && prev.entitlementRole === ent.effectiveRole) return prev;
+      const updated = { ...prev, role: normalizedRole, entitlementRole: ent.effectiveRole };
       try {
         localStorage.setItem("grammar_active_user", JSON.stringify(updated));
       } catch {}
@@ -7524,7 +7525,9 @@ export default function Home() {
                     <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
                       <KitIcon name={currentUser.role === "VIP" ? "crown" : "info"} size={16} />
                       <span style={{ fontSize: "0.85rem", color: T.text, fontWeight: 500 }}>
-                        {currentUser.role === "VIP"
+                        {currentUser.entitlementRole === "TRIAL_200M"
+                          ? "Đang trải nghiệm 200 phút đầu VIP miễn phí (0đ): Mở khóa 100% toàn bộ 2,939 câu bài tập và lời giải chi tiết."
+                          : currentUser.role === "VIP" || currentUser.role === "ADMIN"
                           ? "Tài khoản VIP: Bạn có toàn quyền truy cập 100% tất cả 2,939 câu bài tập và lời giải chi tiết."
                           : `Tài khoản Miễn phí: Được phép làm thử ${FREE_QUESTIONS_PER_EXERCISE} câu đầu tiên cho MỖI bài tập (Exercise) trong chuyên đề.`}
                       </span>
