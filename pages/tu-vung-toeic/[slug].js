@@ -31,9 +31,33 @@ export async function getStaticProps({ params }) {
   };
 }
 
+function getRelatedGrammarLesson(posRaw) {
+  const pos = String(posRaw || "").toLowerCase();
+  if (pos.includes("n") && !pos.includes("conj") && !pos.includes("pron")) {
+    return { slug: "danh-tu", label: "Danh từ & cách dùng trong câu" };
+  }
+  if (pos.includes("v") && !pos.includes("adv")) {
+    return { slug: "dong-tu", label: "Động từ & cách chia động từ" };
+  }
+  if (pos.includes("adj")) {
+    return { slug: "tinh-tu", label: "Tính từ & vị trí trong câu" };
+  }
+  if (pos.includes("adv")) {
+    return { slug: "trang-tu", label: "Trạng từ & cách đặt vị trí" };
+  }
+  if (pos.includes("prep")) {
+    return { slug: "gioi-tu", label: "Giới từ thông dụng" };
+  }
+  if (pos.includes("conj")) {
+    return { slug: "lien-tu", label: "Liên từ & nối mệnh đề" };
+  }
+  return { slug: "cach-thanh-lap-tu", label: "Cách thành lập từ (Word Formation)" };
+}
+
 export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWords }) {
   const [clozeInput, setClozeInput] = useState("");
   const [clozeChecked, setClozeChecked] = useState(false);
+  const relatedGrammar = getRelatedGrammarLesson(card.partOfSpeech);
 
   const pagePath = `/tu-vung-toeic/${card.slug}`;
   const breadcrumbs = [
@@ -136,6 +160,9 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
               Ôn từ này bằng Flashcard FSRS-4.5
+            </Link>
+            <Link href={`/ngu-phap/${relatedGrammar.slug}`} className="ds-focusable" style={secondaryCtaStyle}>
+              Ngữ pháp liên quan: {relatedGrammar.label}
             </Link>
             <Link href="/tu-vung-toeic" className="ds-focusable" style={secondaryCtaStyle}>
               Xem đủ 1.000 từ vựng TOEIC

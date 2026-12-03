@@ -23,3 +23,8 @@
 2. **Cost Guardrail (Zero Supabase Query cho Bot):** Mọi trang SEO public phải dùng SSG/ISR đọc từ file JSON cục bộ, không query Supabase ở mỗi lượt Googlebot crawl.
 3. **Chống tự ý Push (Level A):** Luôn chạy `validate-seo-hygiene.mjs` + `npm run build` sạch 100%, `git commit` cục bộ và tóm tắt rõ ràng cho chủ sở hữu duyệt trước khi push.
 4. **Chủ động Đề xuất (Proactive Proposals):** Mọi việc Agent không tự làm được (mua backlink báo chí, cấu hình DNS/GSC, đăng bài tự nhiên trên group Facebook/Threads, quay video TikTok ăn theo bài top) phải được ghi cụ thể, có lý do và mức độ ưu tiên vào `ACTION_PROPOSALS.md`.
+5. **Bản sắc Độc bản GrammarPro (Never Copy Blindly):** Khi học điểm mạnh từ đối thủ (STUDY4, ZIM, PREP, Đậu TOEIC, Parroto, DOL, toituhoctiengtrung.com), luôn chuyển hóa thành trải nghiệm tương tác đặc trưng của GrammarPro xoay quanh **3 trụ cột bản sắc**:
+   - **X-Quang Câu (`Sentence X-Ray`):** Phân tích cấu trúc câu trực quan thay vì chỉ đọc lý thuyết thụ động.
+   - **Bản đồ Lỗi sai (`Error DNA`):** Chỉ thẳng bẫy người Việt hay sai và cá nhân hóa ôn luyện.
+   - **200 phút Học chủ động + FSRS-4.5:** Không đếm ngược hết hạn theo ngày, không tự gia hạn VietQR.
+6. **Nguyên tắc Tinh gọn & Khách quan (Anti-Overengineering):** Trước khi đề xuất bất kỳ tính năng hay trang SEO mới nào, bắt buộc đối chiếu code hiện có và tự hỏi *"Việc này có thật sự giúp người học hoặc tăng chuyển đổi đo được không?"*. Ưu tiên tối ưu sâu những gì đang chạy tốt thay vì đẻ thêm nhiều trang/widget loãng nguồn lực.

@@ -224,7 +224,12 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
               </li>
               <li>
                 <Link href="/cong-cu/phan-tich-cau" style={footerLinkStyle}>
-                  Bóc tách câu miễn phí
+                  X-Quang Câu miễn phí
+                </Link>
+              </li>
+              <li>
+                <Link href="/cong-cu/tinh-diem-toeic" style={footerLinkStyle}>
+                  Tính điểm quy đổi TOEIC
                 </Link>
               </li>
               <li>

@@ -57,15 +57,41 @@
     {
       "id": "TOOL-002",
       "type": "lead_magnet_tool",
-      "title": "Công cụ Tính điểm Quy đổi TOEIC 2026 (Số câu đúng → Điểm Listening/Reading)",
+      "title": "Công cụ Tính điểm Quy đổi TOEIC 2026 (Số câu đúng → Điểm Listening/Reading + Gợi ý Error DNA)",
       "target_keyword": "bảng quy đổi điểm toeic 2026",
       "target_path": "/cong-cu/tinh-diem-toeic",
       "search_intent": 96,
       "vip_conversion": 88,
       "ease_to_rank": 75,
       "priority_score": 89,
+      "status": "completed",
+      "rationale": "Công cụ tương tác có lượng tìm kiếm cực lớn hàng tháng ở VN, tích hợp chẩn đoán điểm yếu Reading và dẫn trực tiếp vào /de-thi-toeic & 200 phút VIP."
+    },
+    {
+      "id": "FUNNEL-001",
+      "type": "interactive_funnel",
+      "title": "Trang đích Kiểm tra trình độ Tiếng Anh miễn phí không cần đăng nhập (5 câu Mini-Diagnostic)",
+      "target_keyword": "kiểm tra trình độ tiếng anh online miễn phí",
+      "target_path": "/kiem-tra-trinh-do-tieng-anh",
+      "search_intent": 95,
+      "vip_conversion": 95,
+      "ease_to_rank": 72,
+      "priority_score": 90,
       "status": "planned",
-      "rationale": "Công cụ tương tác có lượng tìm kiếm cực lớn hàng tháng ở VN, dẫn trực tiếp vào /de-thi-toeic và 200 phút VIP."
+      "rationale": "Khắc phục lỗ hổng #1 so với PREP & toituhoctiengtrung.com: cho test 5 câu ngay không cần login, trả band điểm + Error DNA rồi dẫn vào 200 phút VIP."
+    },
+    {
+      "id": "TOOL-003",
+      "type": "lead_magnet_tool",
+      "title": "Công cụ Tra nhanh 360 Động từ Bất quy tắc (V1–V2–V3 + Phát âm US/UK)",
+      "target_keyword": "bảng động từ bất quy tắc tiếng anh",
+      "target_path": "/cong-cu/dong-tu-bat-quy-tac",
+      "search_intent": 94,
+      "vip_conversion": 70,
+      "ease_to_rank": 78,
+      "priority_score": 81,
+      "status": "planned",
+      "rationale": "Từ khóa evergreen lượng tìm kiếm cực lớn quanh năm tại Việt Nam."
     },
     {
       "id": "BLOG-009",

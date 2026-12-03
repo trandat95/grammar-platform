@@ -27,6 +27,7 @@ export async function getStaticProps({ params }) {
 
 export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
   const [query, setQuery] = useState("");
+  const [hideMeaning, setHideMeaning] = useState(false);
   const norm = query.trim().toLowerCase();
 
   const filteredTopics = (moduleData.topics || [])
@@ -101,6 +102,28 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
                 fontSize: "0.95rem",
               }}
             />
+            <button
+              type="button"
+              onClick={() => setHideMeaning((prev) => !prev)}
+              className="ds-focusable"
+              aria-pressed={hideMeaning}
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                minHeight: "44px",
+                padding: "0.55rem 0.95rem",
+                borderRadius: "var(--ds-radius-lg, 12px)",
+                backgroundColor: hideMeaning ? "var(--ds-accent-bg)" : "var(--ds-bg-subtle)",
+                border: hideMeaning ? "1px solid var(--ds-accent-border)" : "1px solid var(--ds-border)",
+                color: hideMeaning ? "var(--ds-accent)" : "var(--ds-text-heading)",
+                fontWeight: 700,
+                fontSize: "0.86rem",
+                cursor: "pointer",
+              }}
+            >
+              {hideMeaning ? "Hiện nghĩa tiếng Việt" : "Tự dò: Ẩn nghĩa"}
+            </button>
             <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
               Ôn nhóm này bằng FSRS-4.5
             </Link>
@@ -150,7 +173,16 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
                       </span>
                     )}
                   </div>
-                  <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", lineHeight: 1.4 }}>
+                  <span
+                    style={{
+                      fontSize: "0.82rem",
+                      color: "var(--ds-text-secondary)",
+                      lineHeight: 1.4,
+                      filter: hideMeaning ? "blur(5px)" : "none",
+                      userSelect: hideMeaning ? "none" : "auto",
+                      transition: "filter 0.15s ease",
+                    }}
+                  >
                     {w.meaningVi}
                   </span>
                 </Link>

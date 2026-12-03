@@ -7,14 +7,20 @@
       "https://www.facebook.com/Grammarprovn",
       "https://www.tiktok.com/@grammarpro7",
       "https://www.youtube.com/@grammarprovn"
-    ]
+    ],
+    "signature_pillars": [
+      "X-Quang Câu (Sentence X-Ray)",
+      "Bản đồ Lỗi sai (Error DNA)",
+      "200 phút Học chủ động + FSRS-4.5"
+    ],
+    "competitive_benchmark_doc": "docs/research/COMPETITOR_SEO_GAP_ANALYSIS.md"
   },
   "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) chuyển đổi sang 200 phút VIP và thanh toán VietQR.",
   "created_at": "2026-12-03",
   "last_updated": "2026-12-03",
   "site_inventory": {
-    "sitemap_urls_wave1": 301,
-    "total_reachable_seo_urls": 1091,
+    "sitemap_urls_wave1": 302,
+    "total_reachable_seo_urls": 1092,
     "clusters": [
       {
         "id": "grammar",
@@ -48,8 +54,8 @@
         "id": "tools_trust",
         "label": "Công cụ miễn phí & Trust/Pháp lý",
         "path": "/cong-cu/phan-tich-cau",
-        "sitemapCount": 9,
-        "totalCount": 9
+        "sitemapCount": 10,
+        "totalCount": 10
       }
     ]
   },
