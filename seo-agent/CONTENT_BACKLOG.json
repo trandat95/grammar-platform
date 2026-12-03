@@ -1,0 +1,84 @@
+{
+  "updated_at": "2026-12-03",
+  "scoring_formula": "priority_score = (search_intent * 0.4) + (vip_conversion * 0.4) + (ease_to_rank * 0.2)",
+  "items": [
+    {
+      "id": "BLOG-006",
+      "type": "pillar_article",
+      "title": "Cách phân biệt 12 Thì Tiếng Anh trong 1 trang (kèm Sơ đồ Trục thời gian)",
+      "target_keyword": "cách phân biệt 12 thì trong tiếng anh",
+      "target_path": "/bai-viet/phan-biet-12-thi-tieng-anh",
+      "search_intent": 95,
+      "vip_conversion": 85,
+      "ease_to_rank": 65,
+      "priority_score": 85,
+      "status": "planned",
+      "rationale": "Từ khóa volume cực lớn tại VN; dẫn trực tiếp vào 13 bài /ngu-phap/thi-* và Sơ đồ Trục thời gian tương tác trong App."
+    },
+    {
+      "id": "BLOG-007",
+      "type": "pillar_article",
+      "title": "Hòa hợp Chủ ngữ – Động từ (SVA): 7 Bẫy hay gặp nhất trong bài thi",
+      "target_keyword": "hòa hợp chủ ngữ động từ bẫy",
+      "target_path": "/bai-viet/hoa-hop-chu-ngu-dong-tu-7-bay-hay-gap",
+      "search_intent": 88,
+      "vip_conversion": 90,
+      "ease_to_rank": 78,
+      "priority_score": 87,
+      "status": "planned",
+      "rationale": "Đánh thẳng vào bẫy ERR_VERB_SVA_TRAP; chuyển đổi rất mạnh sang công cụ Bóc tách câu & bài Chẩn đoán."
+    },
+    {
+      "id": "BLOG-008",
+      "type": "pillar_article",
+      "title": "Bảng tổng hợp Hậu tố Danh – Động – Tính – Trạng giải Part 5 trong 10 giây",
+      "target_keyword": "bảng hậu tố từ loại tiếng anh part 5",
+      "target_path": "/bai-viet/bang-hau-to-tu-loai-part-5",
+      "search_intent": 90,
+      "vip_conversion": 92,
+      "ease_to_rank": 80,
+      "priority_score": 89,
+      "status": "planned",
+      "rationale": "High-intent TOEIC learners — tỷ lệ chuyển đổi sang 200 phút VIP & luyện Sentence X-Ray cao nhất."
+    },
+    {
+      "id": "OPT-001",
+      "type": "technical_seo",
+      "title": "Mở rộng Sitemap Đợt 2: SEO_VOCAB_SITEMAP_LIMIT từ 200 lên 500 (sau 14 ngày GSC xanh)",
+      "target_keyword": "từ vựng toeic công sở",
+      "target_path": "/sitemap.xml",
+      "search_intent": 85,
+      "vip_conversion": 75,
+      "ease_to_rank": 90,
+      "priority_score": 82,
+      "status": "waiting_gsc_data",
+      "rationale": "Mở rộng dần crawl budget sau khi Google đã index ổn định >60% số URL Đợt 1."
+    },
+    {
+      "id": "TOOL-002",
+      "type": "lead_magnet_tool",
+      "title": "Công cụ Tính điểm Quy đổi TOEIC 2026 (Số câu đúng → Điểm Listening/Reading)",
+      "target_keyword": "bảng quy đổi điểm toeic 2026",
+      "target_path": "/cong-cu/tinh-diem-toeic",
+      "search_intent": 96,
+      "vip_conversion": 88,
+      "ease_to_rank": 75,
+      "priority_score": 89,
+      "status": "planned",
+      "rationale": "Công cụ tương tác có lượng tìm kiếm cực lớn hàng tháng ở VN, dẫn trực tiếp vào /de-thi-toeic và 200 phút VIP."
+    },
+    {
+      "id": "BLOG-009",
+      "type": "pillar_article",
+      "title": "Rút gọn Mệnh đề quan hệ (V-ing / V3-ed / To-V): Công thức dễ nhớ nhất",
+      "target_keyword": "rút gọn mệnh đề quan hệ",
+      "target_path": "/bai-viet/rut-gon-menh-de-quan-he",
+      "search_intent": 92,
+      "vip_conversion": 82,
+      "ease_to_rank": 72,
+      "priority_score": 84,
+      "status": "planned",
+      "rationale": "Chuyên đề khó nhất đối với người Việt; dẫn thẳng vào bài ngữ pháp + Sentence X-Ray."
+    }
+  ]
+}

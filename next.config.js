@@ -9,6 +9,9 @@ const nextConfig = {
         "./data/toeic/**/*",
         "./ETS_Corpus_Normalized_Enriched_Database/**/*",
       ],
+      "/api/admin/seo-agent": [
+        "./seo-agent/**/*",
+      ],
       "/sitemap.xml": [
         "./data/ui/preview_data.json",
         "./data/toeic/flashcards_lite.json",
@@ -64,6 +67,15 @@ const nextConfig = {
           {
             key: "X-Robots-Tag",
             value: "noindex, follow",
+          },
+        ],
+      },
+      {
+        source: "/admin/:path*",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
           },
         ],
       },

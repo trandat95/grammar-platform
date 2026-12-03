@@ -1,0 +1,233 @@
+{
+  "agent_version": "1.0.0",
+  "autonomy_level": "LEVEL_A_HUMAN_APPROVAL",
+  "domain": "https://grammarpro.io.vn",
+  "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) chuyển đổi sang 200 phút VIP và thanh toán VietQR.",
+  "created_at": "2026-12-03",
+  "last_updated": "2026-12-03",
+  "site_inventory": {
+    "sitemap_urls_wave1": 301,
+    "total_reachable_seo_urls": 1091,
+    "clusters": [
+      {
+        "id": "grammar",
+        "label": "53 Bài Ngữ pháp (SSG + Mini-Quiz)",
+        "path": "/ngu-phap",
+        "sitemapCount": 54,
+        "totalCount": 54
+      },
+      {
+        "id": "vocab",
+        "label": "1.000 Từ vựng TOEIC (10 Silo + ISR)",
+        "path": "/tu-vung-toeic",
+        "sitemapCount": 211,
+        "totalCount": 1011
+      },
+      {
+        "id": "exams",
+        "label": "20 Đề Mô phỏng (3 câu mẫu Part 5)",
+        "path": "/de-thi-toeic",
+        "sitemapCount": 21,
+        "totalCount": 21
+      },
+      {
+        "id": "blog",
+        "label": "Pillar Blog Cẩm nang tự học",
+        "path": "/bai-viet",
+        "sitemapCount": 6,
+        "totalCount": 6
+      },
+      {
+        "id": "tools_trust",
+        "label": "Công cụ miễn phí & Trust/Pháp lý",
+        "path": "/cong-cu/phan-tich-cau",
+        "sitemapCount": 9,
+        "totalCount": 9
+      }
+    ]
+  },
+  "competitor_benchmarks": [
+    {
+      "domain": "toituhoctiengtrung.com",
+      "reference_doc": "docs/research/TOITUHOCTIENGTRUNG_DEEP_DIVE.md",
+      "key_takeaways_applied": [
+        "Programmatic SEO (JSON-LD LearningResource + DefinedTerm + BreadcrumbList)",
+        "Free Sentence Analyzer lead-magnet (/cong-cu/phan-tich-cau)",
+        "In-App Browser 1-hour Handoff Token (TikTok/Facebook/Zalo)",
+        "200-minute active VIP trial + non-auto-renew VietQR",
+        "Privacy Policy compliant with Law 91/2025/QH15"
+      ]
+    }
+  ],
+  "completed_milestones": [
+    {
+      "date": "2026-12-02",
+      "id": "Phase 5 (M5.1-M5.6)",
+      "summary": "Triển khai Programmatic SEO 285 URL, IP Hygiene Gate, In-App Browser Handoff, SEO Attribution & Weekly Digest."
+    },
+    {
+      "date": "2026-12-02",
+      "id": "200m Active Trial",
+      "summary": "Triển khai quỹ 200 phút trải nghiệm VIP (60p/ngày, 15 lượt AI Coach, ôn FSRS miễn phí mãi mãi)."
+    },
+    {
+      "date": "2026-12-03",
+      "id": "Phase 6 (M6.1-M6.5)",
+      "summary": "Thêm html lang='vi', canonical & footer SEO trên /, tách 10 Silo từ vựng (-81% HTML), 3 câu Part 5 mẫu/đề, IndexNow & 5 bài Pillar Blog (301 URL)."
+    }
+  ],
+  "last_audit": {
+    "timestamp": "2026-12-03T03:29:25.138Z",
+    "health_score": 100,
+    "hygiene_checks_passed": 3433,
+    "hygiene_violations": 0,
+    "sitemap_urls_live": 301,
+    "pages": [
+      {
+        "route": "/",
+        "status": 200,
+        "ms": 346,
+        "htmlKB": 120.3,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 56,
+        "descLen": 141,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/ngu-phap",
+        "status": 200,
+        "ms": 426,
+        "htmlKB": 154.9,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 67,
+        "descLen": 156,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/ngu-phap/thi-hien-tai-don",
+        "status": 200,
+        "ms": 392,
+        "htmlKB": 127.8,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 66,
+        "descLen": 159,
+        "jsonLdCount": 3,
+        "passed": true
+      },
+      {
+        "route": "/tu-vung-toeic",
+        "status": 200,
+        "ms": 76,
+        "htmlKB": 136.2,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 54,
+        "descLen": 145,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/tu-vung-toeic/nhom/m01",
+        "status": 200,
+        "ms": 64,
+        "htmlKB": 167.9,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 63,
+        "descLen": 141,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/tu-vung-toeic/abide-by",
+        "status": 200,
+        "ms": 212,
+        "htmlKB": 100.5,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 63,
+        "descLen": 153,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/de-thi-toeic/de-mo-phong-01",
+        "status": 200,
+        "ms": 63,
+        "htmlKB": 107.1,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 54,
+        "descLen": 146,
+        "jsonLdCount": 3,
+        "passed": true
+      },
+      {
+        "route": "/cong-cu/phan-tich-cau",
+        "status": 200,
+        "ms": 317,
+        "htmlKB": 100.6,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 44,
+        "descLen": 132,
+        "jsonLdCount": 2,
+        "passed": true
+      },
+      {
+        "route": "/bai-viet",
+        "status": 200,
+        "ms": 74,
+        "htmlKB": 96.3,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 63,
+        "descLen": 130,
+        "jsonLdCount": 1,
+        "passed": true
+      },
+      {
+        "route": "/bang-gia",
+        "status": 200,
+        "ms": 296,
+        "htmlKB": 100.8,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 53,
+        "descLen": 128,
+        "jsonLdCount": 2,
+        "passed": true
+      }
+    ]
+  },
+  "health_history": [
+    {
+      "date": "2026-12-02",
+      "health_score": 45,
+      "sitemap_urls": 0,
+      "note": "Trước Phase 5: 1 URL SPA, 404 robots.txt & sitemap.xml"
+    },
+    {
+      "date": "2026-12-02",
+      "health_score": 82,
+      "sitemap_urls": 285,
+      "note": "Sau Phase 5: 285 URL live, thiếu lang='vi' & link từ /"
+    },
+    {
+      "date": "2026-12-03",
+      "health_score": 100,
+      "sitemap_urls": 301,
+      "note": "Live audit: 10/10 trang đạt chuẩn, 301 URL trong sitemap"
+    }
+  ],
+  "next_scheduled_review": "2026-12-17",
+  "strategic_notes": [
+    "Đợi 14 ngày theo dõi Google Search Console Index Coverage cho 301 URL Đợt 1 trước khi nâng SEO_VOCAB_SITEMAP_LIMIT từ 200 lên 500 -> 1.000.",
+    "Ưu tiên theo dõi cột first_touch_landing_path trong user_growth_preferences để biết bài nào chuyển đổi tốt nhất sang 200 phút VIP và VietQR."
+  ]
+}
