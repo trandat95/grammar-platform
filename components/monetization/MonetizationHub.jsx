@@ -8,7 +8,7 @@ import KitIcon from "../ui-2026/KitIcon";
 import { emitLearningAnalyticsEvent, M47_ANALYTICS_EVENTS } from "../../lib/learning/behavioral-engine";
 
 const FEATURE_VISUAL_META = {
-  unlimited_exercises: { iconName: "books", freeLabel: "10 câu / bài", pct: 8 },
+  unlimited_exercises: { iconName: "books", freeLabel: "4 câu / bài tập", pct: 8 },
   unlimited_quizzes: { iconName: "target", freeLabel: "2 đề / ngày", pct: 12 },
   diagnostic_root_cause: { iconName: "compass", freeLabel: "1 lần xem thử", pct: 15 },
   ai_advisor_full: { iconName: "bot", freeLabel: "3 lượt / phiên", pct: 15 },
@@ -204,7 +204,7 @@ export default function MonetizationHub({
           invalidateMonetizationClientCache();
           setStatusNotice({
             tone: "success",
-            text: `SePay VA đã xác nhận chuyển khoản! ${paidPlanName} đã được kích hoạt (Hạn sử dụng: ${paidExpiry}).`,
+            text: `Hệ thống đã xác nhận chuyển khoản thành công! ${paidPlanName} đã được kích hoạt (Hạn sử dụng: ${paidExpiry}).`,
           });
           if (onEntSyncRef.current && json.entitlement) {
             onEntSyncRef.current(json.entitlement);
@@ -212,7 +212,7 @@ export default function MonetizationHub({
           await loadOverview();
         } else if (!silent && res.ok) {
           setCheckoutError(
-            `Đơn ${orderCode} đang chờ SePay xác nhận tiền vào (nếu bạn vừa chuyển khoản xong, vui lòng đợi 3–5 giây rồi bấm kiểm tra lại).`
+            `Đơn ${orderCode} đang chờ ngân hàng xác nhận tiền vào (nếu bạn vừa chuyển khoản xong, vui lòng đợi 3–5 giây rồi bấm kiểm tra lại hoặc nhắn Zalo 0901 569 147 để được hỗ trợ ngay).`
           );
         }
       } catch {
@@ -426,10 +426,10 @@ export default function MonetizationHub({
           <div style={{ flex: "1 1 280px" }}>
             <div style={{ fontSize: "0.88rem", fontWeight: 800, color: T.textHeading, display: "flex", alignItems: "center", gap: "0.45rem" }}>
               <KitIcon name="lock" size={16} />
-              <span>Đăng nhập hoặc Tạo tài khoản miễn phí để mở khóa VIP</span>
+              <span>Tặng 200 phút đầu dùng đủ VIP miễn phí (0đ) ngay khi tạo tài khoản</span>
             </div>
             <div className="ge-mobile-hide-note" style={{ fontSize: "0.78rem", color: T.textSecondary, marginTop: "0.2rem", lineHeight: 1.45 }}>
-              Chỉ 15 giây để kích hoạt đặc quyền VIP và đồng bộ toàn bộ tiến độ cho bạn.
+              Đăng nhập 1 chạm bằng Google hoặc Email để nhận ngay 200 phút trải nghiệm VIP (hết 200 phút tự về gói Miễn phí, không mất phí).
             </div>
           </div>
           <div className="ge-vip-guest-actions" style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
@@ -1029,7 +1029,7 @@ export default function MonetizationHub({
         >
           <h3 style={{ margin: "0 0 0.65rem", fontSize: "0.95rem", fontWeight: 800, color: T.textHeading, display: "flex", alignItems: "center", gap: "0.42rem" }}>
             <KitIcon name="receipt" size={16} />
-            <span>Lịch sử Giao dịch Thanh toán (Idempotent)</span>
+            <span>Lịch sử Giao dịch Thanh toán</span>
           </h3>
           {transactions.length === 0 ? (
             <div style={{ fontSize: "0.8rem", color: T.textMuted }}>Chưa có giao dịch thanh toán nào.</div>
@@ -1094,8 +1094,15 @@ export default function MonetizationHub({
             checked={marketingOptOut}
             onChange={handleToggleMarketingOptOut}
           />
-          <div style={{ fontSize: "0.76rem", color: T.textMuted, lineHeight: 1.5 }}>
-            Mọi giao dịch thanh toán VietQR qua SePay VA đều sử dụng `idempotency_key` chống trùng lặp, đối soát Webhook tự động bảo mật API Key và giữ nguyên 100% lịch sử học tập khi hủy gói.
+          <div style={{ fontSize: "0.76rem", color: T.textMuted, lineHeight: 1.55 }}>
+            Mọi giao dịch chuyển khoản VietQR đều được hệ thống ngân hàng đối soát tự động trong vài giây, không tự động gia hạn và luôn bảo lưu 100% lịch sử học tập của bạn. Cần hỗ trợ kích hoạt? Nhắn trực tiếp{" "}
+            <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
+              Zalo 0901 569 147
+            </a>{" "}
+            hoặc{" "}
+            <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
+              Facebook GrammarPro
+            </a>.
           </div>
         </div>
       </div>
@@ -1121,7 +1128,7 @@ export default function MonetizationHub({
         title={
           selectedPlan
             ? sepayOrder
-              ? `Quét VietQR (SePay VA): ${selectedPlan.name_vi}`
+              ? `Quét mã VietQR: ${selectedPlan.name_vi}`
               : `Thanh toán: ${selectedPlan.name_vi}`
             : "Thanh toán VIP"
         }
@@ -1169,14 +1176,14 @@ export default function MonetizationHub({
                   <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
                     <span style={{ fontSize: "0.84rem", fontWeight: 800, color: T.textHeading, display: "inline-flex", alignItems: "center", gap: "0.4rem" }}>
                       <KitIcon name="bank" size={16} />
-                      <span>Chuyển khoản VietQR Tự Động (SePay VA)</span>
+                      <span>Chuyển khoản VietQR ngân hàng (Tự động kích hoạt)</span>
                     </span>
                     <Badge tone={sepayGateway?.account_number ? "success" : "warning"} isLight={isLight}>
-                      {sepayGateway?.account_number ? `${sepayGateway.bank_code} • Sẵn sàng` : "Chờ cấu hình VA"}
+                      {sepayGateway?.account_number ? `${sepayGateway.bank_code} • Sẵn sàng` : "Đang cập nhật"}
                     </Badge>
                   </div>
                   <div style={{ fontSize: "0.76rem", color: T.textSecondary, lineHeight: 1.45 }}>
-                    Quét mã VietQR bằng mọi app Ngân hàng Việt Nam. Hệ thống đối soát qua Tài khoản ảo (VA) SePay và tự động kích hoạt VIP sau 1–5 giây.
+                    Quét mã VietQR bằng mọi app Ngân hàng Việt Nam. Hệ thống đối soát tự động và mở khóa VIP sau 1–5 giây, không tự động gia hạn.
                   </div>
                 </div>
 
@@ -1277,7 +1284,7 @@ export default function MonetizationHub({
                     </div>
 
                     <div>
-                      <div style={{ fontSize: "0.7rem", color: T.textMuted }}>Số tài khoản / VA SePay:</div>
+                      <div style={{ fontSize: "0.7rem", color: T.textMuted }}>Số tài khoản nhận:</div>
                       <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", flexWrap: "wrap" }}>
                         <strong style={{ color: T.textHeading, fontSize: "0.9rem" }}>{sepayOrder.gateway.account_number}</strong>
                         <Button
@@ -1348,8 +1355,65 @@ export default function MonetizationHub({
                 </div>
 
                 <Alert tone="info" icon="hourglass" isLight={isLight}>
-                  Hệ thống tự động kiểm tra giao dịch mỗi 3 giây. Giữ nguyên nội dung <strong>{sepayOrder.order_code}</strong> và số tiền để SePay mở khóa VIP tức thì ngay khi tiền vào!
+                  Hệ thống tự động kiểm tra giao dịch mỗi 3 giây. Giữ nguyên nội dung <strong>{sepayOrder.order_code}</strong> và số tiền để tự động mở khóa VIP ngay khi tiền vào!
                 </Alert>
+
+                <div
+                  style={{
+                    backgroundColor: T.bgElevated,
+                    border: `1px solid ${T.borderSubtle}`,
+                    borderRadius: "10px",
+                    padding: "0.75rem 0.9rem",
+                    fontSize: "0.76rem",
+                    color: T.textSecondary,
+                    lineHeight: 1.5,
+                  }}
+                >
+                  <div style={{ fontWeight: 800, color: T.textHeading, marginBottom: "0.3rem" }}>
+                    Cần hỗ trợ kích hoạt hoặc chuyển nhầm nội dung?
+                  </div>
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", alignItems: "center" }}>
+                    <a
+                      href="https://zalo.me/0901569147"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "0.3rem",
+                        padding: "0.3rem 0.65rem",
+                        borderRadius: "999px",
+                        backgroundColor: T.accentBg,
+                        border: `1px solid ${T.accentBorder}`,
+                        color: T.accent,
+                        fontWeight: 700,
+                        textDecoration: "none",
+                      }}
+                    >
+                      Zalo hỗ trợ: 0901 569 147
+                    </a>
+                    <a
+                      href="https://www.facebook.com/Grammarprovn"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style={{
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "0.3rem",
+                        padding: "0.3rem 0.65rem",
+                        borderRadius: "999px",
+                        backgroundColor: T.card,
+                        border: `1px solid ${T.border}`,
+                        color: T.textHeading,
+                        fontWeight: 700,
+                        textDecoration: "none",
+                      }}
+                    >
+                      Facebook GrammarPro
+                    </a>
+                    <span style={{ color: T.textMuted }}>• support@grammarpro.io.vn</span>
+                  </div>
+                </div>
 
                 <div style={{ display: "flex", justifyContent: "space-between", gap: "0.5rem", flexWrap: "wrap" }}>
                   <Button

@@ -668,9 +668,32 @@ export default function AppShell2026({
                 <KitIcon name="crown" size={13} />
                 <span>Nâng cấp VIP</span>
               </button>
+              <a href="/bang-gia" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
+                Bảng giá
+              </a>
+              <a href="/ve-chung-toi" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
+                Về chúng tôi
+              </a>
+              <a href="/lien-he" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
+                Liên hệ
+              </a>
+              <a href="/dieu-khoan" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
+                Điều khoản
+              </a>
+              <a href="/bao-mat" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
+                Bảo mật
+              </a>
             </div>
             <div style={{ fontSize: "0.72rem", color: "var(--ds-text-muted)", display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
-              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 20 Đề TOEIC New Format 2026 • 4.000 câu AI</span>
+              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 20 Đề TOEIC New Format 2026</span>
+              <span className="ge-mobile-hide">•</span>
+              <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
+                Zalo hỗ trợ: 0901 569 147
+              </a>
+              <span>•</span>
+              <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-text-secondary)", textDecoration: "none" }}>
+                Facebook GrammarPro
+              </a>
               <span className="ge-mobile-hide">•</span>
               <span style={{ fontWeight: 700, color: "var(--ds-accent)" }}>© {new Date().getFullYear()} grammarpro.io.vn</span>
             </div>

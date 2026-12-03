@@ -1204,6 +1204,29 @@ export default function Home() {
   }, [currentUser?.id]);
 
   // --- Auth Handlers (Supabase Auth Cloud + Local Resilience) ---
+  const handleGoogleSignIn = async () => {
+    setAuthError("");
+    setAuthSuccess("");
+    setAuthSubmitting(true);
+    try {
+      const redirectTo =
+        typeof window !== "undefined"
+          ? `${window.location.origin}${window.location.pathname}${window.location.search || ""}`
+          : undefined;
+      const { error } = await supabase.auth.signInWithOAuth({
+        provider: "google",
+        options: redirectTo ? { redirectTo } : undefined,
+      });
+      if (error) {
+        setAuthError(error.message || "Không thể kết nối đăng nhập Google lúc này.");
+        setAuthSubmitting(false);
+      }
+    } catch {
+      setAuthError("Lỗi kết nối đăng nhập Google. Vui lòng thử lại hoặc dùng Email.");
+      setAuthSubmitting(false);
+    }
+  };
+
   const handleLogin = async (e) => {
     if (e) e.preventDefault();
     setAuthError("");
@@ -3608,6 +3631,47 @@ export default function Home() {
             >
               Đăng ký mới
             </button>
+            </div>
+
+            {/* M8.1: Google 1-Tap OAuth Parity + 200-Minute Free VIP Trial Callout */}
+            <button
+              type="button"
+              disabled={authSubmitting}
+              onClick={handleGoogleSignIn}
+              className="ds-btn ds-focusable"
+              style={{
+                width: "100%",
+                padding: "0.62rem 0.9rem",
+                backgroundColor: T.card,
+                color: T.textHeading,
+                border: `1px solid ${T.border}`,
+                borderRadius: "8px",
+                fontWeight: "700",
+                fontSize: "0.86rem",
+                display: "flex",
+                alignItems: "center",
+                justifyContent: "center",
+                gap: "0.55rem",
+                cursor: authSubmitting ? "not-allowed" : "pointer",
+                opacity: authSubmitting ? 0.7 : 1,
+                boxShadow: T.shadowSm,
+              }}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#4285F4" d="M23.745 12.27c0-.7-.06-1.4-.19-2.07H12v4.51h6.6c-.29 1.52-1.14 2.82-2.4 3.68v3.05h3.88c2.27-2.09 3.665-5.17 3.665-9.17z" />
+                <path fill="#34A853" d="M12 24c3.24 0 5.95-1.08 7.93-2.91l-3.88-3.05c-1.08.72-2.45 1.16-4.05 1.16-3.12 0-5.77-2.11-6.72-4.96H1.29v3.14C3.26 21.3 7.31 24 12 24z" />
+                <path fill="#FBBC05" d="M5.28 14.24c-.24-.72-.38-1.49-.38-2.24s.14-1.52.38-2.24V6.62H1.29C.47 8.24 0 10.06 0 12s.47 3.76 1.29 5.38l3.99-3.14z" />
+                <path fill="#EA4335" d="M12 4.75c1.77 0 3.35.61 4.6 1.8l3.42-3.42C17.95 1.19 15.24 0 12 0 7.31 0 3.26 2.7 1.29 6.62l3.99 3.14c.95-2.85 3.6-4.96 6.72-4.96z" />
+              </svg>
+              <span>Tiếp tục với Google (1 chạm)</span>
+            </button>
+            <div style={{ fontSize: "0.73rem", color: T.success, fontWeight: 600, textAlign: "center", marginTop: "0.4rem" }}>
+              Tặng ngay 200 phút đầu dùng đủ tính năng VIP miễn phí (0đ)
+            </div>
+            <div style={{ display: "flex", alignItems: "center", gap: "0.6rem", margin: "0.85rem 0" }}>
+              <div style={{ flex: 1, height: "1px", backgroundColor: T.borderSubtle }} />
+              <span style={{ fontSize: "0.72rem", color: T.textMuted, fontWeight: 600 }}>hoặc dùng Email</span>
+              <div style={{ flex: 1, height: "1px", backgroundColor: T.borderSubtle }} />
             </div>
           </>
         )}
@@ -6154,7 +6218,7 @@ export default function Home() {
                   {/* 4 PASTEL GLASS KPI SNAPSHOT CARDS (Balanced 2x2 Mobile/Tablet, 4x1 Desktop + 3D Mini Icons + Micro Bars) */}
                   {(() => {
                     const completedLessonsCount = userTracker.completedLessons?.length || 0;
-                    const lessonBarPct = completedLessonsCount === 0 ? 33 : Math.min(100, Math.max(8, overallLessonsProgress));
+                    const lessonBarPct = completedLessonsCount === 0 ? 0 : Math.min(100, Math.max(8, overallLessonsProgress));
                     const completedQCount = userTracker.completedQuestions?.length || 0;
                     const solvedTodayCount = userTracker.dailyGoal?.solvedToday || 0;
                     const dailyTargetCount = userTracker.dailyGoal?.targetQuestions || 10;
@@ -6178,7 +6242,7 @@ export default function Home() {
                               <div className="pg-kpi-bar-fill pg-kpi-bar-fill--mint" style={{ width: `${lessonBarPct}%` }} />
                             </div>
                             <div className="pg-kpi-sub pg-kpi-sub--mint">
-                              {completedLessonsCount === 0 ? "Khởi động • 33%" : `${overallLessonsProgress}% khóa học`}
+                              {completedLessonsCount === 0 ? "0% • Bắt đầu bài đầu tiên" : `${overallLessonsProgress}% khóa học`}
                             </div>
                           </div>
                         </div>
@@ -7325,7 +7389,7 @@ export default function Home() {
 
                     {currentUser.role === "FREE" && (
                       <button
-                        onClick={() => openContextualSmartPaywall("vip_feature_click", { title: "Mở khóa 100% Bài tập Chuyên đề", description: "Không còn bị giới hạn 10 câu mỗi chương. Học và sửa lỗi chi tiết toàn bộ 2,939 câu." })}
+                        onClick={() => openContextualSmartPaywall("vip_feature_click", { title: "Mở khóa 100% Bài tập Chuyên đề", description: `Không còn bị giới hạn ${FREE_QUESTIONS_PER_EXERCISE} câu mỗi bài tập. Học và sửa lỗi chi tiết toàn bộ 2,939 câu.` })}
                         style={{
                           display: "inline-flex",
                           alignItems: "center",
@@ -7460,7 +7524,7 @@ export default function Home() {
                                     >
                                       <div style={{ fontSize: "0.9rem", fontWeight: "700", color: T.warning, marginBottom: "0.3rem", display: "flex", alignItems: "center", justifyContent: "center", gap: "5px" }}>
                                         <KitIcon name="lock" size={15} />
-                                        <span>Đã hoàn thành {FREE_QUESTIONS_PER_EXERCISE}/{FREE_QUESTIONS_PER_EXERCISE} câu dùng thử — Còn {remainingInExercise} câu dành riêng cho Thành viên VIP</span>
+                                        <span>Bản Miễn phí mở sẵn {FREE_QUESTIONS_PER_EXERCISE} câu đầu — Còn {remainingInExercise} câu dành riêng cho Thành viên VIP</span>
                                       </div>
                                       <p style={{ fontSize: "0.8rem", color: T.textSecondary, maxWidth: "520px", margin: "0 auto 0.75rem auto", lineHeight: 1.5 }}>
                                         Mỗi bài tập (Exercise) được làm thử {FREE_QUESTIONS_PER_EXERCISE} câu đầu tiên. Nâng cấp VIP để mở khóa toàn bộ {ex.questions?.length || 0} câu của bài này cùng đáp án giải thích chi tiết!

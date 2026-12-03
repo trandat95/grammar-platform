@@ -26,11 +26,36 @@ export default function LienHePage() {
 
         <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "1rem" }}>
           <div style={cardStyle}>
-            <h2 style={h2Style}>Hỗ trợ tài khoản & Thanh toán VIP</h2>
+            <h2 style={h2Style}>Hỗ trợ tài khoản &amp; Thanh toán VIP</h2>
             <p style={bodyStyle}>
-              Nếu giao dịch VietQR của bạn chưa tự động kích hoạt sau 2 phút hoặc cần hỗ trợ mã ưu đãi, hãy gửi email kèm mã đơn hàng để đội ngũ đối soát ngay.
+              Nếu giao dịch VietQR của bạn chưa tự động kích hoạt sau 2 phút, chuyển nhầm nội dung hoặc cần hỗ trợ mã ưu đãi, hãy nhắn trực tiếp Zalo hoặc Facebook kèm mã đơn hàng để đội ngũ đối soát ngay.
             </p>
-            <p style={{ margin: "0.75rem 0 0", fontWeight: 700, color: "var(--ds-accent)" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", marginTop: "0.85rem" }}>
+              <a
+                href="https://zalo.me/0901569147"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ds-focusable"
+                style={ctaStyle}
+              >
+                Nhắn Zalo: 0901 569 147
+              </a>
+              <a
+                href="https://www.facebook.com/Grammarprovn"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="ds-focusable"
+                style={{
+                  ...ctaStyle,
+                  backgroundColor: "var(--ds-bg-subtle)",
+                  color: "var(--ds-text-heading)",
+                  border: "1px solid var(--ds-border)",
+                }}
+              >
+                Nhắn Facebook GrammarPro
+              </a>
+            </div>
+            <p style={{ margin: "0.75rem 0 0", fontWeight: 700, color: "var(--ds-accent)", fontSize: "0.88rem" }}>
               Email: support@grammarpro.io.vn
             </p>
           </div>

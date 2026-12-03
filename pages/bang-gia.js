@@ -1,57 +1,107 @@
+import { useEffect, useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import { buildBreadcrumbJsonLd, buildFaqJsonLd } from "../lib/seo/constants";
 
-const PLANS = [
+const FALLBACK_PLANS = [
   {
     code: "VIP_MONTHLY",
-    name: "VIP Tháng Linh Hoạt",
-    price: "99.000đ",
-    compareAt: "129.000đ",
-    period: "/ tháng",
-    badge: "Linh hoạt theo tháng",
-    recommended: false,
+    name_vi: "VIP Tháng Linh Hoạt",
+    billing_cycle: "monthly",
+    price_vnd: 29000,
+    compare_at_vnd: 39000,
+    badge_text: "Linh hoạt theo tháng",
+    is_recommended: false,
   },
   {
     code: "VIP_QUARTERLY",
-    name: "VIP 3 Tháng Bứt Phá",
-    price: "249.000đ",
-    compareAt: "297.000đ",
-    period: "/ 3 tháng",
-    badge: "Tiết kiệm 16%",
-    recommended: false,
+    name_vi: "VIP 3 Tháng Bứt Phá",
+    billing_cycle: "quarterly",
+    price_vnd: 49000,
+    compare_at_vnd: 87000,
+    badge_text: "Tiết kiệm 44%",
+    is_recommended: false,
   },
   {
     code: "VIP_YEARLY",
-    name: "VIP Năm Chuyên Sâu",
-    price: "699.000đ",
-    compareAt: "1.188.000đ",
-    period: "/ 12 tháng",
-    badge: "Tiết kiệm 41% · Phổ biến nhất",
-    recommended: true,
+    name_vi: "VIP Năm Chuyên Sâu",
+    billing_cycle: "yearly",
+    price_vnd: 79000,
+    compare_at_vnd: 348000,
+    badge_text: "Phổ biến nhất",
+    is_recommended: true,
   },
   {
     code: "VIP_LIFETIME",
-    name: "VIP Trọn Đời Toàn Diện",
-    price: "1.990.000đ",
-    compareAt: "2.990.000đ",
-    period: "/ trọn đời",
-    badge: "Sở hữu vĩnh viễn",
-    recommended: false,
+    name_vi: "VIP Trọn Đời Toàn Diện",
+    billing_cycle: "lifetime",
+    price_vnd: 109000,
+    compare_at_vnd: 499000,
+    badge_text: "Sở hữu vĩnh viễn",
+    is_recommended: false,
   },
 ];
 
+function formatVnd(amount) {
+  return `${Number(amount || 0).toLocaleString("vi-VN")}đ`;
+}
+
+function getPeriodLabel(cycle) {
+  if (cycle === "monthly") return "/ tháng";
+  if (cycle === "quarterly") return "/ 3 tháng";
+  if (cycle === "yearly") return "/ 12 tháng";
+  if (cycle === "lifetime") return "/ trọn đời";
+  return "";
+}
+
+function normalizePlans(rawPlans) {
+  const list = Array.isArray(rawPlans) && rawPlans.length > 0 ? rawPlans : FALLBACK_PLANS;
+  return list.map((p) => {
+    const priceVnd = Number(p.price_vnd || 0);
+    const compareAtVnd = Number(p.compare_at_vnd || 0);
+    const discountPct = compareAtVnd > priceVnd ? Math.round(((compareAtVnd - priceVnd) / compareAtVnd) * 100) : 0;
+    const isYearly = p.billing_cycle === "yearly" || p.code === "VIP_YEARLY";
+    const badge =
+      p.badge_text ||
+      (isYearly
+        ? discountPct > 0
+          ? `Tiết kiệm ${discountPct}% · Phổ biến nhất`
+          : "Phổ biến nhất"
+        : discountPct > 0
+        ? `Tiết kiệm ${discountPct}%`
+        : p.billing_cycle === "lifetime"
+        ? "Sở hữu vĩnh viễn"
+        : "Linh hoạt");
+
+    return {
+      code: p.code,
+      name: p.name_vi || p.code,
+      price: formatVnd(priceVnd),
+      priceVnd,
+      compareAt: compareAtVnd > priceVnd ? formatVnd(compareAtVnd) : null,
+      period: getPeriodLabel(p.billing_cycle),
+      badge,
+      recommended: Boolean(p.is_recommended || isYearly),
+    };
+  });
+}
+
 const FAQS = [
   {
-    question: "Học miễn phí trên GrammarPro được dùng những tính năng nào?",
+    question: "200 phút đầu dùng thử VIP miễn phí hoạt động như thế nào?",
     answer:
-      "Bản Miễn phí cho phép học trọn vẹn 12 chuyên đề ngữ pháp cơ bản, làm bài chẩn đoán trình độ, luyện thẻ từ vựng FSRS-4.5, xem giải thích cơ bản và lưu tiến độ đa thiết bị.",
+      "Ngay sau khi tạo tài khoản miễn phí (bằng Google 1 chạm hoặc Email), bạn tự động được nâng lên trải nghiệm đầy đủ tính năng VIP trong 200 phút học chủ động đầu tiên (tối đa 60 phút/ngày; khách chưa đăng nhập được dùng thử 45 phút). Hết 200 phút, tài khoản tự chuyển về gói Miễn phí mà không trừ bất kỳ khoản phí nào.",
+  },
+  {
+    question: "Sau khi hết 200 phút trải nghiệm, gói Miễn phí được học những gì?",
+    answer:
+      "Tài khoản Miễn phí vẫn học trọn vẹn 53 bài lý thuyết ngữ pháp, tra từ điển 1 chạm, ôn từ vựng FSRS-4.5 (không trừ phút), làm bài Test chẩn đoán 30 câu, làm 4 câu đầu mỗi bài tập, 2 lượt Quiz/ngày và 2 đề thi TOEIC miễn phí.",
   },
   {
     question: "Thanh toán gói VIP bằng cách nào và mất bao lâu để kích hoạt?",
     answer:
-      "Bạn thanh toán bằng chuyển khoản ngân hàng quét mã VietQR tự động ngay trong ứng dụng. Hệ thống tự động đối soát và kích hoạt quyền lợi VIP chỉ sau vài giây.",
+      "Bạn thanh toán bằng chuyển khoản ngân hàng quét mã VietQR ngay trong ứng dụng. Hệ thống tự động đối soát và kích hoạt quyền lợi VIP chỉ sau vài giây. Nếu cần hỗ trợ, liên hệ support@grammarpro.io.vn.",
   },
   {
     question: "Gói VIP có tự động gia hạn hay trừ tiền thẻ không?",
@@ -60,7 +110,30 @@ const FAQS = [
   },
 ];
 
-export default function BangGiaPage() {
+export default function BangGiaPage({ initialPlans = FALLBACK_PLANS }) {
+  const [plans, setPlans] = useState(() => normalizePlans(initialPlans));
+
+  useEffect(() => {
+    let active = true;
+    fetch("/api/monetization/overview")
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        if (active && json?.success && Array.isArray(json.plans) && json.plans.length > 0) {
+          setPlans(normalizePlans(json.plans));
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const lowestPlan = plans.reduce(
+    (min, p) => (p.priceVnd > 0 && (!min || p.priceVnd < min.priceVnd) ? p : min),
+    null
+  );
+  const lowestPriceText = lowestPlan ? lowestPlan.price : "29.000đ";
+
   const breadcrumbs = [{ name: "Bảng giá", path: "/bang-gia" }];
   const jsonLd = [buildBreadcrumbJsonLd(breadcrumbs), buildFaqJsonLd(FAQS)].filter(Boolean);
 
@@ -68,7 +141,7 @@ export default function BangGiaPage() {
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
         title="Bảng giá & Gói VIP (200 phút đầu 0đ) | GrammarPro"
-        description="200 phút học chủ động đầu tiên dùng đủ VIP miễn phí. Gói VIP từ 99.000đ/tháng, thanh toán VietQR tự kích hoạt, không tự gia hạn."
+        description={`200 phút học chủ động đầu tiên sau khi tạo tài khoản được dùng đủ VIP miễn phí. Gói VIP từ ${lowestPriceText}, thanh toán VietQR tự kích hoạt, không tự gia hạn.`}
         path="/bang-gia"
         jsonLd={jsonLd}
       />
@@ -78,7 +151,7 @@ export default function BangGiaPage() {
           <span style={badgeStyle}>200 PHÚT ĐẦU DÙNG ĐỦ VIP · KHÔNG CẦN TRẢ TRƯỚC</span>
           <h1 style={h1Style}>200 phút đầu dùng đủ tính năng VIP — Nâng cấp khi cần</h1>
           <p style={leadStyle}>
-            Mọi học viên đều có <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP (tối đa 60 phút/ngày; chưa đăng nhập dùng thử 45 phút). <strong>Ôn từ sắp quên FSRS-4.5, đọc 53 bài ngữ pháp & tra từ không bị trừ phút.</strong> Mua gói sớm được <strong>bảo lưu toàn bộ phút dư</strong>, thanh toán VietQR tự kích hoạt, không tự gia hạn.
+            Ngay sau khi tạo tài khoản miễn phí, bạn được nâng lên trải nghiệm <strong>200 phút học chủ động đầu tiên đầy đủ tính năng VIP</strong> (tối đa 60 phút/ngày; khách chưa đăng nhập dùng thử 45 phút). Hết 200 phút, bạn vẫn tiếp tục học theo cơ chế tài khoản Miễn phí. <strong>Ôn từ sắp quên FSRS-4.5, đọc 53 bài ngữ pháp &amp; tra từ không bị trừ phút.</strong>
           </p>
         </header>
 
@@ -90,7 +163,7 @@ export default function BangGiaPage() {
             gap: "1rem",
           }}
         >
-          {PLANS.map((plan) => (
+          {plans.map((plan) => (
             <div
               key={plan.code}
               style={{
@@ -112,9 +185,11 @@ export default function BangGiaPage() {
                 <h2 style={{ margin: "0.25rem 0 0.75rem", fontSize: "1.1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
                   {plan.name}
                 </h2>
-                <div style={{ fontSize: "0.85rem", textDecoration: "line-through", color: "var(--ds-text-secondary)" }}>
-                  {plan.compareAt}
-                </div>
+                {plan.compareAt && (
+                  <div style={{ fontSize: "0.85rem", textDecoration: "line-through", color: "var(--ds-text-secondary)" }}>
+                    {plan.compareAt}
+                  </div>
+                )}
                 <div style={{ display: "flex", alignItems: "baseline", gap: "0.3rem", marginTop: "0.15rem" }}>
                   <span style={{ fontSize: "1.65rem", fontWeight: 800, color: "var(--ds-accent)" }}>{plan.price}</span>
                   <span style={{ fontSize: "0.85rem", color: "var(--ds-text-secondary)" }}>{plan.period}</span>
@@ -122,7 +197,7 @@ export default function BangGiaPage() {
               </div>
 
               <Link
-                href="/?view=vip"
+                href={`/?view=vip&selectedPlan=${encodeURIComponent(plan.code)}`}
                 className="ds-focusable"
                 style={plan.recommended ? primaryCtaStyle : secondaryCtaStyle}
               >
@@ -146,13 +221,13 @@ export default function BangGiaPage() {
               </thead>
               <tbody>
                 {[
-                  ["Thời gian học chủ động mỗi ngày", "Tối đa 60 phút", "Tối đa 20 phút", "Không giới hạn"],
-                  ["53 Bài Ngữ pháp, Sơ đồ & Ôn tập FSRS-4.5", "Không trừ phút", "Không trừ phút", "Không giới hạn"],
-                  ["Lời giải chi tiết 3 cấp độ & Sentence X-Ray", "Đầy đủ", "Cơ bản & Sơ cấp", "Đầy đủ"],
-                  ["Error DNA & Ma trận 4 góc phần tư", "Đầy đủ", "Xem tổng quan", "Đầy đủ + Câu sinh đôi"],
-                  ["20 Đề Mô phỏng TOEIC & Dictation", "Mở khóa trải nghiệm", "Chế độ cơ bản", "Toàn bộ 20 đề"],
-                  ["AI Study Coach", "15 lượt trải nghiệm", "Giới hạn cơ bản", "Không giới hạn"],
-                  ["Xuất báo cáo PDF & Email tuần", "—", "—", "Đầy đủ"],
+                  ["53 Bài Lý thuyết Ngữ pháp, Sơ đồ & Từ điển 1 chạm", "Không trừ phút", "Mở 100% miễn phí", "Không giới hạn"],
+                  ["Bài tập Ngữ pháp (2.939 câu) & Quiz hàng ngày", "Mở khóa đầy đủ", "4 câu/bài · 2 Quiz/ngày", "Không giới hạn"],
+                  ["Lời giải chi tiết 3 cấp độ & Sentence X-Ray", "Đầy đủ cả 3 cấp độ", "Cơ bản & Sơ cấp", "Đầy đủ + Bẫy đề thi"],
+                  ["20 Đề Mô phỏng TOEIC & Nghe chép chính tả", "Mở khóa trải nghiệm", "2 Đề mẫu · 1 Bộ nghe", "Toàn bộ 20 đề & 540 đoạn nghe"],
+                  ["1.000 Từ TOEIC Flashcards FSRS-4.5", "Không trừ phút", "Các chủ đề nền tảng", "Trọn bộ 1.000 từ + Câu sinh đôi"],
+                  ["AI Study Coach (Gia sư giải thích)", "15 lượt trải nghiệm", "3 lượt / phiên", "Không giới hạn"],
+                  ["Xuất báo cáo tiến độ & Phân tích 12 chuyên đề", "Đầy đủ", "Xem tổng quan", "Đầy đủ + Xuất báo cáo"],
                 ].map(([feature, trialVal, freeVal, vipVal]) => (
                   <tr key={feature} style={{ borderBottom: "1px solid var(--ds-border)" }}>
                     <td style={tdStyle}>{feature}</td>
@@ -187,6 +262,30 @@ export default function BangGiaPage() {
       </div>
     </PublicSeoLayout>
   );
+}
+
+export async function getStaticProps() {
+  let initialPlans = FALLBACK_PLANS;
+  try {
+    const { getAdminClient } = await import("../lib/supabase/server");
+    const serverClient = getAdminClient();
+    if (serverClient) {
+      const { data } = await serverClient
+        .from("subscription_plans")
+        .select("code, name_vi, billing_cycle, price_vnd, compare_at_vnd, badge_text, is_recommended, sort_order")
+        .eq("is_active", true)
+        .order("sort_order", { ascending: true });
+      if (Array.isArray(data) && data.length > 0) {
+        initialPlans = data;
+      }
+    }
+  } catch {
+    // Safe fallback during offline build
+  }
+  return {
+    props: { initialPlans },
+    revalidate: 300,
+  };
 }
 
 const cardStyle = {

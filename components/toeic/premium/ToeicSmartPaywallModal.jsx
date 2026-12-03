@@ -1,12 +1,85 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { KitIcon } from '../../ui-2026/KitIcon';
 import { PAYWALL_TRIGGERS, recordPaywallImpression } from '../../../lib/toeic/subscription/paywall-trigger-manager';
 import { ToeicBadge } from '../ui';
 
+const FALLBACK_TOEIC_PLANS = [
+  {
+    id: 'VIP_MONTHLY',
+    name: '1 Tháng',
+    price: '29.000đ',
+    period: '/tháng',
+    subtext: 'Linh hoạt luyện thi cấp tốc',
+    isPopular: false
+  },
+  {
+    id: 'VIP_QUARTERLY',
+    name: '3 Tháng',
+    price: '49.000đ',
+    period: '/3 tháng',
+    subtext: 'Tiết kiệm theo lộ trình 3 tháng',
+    isPopular: false
+  },
+  {
+    id: 'VIP_YEARLY',
+    name: '1 Năm',
+    price: '79.000đ',
+    period: '/năm',
+    subtext: 'Phổ biến nhất · Tiết kiệm tối đa',
+    isPopular: true
+  },
+  {
+    id: 'VIP_LIFETIME',
+    name: 'Trọn Đời',
+    price: '109.000đ',
+    period: 'thanh toán 1 lần',
+    subtext: 'Sở hữu vĩnh viễn kho TOEIC & Ngữ pháp',
+    isPopular: false
+  }
+];
+
+function mapLivePlansToToeicCards(livePlans) {
+  if (!Array.isArray(livePlans) || livePlans.length === 0) return FALLBACK_TOEIC_PLANS;
+  return livePlans.map((p) => {
+    const cycle = p.billing_cycle;
+    const priceVnd = Number(p.price_vnd || 0);
+    const period =
+      cycle === 'monthly'
+        ? '/tháng'
+        : cycle === 'quarterly'
+        ? '/3 tháng'
+        : cycle === 'yearly'
+        ? '/năm'
+        : 'thanh toán 1 lần';
+    const perMonth =
+      cycle === 'yearly'
+        ? Math.round(priceVnd / 12)
+        : cycle === 'quarterly'
+        ? Math.round(priceVnd / 3)
+        : priceVnd;
+    const subtext =
+      cycle === 'lifetime'
+        ? 'Sở hữu vĩnh viễn toàn bộ Ngữ pháp & TOEIC'
+        : cycle === 'yearly'
+        ? `Chỉ ~${perMonth.toLocaleString('vi-VN')}đ/tháng`
+        : cycle === 'quarterly'
+        ? `Chỉ ~${perMonth.toLocaleString('vi-VN')}đ/tháng`
+        : 'Linh hoạt theo tháng';
+    return {
+      id: p.code,
+      name: p.name_vi || p.code,
+      price: `${priceVnd.toLocaleString('vi-VN')}đ`,
+      period,
+      subtext,
+      isPopular: Boolean(p.is_recommended || cycle === 'yearly')
+    };
+  });
+}
+
 /**
- * ToeicSmartPaywallModal Component (Milestone E7.7)
+ * ToeicSmartPaywallModal Component (Milestone E7.7 + M8.1 Live Supabase Pricing)
  * EdTech Bento Grid 2026 Paywall Modal with Ethical FOMO,
- * feature comparison, and transparent pricing tiers consistent with platform VIP subscription plans.
+ * feature comparison, and live pricing tiers synced directly from Supabase subscription_plans.
  * Strict Design Token Discipline: var(--ds-*).
  */
 export default function ToeicSmartPaywallModal({
@@ -15,50 +88,29 @@ export default function ToeicSmartPaywallModal({
   triggerId = 'TRG_01_MILESTONE_LOCKED',
   context = {}
 }) {
-  const [selectedPlan, setSelectedPlan] = useState('VIP_YEARLY'); // Canonical default: VIP_YEARLY (79k)
+  const [selectedPlan, setSelectedPlan] = useState('VIP_YEARLY');
+  const [plans, setPlans] = useState(FALLBACK_TOEIC_PLANS);
+
+  useEffect(() => {
+    if (!isOpen) return;
+    recordPaywallImpression(triggerId);
+    let active = true;
+    fetch('/api/monetization/overview')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        if (active && json?.success && Array.isArray(json.plans) && json.plans.length > 0) {
+          setPlans(mapLivePlansToToeicCards(json.plans));
+        }
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [isOpen, triggerId]);
 
   if (!isOpen) return null;
 
   const triggerInfo = PAYWALL_TRIGGERS[triggerId] || PAYWALL_TRIGGERS.TRG_01_MILESTONE_LOCKED;
-
-  // Track impression on open
-  recordPaywallImpression(triggerId);
-
-  // Exact consistency with Supabase subscription_plans table & MonetizationHub.jsx
-  const plans = [
-    {
-      id: 'VIP_MONTHLY',
-      name: '1 Tháng',
-      price: '29.000đ',
-      period: '/tháng',
-      subtext: 'Linh hoạt luyện thi cấp tốc',
-      isPopular: false
-    },
-    {
-      id: 'VIP_QUARTERLY',
-      name: '3 Tháng',
-      price: '49.000đ',
-      period: '/3 tháng',
-      subtext: 'Chỉ ~16k/tháng • Bứt phá',
-      isPopular: false
-    },
-    {
-      id: 'VIP_YEARLY',
-      name: '1 Năm',
-      price: '79.000đ',
-      period: '/năm',
-      subtext: 'Chỉ ~6.5k/tháng • Tiết kiệm 84%',
-      isPopular: true
-    },
-    {
-      id: 'VIP_LIFETIME',
-      name: 'Trọn Đời',
-      price: '109.000đ',
-      period: 'thanh toán 1 lần',
-      subtext: 'Sở hữu vĩnh viễn kho TOEIC New Format 2026',
-      isPopular: false
-    }
-  ];
 
   const handleUpgradeClick = () => {
     if (typeof window !== 'undefined') {
@@ -227,7 +279,7 @@ export default function ToeicSmartPaywallModal({
 
           <p style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem', flexWrap: 'wrap', fontSize: '0.75rem', color: 'var(--ds-text-muted)', marginTop: '0.75rem', marginBottom: 0 }}>
             <KitIcon name="shield" size={13} color="var(--ds-success)" />
-            <span>Kích hoạt tức thì • Thanh toán qua SePay VietQR / Thẻ / MoMo • Không tự động gia hạn ngầm</span>
+            <span>Tạo tài khoản mới nhận ngay 200 phút đầu dùng đủ VIP (0đ) • Thanh toán chuyển khoản VietQR tự kích hoạt • Không tự gia hạn</span>
           </p>
         </div>
       </div>

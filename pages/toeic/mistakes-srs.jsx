@@ -186,16 +186,28 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
     };
   }, [globalAuth.isLoading, uid, authToken, isVip, router.query.tab, router.query.module, router.query.topic, router.query.card, router.query.cardId, showToast]);
 
-  // Load saved mistake questions from localStorage (combined with fallback)
+  // Load saved mistake questions from localStorage (zero fake fallback for new users)
   const mistakeQuestionCards = useMemo(() => {
-    if (typeof window === "undefined") return LEGACY_MISTAKE_CARDS;
+    if (typeof window === "undefined") return [];
     try {
       const saved = JSON.parse(localStorage.getItem(`toeic_responses_${uid}`) || "{}");
       const wrongEntries = Object.entries(saved).filter(([, v]) => v && v.isCorrect === false);
-      if (wrongEntries.length === 0) return LEGACY_MISTAKE_CARDS;
-      return LEGACY_MISTAKE_CARDS;
+      if (wrongEntries.length === 0) return [];
+      return wrongEntries
+        .map(([qId, v], idx) => ({
+          id: `mistake_${qId}_${idx}`,
+          card_type: "MISTAKE_QUESTION",
+          questionId: qId,
+          stem: v.stem || v.questionText || "",
+          correct_answer: v.correctAnswer || v.correct_answer || "",
+          options: v.options || {},
+          explanation_vi: v.explanation_vi || v.explanation || "",
+          ease_factor: 2.5,
+          interval_days: 1,
+        }))
+        .filter((c) => Boolean(c.stem));
     } catch {
-      return LEGACY_MISTAKE_CARDS;
+      return [];
     }
   }, [uid]);
 

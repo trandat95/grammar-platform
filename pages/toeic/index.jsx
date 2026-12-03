@@ -22,11 +22,11 @@ export default function ToeicHubPage() {
   const [hubTab, setHubTab] = useState('modules'); // 'modules' | 'topics' | 'ai'
   const [showAllTopics, setShowAllTopics] = useState(false);
   const [userStats, setUserStats] = useState({
-    estimatedScore: 625,
-    completedQuestions: 142,
-    accuracyRate: 78.5,
+    estimatedScore: null,
+    completedQuestions: 0,
+    accuracyRate: null,
     streakDays: 0,
-    dictationCompleted: 18
+    dictationCompleted: 0
   });
 
   useEffect(() => {
@@ -36,7 +36,7 @@ export default function ToeicHubPage() {
 
     // Check saved TOEIC diagnostic score
     const savedDiagnostic = localStorage.getItem(`toeic_diagnostic_${uid}`);
-    let score = 625;
+    let score = null;
     if (savedDiagnostic) {
       try {
         const d = JSON.parse(savedDiagnostic);
@@ -44,21 +44,24 @@ export default function ToeicHubPage() {
       } catch (e) {}
     }
 
-    // Check answered count
+    // Check answered count & real accuracy
     const savedResponses = localStorage.getItem(`toeic_responses_${uid}`);
     let completedCount = 0;
+    let correctCount = 0;
     if (savedResponses) {
       try {
-        completedCount = Object.keys(JSON.parse(savedResponses)).length;
+        const entries = Object.values(JSON.parse(savedResponses));
+        completedCount = entries.length;
+        correctCount = entries.filter((v) => v && v.isCorrect === true).length;
       } catch (e) {}
     }
 
     setUserStats({
       estimatedScore: score,
-      completedQuestions: completedCount > 0 ? completedCount : 142,
-      accuracyRate: 78.5,
+      completedQuestions: completedCount,
+      accuracyRate: completedCount > 0 ? Math.round((correctCount / completedCount) * 1000) / 10 : null,
       streakDays: streak,
-      dictationCompleted: 18
+      dictationCompleted: 0
     });
   }, [globalAuth.currentUser?.id, globalAuth.userTracker?.streak]);
 

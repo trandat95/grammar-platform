@@ -116,7 +116,14 @@ export default function SmartPaywallModal({
             lineHeight: 1.45,
           }}
         >
-          <strong>Cam kết Minh bạch 100%:</strong> Thanh toán chuyển khoản VietQR Tự Động (SePay VA) kích hoạt VIP tức thì trong 1–5 giây, bảo lưu trọn vẹn XP, Streak &amp; Sổ tay câu sai của bạn.
+          <strong>Cam kết Minh bạch 100%:</strong> Chuyển khoản VietQR ngân hàng kích hoạt VIP tự động sau 1–5 giây, không tự động gia hạn, bảo lưu trọn vẹn XP, Streak &amp; Sổ tay câu sai. Hỗ trợ nhanh qua{" "}
+          <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
+            Zalo 0901 569 147
+          </a>{" "}
+          hoặc{" "}
+          <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
+            Facebook GrammarPro
+          </a>.
         </div>
 
         <div style={{ display: "flex", justifyContent: "flex-end", flexWrap: "wrap", gap: "0.6rem" }}>

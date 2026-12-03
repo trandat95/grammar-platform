@@ -92,7 +92,7 @@ export default function PersonalizedRoadmapView({
         {/* Adaptive Recalibration Bar (Milestone 2.8.8) */}
         <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.65rem", marginBottom: "1.25rem" }}>
           <Badge tone="success" isLight={isLight}>
-            Roadmap Version v{roadmap.current_version || 1}
+            Lộ trình phiên bản v{roadmap.current_version || 1}
           </Badge>
           {onAdaptiveAdjust && (
             <Button
@@ -103,7 +103,7 @@ export default function PersonalizedRoadmapView({
               isLoading={isAdjusting}
               onClick={onAdaptiveAdjust}
             >
-              Tự động Điều chỉnh Thích ứng (Adaptive Engine)
+              Cập nhật lại lộ trình theo điểm mới nhất
             </Button>
           )}
           {Array.isArray(roadmap.version_history) && roadmap.version_history.length > 0 && (
@@ -114,14 +114,14 @@ export default function PersonalizedRoadmapView({
               icon={showVersionHistory ? undefined : "clock"}
               onClick={() => setShowVersionHistory((p) => !p)}
             >
-              {showVersionHistory ? "Ẩn Lịch sử Phiên bản" : `Lịch sử Phiên bản (${roadmap.version_history.length})`}
+              {showVersionHistory ? "Ẩn lịch sử cập nhật" : `Lịch sử cập nhật (${roadmap.version_history.length})`}
             </Button>
           )}
         </div>
 
         {lastAdjustSummary && (
           <div style={{ marginBottom: "1rem" }}>
-            <Alert tone="info" title="Kết quả Điều chỉnh Lộ trình Thích ứng" isLight={isLight}>
+            <Alert tone="info" title="Đã cập nhật lộ trình học tập" isLight={isLight}>
               {lastAdjustSummary}
             </Alert>
           </div>
@@ -138,7 +138,7 @@ export default function PersonalizedRoadmapView({
             }}
           >
             <div style={{ fontSize: "0.78rem", fontWeight: 800, color: T.textHeading, marginBottom: "0.45rem" }}>
-              Lịch sử Điều chỉnh Lộ trình (Roadmap Versions):
+              Lịch sử cập nhật lộ trình:
             </div>
             {[...roadmap.version_history].reverse().map((vh, idx) => (
               <div key={idx} style={{ fontSize: "0.76rem", color: T.textSecondary, padding: "0.25rem 0", borderTop: idx > 0 ? `1px dashed ${T.borderSubtle}` : "none" }}>
