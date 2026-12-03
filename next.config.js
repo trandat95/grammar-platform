@@ -5,9 +5,16 @@ const nextConfig = {
   compress: true,
   experimental: {
     outputFileTracingIncludes: {
-      "/api/**/*": [
+      "/api/toeic/**/*": [
         "./data/toeic/**/*",
-        "./ETS_Corpus_Normalized_Enriched_Database/**/*",
+        "./ETS_Corpus_Normalized_Enriched_Database/ETS2024/**/reading.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/ETS2024/**/listening.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/reading.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/listening.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/dictation.json",
+      ],
+      "/api/diagnostic/**/*": [
+        "./data/toeic/**/*",
       ],
       "/api/admin/seo-agent": [
         "./seo-agent/**/*",
@@ -19,6 +26,15 @@ const nextConfig = {
       ],
       "/tu-vung-toeic/[slug]": [
         "./data/toeic/flashcards_lite.json",
+      ],
+    },
+    outputFileTracingExcludes: {
+      "*": [
+        "./ETS_Corpus_Normalized_Enriched_Database/*.sqlite",
+        "./ETS_Corpus_Normalized_Enriched_Database/*.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/**/*.md",
+        "./ETS_Corpus_Normalized_Enriched_Database/**/answer_keys.json",
+        "./ETS_Corpus_Normalized_Enriched_Database/**/vocabulary_*.json",
       ],
     },
   },

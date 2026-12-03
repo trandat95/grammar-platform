@@ -219,7 +219,7 @@ export default function StructuredExplanation({
                       ? "var(--ds-btn-warning)"
                       : "var(--ds-btn-primary)"
                     : T.bgElevated,
-                  color: isSelected ? "#ffffff" : isVipTab && !hasVipAccess ? T.warning : T.textSecondary,
+                  color: isSelected ? "var(--ds-text-on-accent)" : isVipTab && !hasVipAccess ? T.warning : T.textSecondary,
                   border: `1px solid ${
                     isSelected
                       ? isVipTab && !hasVipAccess
@@ -272,7 +272,7 @@ export default function StructuredExplanation({
                 padding: "0.15rem 0.55rem",
                 borderRadius: "999px",
                 backgroundColor: "var(--ds-btn-warning)",
-                color: "#ffffff",
+                color: "var(--ds-text-on-accent)",
               }}
             >
               VIP ONLY
@@ -283,7 +283,7 @@ export default function StructuredExplanation({
             Mở khóa gói VIP (hoặc dùng <strong>200 phút đầu VIP miễn phí</strong> sau khi tạo tài khoản) để xem trọn vẹn phân tích 5 bước nâng cao cho từng câu hỏi:
           </p>
 
-          {(expl.exam_tip || expl.rule_analysis?.exceptions) && (
+          {(expl.exam_tips?.[0]?.strategy || expl.rule?.exceptions?.[0]) && (
             <div
               style={{
                 position: "relative",
@@ -307,7 +307,7 @@ export default function StructuredExplanation({
                   userSelect: "none",
                 }}
               >
-                {String(expl.exam_tip || expl.rule_analysis?.exceptions || "").slice(0, 140)}
+                {String(expl.exam_tips?.[0]?.strategy || expl.rule?.exceptions?.[0] || "").slice(0, 140)}
               </div>
             </div>
           )}
@@ -559,7 +559,7 @@ export default function StructuredExplanation({
           </div>
 
           <div style={{ fontSize: "0.92rem", fontWeight: "600", color: T.textHeading, marginBottom: "0.3rem" }}>
-            🇻🇳 {expl.translation?.vietnamese}
+            Dịch nghĩa: {expl.translation?.vietnamese}
           </div>
 
           {currentLevel !== DIFFICULTY_LEVELS.BEGINNER &&
@@ -899,7 +899,7 @@ export default function StructuredExplanation({
               backgroundColor: "var(--ds-btn-danger)",
               border: "none",
               borderRadius: "6px",
-              color: "#ffffff",
+              color: "var(--ds-text-on-accent)",
               cursor: isSubmitting ? "wait" : "pointer",
             }}
           >

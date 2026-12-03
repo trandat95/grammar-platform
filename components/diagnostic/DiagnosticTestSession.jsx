@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import FocusTrapModal2026 from "../ui-2026/FocusTrapModal2026";
 import { KitIcon, StatusDot } from "../ui-2026/KitIcon";
 
@@ -18,8 +18,12 @@ export default function DiagnosticTestSession({
   const [flagged, setFlagged] = useState({}); // { [questionId]: true }
   const [secondsRemaining, setSecondsRemaining] = useState(test?.time_limit_seconds || 1200);
   const [showSubmitModal, setShowSubmitModal] = useState(false);
+  const [showExitModal, setShowExitModal] = useState(false);
   const [showMobilePalette, setShowMobilePalette] = useState(false);
   const [questionStartTime, setQuestionStartTime] = useState(Date.now());
+  const answersRef = useRef(answers);
+  answersRef.current = answers;
+  const hasAutoSubmittedRef = useRef(false);
 
   // Current active question
   const currentQ = questions[currentIndex] || {};
@@ -41,14 +45,12 @@ export default function DiagnosticTestSession({
     setQuestionStartTime(now);
   }, [currentQ.id, questionStartTime]);
 
-  // Timer countdown
+  // Timer countdown (pure state decrement; auto-submit runs in dedicated effect using fresh answersRef)
   useEffect(() => {
     const timer = setInterval(() => {
       setSecondsRemaining((prev) => {
         if (prev <= 1) {
           clearInterval(timer);
-          // Auto submit when time runs out
-          handleAutoSubmit();
           return 0;
         }
         return prev - 1;
@@ -56,6 +58,24 @@ export default function DiagnosticTestSession({
     }, 1000);
     return () => clearInterval(timer);
   }, []);
+
+  useEffect(() => {
+    if (secondsRemaining === 0 && !hasAutoSubmittedRef.current) {
+      hasAutoSubmittedRef.current = true;
+      const latestAnswers = answersRef.current || {};
+      const totalElapsed = test?.time_limit_seconds || 1200;
+      const formattedAnswers = questions.map((q) => ({
+        question_id: q.id,
+        selected_answer: latestAnswers[q.id]?.selected_answer || "",
+        time_spent_seconds: latestAnswers[q.id]?.time_spent_seconds || 0,
+      }));
+      onSubmit({
+        test_id: test.id,
+        answers: formattedAnswers,
+        duration_seconds: totalElapsed,
+      });
+    }
+  }, [secondsRemaining, questions, test, onSubmit]);
 
   const formatTimer = (totalSeconds) => {
     const mins = Math.floor(totalSeconds / 60);
@@ -193,11 +213,8 @@ export default function DiagnosticTestSession({
       >
         {/* Exit Button */}
         <button
-          onClick={() => {
-            if (window.confirm("Bạn có chắc chắn muốn thoát bài kiểm tra? Tiến độ chưa nộp sẽ bị hủy.")) {
-              onExit();
-            }
-          }}
+          type="button"
+          onClick={() => setShowExitModal(true)}
           style={{
             display: "inline-flex",
             alignItems: "center",
@@ -215,6 +232,56 @@ export default function DiagnosticTestSession({
           <span>✕</span>
           <span>Thoát</span>
         </button>
+
+        <FocusTrapModal2026
+          id="diag-exit-confirm-modal"
+          isOpen={showExitModal}
+          onClose={() => setShowExitModal(false)}
+          title="Thoát bài kiểm tra chẩn đoán?"
+          maxWidth="420px"
+          padding="20px"
+        >
+          <p style={{ margin: "0 0 1.25rem", fontSize: "0.9rem", color: T.textSecondary, lineHeight: 1.55 }}>
+            Bạn có chắc chắn muốn thoát bài kiểm tra? Tiến độ chưa nộp sẽ bị hủy.
+          </p>
+          <div style={{ display: "flex", justifyContent: "flex-end", gap: "0.65rem" }}>
+            <button
+              type="button"
+              onClick={() => setShowExitModal(false)}
+              style={{
+                padding: "0.55rem 1rem",
+                borderRadius: "0.5rem",
+                backgroundColor: "var(--ds-bg-elevated)",
+                color: T.text,
+                border: `1px solid ${T.borderSubtle}`,
+                fontSize: "0.85rem",
+                fontWeight: 700,
+                cursor: "pointer",
+              }}
+            >
+              Tiếp tục làm bài
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                setShowExitModal(false);
+                onExit();
+              }}
+              style={{
+                padding: "0.55rem 1rem",
+                borderRadius: "0.5rem",
+                backgroundColor: "var(--ds-danger)",
+                color: "var(--ds-text-on-accent)",
+                border: "none",
+                fontSize: "0.85rem",
+                fontWeight: 700,
+                cursor: "pointer",
+              }}
+            >
+              Xác nhận thoát
+            </button>
+          </div>
+        </FocusTrapModal2026>
 
         {/* Progress & Question Info */}
         <div style={{ display: "flex", alignItems: "center", gap: "1rem" }}>

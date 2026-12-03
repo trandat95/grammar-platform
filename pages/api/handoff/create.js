@@ -84,7 +84,7 @@ export default async function handler(req, res) {
     });
 
     if (error) {
-      return sendSafeServerError(res, error, { correlationId, context: "handoff_create" });
+      return sendSafeServerError(res, { correlationId, route: "/api/handoff/create", err: error });
     }
 
     const origin =
@@ -98,6 +98,6 @@ export default async function handler(req, res) {
       expiresInSeconds: TTL_SECONDS,
     });
   } catch (err) {
-    return sendSafeServerError(res, err, { correlationId, context: "handoff_create" });
+    return sendSafeServerError(res, { correlationId, route: "/api/handoff/create", err });
   }
 }

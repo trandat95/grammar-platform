@@ -195,7 +195,7 @@ export default function ModalMatrixVisualization({ data, isLight = false }) {
                   "{curProb.example}"
                 </div>
               </div>
-              <AudioPlayer text={curProb.example_audio} isLight={isLight} mode="compact" />
+              <AudioPlayer text={curProb.example_audio} isLight={isLight} compact={true} />
             </div>
           </div>
         </div>
@@ -263,7 +263,7 @@ export default function ModalMatrixVisualization({ data, isLight = false }) {
                     "{rule.example}"
                   </div>
                   <div style={{ marginTop: "0.35rem" }}>
-                    <AudioPlayer text={rule.example_audio} isLight={isLight} mode="compact" />
+                    <AudioPlayer text={rule.example_audio} isLight={isLight} compact={true} />
                   </div>
                 </div>
               </div>
@@ -308,7 +308,7 @@ export default function ModalMatrixVisualization({ data, isLight = false }) {
                   "{pm.example}"
                 </div>
                 <div style={{ marginTop: "0.35rem" }}>
-                  <AudioPlayer text={pm.example_audio} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={pm.example_audio} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>

@@ -57,21 +57,21 @@ function detectGrammarStructures(sentence) {
     findings.push({
       label: "Câu bị động (Passive Voice: be + V3/ed)",
       note: "Chủ ngữ chịu tác động của hành động; kiểm tra xem sau động từ có tân ngữ trực tiếp hay không.",
-      slug: "thi-qua-khu-don",
+      slug: "quy-tac-chuyen-cau-chu-dong-sang-cau-bi-dong",
     });
   }
   if (/\b(if|unless)\b/.test(lower)) {
     findings.push({
       label: "Mệnh đề điều kiện (Conditional Clause)",
       note: "Kiểm tra sự phối hợp thì giữa mệnh đề điều kiện (if/unless) và mệnh đề chính (will/would).",
-      slug: "thi-tuong-lai-don",
+      slug: "menh-de-chi-dieu-kien",
     });
   }
   if (/\b(who|whom|whose|which|that)\b/.test(lower)) {
     findings.push({
       label: "Mệnh đề quan hệ (Relative Clause)",
       note: "Bổ nghĩa cho danh từ đứng trước; chú ý chọn đúng đại từ quan hệ theo người/vật/sở hữu.",
-      slug: "thi-hien-tai-don",
+      slug: "menh-de-quan-he",
     });
   }
   if (/\b(has|have|had)\s+(already\s+|never\s+|just\s+)?\w+(ed|en)\b/.test(lower)) {
@@ -85,14 +85,14 @@ function detectGrammarStructures(sentence) {
     findings.push({
       label: "Mệnh đề trạng ngữ (Nhượng bộ / Nguyên nhân / Thời gian)",
       note: "Chú ý phân biệt Liên từ (+ S + V) với Giới từ (+ Cụm danh từ / V-ing).",
-      slug: "thi-hien-tai-tiep-dien",
+      slug: "lien-tu",
     });
   }
   if (/\b(must|should|can|could|may|might|will|would)\b/.test(lower)) {
     findings.push({
       label: "Động từ khuyết thiếu (Modal Verb + V nguyên mẫu)",
       note: "Ngay sau động từ khuyết thiếu luôn là động từ nguyên mẫu không 'to' (hoặc be + V3/ed ở bị động).",
-      slug: "thi-tuong-lai-don",
+      slug: "dong-tu",
     });
   }
 

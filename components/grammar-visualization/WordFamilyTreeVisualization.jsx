@@ -113,7 +113,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                 {curFamily.root}
               </div>
               <div style={{ fontSize: "0.78rem", color: "var(--ds-success)", fontWeight: "600", marginTop: "0.15rem" }}>
-                🇻🇳 {curFamily.vietnamese_concept}
+                Dịch nghĩa: {curFamily.vietnamese_concept}
               </div>
             </div>
 
@@ -154,7 +154,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                   "{curFamily.noun.example}"
                 </div>
                 <div style={{ marginTop: "auto", paddingTop: "0.4rem" }}>
-                  <AudioPlayer text={curFamily.noun.example} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={curFamily.noun.example} isLight={isLight} compact={true} />
                 </div>
               </div>
 
@@ -186,7 +186,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                   "{curFamily.verb.example}"
                 </div>
                 <div style={{ marginTop: "auto", paddingTop: "0.4rem" }}>
-                  <AudioPlayer text={curFamily.verb.example} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={curFamily.verb.example} isLight={isLight} compact={true} />
                 </div>
               </div>
 
@@ -218,7 +218,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                   "{curFamily.adjective.example}"
                 </div>
                 <div style={{ marginTop: "auto", paddingTop: "0.4rem" }}>
-                  <AudioPlayer text={curFamily.adjective.example} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={curFamily.adjective.example} isLight={isLight} compact={true} />
                 </div>
               </div>
 
@@ -250,7 +250,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                   "{curFamily.adverb.example}"
                 </div>
                 <div style={{ marginTop: "auto", paddingTop: "0.4rem" }}>
-                  <AudioPlayer text={curFamily.adverb.example} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={curFamily.adverb.example} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>
@@ -334,7 +334,7 @@ export default function WordFamilyTreeVisualization({ data, isLight = false }) {
                   "{rule.sample_sentence}"
                 </div>
                 <div style={{ marginTop: "0.35rem" }}>
-                  <AudioPlayer text={rule.sample_sentence_audio} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={rule.sample_sentence_audio} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>

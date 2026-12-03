@@ -22,6 +22,15 @@ export default function BossGatePage() {
   const [isLoading, setIsLoading] = useState(true);
   const [showMobilePalette, setShowMobilePalette] = useState(false);
   const timerRef = useRef(null);
+  const answersRef = useRef(answers);
+  answersRef.current = answers;
+  const questionsRef = useRef(questions);
+  questionsRef.current = questions;
+  const milestoneRef = useRef(milestone);
+  milestoneRef.current = milestone;
+  const timeLeftRef = useRef(timeLeftSec);
+  timeLeftRef.current = timeLeftSec;
+  const initialTimeSecRef = useRef(420);
 
   useEffect(() => {
     if (!milestoneId || globalAuth.isLoading) return;
@@ -44,6 +53,7 @@ export default function BossGatePage() {
         const focusTopic = ms?.focus_topic_ids?.[0] || 'GRM_POS_NOUN';
         const qCount = ms?.boss_gate_criteria?.question_count || 15;
         const maxTime = ms?.boss_gate_criteria?.max_time_sec || 420;
+        initialTimeSecRef.current = maxTime;
         setTimeLeftSec(maxTime);
 
         // Fetch drill questions for this milestone
@@ -62,14 +72,13 @@ export default function BossGatePage() {
     return () => { isMounted = false; };
   }, [milestoneId, globalAuth.isLoading, globalAuth.activeAuthToken, globalAuth.currentUser?.id]);
 
-  // Countdown Timer
+  // Countdown Timer (pure decrement; auto-finish handled in dedicated effect with fresh refs)
   useEffect(() => {
     if (isFinished || isLoading) return;
     timerRef.current = setInterval(() => {
       setTimeLeftSec(prev => {
         if (prev <= 1) {
           clearInterval(timerRef.current);
-          handleFinishTest();
           return 0;
         }
         return prev - 1;
@@ -78,6 +87,12 @@ export default function BossGatePage() {
 
     return () => clearInterval(timerRef.current);
   }, [isFinished, isLoading]);
+
+  useEffect(() => {
+    if (timeLeftSec === 0 && !isFinished && !isLoading && questions.length > 0) {
+      handleFinishTest();
+    }
+  }, [timeLeftSec, isFinished, isLoading, questions.length]);
 
   const handleSelectOption = (optKey) => {
     const q = questions[currentIndex];
@@ -92,28 +107,51 @@ export default function BossGatePage() {
     clearInterval(timerRef.current);
     setIsFinished(true);
 
+    const latestAnswers = answersRef.current || {};
+    const latestQuestions = questionsRef.current || [];
+    const latestMilestone = milestoneRef.current;
+
     let correct = 0;
     const wrongQuestions = [];
-    for (const q of questions) {
-      if (answers[q.id] === q.correct_answer) {
+    for (const q of latestQuestions) {
+      if (latestAnswers[q.id] === q.correct_answer) {
         correct++;
       } else {
         wrongQuestions.push(q);
       }
     }
 
-    const accuracy = Math.round((correct / Math.max(1, questions.length)) * 100);
-    const minAcc = milestone?.boss_gate_criteria?.min_accuracy_pct || 80;
+    const accuracy = Math.round((correct / Math.max(1, latestQuestions.length)) * 100);
+    const minAcc = latestMilestone?.boss_gate_criteria?.min_accuracy_pct || 80;
     const passed = accuracy >= minAcc;
 
     setResult({
       passed,
       correct,
-      total: questions.length,
+      total: latestQuestions.length,
       accuracy,
       minAcc,
       wrongQuestions
     });
+
+    // Persist Boss Gate result to server exam history when authenticated
+    const elapsedSec = Math.max(1, (initialTimeSecRef.current || 420) - (timeLeftRef.current || 0));
+    const headers = { 'Content-Type': 'application/json' };
+    if (globalAuth.activeAuthToken) {
+      headers.Authorization = `Bearer ${globalAuth.activeAuthToken}`;
+    }
+    fetch('/api/toeic/exams/submit', {
+      method: 'POST',
+      headers,
+      body: JSON.stringify({
+        clientAttemptId: `boss_gate_${milestoneId}_${Date.now()}`,
+        series: 'ETS2024',
+        testNum: 1,
+        sessionMode: `boss_gate_${milestoneId}`,
+        elapsedSec,
+        answers: latestAnswers,
+      }),
+    }).catch(() => {});
   };
 
   const currentQ = questions[currentIndex] || null;
@@ -246,7 +284,7 @@ export default function BossGatePage() {
                       </button>
 
                       <a
-                        href="/toeic/practice/GRM_POS_NOUN"
+                        href={`/toeic/practice/${result.wrongQuestions?.[0]?.primary_grammar_topic_id || milestone?.focus_topic_ids?.[0] || 'GRM_POS_NOUN'}`}
                         className="toeic-btn toeic-btn-primary"
                       >
                         Luyện Gói Khắc Phục Lỗi &rarr;

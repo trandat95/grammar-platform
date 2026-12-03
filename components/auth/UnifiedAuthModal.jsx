@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import FocusTrapModal2026 from '../ui-2026/FocusTrapModal2026';
 import AccountProfileCard from './AccountProfileCard';
 import GrammarProLogo from '../ui-2026/GrammarProLogo';
@@ -19,6 +19,7 @@ export default function UnifiedAuthModal({
   userTracker,
   savedMistakesCount = 0,
   savedVocabCount = 0,
+  isLight,
   onLogin,
   onSignUp,
   onLogout,
@@ -32,6 +33,25 @@ export default function UnifiedAuthModal({
   const [errorMsg, setErrorMsg] = useState('');
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [showSwitchForm, setShowSwitchForm] = useState(false);
+  const [detectedLight, setDetectedLight] = useState(true);
+
+  useEffect(() => {
+    if (typeof isLight === 'boolean') {
+      setDetectedLight(isLight);
+      return;
+    }
+    if (typeof document === 'undefined') return;
+    const syncTheme = () => {
+      const themeAttr = document.documentElement.getAttribute('data-theme');
+      setDetectedLight(themeAttr !== 'dark');
+    };
+    syncTheme();
+    const observer = new MutationObserver(syncTheme);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    return () => observer.disconnect();
+  }, [isLight, isOpen]);
+
+  const effectiveIsLight = typeof isLight === 'boolean' ? isLight : detectedLight;
 
   if (!isOpen) return null;
 
@@ -110,7 +130,7 @@ export default function UnifiedAuthModal({
             userTracker={userTracker}
             savedMistakesCount={savedMistakesCount}
             savedVocabCount={savedVocabCount}
-            isLight={false}
+            isLight={effectiveIsLight}
             onOpenVipHub={() => {
               if (onClose) onClose();
               if (typeof window !== 'undefined') window.location.href = '/?view=vip';

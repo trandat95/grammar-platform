@@ -3,6 +3,7 @@ import { KitIcon } from '../ui-2026/KitIcon';
 import DiagnosticRadarDashboard from './DiagnosticRadarDashboard';
 import MilestoneSkillTree from './MilestoneSkillTree';
 import { ToeicCard, ToeicButton, ToeicBadge, ToeicChoiceCard, ToeicQuestionPalette } from './ui';
+import { supabase } from '../../lib/supabase/client';
 
 export default function ToeicDiagnosticSession({
   userId = 'guest_user',
@@ -27,6 +28,18 @@ export default function ToeicDiagnosticSession({
   // Per-question timer (seconds)
   const [questionTimerSec, setQuestionTimerSec] = useState(0);
   const timerRef = useRef(null);
+  const baseTimeByQuestionRef = useRef({});
+
+  const getAuthHeaders = useCallback(async () => {
+    const headers = { 'Content-Type': 'application/json' };
+    try {
+      const { data: { session } } = await supabase.auth.getSession();
+      if (session?.access_token) {
+        headers.Authorization = `Bearer ${session.access_token}`;
+      }
+    } catch {}
+    return headers;
+  }, []);
 
   // Initialize Stage 1 on mount
   useEffect(() => {
@@ -35,9 +48,10 @@ export default function ToeicDiagnosticSession({
       setIsLoading(true);
       setErrorMsg(null);
       try {
+        const headers = await getAuthHeaders();
         const res = await fetch('/api/toeic/diagnostic/start', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers,
           body: JSON.stringify({ userId, targetScore })
         });
         const data = await res.json();
@@ -57,10 +71,14 @@ export default function ToeicDiagnosticSession({
     }
     startTest();
     return () => { isMounted = false; };
-  }, [userId, targetScore]);
+  }, [userId, targetScore, getAuthHeaders]);
 
   // Track per-question timer
   useEffect(() => {
+    const qId = questions[currentIndex]?.id;
+    if (qId && baseTimeByQuestionRef.current[qId] === undefined) {
+      baseTimeByQuestionRef.current[qId] = answers[qId]?.timeSpentSec || 0;
+    }
     setQuestionTimerSec(0);
     if (timerRef.current) clearInterval(timerRef.current);
 
@@ -70,19 +88,23 @@ export default function ToeicDiagnosticSession({
 
     return () => {
       if (timerRef.current) clearInterval(timerRef.current);
+      if (qId) {
+        baseTimeByQuestionRef.current[qId] = (baseTimeByQuestionRef.current[qId] || 0);
+      }
     };
   }, [currentIndex, currentStage]);
 
   const currentQ = questions[currentIndex];
 
-  // Select Option handler
+  // Select Option handler — replace visit elapsed instead of double-counting on multiple clicks
   const handleSelectOption = useCallback((optionKey) => {
     if (!currentQ) return;
+    const baseSec = baseTimeByQuestionRef.current[currentQ.id] || 0;
     setAnswers(prev => ({
       ...prev,
       [currentQ.id]: {
         selectedOption: optionKey,
-        timeSpentSec: (prev[currentQ.id]?.timeSpentSec || 0) + questionTimerSec
+        timeSpentSec: baseSec + questionTimerSec
       }
     }));
   }, [currentQ, questionTimerSec]);
@@ -138,9 +160,10 @@ export default function ToeicDiagnosticSession({
     if (currentStage === 1) {
       setIsLoading(true);
       try {
+        const headers = await getAuthHeaders();
         const res = await fetch('/api/toeic/diagnostic/stage', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers,
           body: JSON.stringify({
             sessionId,
             stage: 1,
@@ -166,9 +189,10 @@ export default function ToeicDiagnosticSession({
       setIsLoading(true);
       try {
         const allPrevIds = [...stageAnswers[1].map(r => r.questionId), ...questions.map(q => q.id)];
+        const headers = await getAuthHeaders();
         const res = await fetch('/api/toeic/diagnostic/stage', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers,
           body: JSON.stringify({
             sessionId,
             stage: 2,
@@ -199,10 +223,10 @@ export default function ToeicDiagnosticSession({
           ...stageAnswers[2],
           ...currentStageResponses
         ];
-
+        const headers = await getAuthHeaders();
         const res = await fetch('/api/toeic/diagnostic/submit', {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          headers,
           body: JSON.stringify({
             sessionId,
             userId,

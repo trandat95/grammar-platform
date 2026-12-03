@@ -326,7 +326,7 @@ export default function AcademicSectionBody({
                           </div>
                           {ex.vi && (
                             <div style={{ fontSize: "0.81rem", color: "var(--ds-success)", marginTop: "0.18rem", lineHeight: 1.4 }}>
-                              🇻🇳 {ex.vi}
+                              Dịch nghĩa: {ex.vi}
                             </div>
                           )}
                         </div>

@@ -43,6 +43,7 @@ function escapeCsv(val) {
 
 export default async function handler(req, res) {
   const correlationId = attachCorrelationId(req, res);
+  res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
   if (req.method !== "GET") {
     return res.status(405).json({ success: false, error: `Method ${req.method} not allowed` });
   }
@@ -360,7 +361,7 @@ export default async function handler(req, res) {
       };
     });
 
-    res.setHeader("Cache-Control", "s-maxage=15, stale-while-revalidate=30");
+    res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
     return res.status(200).json({
       success: true,
       generatedAt: new Date().toISOString(),
@@ -396,6 +397,11 @@ export default async function handler(req, res) {
       recentEvents,
     });
   } catch (err) {
-    return sendSafeServerError(res, err, correlationId, "Không thể tải dữ liệu lưu lượng & dấu vết người dùng.");
+    return sendSafeServerError(res, {
+      correlationId,
+      route: "/api/admin/traffic",
+      err,
+      publicMessage: "Không thể tải dữ liệu lưu lượng & dấu vết người dùng.",
+    });
   }
 }

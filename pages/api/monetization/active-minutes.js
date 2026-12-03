@@ -141,7 +141,7 @@ export default async function handler(req, res) {
       .upsert(upsertRow, { onConflict: "user_id" });
 
     if (upsertErr) {
-      return sendSafeServerError(res, upsertErr, { correlationId, context: "active_minutes_upsert" });
+      return sendSafeServerError(res, { correlationId, route: "/api/monetization/active-minutes", err: upsertErr });
     }
 
     const nextState = evaluateActiveMinuteTrialState({
@@ -160,6 +160,6 @@ export default async function handler(req, res) {
       activeTrial: nextState,
     });
   } catch (err) {
-    return sendSafeServerError(res, err, { correlationId, context: "active_minutes" });
+    return sendSafeServerError(res, { correlationId, route: "/api/monetization/active-minutes", err });
   }
 }

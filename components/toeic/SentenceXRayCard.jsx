@@ -1588,7 +1588,7 @@ export default function SentenceXRayCard({
                       <KitIcon name="books" size={14} />
                       <span>
                         Thẻ Flashcard 1,000 TOEIC Liên Kết
-                        {state === 'ANSWERED_WRONG' ? ' (Đã gợi ý vào hàng đợi FSRS)' : ''}
+                        {isSubmitted && !isCorrect ? ' (Đã gợi ý vào hàng đợi FSRS)' : ''}
                       </span>
                     </div>
                     <a
@@ -1602,7 +1602,7 @@ export default function SentenceXRayCard({
                   <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                     {question.matched_flashcards.map((fc) => {
                       const fcKey = `fc_${fc.id}`;
-                      const isSaved = Boolean(srsSavedWords[fcKey]) || state === 'ANSWERED_WRONG';
+                      const isSaved = Boolean(srsSavedWords[fcKey]) || (isSubmitted && !isCorrect);
                       return (
                         <div
                           key={fcKey}

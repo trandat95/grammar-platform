@@ -790,7 +790,7 @@ export default function AdminTrafficPanel({ authHeaders = {}, isLight = false })
             position: "fixed",
             inset: 0,
             backgroundColor: "rgba(0,0,0,0.55)",
-            zIndex: 9999,
+            zIndex: "var(--ds-z-modal, 1200)",
             display: "flex",
             alignItems: "center",
             justifyContent: "center",

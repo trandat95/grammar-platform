@@ -93,7 +93,7 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
           </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href="/toeic/tests" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href={`/toeic/tests/${exam.series}/${exam.testNumber}`} className="ds-focusable" style={primaryCtaStyle}>
               Bắt đầu làm {exam.shortTitle}
             </Link>
             <Link href="/de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>

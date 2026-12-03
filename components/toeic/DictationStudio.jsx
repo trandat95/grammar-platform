@@ -115,9 +115,6 @@ export default function DictationStudio({
     if (authToken) {
       headers.Authorization = `Bearer ${authToken}`;
     }
-    if (userRole) {
-      headers['x-user-role'] = userRole;
-    }
 
     fetch(`/api/toeic/dictation/${series}/${testNum}`, { headers })
       .then(res => res.json())

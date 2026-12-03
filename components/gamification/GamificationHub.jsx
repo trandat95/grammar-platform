@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useCallback, useMemo, useRef } from "react";
+import { useRouter } from "next/router";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import { Alert, Badge, Button, Progress, Select, Skeleton, Switch } from "../design-system";
 import { BANNER_PATHS, OBJECT_3D_PATHS, getBadgeArtworkPath, getLevelIconPath } from "../ui-2026/assetMap";
@@ -75,6 +76,7 @@ export default function GamificationHub({
   onPreferencesChange,
   onStartAdaptivePractice,
 }) {
+  const router = useRouter();
   const T = getThemeTokens(isLight);
   const summaryKey = userId || "guest";
   const initialSummary = gamificationSummaryCache.get(summaryKey) || null;
@@ -448,9 +450,7 @@ export default function GamificationHub({
                             const targetView = String(tpl.metric_key || tpl.title_vi || "").toLowerCase().includes("bài")
                               ? "study"
                               : "quiz";
-                            if (typeof window !== "undefined") {
-                              window.location.href = `/?view=${targetView}`;
-                            }
+                            router.push(`/?view=${targetView}`, undefined, { shallow: router.pathname === "/" });
                           }}
                           style={{ fontSize: "0.75rem", padding: "0.35rem 0.85rem", minHeight: "40px" }}
                         >

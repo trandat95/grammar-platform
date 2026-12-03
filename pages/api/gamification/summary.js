@@ -175,17 +175,24 @@ export default async function handler(req, res) {
           idempotency_key,
           source_type = "learning_activity",
           xp_amount = 0,
-          min_xp_floor = 0,
           streak = null,
           metadata = {},
         } = req.body || {};
+
+        // Zero-Trust: never accept min_xp_floor from client body; derive strictly from server DB
+        const { data: trackerRow } = await serverClient
+          .from("user_learning_trackers")
+          .select("xp")
+          .eq("user_id", resolvedUserId)
+          .maybeSingle();
+        const serverXpFloor = Math.max(0, Math.round(Number(trackerRow?.xp || 0)));
 
         const { data: rpcRes, error: rpcErr } = await serverClient.rpc("award_user_gamification_xp", {
           p_user_id: resolvedUserId,
           p_idempotency_key: String(idempotency_key || `sync_${Date.now()}`),
           p_source_type: String(source_type || "learning_activity"),
           p_xp_amount: Math.max(0, Math.min(100, Math.round(Number(xp_amount || 0)))),
-          p_min_xp_floor: Math.max(0, Math.min(50000, Math.round(Number(min_xp_floor || 0)))),
+          p_min_xp_floor: serverXpFloor,
           p_streak: streak !== null && streak !== undefined ? Number(streak) : null,
           p_tz_offset: tzOffset,
           p_metadata: metadata || {},

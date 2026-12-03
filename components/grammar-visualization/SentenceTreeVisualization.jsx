@@ -207,11 +207,11 @@ export default function SentenceTreeVisualization({ data, isLight = false }) {
                   "{curSentence.full_sentence}"
                 </div>
                 <div style={{ fontSize: "0.825rem", color: "var(--ds-success)", fontStyle: "italic", marginTop: "0.25rem" }}>
-                  🇻🇳 {curSentence.translation}
+                  Dịch nghĩa: {curSentence.translation}
                 </div>
               </div>
 
-              <AudioPlayer text={curSentence.audio} isLight={isLight} mode="compact" />
+              <AudioPlayer text={curSentence.audio} isLight={isLight} compact={true} />
             </div>
           </div>
         </div>
@@ -284,7 +284,7 @@ export default function SentenceTreeVisualization({ data, isLight = false }) {
                   <span>{p.translation}</span>
                 </div>
                 <div style={{ marginTop: "0.4rem" }}>
-                  <AudioPlayer text={p.example_audio} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={p.example_audio} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>
@@ -338,7 +338,7 @@ export default function SentenceTreeVisualization({ data, isLight = false }) {
                   {c.analysis}
                 </div>
                 <div style={{ marginTop: "0.4rem" }}>
-                  <AudioPlayer text={c.example_audio} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={c.example_audio} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>
@@ -388,7 +388,7 @@ export default function SentenceTreeVisualization({ data, isLight = false }) {
                 </div>
               </div>
 
-              <AudioPlayer text={r.reduced_audio} isLight={isLight} mode="compact" />
+              <AudioPlayer text={r.reduced_audio} isLight={isLight} compact={true} />
             </div>
           ))}
         </div>

@@ -3,7 +3,7 @@ import { verifyServerSession } from '../../../../lib/supabase/middleware';
 import { getAdminClient } from '../../../../lib/supabase/server';
 import ToeicRepository from '../../../../lib/toeic/toeic-repository';
 import FlashcardRepository from '../../../../lib/toeic/flashcard-repository';
-import { hasVipPrivilege } from '../../../../lib/toeic/subscription/toeic-entitlement';
+import { resolveUserEntitlement } from '../../../../lib/monetization/entitlement-engine';
 
 /**
  * Phase 3.3: Cross-Test Remediation Plan API
@@ -28,13 +28,16 @@ export default async function handler(req, res) {
   const serverClient = getAdminClient();
 
   try {
-    const { data: profile } = await serverClient
-      .from('profiles')
-      .select('role, status')
-      .eq('id', authUser.id)
-      .maybeSingle();
+    const [{ data: profile }, ent] = await Promise.all([
+      serverClient
+        .from('profiles')
+        .select('role, status')
+        .eq('id', authUser.id)
+        .maybeSingle(),
+      resolveUserEntitlement({ serverClient, userId: authUser.id }),
+    ]);
 
-    const isVip = profile?.status === 'ACTIVE' && hasVipPrivilege(profile?.role || 'FREE');
+    const isVip = profile?.status === 'ACTIVE' && Boolean(ent?.hasVipAccess);
 
     const { data: plan, error: planErr } = await serverClient
       .from('remediation_plans')

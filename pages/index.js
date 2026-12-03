@@ -524,15 +524,11 @@ export default function Home() {
     setTimeout(() => setXpToast(null), 2800);
   };
 
-  // 1. Initial Load of Users DB & Access Policy (Local-First + Live Supabase Sync)
+  // 1. Initial Load of Access Policy & Verified Auth Session (Zero-Trust: never leak admin user DB to localStorage)
   useEffect(() => {
     try {
-      const storedUsers = localStorage.getItem("grammar_users_db");
-      if (storedUsers) {
-        setUsersList(JSON.parse(storedUsers));
-      } else {
-        localStorage.setItem("grammar_users_db", JSON.stringify(DEFAULT_USERS));
-      }
+      // Remove any legacy cached user database from localStorage
+      localStorage.removeItem("grammar_users_db");
 
       const storedPolicy = localStorage.getItem("grammar_access_policy");
       if (storedPolicy) {
@@ -546,33 +542,12 @@ export default function Home() {
       // Always start as GUEST_USER until Supabase GoTrue session is verified
       setCurrentUser(GUEST_USER);
     } catch (e) {
-      console.error("Failed to load initial local user DB", e);
+      console.error("Failed to load initial local policy", e);
     }
 
-    // Connect & Sync with Supabase Cloud
+    // Connect & Sync with Supabase Cloud (non-admin public policy + active user session only)
     (async () => {
       try {
-        // Fetch Live Profiles with Trackers from Supabase Postgres 17
-        const liveProfiles = await getAllProfilesWithTrackers();
-        if (liveProfiles && liveProfiles.length > 0) {
-          const mapped = liveProfiles.map((p) => ({
-            id: p.id,
-            name: p.full_name || p.email.split("@")[0],
-            email: p.email,
-            password: p.role === "ADMIN" ? "admin" : p.role === "VIP" ? "vip" : "free",
-            role: p.role || "FREE",
-            status: p.status || "ACTIVE",
-            tracker: p.tracker,
-            createdAt: p.created_at ? p.created_at.split("T")[0] : getTodayDateStr(),
-          }));
-          setUsersList(mapped);
-          localStorage.setItem("grammar_users_db", JSON.stringify(mapped));
-        }
-
-        // Fetch Live Activity Logs
-        const logs = await getActivityLogs(30);
-        if (logs) setAdminActivityLogs(logs);
-
         // Fetch Live System Policy
         const livePolicy = await getSystemPolicy();
         if (livePolicy) {
@@ -873,14 +848,9 @@ export default function Home() {
     }
   };
 
-  // Persist entire users list to DB
+  // Keep admin users list strictly in memory (never persist user directory to localStorage)
   const persistUsersList = (newList) => {
     setUsersList(newList);
-    try {
-      localStorage.setItem("grammar_users_db", JSON.stringify(newList));
-    } catch (e) {
-      console.error("Failed to save users DB", e);
-    }
   };
 
     // --- Dictionary & Vocabulary Handlers ---
@@ -1176,28 +1146,7 @@ export default function Home() {
       if (stored) {
         setSavedVocab(JSON.parse(stored));
       } else {
-        const initialVocab = [
-          {
-            id: "voc_1",
-            word: "continuous",
-            phonetic: "/kənˈtɪn.ju.əs/",
-            vietnamese: "tiếp diễn, liên tục",
-            partOfSpeech: "adjective",
-            audioUrl: "https://api.dictionaryapi.dev/media/pronunciations/en/continuous-us.mp3",
-            addedAt: new Date().toLocaleDateString("vi-VN"),
-          },
-          {
-            id: "voc_2",
-            word: "architect",
-            phonetic: "/ˈɑːkɪtɛkt/",
-            vietnamese: "kiến trúc sư",
-            partOfSpeech: "noun",
-            audioUrl: "https://api.dictionaryapi.dev/media/pronunciations/en/architect-us.mp3",
-            addedAt: new Date().toLocaleDateString("vi-VN"),
-          },
-        ];
-        setSavedVocab(initialVocab);
-        localStorage.setItem(`grammar_vocab_${currentUser.id}`, JSON.stringify(initialVocab));
+        setSavedVocab([]);
       }
     } catch (e) {
       console.error("Failed to load user vocab", e);
@@ -1391,7 +1340,6 @@ export default function Home() {
         id: `usr_${Date.now()}`,
         name: name,
         email: email,
-        password: password,
         role: "FREE",
         status: "ACTIVE",
         createdAt: getTodayDateStr(),
@@ -1459,7 +1407,7 @@ export default function Home() {
           id: session.user.id,
           name: profile?.full_name || session.user.user_metadata?.full_name || session.user.email.split("@")[0],
           email: session.user.email,
-          role: profile?.role || session.user.user_metadata?.role || "FREE",
+          role: profile?.role || "FREE",
           status: profile?.status || "ACTIVE",
           createdAt: profile?.created_at ? profile.created_at.split("T")[0] : getTodayDateStr(),
         };
@@ -1602,7 +1550,6 @@ export default function Home() {
               id: p.id,
               name: p.full_name || (p.email ? p.email.split("@")[0] : "Học viên"),
               email: p.email,
-              password: p.role === "ADMIN" ? "admin" : p.role === "VIP" ? "vip" : "free",
               role: p.role || "FREE",
               status: p.status || "ACTIVE",
               tracker: trk || { streak: 1, xp: 0, completed_lessons: [] },
@@ -1611,7 +1558,6 @@ export default function Home() {
             };
           });
           setUsersList(mapped);
-          localStorage.setItem("grammar_users_db", JSON.stringify(mapped));
           return mapped;
         }
       }
@@ -1627,7 +1573,32 @@ export default function Home() {
         if (s?.access_token) setActiveAuthToken(s.access_token);
       }).catch(() => {});
       fetchServerAuditLogs();
-      fetchAdminUsersWithSubscriptions();
+      fetchAdminUsersWithSubscriptions().then((apiUsers) => {
+        if (!apiUsers) {
+          getAllProfilesWithTrackers()
+            .then((liveProfiles) => {
+              if (liveProfiles && liveProfiles.length > 0) {
+                setUsersList(
+                  liveProfiles.map((p) => ({
+                    id: p.id,
+                    name: p.full_name || p.email.split("@")[0],
+                    email: p.email,
+                    role: p.role || "FREE",
+                    status: p.status || "ACTIVE",
+                    tracker: p.tracker,
+                    createdAt: p.created_at ? p.created_at.split("T")[0] : getTodayDateStr(),
+                  }))
+                );
+              }
+            })
+            .catch(() => {});
+        }
+      });
+      getActivityLogs(30)
+        .then((logs) => {
+          if (logs) setAdminActivityLogs(logs);
+        })
+        .catch(() => {});
     }
   }, [currentView, currentUser?.role]);
 
@@ -1744,7 +1715,12 @@ export default function Home() {
     persistUsersList(updated);
     if (currentUser.id === userId && newStatus === "LOCKED") {
       alert("Tài khoản hiện tại của bạn đã bị khóa.");
-      setCurrentUser(DEFAULT_USERS[2]);
+      try {
+        await signOutFromSupabase();
+      } catch {}
+      localStorage.removeItem("grammar_active_user_id");
+      setActiveAuthToken(null);
+      setCurrentUser(GUEST_USER);
     }
     fetchServerAuditLogs();
     triggerXpGain(5, `Đã ${newStatus === "LOCKED" ? "khóa" : "mở khóa"} tài khoản thành công!`);
@@ -1839,7 +1815,6 @@ export default function Home() {
             id: p.id,
             name: p.full_name || p.email.split("@")[0],
             email: p.email,
-            password: p.role === "ADMIN" ? "admin" : p.role === "VIP" ? "vip" : "free",
             role: p.role || "FREE",
             status: p.status || "ACTIVE",
             tracker: p.tracker,
@@ -1847,7 +1822,6 @@ export default function Home() {
             createdAt: p.created_at ? p.created_at.split("T")[0] : getTodayDateStr(),
           }));
           setUsersList(mapped);
-          localStorage.setItem("grammar_users_db", JSON.stringify(mapped));
         }
       }
       const logs = await getActivityLogs(30);
@@ -1894,7 +1868,6 @@ export default function Home() {
         id: newId,
         name: newUserName.trim(),
         email: newUserEmail.trim(),
-        password: newUserPassword,
         role: newUserRole,
         status: "ACTIVE",
         createdAt: getTodayDateStr(),
@@ -1911,7 +1884,6 @@ export default function Home() {
         id: `usr_${Date.now()}`,
         name: newUserName.trim(),
         email: newUserEmail.trim(),
-        password: newUserPassword,
         role: newUserRole,
         status: "ACTIVE",
         createdAt: getTodayDateStr(),
@@ -3025,7 +2997,7 @@ export default function Home() {
         `chương ${c.number}`.includes(term) ||
         c.lessons.some((l) => l.title_vi.toLowerCase().includes(term))
     );
-  }, [chapterSearch]);
+  }, [chapterSearch, previewData.chapters]);
 
   const filteredMistakes = useMemo(() => {
     if (mistakeFilterTopic === "ALL") return savedMistakes;
@@ -4041,7 +4013,7 @@ export default function Home() {
               className="ds-focusable"
               style={{ width: "100%", padding: "0.5rem", backgroundColor: T.inputBg, border: `1px solid ${T.border}`, borderRadius: "6px", color: T.text }}
             >
-              <option value="FREE">FREE (Miễn phí - Giới hạn 10 câu/chương &amp; 2 quiz)</option>
+              <option value="FREE">FREE (Miễn phí - Giới hạn 4 câu/bài tập &amp; 2 quiz)</option>
               <option value="VIP">VIP (Toàn quyền 2,900+ câu &amp; không giới hạn)</option>
               <option value="ADMIN">ADMIN (Quản trị viên hệ thống)</option>
             </select>
@@ -4737,7 +4709,7 @@ export default function Home() {
                     RLS Active 100%
                   </div>
                   <div style={{ fontSize: "0.75rem", color: T.textSecondary, marginTop: "0.35rem" }}>
-                    16 PostgreSQL Tables • Server Audit Enabled
+                    75 PostgreSQL Tables • Server Audit Enabled
                   </div>
                 </div>
               </div>
@@ -8730,7 +8702,7 @@ export default function Home() {
               {!quizSubmitted && activeQuizQuestions.length > 0 && (
                 <div style={{ marginTop: "2rem", textAlign: "center" }}>
                   <button
-                    onClick={submitQuiz}
+                    onClick={() => submitQuiz(false)}
                     style={{
                       padding: "0.75rem 2.5rem",
                       backgroundColor: "var(--ds-btn-success)",

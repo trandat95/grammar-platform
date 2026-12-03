@@ -34,11 +34,17 @@ export default function ToeicHeroBanner({
     const streak = globalAuth.userTracker?.streak || 0;
 
     let completed = 0;
+    let accuracyRate = null;
     try {
       const respRaw = localStorage.getItem(`toeic_responses_${uid}`);
       if (respRaw) {
         const resp = JSON.parse(respRaw);
-        completed = Object.keys(resp).length;
+        const entries = Object.values(resp || {});
+        completed = entries.length;
+        if (completed > 0) {
+          const correctCount = entries.filter(v => v && v.isCorrect === true).length;
+          accuracyRate = Math.round((correctCount / completed) * 1000) / 10;
+        }
       }
     } catch (e) {}
 
@@ -54,7 +60,7 @@ export default function ToeicHeroBanner({
     setUserStats({
       estimatedScore: estScore,
       completedQuestions: completed,
-      accuracyRate: completed > 0 ? 82.0 : null,
+      accuracyRate,
       streakDays: streak
     });
   }, [globalAuth.currentUser?.id, globalAuth.userTracker?.streak]);

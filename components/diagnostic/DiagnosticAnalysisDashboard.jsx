@@ -10,6 +10,7 @@ export default function DiagnosticAnalysisDashboard({
   analytics = null,
   currentUser = null,
   authToken = null,
+  hasVipAccess = null,
   onViewRoadmap,
   onRetakeTest,
   onNavigateToLesson,
@@ -788,7 +789,18 @@ export default function DiagnosticAnalysisDashboard({
       {showReviewModal && (
         <DiagnosticQuestionReview
           detailedAnswers={scoreResult.detailed_answers || []}
-          hasVipAccess={!currentUser?.isGuest && (currentUser?.role === "VIP" || currentUser?.role === "ADMIN")}
+          hasVipAccess={
+            typeof hasVipAccess === "boolean"
+              ? hasVipAccess
+              : Boolean(
+                  !currentUser?.isGuest &&
+                    (currentUser?.hasVipAccess ||
+                      currentUser?.isTrialVip ||
+                      currentUser?.role === "VIP" ||
+                      currentUser?.role === "ADMIN" ||
+                      currentUser?.role === "TRIAL_200M")
+                )
+          }
           onClose={() => setShowReviewModal(false)}
           T={T}
           isLight={isLight}

@@ -102,7 +102,7 @@ export default async function handler(req, res) {
     const helpfulRatePercent =
       feedback.length > 0 ? Math.round((helpfulFeedback / feedback.length) * 1000) / 10 : 100;
 
-    res.setHeader("Cache-Control", "s-maxage=30, stale-while-revalidate=60");
+    res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
     return res.status(200).json({
       success: true,
       generatedAt: new Date().toISOString(),

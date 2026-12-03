@@ -1,6 +1,34 @@
-import { checkApiRateLimit, sendSafeServerError, getCorrelationId } from '../../../../lib/api/security-guard';
+import { checkApiRateLimit, getClientIp, sendSafeServerError, getCorrelationId } from '../../../../lib/api/security-guard';
+import { getAdminClient } from '../../../../lib/supabase/server';
+import { ACTIVE_TRIAL_DEFAULTS, getVietnamDateKey } from '../../../../lib/monetization/paywall-ab-engine';
 import ToeicRepository from '../../../../lib/toeic/toeic-repository';
-import { verifyAiTutorServerAccess } from '../../../../lib/toeic/subscription/server-gate';
+import { resolveServerUserRole, verifyAiTutorServerAccess } from '../../../../lib/toeic/subscription/server-gate';
+
+const MAX_DAILY_BUCKETS = 3000;
+const dailyAiTutorStore = globalThis.__toeicAiTutorDailyStore || new Map();
+if (!globalThis.__toeicAiTutorDailyStore) {
+  globalThis.__toeicAiTutorDailyStore = dailyAiTutorStore;
+}
+
+function getDailyAiTutorKey(req, userId) {
+  const dateKey = getVietnamDateKey(new Date());
+  const actorKey = userId && userId !== 'guest_user' ? `u:${userId}` : `ip:${getClientIp(req)}`;
+  return `${dateKey}:${actorKey}`;
+}
+
+function getDailyAiTutorCount(bucketKey) {
+  return Number(dailyAiTutorStore.get(bucketKey) || 0);
+}
+
+function incrementDailyAiTutorCount(bucketKey) {
+  if (dailyAiTutorStore.size >= MAX_DAILY_BUCKETS && !dailyAiTutorStore.has(bucketKey)) {
+    const oldestKey = dailyAiTutorStore.keys().next().value;
+    if (oldestKey) dailyAiTutorStore.delete(oldestKey);
+  }
+  const next = getDailyAiTutorCount(bucketKey) + 1;
+  dailyAiTutorStore.set(bucketKey, next);
+  return next;
+}
 
 export default async function handler(req, res) {
   const correlationId = getCorrelationId(req);
@@ -13,14 +41,21 @@ export default async function handler(req, res) {
   const rate = checkApiRateLimit(req, res, { windowMs: 60000, maxRequests: 40, tier: 'toeic_ai_tutor', correlationId });
   if (!rate.allowed) return;
 
-  // Server-side entitlement check for AI Tutor (Milestone E7.1)
-  const authGate = await verifyAiTutorServerAccess(req);
+  // Resolve actor first to count actual daily queries per userId (or Client IP for Guest)
+  const resolvedActor = await resolveServerUserRole(req);
+  const dailyKey = getDailyAiTutorKey(req, resolvedActor.userId);
+  const currentDailyCount = getDailyAiTutorCount(dailyKey);
+
+  // Server-side entitlement check for AI Tutor (Milestone E7.1 + 200m Trial)
+  const authGate = await verifyAiTutorServerAccess(req, currentDailyCount);
   if (!authGate.allowed) {
     return res.status(403).json({
       success: false,
-      code: 'ERR_AI_TUTOR_LIMIT_REACHED',
-      error: authGate.reason,
-      upgradeRequired: true
+      code: authGate.error || 'ERR_AI_TUTOR_LIMIT_REACHED',
+      error: authGate.message || authGate.reason || 'Bạn đã dùng hết lượt hỏi AI Gia Sư miễn phí hôm nay.',
+      upgradeRequired: true,
+      dailyUsed: currentDailyCount,
+      dailyLimit: 3,
     });
   }
 
@@ -74,14 +109,50 @@ export default async function handler(req, res) {
       replyMarkdown += `**Bối cảnh ngữ pháp chuyên sâu:**\n${ragContext}\n\n`;
     }
 
+    // Record usage: increment daily counter for Free/Guest; deduct AI Coach call for TRIAL_200M users
+    const updatedDailyCount = incrementDailyAiTutorCount(dailyKey);
+    if (authGate.isTrialVip && !authGate.hasPaidVipAccess && authGate.userId && authGate.userId !== 'guest_user') {
+      try {
+        const serverClient = getAdminClient(req);
+        const now = new Date();
+        const { data: existingPref } = await serverClient
+          .from('user_growth_preferences')
+          .select('active_trial_ai_calls_used, active_trial_ai_calls_cap')
+          .eq('user_id', authGate.userId)
+          .maybeSingle();
+
+        const prevAiUsed = Number(existingPref?.active_trial_ai_calls_used || 0);
+        const aiCap = Number(existingPref?.active_trial_ai_calls_cap ?? ACTIVE_TRIAL_DEFAULTS.AI_COACH_TRIAL_CAP_CALLS);
+        await serverClient
+          .from('user_growth_preferences')
+          .upsert(
+            {
+              user_id: authGate.userId,
+              active_trial_ai_calls_used: Math.min(aiCap, prevAiUsed + 1),
+              active_trial_ai_calls_cap: aiCap,
+              updated_at: now.toISOString(),
+            },
+            { onConflict: 'user_id' }
+          );
+      } catch (trialErr) {
+        console.warn('[ai-tutor] Trial AI call deduction skipped:', trialErr?.message);
+      }
+    }
+
     return res.status(200).json({
       success: true,
       questionId,
       replyMarkdown,
       suggestedRule: formula,
-      commonTrap: trap
+      commonTrap: trap,
+      dailyUsed: authGate.hasPaidVipAccess ? null : updatedDailyCount,
     });
   } catch (err) {
-    return sendSafeServerError(res, err, correlationId, 'Lỗi kết nối AI Gia Sư');
+    return sendSafeServerError(res, {
+      correlationId,
+      route: '/api/toeic/ai-tutor/ask',
+      err,
+      publicMessage: 'Lỗi kết nối AI Gia Sư',
+    });
   }
 }

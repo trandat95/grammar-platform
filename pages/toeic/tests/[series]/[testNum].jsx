@@ -74,9 +74,6 @@ export default function TestSimulationPage() {
     if (globalAuth.activeAuthToken) {
       headers.Authorization = `Bearer ${globalAuth.activeAuthToken}`;
     }
-    if (globalAuth.currentUser?.role) {
-      headers['x-user-role'] = globalAuth.currentUser.role;
-    }
 
     fetch(`/api/toeic/tests/${series}/${testNum}?mode=${mode}`, { headers })
       .then(res => res.json())

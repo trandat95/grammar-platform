@@ -262,6 +262,6 @@ export default async function handler(req, res) {
       },
     });
   } catch (err) {
-    return sendSafeServerError(res, err, { correlationId: guard.correlationId, context: "admin_seo_agent" });
+    return sendSafeServerError(res, { correlationId: guard.correlationId, route: "/api/admin/seo-agent", err });
   }
 }

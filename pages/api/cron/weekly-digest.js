@@ -53,13 +53,26 @@ export default async function handler(req, res) {
       .limit(100);
 
     if (error) {
-      return sendSafeServerError(res, error, { correlationId, context: "weekly_digest_query" });
+      return sendSafeServerError(res, { correlationId, route: "/api/cron/weekly-digest", err: error });
     }
 
     const recipients = prefs || [];
     const resendKey = process.env.RESEND_API_KEY || "";
     let sentCount = 0;
     let skippedCount = 0;
+
+    // Eliminate N+1 query: fetch all user_learning_trackers in a single batched .in() query
+    const userIds = Array.from(new Set(recipients.map((r) => r.user_id).filter(Boolean)));
+    const trackerMap = new Map();
+    if (userIds.length > 0) {
+      const { data: trackers } = await serverClient
+        .from("user_learning_trackers")
+        .select("user_id, streak, xp, completed_lessons")
+        .in("user_id", userIds);
+      for (const row of trackers || []) {
+        trackerMap.set(row.user_id, row);
+      }
+    }
 
     for (const pref of recipients) {
       const toEmail = String(pref.digest_recipient_email || "").trim();
@@ -68,16 +81,12 @@ export default async function handler(req, res) {
         continue;
       }
 
-      const { data: tracker } = await serverClient
-        .from("user_learning_trackers")
-        .select("streak_days, total_xp, completed_lessons")
-        .eq("user_id", pref.user_id)
-        .maybeSingle();
+      const tracker = trackerMap.get(pref.user_id) || null;
 
       const html = buildDigestHtml({
         displayName: "Học viên GrammarPro",
-        streak: Number(tracker?.streak_days || 0),
-        xp: Number(tracker?.total_xp || 0),
+        streak: Number(tracker?.streak || 0),
+        xp: Number(tracker?.xp || 0),
         completedLessons: Array.isArray(tracker?.completed_lessons) ? tracker.completed_lessons.length : 0,
       });
 
@@ -111,6 +120,6 @@ export default async function handler(req, res) {
       correlationId,
     });
   } catch (err) {
-    return sendSafeServerError(res, err, { correlationId, context: "weekly_digest" });
+    return sendSafeServerError(res, { correlationId, route: "/api/cron/weekly-digest", err });
   }
 }

@@ -1,6 +1,7 @@
 import crypto from "crypto";
 import { getAdminClient } from "../../../lib/supabase/server";
-import { attachCorrelationId } from "../../../lib/api/security-guard";
+import { verifyServerSession } from "../../../lib/supabase/middleware";
+import { attachCorrelationId, checkApiRateLimit } from "../../../lib/api/security-guard";
 
 const BOT_UA_RE = /bot|crawler|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegrambot|headlesschrome|lighthouse|pingdom|uptimerobot|vercel-screenshot/i;
 const ALLOWED_EVENT_TYPES = new Set(["page_view", "action", "session_end", "auth"]);
@@ -70,12 +71,19 @@ function isUuid(val) {
 }
 
 export default async function handler(req, res) {
-  attachCorrelationId(req, res);
+  const correlationId = attachCorrelationId(req, res);
 
   if (req.method !== "POST") {
     res.setHeader("Allow", ["POST"]);
     return res.status(405).json({ ok: false, error: "Method not allowed" });
   }
+
+  const rate = checkApiRateLimit(req, res, {
+    keyPrefix: "analytics_track",
+    maxRequests: 60,
+    correlationId,
+  });
+  if (!rate.allowed) return;
 
   const ua = String(req.headers["user-agent"] || "");
   if (BOT_UA_RE.test(ua)) {
@@ -99,13 +107,15 @@ export default async function handler(req, res) {
 
   try {
     const serverClient = getAdminClient(req);
+    const authUser = req.headers?.authorization ? await verifyServerSession(req) : null;
     const { device_type, browser, os } = parseUserAgent(ua);
     const country = safeDecodeHeader(req.headers["x-vercel-ip-country"]) || "VN";
     const city = safeDecodeHeader(req.headers["x-vercel-ip-city"]) || null;
     const ipHash = getClientIpHash(req);
     const clientCtx = body?.client_context || {};
 
-    const topUserId = isUuid(body?.user_id) ? body.user_id : null;
+    // Zero-Trust: only attach user_id from verified server session, NEVER from req.body
+    const topUserId = authUser?.id && isUuid(authUser.id) ? authUser.id : null;
     const nowIso = new Date().toISOString();
 
     const normalizedEvents = [];
@@ -122,7 +132,7 @@ export default async function handler(req, res) {
       const eventName = String(ev?.event_name || "interaction").trim().slice(0, 80);
       const pathVal = String(ev?.path || "/").split("?")[0].slice(0, 200) || "/";
       const sessionId = String(ev?.session_id || "s_default").trim().slice(0, 64);
-      const evUserId = isUuid(ev?.user_id) ? ev.user_id : topUserId;
+      const evUserId = topUserId;
       const durationMs = Math.max(0, Math.min(3600000, Math.round(Number(ev?.duration_ms || 0))));
       const ref = ev?.referrer ? String(ev.referrer).slice(0, 300) : null;
       const utmSource = ev?.utm_source ? String(ev.utm_source).slice(0, 80) : null;

@@ -43,7 +43,7 @@ export default async function handler(req, res) {
       .maybeSingle();
 
     if (error) {
-      return sendSafeServerError(res, error, { correlationId, context: "handoff_claim" });
+      return sendSafeServerError(res, { correlationId, route: "/api/handoff/claim", err: error });
     }
 
     if (!data) {
@@ -59,6 +59,6 @@ export default async function handler(req, res) {
       sourceApp: data.source_app || "other",
     });
   } catch (err) {
-    return sendSafeServerError(res, err, { correlationId, context: "handoff_claim" });
+    return sendSafeServerError(res, { correlationId, route: "/api/handoff/claim", err });
   }
 }

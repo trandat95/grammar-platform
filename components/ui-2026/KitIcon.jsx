@@ -119,6 +119,7 @@ export function KitIcon({ name, size = 18, color, className = "", style = {} }) 
     /* ============================
      * 2. CORE TOOLS
      * ============================ */
+    case "search":
     case "tool-search":
       return (
         <svg {...common}>
@@ -510,6 +511,7 @@ export function KitIcon({ name, size = 18, color, className = "", style = {} }) 
           <path d="M6 3h12M6 21h12M7.5 3c0 5.5 4.5 6.5 4.5 9s-4.5 3.5-4.5 9M16.5 3c0 5.5-4.5 6.5-4.5 9s4.5 3.5 4.5 9" stroke="var(--ds-accent)" />
         </svg>
       );
+    case "clock":
     case "timer":
       return (
         <svg {...common}>

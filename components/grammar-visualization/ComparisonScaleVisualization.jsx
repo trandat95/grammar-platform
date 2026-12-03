@@ -183,7 +183,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.formula_affirmative}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.example_affirmative}"</span>
-                      <AudioPlayer text={curTier.example_affirmative_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.example_affirmative_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                   <div style={{ padding: "0.75rem", borderRadius: "6px", backgroundColor: "var(--ds-card)", border: `1px solid ${"var(--ds-card-border)"}` }}>
@@ -191,7 +191,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.formula_negative}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.example_negative}"</span>
-                      <AudioPlayer text={curTier.example_negative_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.example_negative_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                 </>
@@ -204,7 +204,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.short_rule}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.short_example}"</span>
-                      <AudioPlayer text={curTier.short_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.short_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                   <div style={{ padding: "0.75rem", borderRadius: "6px", backgroundColor: "var(--ds-card)", border: `1px solid ${"var(--ds-card-border)"}` }}>
@@ -212,7 +212,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.long_rule}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.long_example}"</span>
-                      <AudioPlayer text={curTier.long_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.long_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                 </>
@@ -225,7 +225,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.short_rule}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.short_example}"</span>
-                      <AudioPlayer text={curTier.short_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.short_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                   <div style={{ padding: "0.75rem", borderRadius: "6px", backgroundColor: "var(--ds-card)", border: `1px solid ${"var(--ds-card-border)"}` }}>
@@ -233,7 +233,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.long_rule}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.long_example}"</span>
-                      <AudioPlayer text={curTier.long_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.long_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                 </>
@@ -246,7 +246,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.type1_formula}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.type1_example}"</span>
-                      <AudioPlayer text={curTier.type1_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.type1_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                   <div style={{ padding: "0.75rem", borderRadius: "6px", backgroundColor: "var(--ds-card)", border: `1px solid ${"var(--ds-card-border)"}` }}>
@@ -254,7 +254,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                     <div style={{ fontSize: "0.85rem", fontFamily: "var(--font-sans)", color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>{curTier.type2_formula}</div>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginTop: "0.4rem" }}>
                       <span style={{ fontSize: "0.825rem", color: "var(--ds-accent)" }}>"{curTier.type2_example}"</span>
-                      <AudioPlayer text={curTier.type2_example_audio} isLight={isLight} mode="compact" />
+                      <AudioPlayer text={curTier.type2_example_audio} isLight={isLight} compact={true} />
                     </div>
                   </div>
                 </>
@@ -355,7 +355,7 @@ export default function ComparisonScaleVisualization({ data, isLight = false }) 
                   "{item.example}"
                 </div>
                 <div style={{ marginTop: "0.35rem" }}>
-                  <AudioPlayer text={item.example_audio} isLight={isLight} mode="compact" />
+                  <AudioPlayer text={item.example_audio} isLight={isLight} compact={true} />
                 </div>
               </div>
             </div>

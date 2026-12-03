@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import { useRouter } from "next/router";
 import KitIcon from "./KitIcon";
 import GrammarProLogo from "./GrammarProLogo";
 import SyncStatusIndicator from "../sync/SyncStatusIndicator";
@@ -70,6 +71,7 @@ export default function AppShell2026({
 }) {
   const [drawerOpen, setDrawerOpen] = useState(false);
   const [dictToastMsg, setDictToastMsg] = useState("");
+  const router = useRouter();
   const globalAuth = useGlobalAuth();
 
   // Resolved user state (supports both parent-injected and global auto-detected auth)
@@ -87,10 +89,8 @@ export default function AppShell2026({
 
   const handleSelectHub = (hubId) => {
     if (hubId === "toeic") {
-      if (typeof window !== "undefined") {
-        if (window.location.pathname !== "/toeic") {
-          window.location.href = "/toeic";
-        }
+      if (router.pathname !== "/toeic") {
+        router.push("/toeic");
       }
       return;
     }
@@ -108,7 +108,7 @@ export default function AppShell2026({
   const inToeic = activeView === "toeic";
 
   // Determine current active TOEIC sub-view
-  const currentPath = typeof window !== "undefined" ? window.location.pathname : "";
+  const currentPath = router.pathname || (typeof window !== "undefined" ? window.location.pathname : "");
   const activeToeicSub = toeicSubView || (
     currentPath.startsWith("/toeic/diagnostic") ? "diagnostic" :
     currentPath.startsWith("/toeic/tests") ? "tests" :
@@ -118,10 +118,8 @@ export default function AppShell2026({
   );
 
   const handleToeicNav = (targetPath) => {
-    if (typeof window !== "undefined") {
-      if (window.location.pathname === targetPath) return;
-      window.location.href = targetPath;
-    }
+    if (router.asPath === targetPath || router.pathname === targetPath) return;
+    router.push(targetPath);
   };
 
   return (
@@ -157,7 +155,7 @@ export default function AppShell2026({
               >
                 <KitIcon name={hub.icon} size={15} />
                 <span>{labelText}</span>
-                {hub.id === "quiz" && savedMistakesCount > 0 && (
+                {hub.id === "quiz" && effectiveSavedMistakes > 0 && (
                   <span
                     style={{
                       backgroundColor: "var(--ds-btn-danger)",
@@ -169,7 +167,7 @@ export default function AppShell2026({
                       lineHeight: 1.2,
                     }}
                   >
-                    {savedMistakesCount}
+                    {effectiveSavedMistakes}
                   </span>
                 )}
               </button>
@@ -281,14 +279,14 @@ export default function AppShell2026({
               borderRadius: "999px",
               fontSize: "0.74rem",
               fontWeight: 700,
-              border: `1px solid ${savedVocabCount > 0 ? "var(--ds-warning-border)" : "var(--ds-border)"}`,
-              backgroundColor: savedVocabCount > 0 ? "var(--ds-warning-bg)" : "var(--ds-bg-elevated)",
-              color: savedVocabCount > 0 ? "var(--ds-warning)" : "var(--ds-text-secondary)",
+              border: `1px solid ${effectiveSavedVocab > 0 ? "var(--ds-warning-border)" : "var(--ds-border)"}`,
+              backgroundColor: effectiveSavedVocab > 0 ? "var(--ds-warning-bg)" : "var(--ds-bg-elevated)",
+              color: effectiveSavedVocab > 0 ? "var(--ds-warning)" : "var(--ds-text-secondary)",
               cursor: "pointer",
             }}
           >
             <KitIcon name="tool-vocab" size={14} />
-            <span>{savedVocabCount}</span>
+            <span>{effectiveSavedVocab}</span>
           </button>
 
           {/* Theme Switcher */}
@@ -402,7 +400,7 @@ export default function AppShell2026({
               padding: "5px 11px",
               borderRadius: "999px",
               backgroundColor: effectiveUser?.isGuest ? "var(--ds-btn-primary)" : "var(--ds-bg-elevated)",
-              color: effectiveUser?.isGuest ? "var(--ds-btn-primary-text)" : "var(--ds-text)",
+              color: effectiveUser?.isGuest ? "var(--ds-text-on-accent)" : "var(--ds-text)",
               border: effectiveUser?.isGuest ? "1px solid var(--ds-btn-primary)" : "1px solid var(--ds-border)",
               fontSize: "0.76rem",
               fontWeight: 700,
@@ -491,7 +489,7 @@ export default function AppShell2026({
               className={`ge-subnav-btn ds-focusable ${activeView === "mistakes" ? "is-active" : ""}`}
             >
               <KitIcon name="book" size={15} />
-              <span>Sổ tay câu sai ({savedMistakesCount})</span>
+              <span>Sổ tay câu sai ({effectiveSavedMistakes})</span>
             </button>
           </div>
           <div style={{ gap: "6px" }} className="ge-show-mobile-only">
@@ -514,7 +512,7 @@ export default function AppShell2026({
               }}
             >
               <KitIcon name="tool-vocab" size={14} />
-              <span>Sổ từ ({savedVocabCount})</span>
+              <span>Sổ từ ({effectiveSavedVocab})</span>
             </button>
           </div>
         </div>
@@ -717,7 +715,7 @@ export default function AppShell2026({
             >
               <KitIcon name={hub.icon} size={19} />
               <span>{hub.mobileLabel}</span>
-              {hub.id === "quiz" && savedMistakesCount > 0 && (
+              {hub.id === "quiz" && effectiveSavedMistakes > 0 && (
                 <span
                   style={{
                     position: "absolute",
@@ -731,7 +729,7 @@ export default function AppShell2026({
                     borderRadius: "999px",
                   }}
                 >
-                  {savedMistakesCount}
+                  {effectiveSavedMistakes}
                 </span>
               )}
             </button>
@@ -773,8 +771,9 @@ export default function AppShell2026({
           currentUser={globalAuth.currentUser}
           activeAuthToken={globalAuth.activeAuthToken}
           userTracker={globalAuth.userTracker}
-          savedMistakesCount={globalAuth.savedMistakesCount}
-          savedVocabCount={globalAuth.savedVocabCount}
+          savedMistakesCount={effectiveSavedMistakes}
+          savedVocabCount={effectiveSavedVocab}
+          isLight={isLight}
           onLogin={globalAuth.handleLogin}
           onSignUp={globalAuth.handleSignUp}
           onLogout={globalAuth.handleLogout}

@@ -144,12 +144,12 @@
   border-top: 1px solid var(--ds-card-border) !important;
 }
 
-.ge-mobile-nav-btn {
+.ge-mobile-nav-item {
   position: relative;
   transition: color 160ms ease, transform 160ms ease;
 }
 
-.ge-mobile-nav-btn.is-active::before {
+.ge-mobile-nav-item.is-active::before {
   content: "";
   position: absolute;
   top: 4px;
@@ -163,7 +163,7 @@
   z-index: 0;
 }
 
-.ge-mobile-nav-btn > * {
+.ge-mobile-nav-item > * {
   position: relative;
   z-index: 1;
 }

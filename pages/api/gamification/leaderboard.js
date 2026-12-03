@@ -174,7 +174,7 @@ export default async function handler(req, res) {
         const prof = profileMap.get(uid);
         if (!prof) continue;
 
-        const rawName = String(prof.name || "").trim();
+        const rawName = String(prof.full_name || "").trim();
         const rawEmail = String(prof.email || "").trim().toLowerCase();
         const isCurrentUser = requestedUserId === uid;
         const isTestAccount =
