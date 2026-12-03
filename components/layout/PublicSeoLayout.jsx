@@ -1,17 +1,35 @@
+import { useState } from "react";
 import Link from "next/link";
 import GrammarProLogo from "../ui-2026/GrammarProLogo";
 
+const SEO_NAV_LINKS = [
+  { href: "/ngu-phap", label: "Ngữ pháp" },
+  { href: "/tu-vung-toeic", label: "Từ vựng" },
+  { href: "/de-thi-toeic", label: "Đề TOEIC" },
+  { href: "/cong-cu/phan-tich-cau", label: "Bóc tách câu" },
+  { href: "/bai-viet", label: "Bài viết" },
+  { href: "/bang-gia", label: "Bảng giá" },
+  { href: "/lien-he", label: "Liên hệ" },
+];
+
 /**
- * Milestone 5.1: Lightweight Public SEO Layout
+ * Milestone 5.1 + M9.1: Lightweight Public SEO Layout
  * - Reuses 100% Design System CSS tokens (zero hardcoded HEX violations)
- * - WCAG 2.2 AA touch targets (>= 44px) & focus rings
- * - Multi-column SEO footer with clean internal linking
+ * - Strict border-box & zero horizontal overflow on 390px mobile
+ * - Compact <= 64px mobile header with toggleable menu drawer
  */
 export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
     <div
+      className="ge-public-seo-root"
       style={{
         minHeight: "100vh",
+        width: "100%",
+        maxWidth: "100vw",
+        overflowX: "clip",
+        boxSizing: "border-box",
         display: "flex",
         flexDirection: "column",
         backgroundColor: "var(--ds-bg)",
@@ -39,6 +57,8 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
           position: "sticky",
           top: 0,
           zIndex: 40,
+          width: "100%",
+          boxSizing: "border-box",
           backgroundColor: "var(--ds-card)",
           borderBottom: "1px solid var(--ds-border)",
           backdropFilter: "blur(12px)",
@@ -47,54 +67,41 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
         <div
           style={{
             maxWidth: "1120px",
+            width: "100%",
+            boxSizing: "border-box",
             margin: "0 auto",
-            padding: "0.75rem 1.25rem",
+            padding: "0.55rem 1rem",
             display: "flex",
             alignItems: "center",
             justifyContent: "space-between",
-            gap: "1rem",
-            flexWrap: "wrap",
+            gap: "0.75rem",
           }}
         >
           <Link
             href="/"
             className="ds-focusable"
-            style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "44px" }}
+            style={{ textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "44px", flexShrink: 0 }}
             aria-label="GrammarPro.io.vn — Về trang chủ"
           >
             <GrammarProLogo variant="header" />
           </Link>
 
+          {/* Desktop nav (>= 768px) */}
           <nav
             aria-label="Điều hướng chính"
+            className="ge-mobile-hide"
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "0.5rem",
+              gap: "0.45rem",
               flexWrap: "wrap",
             }}
           >
-            <Link href="/ngu-phap" className="ds-focusable" style={navLinkStyle}>
-              Ngữ pháp
-            </Link>
-            <Link href="/tu-vung-toeic" className="ds-focusable" style={navLinkStyle}>
-              Từ vựng
-            </Link>
-            <Link href="/de-thi-toeic" className="ds-focusable" style={navLinkStyle}>
-              Đề TOEIC
-            </Link>
-            <Link href="/cong-cu/phan-tich-cau" className="ds-focusable" style={navLinkStyle}>
-              Bóc tách câu
-            </Link>
-            <Link href="/bai-viet" className="ds-focusable" style={navLinkStyle}>
-              Bài viết
-            </Link>
-            <Link href="/bang-gia" className="ds-focusable" style={navLinkStyle}>
-              Bảng giá
-            </Link>
-            <Link href="/lien-he" className="ds-focusable" style={navLinkStyle}>
-              Liên hệ
-            </Link>
+            {SEO_NAV_LINKS.map((item) => (
+              <Link key={item.href} href={item.href} className="ds-focusable" style={navLinkStyle}>
+                {item.label}
+              </Link>
+            ))}
             <Link
               href="/"
               className="ds-focusable"
@@ -102,20 +109,99 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 display: "inline-flex",
                 alignItems: "center",
                 justifyContent: "center",
-                minHeight: "44px",
-                padding: "0.5rem 1.1rem",
+                minHeight: "40px",
+                padding: "0.45rem 1rem",
                 borderRadius: "var(--ds-radius-lg, 12px)",
                 backgroundColor: "var(--ds-btn-primary)",
                 color: "var(--ds-text-on-accent)",
                 fontWeight: 700,
-                fontSize: "0.875rem",
+                fontSize: "0.85rem",
                 textDecoration: "none",
               }}
             >
               Vào học ngay
             </Link>
           </nav>
+
+          {/* Mobile compact actions (< 768px) */}
+          <div className="ge-show-mobile-only" style={{ display: "inline-flex", alignItems: "center", gap: "0.5rem" }}>
+            <Link
+              href="/"
+              className="ds-focusable"
+              style={{
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                minHeight: "38px",
+                padding: "0.35rem 0.85rem",
+                borderRadius: "10px",
+                backgroundColor: "var(--ds-btn-primary)",
+                color: "var(--ds-text-on-accent)",
+                fontWeight: 700,
+                fontSize: "0.8rem",
+                textDecoration: "none",
+                whiteSpace: "nowrap",
+              }}
+            >
+              Vào học
+            </Link>
+            <button
+              type="button"
+              onClick={() => setMobileMenuOpen((prev) => !prev)}
+              aria-expanded={mobileMenuOpen}
+              aria-label={mobileMenuOpen ? "Đóng menu" : "Mở menu điều hướng"}
+              className="ds-focusable"
+              style={{
+                minWidth: "40px",
+                minHeight: "38px",
+                padding: "0.35rem 0.6rem",
+                borderRadius: "10px",
+                border: "1px solid var(--ds-border)",
+                backgroundColor: "var(--ds-bg-elevated)",
+                color: "var(--ds-text-heading)",
+                fontWeight: 700,
+                fontSize: "0.9rem",
+                cursor: "pointer",
+              }}
+            >
+              {mobileMenuOpen ? "✕" : "☰"}
+            </button>
+          </div>
         </div>
+
+        {/* Collapsible Mobile Menu Drawer */}
+        {mobileMenuOpen && (
+          <nav
+            aria-label="Menu di động"
+            style={{
+              borderTop: "1px solid var(--ds-border)",
+              padding: "0.65rem 1rem 0.85rem",
+              display: "grid",
+              gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
+              gap: "0.45rem",
+              backgroundColor: "var(--ds-card)",
+              boxSizing: "border-box",
+            }}
+          >
+            {SEO_NAV_LINKS.map((item) => (
+              <Link
+                key={item.href}
+                href={item.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className="ds-focusable"
+                style={{
+                  ...navLinkStyle,
+                  backgroundColor: "var(--ds-bg-elevated)",
+                  border: "1px solid var(--ds-border-subtle)",
+                  borderRadius: "8px",
+                  justifyContent: "center",
+                }}
+              >
+                {item.label}
+              </Link>
+            ))}
+          </nav>
+        )}
       </header>
 
       <main
@@ -124,8 +210,9 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
           flex: 1,
           width: "100%",
           maxWidth: "1040px",
+          boxSizing: "border-box",
           margin: "0 auto",
-          padding: "2rem 1.25rem 3.5rem",
+          padding: "1.5rem 1rem 3rem",
         }}
       >
         {Array.isArray(breadcrumbs) && breadcrumbs.length > 0 && (

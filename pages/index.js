@@ -209,6 +209,7 @@ export default function Home() {
   const [authSuccess, setAuthSuccess] = useState("");
   const [authUnconfirmedEmail, setAuthUnconfirmedEmail] = useState("");
   const [authSubmitting, setAuthSubmitting] = useState(false);
+  const [showAuthPassword, setShowAuthPassword] = useState(false);
   const [showSwitchAuthForm, setShowSwitchAuthForm] = useState(false);
   const [showMobileExtraShowcase, setShowMobileExtraShowcase] = useState(false);
 
@@ -1350,12 +1351,23 @@ export default function Home() {
           setAuthEmail("");
           setAuthPassword("");
           setAuthConfirmPassword("");
-          triggerXpGain(50, `Chào mừng bạn mới ${newUser.name} (+50 XP)!`);
+          triggerXpGain(50, `Chào mừng ${newUser.name}! Đã tặng 200 phút đầu dùng đủ VIP (0đ)!`);
           logActivity(data.user.id, email, "REGISTER", { full_name: name });
+          // M9.2: Immediately sync 200-minute VIP trial entitlement so exercises unlock without reload
+          fetch(`/api/monetization/overview?user_id=${encodeURIComponent(data.user.id)}`, {
+            headers: { Authorization: `Bearer ${data.session.access_token}` },
+          })
+            .then((r) => (r.ok ? r.json() : null))
+            .then((j) => {
+              if (j?.success && j.entitlement) {
+                handleServerEntitlementSync(j.entitlement);
+              }
+            })
+            .catch(() => {});
         } else {
           setAuthUnconfirmedEmail(email);
           setAuthSuccess(
-            `Đã tạo tài khoản "${email}". Tuy nhiên Supabase vẫn đang BẬT "Confirm email" nên bạn cần bấm link xác nhận trong email trước khi đăng nhập (hoặc tắt "Confirm email" tại Auth > Providers > Email trên Supabase Dashboard để đăng ký mới vào thẳng luôn).`
+            `Đã tạo tài khoản "${email}". Vui lòng kiểm tra hộp thư email (kể cả mục Thư rác/Spam) và bấm vào đường dẫn xác nhận để đăng nhập.`
           );
           setAuthConfirmPassword("");
           setAuthTab("login");
@@ -3855,24 +3867,47 @@ export default function Home() {
                   </button>
                 )}
               </div>
-              <input
-                type="password"
-                required
-                minLength={authTab === "register" ? 6 : undefined}
-                value={authPassword}
-                placeholder={authTab === "register" ? "Tối thiểu 6 ký tự" : "••••••••"}
-                onChange={(e) => setAuthPassword(e.target.value)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  padding: "0.55rem 0.75rem",
-                  backgroundColor: T.inputBg,
-                  border: `1px solid ${T.border}`,
-                  borderRadius: "6px",
-                  color: T.text,
-                  fontSize: "0.875rem",
-                }}
-              />
+              <div style={{ position: "relative" }}>
+                <input
+                  type={showAuthPassword ? "text" : "password"}
+                  required
+                  minLength={authTab === "register" ? 6 : undefined}
+                  value={authPassword}
+                  placeholder={authTab === "register" ? "Tối thiểu 6 ký tự" : "••••••••"}
+                  onChange={(e) => setAuthPassword(e.target.value)}
+                  className="ds-focusable"
+                  style={{
+                    width: "100%",
+                    boxSizing: "border-box",
+                    padding: "0.55rem 3.2rem 0.55rem 0.75rem",
+                    backgroundColor: T.inputBg,
+                    border: `1px solid ${T.border}`,
+                    borderRadius: "6px",
+                    color: T.text,
+                    fontSize: "0.875rem",
+                  }}
+                />
+                <button
+                  type="button"
+                  onClick={() => setShowAuthPassword((p) => !p)}
+                  aria-label={showAuthPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
+                  style={{
+                    position: "absolute",
+                    right: "6px",
+                    top: "50%",
+                    transform: "translateY(-50%)",
+                    background: "none",
+                    border: "none",
+                    color: T.textMuted,
+                    fontSize: "0.75rem",
+                    fontWeight: 700,
+                    cursor: "pointer",
+                    padding: "0.25rem 0.4rem",
+                  }}
+                >
+                  {showAuthPassword ? "Ẩn" : "Hiện"}
+                </button>
+              </div>
             </div>
 
             {authTab === "register" && (
@@ -3881,7 +3916,7 @@ export default function Home() {
                   Nhập lại mật khẩu:
                 </label>
                 <input
-                  type="password"
+                  type={showAuthPassword ? "text" : "password"}
                   required
                   minLength={6}
                   value={authConfirmPassword}
@@ -3890,6 +3925,7 @@ export default function Home() {
                   className="ds-focusable"
                   style={{
                     width: "100%",
+                    boxSizing: "border-box",
                     padding: "0.55rem 0.75rem",
                     backgroundColor: T.inputBg,
                     border: `1px solid ${

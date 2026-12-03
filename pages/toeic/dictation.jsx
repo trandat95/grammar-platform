@@ -69,7 +69,7 @@ export default function DictationPage() {
               </a>
 
               {/* TEST SELECTOR WITH FREE VS VIP ACCESS CONTROL */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap', width: '100%' }}>
                 {!isVip && (
                   <span
                     onClick={() => entitlement.openPaywall('TRG_05_DICTATION_PART34')}
@@ -81,7 +81,7 @@ export default function DictationPage() {
                       fontWeight: 700,
                       color: 'var(--ds-warning)',
                       backgroundColor: 'var(--ds-warning-bg, rgba(234, 88, 12, 0.08))',
-                      padding: '0.25rem 0.6rem',
+                      padding: '0.28rem 0.65rem',
                       borderRadius: '0.5rem',
                       border: '1px solid var(--ds-warning)',
                       cursor: 'pointer'
@@ -91,21 +91,26 @@ export default function DictationPage() {
                     <KitIcon name="lock" size={12} />
                   </span>
                 )}
-                <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>Chọn Test:</span>
-                <select
-                  value={selectedTestNum}
-                  onChange={handleTestChange}
-                  style={{
-                    padding: '0.4rem 0.85rem',
-                    borderRadius: '0.5rem',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)',
-                    color: 'var(--ds-text)',
-                    fontSize: '0.85rem',
-                    fontWeight: 700,
-                    cursor: 'pointer'
-                  }}
-                >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 220px', minWidth: 0 }}>
+                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Chọn Test:</span>
+                  <select
+                    value={selectedTestNum}
+                    onChange={handleTestChange}
+                    style={{
+                      flex: 1,
+                      minWidth: 0,
+                      maxWidth: '100%',
+                      minHeight: '38px',
+                      padding: '0.4rem 0.75rem',
+                      borderRadius: '0.5rem',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-card)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.82rem',
+                      fontWeight: 700,
+                      cursor: 'pointer'
+                    }}
+                  >
                   {Array.from({ length: 10 }, (_, i) => {
                     const testNum = i + 1;
                     const isLocked = !isVip && testNum > 1;
@@ -116,6 +121,7 @@ export default function DictationPage() {
                     );
                   })}
                 </select>
+                </div>
               </div>
             </div>
 

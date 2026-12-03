@@ -263,3 +263,16 @@ Sau khi triển khai trọn bộ **Phase 8 (`M8.1` → `M8.5`)** và build sạc
 1. **Tích hợp Google OAuth thật trên Supabase:** Hiện đăng ký bằng Email đã trung thực và không lỗi, nhưng khi bật được Google Sign-In thật thì tỷ lệ hoàn tất đăng ký sau Test 15p & trước màn hình VietQR sẽ còn nhảy vọt thêm.
 2. **Đánh giá thật của học viên (Social Proof thật):** Khi có những học viên VIP đầu tiên phản hồi qua Zalo/Facebook, thêm 3–5 trích dẫn kèm ảnh chụp thật (được phép) ngay trên trang `Gói VIP` sẽ chốt niềm tin cực mạnh cho gói Năm / Trọn đời.
 3. **Tách bài tập theo từng Bài nhỏ trong Chặng Ngữ pháp:** Hiện tab `Bài tập` vẫn gom chung cả Chương — nếu sau này gắn filter *"Chỉ hiện bài tập của bài đang học"* thì người mất gốc sẽ thấy dễ thở hơn nữa.
+
+---
+
+## 📱 9. BẰNG CHỨNG KIỂM THỬ TRÌNH DUYỆT DI ĐỘNG THẬT (`390×844` · 2 VÒNG · 03/12/2026)
+
+Để không chỉ suy luận từ mã nguồn, đã chạy trình duyệt Chromium giả lập iPhone thật (`390×844`, `isMobile: true`, `hasTouch: true`) tương tác trực tiếp trên `https://grammarpro.io.vn` (tạo tài khoản thật, gõ đáp án, chấm điểm, mở lời giải Nâng cao, bấm Test 15p, vào TOEIC X-Ray / Đề thi / Dictation / Flashcards, và thử áp mã giảm giá `WELCOME15`).
+
+### Danh sách nguyên nhân gốc đã xác minh 100% (chuyển thành Roadmap Phase 9 `M9.1 – M9.5`):
+1. **`M9.1` (P0 — Toàn bộ 213+ trang SEO Public bị cắt viền phải `24px` + Header cao `275px`):** `<main>` trong `PublicSeoLayout.jsx` đạt `width: 414px` trên màn `390px` (`overflowX = 24px`) ở cả `/bang-gia`, `/ngu-phap/*`, `/cong-cu/*`, `/lien-he`; Header 7 link rớt 3 hàng cao `275px`.
+2. **`M9.2` (P0 — Chậm đồng bộ 200p VIP ngay sau Đăng ký):** Đăng ký tài khoản mới vào thẳng không cần confirm email (tốt!), nhưng `pages/index.js` set `role: "FREE"` mà chưa sync entitlement `TRIAL_200M` ngay và `ActiveTrialPill` không nghe `onAuthStateChange` → bấm ngay sang Bài tập vẫn bị khóa `4 câu` & hiện `45/45p` cho tới khi đổi URL.
+3. **`M9.3` (P0 — Cục nổi `ActiveTrialPill` rộng `255px` che chữ + Lỗi cuộn Test 15p):** Cục đếm phút chiếm 65% chiều ngang màn hình, che thẳng lên Câu 1 bài tập, `? Điểm` TOEIC và giá gói VIP Tháng; bấm *"Bắt đầu"* Test 15p giữ nguyên `scrollY = 431` khiến thanh sticky che mất Câu 1 và đáp án A, B.
+4. **`M9.4` (P1 — UX Thanh toán VIP & Mã `WELCOME15`):** Gợi ý khách *"Thử WELCOME15"* ngay trên gói VIP Tháng `49.000đ` nhưng bấm Áp dụng lại báo lỗi đỏ *"Áp dụng cho đơn tối thiểu 50,000đ"* (thiếu đúng 1.000đ); trang VIP hiển thị badge kỹ thuật `TRIAL_200M ACTIVE` & `Phân khúc: Active Learner` + mời *"Tạo tài khoản miễn phí"* dù user đã đăng nhập; giá gạch ngang gói Năm bị override cứng (`468,000đ` vs `1.188.000đ` ở `/bang-gia`).
+5. **`M9.5` (P1/P2 — Lỗi `404` Console & Tiện ích Mobile):** `POST /rest/v1/rpc/get_leaderboard_snapshot` bắn `HTTP 404` liên tục trên `/`, `/?view=diagnostic`, `/?view=vip`; 5 link Footer pháp lý & nút Tra từ/Sổ từ vựng vẫn bị ẩn trên mobile.

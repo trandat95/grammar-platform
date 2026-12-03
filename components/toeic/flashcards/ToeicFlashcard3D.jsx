@@ -262,7 +262,11 @@ export default function ToeicFlashcard3D({
                   position: "absolute",
                   top: "0.75rem",
                   left: "0.75rem",
-                  padding: "0.28rem 0.7rem",
+                  maxWidth: "54%",
+                  overflow: "hidden",
+                  textOverflow: "ellipsis",
+                  whiteSpace: "nowrap",
+                  padding: "0.28rem 0.65rem",
                   borderRadius: "999px",
                   fontSize: "0.72rem",
                   fontWeight: 800,
@@ -271,7 +275,7 @@ export default function ToeicFlashcard3D({
                   boxShadow: "0 2px 8px rgba(0,0,0,0.25)",
                 }}
               >
-                {card.code} · {card.topic_name_vi}
+                {card.topic_name_vi || card.code}
               </span>
 
               {/* Top Right Badge: TOEIC Band & CEFR */}
@@ -292,60 +296,20 @@ export default function ToeicFlashcard3D({
                 Band {card.toeic_score_band} ({card.cefr_level})
               </span>
 
-              {/* Bottom Left Status Pill */}
+              {/* Bottom Right Status Badge (clean, zero raw AI scene keywords or dev SVG toggle) */}
               <div
                 style={{
                   position: "absolute",
                   bottom: "0.65rem",
-                  left: "0.75rem",
                   right: "0.75rem",
                   display: "flex",
-                  justifyContent: "space-between",
                   alignItems: "center",
-                  gap: "0.4rem",
+                  gap: "0.35rem",
                 }}
               >
-                <span
-                  style={{
-                    fontSize: "0.7rem",
-                    fontWeight: 600,
-                    color: "var(--ds-text-on-accent)",
-                    backgroundColor: "rgba(15, 23, 42, 0.58)",
-                    padding: "0.18rem 0.55rem",
-                    borderRadius: "0.45rem",
-                    maxWidth: "68%",
-                    overflow: "hidden",
-                    textOverflow: "ellipsis",
-                    whiteSpace: "nowrap",
-                  }}
-                >
-                  {card.visual_media?.visual_scene_keywords}
-                </span>
-                <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
-                  <button
-                    type="button"
-                    onClick={(e) => {
-                      e.stopPropagation();
-                      setPreferSvgCard((p) => !p);
-                    }}
-                    style={{
-                      border: "none",
-                      borderRadius: "0.45rem",
-                      padding: "0.2rem 0.5rem",
-                      fontSize: "0.68rem",
-                      fontWeight: 700,
-                      color: "var(--ds-text-on-accent)",
-                      backgroundColor: "rgba(15, 23, 42, 0.72)",
-                      cursor: "pointer",
-                    }}
-                    title="Chuyển giữa ảnh chủ đề và thẻ đồ họa riêng theo từ"
-                  >
-                    {preferSvgCard ? "Ảnh chủ đề" : "Thẻ SVG riêng"}
-                  </button>
-                  <ToeicBadge variant={stateBadge.variant}>
-                    {stateBadge.label}
-                  </ToeicBadge>
-                </div>
+                <ToeicBadge variant={stateBadge.variant}>
+                  {stateBadge.label}
+                </ToeicBadge>
               </div>
             </div>
 

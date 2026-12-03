@@ -63,6 +63,13 @@ export default function GrammarDiagnosticEngine({
     }
   }, [currentUser?.id, currentUser?.isGuest, authToken]);
 
+  // M9.3: Always reset scroll to top when switching diagnostic phases so Question 1 is never clipped by sticky header
+  useEffect(() => {
+    if (typeof window !== "undefined") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [diagnosticMode]);
+
   // Restore saved assessment and roadmap from localStorage on mount
   useEffect(() => {
     try {

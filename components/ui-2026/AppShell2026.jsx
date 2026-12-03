@@ -651,7 +651,7 @@ export default function AppShell2026({
           <GrammarProLogo variant="footer" />
 
           <div className="ge-brand-footer-meta">
-            <div className="ge-brand-footer-links ge-mobile-hide">
+            <div className="ge-brand-footer-links" style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", alignItems: "center" }}>
               <button type="button" onClick={() => handleSelectHub("dashboard")} className="ge-brand-footer-link">
                 Trang chủ
               </button>

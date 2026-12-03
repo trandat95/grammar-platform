@@ -235,7 +235,22 @@ export default function SplitPassageReader({
           <span style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-text-secondary)', textTransform: 'uppercase', whiteSpace: 'nowrap' }}>
             Bộ Đoạn:
           </span>
-          <div ref={setStripRef} className="toeic-h-scroll-strip" style={{ flex: 1 }}>
+          <div
+            ref={setStripRef}
+            className="toeic-h-scroll-strip"
+            style={{
+              flex: 1,
+              minWidth: 0,
+              display: 'flex',
+              flexWrap: 'nowrap',
+              alignItems: 'center',
+              gap: '0.45rem',
+              overflowX: 'auto',
+              WebkitOverflowScrolling: 'touch',
+              scrollbarWidth: 'none',
+              paddingBottom: '2px',
+            }}
+          >
             {passageSets.map((s, idx) => {
               const isActive = idx === activeSetIndex;
               const setAnsweredCount = s.questions.filter(q => Boolean(userAnswers[q.id])).length;
@@ -255,8 +270,10 @@ export default function SplitPassageReader({
                   }}
                   className={`toeic-target-chip ${isActive ? 'active' : ''}`}
                   style={{
+                    flexShrink: 0,
+                    minHeight: '36px',
                     fontSize: '0.75rem',
-                    padding: '0.3rem 0.65rem',
+                    padding: '0.35rem 0.7rem',
                     whiteSpace: 'nowrap',
                     borderColor: hasAllAnswered && !isActive ? 'var(--ds-success)' : undefined
                   }}

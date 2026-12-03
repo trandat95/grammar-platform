@@ -322,8 +322,8 @@ export default function TopicPracticePage() {
                             scrollToQuestionCard();
                           }}
                           style={{
-                            minWidth: '34px',
-                            height: '34px',
+                            minWidth: '38px',
+                            height: '38px',
                             flexShrink: 0,
                             borderRadius: '0.45rem',
                             fontSize: '0.76rem',

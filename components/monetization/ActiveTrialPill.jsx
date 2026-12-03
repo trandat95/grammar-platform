@@ -27,6 +27,8 @@ function isFreeForeverRoute(pathname = "") {
 export default function ActiveTrialPill() {
   const router = useRouter();
   const [expanded, setExpanded] = useState(false);
+  const [dismissed, setDismissed] = useState(false);
+  const [isMobileViewport, setIsMobileViewport] = useState(false);
   const [hidden, setHidden] = useState(true);
   const [mode, setMode] = useState("guest"); // 'guest' | 'trial_200m' | 'free_tier' | 'guest_locked'
   const [stats, setStats] = useState({
@@ -42,12 +44,16 @@ export default function ActiveTrialPill() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
+    const updateMob = () => setIsMobileViewport(window.innerWidth < 768);
+    updateMob();
+    window.addEventListener("resize", updateMob);
     const markActive = () => {
       lastInteractionRef.current = Date.now();
     };
     window.addEventListener("pointerdown", markActive, { passive: true });
     window.addEventListener("keydown", markActive, { passive: true });
     return () => {
+      window.removeEventListener("resize", updateMob);
       window.removeEventListener("pointerdown", markActive);
       window.removeEventListener("keydown", markActive);
     };
@@ -126,6 +132,18 @@ export default function ActiveTrialPill() {
 
     syncStatus();
 
+    // M9.2: Re-sync immediately on auth state change (signup/login/logout) without needing a page reload
+    let authSub = null;
+    import("../../lib/supabase/client")
+      .then(({ supabase }) => {
+        if (cancelled) return;
+        const { data } = supabase.auth.onAuthStateChange(() => {
+          syncStatus();
+        });
+        authSub = data?.subscription || null;
+      })
+      .catch(() => {});
+
     const interval = window.setInterval(async () => {
       if (cancelled) return;
       if (document.visibilityState !== "visible") return;
@@ -177,26 +195,45 @@ export default function ActiveTrialPill() {
     return () => {
       cancelled = true;
       window.clearInterval(interval);
+      if (authSub && typeof authSub.unsubscribe === "function") {
+        authSub.unsubscribe();
+      }
     };
   }, [router.pathname]);
 
-  if (hidden) return null;
+  // M9.3: Hide floating pill during focused mobile exam/diagnostic/practice/dictation views so it NEVER blocks questions or sticky bars
+  const isFocusedMobileSession =
+    isMobileViewport &&
+    (router.asPath.includes("view=diagnostic") ||
+      router.pathname.startsWith("/toeic/tests/") ||
+      router.pathname.startsWith("/toeic/practice/") ||
+      router.pathname.startsWith("/toeic/diagnostic") ||
+      router.pathname.startsWith("/toeic/dictation"));
 
-  const pillLabel =
-    mode === "trial_200m"
-      ? `Trải nghiệm VIP: Còn ${stats.remainingMinutes}/${stats.capMinutes} phút`
+  if (hidden || dismissed || isFocusedMobileSession) return null;
+
+  const pillLabel = isMobileViewport
+    ? mode === "trial_200m"
+      ? `VIP 0đ: ${stats.remainingMinutes}p`
       : mode === "guest"
-      ? `Học thử: Còn ${stats.remainingMinutes}/${GUEST_CAP} phút`
+      ? `Học thử: ${stats.remainingMinutes}p`
       : mode === "guest_locked"
-      ? "Đăng nhập để tiếp tục 200 phút VIP"
-      : `Miễn phí: Còn ${stats.dailyRemainingMinutes}/20 phút hôm nay`;
+      ? "Nhận 200p VIP"
+      : `Free: ${stats.dailyRemainingMinutes}p`
+    : mode === "trial_200m"
+    ? `Trải nghiệm VIP: Còn ${stats.remainingMinutes}/${stats.capMinutes} phút`
+    : mode === "guest"
+    ? `Học thử: Còn ${stats.remainingMinutes}/${GUEST_CAP} phút`
+    : mode === "guest_locked"
+    ? "Đăng nhập để tiếp tục 200 phút VIP"
+    : `Miễn phí: Còn ${stats.dailyRemainingMinutes}/20 phút hôm nay`;
 
   return (
     <div
       style={{
         position: "fixed",
-        right: "1rem",
-        bottom: "4.75rem",
+        right: isMobileViewport ? "0.65rem" : "1rem",
+        bottom: isMobileViewport ? "calc(66px + env(safe-area-inset-bottom, 0px))" : "4.75rem",
         zIndex: 45,
         display: "flex",
         flexDirection: "column",
@@ -297,25 +334,49 @@ export default function ActiveTrialPill() {
         </div>
       )}
 
-      <button
-        type="button"
-        onClick={() => setExpanded((prev) => !prev)}
-        className="ds-focusable"
-        style={{
-          minHeight: "44px",
-          padding: "0.45rem 0.9rem",
-          borderRadius: "9999px",
-          border: "1px solid var(--ds-accent-border)",
-          backgroundColor: "var(--ds-card)",
-          color: "var(--ds-accent)",
-          fontWeight: 700,
-          fontSize: "0.82rem",
-          boxShadow: "var(--ds-shadow-md)",
-          cursor: "pointer",
-        }}
-      >
-        {pillLabel}
-      </button>
+      <div style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
+        <button
+          type="button"
+          onClick={() => setExpanded((prev) => !prev)}
+          className="ds-focusable"
+          style={{
+            minHeight: isMobileViewport ? "34px" : "42px",
+            padding: isMobileViewport ? "0.3rem 0.7rem" : "0.45rem 0.9rem",
+            borderRadius: "9999px",
+            border: "1px solid var(--ds-accent-border)",
+            backgroundColor: "var(--ds-card)",
+            color: "var(--ds-accent)",
+            fontWeight: 700,
+            fontSize: isMobileViewport ? "0.74rem" : "0.82rem",
+            boxShadow: "var(--ds-shadow-md)",
+            cursor: "pointer",
+          }}
+        >
+          {pillLabel}
+        </button>
+        {isMobileViewport && !expanded && (
+          <button
+            type="button"
+            onClick={() => setDismissed(true)}
+            aria-label="Ẩn tạm đồng hồ phút học"
+            className="ds-focusable"
+            style={{
+              width: "28px",
+              height: "28px",
+              borderRadius: "9999px",
+              border: "1px solid var(--ds-border)",
+              backgroundColor: "var(--ds-card)",
+              color: "var(--ds-text-muted)",
+              fontSize: "0.72rem",
+              fontWeight: 800,
+              cursor: "pointer",
+              boxShadow: "var(--ds-shadow-sm)",
+            }}
+          >
+            ✕
+          </button>
+        )}
+      </div>
     </div>
   );
 }

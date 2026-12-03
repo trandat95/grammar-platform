@@ -175,8 +175,8 @@ export default function AccountProfileCard({
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
               <span style={{ fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>{currentUser.name}</span>
-              <Badge tone={effectiveRole === "ADMIN" ? "danger" : hasVip ? "success" : "neutral"} icon={effectiveRole === "ADMIN" ? "shield" : hasVip ? "crown" : "user"} isLight={isLight}>
-                {effectiveRole === "ADMIN" ? "ADMIN" : hasVip ? "VIP" : "FREE"}
+              <Badge tone={effectiveRole === "ADMIN" ? "danger" : effectiveRole === "TRIAL_200M" ? "accent" : hasVip ? "success" : "neutral"} icon={effectiveRole === "ADMIN" ? "shield" : hasVip ? "crown" : "user"} isLight={isLight}>
+                {effectiveRole === "ADMIN" ? "ADMIN" : effectiveRole === "TRIAL_200M" ? "TRIAL 200P" : hasVip ? "VIP" : "FREE"}
               </Badge>
             </div>
             <div style={{ fontSize: "0.78rem", color: T.textSecondary, marginTop: "0.1rem" }}>{currentUser.email}</div>
@@ -213,8 +213,14 @@ export default function AccountProfileCard({
               {subStatusLabel}
             </Badge>
           ) : (
-            <Badge tone={hasVip ? "success" : "neutral"} isLight={isLight}>
-              {effectiveRole === "ADMIN" ? "Quản trị viên hệ thống" : hasVip ? "VIP Đặc quyền" : "Gói Miễn Phí"}
+            <Badge tone={effectiveRole === "TRIAL_200M" ? "accent" : hasVip ? "success" : "neutral"} isLight={isLight}>
+              {effectiveRole === "ADMIN"
+                ? "Quản trị viên hệ thống"
+                : effectiveRole === "TRIAL_200M"
+                ? "Dùng thử 200 phút VIP (0đ)"
+                : hasVip
+                ? "VIP Đặc quyền"
+                : "Gói Miễn Phí"}
             </Badge>
           )}
         </div>
@@ -267,6 +273,15 @@ export default function AccountProfileCard({
                 )}
               </div>
             </div>
+          </div>
+        ) : effectiveRole === "TRIAL_200M" ? (
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.65rem", flexWrap: "wrap" }}>
+            <div style={{ fontSize: "0.78rem", color: T.textSecondary, lineHeight: 1.5 }}>
+              Bạn đang trong <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP (0đ). Hết 200 phút sẽ tự về gói Miễn phí; mua gói VIP sớm để bảo lưu phút dư và học không giới hạn.
+            </div>
+            <Button size="sm" variant="primary" icon="hub-vip" isLight={isLight} onClick={onOpenVipHub}>
+              Xem gói VIP
+            </Button>
           </div>
         ) : hasVip ? (
           <Alert tone="success" isLight={isLight}>

@@ -390,6 +390,8 @@ export default function MonetizationHub({
   } = data;
 
   const hasVip = Boolean(entitlement.hasVipAccess);
+  const isTrial200m = Boolean(entitlement.effectiveRole === "TRIAL_200M" || (!entitlement.subscription && entitlement.activeTrial?.remainingMinutes > 0 && hasVip));
+  const hasPaidVip = hasVip && !isTrial200m;
   const sub = entitlement.subscription;
 
   const requireGuestAuth = () => {
@@ -456,22 +458,25 @@ export default function MonetizationHub({
         <HeroBannerVisual kind="vip" webpSrc={BANNER_PATHS.vip} />
         <div className="ge-hero-banner-content ge-hero-banner-content--safe" style={{ display: "flex", flexDirection: "column", gap: "0.55rem" }}>
           <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
-            <Badge tone={hasVip ? "success" : "accent"} icon={hasVip ? "crown" : "user"} isLight={isLight}>
-              {hasVip ? `${entitlement.effectiveRole} ACTIVE` : "GÓI FREE • NÂNG CẤP HỆ THỐNG HỌC TẬP VIP"}
+            <Badge tone={hasPaidVip ? "success" : "accent"} icon={hasVip ? "crown" : "user"} isLight={isLight}>
+              {hasPaidVip
+                ? "THÀNH VIÊN VIP ĐANG HOẠT ĐỘNG"
+                : isTrial200m
+                ? `ĐANG DÙNG THỬ 200 PHÚT VIP (0Đ)`
+                : "GÓI MIỄN PHÍ • NÂNG CẤP HỆ THỐNG HỌC TẬP VIP"}
             </Badge>
-            {!guestMode && segment?.segment && (
-              <Badge tone="neutral" isLight={isLight}>
-                Phân khúc: {segment.segment}
-              </Badge>
-            )}
           </div>
           <h1 style={{ margin: 0, fontSize: "1.22rem", fontWeight: 800, color: T.textHeading }}>
-            {hasVip
-              ? "Bạn đang sở hữu Toàn quyền Hệ thống Ngữ pháp Cá nhân hóa VIP"
-              : "Đầu tư Hệ thống Cải thiện Ngữ pháp Cá nhân hóa Toàn Diện"}
+            {hasPaidVip
+              ? "Bạn đang sở hữu Toàn quyền Hệ thống Ngữ pháp & TOEIC VIP"
+              : isTrial200m
+              ? "Bạn đang trải nghiệm 200 phút đầu VIP miễn phí — Nâng cấp để học không giới hạn"
+              : "Đầu tư Hệ thống Cải thiện Ngữ pháp & TOEIC Cá nhân hóa Toàn Diện"}
           </h1>
           <p style={{ margin: 0, fontSize: "0.86rem", color: T.textSecondary, lineHeight: 1.55 }}>
-            <strong>{psychology.progressHighlight}</strong> {psychology.personalizedHook}
+            {isTrial200m
+              ? "Mua gói VIP sớm sẽ bảo lưu toàn bộ phút trải nghiệm dư, mở khóa không giới hạn 2.939 câu Ngữ pháp, 20 Đề TOEIC & AI Study Coach."
+              : <><strong>{psychology.progressHighlight}</strong> {psychology.personalizedHook}</>}
           </p>
           <div className="ge-mobile-hide-note" style={{ fontSize: "0.78rem", color: T.textMuted }}>
             {psychology.goalGradientHint} • {psychology.selfDeterminationNote}
@@ -547,7 +552,7 @@ export default function MonetizationHub({
           const isYearly = p.billing_cycle === "yearly" || p.code === "VIP_YEARLY";
           const isLifetime = p.billing_cycle === "lifetime" || String(p.code || "").includes("LIFETIME");
           const isQuarterly = p.billing_cycle === "quarterly" || String(p.code || "").includes("QUARTER");
-          const displayCompareAt = isYearly && Number(p.compare_at_vnd) === 1188000 ? 468000 : Number(p.compare_at_vnd || 0);
+          const displayCompareAt = Number(p.compare_at_vnd || 0);
           const perMonth = isYearly
             ? Math.round(p.price_vnd / 12)
             : isQuarterly
@@ -1264,7 +1269,11 @@ export default function MonetizationHub({
                 <div style={{ display: "flex", gap: "0.5rem", alignItems: "flex-end" }}>
                   <div style={{ flex: 1 }}>
                     <Input
-                      label="Mã ưu đãi (Thử WELCOME15 hoặc STUDENT20):"
+                      label={
+                        Number(selectedPlan?.price_vnd || 0) >= 50000
+                          ? "Mã ưu đãi (Thử WELCOME15 hoặc STUDENT20):"
+                          : "Mã ưu đãi (áp dụng cho gói từ 50.000đ trở lên):"
+                      }
                       isLight={isLight}
                       value={couponInput}
                       onChange={(e) => setCouponInput(e.target.value)}

@@ -72,10 +72,10 @@ export default async function handler(req, res) {
         return res.status(200).json({
           success: true,
           guestMode: true,
-          xpState: calculateLevelProgress(50),
+          xpState: calculateLevelProgress(0),
           streakState: {
-            current_streak: 1,
-            longest_streak: 1,
+            current_streak: 0,
+            longest_streak: 0,
             freeze_tokens: 1,
             last_qualified_date: getLocalDateKey(new Date(), tzOffset),
             active_dates_30d: [getLocalDateKey(new Date(), tzOffset)],
