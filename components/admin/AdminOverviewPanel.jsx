@@ -70,23 +70,41 @@ export default function AdminOverviewPanel({
             {data?.generatedAt ? `Cập nhật lúc: ${new Date(data.generatedAt).toLocaleString("vi-VN")} • Edge Cache 30s` : "Đang kết nối Supabase Telemetry..."}
           </div>
         </div>
-        <button
-          type="button"
-          onClick={loadOverview}
-          disabled={loading}
-          style={{
-            backgroundColor: T.accentBg,
-            border: `1px solid ${T.accentBorder}`,
-            color: T.accent,
-            borderRadius: "8px",
-            padding: "0.42rem 0.85rem",
-            fontSize: "0.78rem",
-            fontWeight: "700",
-            cursor: loading ? "wait" : "pointer",
-          }}
-        >
-          {loading ? "Đang tải..." : "↻ Làm mới Metrics"}
-        </button>
+        <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+          <a
+            href="/admin/seo-agent"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              backgroundColor: T.accent,
+              color: T.textOnAccent || "var(--ds-text-on-accent)",
+              borderRadius: "8px",
+              padding: "0.42rem 0.85rem",
+              fontSize: "0.78rem",
+              fontWeight: "700",
+              textDecoration: "none",
+            }}
+          >
+            SEO Chief Console →
+          </a>
+          <button
+            type="button"
+            onClick={loadOverview}
+            disabled={loading}
+            style={{
+              backgroundColor: T.accentBg,
+              border: `1px solid ${T.accentBorder}`,
+              color: T.accent,
+              borderRadius: "8px",
+              padding: "0.42rem 0.85rem",
+              fontSize: "0.78rem",
+              fontWeight: "700",
+              cursor: loading ? "wait" : "pointer",
+            }}
+          >
+            {loading ? "Đang tải..." : "↻ Làm mới Metrics"}
+          </button>
+        </div>
       </div>
 
       {error && (
