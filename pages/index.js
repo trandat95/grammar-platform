@@ -57,12 +57,18 @@ import { StorageAdapter } from "../lib/sync/indexed-db";
 import SyncStatusIndicator from "../components/sync/SyncStatusIndicator";
 import { getThemeTokens } from "../lib/tokens/design-tokens";
 import { speechService } from "../lib/audio/speech.service";
-import StructuredExplanation from "../components/explanation/StructuredExplanation";
+const StructuredExplanation = dynamic(() => import("../components/explanation/StructuredExplanation"), { ssr: false });
 import RemedialRecommendationCard from "../components/learning/RemedialRecommendationCard";
 import AcademicRichText, { stripMarkdownFormatting } from "../components/learning/AcademicRichText";
 import AcademicSectionBody from "../components/learning/AcademicSectionBody";
-import GamificationHub, { prefetchGamificationData } from "../components/gamification/GamificationHub";
-import MonetizationHub, { prefetchMonetizationData, invalidateMonetizationClientCache } from "../components/monetization/MonetizationHub";
+const GamificationHub = dynamic(() => import("../components/gamification/GamificationHub"), { ssr: false });
+const MonetizationHub = dynamic(() => import("../components/monetization/MonetizationHub"), { ssr: false });
+const prefetchGamificationData = (args) =>
+  import("../components/gamification/GamificationHub").then((m) => m.prefetchGamificationData?.(args)).catch(() => {});
+const prefetchMonetizationData = (args) =>
+  import("../components/monetization/MonetizationHub").then((m) => m.prefetchMonetizationData?.(args)).catch(() => {});
+const invalidateMonetizationClientCache = () =>
+  import("../components/monetization/MonetizationHub").then((m) => m.invalidateMonetizationClientCache?.()).catch(() => {});
 import AppShell2026 from "../components/ui-2026/AppShell2026";
 import GrammarProLogo from "../components/ui-2026/GrammarProLogo";
 import FocusTrapModal2026 from "../components/ui-2026/FocusTrapModal2026";
@@ -74,7 +80,7 @@ import { BANNER_PATHS, CHAPTER_ICON_MAP, MASCOT_PATHS, OBJECT_3D_PATHS } from ".
 import { emitLearningAnalyticsEvent, M47_ANALYTICS_EVENTS } from "../lib/learning/behavioral-engine";
 import { migrateQuestionExplanation } from "../lib/explanation/explanation.migrator";
 import { generateRemedialRecommendation } from "../lib/explanation/remedial-engine";
-import QuestionRenderer from "../components/question-engine/QuestionRenderer";
+const QuestionRenderer = dynamic(() => import("../components/question-engine/QuestionRenderer"), { ssr: false });
 import { resolveQuestionPresentation, QUESTION_MODES } from "../components/question-engine/resolver/QuestionTypeResolver";
 
 // Milestone 2.11.6: Code-split secondary heavy workspaces & modals out of the initial Homepage JS bundle
