@@ -12,6 +12,7 @@ const nextConfig = {
       "/sitemap.xml": [
         "./data/ui/preview_data.json",
         "./data/toeic/flashcards_lite.json",
+        "./data/seo/blog_posts.json",
       ],
       "/tu-vung-toeic/[slug]": [
         "./data/toeic/flashcards_lite.json",

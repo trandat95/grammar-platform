@@ -36,6 +36,8 @@ const PUBLIC_SEO_PAGES = [
   "pages/cong-cu/phan-tich-cau.js",
   "pages/top-loi-ngu-phap-nguoi-viet.js",
   "pages/lich-thi-toeic.js",
+  "pages/bai-viet/index.js",
+  "pages/bai-viet/[slug].js",
 ];
 
 const OTHER_PUBLIC_FILES = [
@@ -46,6 +48,7 @@ const OTHER_PUBLIC_FILES = [
   "components/layout/PublicSeoLayout.jsx",
   "components/browser/InAppHandoffBanner.jsx",
   "components/monetization/ActiveTrialPill.jsx",
+  "data/seo/blog_posts.json",
 ];
 
 const HEX_COLOR_REGEX = /#[0-9a-fA-F]{3,8}\b/g;

@@ -1,3 +1,4 @@
+import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
@@ -22,7 +23,9 @@ export async function getStaticProps({ params }) {
   return { props: data };
 }
 
-export default function MockExamSeoPage({ exam, prevExam, nextExam, siblingExams }) {
+export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, nextExam, siblingExams }) {
+  const [selected, setSelected] = useState({});
+
   const pagePath = `/de-thi-toeic/${exam.slug}`;
   const breadcrumbs = [
     { name: "20 Đề Mô phỏng TOEIC", path: "/de-thi-toeic" },
@@ -98,6 +101,94 @@ export default function MockExamSeoPage({ exam, prevExam, nextExam, siblingExams
             </Link>
           </div>
         </header>
+
+        {sampleQuestions.length > 0 && (
+          <section style={cardStyle}>
+            <span style={badgeStyle}>XEM TRƯỚC & THỬ SỨC NGAY · KHÔNG CẦN TÀI KHOẢN</span>
+            <h2 style={h2Style}>3 Câu Part 5 trích từ {exam.shortTitle}</h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+              {sampleQuestions.map((q) => {
+                const picked = selected[q.number] || "";
+                const isRight = picked && picked === q.correctAnswer;
+                return (
+                  <div
+                    key={q.number}
+                    style={{
+                      padding: "1.1rem",
+                      borderRadius: "var(--ds-radius-lg, 12px)",
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
+                    }}
+                  >
+                    <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-accent)", marginBottom: "0.35rem" }}>
+                      Câu {q.number} · Part 5
+                    </div>
+                    <p style={{ margin: "0 0 0.85rem", fontSize: "0.98rem", fontWeight: 600, color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                      {q.stem}
+                    </p>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "0.5rem" }}>
+                      {["A", "B", "C", "D"].map((optKey) => {
+                        const isChosen = picked === optKey;
+                        const isAnswer = picked && optKey === q.correctAnswer;
+                        return (
+                          <button
+                            key={optKey}
+                            type="button"
+                            onClick={() => setSelected((prev) => ({ ...prev, [q.number]: optKey }))}
+                            className="ds-focusable"
+                            style={{
+                              minHeight: "44px",
+                              padding: "0.5rem 0.75rem",
+                              borderRadius: "var(--ds-radius-md, 8px)",
+                              border: isAnswer || isChosen ? "2px solid var(--ds-accent)" : "1px solid var(--ds-border)",
+                              backgroundColor: isAnswer ? "var(--ds-accent-bg)" : "var(--ds-card)",
+                              color: "var(--ds-text-heading)",
+                              textAlign: "left",
+                              fontSize: "0.9rem",
+                              fontWeight: isAnswer || isChosen ? 700 : 500,
+                              cursor: "pointer",
+                            }}
+                          >
+                            <strong>({optKey})</strong> {q.options[optKey]}
+                          </button>
+                        );
+                      })}
+                    </div>
+
+                    {picked && (
+                      <div
+                        style={{
+                          marginTop: "0.85rem",
+                          padding: "0.8rem 1rem",
+                          borderRadius: "var(--ds-radius-md, 8px)",
+                          backgroundColor: "var(--ds-card)",
+                          borderLeft: "4px solid var(--ds-accent)",
+                          fontSize: "0.88rem",
+                          lineHeight: 1.6,
+                        }}
+                      >
+                        <div style={{ fontWeight: 700, color: "var(--ds-text-heading)", marginBottom: "0.25rem" }}>
+                          {isRight ? "Chính xác!" : "Chưa chính xác."} Đáp án đúng:{" "}
+                          <span style={{ color: "var(--ds-accent)" }}>({q.correctAnswer}) {q.options[q.correctAnswer]}</span>
+                        </div>
+                        {q.keyClue && (
+                          <div style={{ color: "var(--ds-text-secondary)" }}>
+                            <strong>Từ khóa nhận diện:</strong> {q.keyClue}
+                          </div>
+                        )}
+                        {q.explanationVi && (
+                          <div style={{ color: "var(--ds-text-secondary)" }}>
+                            <strong>Giải thích:</strong> {q.explanationVi}
+                          </div>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
 
         <section style={cardStyle}>
           <h2 style={h2Style}>Cấu trúc 7 phần & Trọng tâm ôn luyện</h2>

@@ -86,6 +86,9 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             <Link href="/cong-cu/phan-tich-cau" className="ds-focusable" style={navLinkStyle}>
               Bóc tách câu
             </Link>
+            <Link href="/bai-viet" className="ds-focusable" style={navLinkStyle}>
+              Bài viết
+            </Link>
             <Link href="/bang-gia" className="ds-focusable" style={navLinkStyle}>
               Bảng giá
             </Link>

@@ -2,6 +2,7 @@ import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
 import { getAllVocabModuleSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
+import { getAllBlogSlugs } from "../lib/seo/blog-loader";
 
 /**
  * Milestone 6.1 + 6.2: Dynamic XML Sitemap (SSR with 24h Vercel Edge Cache)
@@ -72,8 +73,17 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  const blogRoutes = [
+    { path: "/bai-viet", changefreq: "weekly", priority: "0.8" },
+    ...getAllBlogSlugs().map((slug) => ({
+      path: `/bai-viet/${slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+    })),
+  ];
+
   const xml = generateSitemapXml(
-    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes],
+    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes, ...blogRoutes],
     CONTENT_LASTMOD
   );
 

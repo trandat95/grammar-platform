@@ -15,12 +15,12 @@ import AcademicRichText, { stripMarkdownFormatting } from "../components/learnin
 import AcademicSectionBody from "../components/learning/AcademicSectionBody";
 import { buildAdaptiveQuestionSet } from "../lib/learning/adaptive-question-engine";
 import GamificationHub, { prefetchGamificationData } from "../components/gamification/GamificationHub";
-import LeaderboardPanel from "../components/gamification/LeaderboardPanel";
 import MonetizationHub, { prefetchMonetizationData, invalidateMonetizationClientCache } from "../components/monetization/MonetizationHub";
 import AppShell2026 from "../components/ui-2026/AppShell2026";
 import GrammarProLogo from "../components/ui-2026/GrammarProLogo";
-import AiPowerShowcase2026 from "../components/ui-2026/AiPowerShowcase2026";
 import FocusTrapModal2026 from "../components/ui-2026/FocusTrapModal2026";
+const LeaderboardPanel = dynamic(() => import("../components/gamification/LeaderboardPanel"), { ssr: false });
+const AiPowerShowcase2026 = dynamic(() => import("../components/ui-2026/AiPowerShowcase2026"), { ssr: false });
 import KitIcon from "../components/ui-2026/KitIcon";
 import { FeatureCardVisual, HeroBannerVisual, SectionCardWatermark } from "../components/ui-2026/EditorialArtwork";
 import { BANNER_PATHS, CHAPTER_ICON_MAP, MASCOT_PATHS, OBJECT_3D_PATHS } from "../components/ui-2026/assetMap";
@@ -8626,6 +8626,7 @@ export default function Home() {
               <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bóc tách câu</a>
               <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Top 15 Bẫy Ngữ pháp</a>
               <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Lịch thi TOEIC</a>
+              <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bài viết</a>
               <a href="/bang-gia" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bảng giá VIP</a>
               <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Về chúng tôi</a>
               <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Bảo mật</a>

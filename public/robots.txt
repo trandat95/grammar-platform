@@ -11,6 +11,7 @@ Allow: /dieu-khoan
 Allow: /bao-mat
 Allow: /lich-thi-toeic
 Allow: /top-loi-ngu-phap-nguoi-viet
+Allow: /bai-viet
 Disallow: /api/
 Disallow: /admin
 Disallow: /checkout
