@@ -1,8 +1,32 @@
 import Head from "next/head";
 import dynamic from "next/dynamic";
 import { useState, useEffect, useMemo, useRef } from "react";
-import previewData from "../data/ui/preview_data.json";
+import previewIndex from "../data/ui/preview_index.json";
 import quizTopicsMeta from "../data/ui/quiz_topics_meta.json";
+
+// Milestone M7.2: Singleton on-demand lazy-loader for preview_data.json (1.39 MB) — NEVER preloaded on Dashboard
+let cachedPreviewData = null;
+let inflightPreviewDataPromise = null;
+
+async function loadPreviewDataOnce() {
+  if (cachedPreviewData) return cachedPreviewData;
+  if (!inflightPreviewDataPromise) {
+    inflightPreviewDataPromise = import("../data/ui/preview_data.json")
+      .then((mod) => {
+        const data = mod?.default || mod;
+        if (!data || !Array.isArray(data.chapters)) {
+          throw new Error("Dữ liệu bài học ngữ pháp không hợp lệ.");
+        }
+        cachedPreviewData = data;
+        return cachedPreviewData;
+      })
+      .catch((err) => {
+        inflightPreviewDataPromise = null;
+        throw err;
+      });
+  }
+  return inflightPreviewDataPromise;
+}
 
 // Milestone M7.1: Singleton lazy-loader for quiz_bank.json (3.69 MB) — only loaded when user opens Quiz
 let cachedQuizBank = null;
@@ -339,15 +363,49 @@ export default function Home() {
   const [vocabModalOpen, setVocabModalOpen] = useState(false);
   const [vocabSearchFilter, setVocabSearchFilter] = useState("");
 
-  // Study View State
-  const [selectedChapterId, setSelectedChapterId] = useState(previewData.chapters[0]?.id || "");
+  // Study View State (Milestone M7.2: starts with 16.8 KB previewIndex, upgrades on-demand when entering Study)
+  const [previewData, setPreviewData] = useState(() => cachedPreviewData || previewIndex);
+  const [isPreviewDataFull, setIsPreviewDataFull] = useState(() => Boolean(cachedPreviewData));
+  const [previewDataLoading, setPreviewDataLoading] = useState(false);
+  const [previewDataError, setPreviewDataError] = useState("");
+
+  const ensurePreviewDataLoaded = async () => {
+    if (cachedPreviewData) {
+      if (!isPreviewDataFull) {
+        setPreviewData(cachedPreviewData);
+        setIsPreviewDataFull(true);
+      }
+      return cachedPreviewData;
+    }
+    setPreviewDataError("");
+    setPreviewDataLoading(true);
+    try {
+      const full = await loadPreviewDataOnce();
+      setPreviewData(full);
+      setIsPreviewDataFull(true);
+      return full;
+    } catch (err) {
+      setPreviewDataError(err?.message || "Không thể tải nội dung chi tiết bài học. Vui lòng thử lại.");
+      return null;
+    } finally {
+      setPreviewDataLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    if (currentView === "study" && !isPreviewDataFull) {
+      ensurePreviewDataLoaded();
+    }
+  }, [currentView, isPreviewDataFull]);
+
+  const [selectedChapterId, setSelectedChapterId] = useState(previewIndex.chapters[0]?.id || "");
   const selectedChapter = useMemo(
     () => previewData.chapters.find((c) => c.id === selectedChapterId) || previewData.chapters[0],
-    [selectedChapterId]
+    [previewData, selectedChapterId]
   );
 
   const [selectedLessonId, setSelectedLessonId] = useState(
-    previewData.chapters[0]?.lessons[0]?.id || ""
+    previewIndex.chapters[0]?.lessons[0]?.id || ""
   );
   const selectedLesson = useMemo(() => {
     if (!selectedChapter?.lessons?.length) return null;
@@ -359,13 +417,13 @@ export default function Home() {
   }, [currentView, selectedChapter?.id, selectedLesson?.id]);
 
   useEffect(() => {
-    if (selectedLesson?.id) {
+    if (isPreviewDataFull && selectedLesson?.id) {
       StorageAdapter.cacheLessonData(selectedLesson.id, {
         chapterId: selectedChapter?.id,
         lesson: selectedLesson,
       }).catch(() => {});
     }
-  }, [selectedLesson?.id, selectedChapter?.id]);
+  }, [isPreviewDataFull, selectedLesson?.id, selectedChapter?.id]);
 
   const [activeTab, setActiveTab] = useState("theory"); // 'theory' | 'exercises'
   const [chapterSearch, setChapterSearch] = useState("");
@@ -6580,6 +6638,62 @@ export default function Home() {
                   </div>
                 </div>
               </div>
+
+              {/* Milestone M7.2: On-Demand Lesson Content Loading & Retry Banner */}
+              {previewDataLoading && (
+                <div
+                  role="status"
+                  style={{
+                    backgroundColor: T.card,
+                    border: `1px solid ${T.border}`,
+                    borderRadius: "10px",
+                    padding: "1.5rem",
+                    marginBottom: "1.5rem",
+                    textAlign: "center",
+                    color: T.textMuted,
+                    fontSize: "0.92rem",
+                    fontWeight: 600,
+                  }}
+                >
+                  Đang tải nội dung chi tiết bài học...
+                </div>
+              )}
+
+              {previewDataError && !previewDataLoading && (
+                <div
+                  role="alert"
+                  style={{
+                    backgroundColor: T.card,
+                    border: "1px solid var(--ds-danger)",
+                    borderRadius: "10px",
+                    padding: "1.25rem 1.5rem",
+                    marginBottom: "1.5rem",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    flexWrap: "wrap",
+                    gap: "0.75rem",
+                  }}
+                >
+                  <div style={{ color: T.text, fontSize: "0.9rem", fontWeight: 600 }}>{previewDataError}</div>
+                  <button
+                    type="button"
+                    onClick={() => ensurePreviewDataLoaded()}
+                    style={{
+                      padding: "0.5rem 1rem",
+                      borderRadius: "8px",
+                      border: "none",
+                      backgroundColor: "var(--ds-btn-primary)",
+                      color: "var(--ds-text-on-accent)",
+                      fontWeight: 700,
+                      fontSize: "0.85rem",
+                      cursor: "pointer",
+                    }}
+                  >
+                    Thử lại
+                  </button>
+                </div>
+              )}
 
               {/* TAB 1: THEORY CONTENT (DEEP-DIVE PEDAGOGICAL VIEW) */}
               {activeTab === "theory" && (
