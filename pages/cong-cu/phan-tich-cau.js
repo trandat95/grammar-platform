@@ -135,8 +135,8 @@ export default function PhanTichCauPage() {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Bóc tách câu Tiếng Anh miễn phí (Phân tích từ loại & Cấu trúc) | GrammarPro"
-        description="Công cụ bóc tách câu tiếng Anh miễn phí không cần đăng nhập: dán câu để nghe đọc chuẩn Mỹ, gắn nhãn từ loại từng từ và nhận diện cấu trúc ngữ pháp (Bị động, Điều kiện, Mệnh đề quan hệ)."
+        title="Bóc tách câu Tiếng Anh miễn phí | GrammarPro"
+        description="Công cụ bóc tách câu tiếng Anh miễn phí: dán câu để nghe đọc chuẩn Mỹ, gắn nhãn từ loại từng từ và nhận diện cấu trúc ngữ pháp ngay."
         path="/cong-cu/phan-tich-cau"
         jsonLd={jsonLd}
       />

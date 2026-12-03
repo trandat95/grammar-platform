@@ -1,47 +1,23 @@
-import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import { getVocabHubData } from "../../lib/seo/vocab-loader";
+import { getVocabHubSummary } from "../../lib/seo/vocab-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
-  const hub = getVocabHubData();
+  const hub = getVocabHubSummary();
   return {
     props: { hub },
   };
 }
 
 export default function TuVungToeicHubPage({ hub }) {
-  const [query, setQuery] = useState("");
-  const [selectedModule, setSelectedModule] = useState("ALL");
-  const norm = query.trim().toLowerCase();
-
-  const filteredModules = (hub.modules || [])
-    .filter((m) => selectedModule === "ALL" || m.moduleId === selectedModule)
-    .map((m) => {
-      if (!norm) return m;
-      const topics = m.topics
-        .map((t) => ({
-          ...t,
-          words: t.words.filter(
-            (w) =>
-              w.word.toLowerCase().includes(norm) ||
-              w.meaningVi.toLowerCase().includes(norm) ||
-              t.topicNameVi.toLowerCase().includes(norm)
-          ),
-        }))
-        .filter((t) => t.words.length > 0);
-      return { ...m, topics };
-    })
-    .filter((m) => m.topics.length > 0);
-
   const breadcrumbs = [{ name: "1.000 Từ vựng TOEIC", path: "/tu-vung-toeic" }];
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "1.000 Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC (FSRS-4.5)",
+      name: "1.000 Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC (10 Nhóm)",
       description:
-        "Trọn bộ 1.000 từ vựng tiếng Anh công sở và luyện thi TOEIC chia theo 10 nhóm chủ đề lớn và 50 chủ điểm nhỏ, kèm phiên âm IPA, collocation, ví dụ song ngữ và bài điền từ.",
+        "Học 1.000 từ vựng TOEIC cốt lõi chia theo 10 nhóm và 50 chủ đề: IPA, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5.",
       path: "/tu-vung-toeic",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -50,8 +26,8 @@ export default function TuVungToeicHubPage({ hub }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="1.000 Từ vựng TOEIC & Tiếng Anh Công sở (50 Chủ đề) | GrammarPro"
-        description="Tra cứu và học 1.000 từ vựng TOEIC cốt lõi chia theo 10 nhóm và 50 chủ đề: phiên âm IPA, nghĩa tiếng Việt, cụm từ đi kèm (collocation), ví dụ song ngữ và ôn giãn cách FSRS-4.5."
+        title="1.000 Từ vựng TOEIC (10 Nhóm · 50 Chủ đề) | GrammarPro"
+        description="Học 1.000 từ vựng TOEIC cốt lõi chia theo 10 nhóm chủ đề: phiên âm IPA, nghĩa sát ngữ cảnh, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5."
         path="/tu-vung-toeic"
         jsonLd={jsonLd}
       />
@@ -63,113 +39,91 @@ export default function TuVungToeicHubPage({ hub }) {
           </span>
           <h1 style={h1Style}>1.000 Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC</h1>
           <p style={leadStyle}>
-            Mỗi từ vựng có phiên âm IPA, nghĩa sát ngữ cảnh công sở, collocation, câu ví dụ song ngữ và bài điền từ tự kiểm tra ngay trên trang — hỗ trợ lưu vào bộ Flashcard FSRS-4.5 để ôn đúng lúc sắp quên.
+            Chọn 1 trong 10 nhóm chủ đề bên dưới để học trọn bộ 100 từ mỗi nhóm kèm phiên âm IPA, collocation, ví dụ song ngữ và bài điền từ tự kiểm tra ngay trên trang.
           </p>
 
-          <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>
-            <input
-              type="search"
-              value={query}
-              onChange={(e) => setQuery(e.target.value)}
-              placeholder="Tìm từ vựng tiếng Anh, nghĩa tiếng Việt hoặc chủ đề..."
-              aria-label="Tìm kiếm từ vựng TOEIC"
-              className="ds-focusable"
-              style={{
-                flex: "1 1 260px",
-                minHeight: "44px",
-                padding: "0.55rem 0.9rem",
-                borderRadius: "var(--ds-radius-lg, 12px)",
-                border: "1px solid var(--ds-border)",
-                backgroundColor: "var(--ds-bg-elevated)",
-                color: "var(--ds-text)",
-                fontSize: "0.95rem",
-              }}
-            />
+          <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
             <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
               Mở bộ Flashcard FSRS-4.5
             </Link>
-          </div>
-
-          <div style={{ marginTop: "1rem", display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
-            <button
-              type="button"
-              onClick={() => setSelectedModule("ALL")}
-              className="ds-focusable"
-              style={selectedModule === "ALL" ? chipActiveStyle : chipStyle}
-            >
-              Tất cả ({hub.totalModules})
-            </button>
-            {hub.modules.map((m) => (
-              <button
-                key={m.moduleId}
-                type="button"
-                onClick={() => setSelectedModule(m.moduleId)}
-                className="ds-focusable"
-                style={selectedModule === m.moduleId ? chipActiveStyle : chipStyle}
-              >
-                {m.moduleId}: {m.moduleNameVi}
-              </button>
-            ))}
+            <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
+              Xem 53 Bài Ngữ pháp
+            </Link>
           </div>
         </header>
 
-        {filteredModules.map((mod) => (
-          <section key={mod.moduleId} style={cardStyle}>
-            <span style={badgeStyle}>
-              {mod.moduleId} · {mod.wordCount} TỪ
-            </span>
-            <h2 style={h2Style}>
-              {mod.moduleNameVi}
-              {mod.moduleNameEn ? (
-                <span style={{ fontWeight: 500, fontSize: "0.95rem", color: "var(--ds-text-secondary)", marginLeft: "0.5rem" }}>
-                  ({mod.moduleNameEn})
-                </span>
-              ) : null}
-            </h2>
-
-            <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginTop: "1rem" }}>
-              {mod.topics.map((topic) => (
-                <div key={topic.topicId}>
-                  <h3 style={{ margin: "0 0 0.6rem", fontSize: "1rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
-                    {topic.topicNameVi}
-                    {topic.topicNameEn ? (
-                      <span style={{ fontWeight: 500, fontSize: "0.85rem", color: "var(--ds-text-secondary)", marginLeft: "0.4rem" }}>
-                        · {topic.topicNameEn}
-                      </span>
-                    ) : null}
-                  </h3>
-                  <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
-                    {topic.words.map((w) => (
-                      <Link
-                        key={w.slug}
-                        href={`/tu-vung-toeic/${w.slug}`}
-                        className="ds-focusable"
-                        style={{
-                          display: "inline-flex",
-                          alignItems: "center",
-                          gap: "0.4rem",
-                          minHeight: "40px",
-                          padding: "0.35rem 0.75rem",
-                          borderRadius: "var(--ds-radius-md, 8px)",
-                          backgroundColor: "var(--ds-bg-elevated)",
-                          border: "1px solid var(--ds-border)",
-                          textDecoration: "none",
-                          fontSize: "0.88rem",
-                          color: "var(--ds-text)",
-                        }}
-                      >
-                        <strong style={{ color: "var(--ds-text-heading)" }}>{w.word}</strong>
-                        {w.partOfSpeech && (
-                          <span style={{ fontSize: "0.78rem", color: "var(--ds-accent)" }}>{w.partOfSpeech}</span>
-                        )}
-                      </Link>
-                    ))}
-                  </div>
+        <section
+          aria-label="10 nhóm chủ đề từ vựng TOEIC"
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",
+            gap: "1rem",
+          }}
+        >
+          {hub.modules.map((mod) => (
+            <div key={mod.moduleId} style={cardStyle}>
+              <span style={badgeStyle}>
+                {mod.moduleId} · {mod.wordCount} TỪ
+              </span>
+              <h2 style={h2Style}>
+                <Link
+                  href={`/tu-vung-toeic/nhom/${mod.slug}`}
+                  className="ds-focusable"
+                  style={{ color: "var(--ds-text-heading)", textDecoration: "none" }}
+                >
+                  {mod.moduleNameVi}
+                </Link>
+              </h2>
+              {mod.moduleNameEn && (
+                <div style={{ fontSize: "0.84rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                  {mod.moduleNameEn}
                 </div>
-              ))}
+              )}
+
+              <p style={{ margin: "0.75rem 0", fontSize: "0.85rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
+                <strong>5 chủ đề:</strong> {mod.topicNames.join(" · ")}
+              </p>
+
+              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", marginBottom: "1rem" }}>
+                {mod.sampleWords.map((w) => (
+                  <Link
+                    key={w.slug}
+                    href={`/tu-vung-toeic/${w.slug}`}
+                    className="ds-focusable"
+                    style={{
+                      padding: "0.25rem 0.6rem",
+                      borderRadius: "var(--ds-radius-md, 8px)",
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
+                      fontSize: "0.82rem",
+                      fontWeight: 600,
+                      color: "var(--ds-text)",
+                      textDecoration: "none",
+                    }}
+                  >
+                    {w.word}
+                  </Link>
+                ))}
+              </div>
+
+              <Link
+                href={`/tu-vung-toeic/nhom/${mod.slug}`}
+                className="ds-focusable"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  minHeight: "40px",
+                  fontSize: "0.88rem",
+                  fontWeight: 700,
+                  color: "var(--ds-accent)",
+                  textDecoration: "none",
+                }}
+              >
+                Xem đủ {mod.wordCount} từ nhóm {mod.moduleId} →
+              </Link>
             </div>
-          </section>
-        ))}
+          ))}
+        </section>
       </div>
     </PublicSeoLayout>
   );
@@ -179,7 +133,7 @@ const cardStyle = {
   backgroundColor: "var(--ds-card)",
   border: "1px solid var(--ds-card-border)",
   borderRadius: "var(--ds-radius-xl, 16px)",
-  padding: "1.75rem",
+  padding: "1.5rem",
   boxShadow: "var(--ds-shadow-sm)",
 };
 
@@ -192,7 +146,7 @@ const badgeStyle = {
   color: "var(--ds-accent)",
   fontSize: "0.75rem",
   fontWeight: 700,
-  marginBottom: "0.55rem",
+  marginBottom: "0.5rem",
 };
 
 const h1Style = {
@@ -205,9 +159,10 @@ const h1Style = {
 
 const h2Style = {
   margin: 0,
-  fontSize: "1.2rem",
+  fontSize: "1.15rem",
   fontWeight: 800,
   color: "var(--ds-text-heading)",
+  lineHeight: 1.35,
 };
 
 const leadStyle = {
@@ -231,21 +186,17 @@ const primaryCtaStyle = {
   textDecoration: "none",
 };
 
-const chipStyle = {
-  minHeight: "36px",
-  padding: "0.3rem 0.7rem",
-  borderRadius: "9999px",
-  border: "1px solid var(--ds-border)",
+const secondaryCtaStyle = {
+  display: "inline-flex",
+  alignItems: "center",
+  justifyContent: "center",
+  minHeight: "44px",
+  padding: "0.6rem 1.2rem",
+  borderRadius: "var(--ds-radius-lg, 12px)",
   backgroundColor: "var(--ds-bg-elevated)",
+  border: "1px solid var(--ds-border)",
   color: "var(--ds-text)",
-  fontSize: "0.8rem",
   fontWeight: 600,
-  cursor: "pointer",
-};
-
-const chipActiveStyle = {
-  ...chipStyle,
-  border: "1px solid var(--ds-accent)",
-  backgroundColor: "var(--ds-accent-bg)",
-  color: "var(--ds-accent)",
+  fontSize: "0.875rem",
+  textDecoration: "none",
 };

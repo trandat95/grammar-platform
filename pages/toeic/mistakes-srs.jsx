@@ -425,6 +425,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
     <>
       <Head>
         <title>Kho 1,000 Flashcard New TOEIC &amp; Ôn Tập FSRS-4.5 | GrammarPro</title>
+        <meta name="robots" content="noindex, follow" />
         <meta
           name="description"
           content="Học 1,000 từ vựng New TOEIC (10 Modules, 50 Chủ đề) với thẻ lật 3D, hình ảnh 4 lớp offline fallback và thuật toán FSRS-4.5."

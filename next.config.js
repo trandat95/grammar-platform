@@ -58,6 +58,15 @@ const nextConfig = {
         ],
       },
       {
+        source: "/toeic/(remediation|milestones|mistakes-srs)(.*)",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
+          },
+        ],
+      },
+      {
         source: "/assets/:path*",
         headers: [
           {

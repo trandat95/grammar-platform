@@ -3191,14 +3191,44 @@ export default function Home() {
   return (
     <div data-theme={isLight ? "light" : "dark"} className={isLight ? "theme-light" : "theme-dark"}>
       <Head>
-        <title>GrammarPro.io.vn — Nền tảng Ngữ pháp Tiếng Anh &amp; Luyện thi TOEIC AI</title>
-        <meta name="description" content="Học Ngữ pháp Tiếng Anh 12 Chuyên đề & Luyện thi TOEIC Thích ứng Data Science tại grammarpro.io.vn" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Google+Sans+Text:wght@400;500;700&family=Google+Sans:wght@400;500;600;700&display=swap"
-          rel="stylesheet"
+        <title key="title">GrammarPro — Ngữ pháp Tiếng Anh &amp; Luyện thi TOEIC AI</title>
+        <meta
+          key="description"
+          name="description"
+          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI. 200 phút đầu dùng đủ VIP miễn phí."
+        />
+        <link key="canonical" rel="canonical" href="https://grammarpro.io.vn/" />
+        <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/" />
+        <meta key="og:title" property="og:title" content="GrammarPro — Ngữ pháp Tiếng Anh & Luyện thi TOEIC AI" />
+        <meta
+          key="og:description"
+          property="og:description"
+          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI."
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "GrammarPro",
+              alternateName: ["GrammarPro.io.vn", "GrammarPro Vietnam"],
+              url: "https://grammarpro.io.vn/",
+              inLanguage: "vi",
+            }),
+          }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "GrammarPro",
+              url: "https://grammarpro.io.vn/",
+              logo: "https://grammarpro.io.vn/apple-touch-icon.png",
+            }),
+          }}
         />
       </Head>
 
@@ -8568,6 +8598,42 @@ export default function Home() {
             </div>
           </div>
         )}
+        <footer
+          aria-label="Thư viện học tập GrammarPro"
+          style={{
+            marginTop: "2.5rem",
+            padding: "1.25rem 1rem 2rem",
+            borderTop: "1px solid var(--ds-border)",
+            fontSize: "0.84rem",
+            color: "var(--ds-text-secondary)",
+          }}
+        >
+          <div
+            style={{
+              maxWidth: "1120px",
+              margin: "0 auto",
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "center",
+              justifyContent: "space-between",
+              gap: "0.75rem",
+            }}
+          >
+            <nav aria-label="Liên kết thư viện học tập" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem 1.1rem" }}>
+              <a href="/ngu-phap" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>53 Bài Ngữ pháp</a>
+              <a href="/tu-vung-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>1.000 Từ vựng TOEIC</a>
+              <a href="/de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>20 Đề Mô phỏng</a>
+              <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bóc tách câu</a>
+              <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Top 15 Bẫy Ngữ pháp</a>
+              <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Lịch thi TOEIC</a>
+              <a href="/bang-gia" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bảng giá VIP</a>
+              <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Về chúng tôi</a>
+              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Bảo mật</a>
+              <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Điều khoản</a>
+            </nav>
+            <span>© 2026 GrammarPro.io.vn</span>
+          </div>
+        </footer>
       </AppShell2026>
     </div>
   );

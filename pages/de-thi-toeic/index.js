@@ -30,8 +30,8 @@ export default function DeThiToeicHubPage({ exams }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="20 Đề Luyện thi Mô phỏng TOEIC Format Mới 2026 (Chấm điểm tự động) | GrammarPro"
-        description="Thi thử 20 đề mô phỏng TOEIC Format Mới 2026 (4.000 câu hỏi): có đồng hồ đếm ngược, chấm điểm tự động, giải thích Sentence X-Ray và phân tích 4 góc phần tư tốc độ × độ chính xác."
+        title="20 Đề Mô phỏng TOEIC Format Mới 2026 | GrammarPro"
+        description="Thi thử 20 đề mô phỏng TOEIC Format Mới 2026 (4.000 câu): chấm điểm tự động, giải thích Sentence X-Ray và phân tích lỗ hổng Error DNA."
         path="/de-thi-toeic"
         jsonLd={jsonLd}
       />

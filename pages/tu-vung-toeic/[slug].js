@@ -41,7 +41,7 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
     { name: card.word, path: pagePath },
   ];
 
-  const metaDescription = `Từ vựng TOEIC "${card.word}" ${card.ipaUs ? `(${card.ipaUs})` : ""} — ${card.meaningVi}. Xem định nghĩa, collocation "${card.collocation || card.word}", ví dụ song ngữ và bài tập điền từ.`;
+  const metaDescription = `Từ vựng TOEIC "${card.word}" ${card.ipaUs ? `(${card.ipaUs})` : ""}: ${card.meaningVi}. Xem collocation, ví dụ song ngữ và bài tập điền từ miễn phí.`.slice(0, 155);
 
   const jsonLd = [
     buildLearningResourceJsonLd({

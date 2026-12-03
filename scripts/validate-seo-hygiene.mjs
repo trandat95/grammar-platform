@@ -29,6 +29,7 @@ const PUBLIC_SEO_PAGES = [
   "pages/ngu-phap/index.js",
   "pages/ngu-phap/[slug].js",
   "pages/tu-vung-toeic/index.js",
+  "pages/tu-vung-toeic/nhom/[moduleId].js",
   "pages/tu-vung-toeic/[slug].js",
   "pages/de-thi-toeic/index.js",
   "pages/de-thi-toeic/[slug].js",

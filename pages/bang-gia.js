@@ -67,8 +67,8 @@ export default function BangGiaPage() {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Bảng giá & Gói VIP — Học Ngữ pháp & Luyện thi TOEIC | GrammarPro"
-        description="Học miễn phí 12 chuyên đề Ngữ pháp Tiếng Anh và nâng cấp gói VIP linh hoạt từ 99.000đ/tháng. Thanh toán VietQR tự kích hoạt trong vài giây, không tự gia hạn."
+        title="Bảng giá & Gói VIP (200 phút đầu 0đ) | GrammarPro"
+        description="200 phút học chủ động đầu tiên dùng đủ VIP miễn phí. Gói VIP từ 99.000đ/tháng, thanh toán VietQR tự kích hoạt, không tự gia hạn."
         path="/bang-gia"
         jsonLd={jsonLd}
       />
