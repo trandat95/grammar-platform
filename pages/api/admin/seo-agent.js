@@ -163,8 +163,8 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "Method Not Allowed" });
   }
 
-  const guard = await verifyAdminWithGuard(req, res, { keyPrefix: "admin_seo_agent" });
-  if (!guard.ok) return;
+  const guard = await verifyAdminWithGuard(req, res, { rateLimitKeyPrefix: "admin_seo_agent" });
+  if (!guard) return;
 
   try {
     if (req.method === "POST") {

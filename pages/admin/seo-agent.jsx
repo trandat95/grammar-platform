@@ -266,9 +266,19 @@ export default function AdminSeoAgentDashboard() {
             <div style={cardStyle}>
               <h2 style={{ margin: "0 0 0.5rem", fontSize: "1.1rem", color: "var(--ds-text-heading)" }}>Yêu cầu quyền Quản trị viên</h2>
               <p style={{ margin: "0 0 1rem", color: "var(--ds-text-secondary)" }}>{error}</p>
-              <Link href="/" className="ds-focusable" style={primaryBtnStyle}>
-                Đăng nhập tại Trang chủ
-              </Link>
+              <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap" }}>
+                <button
+                  type="button"
+                  onClick={() => loadDashboard()}
+                  className="ds-focusable"
+                  style={primaryBtnStyle}
+                >
+                  Thử lại
+                </button>
+                <Link href="/" className="ds-focusable" style={secondaryBtnStyle}>
+                  Đăng nhập tại Trang chủ
+                </Link>
+              </div>
             </div>
           ) : (
             <>
