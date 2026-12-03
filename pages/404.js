@@ -12,6 +12,7 @@ export default function Custom404Page() {
           name="description"
           content="Trang bạn yêu cầu không tồn tại hoặc đã được di chuyển trên hệ thống GrammarPro.io.vn."
         />
+        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <main

@@ -58,6 +58,7 @@ export default function ToeicPracticeDirectoryPage() {
           name="description"
           content="Chọn 1 trong 24 dạng bài ngữ pháp TOEIC Part 5-6 để luyện tập chuyên sâu với Sentence X-Ray."
         />
+        <link rel="canonical" href="https://grammarpro.io.vn/toeic/practice" />
       </Head>
 
       <AppShell2026

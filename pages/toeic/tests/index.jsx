@@ -40,6 +40,7 @@ export default function TestsCatalogPage() {
       <Head>
         <title>Ngân Hàng 20 Đề Thi TOEIC New Format 2026 | GrammarPro.io.vn</title>
         <meta name="description" content="Luyện trọn vẹn 20 đề thi TOEIC New Format 2026 (4.000 câu hỏi) kèm chia đôi màn hình Split-Passage Reader." />
+        <link rel="canonical" href="https://grammarpro.io.vn/toeic/tests" />
       </Head>
 
       <AppShell2026
