@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react";
 import Head from "next/head";
 import Link from "next/link";
 import GrammarProLogo from "../../components/ui-2026/GrammarProLogo";
+import { supabase } from "../../lib/supabase/client";
 
 /**
  * GrammarPro SEO Chief Agent — Visual Command Center (/admin/seo-agent)
@@ -87,28 +88,35 @@ export default function AdminSeoAgentDashboard() {
   const loadDashboard = async () => {
     setLoading(true);
     setError("");
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
     try {
-      const { supabase } = await import("../../lib/supabase/client");
-      const { data: { session } } = await supabase.auth.getSession();
-      if (!session?.access_token) {
+      const { data: sessionData, error: sessionErr } = await supabase.auth.getSession();
+      const session = sessionData?.session;
+      if (sessionErr || !session?.access_token) {
         setError("Vui lòng đăng nhập bằng tài khoản ADMIN trên GrammarPro để mở bảng điều khiển SEO Agent.");
-        setLoading(false);
         return;
       }
       tokenRef.current = session.access_token;
 
       const res = await fetch("/api/admin/seo-agent", {
         headers: { Authorization: `Bearer ${session.access_token}` },
+        signal: controller.signal,
       });
-      const json = await res.json();
+      const json = await res.json().catch(() => ({}));
       if (!res.ok) {
-        setError(json?.error || "Bạn không có quyền ADMIN để truy cập bảng điều khiển này.");
+        setError(json?.error || `Không thể truy cập (HTTP ${res.status}). Vui lòng kiểm tra quyền ADMIN.`);
       } else {
         setData(json);
       }
-    } catch {
-      setError("Không thể tải dữ liệu từ máy chủ. Vui lòng thử lại.");
+    } catch (err) {
+      setError(
+        err?.name === "AbortError"
+          ? "Máy chủ phản hồi quá lâu (timeout 12s). Vui lòng bấm Thử lại."
+          : `Lỗi kết nối: ${err?.message || "Không thể tải dữ liệu."}`
+      );
     } finally {
+      clearTimeout(timer);
       setLoading(false);
     }
   };

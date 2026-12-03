@@ -4619,6 +4619,25 @@ export default function Home() {
                     </button>
                   );
                 })}
+                <a
+                  href="/admin/seo-agent"
+                  style={{
+                    display: "inline-flex",
+                    alignItems: "center",
+                    gap: "0.4rem",
+                    padding: "0.6rem 1.1rem",
+                    backgroundColor: "var(--ds-accent-bg)",
+                    border: "1px solid var(--ds-accent-border)",
+                    borderRadius: "8px",
+                    color: "var(--ds-accent)",
+                    fontWeight: "700",
+                    fontSize: "0.85rem",
+                    textDecoration: "none",
+                  }}
+                >
+                  <KitIcon name="trending" size={15} />
+                  <span>SEO Chief Agent →</span>
+                </a>
               </div>
 
               {/* ========================================================= */}
