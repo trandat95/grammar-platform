@@ -6,12 +6,13 @@ import { KitIcon } from '../../../components/ui-2026/KitIcon';
 import { HeroBannerVisual } from '../../../components/ui-2026/EditorialArtwork';
 import { BANNER_PATHS, OBJECT_3D_PATHS } from '../../../components/ui-2026/assetMap';
 import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
+import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import { ToeicBadge } from '../../../components/toeic/ui';
 
 export default function ToeicPracticeDirectoryPage() {
   const entitlement = useToeicEntitlement();
   const isVip = entitlement.isVip;
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [topics, setTopics] = useState([]);
   const [isLoading, setIsLoading] = useState(true);
   const [bandFilter, setBandFilter] = useState('ALL');
@@ -74,7 +75,7 @@ export default function ToeicPracticeDirectoryPage() {
           }
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight((prev) => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="24 Dạng Bài TOEIC X-Ray"
       >
         <div className="toeic-page-wrap">

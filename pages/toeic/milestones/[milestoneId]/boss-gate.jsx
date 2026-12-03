@@ -5,12 +5,13 @@ import AppShell2026 from '../../../../components/ui-2026/AppShell2026';
 import { KitIcon } from '../../../../components/ui-2026/KitIcon';
 import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../../../../components/toeic/ui';
 import useGlobalAuth from '../../../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../../../hooks/usePersistentTheme';
 
 export default function BossGatePage() {
   const router = useRouter();
   const globalAuth = useGlobalAuth();
   const { milestoneId } = router.query;
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [milestone, setMilestone] = useState(null);
   const [questions, setQuestions] = useState([]);
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -143,7 +144,7 @@ export default function BossGatePage() {
           }
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="Boss Gate Checkpoint"
       >
         <div className="toeic-page-wrap">

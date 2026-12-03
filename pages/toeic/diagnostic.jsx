@@ -3,10 +3,11 @@ import Head from 'next/head';
 import AppShell2026 from '../../components/ui-2026/AppShell2026';
 import ToeicDiagnosticSession from '../../components/toeic/ToeicDiagnosticSession';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../hooks/usePersistentTheme';
 
 export default function ToeicDiagnosticPage() {
   const globalAuth = useGlobalAuth();
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
 
   const handleSelectView = (v) => {
     if (v === 'toeic') {
@@ -60,7 +61,7 @@ export default function ToeicDiagnosticPage() {
         toeicSubView="diagnostic"
         onSelectView={handleSelectView}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="TOEIC AI Diagnostic Test"
       >
         <div className="toeic-page-wrap">

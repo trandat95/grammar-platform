@@ -6,6 +6,7 @@ import { KitIcon, StatusDot } from '../../../components/ui-2026/KitIcon';
 import SentenceXRayCard from '../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../components/toeic/ui';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmartPaywallModal';
 import { queueLinkedFlashcards } from '../../../lib/toeic/flashcard-client-store';
@@ -16,7 +17,7 @@ export default function RemediationPlanPage() {
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
 
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState('');
   const [planData, setPlanData] = useState(null);
@@ -112,7 +113,7 @@ export default function RemediationPlanPage() {
           window.location.href = v === 'dashboard' ? '/' : `/?view=${v}`;
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="Lộ Trình Vá Lỗ Hổng AI"
       >
         <div className="toeic-page-wrap">

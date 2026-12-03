@@ -280,8 +280,37 @@ export default function StructuredExplanation({
           </div>
 
           <p style={{ margin: 0, fontSize: "0.84rem", color: T.textSecondary, lineHeight: 1.55 }}>
-            Mở khóa gói VIP để xem trọn vẹn phân tích 5 bước nâng cao cho từng câu hỏi:
+            Mở khóa gói VIP (hoặc dùng <strong>200 phút đầu VIP miễn phí</strong> sau khi tạo tài khoản) để xem trọn vẹn phân tích 5 bước nâng cao cho từng câu hỏi:
           </p>
+
+          {(expl.exam_tip || expl.rule_analysis?.exceptions) && (
+            <div
+              style={{
+                position: "relative",
+                backgroundColor: T.card,
+                border: `1px dashed ${T.warningBorder}`,
+                borderRadius: "8px",
+                padding: "0.65rem 0.85rem",
+                overflow: "hidden",
+              }}
+            >
+              <div style={{ fontSize: "0.7rem", fontWeight: 800, color: T.warning, marginBottom: "0.25rem", textTransform: "uppercase" }}>
+                Xem trước bẫy đề thi của câu này:
+              </div>
+              <div
+                aria-hidden="true"
+                style={{
+                  fontSize: "0.8rem",
+                  color: T.textSecondary,
+                  lineHeight: 1.45,
+                  filter: "blur(3.5px)",
+                  userSelect: "none",
+                }}
+              >
+                {String(expl.exam_tip || expl.rule_analysis?.exceptions || "").slice(0, 140)}
+              </div>
+            </div>
+          )}
 
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.5rem", fontSize: "0.8rem", color: T.text }}>
             <div style={{ backgroundColor: T.card, border: `1px solid ${T.borderSubtle}`, borderRadius: "8px", padding: "0.55rem 0.75rem", display: "flex", alignItems: "center", gap: "0.45rem" }}>

@@ -178,6 +178,73 @@ export default function DiagnosticAnalysisDashboard({
         </div>
       </div>
 
+      {/* M8.4B: Post-Diagnostic Conversion Bridge (Save 15-min Result + 200p Free VIP / Upgrade Bridge) */}
+      {(!currentUser || currentUser.isGuest || currentUser.role === "FREE") && (
+        <div
+          style={{
+            backgroundColor: currentUser?.isGuest || !currentUser ? T.successBg : T.accentBg,
+            border: `1px solid ${currentUser?.isGuest || !currentUser ? T.successBorder : T.accentBorder}`,
+            borderRadius: "1rem",
+            padding: "1.1rem 1.35rem",
+            marginBottom: "1.5rem",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            flexWrap: "wrap",
+            gap: "0.9rem",
+          }}
+        >
+          <div style={{ flex: "1 1 320px" }}>
+            <div style={{ fontSize: "0.92rem", fontWeight: 800, color: T.textHeading, marginBottom: "0.25rem" }}>
+              {currentUser?.isGuest || !currentUser
+                ? `Lưu vĩnh viễn kết quả ${estimated_level.code || "B1"} & Lộ trình 4 tuần của bạn`
+                : `Lộ trình 4 tuần của bạn đã sẵn sàng — Học liền mạch không bị ngắt quãng`}
+            </div>
+            <div style={{ fontSize: "0.8rem", color: T.textSecondary, lineHeight: 1.5 }}>
+              {currentUser?.isGuest || !currentUser
+                ? "Kết quả hiện chỉ lưu tạm trên trình duyệt này. Tạo tài khoản Email miễn phí để đồng bộ đa thiết bị và nhận ngay 200 phút đầu dùng đủ tính năng VIP (0đ)."
+                : "Tài khoản Miễn phí giới hạn 4 câu/bài tập. Nâng cấp VIP để luyện trọn bộ bài tập đúng lỗ hổng trong lộ trình 4 tuần và mở khóa giải thích Nâng cao."}
+            </div>
+          </div>
+          <button
+            type="button"
+            onClick={() => {
+              if (typeof window === "undefined") return;
+              if (currentUser?.isGuest || !currentUser) {
+                window.dispatchEvent(new CustomEvent("ge:open-auth-register"));
+              } else {
+                window.dispatchEvent(
+                  new CustomEvent("ge:open-vip-paywall", {
+                    detail: {
+                      preview: {
+                        title: `Mở khóa trọn Lộ trình 4 tuần (${estimated_level.code || "B1"} → ${estimated_level.next_target || "B2"})`,
+                        description: "Luyện không giới hạn bài tập đúng điểm yếu, lời giải Nâng cao 5 bước và 20 Đề TOEIC New Format.",
+                      },
+                    },
+                  })
+                );
+              }
+            }}
+            className="ds-btn ds-focusable"
+            style={{
+              padding: "0.6rem 1.1rem",
+              borderRadius: "10px",
+              border: "none",
+              backgroundColor: currentUser?.isGuest || !currentUser ? "var(--ds-btn-success)" : "var(--ds-btn-primary)",
+              color: "var(--ds-text-on-accent)",
+              fontSize: "0.84rem",
+              fontWeight: 700,
+              cursor: "pointer",
+              flexShrink: 0,
+            }}
+          >
+            {currentUser?.isGuest || !currentUser
+              ? "Lưu kết quả & Nhận 200p VIP (0đ) →"
+              : "Mở khóa trọn lộ trình VIP →"}
+          </button>
+        </div>
+      )}
+
       {/* Visual Radar Chart across Grammar Skill Groups (EC-11) */}
       {Array.isArray(skill_results) && skill_results.length >= 3 && (() => {
         const axes = skill_results.slice(0, 10);

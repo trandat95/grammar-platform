@@ -7,11 +7,12 @@ import { HeroBannerVisual } from '../../../components/ui-2026/EditorialArtwork';
 import { BANNER_PATHS, OBJECT_3D_PATHS } from '../../../components/ui-2026/assetMap';
 import { ToeicCard, ToeicButton, ToeicBadge } from '../../../components/toeic/ui';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmartPaywallModal';
 
 export default function TestsCatalogPage() {
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026'
 
   const globalAuth = useGlobalAuth();
@@ -48,7 +49,7 @@ export default function TestsCatalogPage() {
         toeicSubView="tests"
         onSelectView={handleSelectView}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="20 Đề Thi TOEIC New Format 2026"
       >
         <div className="toeic-page-wrap">
@@ -155,7 +156,7 @@ export default function TestsCatalogPage() {
                       </h3>
 
                       <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-secondary)', lineHeight: 1.5, margin: 0 }}>
-                        Listening (Part 1-4: 100 câu) &amp; Reading (Part 5-7: 100 câu) chia đôi màn hình Split-Passage Reader &amp; Auto-Highlight dẫn chứng.
+                        Nghe (Part 1–4: 100 câu) &amp; Đọc hiểu (Part 5–7: 100 câu) chia đôi màn hình bài đọc &amp; tự bôi vàng câu chứa đáp án.
                       </p>
                     </div>
 

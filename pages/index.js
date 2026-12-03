@@ -2162,8 +2162,19 @@ export default function Home() {
         }
       );
     };
+    const onOpenAuthRegister = () => {
+      setAuthError("");
+      setAuthSuccess("Tạo tài khoản Email miễn phí để lưu kết quả học tập và nhận ngay 200 phút đầu dùng đủ tính năng VIP (0đ).");
+      setAuthTab("register");
+      setShowSwitchAuthForm(false);
+      setAuthModalOpen(true);
+    };
     window.addEventListener("ge:open-vip-paywall", onOpenVipPaywall);
-    return () => window.removeEventListener("ge:open-vip-paywall", onOpenVipPaywall);
+    window.addEventListener("ge:open-auth-register", onOpenAuthRegister);
+    return () => {
+      window.removeEventListener("ge:open-vip-paywall", onOpenVipPaywall);
+      window.removeEventListener("ge:open-auth-register", onOpenAuthRegister);
+    };
   }, [currentUser?.id, currentUser?.role, activeAuthToken]);
 
   const syncQuestionMastery = (question, isCorrect, errorCategory = null) => {

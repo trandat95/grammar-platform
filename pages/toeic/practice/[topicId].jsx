@@ -7,6 +7,7 @@ import { KitIcon } from '../../../components/ui-2026/KitIcon';
 import SentenceXRayCard from '../../../components/toeic/SentenceXRayCard';
 import AITutorDrawer from '../../../components/toeic/AITutorDrawer';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmartPaywallModal';
 import { ToeicBadge } from '../../../components/toeic/ui';
@@ -19,7 +20,7 @@ export default function TopicPracticePage() {
   const isVip = entitlement.isVip;
   const uid = globalAuth.currentUser?.id || 'guest';
   const { topicId } = router.query;
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [topicInfo, setTopicInfo] = useState(null);
   const [allTopics, setAllTopics] = useState([]);
   const [questions, setQuestions] = useState([]);
@@ -129,7 +130,7 @@ export default function TopicPracticePage() {
           }
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle={topicInfo?.name_vi || 'Luyện Tập TOEIC'}
       >
         <div className="toeic-page-wrap">

@@ -9,6 +9,7 @@ import { ToeicCard, ToeicButton, ToeicBadge } from '../../components/toeic/ui';
 import ToeicHeroBanner from '../../components/toeic/ToeicHeroBanner';
 import taxonomyData from '../../data/toeic/grammar_taxonomy.json';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
@@ -16,7 +17,7 @@ export default function ToeicHubPage() {
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement();
   const isVip = entitlement.isVip;
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [targetScore, setTargetScore] = useState(750);
   const [selectedGroup, setSelectedGroup] = useState('ALL');
   const [hubTab, setHubTab] = useState('modules'); // 'modules' | 'topics' | 'ai'
@@ -178,7 +179,7 @@ export default function ToeicHubPage() {
         toeicSubView="hub"
         onSelectView={handleSelectView}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="TOEIC AI Test & Practice Hub"
       >
         <div className="toeic-page-wrap">

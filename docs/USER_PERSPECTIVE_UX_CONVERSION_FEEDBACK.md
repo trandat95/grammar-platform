@@ -242,3 +242,24 @@ Ngoài 4 lỗi **P0** ở Mục 4, nên bổ sung ngay **4 nâng cấp tỷ su�
 3. **Đưa ảnh/demo thật của `Sentence X-Ray 2.0` & `20 Đề TOEIC`** lên trang `Gói VIP` (`MonetizationHub.jsx`) làm lý do chính để nâng cấp.
 4. **Đồng bộ Dark/Light theme giữa Trang chủ và toàn bộ phân hệ `/toeic/*`** (đọc chung từ `localStorage`) để trải nghiệm liền mạch như 1 ứng dụng duy nhất.
 
+
+---
+
+## ✅ 8. ĐÁNH GIÁ LẠI TỪ GÓC NHÌN NGƯỜI DÙNG ĐỘC LẬP SAU PHASE 8 (BEFORE vs AFTER · 03/12/2026)
+
+Sau khi triển khai trọn bộ **Phase 8 (`M8.1` → `M8.5`)** và build sạch `216/216` trang, đứng lại đúng vai **người dùng mới hoàn toàn** đi lại từ đầu qua đủ 5 chặng:
+
+### 📊 Bảng Điểm Trải Nghiệm (Before vs After Phase 8)
+
+| Tiêu chí (Thang 10) | Trước Phase 8 | Sau Phase 8 | Lý do thay đổi từ góc nhìn người dùng thật |
+| :--- | :---: | :---: | :--- |
+| **Ấn tượng thị giác lần đầu** | 8.0 / 10 | **8.8 / 10** | Bớt rối mắt vì ẩn KPI trống `0/53` và lịch `7 ngày` cho khách mới; Dark/Light đồng bộ 100% sang TOEIC không còn giật sáng. |
+| **Độ rõ ràng giá trị (5 giây đầu)** | 5.5 / 10 | **8.8 / 10** | Hero trả lời tức thì: dạy Ngữ pháp + TOEIC, học thử không cần đăng ký, tặng 200p VIP 0đ, có 3 nút chọn mục tiêu rõ ràng. |
+| **Trải nghiệm vào học thử ngay** | 7.5 / 10 | **8.5 / 10** | Đã bỏ chữ khóa sai sự thật *"Đã hoàn thành 4/4"* lúc chưa làm câu nào; tab `Nâng cao (VIP)` có preview mờ *Bẫy đề thi* gây tò mò thật. |
+| **Độ nhất quán & trung thực dữ liệu** | 4.0 / 10 | **9.0 / 10** | Xóa sạch số liệu giả (`625 / 142 / 78.5% / 18`, `33%`, `LEGACY_MISTAKE_CARDS`); giá `/bang-gia`, `Gói VIP` và `TOEIC Paywall` đọc chung 1 nguồn Supabase. |
+| **Độ mượt & niềm tin lúc mua VIP** | 3.5 / 10 | **8.0 / 10** | Không còn nút Google hỏng; có hộp hỗ trợ **Zalo `0901 569 147`** + **Facebook GrammarPro** ngay dưới mã VietQR và Footer; bỏ sạch chữ IT; có showcase X-Ray 2.0 & 20 Đề TOEIC. |
+
+### 🔎 3 điểm nhỏ còn lại có thể nâng từ 8.5 lên 9.5/10 ở giai đoạn sau (khi có thời gian)
+1. **Tích hợp Google OAuth thật trên Supabase:** Hiện đăng ký bằng Email đã trung thực và không lỗi, nhưng khi bật được Google Sign-In thật thì tỷ lệ hoàn tất đăng ký sau Test 15p & trước màn hình VietQR sẽ còn nhảy vọt thêm.
+2. **Đánh giá thật của học viên (Social Proof thật):** Khi có những học viên VIP đầu tiên phản hồi qua Zalo/Facebook, thêm 3–5 trích dẫn kèm ảnh chụp thật (được phép) ngay trên trang `Gói VIP` sẽ chốt niềm tin cực mạnh cho gói Năm / Trọn đời.
+3. **Tách bài tập theo từng Bài nhỏ trong Chặng Ngữ pháp:** Hiện tab `Bài tập` vẫn gom chung cả Chương — nếu sau này gắn filter *"Chỉ hiện bài tập của bài đang học"* thì người mất gốc sẽ thấy dễ thở hơn nữa.

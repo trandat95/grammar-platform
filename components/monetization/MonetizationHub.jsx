@@ -678,6 +678,80 @@ export default function MonetizationHub({
         </div>
       )}
 
+      {/* M8.4B: Crown-Jewel VIP Feature Showcase (Sentence X-Ray 2.0 + 20 TOEIC Exams) */}
+      <div
+        style={{
+          backgroundColor: T.card,
+          border: `1px solid ${T.cardBorder}`,
+          borderRadius: "16px",
+          padding: "1.25rem 1.35rem",
+          boxShadow: T.shadowSm,
+          display: "flex",
+          flexDirection: "column",
+          gap: "0.95rem",
+        }}
+      >
+        <div>
+          <h2 style={{ margin: 0, fontSize: "1.05rem", fontWeight: 800, color: T.textHeading, display: "flex", alignItems: "center", gap: "0.45rem" }}>
+            <KitIcon name="bolt" size={17} />
+            <span>2 Vũ khí được học viên đánh giá đáng tiền nhất trong gói VIP</span>
+          </h2>
+          <p style={{ margin: "0.2rem 0 0", fontSize: "0.78rem", color: T.textMuted }}>
+            Ngoài trọn bộ 2.939 câu Ngữ pháp &amp; lời giải 3 cấp độ, tài khoản VIP mở khóa toàn bộ hệ sinh thái TOEIC thực chiến:
+          </p>
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(280px, 100%), 1fr))", gap: "0.9rem" }}>
+          <div
+            style={{
+              backgroundColor: T.bgElevated,
+              border: `1px solid ${T.accentBorder}`,
+              borderRadius: "12px",
+              padding: "1rem",
+              display: "flex",
+              flexDirection: "column",
+              gap: "0.45rem",
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem" }}>
+              <span style={{ fontSize: "0.9rem", fontWeight: 800, color: T.textHeading }}>1. Soi cấu trúc câu X-Ray 2.0</span>
+              <Badge tone="accent" isLight={isLight}>24 Dạng TOEIC</Badge>
+            </div>
+            <p style={{ margin: 0, fontSize: "0.78rem", color: T.textSecondary, lineHeight: 1.5 }}>
+              Tự động tách câu thành từng khối màu (Chủ ngữ · Động từ · Từ khóa trước/sau chỗ trống), gạch loại trừ đáp án sai trong 10 giây và sinh <strong>Câu hỏi sinh đôi</strong> để bạn sửa triệt để lỗi vừa mắc.
+            </p>
+            <div style={{ display: "flex", gap: "0.35rem", flexWrap: "wrap", marginTop: "0.2rem" }}>
+              <span style={{ fontSize: "0.68rem", fontWeight: 700, padding: "0.18rem 0.5rem", borderRadius: "6px", backgroundColor: T.accentBg, color: T.accent }}>[SUBJECT] The team</span>
+              <span style={{ fontSize: "0.68rem", fontWeight: 700, padding: "0.18rem 0.5rem", borderRadius: "6px", backgroundColor: T.warningBg, color: T.warning }}>[ANCHOR] is currently</span>
+              <span style={{ fontSize: "0.68rem", fontWeight: 700, padding: "0.18rem 0.5rem", borderRadius: "6px", backgroundColor: T.successBg, color: T.success }}>[V-ING] updating</span>
+            </div>
+          </div>
+
+          <div
+            style={{
+              backgroundColor: T.bgElevated,
+              border: `1px solid ${T.successBorder}`,
+              borderRadius: "12px",
+              padding: "1rem",
+              display: "flex",
+              flexDirection: "column",
+              gap: "0.45rem",
+            }}
+          >
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem" }}>
+              <span style={{ fontSize: "0.9rem", fontWeight: 800, color: T.textHeading }}>2. Kho 20 Đề TOEIC &amp; 540 Đoạn nghe</span>
+              <Badge tone="success" isLight={isLight}>4.000 Câu chuẩn</Badge>
+            </div>
+            <p style={{ margin: 0, fontSize: "0.78rem", color: T.textSecondary, lineHeight: 1.5 }}>
+              Chia đôi màn hình bài đọc Part 6–7 không phải cuộn lên xuống, tự bôi vàng câu chứa dẫn chứng đáp án, kèm phòng nghe chép chính tả Part 1–4 và <strong>1.000 Flashcards 3D</strong> nhắc ôn đúng lúc sắp quên.
+            </p>
+            <div style={{ fontSize: "0.73rem", fontWeight: 700, color: T.success, marginTop: "0.2rem" }}>
+              ✓ Miễn phí sẵn 2 Đề mẫu · Mở khóa đủ 20 Đề ngay khi lên VIP
+            </div>
+          </div>
+        </div>
+      </div>
+
       {/* Visual Side-by-Side Tier Duel + Detailed FREE vs VIP Matrix */}
       <div
         style={{

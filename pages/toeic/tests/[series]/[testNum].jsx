@@ -7,6 +7,7 @@ import SplitPassageReader from '../../../../components/toeic/SplitPassageReader'
 import SentenceXRayCard from '../../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../../components/toeic/ui';
 import useGlobalAuth from '../../../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../../components/toeic/premium/ToeicSmartPaywallModal';
 import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-store';
@@ -17,7 +18,7 @@ export default function TestSimulationPage() {
   const seriesLabel = String(series).toUpperCase() === 'ETS2026'
     ? 'TOEIC New Format 2026 (Bộ 02)'
     : 'TOEIC New Format 2026 (Bộ 01)';
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [testData, setTestData] = useState(null);
   const [activePart, setActivePart] = useState(5); // 5 | 6 | 7 | 'all'
   const [activeQuestionId, setActiveQuestionId] = useState(null);
@@ -410,7 +411,7 @@ export default function TestSimulationPage() {
           }
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle={`${seriesLabel} Test ${testNum}`}
       >
         <div className="toeic-page-wrap">

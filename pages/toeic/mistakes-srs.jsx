@@ -9,6 +9,7 @@ import ToeicFlashcard3D from "../../components/toeic/flashcards/ToeicFlashcard3D
 import FlashcardModuleBrowser from "../../components/toeic/flashcards/FlashcardModuleBrowser";
 import ToeicSmartPaywallModal from "../../components/toeic/premium/ToeicSmartPaywallModal";
 import useGlobalAuth from "../../hooks/useGlobalAuth";
+import usePersistentTheme from "../../hooks/usePersistentTheme";
 import useToeicEntitlement from "../../hooks/useToeicEntitlement";
 import {
   FREE_FLASHCARD_MODULE_IDS,
@@ -46,7 +47,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
   const authToken = globalAuth.activeAuthToken || null;
   const userRole = globalAuth.currentUser?.role || "FREE";
 
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [activeTab, setActiveTab] = useState(initialTab); // 'due' | 'browse' | 'mistakes'
   const [onlyMistakeLinked, setOnlyMistakeLinked] = useState(false);
 
@@ -449,7 +450,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
         toeicSubView="srs"
         onSelectView={handleSelectView}
         isLight={isLight}
-        onToggleTheme={() => setIsLight((prev) => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="1,000 Flashcard TOEIC (FSRS-4.5)"
       >
         <div className="toeic-page-wrap">

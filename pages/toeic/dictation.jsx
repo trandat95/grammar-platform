@@ -5,10 +5,11 @@ import { KitIcon } from '../../components/ui-2026/KitIcon';
 import DictationStudio from '../../components/toeic/DictationStudio';
 import useToeicEntitlement from '../../hooks/useToeicEntitlement';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../hooks/usePersistentTheme';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
 export default function DictationPage() {
-  const [isLight, setIsLight] = useState(true);
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [selectedTestNum, setSelectedTestNum] = useState(1);
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
@@ -46,7 +47,7 @@ export default function DictationPage() {
           }
         }}
         isLight={isLight}
-        onToggleTheme={() => setIsLight(prev => !prev)}
+        onToggleTheme={toggleTheme}
         currentChapterTitle="Dictation Studio — TOEIC New Format 2026"
       >
         <div className="toeic-page-wrap">
