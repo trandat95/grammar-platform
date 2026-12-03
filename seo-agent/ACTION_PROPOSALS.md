@@ -14,8 +14,9 @@
   - **Lý do:** ChatGPT Search, Copilot và Cốc Cốc lấy chỉ mục từ Bing. Import từ Google Search Console chỉ mất 30 giây.
   - **Cách làm:** Mở `https://www.bing.com/webmasters` → chọn *Import from Google Search Console* → sau đó chạy `node scripts/ping-indexnow.mjs`.
 
-- [ ] **PROP-003 · Gửi link Fanpage Facebook / TikTok / YouTube để gắn `sameAs` vào Organization JSON-LD**
+- [x] **PROP-003 · Gửi link Fanpage Facebook / TikTok / YouTube để gắn `sameAs` vào Organization JSON-LD**
   - **Lý do:** Giúp Google nhận diện GrammarPro là thực thể thương hiệu thật (E-E-A-T), tăng độ uy tín cho toàn bộ 301 URL.
+  - **Đã hoàn tất:** Gắn 3 link chuẩn hóa (`facebook.com/Grammarprovn`, `tiktok.com/@grammarpro7`, `youtube.com/@grammarprovn`) vào `Organization` JSON-LD (Trang chủ, `/ve-chung-toi`, `/lien-he`) và liên kết `rel="me"` tại `/lien-he`.
 
 ## 🟠 Ưu tiên Trung bình (Trong 2–4 tuần tới)
 

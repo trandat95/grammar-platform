@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
-import { buildBreadcrumbJsonLd } from "../lib/seo/constants";
+import { buildBreadcrumbJsonLd, buildOrganizationJsonLd, OFFICIAL_SOCIAL_LINKS } from "../lib/seo/constants";
 
 export default function LienHePage() {
   const breadcrumbs = [{ name: "Liên hệ", path: "/lien-he" }];
@@ -12,7 +12,7 @@ export default function LienHePage() {
         title="Liên hệ & Góp ý | GrammarPro.io.vn"
         description="Kênh tiếp nhận góp ý nội dung, báo lỗi kỹ thuật, hỗ trợ thanh toán VietQR và yêu cầu về dữ liệu cá nhân tại GrammarPro.io.vn."
         path="/lien-he"
-        jsonLd={buildBreadcrumbJsonLd(breadcrumbs)}
+        jsonLd={[buildOrganizationJsonLd(), buildBreadcrumbJsonLd(breadcrumbs)]}
       />
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
@@ -45,6 +45,41 @@ export default function LienHePage() {
                 Mở ứng dụng GrammarPro
               </Link>
             </div>
+          </div>
+        </section>
+
+        <section style={cardStyle}>
+          <h2 style={h2Style}>Kênh cộng đồng chính thức của GrammarPro</h2>
+          <p style={bodyStyle}>
+            Theo dõi mẹo ngữ pháp thực chiến, video ngắn dễ nhớ và lộ trình tự học tiếng Anh mới nhất trên các kênh chính thức:
+          </p>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1rem" }}>
+            {OFFICIAL_SOCIAL_LINKS.map((item) => (
+              <a
+                key={item.id}
+                href={item.url}
+                target="_blank"
+                rel="noopener noreferrer me"
+                className="ds-focusable"
+                style={{
+                  display: "inline-flex",
+                  alignItems: "center",
+                  gap: "0.45rem",
+                  minHeight: "44px",
+                  padding: "0.55rem 1rem",
+                  borderRadius: "var(--ds-radius-lg, 12px)",
+                  backgroundColor: "var(--ds-bg-subtle)",
+                  border: "1px solid var(--ds-border)",
+                  color: "var(--ds-text-heading)",
+                  fontWeight: 700,
+                  fontSize: "0.875rem",
+                  textDecoration: "none",
+                }}
+              >
+                <span>{item.label}</span>
+                <span style={{ color: "var(--ds-text-secondary)", fontWeight: 500 }}>({item.handle})</span>
+              </a>
+            ))}
           </div>
         </section>
 

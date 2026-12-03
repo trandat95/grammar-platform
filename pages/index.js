@@ -3225,8 +3225,14 @@ export default function Home() {
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "GrammarPro",
+              alternateName: ["GrammarPro.io.vn"],
               url: "https://grammarpro.io.vn/",
               logo: "https://grammarpro.io.vn/apple-touch-icon.png",
+              sameAs: [
+                "https://www.facebook.com/Grammarprovn",
+                "https://www.tiktok.com/@grammarpro7",
+                "https://www.youtube.com/@grammarprovn",
+              ],
             }),
           }}
         />
