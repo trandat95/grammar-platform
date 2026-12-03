@@ -111,6 +111,7 @@ export default function TopicPracticePage() {
       <Head>
         <title>{topicInfo?.name_vi || topicId || 'Luyện Tập Chuyên Sâu'} (Sentence X-Ray) | GrammarPro</title>
         <meta name="description" content="Luyện tập ngữ pháp TOEIC qua lăng kính quang phổ câu Sentence X-Ray trên GrammarPro." />
+        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <AppShell2026

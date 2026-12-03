@@ -392,6 +392,7 @@ export default function TestSimulationPage() {
       <Head>
         <title>{seriesLabel} Test {String(testNum).padStart(2, '0')} | GrammarPro.io.vn</title>
         <meta name="description" content="Thi thử và làm bài thi TOEIC New Format 2026 trực tuyến trên grammarpro.io.vn." />
+        <meta name="robots" content="noindex, nofollow" />
       </Head>
 
       <AppShell2026
