@@ -5892,98 +5892,198 @@ export default function Home() {
         {/* ============================================================== */}
         {/* VIEW 0: DUOLINGO-STYLE PROGRESS & STREAK DASHBOARD             */}
         {/* ============================================================== */}
-        {currentView === "dashboard" && (
+        {currentView === "dashboard" && (() => {
+          const isFirstTimeGuest =
+            (currentUser?.isGuest || currentUser?.id === "guest") &&
+            (userTracker.completedLessons?.length || 0) === 0 &&
+            (userTracker.completedQuestions?.length || 0) === 0;
+
+          return (
           <div className="ge-view-container" style={{ flex: 1, backgroundColor: T.bg, padding: "2rem 1.5rem" }}>
             <div style={{ maxWidth: "980px", margin: "0 auto" }}>
               
-              {/* 1. COMPACT PASTEL GLASS WELCOME HERO (Demo 2: Less Text, 3D Owl & Atmospheric Sky) */}
+              {/* 1. COMPACT PASTEL GLASS WELCOME HERO (M8.4A: First-5-Second Value Clarity for New Visitors) */}
               <div className="ge-hero-banner-card pg-dashboard-hero">
                 <HeroBannerVisual kind="dashboard" webpSrc={BANNER_PATHS.dashboard} />
                 <div className="pg-hero-inner ge-hero-banner-content ge-hero-banner-content--safe">
-                  <div className="pg-hero-identity">
-                    <div className="pg-hero-mascot-wrap">
-                      <img
-                        src={MASCOT_PATHS.welcome}
-                        alt="Cú Tri Thức chào mừng bạn"
-                        width={92}
-                        height={92}
-                        className="pg-hero-mascot-img"
-                      />
-                    </div>
-                    <div style={{ minWidth: 0 }}>
-                      <h1 className="pg-hero-greeting">
-                        {currentUser?.isGuest || currentUser?.id === "guest"
-                          ? "Chào bạn!"
-                          : `Chào ${currentUser.name}!`}
-                      </h1>
-
-                      <div className="pg-hero-meta-row">
-                        <span className="pg-rank-pill">
-                          <KitIcon name={userRank.icon} size={13} />
-                          <span>
-                            {userRank.badge} • Cấp {userRank.level}
+                  {isFirstTimeGuest ? (
+                    <div style={{ display: "flex", alignItems: "center", gap: "1.15rem", width: "100%", flexWrap: "wrap" }}>
+                      <div className="pg-hero-mascot-wrap">
+                        <img
+                          src={MASCOT_PATHS.welcome}
+                          alt="Cú Tri Thức chào mừng bạn đến GrammarPro"
+                          width={92}
+                          height={92}
+                          className="pg-hero-mascot-img"
+                        />
+                      </div>
+                      <div style={{ flex: "1 1 360px", minWidth: 0 }}>
+                        <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap", marginBottom: "0.45rem" }}>
+                          <span className="pg-fc-pill pg-fc-pill--mint">
+                            <KitIcon name="bolt" size={12} />
+                            <span>Học thử ngay · Không cần đăng ký</span>
                           </span>
-                        </span>
+                          <span className="pg-fc-pill pg-fc-pill--sky">
+                            <span>Tặng 200 phút đầu dùng đủ VIP (0đ)</span>
+                          </span>
+                        </div>
 
-                        <span className="ge-mobile-hide" style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", fontWeight: 600 }}>
-                          <strong style={{ color: "var(--ds-accent)" }}>{userTracker.xp} / {userRank.nextXp} XP</strong>
-                        </span>
+                        <h1 className="pg-hero-greeting" style={{ fontSize: "clamp(1.22rem, 2.3vw, 1.58rem)", lineHeight: 1.25, marginBottom: "0.35rem" }}>
+                          Tự học Ngữ pháp Tiếng Anh &amp; Luyện thi TOEIC chuẩn lộ trình
+                        </h1>
 
-                        {currentUser.role === "FREE" && (
+                        <p style={{ margin: "0 0 0.85rem", fontSize: "0.86rem", color: "var(--ds-text-secondary)", lineHeight: 1.5, maxWidth: "620px" }}>
+                          53 bài ngữ pháp dễ hiểu, 2.939 câu bài tập giải thích chi tiết và 20 đề TOEIC thực chiến. Chọn mục tiêu của bạn để bắt đầu ngay:
+                        </p>
+
+                        <div style={{ display: "flex", alignItems: "center", gap: "0.55rem", flexWrap: "wrap" }}>
                           <button
                             type="button"
-                            onClick={() => openContextualSmartPaywall("vip_feature_click", { title: "Toàn quyền 2,939 Bài tập & Lộ trình VIP", description: "Mở khóa bài tập không giới hạn, Đề thích ứng & Báo cáo Radar 12 chuyên đề." })}
-                            className="ds-focusable pg-vip-pill-btn"
-                          >
-                            <KitIcon name="bolt" size={13} />
-                            <span>Nâng cấp VIP</span>
-                          </button>
-                        )}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* 7-Day Mini Calendar (Clean Frosted Strip on Tablet & Desktop) */}
-                  <div className="ge-mobile-hide pg-hero-week-strip">
-                    <span style={{ fontSize: "0.7rem", fontWeight: 800, color: "var(--ds-text-muted)", textTransform: "uppercase", letterSpacing: "0.04em" }}>
-                      7 ngày
-                    </span>
-                    <div style={{ display: "flex", gap: "0.4rem" }}>
-                      {last7Days.map((d, i) => (
-                        <div
-                          key={i}
-                          style={{
-                            display: "flex",
-                            flexDirection: "column",
-                            alignItems: "center",
-                            gap: "2px",
-                          }}
-                        >
-                          <span style={{ fontSize: "0.62rem", color: d.isToday ? "var(--ds-text-heading)" : "var(--ds-text-muted)", fontWeight: d.isToday ? "800" : "600" }}>
-                            {d.dayName}
-                          </span>
-                          <div
-                            className={d.isActive ? "ge-streak-day-active" : undefined}
+                            onClick={startRecommendedLesson}
+                            className="ds-btn ds-focusable"
                             style={{
-                              width: "24px",
-                              height: "24px",
-                              borderRadius: "50%",
-                              display: "flex",
-                              alignItems: "center",
-                              justifyContent: "center",
-                              backgroundColor: d.isActive ? "var(--ds-btn-warning)" : "var(--ds-card)",
-                              color: d.isActive ? "var(--ds-text-on-accent)" : "var(--ds-text-muted)",
-                              fontSize: "0.7rem",
-                              fontWeight: "700",
-                              border: d.isToday ? "2px solid var(--ds-accent)" : "1px solid var(--ds-border-subtle)",
+                              padding: "0.55rem 1.05rem",
+                              borderRadius: "10px",
+                              border: "none",
+                              backgroundColor: "var(--ds-btn-primary)",
+                              color: "var(--ds-text-on-accent)",
+                              fontSize: "0.84rem",
+                              fontWeight: 700,
+                              cursor: "pointer",
+                              boxShadow: "var(--ds-shadow-sm)",
                             }}
                           >
-                            {d.isActive ? <span className="ge-streak-flame-live" style={{ display: "inline-flex", alignItems: "center" }}><KitIcon name="flame" size={11} style={{ color: "var(--ds-text-on-accent)" }} /></span> : d.dayNum}
+                            Học lại Ngữ pháp từ gốc →
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => {
+                              if (typeof window !== "undefined") window.location.href = "/toeic";
+                            }}
+                            className="ds-btn ds-focusable"
+                            style={{
+                              padding: "0.55rem 1rem",
+                              borderRadius: "10px",
+                              border: "1px solid var(--ds-accent-border)",
+                              backgroundColor: "var(--ds-accent-bg)",
+                              color: "var(--ds-accent)",
+                              fontSize: "0.84rem",
+                              fontWeight: 700,
+                              cursor: "pointer",
+                            }}
+                          >
+                            Luyện thi TOEIC 650+ →
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={() => setCurrentView("diagnostic")}
+                            className="ds-btn ds-focusable"
+                            style={{
+                              padding: "0.55rem 0.95rem",
+                              borderRadius: "10px",
+                              border: "1px solid var(--ds-border)",
+                              backgroundColor: "var(--ds-card)",
+                              color: "var(--ds-text-heading)",
+                              fontSize: "0.82rem",
+                              fontWeight: 700,
+                              cursor: "pointer",
+                            }}
+                          >
+                            Test 15 phút đo trình độ
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+                  ) : (
+                    <>
+                      <div className="pg-hero-identity">
+                        <div className="pg-hero-mascot-wrap">
+                          <img
+                            src={MASCOT_PATHS.welcome}
+                            alt="Cú Tri Thức chào mừng bạn"
+                            width={92}
+                            height={92}
+                            className="pg-hero-mascot-img"
+                          />
+                        </div>
+                        <div style={{ minWidth: 0 }}>
+                          <h1 className="pg-hero-greeting">
+                            {currentUser?.isGuest || currentUser?.id === "guest"
+                              ? "Chào bạn!"
+                              : `Chào ${currentUser.name}!`}
+                          </h1>
+
+                          <div className="pg-hero-meta-row">
+                            <span className="pg-rank-pill">
+                              <KitIcon name={userRank.icon} size={13} />
+                              <span>
+                                {userRank.badge} • Cấp {userRank.level}
+                              </span>
+                            </span>
+
+                            <span className="ge-mobile-hide" style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", fontWeight: 600 }}>
+                              <strong style={{ color: "var(--ds-accent)" }}>{userTracker.xp} / {userRank.nextXp} XP</strong>
+                            </span>
+
+                            {currentUser.role === "FREE" && (
+                              <button
+                                type="button"
+                                onClick={() => openContextualSmartPaywall("vip_feature_click", { title: "Toàn quyền 2,939 Bài tập & Lộ trình VIP", description: "Mở khóa bài tập không giới hạn, Đề thích ứng & Báo cáo Radar 12 chuyên đề." })}
+                                className="ds-focusable pg-vip-pill-btn"
+                              >
+                                <KitIcon name="bolt" size={13} />
+                                <span>Nâng cấp VIP</span>
+                              </button>
+                            )}
                           </div>
                         </div>
-                      ))}
-                    </div>
-                  </div>
+                      </div>
+
+                      {/* 7-Day Mini Calendar (Clean Frosted Strip on Tablet & Desktop) */}
+                      <div className="ge-mobile-hide pg-hero-week-strip">
+                        <span style={{ fontSize: "0.7rem", fontWeight: 800, color: "var(--ds-text-muted)", textTransform: "uppercase", letterSpacing: "0.04em" }}>
+                          7 ngày
+                        </span>
+                        <div style={{ display: "flex", gap: "0.4rem" }}>
+                          {last7Days.map((d, i) => (
+                            <div
+                              key={i}
+                              style={{
+                                display: "flex",
+                                flexDirection: "column",
+                                alignItems: "center",
+                                gap: "2px",
+                              }}
+                            >
+                              <span style={{ fontSize: "0.62rem", color: d.isToday ? "var(--ds-text-heading)" : "var(--ds-text-muted)", fontWeight: d.isToday ? "800" : "600" }}>
+                                {d.dayName}
+                              </span>
+                              <div
+                                className={d.isActive ? "ge-streak-day-active" : undefined}
+                                style={{
+                                  width: "24px",
+                                  height: "24px",
+                                  borderRadius: "50%",
+                                  display: "flex",
+                                  alignItems: "center",
+                                  justifyContent: "center",
+                                  backgroundColor: d.isActive ? "var(--ds-btn-warning)" : "var(--ds-card)",
+                                  color: d.isActive ? "var(--ds-text-on-accent)" : "var(--ds-text-muted)",
+                                  fontSize: "0.7rem",
+                                  fontWeight: "700",
+                                  border: d.isToday ? "2px solid var(--ds-accent)" : "1px solid var(--ds-border-subtle)",
+                                }}
+                              >
+                                {d.isActive ? <span className="ge-streak-flame-live" style={{ display: "inline-flex", alignItems: "center" }}><KitIcon name="flame" size={11} style={{ color: "var(--ds-text-on-accent)" }} /></span> : d.dayNum}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    </>
+                  )}
                 </div>
               </div>
 
@@ -5999,7 +6099,7 @@ export default function Home() {
                     <div>
                       <span className="pg-fc-pill pg-fc-pill--sky">
                         <KitIcon name="book" size={12} />
-                        <span>Học tiếp</span>
+                        <span>{isFirstTimeGuest ? "Bắt đầu học" : "Học tiếp"}</span>
                       </span>
                       <div className="pg-fc-title" style={{ marginTop: "0.42rem" }}>
                         {dailyRecommendation.lesson ? dailyRecommendation.lesson.title_vi : dailyRecommendation.chapter.title_vi}
@@ -6081,7 +6181,7 @@ export default function Home() {
                         <span>1,000 Từ TOEIC</span>
                       </span>
                       <div className="pg-fc-title" style={{ marginTop: "0.42rem" }}>
-                        Flashcard 3D · FSRS-4.5
+                        Flashcard 3D · Ôn từ sắp quên
                       </div>
                     </div>
                     <div className="pg-fc-cta">
@@ -6157,8 +6257,61 @@ export default function Home() {
               {/* ZONE A: TODAY FOCUS & MICRO-ACTION */}
               {dashboardZone === "today" && (
                 <div>
-                  {/* 4 PASTEL GLASS KPI SNAPSHOT CARDS (Balanced 2x2 Mobile/Tablet, 4x1 Desktop + 3D Mini Icons + Micro Bars) */}
-                  {(() => {
+                  {/* M8.4A: For first-time guests, show clear 3-step onboarding strip instead of empty 0/53 KPIs */}
+                  {isFirstTimeGuest ? (
+                    <div
+                      className="pg-glass-panel"
+                      style={{
+                        borderRadius: "16px",
+                        border: "1px solid var(--ds-border)",
+                        padding: "1.1rem 1.25rem",
+                        marginBottom: "1.35rem",
+                        display: "grid",
+                        gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))",
+                        gap: "0.85rem",
+                        alignItems: "center",
+                      }}
+                    >
+                      <div style={{ display: "flex", alignItems: "flex-start", gap: "0.65rem" }}>
+                        <span className="pg-fc-pill pg-fc-pill--sky" style={{ flexShrink: 0 }}>1</span>
+                        <div>
+                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Học thử ngay không cần tạo tài khoản</div>
+                          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Mở 53 bài ngữ pháp, tra từ 1 chạm &amp; làm bài Test 15 phút miễn phí.</div>
+                        </div>
+                      </div>
+                      <div style={{ display: "flex", alignItems: "flex-start", gap: "0.65rem" }}>
+                        <span className="pg-fc-pill pg-fc-pill--lavender" style={{ flexShrink: 0 }}>2</span>
+                        <div>
+                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 200 phút đầu dùng đủ VIP (0đ)</div>
+                          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Tạo tài khoản Email miễn phí để mở khóa trọn tính năng VIP trong 200 phút học đầu.</div>
+                        </div>
+                      </div>
+                      <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: "0.5rem", flexWrap: "wrap" }}>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setAuthError("");
+                            setAuthSuccess("");
+                            setAuthTab("register");
+                            setAuthModalOpen(true);
+                          }}
+                          className="ds-btn ds-focusable"
+                          style={{
+                            padding: "0.5rem 0.95rem",
+                            borderRadius: "9px",
+                            border: "1px solid var(--ds-accent-border)",
+                            backgroundColor: "var(--ds-accent-bg)",
+                            color: "var(--ds-accent)",
+                            fontSize: "0.8rem",
+                            fontWeight: 700,
+                            cursor: "pointer",
+                          }}
+                        >
+                          Tạo tài khoản nhận 200p VIP →
+                        </button>
+                      </div>
+                    </div>
+                  ) : (() => {
                     const completedLessonsCount = userTracker.completedLessons?.length || 0;
                     const lessonBarPct = completedLessonsCount === 0 ? 0 : Math.min(100, Math.max(8, overallLessonsProgress));
                     const completedQCount = userTracker.completedQuestions?.length || 0;
@@ -6560,7 +6713,8 @@ export default function Home() {
 
             </div>
           </div>
-        )}
+          );
+        })()}
 
         {/* ============================================================== */}
         {/* VIEW 1: STUDY MODE (12 CHAPTERS & LESSONS EXPLORER)             */}
