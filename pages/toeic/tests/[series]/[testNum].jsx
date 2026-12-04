@@ -6,6 +6,7 @@ import { KitIcon, StatusDot } from '../../../../components/ui-2026/KitIcon';
 import SplitPassageReader from '../../../../components/toeic/SplitPassageReader';
 import SentenceXRayCard from '../../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../../components/toeic/ui';
+import ToeicGrammarBridgeCard from '../../../../components/toeic/ToeicGrammarBridgeCard';
 import useGlobalAuth from '../../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../../hooks/useToeicEntitlement';
@@ -924,7 +925,18 @@ export default function TestSimulationPage() {
                   </div>
                 )}
 
-                {/* 3. DATA SCIENCE TELEMETRY: IRT THETA, FATIGUE DROP & REMEDIATION PLAN LINK */}
+                {/* 2.5 PHASE 13 (C.2): UNIFIED ADAPTIVE BRAIN — TOEIC WEAK TOPICS -> 3-MINUTE GRAMMAR QUEST */}
+            {examSummary.weakTopics.length > 0 && (
+              <div style={{ marginBottom: '1.25rem' }}>
+                <ToeicGrammarBridgeCard
+                  weakTopics={examSummary.weakTopics}
+                  title="Vá Ngay Lỗ Hổng Ngữ Pháp Từ Đề Thi Này (Quest 3 Phút)"
+                  subtitle="Chạm 1 lần để mở đúng bài Quest tương tác 3 phút (chế độ Ôn nhanh + Pre-Check) cho các chủ điểm bạn vừa mất điểm."
+                />
+              </div>
+            )}
+
+            {/* 3. DATA SCIENCE TELEMETRY: IRT THETA, FATIGUE DROP & REMEDIATION PLAN LINK */}
                 {serverDsResult?.analysis && (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1rem', padding: '0.85rem 1rem', borderRadius: 'var(--ds-radius-md)', backgroundColor: 'var(--ds-bg-elevated)', border: '1px solid var(--ds-border)' }}>
                     <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center', fontSize: '0.8rem', color: 'var(--ds-text-secondary)' }}>

@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
+import { recordToeicWeakGap, resolveToeicToGrammarQuest } from '../../lib/toeic/toeic-grammar-bridge';
 
 /**
  * SentenceXRayCard Component (X-Ray 2.0 — Milestones MX1 to MX4)
@@ -483,7 +484,16 @@ export default function SentenceXRayCard({
       setShowFullAnalysis(false);
     }
 
-    const isCorrect = optionKey === question.correct_answer;
+        const isCorrect = optionKey === question.correct_answer;
+    if (!isCorrect) {
+      recordToeicWeakGap({
+        topicId: question.primary_grammar_topic_id || aiAnalysis.primary_topic_id,
+        errorCode: aiAnalysis.option_deep_analysis?.[optionKey]?.error_pattern_code || null,
+        topicNameVi: aiAnalysis.primary_topic_name_vi || '',
+        questionId: question.id,
+        source: 'sentence_xray',
+      });
+    }
     if (onAnswerSubmit) {
       onAnswerSubmit({
         questionId: question.id,
@@ -1262,10 +1272,40 @@ export default function SentenceXRayCard({
               <span>{showFullAnalysis ? 'Thu gọn phân tích' : 'Phân tích X-Ray'}</span>
             </button>
 
-            {onNextQuestion && (
-              <button
-                type="button"
-                onClick={onNextQuestion}
+                      {!isCorrect && (
+            <a
+              href={
+                resolveToeicToGrammarQuest({
+                  topicId: question.primary_grammar_topic_id || aiAnalysis.primary_topic_id,
+                  errorCode: inspectedFeedback?.error_pattern_code || null,
+                  topicNameVi: aiAnalysis.primary_topic_name_vi || '',
+                }).questHref
+              }
+              className="toeic-btn toeic-btn-sm"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.3rem',
+                padding: '0.42rem 0.75rem',
+                borderRadius: '0.55rem',
+                border: '1.5px solid var(--ds-warning)',
+                backgroundColor: 'var(--ds-card)',
+                color: 'var(--ds-warning)',
+                fontSize: '0.76rem',
+                fontWeight: 800,
+                textDecoration: 'none',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              <KitIcon name="bolt" size={13} />
+              <span>Vá lỗ hổng bằng Quest 3p →</span>
+            </a>
+          )}
+
+          {onNextQuestion && (
+            <button
+              type="button"
+              onClick={onNextQuestion}
                 className="toeic-btn toeic-btn-primary ge-hide-mobile"
                 style={{
                   display: 'inline-flex',

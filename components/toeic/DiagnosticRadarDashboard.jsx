@@ -1,6 +1,7 @@
 import React, { useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge, ToeicButton } from './ui';
+import ToeicGrammarBridgeCard from './ToeicGrammarBridgeCard';
 
 /**
  * DiagnosticRadarDashboard Component (Milestone E3 & U3.4)
@@ -460,6 +461,16 @@ export default function DiagnosticRadarDashboard({
           })}
         </div>
       </div>
+
+      {/* 2.5 PHASE 13 (C.2): BRIDGE DIAGNOSTIC WEAKNESSES TO 3-MINUTE GRAMMAR QUESTS */}
+      {(topFocusTopics.length > 0 || detectedErrorPatterns.length > 0) && (
+        <ToeicGrammarBridgeCard
+          weakTopics={topFocusTopics}
+          errorPatterns={detectedErrorPatterns}
+          title="Lộ Trình Vá Lỗ Hổng Ngữ Pháp Bằng Quest 3 Phút"
+          subtitle="Dựa trên kết quả chẩn đoán IRT 3PL & 15 mẫu lỗi nhận thức, hệ thống đã xếp sẵn các bài Quest 3 phút phù hợp nhất cho bạn."
+        />
+      )}
 
       {/* 3. COGNITIVE ERROR PATTERN DIAGNOSIS PANEL */}
       {detectedErrorPatterns.length > 0 && (

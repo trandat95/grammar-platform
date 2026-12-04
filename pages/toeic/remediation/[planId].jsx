@@ -5,6 +5,7 @@ import AppShell2026 from '../../../components/ui-2026/AppShell2026';
 import { KitIcon, StatusDot } from '../../../components/ui-2026/KitIcon';
 import SentenceXRayCard from '../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../components/toeic/ui';
+import ToeicGrammarBridgeCard from '../../../components/toeic/ToeicGrammarBridgeCard';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
@@ -183,7 +184,17 @@ export default function RemediationPlanPage() {
                   </div>
                 </div>
 
-                {/* INTERACTIVE REMEDIATION DRILL WORKSPACE */}
+                {/* PHASE 13 (C.2): 3-MINUTE GRAMMAR QUEST BRIDGE FOR REMEDIATION PLAN */}
+              <ToeicGrammarBridgeCard
+                weakTopics={(questions || []).map((q) => ({
+                  topicId: q.primary_grammar_topic_id,
+                  topicName: q.ai_analysis?.primary_topic_name_vi || q.primary_grammar_topic_id,
+                }))}
+                title="Ôn Lại Lý Thuyết Gốc Bằng Quest 3 Phút Trước Khi Làm Bài Đặc Trị"
+                subtitle="Nếu bạn hay sai lặp lại cùng một dạng câu, hãy mở Quest 3 phút để nắm chắc công thức bằng mini-game chạm-ghép."
+              />
+
+              {/* INTERACTIVE REMEDIATION DRILL WORKSPACE */}
                 {currentQuestion && (
                   <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
                     <div className="toeic-card" style={{ padding: '0.75rem 1rem', display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>

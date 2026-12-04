@@ -277,9 +277,39 @@ export default function Home() {
     try {
       if (typeof window !== "undefined") {
         const params = new URLSearchParams(window.location.search);
-        const viewParam = params.get("view");
+                const viewParam = params.get("view");
         if (viewParam && ["dashboard", "study", "diagnostic", "quiz", "mistakes", "gamification", "vip", "admin"].includes(viewParam)) {
           setCurrentView(viewParam);
+        }
+        const trackParam = params.get("track");
+        if (trackParam && ["foundation", "commuter", "mastery"].includes(trackParam)) {
+          try {
+            window.localStorage.setItem("gp_preferred_study_track_v1", trackParam);
+          } catch {}
+        }
+        const chapterParam = Number(params.get("chapter") || 0);
+        const lessonCodeParam = params.get("lessonCode") || "";
+        const lessonIdParam = params.get("lessonId") || "";
+        if (chapterParam > 0 || lessonCodeParam || lessonIdParam) {
+          ensurePreviewDataLoaded().then((full) => {
+            if (!full?.chapters) return;
+            const targetCh =
+              (chapterParam > 0 && full.chapters.find((c) => Number(c.number) === chapterParam)) ||
+              full.chapters.find((c) =>
+                (c.lessons || []).some((l) => l.code === lessonCodeParam || l.id === lessonIdParam)
+              ) ||
+              full.chapters[0];
+            if (targetCh) {
+              setSelectedChapterId(targetCh.id);
+              const targetLs =
+                (targetCh.lessons || []).find(
+                  (l) => (lessonCodeParam && l.code === lessonCodeParam) || (lessonIdParam && l.id === lessonIdParam)
+                ) || targetCh.lessons?.[0];
+              if (targetLs) setSelectedLessonId(targetLs.id);
+              setActiveTab("theory");
+              setStudyMode("quest");
+            }
+          });
         }
         const handlePopState = () => {
           const nextParams = new URLSearchParams(window.location.search);
