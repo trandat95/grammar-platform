@@ -3,6 +3,7 @@ import path from "path";
 import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
+import InteractiveErrorClinic from "../components/seo/InteractiveErrorClinic";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -82,6 +83,8 @@ export default function TopLoiNguPhapPage({ patterns }) {
             </Link>
           </div>
         </header>
+
+        <InteractiveErrorClinic />
 
         <section style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
           {patterns.map((item) => (

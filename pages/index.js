@@ -100,6 +100,7 @@ const StepUpConfirmModal = dynamic(() => import("../components/admin/StepUpConfi
 const ToeicHeroBanner = dynamic(() => import("../components/toeic/ToeicHeroBanner"), { ssr: false });
 const InteractiveLessonDeck = dynamic(() => import("../components/learning/InteractiveLessonDeck"), { ssr: false });
 const DailyCommuteQuestCard = dynamic(() => import("../components/learning/DailyCommuteQuestCard"), { ssr: false });
+const SeoQuestHandoffBanner = dynamic(() => import("../components/learning/SeoQuestHandoffBanner"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -6434,7 +6435,50 @@ export default function Home() {
                     );
                   })()}
 
-                  {/* M11.4: Daily 3-Minute Commute Quest Card (5-Card Mixed Dopamine Runner) */}
+                  {/* M12.2: Seamless Progress Handoff Banner from SEO Mini-Quest */}
+              <SeoQuestHandoffBanner
+                userId={currentUser?.id || "guest"}
+                isGuest={Boolean(!currentUser || currentUser.isGuest)}
+                isLight={isLight}
+                onOpenAuth={() => {
+                  setAuthModalMode("register");
+                  setShowAuthModal(true);
+                }}
+                onJumpToLesson={async (targetLessonId) => {
+                  const full = await ensurePreviewDataLoaded();
+                  for (const ch of full?.chapters || []) {
+                    const found = (ch.lessons || []).find((l) => l.id === targetLessonId);
+                    if (found) {
+                      handleSelectChapter(ch);
+                      setSelectedLessonId(found.id);
+                      setActiveTab("theory");
+                      setCurrentView("study");
+                      return;
+                    }
+                  }
+                }}
+                onClaimPendingXp={(pending) => {
+                  const xpReward = Number(pending?.xp || 25);
+                  persistTracker((prev) => {
+                    const next = { ...prev, xp: (prev.xp || 0) + xpReward };
+                    if (currentUser?.id && !currentUser.isGuest) {
+                      upsertTracker(currentUser.id, next).catch(() => {});
+                      syncServerXpActivity({
+                        sourceType: "seo_mini_quest_handoff",
+                        xpAmount: xpReward,
+                        idempotencyKey: `seo_handoff_${currentUser.id}_${pending?.lessonId || "ls"}_${pending?.completedAt || Date.now()}`,
+                        minXpFloor: next.xp,
+                        streak: next.streak || 1,
+                        metadata: { lessonId: pending?.lessonId || "unknown" },
+                      });
+                    }
+                    return next;
+                  });
+                  triggerXpGain(xpReward, `Lưu thành công +${xpReward} XP từ Mini-Quest!`);
+                }}
+              />
+
+              {/* M11.4: Daily 3-Minute Commute Quest Card (5-Card Mixed Dopamine Runner) */}
               <DailyCommuteQuestCard
                 userId={currentUser?.id || "guest"}
                 savedMistakes={savedMistakes}

@@ -10,6 +10,7 @@ import SignalSpotterCard from "./quest-cards/SignalSpotterCard";
 import TrackSelectorHeader from "./quest-cards/TrackSelectorHeader";
 import SpeedBlitzTimer from "./quest-cards/SpeedBlitzTimer";
 import QuestThumbActionBar from "./quest-cards/QuestThumbActionBar";
+import ViralMasteryShareButton from "./quest-cards/ViralMasteryShareButton";
 
 const GrammarVisualization = dynamic(
   () => import("../grammar-visualization/GrammarVisualization"),
@@ -739,6 +740,13 @@ export default function InteractiveLessonDeck({
                 Làm trọn bộ Bài tập
               </button>
             )}
+            <ViralMasteryShareButton
+              lessonTitle={lesson.title_vi}
+              accuracyPct={answeredTotal > 0 ? Math.round((answeredCorrect / answeredTotal) * 100) : 100}
+              maxCombo={Math.max(1, maxCombo)}
+              trackLabel={track === "commuter" ? "Ôn nhanh 3 phút" : track === "mastery" ? "Săn bẫy Nâng cao" : "Học từ gốc"}
+              isLight={isLight}
+            />
             <button
               type="button"
               onClick={handleRestartQuest}
