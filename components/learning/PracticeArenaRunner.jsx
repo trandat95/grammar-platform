@@ -1,6 +1,5 @@
 import React, { useState, useEffect } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
-import KitIcon from "../ui-2026/KitIcon";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
 import { questSfx } from "../../lib/audio/quest-sfx";
 
@@ -69,17 +68,37 @@ const TRAP_BUSTER_BANK = [
     answer: "impressed",
     tip: "Diễn tả cảm xúc/trạng thái bị tác động của con người ('Investors were...') → dùng V-ed 'impressed'.",
   },
+  {
+    id: "tb_9",
+    trap: "Bẫy Từ loại sau Mạo từ + Tính từ",
+    stem: "We expect a significant _______ in customer retention this quarter.",
+    options: ["improve", "improvement", "improving", "improved"],
+    answer: "improvement",
+    tip: "Sau cụm 'a + Tính từ (significant)' cần một Danh từ chính → dùng 'improvement'.",
+  },
+  {
+    id: "tb_10",
+    trap: "Bẫy Thì Quá khứ đơn vs Hiện tại hoàn thành",
+    stem: "Our regional branch _______ three new distribution centers last year.",
+    options: ["has opened", "opened", "opens", "will open"],
+    answer: "opened",
+    tip: "Có mốc thời gian xác định trong quá khứ 'last year' → dùng Quá khứ đơn 'opened'.",
+  },
 ];
 
+const ARENA_RECORDS_KEY = "gp_arena_personal_best_v1";
+
 /**
- * Milestone M14.3: Practice Arena (Survival 3-Hearts + Vietnamese Trap Buster Blitz)
- * Runs inside the Quiz / Practice workspace using existing quiz questions or curated trap drills.
+ * Milestone M14.3 + Polish: Practice Arena (Survival 3-Hearts + Vietnamese Trap Buster Blitz)
+ * - Persists Personal Best high score & max combo per mode in localStorage.
+ * - Syncs missed questions straight into the Mistake Notebook (`onRecordMistake`).
  */
 export default function PracticeArenaRunner({
   mode = "survival", // 'survival' | 'trap_buster'
   questionsPool = [],
   isLight = false,
   onAwardXp,
+  onRecordMistake,
   onClose,
 }) {
   const T = getThemeTokens(isLight);
@@ -87,11 +106,26 @@ export default function PracticeArenaRunner({
   const [idx, setIdx] = useState(0);
   const [hearts, setHearts] = useState(3);
   const [combo, setCombo] = useState(0);
+  const [maxRunCombo, setMaxRunCombo] = useState(0);
   const [score, setScore] = useState(0);
   const [picked, setPicked] = useState("");
   const [checked, setChecked] = useState(false);
   const [timeLeft, setTimeLeft] = useState(12);
   const [finished, setFinished] = useState(false);
+  const [personalBest, setPersonalBest] = useState({ bestScore: 0, bestCombo: 0 });
+  const [isNewRecord, setIsNewRecord] = useState(false);
+
+  useEffect(() => {
+    if (typeof window === "undefined") return;
+    try {
+      const raw = JSON.parse(window.localStorage.getItem(ARENA_RECORDS_KEY) || "{}");
+      if (raw && raw[mode]) {
+        setPersonalBest(raw[mode]);
+      } else {
+        setPersonalBest({ bestScore: 0, bestCombo: 0 });
+      }
+    } catch {}
+  }, [mode]);
 
   useEffect(() => {
     if (mode === "trap_buster") {
@@ -99,7 +133,7 @@ export default function PracticeArenaRunner({
     } else {
       const valid = (questionsPool || [])
         .filter((q) => q?.stem && Array.isArray(q.answers) && q.answers.length > 0)
-        .slice(0, 40)
+        .slice(0, 45)
         .map((q, i) => {
           const ans = q.answers[0];
           const distractors = (questionsPool || [])
@@ -127,14 +161,29 @@ export default function PracticeArenaRunner({
     setIdx(0);
     setHearts(3);
     setCombo(0);
+    setMaxRunCombo(0);
     setScore(0);
     setPicked("");
     setChecked(false);
     setTimeLeft(12);
     setFinished(false);
+    setIsNewRecord(false);
   }, [mode, questionsPool]);
 
   const current = deck[idx] || null;
+
+  const pushMistakeToNotebook = (item) => {
+    if (!item || typeof onRecordMistake !== "function") return;
+    onRecordMistake({
+      id: item.id,
+      stem: item.stem,
+      starter_prompt: "",
+      instruction: item.trap || "Luyện lại câu sai từ Đấu trường",
+      answers: [item.answer],
+      explanation: item.tip,
+      topic_name: item.trap || "Đấu trường Luyện tập",
+    });
+  };
 
   useEffect(() => {
     if (mode !== "trap_buster" || checked || finished || !current) return undefined;
@@ -146,6 +195,7 @@ export default function PracticeArenaRunner({
           setPicked("__TIMEOUT__");
           setCombo(0);
           questSfx.playWrong();
+          pushMistakeToNotebook(current);
           return 0;
         }
         return t - 1;
@@ -169,11 +219,13 @@ export default function PracticeArenaRunner({
       const nextCombo = combo + 1;
       const mult = nextCombo >= 5 ? 3 : nextCombo >= 3 ? 2 : 1;
       setCombo(nextCombo);
+      setMaxRunCombo((m) => Math.max(m, nextCombo));
       setScore((s) => s + 10 * mult);
       questSfx.playCorrect(nextCombo);
     } else {
       setCombo(0);
       questSfx.playWrong();
+      pushMistakeToNotebook(current);
       if (mode === "survival") {
         setHearts((h) => Math.max(0, h - 1));
       }
@@ -185,6 +237,23 @@ export default function PracticeArenaRunner({
     if ((mode === "survival" && hearts <= 0) || idx + 1 >= deck.length) {
       setFinished(true);
       questSfx.playComplete();
+
+      // Update Personal Best in localStorage
+      try {
+        const raw = JSON.parse(window.localStorage.getItem(ARENA_RECORDS_KEY) || "{}");
+        const prevBest = raw[mode] || { bestScore: 0, bestCombo: 0 };
+        if (score > (prevBest.bestScore || 0)) {
+          setIsNewRecord(true);
+        }
+        const nextBest = {
+          bestScore: Math.max(prevBest.bestScore || 0, score),
+          bestCombo: Math.max(prevBest.bestCombo || 0, maxRunCombo),
+        };
+        raw[mode] = nextBest;
+        window.localStorage.setItem(ARENA_RECORDS_KEY, JSON.stringify(raw));
+        setPersonalBest(nextBest);
+      } catch {}
+
       const earnedXp = Math.max(10, Math.min(60, Math.round(score / 3)));
       if (typeof onAwardXp === "function") {
         onAwardXp(earnedXp, mode);
@@ -213,7 +282,7 @@ export default function PracticeArenaRunner({
     >
       {/* Top Arena HUD */}
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "0.5rem" }}>
+        <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
           <span
             style={{
               padding: "0.22rem 0.65rem",
@@ -227,6 +296,21 @@ export default function PracticeArenaRunner({
           >
             {mode === "survival" ? "🛡️ CHẾ ĐỘ SINH TỒN (3 MẠNG)" : "⚡ ĐẤU TRƯỜNG TRỊ BẪY 12S"}
           </span>
+          {personalBest.bestScore > 0 && (
+            <span
+              style={{
+                padding: "0.2rem 0.55rem",
+                borderRadius: "999px",
+                backgroundColor: T.warningBg,
+                border: `1px solid ${T.warningBorder}`,
+                color: T.warning,
+                fontSize: "0.72rem",
+                fontWeight: 800,
+              }}
+            >
+              🏆 Kỷ lục: {personalBest.bestScore}đ
+            </span>
+          )}
           {mode === "survival" && (
             <span style={{ fontSize: "0.9rem", fontWeight: 800, color: T.danger }}>
               {"❤️".repeat(hearts)}{"🖤".repeat(Math.max(0, 3 - hearts))}
@@ -277,11 +361,26 @@ export default function PracticeArenaRunner({
       {finished ? (
         <div style={{ textAlign: "center", padding: "0.75rem 0", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.75rem" }}>
           <img src={MASCOT_PATHS.celebrate} alt="Hoàn thành Arena" width={72} height={72} style={{ width: 72, height: 72, objectFit: "contain" }} />
+          {isNewRecord && (
+            <span
+              style={{
+                padding: "0.24rem 0.75rem",
+                borderRadius: "999px",
+                backgroundColor: T.warningBg,
+                border: `1px solid ${T.warningBorder}`,
+                color: T.warning,
+                fontSize: "0.76rem",
+                fontWeight: 800,
+              }}
+            >
+              🎉 PHÁ KỶ LỤC CÁ NHÂN MỚI!
+            </span>
+          )}
           <h3 style={{ margin: 0, fontSize: "1.2rem", fontWeight: 800, color: T.textHeading }}>
             {mode === "survival" && hearts <= 0 ? "Hết 3 mạng sinh tồn!" : "Chinh phục Đấu trường xuất sắc!"}
           </h3>
           <p style={{ margin: 0, fontSize: "0.9rem", color: T.textSecondary }}>
-            Tổng điểm Arena: <strong style={{ color: T.accent }}>{score} điểm</strong> • Đã cộng thưởng <strong style={{ color: T.success }}>+{Math.max(10, Math.min(60, Math.round(score / 3)))} XP</strong> vào hồ sơ!
+            Điểm ván này: <strong style={{ color: T.accent }}>{score} điểm</strong> (Kỷ lục: <strong>{personalBest.bestScore}đ</strong> • Max Combo: <strong>x{Math.max(1, maxRunCombo)}</strong>) • Đã cộng <strong style={{ color: T.success }}>+{Math.max(10, Math.min(60, Math.round(score / 3)))} XP</strong>!
           </p>
           <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", justifyContent: "center" }}>
             <button
@@ -290,11 +389,13 @@ export default function PracticeArenaRunner({
                 setIdx(0);
                 setHearts(3);
                 setCombo(0);
+                setMaxRunCombo(0);
                 setScore(0);
                 setPicked("");
                 setChecked(false);
                 setTimeLeft(12);
                 setFinished(false);
+                setIsNewRecord(false);
               }}
               className="ds-focusable"
               style={{
@@ -319,16 +420,18 @@ export default function PracticeArenaRunner({
             Câu {idx + 1}/{deck.length} • {current.trap}
           </div>
           <div
-            style={{
-              padding: "0.95rem 1.1rem",
-              borderRadius: "12px",
-              backgroundColor: T.bgElevated,
-              border: `1px solid ${T.border}`,
-              fontSize: "1.02rem",
-              fontWeight: 700,
-              color: T.textHeading,
-              lineHeight: 1.55,
-            }}
+            style={
+              {
+                padding: "0.95rem 1.1rem",
+                borderRadius: "12px",
+                backgroundColor: T.bgElevated,
+                border: `1px solid ${T.border}`,
+                fontSize: "1.02rem",
+                fontWeight: 700,
+                color: T.textHeading,
+                lineHeight: 1.55,
+              }
+            }
           >
             {current.stem}
           </div>
@@ -392,10 +495,10 @@ export default function PracticeArenaRunner({
             >
               <div style={{ fontSize: "0.86rem", fontWeight: 800, color: isCorrect ? T.success : T.danger }}>
                 {picked === "__TIMEOUT__"
-                  ? `⏱ Hết 12 giây! Đáp án chuẩn: “${current.answer}”`
+                  ? `⏱ Hết 12 giây! Đáp án chuẩn: “${current.answer}” (Đã lưu vào Sổ tay câu sai)`
                   : isCorrect
                   ? "✓ Chuẩn xác! Giữ vững phong độ!"
-                  : `✕ Dính bẫy! Đáp án chuẩn: “${current.answer}”`}
+                  : `✕ Dính bẫy! Đáp án chuẩn: “${current.answer}” (Đã lưu vào Sổ tay câu sai)`}
               </div>
               <div style={{ fontSize: "0.82rem", color: T.textSecondary }}>{current.tip}</div>
               <div style={{ display: "flex", justifyContent: "flex-end" }}>

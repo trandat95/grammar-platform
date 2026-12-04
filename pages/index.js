@@ -103,6 +103,7 @@ const DailyCommuteQuestCard = dynamic(() => import("../components/learning/Daily
 const SeoQuestHandoffBanner = dynamic(() => import("../components/learning/SeoQuestHandoffBanner"), { ssr: false });
 const PracticeArenaRunner = dynamic(() => import("../components/learning/PracticeArenaRunner"), { ssr: false });
 const SentenceForgeStudio = dynamic(() => import("../components/learning/SentenceForgeStudio"), { ssr: false });
+const MistakeRevengeBlitz = dynamic(() => import("../components/learning/MistakeRevengeBlitz"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -533,6 +534,7 @@ export default function Home() {
   const [mistakeResults, setMistakeResults] = useState({});
   const [showMistakeAnswers, setShowMistakeAnswers] = useState({});
   const [mistakeFilterTopic, setMistakeFilterTopic] = useState("ALL");
+  const [mistakeBlitzOpen, setMistakeBlitzOpen] = useState(false);
 
   const [xpToast, setXpToast] = useState(null);
   const [gamificationCelebration, setGamificationCelebration] = useState(null);
@@ -8512,6 +8514,7 @@ export default function Home() {
               questionsPool={activeQuizQuestions}
               isLight={isLight}
               onClose={() => setActivePracticeArenaMode(null)}
+              onRecordMistake={(mItem) => addMistakeRecord(mItem)}
               onAwardXp={(xpAmt) => {
                 persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
                 triggerXpGain(xpAmt, `Thưởng Đấu trường Arena: +${xpAmt} XP!`);
@@ -9071,7 +9074,24 @@ export default function Home() {
                     </p>
                   </div>
 
-                  {savedMistakes.length > 0 && (
+                                  {savedMistakes.length > 0 && (
+                  <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
+                    <button
+                      type="button"
+                      onClick={() => setMistakeBlitzOpen((prev) => !prev)}
+                      style={{
+                        padding: "0.45rem 0.9rem",
+                        backgroundColor: "var(--ds-btn-primary)",
+                        border: "none",
+                        color: "var(--ds-text-on-accent)",
+                        borderRadius: "6px",
+                        fontSize: "0.8rem",
+                        fontWeight: 800,
+                        cursor: "pointer",
+                      }}
+                    >
+                      {mistakeBlitzOpen ? "Đóng chế độ Blitz" : "⚡ Xóa sổ câu sai trong 2 phút"}
+                    </button>
                     <button
                       onClick={clearAllMistakes}
                       style={{
@@ -9084,9 +9104,10 @@ export default function Home() {
                         cursor: "pointer",
                       }}
                     >
-                      Xóa toàn bộ sổ tay
-                    </button>
-                  )}
+                                          Xóa toàn bộ sổ tay
+                  </button>
+                  </div>
+                )}
                 </div>
 
                 {/* Filter Topic bar */}
@@ -9117,8 +9138,22 @@ export default function Home() {
                 )}
               </div>
 
-              {/* Empty state */}
-              {savedMistakes.length === 0 ? (
+                          {/* Mistake Revenge Blitz 2-Minute Runner */}
+            {mistakeBlitzOpen && savedMistakes.length > 0 && (
+              <MistakeRevengeBlitz
+                mistakes={filteredMistakes}
+                isLight={isLight}
+                onResolveMistake={(mId) => removeMistakeRecord(mId)}
+                onAwardXp={(xpAmt) => {
+                  persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                  triggerXpGain(xpAmt, `Phục thù câu sai thành công: +${xpAmt} XP!`);
+                }}
+                onClose={() => setMistakeBlitzOpen(false)}
+              />
+            )}
+
+            {/* Empty state */}
+            {savedMistakes.length === 0 ? (
                 <div
                   style={{
                     padding: "3rem 2rem",
