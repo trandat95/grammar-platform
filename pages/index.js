@@ -101,6 +101,8 @@ const ToeicHeroBanner = dynamic(() => import("../components/toeic/ToeicHeroBanne
 const InteractiveLessonDeck = dynamic(() => import("../components/learning/InteractiveLessonDeck"), { ssr: false });
 const DailyCommuteQuestCard = dynamic(() => import("../components/learning/DailyCommuteQuestCard"), { ssr: false });
 const SeoQuestHandoffBanner = dynamic(() => import("../components/learning/SeoQuestHandoffBanner"), { ssr: false });
+const PracticeArenaRunner = dynamic(() => import("../components/learning/PracticeArenaRunner"), { ssr: false });
+const SentenceForgeStudio = dynamic(() => import("../components/learning/SentenceForgeStudio"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -263,6 +265,7 @@ export default function Home() {
   const [showMobileHomeExtras, setShowMobileHomeExtras] = useState(true);
   const [activeChapterStage, setActiveChapterStage] = useState("ALL");
   const [quizQuestionFormatFilter, setQuizQuestionFormatFilter] = useState("ALL");
+  const [activePracticeArenaMode, setActivePracticeArenaMode] = useState(null); // null | "survival" | "trap_buster" | "sentence_forge"
 
   useEffect(() => {
     if (typeof window !== "undefined" && window.innerWidth < 768) {
@@ -8455,7 +8458,68 @@ export default function Home() {
                 </div>
               )}
 
-              {/* Score Banner when Submitted */}
+              {/* Phase 14 (M14.3 & M14.4): Multi-Mode Practice Arena Switcher (Survival 3-Hearts / Trap Buster 12s / Sentence Forge Writing) */}
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginBottom: "1.15rem" }}>
+            {[
+              { id: null, label: "📝 Quiz Chuẩn" },
+              { id: "survival", label: "🛡️ Sinh Tồn (3 Tim)" },
+              { id: "trap_buster", label: "⚡ Trị Bẫy 12s" },
+              { id: "sentence_forge", label: "✍️ Viết Câu Công Sở" },
+            ].map((mItem) => {
+              const isAct = activePracticeArenaMode === mItem.id;
+              return (
+                <button
+                  key={String(mItem.id)}
+                  type="button"
+                  onClick={() => setActivePracticeArenaMode(mItem.id)}
+                  className="ds-focusable"
+                  style={{
+                    minHeight: "38px",
+                    padding: "0.4rem 0.9rem",
+                    borderRadius: "999px",
+                    border: `1.5px solid ${isAct ? "var(--ds-accent)" : "var(--ds-border)"}`,
+                    backgroundColor: isAct ? "var(--ds-accent-bg)" : "var(--ds-card)",
+                    color: isAct ? "var(--ds-accent)" : "var(--ds-text-secondary)",
+                    fontSize: "0.8rem",
+                    fontWeight: isAct ? 800 : 600,
+                    cursor: "pointer",
+                  }}
+                >
+                  {mItem.label}
+                </button>
+              );
+            })}
+          </div>
+
+          {activePracticeArenaMode === "sentence_forge" && (
+            <SentenceForgeStudio
+              isLight={isLight}
+              hasVipAccess={
+                !currentUser?.isGuest &&
+                (currentUser?.role === "VIP" || currentUser?.role === "ADMIN" || currentUser?.role === "TRIAL_200M")
+              }
+              onRequireVip={(preview) => openContextualSmartPaywall("vip_feature_click", preview)}
+              onAwardXp={(xpAmt) => {
+                persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                triggerXpGain(xpAmt, `Hoàn thành câu viết công sở: +${xpAmt} XP!`);
+              }}
+            />
+          )}
+
+          {(activePracticeArenaMode === "survival" || activePracticeArenaMode === "trap_buster") && (
+            <PracticeArenaRunner
+              mode={activePracticeArenaMode}
+              questionsPool={activeQuizQuestions}
+              isLight={isLight}
+              onClose={() => setActivePracticeArenaMode(null)}
+              onAwardXp={(xpAmt) => {
+                persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                triggerXpGain(xpAmt, `Thưởng Đấu trường Arena: +${xpAmt} XP!`);
+              }}
+            />
+          )}
+
+          {/* Score Banner when Submitted */}
               {quizSubmitted && quizResults && (
                 <div
                   style={{

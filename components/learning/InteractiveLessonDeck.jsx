@@ -7,6 +7,8 @@ import { questSfx } from "../../lib/audio/quest-sfx";
 import { buildLessonQuestDeck, CARD_TYPES } from "../../lib/learning/lesson-quest-builder";
 import FormulaBuilderCard from "./quest-cards/FormulaBuilderCard";
 import SignalSpotterCard from "./quest-cards/SignalSpotterCard";
+import ErrorSurgeonCard from "./quest-cards/ErrorSurgeonCard";
+import AudioClozeBlitzCard from "./quest-cards/AudioClozeBlitzCard";
 import TrackSelectorHeader from "./quest-cards/TrackSelectorHeader";
 import SpeedBlitzTimer from "./quest-cards/SpeedBlitzTimer";
 import QuestThumbActionBar from "./quest-cards/QuestThumbActionBar";
@@ -166,7 +168,9 @@ export default function InteractiveLessonDeck({
   const isTactileMiniGame =
     activeCard &&
     (activeCard.type === CARD_TYPES.FORMULA_BUILDER ||
-      activeCard.type === CARD_TYPES.SIGNAL_SPOTTER);
+      activeCard.type === CARD_TYPES.SIGNAL_SPOTTER ||
+      activeCard.type === (CARD_TYPES.ERROR_SURGEON || "ERROR_SURGEON") ||
+      activeCard.type === (CARD_TYPES.AUDIO_CLOZE_BLITZ || "AUDIO_CLOZE_BLITZ"));
 
   const isVisualCard = activeCard && activeCard.type === CARD_TYPES.VISUAL_EXPLORE;
   const isSummary30s = activeCard && activeCard.type === CARD_TYPES.SUMMARY_30S;
@@ -943,6 +947,31 @@ export default function InteractiveLessonDeck({
           {/* CARD BODY: M11.2 FORMULA BUILDER */}
           {activeCard.type === CARD_TYPES.FORMULA_BUILDER && (
             <FormulaBuilderCard
+              card={activeCard}
+              isLight={isLight}
+              reducedMotion={reducedMotion}
+              onPlayAudio={onPlayAudio}
+              onSuccess={handleMiniGameSuccess}
+              onWrong={handleMiniGameWrong}
+              onNext={handleNextCard}
+            />
+          )}
+
+          {/* CARD BODY: M14.1 ERROR SURGEON */}
+          {activeCard.type === (CARD_TYPES.ERROR_SURGEON || 'ERROR_SURGEON') && (
+            <ErrorSurgeonCard
+              card={activeCard}
+              isLight={isLight}
+              reducedMotion={reducedMotion}
+              onSuccess={handleMiniGameSuccess}
+              onWrong={handleMiniGameWrong}
+              onNext={handleNextCard}
+            />
+          )}
+
+          {/* CARD BODY: M14.2 AUDIO CLOZE BLITZ */}
+          {activeCard.type === (CARD_TYPES.AUDIO_CLOZE_BLITZ || 'AUDIO_CLOZE_BLITZ') && (
+            <AudioClozeBlitzCard
               card={activeCard}
               isLight={isLight}
               reducedMotion={reducedMotion}
