@@ -98,6 +98,9 @@ import { identifyTrafficUser, trackWebAction } from "../lib/analytics/traffic-tr
 const PedagogicalQualityDashboard = dynamic(() => import("../components/admin/PedagogicalQualityDashboard"), { ssr: false });
 const StepUpConfirmModal = dynamic(() => import("../components/admin/StepUpConfirmModal"), { ssr: false, loading: () => null });
 const ToeicHeroBanner = dynamic(() => import("../components/toeic/ToeicHeroBanner"), { ssr: false });
+const InteractiveLessonDeck = dynamic(() => import("../components/learning/InteractiveLessonDeck"), { ssr: false });
+const DailyCommuteQuestCard = dynamic(() => import("../components/learning/DailyCommuteQuestCard"), { ssr: false });
+// @gp-anchor:dynamic-imports
 import {
   supabase,
   getProfile,
@@ -433,6 +436,7 @@ export default function Home() {
   }, [isPreviewDataFull, selectedLesson?.id, selectedChapter?.id]);
 
   const [activeTab, setActiveTab] = useState("theory"); // 'theory' | 'exercises'
+  const [studyMode, setStudyMode] = useState("quest"); // 'quest' | 'reference'
   const [chapterSearch, setChapterSearch] = useState("");
 
   // Study Exercise Interaction State
@@ -5847,8 +5851,10 @@ export default function Home() {
           }}
           isLight={isLight}
         />
+        {/* @gp-anchor:modals */}
 
         {/* ============================================================== */}
+        {/* @gp-anchor:views */}
         {/* VIEW 7: INTELLIGENT MONETIZATION & VIP HUB (MILESTONE 2.12)    */}
         {/* ============================================================== */}
         {currentView === "vip" && (
@@ -6428,7 +6434,58 @@ export default function Home() {
                     );
                   })()}
 
-                  {/* 3. TWO-COLUMN STUDY FOCUS: DAILY LESSON + SPACED REPETITION */}
+                  {/* M11.4: Daily 3-Minute Commute Quest Card (5-Card Mixed Dopamine Runner) */}
+              <DailyCommuteQuestCard
+                userId={currentUser?.id || "guest"}
+                savedMistakes={savedMistakes}
+                completedLessons={userTracker.completedLessons || []}
+                recommendedChapter={dailyRecommendation.chapter}
+                recommendedLesson={dailyRecommendation.lesson}
+                isLight={isLight}
+                reducedMotion={Boolean(gamificationPreferences?.reduced_motion)}
+                onEnsureFullData={ensurePreviewDataLoaded}
+                onPlayAudio={(text) => playWordAudio(text, null)}
+                onResolveMistake={(mId) => removeMistakeRecord(mId)}
+                onOpenStudy={startRecommendedLesson}
+                onCompleteDailyQuest={({ answeredTotal, answeredCorrect, maxCombo, durationSec, dateKey }) => {
+                  const xpReward = 20;
+                  persistTracker((prev) => {
+                    const next = {
+                      ...prev,
+                      xp: (prev.xp || 0) + xpReward,
+                    };
+                    if (currentUser?.id && !currentUser.isGuest) {
+                      upsertTracker(currentUser.id, next).catch(() => {});
+                      syncServerXpActivity({
+                        sourceType: "daily_commute_quest",
+                        xpAmount: xpReward,
+                        idempotencyKey: `daily_commute_${currentUser.id}_${dateKey}`,
+                        minXpFloor: next.xp,
+                        streak: next.streak || 1,
+                        metadata: { answeredTotal, answeredCorrect, maxCombo, durationSec },
+                      });
+                    }
+                    return next;
+                  });
+                  triggerXpGain(xpReward, "Hoàn thành Ôn nhanh 3 phút: +20 XP!");
+                  if (currentUser?.id && !currentUser.isGuest && activeAuthToken) {
+                    emitLearningAnalyticsEvent({
+                      userId: currentUser.id,
+                      authToken: activeAuthToken,
+                      eventName: M47_ANALYTICS_EVENTS.QUEST_COMPLETED,
+                      feature: "daily_commute_quest",
+                      properties: {
+                        track: "commuter_daily_5",
+                        accuracy_pct: answeredTotal > 0 ? Math.round((answeredCorrect / answeredTotal) * 100) : 100,
+                        max_combo: maxCombo,
+                        duration_sec: durationSec,
+                      },
+                    });
+                  }
+                }}
+              />
+
+              {/* 3. TWO-COLUMN STUDY FOCUS: DAILY LESSON + SPACED REPETITION */}
                   <div
                     style={{
                       display: "grid",
@@ -6886,6 +6943,124 @@ export default function Home() {
                 <div>
                   {selectedLesson ? (
                     <div>
+                      {/* M11.1: Dual-Mode Study Switcher (Interactive Quest vs Reference Reading) */}
+                  <div
+                    style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      flexWrap: "wrap",
+                      gap: "0.65rem",
+                      marginBottom: "1rem",
+                      padding: "0.55rem 0.75rem",
+                      borderRadius: "12px",
+                      backgroundColor: T.card,
+                      border: `1px solid ${T.cardBorder}`,
+                    }}
+                  >
+                    <div style={{ display: "inline-flex", gap: "0.35rem", flexWrap: "wrap" }}>
+                      <button
+                        type="button"
+                        onClick={() => setStudyMode("quest")}
+                        className="ds-focusable"
+                        style={{
+                          minHeight: "36px",
+                          padding: "0.35rem 0.85rem",
+                          borderRadius: "8px",
+                          border: `1px solid ${studyMode === "quest" ? T.accentBorder : T.border}`,
+                          backgroundColor: studyMode === "quest" ? T.accentBg : "transparent",
+                          color: studyMode === "quest" ? T.accent : T.textSecondary,
+                          fontSize: "0.8rem",
+                          fontWeight: 800,
+                          cursor: "pointer",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.35rem",
+                        }}
+                      >
+                        <KitIcon name="bolt" size={14} />
+                        <span>Học Tương Tác</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => setStudyMode("reference")}
+                        className="ds-focusable"
+                        style={{
+                          minHeight: "36px",
+                          padding: "0.35rem 0.85rem",
+                          borderRadius: "8px",
+                          border: `1px solid ${studyMode === "reference" ? T.accentBorder : T.border}`,
+                          backgroundColor: studyMode === "reference" ? T.accentBg : "transparent",
+                          color: studyMode === "reference" ? T.accent : T.textSecondary,
+                          fontSize: "0.8rem",
+                          fontWeight: 700,
+                          cursor: "pointer",
+                          display: "inline-flex",
+                          alignItems: "center",
+                          gap: "0.35rem",
+                        }}
+                      >
+                        <KitIcon name="book" size={14} />
+                        <span>Đọc & Tra cứu</span>
+                      </button>
+                    </div>
+                    <span style={{ fontSize: "0.74rem", color: T.textMuted, fontWeight: 600 }}>
+                      {studyMode === "quest"
+                        ? "1 thẻ / màn hình • Combo & Phản hồi tức thì"
+                        : "Toàn bộ phân mục, công thức & thư viện ví dụ"}
+                    </span>
+                  </div>
+
+                  {studyMode === "quest" ? (
+                    <InteractiveLessonDeck
+                      lesson={selectedLesson}
+                      chapter={selectedChapter}
+                      isLight={isLight}
+                      isCompleted={isCurrentLessonDone}
+                      reducedMotion={Boolean(gamificationPreferences?.reduced_motion)}
+                      hasVipAccess={
+                        !currentUser?.isGuest &&
+                        (currentUser?.role === "VIP" ||
+                          currentUser?.role === "ADMIN" ||
+                          currentUser?.role === "TRIAL_200M")
+                      }
+                      onPlayAudio={(text) => playWordAudio(text, null)}
+                      onCompleteLesson={(lessonId) => {
+                        if (!userTracker.completedLessons.includes(lessonId)) {
+                          toggleLessonCompletion(lessonId);
+                        }
+                      }}
+                      onWrongAnswer={(mistake) => addMistakeRecord(mistake)}
+                      onCorrectQuestion={(qId) => recordCorrectQuestion(qId, false)}
+                      onSwitchToReference={() => setStudyMode("reference")}
+                      onSwitchToExercises={() => setActiveTab("exercises")}
+                      onRequireVip={(preview) => openContextualSmartPaywall("vip_feature_click", preview)}
+                      onTrackTelemetry={(eventName, props) => {
+                        if (currentUser?.id && !currentUser.isGuest && activeAuthToken) {
+                          emitLearningAnalyticsEvent({
+                            userId: currentUser.id,
+                            authToken: activeAuthToken,
+                            eventName,
+                            feature: "grammar_quest",
+                            properties: props || {},
+                          });
+                        }
+                      }}
+                      onNextLesson={() => {
+                        const lessons = selectedChapter?.lessons || [];
+                        const curIdx = lessons.findIndex((l) => l.id === selectedLesson?.id);
+                        if (curIdx >= 0 && curIdx + 1 < lessons.length) {
+                          setSelectedLessonId(lessons[curIdx + 1].id);
+                          return;
+                        }
+                        const chIdx = previewData.chapters.findIndex((c) => c.id === selectedChapter?.id);
+                        if (chIdx >= 0 && chIdx + 1 < previewData.chapters.length) {
+                          handleSelectChapter(previewData.chapters[chIdx + 1]);
+                        }
+                      }}
+                    />
+                  ) : (
+                    <>
                       {/* Lesson Overview & Mark Completion Bar */}
                       <div
                         style={{
@@ -7455,11 +7630,14 @@ export default function Home() {
                             }}
                           >
                             Làm bài tập thực hành ngay →
-                          </button>
-                        </div>
-                      </div>
+                      </button>
                     </div>
-                  ) : (
+                  </div>
+                    </>
+                  )}
+                  {/* M11.1-end-reference */}
+                </div>
+              ) : (
                     <div
                       style={{
                         padding: "3rem",

@@ -205,6 +205,7 @@ export default function ActiveTrialPill() {
   const isFocusedMobileSession =
     isMobileViewport &&
     (router.asPath.includes("view=diagnostic") ||
+      router.asPath.includes("view=study") ||
       router.pathname.startsWith("/toeic/tests/") ||
       router.pathname.startsWith("/toeic/practice/") ||
       router.pathname.startsWith("/toeic/diagnostic") ||

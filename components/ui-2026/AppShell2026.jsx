@@ -39,6 +39,7 @@ export const HUB_ITEMS = [
   },
   { id: "gamification", label: "Thành tích", mobileLabel: "Thành tích", icon: "hub-achievements" },
   { id: "vip", label: "Gói VIP", mobileLabel: "Gói VIP", icon: "hub-vip", isVip: true },
+  // @gp-anchor:nav-hubs
 ];
 
 export default function AppShell2026({
