@@ -104,6 +104,7 @@ const SeoQuestHandoffBanner = dynamic(() => import("../components/learning/SeoQu
 const PracticeArenaRunner = dynamic(() => import("../components/learning/PracticeArenaRunner"), { ssr: false });
 const SentenceForgeStudio = dynamic(() => import("../components/learning/SentenceForgeStudio"), { ssr: false });
 const MistakeRevengeBlitz = dynamic(() => import("../components/learning/MistakeRevengeBlitz"), { ssr: false });
+const GrammarGameArcadeHub = dynamic(() => import("../components/learning/GrammarGameArcadeHub"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -8467,6 +8468,7 @@ export default function Home() {
               { id: "survival", label: "🛡️ Sinh Tồn (3 Tim)" },
               { id: "trap_buster", label: "⚡ Trị Bẫy 12s" },
               { id: "sentence_forge", label: "✍️ Viết Câu Công Sở" },
+              { id: "arcade_5", label: "🎮 Đấu Trường 5 Game" },
             ].map((mItem) => {
               const isAct = activePracticeArenaMode === mItem.id;
               return (
@@ -8492,6 +8494,18 @@ export default function Home() {
               );
             })}
           </div>
+
+          {activePracticeArenaMode === "arcade_5" && (
+            <GrammarGameArcadeHub
+              isLight={isLight}
+              currentUser={currentUser}
+              onRecordMistake={(mItem) => addMistakeRecord(mItem)}
+              onAwardXp={(xpAmt) => {
+                persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                triggerXpGain(xpAmt, `Thưởng Đấu Trường 5 Game: +${xpAmt} XP!`);
+              }}
+            />
+          )}
 
           {activePracticeArenaMode === "sentence_forge" && (
             <SentenceForgeStudio
