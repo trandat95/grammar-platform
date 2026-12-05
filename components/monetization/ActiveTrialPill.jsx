@@ -29,6 +29,7 @@ export default function ActiveTrialPill() {
   const [expanded, setExpanded] = useState(false);
   const [dismissed, setDismissed] = useState(false);
   const [isMobileViewport, setIsMobileViewport] = useState(false);
+  const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [hidden, setHidden] = useState(true);
   const [mode, setMode] = useState("guest"); // 'guest' | 'trial_200m' | 'free_tier' | 'guest_locked'
   const [stats, setStats] = useState({
@@ -44,7 +45,10 @@ export default function ActiveTrialPill() {
 
   useEffect(() => {
     if (typeof window === "undefined") return;
-    const updateMob = () => setIsMobileViewport(window.innerWidth < 768);
+    const updateMob = () => {
+      setIsMobileViewport(window.innerWidth < 768);
+      setIsCompactViewport(window.innerWidth < 1024);
+    };
     updateMob();
     window.addEventListener("resize", updateMob);
     const markActive = () => {
@@ -229,19 +233,29 @@ export default function ActiveTrialPill() {
     ? "Đăng nhập để tiếp tục 200 phút VIP"
     : `Miễn phí: Còn ${stats.dailyRemainingMinutes}/20 phút hôm nay`;
 
-  return (
-    <div
-      style={{
+  const containerStyle = isCompactViewport
+    ? {
+        width: "100%",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        gap: "0.5rem",
+        padding: "0.65rem 1rem 0.85rem",
+        boxSizing: "border-box",
+      }
+    : {
         position: "fixed",
-        right: isMobileViewport ? "0.65rem" : "1rem",
-        bottom: isMobileViewport ? "calc(66px + env(safe-area-inset-bottom, 0px))" : "4.75rem",
+        right: "1rem",
+        bottom: "4.75rem",
         zIndex: 45,
         display: "flex",
         flexDirection: "column",
         alignItems: "flex-end",
         gap: "0.5rem",
-      }}
-    >
+      };
+
+  return (
+    <div style={containerStyle}>
       {expanded && (
         <div
           role="dialog"
