@@ -1,7 +1,8 @@
 import React, { useState, useEffect, useMemo } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import KitIcon from "../ui-2026/KitIcon";
-import { MASCOT_PATHS } from "../ui-2026/assetMap";
+import { BANNER_PATHS, MASCOT_PATHS, OBJECT_3D_PATHS } from "../ui-2026/assetMap";
+import { HeroBannerVisual } from "../ui-2026/EditorialArtwork";
 import { questSfx } from "../../lib/audio/quest-sfx";
 
 const ARENA_QUESTIONS = [
@@ -186,66 +187,88 @@ const COLLOCATION_WHEEL_BANK = [
   },
 ];
 
-const GAMES_META = [
+export const ARCADE_GAMES_META = [
   {
     id: "pvp_buzzer",
     icon: "⚔️",
-    title: "1. PK Cướp Ghế 1v1",
-    tag: "Đối kháng",
-    desc: "Tranh bấm chuông cướp ghế trả lời nhanh áp chế đối thủ.",
+    title: "PK Cướp Ghế 1v1",
+    badge: "ĐỐI KHÁNG HOT",
+    accentTone: "amber",
+    rewardLabel: "+35 XP / Trận thắng",
+    desc: "Tranh bấm chuông cướp ghế trả lời nhanh áp chế đối thủ trong 10 giây.",
   },
   {
     id: "streak_tower",
     icon: "🔥",
-    title: "2. Leo Tháp Chuỗi Thắng",
-    tag: "Kỷ lục",
-    desc: "Trả lời đúng liên tiếp không sai để dẫn đầu BXH.",
+    title: "Leo Tháp Chuỗi Thắng",
+    badge: "KỶ LỤC BXH",
+    accentTone: "rose",
+    rewardLabel: "Tối đa +50 XP",
+    desc: "Trả lời đúng liên tiếp không sai 1 câu nào để ghi danh top đầu bảng xếp hạng.",
   },
   {
     id: "syntax_rush",
     icon: "🧩",
-    title: "3. Xếp Hình Cú Pháp",
-    tag: "Ghép câu",
-    desc: "Lắp ráp nhanh các khối từ đúng trật tự ngữ pháp.",
+    title: "Xếp Hình Cú Pháp",
+    badge: "GHÉP CÂU",
+    accentTone: "sky",
+    rewardLabel: "+15 XP / Câu",
+    desc: "Lắp ráp nhanh các khối từ bị xáo trộn thành câu tiếng Anh chuẩn xác.",
   },
   {
     id: "trap_spotter_5s",
     icon: "🕵️",
-    title: "4. Săn Bẫy 5 Giây",
-    tag: "Phản xạ",
-    desc: "Phán đoán Đúng/Sai trong 5 giây trước khi hết giờ.",
+    title: "Săn Bẫy 5 Giây",
+    badge: "PHẢN XẠ 5S",
+    accentTone: "lavender",
+    rewardLabel: "+10 XP / Pha bắt bẫy",
+    desc: "Soi nhanh câu tiếng Anh và phán đoán Đúng hay Có Bẫy Sai trong 5 giây.",
   },
   {
     id: "collocation_wheel",
     icon: "🎡",
-    title: "5. Vòng Quay Collocation",
-    tag: "Từ vựng",
-    desc: "Bắt cặp cụm từ thương mại TOEIC ăn điểm tức thì.",
+    title: "Vòng Quay Collocation",
+    badge: "TỪ VỰNG TOEIC",
+    accentTone: "mint",
+    rewardLabel: "+15 XP / Cụm",
+    desc: "Bắt cặp nhanh động từ cốt lõi với cụm từ thương mại ăn điểm Part 5–6.",
   },
 ];
 
 const STREAK_RECORD_KEY = "gp_game_endless_streak_v1";
+const ARCADE_WINS_KEY = "gp_game_pvp_wins_v1";
 
 /**
- * Phase 15: 5-Game Interactive Grammar & TOEIC Arcade Hub
- * Optimized 100% for Vercel Free & Supabase Free (zero persistent WebSocket drain).
+ * Phase 15 + 16: Dedicated Standalone 5-Game Arcade Hub
+ * Rich Esports-meets-Pastel-Glass UI/UX, Hero Banner, Live Rank/Wins HUD, and 5 Interactive Modes.
  */
 export default function GrammarGameArcadeHub({
   isLight = false,
   currentUser = null,
+  initialGameId = null,
   onAwardXp,
   onRecordMistake,
 }) {
   const T = getThemeTokens(isLight);
-  const [activeGame, setActiveGame] = useState("pvp_buzzer");
+  const [activeGame, setActiveGame] = useState(initialGameId || "pvp_buzzer");
 
-  // --- Shared Streak Leaderboard State ---
+  useEffect(() => {
+    if (initialGameId && ARCADE_GAMES_META.some((g) => g.id === initialGameId)) {
+      setActiveGame(initialGameId);
+    }
+  }, [initialGameId]);
+
+  // --- Shared Streak & Wins State ---
   const [bestStreak, setBestStreak] = useState(0);
+  const [pvpWins, setPvpWins] = useState(0);
+
   useEffect(() => {
     if (typeof window === "undefined") return;
     try {
-      const saved = parseInt(window.localStorage.getItem(STREAK_RECORD_KEY) || "0", 10);
-      if (Number.isFinite(saved)) setBestStreak(saved);
+      const savedStreak = parseInt(window.localStorage.getItem(STREAK_RECORD_KEY) || "0", 10);
+      if (Number.isFinite(savedStreak)) setBestStreak(savedStreak);
+      const savedWins = parseInt(window.localStorage.getItem(ARCADE_WINS_KEY) || "0", 10);
+      if (Number.isFinite(savedWins)) setPvpWins(savedWins);
     } catch {}
   }, []);
 
@@ -258,25 +281,35 @@ export default function GrammarGameArcadeHub({
     }
   };
 
+  const recordPvpWin = () => {
+    setPvpWins((w) => {
+      const next = w + 1;
+      try {
+        window.localStorage.setItem(ARCADE_WINS_KEY, String(next));
+      } catch {}
+      return next;
+    });
+  };
+
   // --- GAME 1: PvP Buzzer Seat-Stealing 1v1 ---
   const [pvpRoomCode, setPvpRoomCode] = useState(() =>
     "GP-" + Math.random().toString(36).substring(2, 6).toUpperCase()
   );
-  const [pvpStatus, setPvpStatus] = useState("lobby"); // lobby | countdown | open_buzzer | player_seat | rival_seat | round_result | finished
+  const [pvpStatus, setPvpStatus] = useState("lobby"); // lobby | open_buzzer | player_seat | rival_seat | round_result | finished
   const [pvpRound, setPvpRound] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
   const [rivalScore, setRivalScore] = useState(0);
-  const [seatTimer, setSeatTimer] = useState(8);
+  const [seatTimer, setSeatTimer] = useState(10);
   const [pvpFeedback, setPvpFeedback] = useState("");
   const [rivalCanSteal, setRivalCanSteal] = useState(true);
+  const [copiedInvite, setCopiedInvite] = useState(false);
 
   const pvpQuestions = useMemo(() => ARENA_QUESTIONS.slice(0, 6), []);
   const curPvpQ = pvpQuestions[pvpRound] || pvpQuestions[0];
 
-  // Simulate rival buzzer reaction in open_buzzer state (1.8s - 3.6s reaction window)
   useEffect(() => {
     if (activeGame !== "pvp_buzzer" || pvpStatus !== "open_buzzer") return undefined;
-    const rivalDelay = 1900 + (pvpRound % 3) * 650;
+    const rivalDelay = 2000 + (pvpRound % 3) * 650;
     const timer = setTimeout(() => {
       setPvpStatus("rival_seat");
       setSeatTimer(5);
@@ -286,11 +319,9 @@ export default function GrammarGameArcadeHub({
     return () => clearTimeout(timer);
   }, [activeGame, pvpStatus, pvpRound]);
 
-  // Simulate rival answering when holding seat
   useEffect(() => {
     if (activeGame !== "pvp_buzzer" || pvpStatus !== "rival_seat") return undefined;
     const timer = setTimeout(() => {
-      // Rival gets ~55% accuracy so player has exciting steal opportunities
       const rivalCorrect = pvpRound % 2 === 1;
       if (rivalCorrect) {
         setRivalScore((s) => s + 15);
@@ -303,11 +334,10 @@ export default function GrammarGameArcadeHub({
         setPvpStatus("player_seat");
         setSeatTimer(10);
       }
-    }, 2200);
+    }, 2100);
     return () => clearTimeout(timer);
   }, [activeGame, pvpStatus, pvpRound, curPvpQ]);
 
-  // Countdown when player holds seat
   useEffect(() => {
     if (activeGame !== "pvp_buzzer" || pvpStatus !== "player_seat") return undefined;
     const iv = setInterval(() => {
@@ -369,7 +399,8 @@ export default function GrammarGameArcadeHub({
     if (pvpRound + 1 >= pvpQuestions.length) {
       setPvpStatus("finished");
       questSfx.playComplete();
-      const won = playerScore >= rivalScore;
+      const won = playerScore > rivalScore;
+      if (won) recordPvpWin();
       if (typeof onAwardXp === "function") {
         onAwardXp(won ? 35 : 15);
       }
@@ -493,62 +524,69 @@ export default function GrammarGameArcadeHub({
   const userDisplayName =
     currentUser && !currentUser.isGuest ? currentUser.name : "Bạn (Challenger)";
 
-  return (
-    <div
-      style={{
-        backgroundColor: T.card,
-        border: `1.5px solid ${T.accentBorder}`,
-        borderRadius: "18px",
-        padding: "1.35rem 1.45rem",
-        boxShadow: T.shadow,
-        display: "flex",
-        flexDirection: "column",
-        gap: "1.1rem",
-      }}
-    >
-      {/* Arcade Header */}
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.6rem" }}>
-        <div>
-          <span
-            style={{
-              display: "inline-flex",
-              alignItems: "center",
-              gap: "0.35rem",
-              padding: "0.22rem 0.65rem",
-              borderRadius: "999px",
-              backgroundColor: T.accentBg,
-              border: `1px solid ${T.accentBorder}`,
-              color: T.accent,
-              fontSize: "0.74rem",
-              fontWeight: 800,
-            }}
-          >
-            <KitIcon name="trophy" size={13} />
-            <span>GRAMMARPRO GAME ARCADE · 5 ĐẤU TRƯỜNG TRÍ TUỆ</span>
-          </span>
-          <h2 style={{ margin: "0.4rem 0 0 0", fontSize: "1.25rem", fontWeight: 800, color: T.textHeading }}>
-            Đấu Trường Đối Kháng & Giải Đố Tốc Độ
-          </h2>
-        </div>
+  const activeMeta = ARCADE_GAMES_META.find((g) => g.id === activeGame) || ARCADE_GAMES_META[0];
+  const arenaRankTitle =
+    pvpWins >= 10 || bestStreak >= 15
+      ? "Cao Thủ Đấu Trường"
+      : pvpWins >= 3 || bestStreak >= 6
+      ? "Chiến Binh Tốc Độ"
+      : "Tân Binh Đấu Trường";
 
-        <div
-          style={{
-            padding: "0.45rem 0.85rem",
-            borderRadius: "10px",
-            backgroundColor: T.warningBg,
-            border: `1px solid ${T.warningBorder}`,
-            color: T.warning,
-            fontSize: "0.8rem",
-            fontWeight: 800,
-          }}
-        >
-          🔥 Kỷ lục chuỗi bất bại: {bestStreak} câu
+  return (
+    <div style={{ maxWidth: "1020px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "1.35rem" }}>
+      {/* 1. VIBRANT ESPORTS-MEETS-PASTEL-GLASS HERO BANNER */}
+      <div className="ge-hero-banner-card pg-hero--violet" style={{ padding: "1.4rem 1.55rem", position: "relative", overflow: "hidden" }}>
+        <HeroBannerVisual kind="diagnostic" webpSrc={BANNER_PATHS.diagnostic} object3dSrc={OBJECT_3D_PATHS.trophyGold} />
+        <div className="ge-hero-banner-content ge-hero-banner-content--safe">
+          <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap", marginBottom: "0.45rem" }}>
+            <span className="pg-fc-pill pg-fc-pill--gold">
+              <KitIcon name="trophy" size={12} />
+              <span>GRAMMARPRO GAME ARCADE · 5 ĐẤU TRƯỜNG</span>
+            </span>
+            <span className="pg-fc-pill pg-fc-pill--mint">
+              <span>{arenaRankTitle}</span>
+            </span>
+          </div>
+
+          <h1 style={{ fontSize: "clamp(1.3rem, 2.5vw, 1.7rem)", fontWeight: 900, color: T.textHeading, letterSpacing: "-0.02em", margin: "0 0 0.35rem 0" }}>
+            Đấu Trường Game Ngữ Pháp &amp; Phản Xạ TOEIC
+          </h1>
+          <p style={{ fontSize: "0.86rem", color: T.textSecondary, margin: "0 0 1rem 0", maxWidth: "600px", lineHeight: 1.5 }}>
+            Vừa giải trí đối kháng 1v1 cướp ghế, leo tháp chuỗi thắng bất bại, vừa rèn phản xạ 5 giây bắt bẫy đề thi và nhận XP trực tiếp.
+          </p>
+
+          {/* Live Arcade Stats Strip */}
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem" }}>
+            <div style={{ padding: "0.45rem 0.85rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, display: "inline-flex", alignItems: "center", gap: "0.45rem" }}>
+              <span style={{ fontSize: "1rem" }}>🔥</span>
+              <div>
+                <div style={{ fontSize: "0.68rem", fontWeight: 700, color: T.textMuted }}>Chuỗi bất bại</div>
+                <div style={{ fontSize: "0.88rem", fontWeight: 900, color: T.warning }}>{bestStreak} câu</div>
+              </div>
+            </div>
+
+            <div style={{ padding: "0.45rem 0.85rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, display: "inline-flex", alignItems: "center", gap: "0.45rem" }}>
+              <span style={{ fontSize: "1rem" }}>⚔️</span>
+              <div>
+                <div style={{ fontSize: "0.68rem", fontWeight: 700, color: T.textMuted }}>Trận thắng PK</div>
+                <div style={{ fontSize: "0.88rem", fontWeight: 900, color: T.accent }}>{pvpWins} trận</div>
+              </div>
+            </div>
+
+            <div style={{ padding: "0.45rem 0.85rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, display: "inline-flex", alignItems: "center", gap: "0.45rem" }}>
+              <span style={{ fontSize: "1rem" }}>🏆</span>
+              <div>
+                <div style={{ fontSize: "0.68rem", fontWeight: 700, color: T.textMuted }}>Top BXH Tuần</div>
+                <div style={{ fontSize: "0.88rem", fontWeight: 900, color: T.success }}>18 chuỗi</div>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
 
-      {/* 5-Game Selector Strip */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(175px, 100%), 1fr))", gap: "0.55rem" }}>
-        {GAMES_META.map((g) => {
+      {/* 2. 5-GAME BENTO DECK SELECTOR (Vibrant Cards with Hover Lift & Active Glow) */}
+      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(182px, 100%), 1fr))", gap: "0.75rem" }}>
+        {ARCADE_GAMES_META.map((g, idx) => {
           const isAct = activeGame === g.id;
           return (
             <button
@@ -561,720 +599,722 @@ export default function GrammarGameArcadeHub({
               className="ds-focusable"
               style={{
                 textAlign: "left",
-                padding: "0.75rem 0.85rem",
-                borderRadius: "12px",
-                border: `1.5px solid ${isAct ? T.accent : T.border}`,
-                backgroundColor: isAct ? T.accentBg : T.bgElevated,
+                padding: "0.95rem 1rem",
+                borderRadius: "16px",
+                border: isAct ? "2px solid var(--ds-accent)" : `1px solid ${T.border}`,
+                backgroundColor: isAct ? "var(--ds-accent-bg)" : T.card,
+                boxShadow: isAct ? "0 8px 24px rgba(37, 99, 235, 0.16)" : T.shadowSm,
+                transform: isAct ? "translateY(-2px)" : "none",
+                transition: "all 0.16s ease",
                 cursor: "pointer",
                 display: "flex",
                 flexDirection: "column",
-                gap: "0.25rem",
+                justifyContent: "space-between",
+                gap: "0.55rem",
               }}
             >
-              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-                <span style={{ fontSize: "1.1rem" }}>{g.icon}</span>
-                <span
-                  style={{
-                    fontSize: "0.68rem",
-                    fontWeight: 800,
-                    padding: "0.12rem 0.45rem",
-                    borderRadius: "999px",
-                    backgroundColor: T.card,
-                    color: isAct ? T.accent : T.textMuted,
-                  }}
-                >
-                  {g.tag}
-                </span>
+              <div>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.35rem", marginBottom: "0.45rem" }}>
+                  <span
+                    style={{
+                      width: "36px",
+                      height: "36px",
+                      borderRadius: "10px",
+                      backgroundColor: isAct ? "var(--ds-accent)" : T.bgElevated,
+                      color: isAct ? "#ffffff" : T.textHeading,
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      fontSize: "1.15rem",
+                    }}
+                  >
+                    {g.icon}
+                  </span>
+                  <span
+                    style={{
+                      fontSize: "0.66rem",
+                      fontWeight: 800,
+                      padding: "0.16rem 0.5rem",
+                      borderRadius: "999px",
+                      backgroundColor: isAct ? "var(--ds-accent)" : T.bgElevated,
+                      color: isAct ? "#ffffff" : T.textMuted,
+                    }}
+                  >
+                    {g.badge}
+                  </span>
+                </div>
+                <div style={{ fontSize: "0.92rem", fontWeight: 800, color: isAct ? "var(--ds-accent)" : T.textHeading, lineHeight: 1.3 }}>
+                  {idx + 1}. {g.title}
+                </div>
+                <div style={{ fontSize: "0.75rem", color: T.textSecondary, lineHeight: 1.4, marginTop: "0.25rem" }}>
+                  {g.desc}
+                </div>
               </div>
-              <div style={{ fontSize: "0.85rem", fontWeight: 800, color: isAct ? T.accent : T.textHeading }}>
-                {g.title}
-              </div>
-              <div style={{ fontSize: "0.73rem", color: T.textSecondary, lineHeight: 1.35 }}>
-                {g.desc}
+
+              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", paddingTop: "0.45rem", borderTop: `1px solid ${T.borderSubtle}`, fontSize: "0.72rem", fontWeight: 800 }}>
+                <span style={{ color: T.success }}>{g.rewardLabel}</span>
+                <span style={{ color: isAct ? "var(--ds-accent)" : T.textMuted }}>{isAct ? "Đang chơi ●" : "Chơi →"}</span>
               </div>
             </button>
           );
         })}
       </div>
 
-      {/* ================================================================= */}
-      {/* GAME 1: PVP BUZZER SEAT-STEALING ARENA (1v1)                      */}
-      {/* ================================================================= */}
-      {activeGame === "pvp_buzzer" && (
-        <div
-          style={{
-            padding: "1.15rem",
-            borderRadius: "14px",
-            backgroundColor: T.bgElevated,
-            border: `1px solid ${T.border}`,
-            display: "flex",
-            flexDirection: "column",
-            gap: "1rem",
-          }}
-        >
-          {/* Split Scoreboard */}
-          <div style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", gap: "0.75rem", alignItems: "center" }}>
-            <div
-              style={{
-                padding: "0.75rem",
-                borderRadius: "12px",
-                backgroundColor: pvpStatus === "player_seat" ? T.successBg : T.card,
-                border: `1.5px solid ${pvpStatus === "player_seat" ? T.success : T.border}`,
-                textAlign: "center",
-              }}
-            >
-              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: T.textMuted }}>{userDisplayName}</div>
-              <div style={{ fontSize: "1.45rem", fontWeight: 900, color: T.accent }}>{playerScore}đ</div>
-              <div style={{ fontSize: "0.7rem", fontWeight: 800, color: pvpStatus === "player_seat" ? T.success : T.textMuted }}>
-                {pvpStatus === "player_seat" ? `🟢 ĐANG GIỮ GHẾ (${seatTimer}s)` : "Sẵn sàng"}
-              </div>
-            </div>
-
-            <div style={{ textAlign: "center" }}>
-              <div style={{ fontSize: "0.7rem", fontWeight: 800, color: T.textMuted }}>PHÒNG {pvpRoomCode}</div>
-              <div style={{ fontSize: "1.1rem", fontWeight: 900, color: T.warning }}>VS</div>
-              <div style={{ fontSize: "0.72rem", fontWeight: 700, color: T.textSecondary }}>
-                Vòng {pvpRound + 1}/{pvpQuestions.length}
-              </div>
-            </div>
-
-            <div
-              style={{
-                padding: "0.75rem",
-                borderRadius: "12px",
-                backgroundColor: pvpStatus === "rival_seat" ? T.dangerBg : T.card,
-                border: `1.5px solid ${pvpStatus === "rival_seat" ? T.danger : T.border}`,
-                textAlign: "center",
-              }}
-            >
-              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: T.textMuted }}>Đối thủ (Rank B2)</div>
-              <div style={{ fontSize: "1.45rem", fontWeight: 900, color: T.danger }}>{rivalScore}đ</div>
-              <div style={{ fontSize: "0.7rem", fontWeight: 800, color: pvpStatus === "rival_seat" ? T.danger : T.textMuted }}>
-                {pvpStatus === "rival_seat" ? "🔴 ĐANG CƯỚP GHẾ..." : pvpStatus === "player_seat" ? "🔒 BỊ KHÓA GHẾ" : "Đang canh chuông"}
-              </div>
+      {/* 3. ACTIVE GAME STAGE CONTAINER */}
+      <div
+        style={{
+          backgroundColor: T.card,
+          border: `1.5px solid ${T.accentBorder}`,
+          borderRadius: "20px",
+          padding: "1.4rem 1.55rem",
+          boxShadow: T.shadow,
+          display: "flex",
+          flexDirection: "column",
+          gap: "1rem",
+        }}
+      >
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem", paddingBottom: "0.75rem", borderBottom: `1px solid ${T.borderSubtle}` }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.55rem" }}>
+            <span style={{ fontSize: "1.35rem" }}>{activeMeta.icon}</span>
+            <div>
+              <h2 style={{ margin: 0, fontSize: "1.12rem", fontWeight: 800, color: T.textHeading }}>
+                {activeMeta.title}
+              </h2>
+              <div style={{ fontSize: "0.76rem", color: T.textSecondary }}>{activeMeta.desc}</div>
             </div>
           </div>
+          <span className="pg-fc-pill pg-fc-pill--sky">{activeMeta.rewardLabel}</span>
+        </div>
 
-          {pvpStatus === "lobby" ? (
-            <div style={{ textAlign: "center", padding: "1rem 0", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.75rem" }}>
-              <p style={{ margin: 0, fontSize: "0.9rem", color: T.textSecondary, maxWidth: "540px" }}>
-                Luật chơi giằng co: Cả 2 cùng thấy câu hỏi. Ai bấm <strong>“🔔 CƯỚP GHẾ TRẢ LỜI”</strong> nhanh hơn sẽ khóa ghế đối thủ trong 10 giây. Nếu trả lời sai, đối thủ được quyền phản công cướp điểm!
-              </p>
-              <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", justifyContent: "center" }}>
+        {/* ================================================================= */}
+        {/* GAME 1: PVP BUZZER SEAT-STEALING ARENA (1v1)                      */}
+        {/* ================================================================= */}
+        {activeGame === "pvp_buzzer" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+            {/* Esports Split Scoreboard */}
+            <div style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", gap: "0.75rem", alignItems: "center" }}>
+              <div
+                style={{
+                  padding: "0.9rem",
+                  borderRadius: "14px",
+                  backgroundColor: pvpStatus === "player_seat" ? T.successBg : T.bgElevated,
+                  border: `2px solid ${pvpStatus === "player_seat" ? T.success : T.border}`,
+                  textAlign: "center",
+                  transition: "all 0.2s ease",
+                }}
+              >
+                <div style={{ fontSize: "0.76rem", fontWeight: 700, color: T.textMuted }}>{userDisplayName}</div>
+                <div style={{ fontSize: "1.75rem", fontWeight: 900, color: T.accent, lineHeight: 1.2, margin: "0.15rem 0" }}>{playerScore}đ</div>
+                <div style={{ fontSize: "0.72rem", fontWeight: 800, color: pvpStatus === "player_seat" ? T.success : T.textMuted }}>
+                  {pvpStatus === "player_seat" ? `🟢 ĐANG GIỮ GHẾ (${seatTimer}s)` : "Sẵn sàng bấm chuông"}
+                </div>
+              </div>
+
+              <div style={{ textAlign: "center", padding: "0 0.35rem" }}>
+                <div style={{ fontSize: "0.68rem", fontWeight: 800, color: T.textMuted }}>PHÒNG {pvpRoomCode}</div>
+                <div style={{ fontSize: "1.35rem", fontWeight: 900, color: T.warning, margin: "0.1rem 0" }}>VS</div>
+                <div style={{ fontSize: "0.74rem", fontWeight: 800, color: T.textSecondary }}>
+                  Vòng {pvpRound + 1}/{pvpQuestions.length}
+                </div>
+              </div>
+
+              <div
+                style={{
+                  padding: "0.9rem",
+                  borderRadius: "14px",
+                  backgroundColor: pvpStatus === "rival_seat" ? T.dangerBg : T.bgElevated,
+                  border: `2px solid ${pvpStatus === "rival_seat" ? T.danger : T.border}`,
+                  textAlign: "center",
+                  transition: "all 0.2s ease",
+                }}
+              >
+                <div style={{ fontSize: "0.76rem", fontWeight: 700, color: T.textMuted }}>Đối thủ (Rank B2)</div>
+                <div style={{ fontSize: "1.75rem", fontWeight: 900, color: T.danger, lineHeight: 1.2, margin: "0.15rem 0" }}>{rivalScore}đ</div>
+                <div style={{ fontSize: "0.72rem", fontWeight: 800, color: pvpStatus === "rival_seat" ? T.danger : T.textMuted }}>
+                  {pvpStatus === "rival_seat" ? "🔴 ĐANG CƯỚP GHẾ..." : pvpStatus === "player_seat" ? "🔒 BỊ KHÓA GHẾ" : "Đang canh chuông"}
+                </div>
+              </div>
+            </div>
+
+            {pvpStatus === "lobby" ? (
+              <div style={{ textAlign: "center", padding: "1.1rem 0.5rem", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.85rem" }}>
+                <img src={MASCOT_PATHS.welcome} alt="Sẵn sàng PK" width={76} height={76} style={{ width: 76, height: 76, objectFit: "contain" }} />
+                <p style={{ margin: 0, fontSize: "0.9rem", color: T.textSecondary, maxWidth: "560px", lineHeight: 1.55 }}>
+                  Luật chơi giằng co 6 vòng: Cả 2 cùng thấy câu hỏi. Ai bấm <strong>“🔔 CƯỚP GHẾ TRẢ LỜI”</strong> nhanh hơn sẽ khóa ghế đối thủ trong 10 giây. Nếu trả lời sai, đối thủ được quyền phản công cướp điểm!
+                </p>
+                <div style={{ display: "flex", gap: "0.65rem", flexWrap: "wrap", justifyContent: "center" }}>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      questSfx.playTap();
+                      setPvpRound(0);
+                      setPlayerScore(0);
+                      setRivalScore(0);
+                      setRivalCanSteal(true);
+                      setPvpFeedback("");
+                      setPvpStatus("open_buzzer");
+                    }}
+                    className="ds-focusable"
+                    style={{
+                      minHeight: "46px",
+                      padding: "0.6rem 1.55rem",
+                      borderRadius: "12px",
+                      border: "none",
+                      backgroundColor: "var(--ds-btn-primary)",
+                      color: "var(--ds-text-on-accent)",
+                      fontSize: "0.92rem",
+                      fontWeight: 800,
+                      cursor: "pointer",
+                      boxShadow: "0 6px 18px rgba(37, 99, 235, 0.28)",
+                    }}
+                  >
+                    ⚔️ Bắt Đầu Trận PK Ngay
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      const nextCode = "GP-" + Math.random().toString(36).substring(2, 6).toUpperCase();
+                      setPvpRoomCode(nextCode);
+                      setCopiedInvite(true);
+                      setTimeout(() => setCopiedInvite(false), 2500);
+                      if (typeof navigator !== "undefined" && navigator.clipboard) {
+                        navigator.clipboard.writeText(`${window.location.origin}/?view=game&game=pvp_buzzer&room=${nextCode}`).catch(() => {});
+                      }
+                    }}
+                    className="ds-focusable"
+                    style={{
+                      minHeight: "46px",
+                      padding: "0.6rem 1.1rem",
+                      borderRadius: "12px",
+                      border: `1px solid ${T.border}`,
+                      backgroundColor: T.bgElevated,
+                      color: T.textHeading,
+                      fontSize: "0.84rem",
+                      fontWeight: 700,
+                      cursor: "pointer",
+                    }}
+                  >
+                    {copiedInvite ? "✓ Đã copy link phòng!" : `📋 Mời bạn vào phòng (${pvpRoomCode})`}
+                  </button>
+                </div>
+              </div>
+            ) : pvpStatus === "finished" ? (
+              <div style={{ textAlign: "center", padding: "1rem 0", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.75rem" }}>
+                <img src={MASCOT_PATHS.celebrate} alt="Kết quả PK" width={80} height={80} style={{ width: 80, height: 80, objectFit: "contain" }} />
+                <h3 style={{ margin: 0, fontSize: "1.28rem", fontWeight: 900, color: playerScore >= rivalScore ? T.success : T.warning }}>
+                  {playerScore > rivalScore
+                    ? "🏆 CHIẾN THẮNG ÁP ĐẢO! BẠN ĐÃ ĐÁNH BẠI ĐỐI THỦ!"
+                    : playerScore === rivalScore
+                    ? "🤝 HÒA NHAU KỊCH TÍNH!"
+                    : "🔥 ĐỐI THỦ NHỈNH HƠN MỘT CHÚT — PHỤC THÙ NGAY!"}
+                </h3>
+                <p style={{ margin: 0, fontSize: "0.92rem", color: T.textSecondary }}>
+                  Tỷ số chung cuộc: <strong>{playerScore}đ</strong> – <strong>{rivalScore}đ</strong> • Thưởng +{playerScore > rivalScore ? 35 : 15} XP
+                </p>
                 <button
                   type="button"
-                  onClick={() => {
-                    questSfx.playTap();
-                    setPvpRound(0);
-                    setPlayerScore(0);
-                    setRivalScore(0);
-                    setRivalCanSteal(true);
-                    setPvpFeedback("");
-                    setPvpStatus("open_buzzer");
-                  }}
+                  onClick={() => setPvpStatus("lobby")}
                   className="ds-focusable"
                   style={{
                     minHeight: "44px",
-                    padding: "0.55rem 1.4rem",
+                    padding: "0.55rem 1.35rem",
+                    borderRadius: "11px",
+                    border: "none",
+                    backgroundColor: "var(--ds-btn-primary)",
+                    color: "var(--ds-text-on-accent)",
+                    fontSize: "0.88rem",
+                    fontWeight: 800,
+                    cursor: "pointer",
+                  }}
+                >
+                  Đấu trận mới ↻
+                </button>
+              </div>
+            ) : (
+              <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
+                <div
+                  style={{
+                    padding: "1.1rem 1.2rem",
+                    borderRadius: "14px",
+                    backgroundColor: T.bgElevated,
+                    border: `1px solid ${T.border}`,
+                    fontSize: "1.06rem",
+                    fontWeight: 700,
+                    color: T.textHeading,
+                    lineHeight: 1.55,
+                  }}
+                >
+                  {curPvpQ.stem}
+                </div>
+
+                {pvpStatus === "open_buzzer" && (
+                  <button
+                    type="button"
+                    onClick={handlePlayerBuzz}
+                    className="ds-focusable"
+                    style={{
+                      minHeight: "58px",
+                      padding: "0.8rem 1.5rem",
+                      borderRadius: "14px",
+                      border: "none",
+                      backgroundColor: "var(--ds-btn-warning)",
+                      color: "var(--ds-text-on-accent)",
+                      fontSize: "1.05rem",
+                      fontWeight: 900,
+                      cursor: "pointer",
+                      boxShadow: "0 8px 24px rgba(245, 158, 11, 0.38)",
+                    }}
+                  >
+                    🔔 BẤM NHANH CƯỚP GHẾ TRẢ LỜI!
+                  </button>
+                )}
+
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(190px, 100%), 1fr))", gap: "0.6rem" }}>
+                  {curPvpQ.options.map((opt, idx) => {
+                    const disabled = pvpStatus !== "player_seat";
+                    const showRight = pvpStatus === "round_result" && opt === curPvpQ.answer;
+                    return (
+                      <button
+                        key={opt}
+                        type="button"
+                        disabled={disabled}
+                        onClick={() => handlePlayerPvpAnswer(opt)}
+                        className="ds-focusable"
+                        style={{
+                          minHeight: "48px",
+                          padding: "0.6rem 0.9rem",
+                          borderRadius: "11px",
+                          border: `1.5px solid ${showRight ? T.success : T.border}`,
+                          backgroundColor: showRight ? T.successBg : T.bgElevated,
+                          color: showRight ? T.success : disabled ? T.textMuted : T.textHeading,
+                          fontSize: "0.92rem",
+                          fontWeight: 700,
+                          textAlign: "left",
+                          cursor: disabled ? "not-allowed" : "pointer",
+                          opacity: pvpStatus === "rival_seat" ? 0.55 : 1,
+                        }}
+                      >
+                        <strong>{String.fromCharCode(65 + idx)}.</strong> {opt}
+                      </button>
+                    );
+                  })}
+                </div>
+
+                {pvpFeedback && (
+                  <div
+                    style={{
+                      padding: "0.85rem 1rem",
+                      borderRadius: "12px",
+                      backgroundColor: T.bgElevated,
+                      border: `1px solid ${T.accentBorder}`,
+                      fontSize: "0.88rem",
+                      fontWeight: 700,
+                      color: T.textHeading,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      flexWrap: "wrap",
+                      gap: "0.6rem",
+                    }}
+                  >
+                    <span>{pvpFeedback}</span>
+                    {pvpStatus === "round_result" && (
+                      <button
+                        type="button"
+                        onClick={nextPvpRound}
+                        className="ds-focusable"
+                        style={{
+                          minHeight: "40px",
+                          padding: "0.45rem 1.15rem",
+                          borderRadius: "9px",
+                          border: "none",
+                          backgroundColor: "var(--ds-btn-primary)",
+                          color: "var(--ds-text-on-accent)",
+                          fontSize: "0.84rem",
+                          fontWeight: 800,
+                          cursor: "pointer",
+                        }}
+                      >
+                        {pvpRound + 1 >= pvpQuestions.length ? "Xem kết quả PK →" : "Vòng tiếp theo →"}
+                      </button>
+                    )}
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* ================================================================= */}
+        {/* GAME 2: ENDLESS STREAK LEADERBOARD TOWER                          */}
+        {/* ================================================================= */}
+        {activeGame === "streak_tower" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+              <span style={{ fontSize: "0.88rem", fontWeight: 800, color: T.warning }}>
+                🔥 Chuỗi hiện tại: {curStreak} câu đúng liên tiếp (Sai 1 câu là dừng!)
+              </span>
+              <span style={{ fontSize: "0.8rem", fontWeight: 700, color: T.accent }}>
+                Top 1 BXH Tuần: 18 câu • Kỷ lục của bạn: {bestStreak} câu
+              </span>
+            </div>
+
+            {streakOver ? (
+              <div style={{ padding: "1.15rem", borderRadius: "14px", backgroundColor: T.dangerBg, border: `1px solid ${T.dangerBorder}`, textAlign: "center" }}>
+                <div style={{ fontSize: "1.08rem", fontWeight: 800, color: T.danger, marginBottom: "0.4rem" }}>
+                  Chuỗi bất bại dừng lại ở mốc {curStreak} câu!
+                </div>
+                <div style={{ fontSize: "0.86rem", color: T.text, marginBottom: "0.9rem" }}>{streakLastTip}</div>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setCurStreak(0);
+                    setStreakOver(false);
+                    setStreakIdx((i) => i + 1);
+                  }}
+                  className="ds-focusable"
+                  style={{
+                    minHeight: "42px",
+                    padding: "0.5rem 1.25rem",
                     borderRadius: "10px",
                     border: "none",
                     backgroundColor: "var(--ds-btn-primary)",
                     color: "var(--ds-text-on-accent)",
-                    fontSize: "0.9rem",
+                    fontSize: "0.85rem",
                     fontWeight: 800,
                     cursor: "pointer",
                   }}
                 >
-                  ⚔️ Bắt Đầu Trận PK Ngay
-                </button>
-                <button
-                  type="button"
-                  onClick={() => {
-                    const nextCode = "GP-" + Math.random().toString(36).substring(2, 6).toUpperCase();
-                    setPvpRoomCode(nextCode);
-                    if (typeof navigator !== "undefined" && navigator.clipboard) {
-                      navigator.clipboard.writeText(`${window.location.origin}/?view=game&room=${nextCode}`).catch(() => {});
-                    }
-                  }}
-                  className="ds-focusable"
-                  style={{
-                    minHeight: "44px",
-                    padding: "0.55rem 1rem",
-                    borderRadius: "10px",
-                    border: `1px solid ${T.border}`,
-                    backgroundColor: T.card,
-                    color: T.textHeading,
-                    fontSize: "0.82rem",
-                    fontWeight: 700,
-                    cursor: "pointer",
-                  }}
-                >
-                  📋 Copy Link Mời Bạn ({pvpRoomCode})
+                  Leo tháp lại từ đầu ↻
                 </button>
               </div>
-            </div>
-          ) : pvpStatus === "finished" ? (
-            <div style={{ textAlign: "center", padding: "1rem 0", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.7rem" }}>
-              <img src={MASCOT_PATHS.celebrate} alt="Kết quả PK" width={72} height={72} style={{ width: 72, height: 72, objectFit: "contain" }} />
-              <h3 style={{ margin: 0, fontSize: "1.25rem", fontWeight: 900, color: playerScore >= rivalScore ? T.success : T.warning }}>
-                {playerScore > rivalScore
-                  ? "🏆 CHIẾN THẮNG ÁP ĐẢO! BẠN ĐÃ ĐÁNH BẠI ĐỐI THỦ!"
-                  : playerScore === rivalScore
-                  ? "🤝 HÒA NHAU KỊCH TÍNH!"
-                  : "🔥 ĐỐI THỦ NHỈNH HƠN MỘT CHÚT — PHỤC THÙ NGAY!"}
-              </h3>
-              <p style={{ margin: 0, fontSize: "0.9rem", color: T.textSecondary }}>
-                Tỷ số chung cuộc: <strong>{playerScore}đ</strong> – <strong>{rivalScore}đ</strong> • Thưởng +{playerScore >= rivalScore ? 35 : 15} XP
-              </p>
-              <button
-                type="button"
-                onClick={() => setPvpStatus("lobby")}
-                className="ds-focusable"
-                style={{
-                  minHeight: "42px",
-                  padding: "0.5rem 1.25rem",
-                  borderRadius: "10px",
-                  border: "none",
-                  backgroundColor: "var(--ds-btn-primary)",
-                  color: "var(--ds-text-on-accent)",
-                  fontSize: "0.86rem",
-                  fontWeight: 800,
-                  cursor: "pointer",
-                }}
-              >
-                Đấu trận mới ↻
-              </button>
-            </div>
-          ) : (
-            <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
-              <div
-                style={{
-                  padding: "1rem 1.15rem",
-                  borderRadius: "12px",
-                  backgroundColor: T.card,
-                  border: `1px solid ${T.border}`,
-                  fontSize: "1.04rem",
-                  fontWeight: 700,
-                  color: T.textHeading,
-                  lineHeight: 1.55,
-                }}
-              >
-                {curPvpQ.stem}
-              </div>
-
-              {pvpStatus === "open_buzzer" && (
-                <button
-                  type="button"
-                  onClick={handlePlayerBuzz}
-                  className="ds-focusable"
-                  style={{
-                    minHeight: "54px",
-                    padding: "0.75rem 1.5rem",
-                    borderRadius: "12px",
-                    border: "none",
-                    backgroundColor: "var(--ds-btn-warning)",
-                    color: "var(--ds-text-on-accent)",
-                    fontSize: "1rem",
-                    fontWeight: 900,
-                    cursor: "pointer",
-                    boxShadow: "0 6px 20px rgba(245, 158, 11, 0.35)",
-                  }}
-                >
-                  🔔 BẤM NHANH CƯỚP GHẾ TRẢ LỜI!
-                </button>
-              )}
-
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(180px, 100%), 1fr))", gap: "0.55rem" }}>
-                {curPvpQ.options.map((opt, idx) => {
-                  const disabled = pvpStatus !== "player_seat";
-                  const showRight = pvpStatus === "round_result" && opt === curPvpQ.answer;
-                  return (
+            ) : (
+              <>
+                <div style={{ padding: "1.05rem 1.15rem", borderRadius: "12px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, fontSize: "1.04rem", fontWeight: 700, color: T.textHeading }}>
+                  {curStreakQ.stem}
+                </div>
+                <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(185px, 100%), 1fr))", gap: "0.6rem" }}>
+                  {curStreakQ.options.map((opt, idx) => (
                     <button
                       key={opt}
                       type="button"
-                      disabled={disabled}
-                      onClick={() => handlePlayerPvpAnswer(opt)}
+                      onClick={() => handleStreakPick(opt)}
                       className="ds-focusable"
                       style={{
-                        minHeight: "46px",
-                        padding: "0.55rem 0.85rem",
-                        borderRadius: "10px",
-                        border: `1.5px solid ${showRight ? T.success : T.border}`,
-                        backgroundColor: showRight ? T.successBg : T.card,
-                        color: showRight ? T.success : disabled ? T.textMuted : T.textHeading,
-                        fontSize: "0.9rem",
+                        minHeight: "48px",
+                        padding: "0.6rem 0.9rem",
+                        borderRadius: "11px",
+                        border: `1.5px solid ${T.border}`,
+                        backgroundColor: T.bgElevated,
+                        color: T.textHeading,
+                        fontSize: "0.92rem",
                         fontWeight: 700,
                         textAlign: "left",
-                        cursor: disabled ? "not-allowed" : "pointer",
-                        opacity: pvpStatus === "rival_seat" ? 0.55 : 1,
+                        cursor: "pointer",
                       }}
                     >
                       <strong>{String.fromCharCode(65 + idx)}.</strong> {opt}
                     </button>
-                  );
-                })}
-              </div>
-
-              {pvpFeedback && (
-                <div
-                  style={{
-                    padding: "0.8rem 1rem",
-                    borderRadius: "10px",
-                    backgroundColor: T.card,
-                    border: `1px solid ${T.accentBorder}`,
-                    fontSize: "0.86rem",
-                    fontWeight: 700,
-                    color: T.textHeading,
-                    display: "flex",
-                    alignItems: "center",
-                    justifyContent: "space-between",
-                    flexWrap: "wrap",
-                    gap: "0.5rem",
-                  }}
-                >
-                  <span>{pvpFeedback}</span>
-                  {pvpStatus === "round_result" && (
-                    <button
-                      type="button"
-                      onClick={nextPvpRound}
-                      className="ds-focusable"
-                      style={{
-                        minHeight: "38px",
-                        padding: "0.4rem 1.1rem",
-                        borderRadius: "8px",
-                        border: "none",
-                        backgroundColor: "var(--ds-btn-primary)",
-                        color: "var(--ds-text-on-accent)",
-                        fontSize: "0.82rem",
-                        fontWeight: 800,
-                        cursor: "pointer",
-                      }}
-                    >
-                      {pvpRound + 1 >= pvpQuestions.length ? "Xem kết quả PK →" : "Vòng tiếp theo →"}
-                    </button>
-                  )}
+                  ))}
                 </div>
-              )}
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* ================================================================= */}
-      {/* GAME 2: ENDLESS STREAK LEADERBOARD TOWER                          */}
-      {/* ================================================================= */}
-      {activeGame === "streak_tower" && (
-        <div
-          style={{
-            padding: "1.15rem",
-            borderRadius: "14px",
-            backgroundColor: T.bgElevated,
-            border: `1px solid ${T.border}`,
-            display: "flex",
-            flexDirection: "column",
-            gap: "0.9rem",
-          }}
-        >
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-            <span style={{ fontSize: "0.84rem", fontWeight: 800, color: T.warning }}>
-              🔥 Chuỗi hiện tại: {curStreak} câu đúng liên tiếp (Sai 1 câu là dừng!)
-            </span>
-            <span style={{ fontSize: "0.78rem", fontWeight: 700, color: T.accent }}>
-              Top 1 BXH Tuần: 18 câu • Kỷ lục của bạn: {bestStreak} câu
-            </span>
+              </>
+            )}
           </div>
+        )}
 
-          {streakOver ? (
-            <div style={{ padding: "1rem", borderRadius: "12px", backgroundColor: T.dangerBg, border: `1px solid ${T.dangerBorder}`, textAlign: "center" }}>
-              <div style={{ fontSize: "1.05rem", fontWeight: 800, color: T.danger, marginBottom: "0.35rem" }}>
-                Chuỗi bất bại dừng lại ở mốc {curStreak} câu!
-              </div>
-              <div style={{ fontSize: "0.84rem", color: T.text, marginBottom: "0.85rem" }}>{streakLastTip}</div>
-              <button
-                type="button"
-                onClick={() => {
-                  setCurStreak(0);
-                  setStreakOver(false);
-                  setStreakIdx((i) => i + 1);
-                }}
-                className="ds-focusable"
-                style={{
-                  minHeight: "40px",
-                  padding: "0.45rem 1.2rem",
-                  borderRadius: "9px",
-                  border: "none",
-                  backgroundColor: "var(--ds-btn-primary)",
-                  color: "var(--ds-text-on-accent)",
-                  fontSize: "0.84rem",
-                  fontWeight: 800,
-                  cursor: "pointer",
-                }}
-              >
-                Leo tháp lại từ đầu ↻
-              </button>
+        {/* ================================================================= */}
+        {/* GAME 3: SYNTAX RUSH (SENTENCE BLOCK BUILDER)                      */}
+        {/* ================================================================= */}
+        {activeGame === "syntax_rush" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
+            <div style={{ fontSize: "0.98rem", fontWeight: 700, color: T.textHeading }}>
+              Dịch sang câu tiếng Anh chuẩn: “{curSr.vi}”
             </div>
-          ) : (
-            <>
-              <div style={{ padding: "0.95rem 1.1rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, fontSize: "1.02rem", fontWeight: 700, color: T.textHeading }}>
-                {curStreakQ.stem}
-              </div>
-              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(180px, 100%), 1fr))", gap: "0.55rem" }}>
-                {curStreakQ.options.map((opt, idx) => (
+
+            <div
+              style={{
+                minHeight: "58px",
+                padding: "0.8rem",
+                borderRadius: "12px",
+                backgroundColor: T.bgElevated,
+                border: `1.5px dashed ${srChecked === "correct" ? T.success : srChecked === "wrong" ? T.danger : T.accentBorder}`,
+                display: "flex",
+                flexWrap: "wrap",
+                gap: "0.5rem",
+                alignItems: "center",
+              }}
+            >
+              {srChosen.length === 0 ? (
+                <span style={{ fontSize: "0.82rem", color: T.textMuted }}>Chạm các khối bên dưới để ghép câu...</span>
+              ) : (
+                srChosen.map((c) => (
                   <button
-                    key={opt}
+                    key={c}
                     type="button"
-                    onClick={() => handleStreakPick(opt)}
-                    className="ds-focusable"
+                    onClick={() => handleSrToggle(c)}
                     style={{
-                      minHeight: "46px",
-                      padding: "0.55rem 0.85rem",
-                      borderRadius: "10px",
-                      border: `1.5px solid ${T.border}`,
-                      backgroundColor: T.card,
-                      color: T.textHeading,
-                      fontSize: "0.9rem",
-                      fontWeight: 700,
-                      textAlign: "left",
+                      padding: "0.38rem 0.75rem",
+                      borderRadius: "8px",
+                      border: `1px solid ${T.accent}`,
+                      backgroundColor: T.accentBg,
+                      color: T.accent,
+                      fontSize: "0.88rem",
+                      fontWeight: 800,
                       cursor: "pointer",
                     }}
                   >
-                    <strong>{String.fromCharCode(65 + idx)}.</strong> {opt}
+                    {c}
                   </button>
-                ))}
-              </div>
-            </>
-          )}
-        </div>
-      )}
+                ))
+              )}
+            </div>
 
-      {/* ================================================================= */}
-      {/* GAME 3: SYNTAX RUSH (SENTENCE BLOCK BUILDER)                      */}
-      {/* ================================================================= */}
-      {activeGame === "syntax_rush" && (
-        <div
-          style={{
-            padding: "1.15rem",
-            borderRadius: "14px",
-            backgroundColor: T.bgElevated,
-            border: `1px solid ${T.border}`,
-            display: "flex",
-            flexDirection: "column",
-            gap: "0.85rem",
-          }}
-        >
-          <div style={{ fontSize: "0.86rem", fontWeight: 800, color: T.accent }}>
-            🧩 Xếp các khối từ thành câu tiếng Anh chuẩn:
-          </div>
-          <div style={{ fontSize: "0.95rem", fontWeight: 700, color: T.textHeading }}>
-            “{curSr.vi}”
-          </div>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+              {srShuffled.map((chunk) => {
+                const used = srChosen.includes(chunk);
+                return (
+                  <button
+                    key={chunk}
+                    type="button"
+                    disabled={used}
+                    onClick={() => handleSrToggle(chunk)}
+                    style={{
+                      padding: "0.45rem 0.85rem",
+                      borderRadius: "9px",
+                      border: `1px solid ${T.border}`,
+                      backgroundColor: used ? T.bgElevated : T.card,
+                      color: used ? T.textMuted : T.textHeading,
+                      fontSize: "0.88rem",
+                      fontWeight: 700,
+                      cursor: used ? "default" : "pointer",
+                      opacity: used ? 0.45 : 1,
+                    }}
+                  >
+                    {chunk}
+                  </button>
+                );
+              })}
+            </div>
 
-          <div
-            style={{
-              minHeight: "54px",
-              padding: "0.75rem",
-              borderRadius: "12px",
-              backgroundColor: T.card,
-              border: `1.5px dashed ${srChecked === "correct" ? T.success : srChecked === "wrong" ? T.danger : T.accentBorder}`,
-              display: "flex",
-              flexWrap: "wrap",
-              gap: "0.45rem",
-              alignItems: "center",
-            }}
-          >
-            {srChosen.length === 0 ? (
-              <span style={{ fontSize: "0.8rem", color: T.textMuted }}>Chạm các khối bên dưới để ghép câu...</span>
-            ) : (
-              srChosen.map((c) => (
+            <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", alignItems: "center" }}>
+              <button
+                type="button"
+                onClick={verifySyntaxRush}
+                disabled={srChosen.length !== curSr.chunks.length}
+                style={{
+                  minHeight: "42px",
+                  padding: "0.5rem 1.2rem",
+                  borderRadius: "10px",
+                  border: "none",
+                  backgroundColor: "var(--ds-btn-primary)",
+                  color: "var(--ds-text-on-accent)",
+                  fontSize: "0.85rem",
+                  fontWeight: 800,
+                  cursor: srChosen.length === curSr.chunks.length ? "pointer" : "not-allowed",
+                }}
+              >
+                Kiểm tra cú pháp (+15 XP)
+              </button>
+              {srChecked === "correct" && (
                 <button
-                  key={c}
                   type="button"
-                  onClick={() => handleSrToggle(c)}
+                  onClick={() => {
+                    setSrIdx((i) => i + 1);
+                    setSrChosen([]);
+                    setSrChecked(null);
+                  }}
                   style={{
-                    padding: "0.35rem 0.7rem",
-                    borderRadius: "8px",
-                    border: `1px solid ${T.accent}`,
-                    backgroundColor: T.accentBg,
-                    color: T.accent,
-                    fontSize: "0.86rem",
+                    minHeight: "42px",
+                    padding: "0.5rem 1.15rem",
+                    borderRadius: "10px",
+                    border: "none",
+                    backgroundColor: "var(--ds-btn-success)",
+                    color: "var(--ds-text-on-accent)",
+                    fontSize: "0.85rem",
                     fontWeight: 800,
                     cursor: "pointer",
                   }}
                 >
-                  {c}
+                  Câu tiếp theo →
                 </button>
-              ))
+              )}
+            </div>
+            {srChecked && (
+              <div style={{ fontSize: "0.86rem", fontWeight: 700, color: srChecked === "correct" ? T.success : T.danger }}>
+                {srChecked === "correct"
+                  ? `✓ Tuyệt vời! ${curSr.tip}`
+                  : `✕ Chưa đúng trật tự cú pháp. Gợi ý: ${curSr.tip}`}
+              </div>
             )}
           </div>
+        )}
 
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem" }}>
-            {srShuffled.map((chunk) => {
-              const used = srChosen.includes(chunk);
-              return (
-                <button
-                  key={chunk}
-                  type="button"
-                  disabled={used}
-                  onClick={() => handleSrToggle(chunk)}
-                  style={{
-                    padding: "0.4rem 0.8rem",
-                    borderRadius: "8px",
-                    border: `1px solid ${T.border}`,
-                    backgroundColor: used ? T.bgElevated : T.card,
-                    color: used ? T.textMuted : T.textHeading,
-                    fontSize: "0.86rem",
-                    fontWeight: 700,
-                    cursor: used ? "default" : "pointer",
-                    opacity: used ? 0.45 : 1,
-                  }}
-                >
-                  {chunk}
-                </button>
-              );
-            })}
-          </div>
-
-          <div style={{ display: "flex", gap: "0.55rem", flexWrap: "wrap", alignItems: "center" }}>
-            <button
-              type="button"
-              onClick={verifySyntaxRush}
-              disabled={srChosen.length !== curSr.chunks.length}
-              style={{
-                minHeight: "40px",
-                padding: "0.45rem 1.15rem",
-                borderRadius: "9px",
-                border: "none",
-                backgroundColor: "var(--ds-btn-primary)",
-                color: "var(--ds-text-on-accent)",
-                fontSize: "0.84rem",
-                fontWeight: 800,
-                cursor: srChosen.length === curSr.chunks.length ? "pointer" : "not-allowed",
-              }}
-            >
-              Kiểm tra cú pháp (+15 XP)
-            </button>
-            {srChecked === "correct" && (
-              <button
-                type="button"
-                onClick={() => {
-                  setSrIdx((i) => i + 1);
-                  setSrChosen([]);
-                  setSrChecked(null);
-                }}
+        {/* ================================================================= */}
+        {/* GAME 4: TRAP SPOTTER 5-SECOND SPEED RUN                           */}
+        {/* ================================================================= */}
+        {activeGame === "trap_spotter_5s" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
+            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
+              <span style={{ fontSize: "0.86rem", fontWeight: 800, color: T.warning }}>
+                Phán đoán nhanh trong 5 giây: Câu này ĐÚNG hay SAI?
+              </span>
+              <span
                 style={{
-                  minHeight: "40px",
-                  padding: "0.45rem 1.1rem",
-                  borderRadius: "9px",
-                  border: "none",
-                  backgroundColor: "var(--ds-btn-success)",
-                  color: "var(--ds-text-on-accent)",
+                  padding: "0.24rem 0.65rem",
+                  borderRadius: "8px",
+                  backgroundColor: tsTime <= 2 ? T.dangerBg : T.warningBg,
+                  color: tsTime <= 2 ? T.danger : T.warning,
                   fontSize: "0.84rem",
-                  fontWeight: 800,
-                  cursor: "pointer",
+                  fontWeight: 900,
                 }}
               >
-                Câu tiếp theo →
-              </button>
-            )}
-          </div>
-          {srChecked && (
-            <div style={{ fontSize: "0.84rem", fontWeight: 700, color: srChecked === "correct" ? T.success : T.danger }}>
-              {srChecked === "correct"
-                ? `✓ Tuyệt vời! ${curSr.tip}`
-                : `✕ Chưa đúng trật tự cú pháp. Gợi ý: ${curSr.tip}`}
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* ================================================================= */}
-      {/* GAME 4: TRAP SPOTTER 5-SECOND SPEED RUN                           */}
-      {/* ================================================================= */}
-      {activeGame === "trap_spotter_5s" && (
-        <div
-          style={{
-            padding: "1.15rem",
-            borderRadius: "14px",
-            backgroundColor: T.bgElevated,
-            border: `1px solid ${T.border}`,
-            display: "flex",
-            flexDirection: "column",
-            gap: "0.85rem",
-          }}
-        >
-          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center" }}>
-            <span style={{ fontSize: "0.84rem", fontWeight: 800, color: T.warning }}>
-              🕵️ Câu này ĐÚNG hay SAI ngữ pháp?
-            </span>
-            <span
-              style={{
-                padding: "0.2rem 0.6rem",
-                borderRadius: "8px",
-                backgroundColor: tsTime <= 2 ? T.dangerBg : T.warningBg,
-                color: tsTime <= 2 ? T.danger : T.warning,
-                fontSize: "0.82rem",
-                fontWeight: 900,
-              }}
-            >
-              ⏱ {tsTime}s • Điểm: {tsScore}
-            </span>
-          </div>
-
-          <div style={{ padding: "1rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, fontSize: "1.02rem", fontWeight: 700, color: T.textHeading }}>
-            “{curTs.sentence}”
-          </div>
-
-          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.65rem" }}>
-            <button
-              type="button"
-              disabled={Boolean(tsResult)}
-              onClick={() => handleTsJudge(true)}
-              style={{
-                minHeight: "46px",
-                borderRadius: "10px",
-                border: `1.5px solid ${T.successBorder}`,
-                backgroundColor: T.successBg,
-                color: T.success,
-                fontSize: "0.92rem",
-                fontWeight: 800,
-                cursor: tsResult ? "default" : "pointer",
-              }}
-            >
-              ✓ CÂU CHUẨN ĐÚNG
-            </button>
-            <button
-              type="button"
-              disabled={Boolean(tsResult)}
-              onClick={() => handleTsJudge(false)}
-              style={{
-                minHeight: "46px",
-                borderRadius: "10px",
-                border: `1.5px solid ${T.dangerBorder}`,
-                backgroundColor: T.dangerBg,
-                color: T.danger,
-                fontSize: "0.92rem",
-                fontWeight: 800,
-                cursor: tsResult ? "default" : "pointer",
-              }}
-            >
-              ✕ CÓ BẪY SAI
-            </button>
-          </div>
-
-          {tsResult && (
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-              <span style={{ fontSize: "0.84rem", fontWeight: 700, color: tsResult.ok ? T.success : T.danger }}>
-                {tsResult.msg}
+                ⏱ {tsTime}s • Điểm: {tsScore}
               </span>
+            </div>
+
+            <div style={{ padding: "1.1rem", borderRadius: "12px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, fontSize: "1.05rem", fontWeight: 700, color: T.textHeading }}>
+              “{curTs.sentence}”
+            </div>
+
+            <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.7rem" }}>
               <button
                 type="button"
-                onClick={() => {
-                  setTsIdx((i) => i + 1);
-                  setTsTime(5);
-                  setTsResult(null);
-                }}
+                disabled={Boolean(tsResult)}
+                onClick={() => handleTsJudge(true)}
                 style={{
-                  minHeight: "38px",
-                  padding: "0.4rem 1rem",
-                  borderRadius: "8px",
-                  border: "none",
-                  backgroundColor: "var(--ds-btn-primary)",
-                  color: "var(--ds-text-on-accent)",
-                  fontSize: "0.82rem",
+                  minHeight: "48px",
+                  borderRadius: "11px",
+                  border: `1.5px solid ${T.successBorder}`,
+                  backgroundColor: T.successBg,
+                  color: T.success,
+                  fontSize: "0.94rem",
                   fontWeight: 800,
-                  cursor: "pointer",
+                  cursor: tsResult ? "default" : "pointer",
                 }}
               >
-                Câu 5s tiếp theo →
+                ✓ CÂU CHUẨN ĐÚNG
+              </button>
+              <button
+                type="button"
+                disabled={Boolean(tsResult)}
+                onClick={() => handleTsJudge(false)}
+                style={{
+                  minHeight: "48px",
+                  borderRadius: "11px",
+                  border: `1.5px solid ${T.dangerBorder}`,
+                  backgroundColor: T.dangerBg,
+                  color: T.danger,
+                  fontSize: "0.94rem",
+                  fontWeight: 800,
+                  cursor: tsResult ? "default" : "pointer",
+                }}
+              >
+                ✕ CÓ BẪY SAI
               </button>
             </div>
-          )}
-        </div>
-      )}
 
-      {/* ================================================================= */}
-      {/* GAME 5: COLLOCATION WHEEL                                         */}
-      {/* ================================================================= */}
-      {activeGame === "collocation_wheel" && (
-        <div
-          style={{
-            padding: "1.15rem",
-            borderRadius: "14px",
-            backgroundColor: T.bgElevated,
-            border: `1px solid ${T.border}`,
-            display: "flex",
-            flexDirection: "column",
-            gap: "0.85rem",
-          }}
-        >
-          <div style={{ fontSize: "0.86rem", fontWeight: 800, color: T.accent }}>
-            🎡 Ghép cụm từ thương mại TOEIC cố định (Collocation):
-          </div>
-          <div style={{ padding: "1rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, textAlign: "center" }}>
-            <span style={{ fontSize: "1.35rem", fontWeight: 900, color: T.accent }}>{curCw.baseWord}</span>
-            <span style={{ fontSize: "1.2rem", fontWeight: 700, color: T.textMuted }}> + [ ? ]</span>
-            <div style={{ fontSize: "0.8rem", color: T.textSecondary, marginTop: "0.3rem" }}>
-              Nghĩa mục tiêu: {curCw.meaningVi}
-            </div>
-          </div>
-
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(160px, 100%), 1fr))", gap: "0.55rem" }}>
-            {curCw.options.map((opt) => {
-              const isRight = cwPicked && opt === curCw.answer;
-              const isWrong = cwPicked === opt && opt !== curCw.answer;
-              return (
+            {tsResult && (
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+                <span style={{ fontSize: "0.86rem", fontWeight: 700, color: tsResult.ok ? T.success : T.danger }}>
+                  {tsResult.msg}
+                </span>
                 <button
-                  key={opt}
                   type="button"
-                  disabled={Boolean(cwPicked)}
-                  onClick={() => handleCwPick(opt)}
+                  onClick={() => {
+                    setTsIdx((i) => i + 1);
+                    setTsTime(5);
+                    setTsResult(null);
+                  }}
                   style={{
-                    minHeight: "44px",
-                    padding: "0.5rem 0.85rem",
-                    borderRadius: "10px",
-                    border: `1.5px solid ${isRight ? T.success : isWrong ? T.danger : T.border}`,
-                    backgroundColor: isRight ? T.successBg : isWrong ? T.dangerBg : T.card,
-                    color: isRight ? T.success : isWrong ? T.danger : T.textHeading,
-                    fontSize: "0.88rem",
-                    fontWeight: 700,
-                    cursor: cwPicked ? "default" : "pointer",
+                    minHeight: "40px",
+                    padding: "0.45rem 1.05rem",
+                    borderRadius: "9px",
+                    border: "none",
+                    backgroundColor: "var(--ds-btn-primary)",
+                    color: "var(--ds-text-on-accent)",
+                    fontSize: "0.84rem",
+                    fontWeight: 800,
+                    cursor: "pointer",
                   }}
                 >
-                  {opt}
+                  Câu 5s tiếp theo →
                 </button>
-              );
-            })}
+              </div>
+            )}
           </div>
+        )}
 
-          {cwPicked && (
-            <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-              <span style={{ fontSize: "0.84rem", color: T.text }}>
-                <strong>Ví dụ thực tế:</strong> “{curCw.exampleEn}”
-              </span>
-              <button
-                type="button"
-                onClick={() => {
-                  setCwIdx((i) => i + 1);
-                  setCwPicked("");
-                }}
-                style={{
-                  minHeight: "38px",
-                  padding: "0.4rem 1rem",
-                  borderRadius: "8px",
-                  border: "none",
-                  backgroundColor: "var(--ds-btn-primary)",
-                  color: "var(--ds-text-on-accent)",
-                  fontSize: "0.82rem",
-                  fontWeight: 800,
-                  cursor: "pointer",
-                }}
-              >
-                Cụm từ tiếp theo →
-              </button>
+        {/* ================================================================= */}
+        {/* GAME 5: COLLOCATION WHEEL                                         */}
+        {/* ================================================================= */}
+        {activeGame === "collocation_wheel" && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
+            <div style={{ padding: "1.1rem", borderRadius: "14px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, textAlign: "center" }}>
+              <span style={{ fontSize: "1.45rem", fontWeight: 900, color: T.accent }}>{curCw.baseWord}</span>
+              <span style={{ fontSize: "1.25rem", fontWeight: 700, color: T.textMuted }}> + [ ? ]</span>
+              <div style={{ fontSize: "0.84rem", color: T.textSecondary, marginTop: "0.35rem" }}>
+                Nghĩa mục tiêu: <strong>{curCw.meaningVi}</strong>
+              </div>
             </div>
-          )}
-        </div>
-      )}
+
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(170px, 100%), 1fr))", gap: "0.6rem" }}>
+              {curCw.options.map((opt) => {
+                const isRight = cwPicked && opt === curCw.answer;
+                const isWrong = cwPicked === opt && opt !== curCw.answer;
+                return (
+                  <button
+                    key={opt}
+                    type="button"
+                    disabled={Boolean(cwPicked)}
+                    onClick={() => handleCwPick(opt)}
+                    style={{
+                      minHeight: "46px",
+                      padding: "0.55rem 0.9rem",
+                      borderRadius: "11px",
+                      border: `1.5px solid ${isRight ? T.success : isWrong ? T.danger : T.border}`,
+                      backgroundColor: isRight ? T.successBg : isWrong ? T.dangerBg : T.bgElevated,
+                      color: isRight ? T.success : isWrong ? T.danger : T.textHeading,
+                      fontSize: "0.9rem",
+                      fontWeight: 700,
+                      cursor: cwPicked ? "default" : "pointer",
+                    }}
+                  >
+                    {opt}
+                  </button>
+                );
+              })}
+            </div>
+
+            {cwPicked && (
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+                <span style={{ fontSize: "0.86rem", color: T.text }}>
+                  <strong>Ví dụ thực tế:</strong> “{curCw.exampleEn}”
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setCwIdx((i) => i + 1);
+                    setCwPicked("");
+                  }}
+                  style={{
+                    minHeight: "40px",
+                    padding: "0.45rem 1.05rem",
+                    borderRadius: "9px",
+                    border: "none",
+                    backgroundColor: "var(--ds-btn-primary)",
+                    color: "var(--ds-text-on-accent)",
+                    fontSize: "0.84rem",
+                    fontWeight: 800,
+                    cursor: "pointer",
+                  }}
+                >
+                  Cụm từ tiếp theo →
+                </button>
+              </div>
+            )}
+          </div>
+        )}
+      </div>
     </div>
   );
 }

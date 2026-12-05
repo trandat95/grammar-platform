@@ -283,7 +283,7 @@ export default function Home() {
       if (typeof window !== "undefined") {
         const params = new URLSearchParams(window.location.search);
                 const viewParam = params.get("view");
-        if (viewParam && ["dashboard", "study", "diagnostic", "quiz", "mistakes", "gamification", "vip", "admin"].includes(viewParam)) {
+        if (viewParam && ["dashboard", "study", "diagnostic", "quiz", "mistakes", "game", "gamification", "vip", "admin"].includes(viewParam)) {
           setCurrentView(viewParam);
         }
         const trackParam = params.get("track");
@@ -319,7 +319,7 @@ export default function Home() {
         const handlePopState = () => {
           const nextParams = new URLSearchParams(window.location.search);
           const v = nextParams.get("view") || "dashboard";
-          setCurrentView(["dashboard", "study", "diagnostic", "quiz", "mistakes", "gamification", "vip", "admin"].includes(v) ? v : "dashboard");
+          setCurrentView(["dashboard", "study", "diagnostic", "quiz", "mistakes", "game", "gamification", "vip", "admin"].includes(v) ? v : "dashboard");
         };
         window.addEventListener("popstate", handlePopState);
         return () => window.removeEventListener("popstate", handlePopState);
@@ -5922,6 +5922,26 @@ export default function Home() {
         )}
 
         {/* ============================================================== */}
+        {/* VIEW: STANDALONE 5-GAME ARCADE HUB (PHASE 16) */}
+        {currentView === "game" && (
+          <div className="ge-view-container" style={{ flex: 1, backgroundColor: T.bg, padding: "1.75rem 1.25rem" }}>
+            <GrammarGameArcadeHub
+              isLight={isLight}
+              currentUser={currentUser}
+              initialGameId={
+                typeof window !== "undefined"
+                  ? new URLSearchParams(window.location.search).get("game")
+                  : null
+              }
+              onRecordMistake={(mItem) => addMistakeRecord(mItem)}
+              onAwardXp={(xpAmt) => {
+                persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                triggerXpGain(xpAmt, `Thưởng Đấu Trường Game: +${xpAmt} XP!`);
+              }}
+            />
+          </div>
+        )}
+
         {/* VIEW 6: INTELLIGENT GAMIFICATION & LEADERBOARD (MILESTONE 2.10)*/}
         {/* ============================================================== */}
         {currentView === "gamification" && (

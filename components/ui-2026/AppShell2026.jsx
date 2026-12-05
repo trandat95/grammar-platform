@@ -31,11 +31,17 @@ export const HUB_ITEMS = [
     icon: "hub-practice",
     subViews: ["quiz", "mistakes"],
   },
-  {
+    {
     id: "toeic",
     label: "TOEIC AI",
     mobileLabel: "TOEIC",
     icon: "tool-diag",
+  },
+  {
+    id: "game",
+    label: "Đấu Trường",
+    mobileLabel: "Game",
+    icon: "trophy",
   },
   { id: "gamification", label: "Thành tích", mobileLabel: "Thành tích", icon: "hub-achievements" },
   { id: "vip", label: "Gói VIP", mobileLabel: "Gói VIP", icon: "hub-vip", isVip: true },
