@@ -708,7 +708,7 @@ export default function AppShell2026({
 
       {/* 5. Mobile Bottom Navigation Bar (6 Cognitive Hubs, Touch Target >= 44x44px) */}
       <nav className="ge-mobile-bottom-nav" aria-label="Điều hướng di động" data-no-dict="true">
-        {HUB_ITEMS.map((hub) => {
+        {HUB_ITEMS.filter((hub) => hub.id !== "gamification").map((hub) => {
           const isActive =
             activeView === hub.id || (hub.subViews && hub.subViews.includes(activeView));
           return (

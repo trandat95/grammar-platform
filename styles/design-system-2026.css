@@ -795,6 +795,7 @@ h1, h2, h3, h4, h5, h6 {
     right: 0;
     height: calc(60px + env(safe-area-inset-bottom, 0px));
     box-sizing: border-box;
+    overflow: hidden;
     z-index: 90;
     display: grid;
     grid-template-columns: repeat(6, minmax(0, 1fr));
