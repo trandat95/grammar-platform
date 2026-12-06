@@ -107,6 +107,7 @@ const PracticeArenaRunner = dynamic(() => import("../components/learning/Practic
 const SentenceForgeStudio = dynamic(() => import("../components/learning/SentenceForgeStudio"), { ssr: false });
 const MistakeRevengeBlitz = dynamic(() => import("../components/learning/MistakeRevengeBlitz"), { ssr: false });
 const GrammarGameArcadeHub = dynamic(() => import("../components/learning/GrammarGameArcadeHub"), { ssr: false });
+const DailyChallenge5Card = dynamic(() => import("../components/learning/DailyChallenge5Card"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -7864,6 +7865,18 @@ export default function Home() {
                   </button>
                 </div>
               )}
+
+              {/* M20.1: Daily 5-Question Global Challenge */}
+              <div style={{ marginBottom: "1.25rem" }}>
+                <DailyChallenge5Card
+                  isLight={isLight}
+                  onRecordMistake={(mItem) => addMistakeRecord(mItem)}
+                  onAwardXp={(xpAmt) => {
+                    persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                    triggerXpGain(xpAmt, `Hoàn thành Daily 5 hôm nay: +${xpAmt} XP!`);
+                  }}
+                />
+              </div>
 
               {/* Quiz Control Card */}
               {(() => {
