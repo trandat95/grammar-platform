@@ -788,6 +788,26 @@ export default function InteractiveLessonDeck({
               trackLabel={track === "commuter" ? "Ôn nhanh 3 phút" : track === "mastery" ? "Săn bẫy Nâng cao" : "Học từ gốc"}
               isLight={isLight}
             />
+            <a
+              href="/?view=game&game=pvp_buzzer"
+              className="ds-focusable gp-study-keycap"
+              style={{
+                minHeight: "44px",
+                padding: "0.6rem 1.1rem",
+                borderRadius: "10px",
+                border: `1.5px solid ${T.accentBorder}`,
+                backgroundColor: T.accentBg,
+                color: T.accent,
+                fontSize: "0.82rem",
+                fontWeight: 800,
+                textDecoration: "none",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.35rem",
+              }}
+            >
+              ⚔️ Vào Đấu Trường áp dụng ngay →
+            </a>
             <button
               type="button"
               onClick={handleRestartQuest}

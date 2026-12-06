@@ -62,6 +62,7 @@ import RemedialRecommendationCard from "../components/learning/RemedialRecommend
 import AcademicRichText, { stripMarkdownFormatting } from "../components/learning/AcademicRichText";
 import AcademicSectionBody from "../components/learning/AcademicSectionBody";
 import StudyChapterMap from "../components/learning/StudyChapterMap";
+import StudyReferenceHandbook from "../components/learning/StudyReferenceHandbook";
 const GamificationHub = dynamic(() => import("../components/gamification/GamificationHub"), { ssr: false });
 const MonetizationHub = dynamic(() => import("../components/monetization/MonetizationHub"), { ssr: false });
 const prefetchGamificationData = (args) =>
@@ -7369,93 +7370,21 @@ export default function Home() {
                         isLight={isLight}
                       />
 
-                      {/* Sections List */}
-                      <div style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
-                        {selectedLesson.sections?.map((sec, secIdx) => {
-                          const badgeColor = isLight ? (
-                            sec.badge?.includes("CÔNG THỨC") ? { bg: "var(--ds-success-bg)", border: "var(--ds-success-border)", text: "var(--ds-success)" } :
-                            sec.badge?.includes("LƯU Ý") ? { bg: "var(--ds-warning-bg)", border: "var(--ds-warning-border)", text: "var(--ds-warning)" } :
-                            sec.badge?.includes("BẢNG") || sec.badge?.includes("PHÂN LOẠI") ? { bg: "var(--ds-purple-bg)", border: "var(--ds-purple-border)", text: "var(--ds-purple)" } :
-                            sec.badge?.includes("CÁCH DÙNG") ? { bg: "var(--ds-accent-bg)", border: "var(--ds-accent-border)", text: "var(--ds-accent)" } :
-                            { bg: "var(--ds-bg-elevated)", border: "var(--ds-border)", text: "var(--ds-text-secondary)" }
-                          ) : (
-                            sec.badge?.includes("CÔNG THỨC") ? { bg: "var(--ds-success-bg)", border: "var(--ds-success-border)", text: "var(--ds-success)" } :
-                            sec.badge?.includes("LƯU Ý") ? { bg: "var(--ds-warning-bg)", border: "var(--ds-warning-border)", text: "var(--ds-warning)" } :
-                            sec.badge?.includes("BẢNG") || sec.badge?.includes("PHÂN LOẠI") ? { bg: "var(--ds-purple-bg)", border: "var(--ds-purple-border)", text: "var(--ds-purple)" } :
-                            sec.badge?.includes("CÁCH DÙNG") ? { bg: "var(--ds-accent-bg)", border: "var(--ds-accent-border)", text: "var(--ds-accent)" } :
-                            { bg: "var(--ds-indigo-bg)", border: "var(--ds-indigo-border)", text: "var(--ds-indigo)" }
-                          );
-
-                          return (
-                            <section
-                              key={secIdx}
-                              id={`sec-${secIdx}`}
-                              style={{
-                                backgroundColor: T.card,
-                                border: `1px solid ${T.cardBorder}`,
-                                borderRadius: "12px",
-                                padding: "1.5rem 1.75rem",
-                                boxShadow: T.shadow,
-                              }}
-                            >
-                              {/* Section Header with Number Badge & Category Pill */}
-                              <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.75rem", marginBottom: "1.25rem", paddingBottom: "0.75rem", borderBottom: "1px solid var(--ds-border-subtle)" }}>
-                                <div style={{ display: "flex", alignItems: "center", gap: "0.65rem" }}>
-                                  <span
-                                    style={{
-                                      fontSize: "0.78rem",
-                                      fontFamily: "var(--font-sans)",
-                                      backgroundColor: "var(--ds-accent-bg)",
-                                      border: `1px solid ${"var(--ds-accent-border)"}`,
-                                      color: "var(--ds-accent)",
-                                      padding: "0.2rem 0.55rem",
-                                      borderRadius: "6px",
-                                      fontWeight: "800",
-                                      letterSpacing: "0.05em",
-                                      flexShrink: 0,
-                                    }}
-                                  >
-                                    {String(secIdx + 1).padStart(2, "0")}
-                                  </span>
-                                  <h2 style={{ fontSize: "1.12rem", fontWeight: "700", color: T.textHeading, margin: 0, letterSpacing: "-0.01em", lineHeight: "1.4" }}>
-                                    <AcademicRichText text={sec.title} multiline={false} />
-                                  </h2>
-                                </div>
-
-                                {sec.badge && (
-                                  <span
-                                    style={{
-                                      fontSize: "0.68rem",
-                                      fontFamily: "var(--font-sans)",
-                                      backgroundColor: badgeColor.bg,
-                                      border: `1px solid ${badgeColor.border}`,
-                                      color: badgeColor.text,
-                                      padding: "0.2rem 0.6rem",
-                                      borderRadius: "999px",
-                                      fontWeight: "700",
-                                      letterSpacing: "0.05em",
-                                      textTransform: "uppercase",
-                                    }}
-                                  >
-                                    {sec.badge}
-                                  </span>
-                                )}
-                              </div>
-
-                              <AcademicSectionBody
-                                sec={sec}
-                                secIdx={secIdx}
-                                lessonId={selectedLesson?.id}
-                                isLight={isLight}
-                                expandedRulesMap={expandedRulesMap}
-                                setExpandedRulesMap={setExpandedRulesMap}
-                                playWordAudio={playWordAudio}
-                              />
-                            </section>
-                          );
-                        })}
-                      </div>
-
+                      {/* M18.4: Living Reference Handbook (Sổ Tay Sống) */}
+                      <StudyReferenceHandbook
+                        lesson={selectedLesson}
+                        sections={selectedLesson?.sections || []}
+                        isLight={isLight}
+                        onPlayAudio={playWordAudio}
+                        onSwitchToQuest={(trackId) => {
+                          if (trackId) {
+                            try {
+                              window.localStorage.setItem("gp_preferred_study_track_v1", trackId);
+                            } catch {}
+                          }
+                          setStudyMode("quest");
+                        }}
+                      />
                       {/* Bilingual Examples Library (Milestone 2.7) */}
                       {selectedLesson.examples && selectedLesson.examples.length > 0 && (() => {
                         const lessonExKey = `lesson-ex-${selectedLesson.id || "ls"}`;
