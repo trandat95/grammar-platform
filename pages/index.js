@@ -109,6 +109,8 @@ const MistakeRevengeBlitz = dynamic(() => import("../components/learning/Mistake
 const GrammarGameArcadeHub = dynamic(() => import("../components/learning/GrammarGameArcadeHub"), { ssr: false });
 const DailyChallenge5Card = dynamic(() => import("../components/learning/DailyChallenge5Card"), { ssr: false });
 const CustomDrillBuilderPanel = dynamic(() => import("../components/learning/CustomDrillBuilderPanel"), { ssr: false });
+const MiniEmailProofreader = dynamic(() => import("../components/learning/MiniEmailProofreader"), { ssr: false });
+const TwinDrillModal = dynamic(() => import("../components/learning/TwinDrillModal"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -272,6 +274,7 @@ export default function Home() {
   const [activeChapterStage, setActiveChapterStage] = useState("ALL");
   const [quizQuestionFormatFilter, setQuizQuestionFormatFilter] = useState("ALL");
   const [activePracticeArenaMode, setActivePracticeArenaMode] = useState(null); // null | "survival" | "trap_buster" | "sentence_forge"
+  const [activeTwinMistake, setActiveTwinMistake] = useState(null);
 
   useEffect(() => {
     if (typeof window !== "undefined" && window.innerWidth < 768) {
@@ -8322,7 +8325,8 @@ export default function Home() {
               { id: "trap_buster", label: "⚡ Trị Bẫy 12s" },
               { id: "sentence_forge", label: "✍️ Viết Câu Công Sở" },
               { id: "arcade_5", label: "🎮 Đấu Trường 5 Game" },
-              { id: "custom_drill", label: "⚙️ Luyện Tập Tùy Biến" },
+              { id: "custom_drill", label: "⚙️ Luyện Tùy Biến" },
+              { id: "email_proofread", label: "📨 Soát Lỗi Email 60s" },
             ].map((mItem) => {
               const isAct = activePracticeArenaMode === mItem.id;
               return (
@@ -8348,6 +8352,17 @@ export default function Home() {
               );
             })}
           </div>
+
+          {activePracticeArenaMode === "email_proofread" && (
+            <MiniEmailProofreader
+              isLight={isLight}
+              onRecordMistake={(mItem) => addMistakeRecord(mItem)}
+              onAwardXp={(xpAmt) => {
+                persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+                triggerXpGain(xpAmt, `Hoàn thành Soát Lỗi Email 60s: +${xpAmt} XP!`);
+              }}
+            />
+          )}
 
           {activePracticeArenaMode === "custom_drill" && (
             <CustomDrillBuilderPanel
@@ -9104,7 +9119,25 @@ export default function Home() {
                           <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-sans)", color: T.textMuted, fontWeight: "600" }}>
                             CÂU {idx + 1} • {item.topic_name}
                           </span>
-                          <button
+                          <div style={{ display: "flex", alignItems: "center", gap: "0.55rem", flexWrap: "wrap" }}>
+                            <button
+                              type="button"
+                              onClick={() => setActiveTwinMistake(item)}
+                              className="ds-focusable"
+                              style={{
+                                padding: "0.28rem 0.65rem",
+                                borderRadius: "999px",
+                                border: "1px solid var(--ds-accent-border)",
+                                backgroundColor: "var(--ds-accent-bg)",
+                                color: "var(--ds-accent)",
+                                fontSize: "0.74rem",
+                                fontWeight: 800,
+                                cursor: "pointer",
+                              }}
+                            >
+                              ⚡ Ôn Câu Sinh Đôi
+                            </button>
+                            <button
                             onClick={() => removeMistakeRecord(item.id)}
                             style={{
                               backgroundColor: "transparent",
@@ -9116,6 +9149,7 @@ export default function Home() {
                           >
                             Đánh dấu đã hiểu (Xóa)
                           </button>
+                          </div>
                         </div>
 
                         {item.instruction && (
@@ -9296,7 +9330,20 @@ export default function Home() {
             <span>© 2026 GrammarPro.io.vn</span>
           </div>
         </footer>
-      </AppShell2026>
+            <TwinDrillModal
+        isOpen={Boolean(activeTwinMistake)}
+        onClose={() => setActiveTwinMistake(null)}
+        mistakeItem={activeTwinMistake}
+        isLight={isLight}
+        onMastered={(m) => {
+          if (m?.id) removeMistakeRecord(m.id);
+        }}
+        onAwardXp={(xpAmt) => {
+          persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
+          triggerXpGain(xpAmt, `Phá bẫy Câu Sinh Đôi: +${xpAmt} XP!`);
+        }}
+      />
+    </AppShell2026>
     </div>
   );
 }
