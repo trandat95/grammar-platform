@@ -19,7 +19,7 @@ export default async function handler(req, res) {
 
     const s = String(series || '').trim().toUpperCase();
     const tNum = Number.parseInt(String(testNum), 10);
-    if (!['ETS2024', 'ETS2026'].includes(s) || !Number.isInteger(tNum) || tNum < 1 || tNum > 10) {
+    if (!['ETS2024', 'ETS2026', 'HACKER_2', 'HACKER_3'].includes(s) || !Number.isInteger(tNum) || tNum < 1 || tNum > 10) {
       return res.status(400).json({
         success: false,
         error: 'Tham số bộ đề hoặc số thứ tự đề không hợp lệ.',

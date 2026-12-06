@@ -8,17 +8,36 @@ import useGlobalAuth from '../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../hooks/usePersistentTheme';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
+const DICTATION_SERIES_OPTIONS = [
+  { id: 'ETS2026', label: 'TOEIC New Format 2026 (Bộ 02 · 540 Tracks)' },
+  { id: 'HACKER_2', label: 'TOEIC Hacker 2 · Nâng cao 750+ (540 Tracks)' },
+  { id: 'HACKER_3', label: 'TOEIC Hacker 3 · Chinh phục 850+ (540 Tracks)' },
+];
+
 export default function DictationPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
+  const [selectedSeries, setSelectedSeries] = useState('ETS2026');
   const [selectedTestNum, setSelectedTestNum] = useState(1);
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;
 
+  const activeSeriesMeta =
+    DICTATION_SERIES_OPTIONS.find((item) => item.id === selectedSeries) || DICTATION_SERIES_OPTIONS[0];
+
+  const handleSeriesChange = (e) => {
+    const nextSeries = e.target.value;
+    setSelectedSeries(nextSeries);
+    setSelectedTestNum(1);
+  };
+
   const handleTestChange = (e) => {
     const targetVal = parseInt(e.target.value, 10);
     if (!isVip && targetVal > 1) {
-      entitlement.openPaywall('TRG_05_DICTATION_PART34', { requestedTest: targetVal });
+      entitlement.openPaywall('TRG_05_DICTATION_PART34', {
+        series: selectedSeries,
+        requestedTest: targetVal,
+      });
       return;
     }
     setSelectedTestNum(targetVal);
@@ -27,8 +46,8 @@ export default function DictationPage() {
   return (
     <>
       <Head>
-        <title>Phòng Nghe Chép Chính Tả (Dictation Studio 540 Tracks) | GrammarPro.io.vn</title>
-        <meta name="description" content="Luyện nghe chép chính tả 540 tracks chuẩn TOEIC New Format 2026 với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
+        <title>Phòng Nghe Chép Chính Tả (Dictation Studio 1.620 Tracks) | GrammarPro.io.vn</title>
+        <meta name="description" content="Luyện nghe chép chính tả 1.620 tracks (3 bộ đề: TOEIC New Format 2026, Hacker 2 & Hacker 3) với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/dictation" />
       </Head>
 
@@ -48,7 +67,7 @@ export default function DictationPage() {
         }}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="Dictation Studio — TOEIC New Format 2026"
+        currentChapterTitle={`Dictation Studio — ${activeSeriesMeta.label}`}
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container">
@@ -91,6 +110,34 @@ export default function DictationPage() {
                     <KitIcon name="lock" size={12} />
                   </span>
                 )}
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 240px', minWidth: 0 }}>
+                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Bộ đề:</span>
+                  <select
+                    value={selectedSeries}
+                    onChange={handleSeriesChange}
+                    style={{
+                      flex: 1,
+                      minWidth: 0,
+                      maxWidth: '100%',
+                      minHeight: '38px',
+                      padding: '0.4rem 0.75rem',
+                      borderRadius: '0.5rem',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-card)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.82rem',
+                      fontWeight: 700,
+                      cursor: 'pointer'
+                    }}
+                  >
+                    {DICTATION_SERIES_OPTIONS.map((opt) => (
+                      <option key={opt.id} value={opt.id}>
+                        {opt.label}
+                      </option>
+                    ))}
+                  </select>
+                </div>
+
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 220px', minWidth: 0 }}>
                   <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Chọn Test:</span>
                   <select
@@ -116,7 +163,7 @@ export default function DictationPage() {
                     const isLocked = !isVip && testNum > 1;
                     return (
                       <option key={testNum} value={testNum}>
-                        TOEIC New Format 2026 — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
+                        {selectedSeries} — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
                       </option>
                     );
                   })}
@@ -126,11 +173,11 @@ export default function DictationPage() {
             </div>
 
             <DictationStudio
-              series="ETS2026"
+              series={selectedSeries}
               testNum={selectedTestNum}
               authToken={globalAuth.activeAuthToken}
               userRole={globalAuth.currentUser?.role}
-              onRequireVip={() => entitlement.openPaywall('TRG_05_DICTATION_PART34', { requestedTest: selectedTestNum })}
+              onRequireVip={() => entitlement.openPaywall('TRG_05_DICTATION_PART34', { series: selectedSeries, requestedTest: selectedTestNum })}
             />
           </div>
         </div>

@@ -1,0 +1,832 @@
+{
+  "series": "HACKER_3",
+  "test": 5,
+  "doc_type": "dictation",
+  "tracks": [
+    {
+      "part": 1,
+      "track": "H3-T05-01",
+      "question_range": "1",
+      "cloze_text": "(A) A man is _____ his helmet. (B) A man is _____ at a coworker. (C) They are changing some _____. (D) They are typing on some keyboards.",
+      "full_text": "(A) A man is adjusting his helmet. (B) A man is staring at a coworker. (C) They are changing some screens. (D) They are typing on some keyboards.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-01.mp3",
+      "blank_answers": [
+        "adjusting",
+        "staring",
+        "screens"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 1,
+      "track": "H3-T05-02",
+      "question_range": "2",
+      "cloze_text": "(A) She is _____ the content of a book. (B) She is stacking _____ material on a windowsill. (C) She is _____ her arms over her chest. (D) She is turning the page of a publication.",
+      "full_text": "(A) She is reviewing the content of a book. (B) She is stacking reading material on a windowsill. (C) She is crossing her arms over her chest. (D) She is turning the page of a publication.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-02.mp3",
+      "blank_answers": [
+        "reviewing",
+        "reading",
+        "crossing"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 1,
+      "track": "H3-T05-03",
+      "question_range": "3",
+      "cloze_text": "(A) He is _____ off an apron. (B) He is inspecting _____ goods. (C) He is pulling a tray from an oven. (D) He is _____ against some equipment.",
+      "full_text": "(A) He is taking off an apron. (B) He is inspecting baked goods. (C) He is pulling a tray from an oven. (D) He is leaning against some equipment.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-03.mp3",
+      "blank_answers": [
+        "taking",
+        "baked",
+        "leaning"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 1,
+      "track": "H3-T05-04",
+      "question_range": "4",
+      "cloze_text": "(A) A _____ boat is docked in a harbor. (B) A handrail _____ a series of steps. (C) Some people are riding _____ on a wharf. (D) Water is being sprayed from a statue.",
+      "full_text": "(A) A passenger boat is docked in a harbor. (B) A handrail borders a series of steps. (C) Some people are riding bicycles on a wharf. (D) Water is being sprayed from a statue.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-04.mp3",
+      "blank_answers": [
+        "passenger",
+        "borders",
+        "bicycles"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 1,
+      "track": "H3-T05-05",
+      "question_range": "5",
+      "cloze_text": "(A) _____ containers are _____ on a cart. (B) Some fruit is set out on a blanket. (C) _____ have been placed in jars. (D) A loaf of bread has been cut in half.",
+      "full_text": "(A) Various containers are sitting on a cart. (B) Some fruit is set out on a blanket. (C) Ingredients have been placed in jars. (D) A loaf of bread has been cut in half.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-05.mp3",
+      "blank_answers": [
+        "Various",
+        "sitting",
+        "Ingredients"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 1,
+      "track": "H3-T05-06",
+      "question_range": "6",
+      "cloze_text": "(A) Some _____ are parked in a lot. (B) A truck is _____ along a highway. (C) A portion of the _____ has been damaged. (D) Some lines are being painted on a road.",
+      "full_text": "(A) Some vehicles are parked in a lot. (B) A truck is driving along a highway. (C) A portion of the pavement has been damaged. (D) Some lines are being painted on a road.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_1/H3-T05-06.mp3",
+      "blank_answers": [
+        "vehicles",
+        "driving",
+        "pavement"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-02",
+      "question_range": "2",
+      "cloze_text": "Who is _____ for you in your _____? (A) Mr. Sanders took the file. (B) To wait in line. (C) A _____ from college.",
+      "full_text": "Who is waiting for you in your office? (A) Mr. Sanders took the file. (B) To wait in line. (C) A friend from college.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-02.mp3",
+      "blank_answers": [
+        "waiting",
+        "office",
+        "friend"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-08",
+      "question_range": "8",
+      "cloze_text": "Will you be able to _____ me _____? (A) My assistant can go with them. (B) Yes, I'll do so at _____. (C) No, I don't see the waiter.",
+      "full_text": "Will you be able to contact me later? (A) My assistant can go with them. (B) Yes, I'll do so at three. (C) No, I don't see the waiter.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-08.mp3",
+      "blank_answers": [
+        "contact",
+        "later",
+        "three"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-09",
+      "question_range": "9",
+      "cloze_text": "Where would you like to sit for the _____? (A) In the back row. (B) A _____ band performed. (C) No, I _____ wouldn't.",
+      "full_text": "Where would you like to sit for the concert? (A) In the back row. (B) A local band performed. (C) No, I probably wouldn't.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-09.mp3",
+      "blank_answers": [
+        "concert",
+        "local",
+        "probably"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-10",
+      "question_range": "10",
+      "cloze_text": "You live on the east side of town, don't you? (A) The _____ _____ is blocked off. (B) I did for a few _____. (C) I lost the key to the house.",
+      "full_text": "You live on the east side of town, don't you? (A) The eastern highway is blocked off. (B) I did for a few years. (C) I lost the key to the house.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-10.mp3",
+      "blank_answers": [
+        "eastern",
+        "highway",
+        "years"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-11",
+      "question_range": "11",
+      "cloze_text": "Should we _____ our lease or relocate the _____? (A) Not according to our rental _____. (B) It's a fashionable store. (C) I want to stay in this space.",
+      "full_text": "Should we renew our lease or relocate the boutique? (A) Not according to our rental agreement. (B) It's a fashionable store. (C) I want to stay in this space.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-11.mp3",
+      "blank_answers": [
+        "renew",
+        "boutique",
+        "agreement"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-12",
+      "question_range": "12",
+      "cloze_text": "Which of those bags is _____? (A) Use the overhead _____. (B) Mine is in the closet. (C) You'll need a _____ voucher.",
+      "full_text": "Which of those bags is yours? (A) Use the overhead compartment. (B) Mine is in the closet. (C) You'll need a luggage voucher.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-12.mp3",
+      "blank_answers": [
+        "yours",
+        "compartment",
+        "luggage"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-13",
+      "question_range": "13",
+      "cloze_text": "What day is your _____ appointment on? (A) For a regular _____-up. (B) I wrote it down in my calendar. TEST 05 해커스 신토익 실전 1000제 3 _____ 26 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트 (C) He is only available during the day.",
+      "full_text": "What day is your dentist appointment on? (A) For a regular check-up. (B) I wrote it down in my calendar. TEST 05 해커스 신토익 실전 1000제 3 Listening 26 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트 (C) He is only available during the day.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-13.mp3",
+      "blank_answers": [
+        "dentist",
+        "check",
+        "Listening"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-14",
+      "question_range": "14",
+      "cloze_text": "Am I _____ to bring a beverage into the _____? (A) It's not permitted. (B) We are sitting _____ to the stage. (C) I'll get some coffee.",
+      "full_text": "Am I allowed to bring a beverage into the theater? (A) It's not permitted. (B) We are sitting close to the stage. (C) I'll get some coffee.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-14.mp3",
+      "blank_answers": [
+        "allowed",
+        "theater",
+        "close"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-15",
+      "question_range": "15",
+      "cloze_text": "Which _____ need to attend tomorrow's _____? (A) Only people from the accounting department. (B) At an _____ agency. (C) I'm happy to oversee it.",
+      "full_text": "Which employees need to attend tomorrow's training? (A) Only people from the accounting department. (B) At an employment agency. (C) I'm happy to oversee it.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-15.mp3",
+      "blank_answers": [
+        "employees",
+        "training",
+        "employment"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-16",
+      "question_range": "16",
+      "cloze_text": "Could you _____ the bulb for this lamp? (A) Sure, you can turn the TV on. (B) Yes, but not _____. (C) All of the _____ we modified.",
+      "full_text": "Could you change the bulb for this lamp? (A) Sure, you can turn the TV on. (B) Yes, but not immediately. (C) All of the records we modified.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-16.mp3",
+      "blank_answers": [
+        "change",
+        "immediately",
+        "records"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-17",
+      "question_range": "17",
+      "cloze_text": "How do you _____ improving this manuscript? (A) The author made a _____ appearance. (B) Let's shorten it by 25 percent. (C) Well, _____ recommends Midway Bistro.",
+      "full_text": "How do you suggest improving this manuscript? (A) The author made a public appearance. (B) Let's shorten it by 25 percent. (C) Well, Novak recommends Midway Bistro.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-17.mp3",
+      "blank_answers": [
+        "suggest",
+        "public",
+        "Novak"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-18",
+      "question_range": "18",
+      "cloze_text": "When was the _____ in the conference room fixed? (A) I will _____ a conference call. (B) They repaired it a week ago. (C) _____ of the project are posted on the wall.",
+      "full_text": "When was the projector in the conference room fixed? (A) I will arrange a conference call. (B) They repaired it a week ago. (C) Details of the project are posted on the wall.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-18.mp3",
+      "blank_answers": [
+        "projector",
+        "arrange",
+        "Details"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-19",
+      "question_range": "19",
+      "cloze_text": "Do you want to stop by the _____ museum? (A) So long as it's free. (B) When we _____ by the campus. (C) The _____ exhibit was the highlight.",
+      "full_text": "Do you want to stop by the history museum? (A) So long as it's free. (B) When we stopped by the campus. (C) The Aztec exhibit was the highlight.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-19.mp3",
+      "blank_answers": [
+        "history",
+        "stopped",
+        "Aztec"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-20",
+      "question_range": "20",
+      "cloze_text": "When does the _____ restaurant normally open? (A) _____ is served beginning at 6 a.m. (B) Are you open to _____? (C) I think the buffet is quite good.",
+      "full_text": "When does the hotel restaurant normally open? (A) Breakfast is served beginning at 6 a.m. (B) Are you open to driving? (C) I think the buffet is quite good.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-20.mp3",
+      "blank_answers": [
+        "hotel",
+        "Breakfast",
+        "driving"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-21",
+      "question_range": "21",
+      "cloze_text": "Why _____'t we received any of the new monitors? (A) I'll _____ on the order's status. (B) My manager _____ similar instructions. (C) They have touchscreens as well.",
+      "full_text": "Why haven't we received any of the new monitors? (A) I'll check on the order's status. (B) My manager received similar instructions. (C) They have touchscreens as well.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-21.mp3",
+      "blank_answers": [
+        "haven",
+        "check",
+        "received"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-22",
+      "question_range": "22",
+      "cloze_text": "Our firm is _____ a new logo designed. (A) Yes, I _____ buy that brand. (B) Hopefully, it will be _____. (C) Ken has resigned from his position.",
+      "full_text": "Our firm is having a new logo designed. (A) Yes, I often buy that brand. (B) Hopefully, it will be appealing. (C) Ken has resigned from his position.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-22.mp3",
+      "blank_answers": [
+        "having",
+        "often",
+        "appealing"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-23",
+      "question_range": "23",
+      "cloze_text": "Didn't Alan _____ proofread the newsletter that will be shared with gym _____? (A) We typically e-mail it out once per month. (B) Read the proposal _____ you can. (C) The draft is still being completed.",
+      "full_text": "Didn't Alan already proofread the newsletter that will be shared with gym members? (A) We typically e-mail it out once per month. (B) Read the proposal whenever you can. (C) The draft is still being completed.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-23.mp3",
+      "blank_answers": [
+        "already",
+        "members",
+        "whenever"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-24",
+      "question_range": "24",
+      "cloze_text": "_____ mistakes should be _____ to Ms. Colt, right? (A) Yes, take a _____. (B) We were paid yesterday. (C) No, Mr. Yang handles them.",
+      "full_text": "Payroll mistakes should be reported to Ms. Colt, right? (A) Yes, take a souvenir. (B) We were paid yesterday. (C) No, Mr. Yang handles them.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-24.mp3",
+      "blank_answers": [
+        "Payroll",
+        "reported",
+        "souvenir"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-25",
+      "question_range": "25",
+      "cloze_text": "The CEO has _____ to step down in late October. (A) An _____ officer. (B) You've made the right _____. (C) He'll be difficult to replace.",
+      "full_text": "The CEO has decided to step down in late October. (A) An executive officer. (B) You've made the right decision. (C) He'll be difficult to replace.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-25.mp3",
+      "blank_answers": [
+        "decided",
+        "executive",
+        "decision"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-26",
+      "question_range": "26",
+      "cloze_text": "Are you _____ in Atlanta, or has your train left the station? (A) I'm _____ to Denver now. (B) I think I'll go to Atlanta for _____. (C) Really? My friend is from there.",
+      "full_text": "Are you still in Atlanta, or has your train left the station? (A) I'm heading to Denver now. (B) I think I'll go to Atlanta for vacation. (C) Really? My friend is from there.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-26.mp3",
+      "blank_answers": [
+        "still",
+        "heading",
+        "vacation"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-27",
+      "question_range": "27",
+      "cloze_text": "Some of the _____ by the registers look low on _____. (A) Yes, from our warehouse in Ohio. (B) Shelves will be _____ soon. (C) They'll be stocked now that we have more goods.",
+      "full_text": "Some of the shelves by the registers look low on merchandise. (A) Yes, from our warehouse in Ohio. (B) Shelves will be installed soon. (C) They'll be stocked now that we have more goods.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-27.mp3",
+      "blank_answers": [
+        "shelves",
+        "merchandise",
+        "installed"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-28",
+      "question_range": "28",
+      "cloze_text": "Are you able to _____ computer _____? (A) That depends on the issue. (B) You've been no _____ at all. (C) The laptops are for business use only.",
+      "full_text": "Are you able to troubleshoot computer problems? (A) That depends on the issue. (B) You've been no trouble at all. (C) The laptops are for business use only.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-28.mp3",
+      "blank_answers": [
+        "troubleshoot",
+        "problems",
+        "trouble"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-29",
+      "question_range": "29",
+      "cloze_text": "Why did the _____ return these appetizers to the kitchen? (A) Do you _____ full refunds? (B) My favorite dish is the mushroom _____. (C) Some of the chicken seems undercooked.",
+      "full_text": "Why did the diners return these appetizers to the kitchen? (A) Do you provide full refunds? (B) My favorite dish is the mushroom pasta. (C) Some of the chicken seems undercooked.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-29.mp3",
+      "blank_answers": [
+        "diners",
+        "provide",
+        "pasta"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-30",
+      "question_range": "30",
+      "cloze_text": "Where can I find a copy of the _____ budget? (A) You should talk to _____ in the finance team. (B) It was completed in _____. (C) We brought in over $20 million last year.",
+      "full_text": "Where can I find a copy of the annual budget? (A) You should talk to someone in the finance team. (B) It was completed in April. (C) We brought in over $20 million last year.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-30.mp3",
+      "blank_answers": [
+        "annual",
+        "someone",
+        "April"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 2,
+      "track": "H3-T05-31",
+      "question_range": "31",
+      "cloze_text": "But I _____ Ms. Stein had to postpone her flight to Mexico City. (A) _____ shuttles leave every hour. (B) That was before her plans were _____. (C) Actually, the function went longer than expected. 27 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트",
+      "full_text": "But I thought Ms. Stein had to postpone her flight to Mexico City. (A) Airport shuttles leave every hour. (B) That was before her plans were updated. (C) Actually, the function went longer than expected. 27 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_2/H3-T05-31.mp3",
+      "blank_answers": [
+        "thought",
+        "Airport",
+        "updated"
+      ],
+      "blank_count": 3
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-32-34",
+      "question_range": "32-34",
+      "cloze_text": "M: I'm _____ from Data-Trend Enterprises. We have a client flying in from _____ tomorrow morning and would like a driver from your chauffeur _____ to pick her up from the airport. W: I can arrange that for you. May I have her name, flight number, and _____ time? M: Her name is Tina Ming, and she'll be arriving on Flight DF304 at 10: 20 a.m. Also, could she be taken to the Palm Hotel _____ being brought to our office? She'll need to drop off her luggage. W: No problem. I'll add the _____ to our schedule, and one of our employees will be at the airport in the morning to get her.",
+      "full_text": "M: I'm calling from Data-Trend Enterprises. We have a client flying in from Shanghai tomorrow morning and would like a driver from your chauffeur service to pick her up from the airport. W: I can arrange that for you. May I have her name, flight number, and arrival time? M: Her name is Tina Ming, and she'll be arriving on Flight DF304 at 10: 20 a.m. Also, could she be taken to the Palm Hotel before being brought to our office? She'll need to drop off her luggage. W: No problem. I'll add the pickup to our schedule, and one of our employees will be at the airport in the morning to get her.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-32-34.mp3",
+      "blank_answers": [
+        "calling",
+        "Shanghai",
+        "service",
+        "arrival",
+        "before",
+        "pickup"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-35-37",
+      "question_range": "35-37",
+      "cloze_text": "W: Hello. My name is _____ Carver from Dannis Incorporated. My department will be having a _____ on July 2 at noon. I'd like you to deliver food and drinks to the eighth-floor conference room for _____ 50 people on that day. M: OK, Ms. Carver. Do you expect any attendees with special _____ requirements? W: Yes, actually. I noticed on your online menu that you have vegetarian _____, so could I please order 10 of those? For the remaining sandwiches, I think a combination of the _____ salad and roast beef ones would work. Also, do you offer drinks without any sugar?",
+      "full_text": "W: Hello. My name is Leslie Carver from Dannis Incorporated. My department will be having a luncheon on July 2 at noon. I'd like you to deliver food and drinks to the eighth-floor conference room for approximately 50 people on that day. M: OK, Ms. Carver. Do you expect any attendees with special dietary requirements? W: Yes, actually. I noticed on your online menu that you have vegetarian sandwiches, so could I please order 10 of those? For the remaining sandwiches, I think a combination of the chicken salad and roast beef ones would work. Also, do you offer drinks without any sugar?",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-35-37.mp3",
+      "blank_answers": [
+        "Leslie",
+        "luncheon",
+        "approximately",
+        "dietary",
+        "sandwiches",
+        "chicken"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-38-40",
+      "question_range": "38-40",
+      "cloze_text": "M: Good _____. My name is Frank Peters, and I have my yearly physical examination today with Dr. _____. My appointment is at 10: 45 a.m. W: Hello, Mr. Peters. Please wait while I pull up your records. Also, did you by chance bring your _____ insurance card today? If so, please place it on the counter. M: Yes, I have it right here. But may I ask what you need it for? Isn't my insurance _____ already on file? W: All the state hospitals recently adopted a new record-_____ system that will keep patients like you from having to register personal information at each _____. I just want to confirm that your medical records are in order following the upgrade.",
+      "full_text": "M: Good afternoon. My name is Frank Peters, and I have my yearly physical examination today with Dr. Murray. My appointment is at 10: 45 a.m. W: Hello, Mr. Peters. Please wait while I pull up your records. Also, did you by chance bring your health insurance card today? If so, please place it on the counter. M: Yes, I have it right here. But may I ask what you need it for? Isn't my insurance information already on file? W: All the state hospitals recently adopted a new record-sharing system that will keep patients like you from having to register personal information at each facility. I just want to confirm that your medical records are in order following the upgrade.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-38-40.mp3",
+      "blank_answers": [
+        "afternoon",
+        "Murray",
+        "health",
+        "information",
+        "sharing",
+        "facility"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-41-43",
+      "question_range": "41-43",
+      "cloze_text": "M: Good _____, Ms. Willard. This is Hiro Kusanagi from Décor Max. I visited your booth at the Virginia _____ Exhibition, and I was impressed with the wooden picture frames you make. Would you be willing to sell them at my _____ on a commission basis? W: I'd be very interested, Mr. Kusanagi. Why don't I bring some _____ to your store later this week? M: Great. We can talk about prices and other _____ then as well. Um, how many frames can you produce each month? W: About 40 . . . But I could make more if I hired a _____ of assistants for my workshop. M: That probably won't be necessary right away. But we can talk more about that when we meet.",
+      "full_text": "M: Good morning, Ms. Willard. This is Hiro Kusanagi from Décor Max. I visited your booth at the Virginia Crafts Exhibition, and I was impressed with the wooden picture frames you make. Would you be willing to sell them at my store on a commission basis? W: I'd be very interested, Mr. Kusanagi. Why don't I bring some samples to your store later this week? M: Great. We can talk about prices and other details then as well. Um, how many frames can you produce each month? W: About 40 . . . But I could make more if I hired a couple of assistants for my workshop. M: That probably won't be necessary right away. But we can talk more about that when we meet.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-41-43.mp3",
+      "blank_answers": [
+        "morning",
+        "Crafts",
+        "store",
+        "samples",
+        "details",
+        "couple"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-44-46",
+      "question_range": "44-46",
+      "cloze_text": "W: _____, are you done creating the blueprints for the Morissey Building? Our supervisor _____ to review them in our meeting at 4: 00 p.m. M: Not yet. I'm still working on the presentation slideshow for the _____ I'm leading tomorrow on finding architectural inspiration. It's been _____ me longer than anticipated. W: Hmm . . . I gave a similar presentation to new hires last year. How about I _____ the slideshow so that you can focus on the blueprints? M: I'll e-mail you the presentation materials in a _____. Let me just wrap up the design for this slide and save the file to my computer. I really appreciate your assistance.",
+      "full_text": "W: Alonso, are you done creating the blueprints for the Morissey Building? Our supervisor wants to review them in our meeting at 4: 00 p.m. M: Not yet. I'm still working on the presentation slideshow for the seminar I'm leading tomorrow on finding architectural inspiration. It's been taking me longer than anticipated. W: Hmm . . . I gave a similar presentation to new hires last year. How about I finish the slideshow so that you can focus on the blueprints? M: I'll e-mail you the presentation materials in a minute. Let me just wrap up the design for this slide and save the file to my computer. I really appreciate your assistance.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-44-46.mp3",
+      "blank_answers": [
+        "Alonso",
+        "wants",
+        "seminar",
+        "taking",
+        "finish",
+        "minute"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-47-49",
+      "question_range": "47-49",
+      "cloze_text": "M1: Yumi and _____, will Hall A in our museum have enough room for the Egyptian art exhibition? W: Maybe. _____ aren't many pieces to display, right? M2: Just two dozen. But they're all large, so we need a big space . . . I _____ Hall C instead. Is it available? M1: It will be. Korean tapestries are there now, but our _____ said to take them down on August 1. W: Umm . . . I'm a little worried, since that only gives us three days to set up the _____ pieces. M2: How about printing the labels for the Egyptian _____ beforehand? Then we could just move everything into the hall prior to the event. W: OK. I'll grab the artwork list for us to reference now.",
+      "full_text": "M1: Yumi and Brian, will Hall A in our museum have enough room for the Egyptian art exhibition? W: Maybe. There aren't many pieces to display, right? M2: Just two dozen. But they're all large, so we need a big space . . . I recommend Hall C instead. Is it available? M1: It will be. Korean tapestries are there now, but our director said to take them down on August 1. W: Umm . . . I'm a little worried, since that only gives us three days to set up the necessary pieces. M2: How about printing the labels for the Egyptian works beforehand? Then we could just move everything into the hall prior to the event. W: OK. I'll grab the artwork list for us to reference now.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-47-49.mp3",
+      "blank_answers": [
+        "Brian",
+        "There",
+        "recommend",
+        "director",
+        "necessary",
+        "works"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-50-52",
+      "question_range": "50-52",
+      "cloze_text": "M: Good _____. This is Carlos Tran, and I'm a representative from the Riverside Business Institute. I was _____ to reach Ms. Brenda Ling in regard to the advanced accounting _____ she completed last week. W: This is Ms. Ling. What can I do for you? M: I'm contacting the participants who went through the course to gather _____. The responses we receive will help our organization to improve its services and _____ in the future. Could you spare a moment to answer some questions? It won't take up much of your time. W: I'm _____ quite busy at the moment. I'll have some free time in the afternoon, however. Please call me back after 2 p.m. 28 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트",
+      "full_text": "M: Good afternoon. This is Carlos Tran, and I'm a representative from the Riverside Business Institute. I was hoping to reach Ms. Brenda Ling in regard to the advanced accounting course she completed last week. W: This is Ms. Ling. What can I do for you? M: I'm contacting the participants who went through the course to gather feedback. The responses we receive will help our organization to improve its services and curriculum in the future. Could you spare a moment to answer some questions? It won't take up much of your time. W: I'm actually quite busy at the moment. I'll have some free time in the afternoon, however. Please call me back after 2 p.m. 28 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-50-52.mp3",
+      "blank_answers": [
+        "afternoon",
+        "hoping",
+        "course",
+        "feedback",
+        "curriculum",
+        "actually"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-53-55",
+      "question_range": "53-55",
+      "cloze_text": "W: Hi, _____. It's my first time selling my fruits and vegetables at this farmer's _____. I noticed that your booth is popular. How do you attract so many customers? M: I upload _____ of my products online. My blog gets a lot of visitors, and many of them decide to stop by my stall. How _____ trying something similar? W: That's a great idea. Thanks for the advice. Also, do you know if vendors can get a _____ at other sellers' stands? M: I'm not sure. You should ask the market's organizer _____ that. Oh! There he is now, talking to the owner of Diana's Juice Bar. W: OK. I'll do that right now.",
+      "full_text": "W: Hi, there. It's my first time selling my fruits and vegetables at this farmer's market. I noticed that your booth is popular. How do you attract so many customers? M: I upload pictures of my products online. My blog gets a lot of visitors, and many of them decide to stop by my stall. How about trying something similar? W: That's a great idea. Thanks for the advice. Also, do you know if vendors can get a discount at other sellers' stands? M: I'm not sure. You should ask the market's organizer about that. Oh! There he is now, talking to the owner of Diana's Juice Bar. W: OK. I'll do that right now.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-53-55.mp3",
+      "blank_answers": [
+        "there",
+        "market",
+        "pictures",
+        "about",
+        "discount",
+        "about"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-56-58",
+      "question_range": "56-58",
+      "cloze_text": "M: Hi. My name is Cody Tate, and I'm _____ from the Bryant Park Activities Center. I'd like to talk to you about the neighborhood _____ you've volunteered to work at tomorrow. W: Oh . . . I assume you're referring to the Bryant Town _____. M: That's correct. According to our records, you've agreed to set up game booths at the _____. Would you be able to work at the ticket booth for a few hours once the event begins as well? The _____ who was assigned that responsibility has fallen ill, so we need someone to fill in for her. W: Yes, of course. _____, I can only stay until about 5 p.m., as I have another engagement later in the day.",
+      "full_text": "M: Hi. My name is Cody Tate, and I'm calling from the Bryant Park Activities Center. I'd like to talk to you about the neighborhood event you've volunteered to work at tomorrow. W: Oh . . . I assume you're referring to the Bryant Town Carnival. M: That's correct. According to our records, you've agreed to set up game booths at the carnival. Would you be able to work at the ticket booth for a few hours once the event begins as well? The person who was assigned that responsibility has fallen ill, so we need someone to fill in for her. W: Yes, of course. However, I can only stay until about 5 p.m., as I have another engagement later in the day.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-56-58.mp3",
+      "blank_answers": [
+        "calling",
+        "event",
+        "Carnival",
+        "carnival",
+        "person",
+        "However"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-59-61",
+      "question_range": "59-61",
+      "cloze_text": "M1: _____ we could hang this painting behind our spa's reception desk. M2: I like the relaxing beach scene. M1: Yeah. Plus, the blue _____ match the spa's interior. But first, we should ask Monica's opinion. Hey, Monica. How about _____ this painting for our lobby? W: Don't we have something like that near the entrance? M1: You mean the one with the sailboats? M2: I hadn't thought of that. We wouldn't want two _____ works close together. W: What about buying artwork from a Web site instead of at a _____? There will be more choices online. M2: Oh! Have you two heard of Crafty.com? It sells reasonably _____ works from less popular artists. W: We can browse that site when we return from our lunch break.",
+      "full_text": "M1: Maybe we could hang this painting behind our spa's reception desk. M2: I like the relaxing beach scene. M1: Yeah. Plus, the blue colors match the spa's interior. But first, we should ask Monica's opinion. Hey, Monica. How about buying this painting for our lobby? W: Don't we have something like that near the entrance? M1: You mean the one with the sailboats? M2: I hadn't thought of that. We wouldn't want two related works close together. W: What about buying artwork from a Web site instead of at a gallery? There will be more choices online. M2: Oh! Have you two heard of Crafty.com? It sells reasonably priced works from less popular artists. W: We can browse that site when we return from our lunch break.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-59-61.mp3",
+      "blank_answers": [
+        "Maybe",
+        "colors",
+        "buying",
+        "related",
+        "gallery",
+        "priced"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-62-64",
+      "question_range": "62-64",
+      "cloze_text": "M: It's Liam O'_____ from the Cypress Mall branch. I'm assisting a customer who is _____ in renting a van that can seat a minimum of eight people. Do you happen to have any _____? Unfortunately, the two we have on our lot are reserved for use later today. W: Let me check the _____. Ah . . . yes, it appears we have three that would be appropriate. Why don't I ask a staff member to _____ one to your location right away? It shouldn't take more than 15 minutes or so. M: That's great. I'm sure the _____ won't mind waiting. Please tell the employee to inform me upon reaching the facility. Thanks.",
+      "full_text": "M: It's Liam O'Reilly from the Cypress Mall branch. I'm assisting a customer who is interested in renting a van that can seat a minimum of eight people. Do you happen to have any available? Unfortunately, the two we have on our lot are reserved for use later today. W: Let me check the database. Ah . . . yes, it appears we have three that would be appropriate. Why don't I ask a staff member to drive one to your location right away? It shouldn't take more than 15 minutes or so. M: That's great. I'm sure the customer won't mind waiting. Please tell the employee to inform me upon reaching the facility. Thanks.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-62-64.mp3",
+      "blank_answers": [
+        "Reilly",
+        "interested",
+        "available",
+        "database",
+        "drive",
+        "customer"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-65-67",
+      "question_range": "65-67",
+      "cloze_text": "M: _____ me. Where is the observation deck for the harbor located? W: Just walk toward Starfish _____ after you exit this visitor center. The deck is on the corner. Ah . . . and it's fortunate you came today. The _____ will be filled with people tomorrow because of a kite-flying competition. M: Good to know. By the way, I'll be able to see Dune _____ from the deck, right? W: Yes. New viewing machines were just installed there, and the _____ is clear today. M: Great! Also, I'm curious how much the parking fee for the nearby lot is. W: The _____ price is $20 per day. But local residents only pay $15 because they get a 25 percent discount.",
+      "full_text": "M: Excuse me. Where is the observation deck for the harbor located? W: Just walk toward Starfish Beach after you exit this visitor center. The deck is on the corner. Ah . . . and it's fortunate you came today. The boardwalk will be filled with people tomorrow because of a kite-flying competition. M: Good to know. By the way, I'll be able to see Dune Island from the deck, right? W: Yes. New viewing machines were just installed there, and the weather is clear today. M: Great! Also, I'm curious how much the parking fee for the nearby lot is. W: The regular price is $20 per day. But local residents only pay $15 because they get a 25 percent discount.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-65-67.mp3",
+      "blank_answers": [
+        "Excuse",
+        "Beach",
+        "boardwalk",
+        "Island",
+        "weather",
+        "regular"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 3,
+      "track": "H3-T05-68-70",
+      "question_range": "68-70",
+      "cloze_text": "W: Did you see this _____ of the carpet? There's a rather large stain here. M: Oh! What a mess! Maybe _____ was spilled during the year-end party that occurred earlier this afternoon. I'm worried _____ our clients from Downview Legal Associates are arriving for a meeting at 3 p.m. W: We should use Conference Room D _____, seeing as it's unoccupied right now. M: All right. I'll gather up our presentation handouts and _____ them there. While I do that, please call the building maintenance team. They should deal with the stain in Conference Room C as soon as possible, _____ Janice Chung will conduct an interview there later this afternoon. PART 4",
+      "full_text": "W: Did you see this section of the carpet? There's a rather large stain here. M: Oh! What a mess! Maybe something was spilled during the year-end party that occurred earlier this afternoon. I'm worried because our clients from Downview Legal Associates are arriving for a meeting at 3 p.m. W: We should use Conference Room D instead, seeing as it's unoccupied right now. M: All right. I'll gather up our presentation handouts and bring them there. While I do that, please call the building maintenance team. They should deal with the stain in Conference Room C as soon as possible, since Janice Chung will conduct an interview there later this afternoon. PART 4",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_3/H3-T05-68-70.mp3",
+      "blank_answers": [
+        "section",
+        "something",
+        "because",
+        "instead",
+        "bring",
+        "since"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-71-73",
+      "question_range": "71-73",
+      "cloze_text": "_____. 미국식 발음 Good morning, Ms. Chancy. I work at Source Incorporated, and I'm calling to inform you _____ a credit card that our company just released called the Gold Rewards Card. It offers a _____ benefits package that caters to the spending habits of each customer. These 29 해커스 신토익 실전 1000제 3 _____ 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트benefits include 10 percent off at 20 major retail chains. Moreover, _____ accumulated through card purchases may be transferred to any of the five most popular frequent-_____ programs. If you want to take advantage of this amazing opportunity, just fill out an application form at www.sourceinc.com!",
+      "full_text": "message. 미국식 발음 Good morning, Ms. Chancy. I work at Source Incorporated, and I'm calling to inform you about a credit card that our company just released called the Gold Rewards Card. It offers a unique benefits package that caters to the spending habits of each customer. These 29 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트benefits include 10 percent off at 20 major retail chains. Moreover, points accumulated through card purchases may be transferred to any of the five most popular frequent-flyer programs. If you want to take advantage of this amazing opportunity, just fill out an application form at www.sourceinc.com!",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-71-73.mp3",
+      "blank_answers": [
+        "message",
+        "about",
+        "unique",
+        "Listening",
+        "points",
+        "flyer"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-74-76",
+      "question_range": "74-76",
+      "cloze_text": "Please join me in _____ Jason Chao to the stage, as he is being given the Employee of the Year _____. Mr. Chao was named one of our marketing firm's supervisors late last year, and he's really shown his _____ to the company since then. He was responsible for all of the marketing activities we _____ for Tiger Cars, including some of our most successful magazine _____ to date. Because of that campaign, we have attracted several new clients and have _____ seen our profits rise in recent months. So, let's give a big round of applause for Mr. Chao.",
+      "full_text": "Please join me in welcoming Jason Chao to the stage, as he is being given the Employee of the Year Award. Mr. Chao was named one of our marketing firm's supervisors late last year, and he's really shown his worth to the company since then. He was responsible for all of the marketing activities we implemented for Tiger Cars, including some of our most successful magazine advertisements to date. Because of that campaign, we have attracted several new clients and have consequently seen our profits rise in recent months. So, let's give a big round of applause for Mr. Chao.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-74-76.mp3",
+      "blank_answers": [
+        "welcoming",
+        "Award",
+        "worth",
+        "implemented",
+        "advertisements",
+        "consequently"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-77-79",
+      "question_range": "77-79",
+      "cloze_text": "_____ Bookstore is excited to announce that the final installment in author _____ Lane's popular series of fantasy novels, Wicked Witches , will be released on _____ 10. To celebrate, our Westport branch will give away tickets to the book signing event being held there on _____ 30. These will be given to the first 300 customers who purchase her novel at that branch. If you are _____ in this opportunity, be sure to get there early on the 10th. Ms. Lane has a lot of fans who will be thrilled about this chance to meet her. For more information _____ this and other Holmstead offers, I recommend downloading our mobile application.",
+      "full_text": "Holmstead Bookstore is excited to announce that the final installment in author Marianne Lane's popular series of fantasy novels, Wicked Witches , will be released on November 10. To celebrate, our Westport branch will give away tickets to the book signing event being held there on November 30. These will be given to the first 300 customers who purchase her novel at that branch. If you are interested in this opportunity, be sure to get there early on the 10th. Ms. Lane has a lot of fans who will be thrilled about this chance to meet her. For more information regarding this and other Holmstead offers, I recommend downloading our mobile application.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-77-79.mp3",
+      "blank_answers": [
+        "Holmstead",
+        "Marianne",
+        "November",
+        "November",
+        "interested",
+        "regarding"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-80-82",
+      "question_range": "80-82",
+      "cloze_text": "_____. 미국식 발음 I have some important news. This spring, our firm will be partnering with the watch _____ company Elevated Time. We've been commissioned to produce the _____'s newest line of high-end watches. Elevated Time sells its _____ in over 50 countries, so this will be our most profitable contract yet. It is a major _____ for a growing firm like ours, and we need to do our best to make sure things go well. If the company is pleased with our _____ products, I'm quite positive that we'll be able to secure future work with them.",
+      "full_text": "meeting. 미국식 발음 I have some important news. This spring, our firm will be partnering with the watch design company Elevated Time. We've been commissioned to produce the company's newest line of high-end watches. Elevated Time sells its watches in over 50 countries, so this will be our most profitable contract yet. It is a major opportunity for a growing firm like ours, and we need to do our best to make sure things go well. If the company is pleased with our final products, I'm quite positive that we'll be able to secure future work with them.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-80-82.mp3",
+      "blank_answers": [
+        "meeting",
+        "design",
+        "company",
+        "watches",
+        "opportunity",
+        "final"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-83-85",
+      "question_range": "83-85",
+      "cloze_text": "I want to _____ by saying it's been an honor to spend the final two decades of my career _____ in the public sector here at the State Consumer Protection Agency. As the _____ department administrator, I oversaw the creation of numerous laws that helped _____ the rights and safety of consumers. That's something I'm very proud of, and I'll always _____ my time here. Although I look forward to spending more time with my family, I will miss working with such a skilled _____ of people. Finally, let me express my gratitude to all of you for organizing this party. I had no idea that one was being planned. Thank you.",
+      "full_text": "I want to begin by saying it's been an honor to spend the final two decades of my career working in the public sector here at the State Consumer Protection Agency. As the legal department administrator, I oversaw the creation of numerous laws that helped protect the rights and safety of consumers. That's something I'm very proud of, and I'll always cherish my time here. Although I look forward to spending more time with my family, I will miss working with such a skilled group of people. Finally, let me express my gratitude to all of you for organizing this party. I had no idea that one was being planned. Thank you.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-83-85.mp3",
+      "blank_answers": [
+        "begin",
+        "working",
+        "legal",
+        "protect",
+        "cherish",
+        "group"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-86-88",
+      "question_range": "86-88",
+      "cloze_text": "Thank you for _____ at our community center's basketball tournament. I have a few last-_____ things to discuss with you before the event _____. First of all, two volunteers should stay outside this gymnasium to direct _____. While you are doing this, please make sure that visitors do not park near the rear entrance. That area must be kept _____ for emergency vehicles. Once the event is over, all of you should help the janitorial _____ by picking up any garbage left by attendees. OK . . . that's it for now. I'll let you know if I need your assistance with anything else.",
+      "full_text": "Thank you for volunteering at our community center's basketball tournament. I have a few last-minute things to discuss with you before the event begins. First of all, two volunteers should stay outside this gymnasium to direct traffic. While you are doing this, please make sure that visitors do not park near the rear entrance. That area must be kept clear for emergency vehicles. Once the event is over, all of you should help the janitorial staff by picking up any garbage left by attendees. OK . . . that's it for now. I'll let you know if I need your assistance with anything else.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-86-88.mp3",
+      "blank_answers": [
+        "volunteering",
+        "minute",
+        "begins",
+        "traffic",
+        "clear",
+        "staff"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-89-91",
+      "question_range": "89-91",
+      "cloze_text": "_____ to This Week in Brooklyn on Central Radio 96.1 FM. On Tuesday, the latest phase of a redevelopment _____ in the Bentham neighborhood was completed. Over the last three months, an old toy factory has been renovated to _____ studios for artists. The space is going to open its doors this Friday, with painters, _____, musicians, and other artists holding a party for the grand opening _____. The developer of the site—who also converted the old Wentworth Warehouse into apartments— hopes that it will serve to _____ improve the area. Now, we'll have a brief talk with one of the construction company's board members, Steven Godering.",
+      "full_text": "Welcome to This Week in Brooklyn on Central Radio 96.1 FM. On Tuesday, the latest phase of a redevelopment project in the Bentham neighborhood was completed. Over the last three months, an old toy factory has been renovated to provide studios for artists. The space is going to open its doors this Friday, with painters, writers, musicians, and other artists holding a party for the grand opening event. The developer of the site—who also converted the old Wentworth Warehouse into apartments— hopes that it will serve to further improve the area. Now, we'll have a brief talk with one of the construction company's board members, Steven Godering.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-89-91.mp3",
+      "blank_answers": [
+        "Welcome",
+        "project",
+        "provide",
+        "writers",
+        "event",
+        "further"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-92-94",
+      "question_range": "92-94",
+      "cloze_text": "_____ and building directory. 영국식 발음 Kenny, it's Nina Emerson. I'm calling about our conversation _____ afternoon concerning the firm's incoming recruits. You asked if I'd be willing to take charge of their _____ session next Friday. I just remembered that I'll be out of town for a convention that day, so I can't assist you. However, Victoria _____ has directed training workshops in the past, and she's offered to help out. I suggest talking with her in person _____ today. Just note that her office is no longer on the third floor . . . She moved to the top floor when she _____ to another department. As for your comments about the Greenway Project, we'll have to discuss that when I get back.",
+      "full_text": "message and building directory. 영국식 발음 Kenny, it's Nina Emerson. I'm calling about our conversation yesterday afternoon concerning the firm's incoming recruits. You asked if I'd be willing to take charge of their orientation session next Friday. I just remembered that I'll be out of town for a convention that day, so I can't assist you. However, Victoria Styles has directed training workshops in the past, and she's offered to help out. I suggest talking with her in person sometime today. Just note that her office is no longer on the third floor . . . She moved to the top floor when she transferred to another department. As for your comments about the Greenway Project, we'll have to discuss that when I get back.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-92-94.mp3",
+      "blank_answers": [
+        "message",
+        "yesterday",
+        "orientation",
+        "Styles",
+        "sometime",
+        "transferred"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-95-97",
+      "question_range": "95-97",
+      "cloze_text": "3: 10 p.m. For those of you _____ to Bridgeport, there will be a delay, unfortunately. Your ship is _____ to arrive here at 3: 30, which means that you won't be able to board until 4: 00. A car that was disembarking at the last stop had 30 해커스 신토익 실전 1000제 3 _____ 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트some engine trouble, and a tow truck had to be called to remove it from the ship. We _____ for the inconvenience. Finally, the ferry for Harrisburg will _____ on schedule at 4: 10. Please remember to review the pamphlet with information _____ emergency procedures after you board the vessel. You will find it on your seat. Thank you.",
+      "full_text": "3: 10 p.m. For those of you traveling to Bridgeport, there will be a delay, unfortunately. Your ship is expected to arrive here at 3: 30, which means that you won't be able to board until 4: 00. A car that was disembarking at the last stop had 30 해커스 신토익 실전 1000제 3 Listening 저작권자의 동의 없이 해커스 신토익 실전 1000제 3 리스닝 스크립트 내용의 복제 전송 배포 등의 행위를 금합니다. TEST01020304050607080910스크립트some engine trouble, and a tow truck had to be called to remove it from the ship. We apologize for the inconvenience. Finally, the ferry for Harrisburg will depart on schedule at 4: 10. Please remember to review the pamphlet with information about emergency procedures after you board the vessel. You will find it on your seat. Thank you.",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-95-97.mp3",
+      "blank_answers": [
+        "traveling",
+        "expected",
+        "Listening",
+        "apologize",
+        "depart",
+        "about"
+      ],
+      "blank_count": 6
+    },
+    {
+      "part": 4,
+      "track": "H3-T05-98-100",
+      "question_range": "98-100",
+      "cloze_text": "_____ and table. 캐나다식 발음 First of all, thank you for developing the new solar panel so quickly. I didn't expect the _____ to be ready for another two weeks. And it looks like this panel will be a significant improvement over our _____ model. Assuming it functions as expected, we should see a 15 percent increase in power _____. Which brings me to the next stage of the project . . . The initial test of the panel will be conducted next week. The forecast _____ for rain on Monday, and Tuesday is a national holiday, so we'll do it on the next clear day. My assistant—Charlotte Cruz—_____ with the maintenance department this morning that we'll be able to gain access to the building's roof to set up our equipment. Any questions?",
+      "full_text": "meeting and table. 캐나다식 발음 First of all, thank you for developing the new solar panel so quickly. I didn't expect the prototype to be ready for another two weeks. And it looks like this panel will be a significant improvement over our existing model. Assuming it functions as expected, we should see a 15 percent increase in power generation. Which brings me to the next stage of the project . . . The initial test of the panel will be conducted next week. The forecast calls for rain on Monday, and Tuesday is a national holiday, so we'll do it on the next clear day. My assistant—Charlotte Cruz—confirmed with the maintenance department this morning that we'll be able to gain access to the building's roof to set up our equipment. Any questions?",
+      "audio_ref": "HACKER_3/Test_05/Listening/audio/Part_4/H3-T05-98-100.mp3",
+      "blank_answers": [
+        "meeting",
+        "prototype",
+        "existing",
+        "generation",
+        "calls",
+        "confirmed"
+      ],
+      "blank_count": 6
+    }
+  ]
+}

@@ -13,16 +13,20 @@ import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmart
 
 export default function TestsCatalogPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026'
+  const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026' | 'HACKER_2' | 'HACKER_3'
 
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;
 
   const tests = Array.from({ length: 10 }, (_, i) => i + 1);
-  const formatSeriesLabel = (s) => (
-    s === 'ETS2024' ? 'TOEIC New Format 2026 (Bộ 01)' : 'TOEIC New Format 2026 (Bộ 02)'
-  );
+  const SERIES_LABELS = {
+    ETS2024: 'TOEIC New Format 2026 (Bộ 01)',
+    ETS2026: 'TOEIC New Format 2026 (Bộ 02)',
+    HACKER_2: 'TOEIC Hacker 2 · Nâng cao 750+',
+    HACKER_3: 'TOEIC Hacker 3 · Chinh phục 850+',
+  };
+  const formatSeriesLabel = (s) => SERIES_LABELS[s] || s;
 
   const handleSelectView = (v) => {
     if (v === 'toeic') {
@@ -39,8 +43,8 @@ export default function TestsCatalogPage() {
   return (
     <>
       <Head>
-        <title>Ngân Hàng 20 Đề Thi TOEIC New Format 2026 | GrammarPro.io.vn</title>
-        <meta name="description" content="Luyện trọn vẹn 20 đề thi TOEIC New Format 2026 (4.000 câu hỏi) kèm chia đôi màn hình Split-Passage Reader." />
+        <title>Ngân Hàng 40 Đề Thi TOEIC Chuẩn Hóa (8.000 Câu) | GrammarPro.io.vn</title>
+        <meta name="description" content="Luyện trọn vẹn 40 đề thi TOEIC chuẩn hóa (8.000 câu hỏi: Bộ 01, Bộ 02, TOEIC Hacker 2 & TOEIC Hacker 3) kèm chia đôi màn hình Split-Passage Reader." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/tests" />
       </Head>
 
@@ -50,7 +54,7 @@ export default function TestsCatalogPage() {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="20 Đề Thi TOEIC New Format 2026"
+        currentChapterTitle="40 Đề Thi TOEIC Chuẩn Hóa"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container">
@@ -78,15 +82,15 @@ export default function TestsCatalogPage() {
               <div className="ge-hero-banner-content ge-hero-banner-content--safe">
                 <span className="pg-fc-pill pg-fc-pill--mint" style={{ marginBottom: '0.5rem' }}>
                   <KitIcon name="book" size={13} />
-                  <span>20 Đề Chuẩn Hóa • 4.000 Câu</span>
+                  <span>40 Đề Chuẩn Hóa • 8.000 Câu</span>
                 </span>
 
                 <h1 className="toeic-hero-title" style={{ margin: '0.25rem 0 0.4rem' }}>
-                  Luyện Đề TOEIC New Format 2026
+                  Ngân Hàng 40 Đề Thi TOEIC Chuẩn Hóa
                 </h1>
 
-                <p className="toeic-hero-desc" style={{ maxWidth: '540px', margin: '0 0 0.9rem' }}>
-                  Chia đôi màn hình đọc hiểu, tự bôi vàng dẫn chứng &amp; soi cấu trúc X-Ray 2.0.
+                <p className="toeic-hero-desc" style={{ maxWidth: '580px', margin: '0 0 0.9rem' }}>
+                  4 bộ đề đầy đủ (ETS2024, ETS2026, Hacker 2 &amp; Hacker 3) — chia đôi màn hình đọc hiểu, tự bôi vàng dẫn chứng &amp; soi cấu trúc X-Ray 2.0.
                 </p>
 
                 {/* SERIES SWITCHER TABS */}
@@ -106,6 +110,22 @@ export default function TestsCatalogPage() {
                   >
                     Bộ 02 (Test 01 – 10 • 540 Tracks)
                   </ToeicButton>
+
+                  <ToeicButton
+                    variant={selectedSeries === 'HACKER_2' ? 'primary' : 'secondary'}
+                    icon="target"
+                    onClick={() => setSelectedSeries('HACKER_2')}
+                  >
+                    TOEIC Hacker 2 · Nâng cao 750+ (Test 01 – 10)
+                  </ToeicButton>
+
+                  <ToeicButton
+                    variant={selectedSeries === 'HACKER_3' ? 'primary' : 'secondary'}
+                    icon="trophy"
+                    onClick={() => setSelectedSeries('HACKER_3')}
+                  >
+                    TOEIC Hacker 3 · Chinh phục 850+ (Test 01 – 10)
+                  </ToeicButton>
                 </div>
               </div>
             </div>
@@ -113,7 +133,10 @@ export default function TestsCatalogPage() {
             {/* TESTS BENTO GRID (Milestone U5.4 / AC-U5.4 & E7.2 Locked Progression) */}
             <div className="toeic-grid-3">
               {tests.map(num => {
-                const isFreeTest = selectedSeries === 'ETS2024' && num <= 2;
+                const isFreeTest =
+                  (selectedSeries === 'ETS2024' && num <= 2) ||
+                  (selectedSeries === 'HACKER_2' && num === 1) ||
+                  (selectedSeries === 'HACKER_3' && num === 1);
                 const canAccess = isVip || isFreeTest;
                 const difficultyText = num <= 3 ? 'Độ khó: Tiêu chuẩn' : num <= 7 ? 'Độ khó: Nâng cao' : 'Độ khó: Chinh phục 850+';
                 const difficultyBadge = num <= 3 ? 'success' : num <= 7 ? 'primary' : 'warning';

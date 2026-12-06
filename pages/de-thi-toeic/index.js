@@ -15,13 +15,15 @@ export async function getStaticProps() {
 export default function DeThiToeicHubPage({ exams }) {
   const set1 = exams.filter((e) => e.setNumber === 1);
   const set2 = exams.filter((e) => e.setNumber === 2);
+  const set3 = exams.filter((e) => e.setNumber === 3);
+  const set4 = exams.filter((e) => e.setNumber === 4);
 
-  const breadcrumbs = [{ name: "20 Đề Mô phỏng TOEIC", path: "/de-thi-toeic" }];
+  const breadcrumbs = [{ name: "40 Đề Mô phỏng TOEIC", path: "/de-thi-toeic" }];
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "Ngân hàng 20 Đề Luyện thi Mô phỏng TOEIC Format Mới 2026",
+      name: "Ngân hàng 40 Đề Luyện thi Mô phỏng TOEIC Format Mới 2026 & Hacker 2-3",
       description:
-        "Trọn bộ 20 đề luyện thi mô phỏng TOEIC 200 câu / 120 phút chuẩn Format Mới 2026 trên GrammarPro: chấm điểm tự động, phân tích Sentence X-Ray và chẩn đoán lỗ hổng Error DNA.",
+        "Trọn bộ 40 đề luyện thi mô phỏng TOEIC (8.000 câu hỏi, 120 phút/đề) gồm Bộ 01, Bộ 02, Bộ 03 Nâng cao 750+ và Bộ 04 Chinh phục 850+ trên GrammarPro: chấm điểm tự động, phân tích Sentence X-Ray và chẩn đoán lỗ hổng Error DNA.",
       path: "/de-thi-toeic",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -30,18 +32,18 @@ export default function DeThiToeicHubPage({ exams }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="20 Đề Mô phỏng TOEIC Format Mới 2026 | GrammarPro"
-        description="Thi thử 20 đề mô phỏng TOEIC Format Mới 2026 (4.000 câu): chấm điểm tự động, giải thích Sentence X-Ray và phân tích lỗ hổng Error DNA."
+        title="40 Đề Mô phỏng TOEIC Format Mới 2026 & Nâng Cao 850+ | GrammarPro"
+        description="Thi thử 40 đề mô phỏng TOEIC (8.000 câu) từ cơ bản đến nâng cao 750+ và chinh phục 850+: chấm điểm tự động, giải thích Sentence X-Ray và phân tích lỗ hổng Error DNA."
         path="/de-thi-toeic"
         jsonLd={jsonLd}
       />
 
       <div style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
         <header style={cardStyle}>
-          <span style={badgeStyle}>20 ĐỀ MÔ PHỎNG · 4.000 CÂU HỎI · FORMAT MỚI 2026</span>
-          <h1 style={h1Style}>Ngân hàng 20 Đề Luyện thi Mô phỏng TOEIC</h1>
+          <span style={badgeStyle}>40 ĐỀ MÔ PHỎNG · 8.000 CÂU HỎI · FORMAT MỚI 2026 &amp; NÂNG CAO 850+</span>
+          <h1 style={h1Style}>Ngân hàng 40 Đề Luyện thi Mô phỏng TOEIC</h1>
           <p style={leadStyle}>
-            Mỗi đề gồm đủ 200 câu (Listening 100 câu · Reading 100 câu, 120 phút) tích hợp chế độ luyện tập theo từng phần, chấm điểm tự động, bóc tách câu Sentence X-Ray và lập lộ trình bù đắp lỗ hổng liên đề.
+            Mỗi đề gồm đủ 200 câu (Listening 100 câu · Reading 100 câu, 120 phút) chia thành 4 bộ đề chuẩn hóa tích hợp chế độ luyện tập theo từng phần, chấm điểm tự động, bóc tách câu Sentence X-Ray và lập lộ trình bù đắp lỗ hổng liên đề.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/toeic/tests" className="ds-focusable" style={primaryCtaStyle}>
@@ -56,6 +58,8 @@ export default function DeThiToeicHubPage({ exams }) {
         {[
           { title: "Bộ Đề Mô Phỏng 01 (Đề 01 – 10)", list: set1 },
           { title: "Bộ Đề Mô Phỏng 02 (Đề 11 – 20)", list: set2 },
+          { title: "Bộ Đề Mô Phỏng 03 — Nâng cao 750+ (Đề 21 – 30)", list: set3 },
+          { title: "Bộ Đề Mô Phỏng 04 — Chinh phục 850+ (Đề 31 – 40)", list: set4 },
         ].map((group) => (
           <section key={group.title} style={cardStyle}>
             <h2 style={h2Style}>{group.title}</h2>
