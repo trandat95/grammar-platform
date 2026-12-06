@@ -15,6 +15,7 @@ import {
   saveTrackProgress,
   buildAdaptiveCloze,
   buildSentenceClozeUnits,
+  detectConnectedSpeechTraps,
 } from '../../lib/toeic/dictation-engine';
 
 /**
@@ -141,13 +142,16 @@ export default function DictationStudio({
   const [accent, setAccent] = useState('en-US'); // 'en-US' | 'en-GB' | 'en-AU'
   const [activeSegmentIdx, setActiveSegmentIdx] = useState(0);
   const [loopSegment, setLoopSegment] = useState(false);
+  const [autoPlayOnSwitch, setAutoPlayOnSwitch] = useState(false); // Phase 23C (#2): Hands-free Auto-Play
   const [voices, setVoices] = useState([]);
   const loopRef = useRef(false);
   const stopFlagRef = useRef(false);
+  const pendingAutoPlayRef = useRef(false);
 
   // Progress & Track Grid Drawer
   const [progressMap, setProgressMap] = useState({});
   const [showTrackGrid, setShowTrackGrid] = useState(false);
+  const [trackStatusFilter, setTrackStatusFilter] = useState('all'); // 'all' | 'todo' | 'done'
 
   // Deep Study: Dictionary + Translation
   const [dictLookup, setDictLookup] = useState(null);
@@ -260,6 +264,10 @@ export default function DictationStudio({
 
   const currentTrack = filteredTracks[currentTrackIndex] || tracks[0] || null;
   const segments = useMemo(() => splitTrackIntoSegments(currentTrack || {}), [currentTrack]);
+  const connectedSpeechTraps = useMemo(
+    () => detectConnectedSpeechTraps(currentTrack?.full_text || ''),
+    [currentTrack]
+  );
 
   // Speak a single segment (optionally auto-looping or advancing sequentially)
   const speakSegment = useCallback(
@@ -510,11 +518,30 @@ export default function DictationStudio({
       if (nextIdx < 0 || nextIdx >= filteredTracks.length) return;
       setCurrentTrackIndex(nextIdx);
       resetTrackState();
+      if (autoPlayOnSwitch) {
+        pendingAutoPlayRef.current = true;
+      }
     },
-    [filteredTracks.length, resetTrackState]
+    [filteredTracks.length, resetTrackState, autoPlayOnSwitch]
   );
 
-  // Global keyboard shortcuts: Space (Play/Pause), Ctrl+Space (Replay segment), Alt+H (Hint), Alt+ArrowRight (Next track)
+  // Trigger hands-free Auto-Play right after switching track
+  useEffect(() => {
+    if (!pendingAutoPlayRef.current || segments.length === 0) return undefined;
+    pendingAutoPlayRef.current = false;
+    const t = setTimeout(() => {
+      speakSegment(0, true);
+    }, 260);
+    return () => clearTimeout(t);
+  }, [currentTrackIndex, segments, speakSegment]);
+
+  // Jump directly to first uncompleted track in filteredTracks (Phase 23C #3)
+  const firstUnfinishedIdx = useMemo(
+    () => filteredTracks.findIndex((t, idx) => !progressMap[getTrackKey(t, idx)]?.completed),
+    [filteredTracks, progressMap]
+  );
+
+  // Global keyboard shortcuts: Space (Play/Pause), Ctrl+Space (Replay segment), Alt+H (Hint), Alt+ArrowLeft/Right (Prev/Next track)
   useEffect(() => {
     const onKeyDown = (e) => {
       const isTyping = e.target?.tagName === 'INPUT' || e.target?.tagName === 'TEXTAREA';
@@ -526,6 +553,11 @@ export default function DictationStudio({
       if (e.altKey && (e.key === 'h' || e.key === 'H')) {
         e.preventDefault();
         handleHintForFocusedBlank();
+        return;
+      }
+      if (e.altKey && e.key === 'ArrowLeft' && currentTrackIndex > 0) {
+        e.preventDefault();
+        goToTrack(currentTrackIndex - 1);
         return;
       }
       if (e.altKey && e.key === 'ArrowRight' && currentTrackIndex < filteredTracks.length - 1) {
@@ -755,6 +787,25 @@ export default function DictationStudio({
             >
               {loopSegment ? '✓ Tự lặp: BẬT' : 'Tự lặp'}
             </button>
+
+            <button
+              type="button"
+              onClick={() => setAutoPlayOnSwitch((v) => !v)}
+              title="Bật chế độ rảnh tay: tự động phát audio ngay khi chuyển sang Track mới"
+              style={{
+                minHeight: '38px',
+                padding: '0 0.72rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                border: `1px solid ${autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                backgroundColor: autoPlayOnSwitch ? 'var(--ds-success-bg)' : 'var(--ds-card)',
+                color: autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                fontSize: '0.74rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+              }}
+            >
+              {autoPlayOnSwitch ? '✓ Tự phát: BẬT' : 'Tự phát'}
+            </button>
           </div>
 
           {/* Accent (US / UK / AU) & Speed Controls */}
@@ -866,22 +917,42 @@ export default function DictationStudio({
           </div>
 
           {!isLoading && !isVipLocked && filteredTracks.length > 0 && (
-            <button
-              type="button"
-              onClick={() => setShowTrackGrid((v) => !v)}
-              style={{
-                padding: '0.32rem 0.7rem',
-                borderRadius: 'var(--ds-radius-sm)',
-                border: '1px solid var(--ds-border)',
-                backgroundColor: showTrackGrid ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                color: showTrackGrid ? 'var(--ds-accent)' : 'var(--ds-text)',
-                fontSize: '0.76rem',
-                fontWeight: 700,
-                cursor: 'pointer',
-              }}
-            >
-              {showTrackGrid ? 'Thu gọn danh sách Track' : `Chọn Track (${currentTrackIndex + 1}/${filteredTracks.length}) ▾`}
-            </button>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+              {firstUnfinishedIdx !== -1 && firstUnfinishedIdx !== currentTrackIndex && (
+                <button
+                  type="button"
+                  onClick={() => goToTrack(firstUnfinishedIdx)}
+                  style={{
+                    padding: '0.32rem 0.68rem',
+                    borderRadius: 'var(--ds-radius-sm)',
+                    border: '1px solid var(--ds-accent)',
+                    backgroundColor: 'var(--ds-accent-bg)',
+                    color: 'var(--ds-accent)',
+                    fontSize: '0.74rem',
+                    fontWeight: 800,
+                    cursor: 'pointer',
+                  }}
+                >
+                  ▶ Tiếp tục bài dở ({formatTrackLabel(filteredTracks[firstUnfinishedIdx])})
+                </button>
+              )}
+              <button
+                type="button"
+                onClick={() => setShowTrackGrid((v) => !v)}
+                style={{
+                  padding: '0.32rem 0.7rem',
+                  borderRadius: 'var(--ds-radius-sm)',
+                  border: '1px solid var(--ds-border)',
+                  backgroundColor: showTrackGrid ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                  color: showTrackGrid ? 'var(--ds-accent)' : 'var(--ds-text)',
+                  fontSize: '0.76rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                {showTrackGrid ? 'Thu gọn danh sách Track' : `Chọn Track (${currentTrackIndex + 1}/${filteredTracks.length}) ▾`}
+              </button>
+            </div>
           )}
         </div>
 
@@ -925,46 +996,114 @@ export default function DictationStudio({
             )}
           </div>
         ) : (
-          showTrackGrid && (
-            <div
-              style={{
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))',
-                gap: '0.4rem',
-                padding: '0.75rem',
-                borderRadius: 'var(--ds-radius-md)',
-                border: '1px solid var(--ds-border)',
-                backgroundColor: 'var(--ds-bg-elevated)',
-                maxHeight: '220px',
-                overflowY: 'auto',
-              }}
-            >
-              {filteredTracks.map((t, idx) => {
-                const isDone = Boolean(progressMap[getTrackKey(t, idx)]?.completed);
-                const isActive = idx === currentTrackIndex;
-                return (
-                  <button
-                    key={idx}
-                    type="button"
-                    onClick={() => {
-                      goToTrack(idx);
-                      setShowTrackGrid(false);
-                    }}
-                    className={`toeic-target-chip ${isActive ? 'active' : ''}`}
-                    style={{
-                      fontSize: '0.72rem',
-                      padding: '0.35rem 0.45rem',
-                      justifyContent: 'center',
-                      borderColor: isDone && !isActive ? 'var(--ds-success)' : undefined,
-                    }}
-                  >
-                    {isDone ? '✓ ' : ''}
-                    {formatTrackLabel(t)}
-                  </button>
-                );
-              })}
-            </div>
-          )
+          showTrackGrid && (() => {
+            const doneTotal = filteredTracks.filter((t, idx) => Boolean(progressMap[getTrackKey(t, idx)]?.completed)).length;
+            const todoTotal = filteredTracks.length - doneTotal;
+            const visibleEntries = filteredTracks
+              .map((t, idx) => ({ t, idx, isDone: Boolean(progressMap[getTrackKey(t, idx)]?.completed) }))
+              .filter((e) => (trackStatusFilter === 'todo' ? !e.isDone : trackStatusFilter === 'done' ? e.isDone : true));
+
+            return (
+              <div
+                style={{
+                  padding: '0.75rem',
+                  borderRadius: 'var(--ds-radius-md)',
+                  border: '1px solid var(--ds-border)',
+                  backgroundColor: 'var(--ds-bg-elevated)',
+                  display: 'flex',
+                  flexDirection: 'column',
+                  gap: '0.6rem',
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.4rem' }}>
+                  <div style={{ display: 'flex', gap: '0.3rem', flexWrap: 'wrap' }}>
+                    {[
+                      { id: 'all', label: `Tất cả (${filteredTracks.length})` },
+                      { id: 'todo', label: `Chưa làm (${todoTotal})` },
+                      { id: 'done', label: `Đã xong (${doneTotal})` },
+                    ].map((f) => (
+                      <button
+                        key={f.id}
+                        type="button"
+                        onClick={() => setTrackStatusFilter(f.id)}
+                        style={{
+                          padding: '0.2rem 0.55rem',
+                          borderRadius: '999px',
+                          fontSize: '0.72rem',
+                          fontWeight: 700,
+                          border: `1px solid ${trackStatusFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                          backgroundColor: trackStatusFilter === f.id ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                          color: trackStatusFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                          cursor: 'pointer',
+                        }}
+                      >
+                        {f.label}
+                      </button>
+                    ))}
+                  </div>
+                  {firstUnfinishedIdx !== -1 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        goToTrack(firstUnfinishedIdx);
+                        setShowTrackGrid(false);
+                      }}
+                      style={{
+                        border: 'none',
+                        background: 'transparent',
+                        color: 'var(--ds-accent)',
+                        fontSize: '0.74rem',
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Nhảy tới Track chưa làm &rarr;
+                    </button>
+                  )}
+                </div>
+
+                <div
+                  style={{
+                    display: 'grid',
+                    gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))',
+                    gap: '0.4rem',
+                    maxHeight: '210px',
+                    overflowY: 'auto',
+                  }}
+                >
+                  {visibleEntries.length === 0 ? (
+                    <div style={{ gridColumn: '1 / -1', textAlign: 'center', padding: '0.75rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)' }}>
+                      Không có Track nào trong bộ lọc này.
+                    </div>
+                  ) : (
+                    visibleEntries.map(({ t, idx, isDone }) => {
+                      const isActive = idx === currentTrackIndex;
+                      return (
+                        <button
+                          key={idx}
+                          type="button"
+                          onClick={() => {
+                            goToTrack(idx);
+                            setShowTrackGrid(false);
+                          }}
+                          className={`toeic-target-chip ${isActive ? 'active' : ''}`}
+                          style={{
+                            fontSize: '0.72rem',
+                            padding: '0.35rem 0.45rem',
+                            justifyContent: 'center',
+                            borderColor: isDone && !isActive ? 'var(--ds-success)' : undefined,
+                          }}
+                        >
+                          {isDone ? '✓ ' : ''}
+                          {formatTrackLabel(t)}
+                        </button>
+                      );
+                    })
+                  )}
+                </div>
+              </div>
+            );
+          })()
         )}
       </div>
 
@@ -1510,6 +1649,55 @@ export default function DictationStudio({
                 ))}
               </div>
 
+              {/* Phase 23C (#4): Connected Speech & -ed Ending Traps Inspector */}
+              {connectedSpeechTraps.length > 0 && (
+                <div
+                  role="region"
+                  aria-label="Bẫy nối âm và âm đuôi TOEIC"
+                  style={{
+                    padding: '0.65rem 0.8rem',
+                    borderRadius: 'var(--ds-radius-sm)',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1px dashed var(--ds-border)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.4rem',
+                  }}
+                >
+                  <span style={{ fontSize: '0.75rem', fontWeight: 800, color: 'var(--ds-accent)' }}>
+                    Bẫy nối âm &amp; âm đuôi cần chú ý trong bài này (bấm để nghe chuẩn):
+                  </span>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
+                    {connectedSpeechTraps.map((trap, ti) => (
+                      <button
+                        key={ti}
+                        type="button"
+                        onClick={() => speakSingleWord(trap.speakText)}
+                        title={trap.note}
+                        style={{
+                          padding: '0.2rem 0.58rem',
+                          borderRadius: '999px',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-card)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.75rem',
+                          fontWeight: 700,
+                          cursor: 'pointer',
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          gap: '0.3rem',
+                        }}
+                      >
+                        <span>🔊 {trap.display}</span>
+                        <span style={{ fontSize: '0.68rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                          • {trap.note}
+                        </span>
+                      </button>
+                    ))}
+                  </div>
+                </div>
+              )}
+
               {translationVi && (
                 <div style={{ padding: '0.6rem 0.8rem', borderRadius: 'var(--ds-radius-sm)', backgroundColor: 'var(--ds-bg-elevated)', borderLeft: '3px solid var(--ds-accent)', fontSize: '0.84rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6 }}>
                   <strong>Bản dịch tiếng Việt:</strong> {translationVi}
@@ -1529,7 +1717,7 @@ export default function DictationStudio({
           className="toeic-btn toeic-btn-secondary"
           style={{ opacity: currentTrackIndex === 0 ? 0.4 : 1, cursor: currentTrackIndex === 0 ? 'default' : 'pointer', fontSize: '0.8rem' }}
         >
-          &larr; Track trước
+          &larr; Track trước (Alt+&larr;)
         </button>
 
         <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
