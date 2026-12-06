@@ -33,6 +33,7 @@ export default function SplitPassageReader({
   const [viewMode, setViewMode] = useState('tabs'); // 'tabs' | 'stacked'
   const [mobileTab, setMobileTab] = useState('passage'); // 'passage' | 'questions' | 'split'
   const [fontSize, setFontSize] = useState(15); // px
+  const [expandedExplanations, setExpandedExplanations] = useState({}); // { [questionId]: boolean }
   const passageContainerRef = useRef(null);
   const setStripRef = useRef(null);
 
@@ -161,17 +162,32 @@ export default function SplitPassageReader({
   }, [setQuestions]);
 
   const activeQuestion = setQuestions.find(q => q.id === activeQuestionId) || setQuestions[0] || null;
-  const canShowEvidence = isReviewMode || (examMode === 'practice' && Boolean(userAnswers[activeQuestion?.id]));
+  const isActiveExplanationOpen = Boolean(activeQuestion && (isReviewMode || expandedExplanations[activeQuestion.id]));
+  const canShowEvidence = isReviewMode || (examMode === 'practice' && Boolean(userAnswers[activeQuestion?.id]) && isActiveExplanationOpen);
   const evidenceSentence = canShowEvidence ? (activeQuestion?.ai_analysis?.evidence_sentence_en || null) : null;
 
-  // Auto-scroll to evidence sentence in review mode or when clicking questions
+  // Auto-switch document tab & scroll to evidence sentence when viewing explanation/review
   useEffect(() => {
     if (!evidenceSentence) return;
-    const markEl = passageContainerRef.current?.querySelector('mark.toeic-evidence-highlight');
-    if (markEl) {
-      markEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    const ev = evidenceSentence.trim();
+    if (formattedDocs.length > 1 && viewMode === 'tabs') {
+      const curText = formattedDocs[safeDocTab]?.text || '';
+      if (!curText.includes(ev)) {
+        const snippet = ev.slice(0, Math.min(48, ev.length));
+        const matchIdx = formattedDocs.findIndex((d) => (d.text || '').includes(ev) || (snippet.length >= 18 && (d.text || '').includes(snippet)));
+        if (matchIdx !== -1 && matchIdx !== safeDocTab) {
+          setActiveDocTab(matchIdx);
+        }
+      }
     }
-  }, [evidenceSentence, activeQuestionId, activeDocTab, viewMode, activeSetIndex, mobileTab]);
+    const timer = setTimeout(() => {
+      const markEl = passageContainerRef.current?.querySelector('mark.toeic-evidence-highlight');
+      if (markEl) {
+        markEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }
+    }, 60);
+    return () => clearTimeout(timer);
+  }, [evidenceSentence, activeQuestionId, activeDocTab, safeDocTab, formattedDocs, viewMode, activeSetIndex, mobileTab]);
 
   // Auto-center active passage set chip inside horizontal scroll strip
   useEffect(() => {
@@ -293,6 +309,68 @@ export default function SplitPassageReader({
   const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
       {blocks.map((blk, idx) => {
+        if (blk.kind === 'inline_table') {
+          return (
+            <div
+              key={idx}
+              style={{
+                overflowX: 'auto',
+                borderRadius: 'var(--ds-radius-md)',
+                border: '1px solid var(--ds-border)',
+                margin: '0.2rem 0',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+              }}
+            >
+              <table style={{ width: '100%', fontSize: '0.82rem', borderCollapse: 'collapse', textAlign: 'left' }}>
+                {Array.isArray(blk.headers) && blk.headers.length > 0 && (
+                  <thead style={{ backgroundColor: 'var(--ds-bg-elevated)' }}>
+                    <tr>
+                      {blk.headers.map((h, hi) => (
+                        <th
+                          key={hi}
+                          style={{
+                            padding: '0.55rem 0.7rem',
+                            fontWeight: 800,
+                            borderBottom: '1px solid var(--ds-border)',
+                            color: 'var(--ds-text)',
+                            whiteSpace: 'nowrap',
+                          }}
+                        >
+                          {h}
+                        </th>
+                      ))}
+                    </tr>
+                  </thead>
+                )}
+                <tbody>
+                  {(blk.rows || []).map((row, ri) => (
+                    <tr
+                      key={ri}
+                      style={{
+                        borderBottom: '1px solid var(--ds-border-subtle)',
+                        backgroundColor: ri % 2 === 1 ? 'var(--ds-bg-elevated)' : 'transparent',
+                      }}
+                    >
+                      {row.map((cell, ci) => (
+                        <td
+                          key={ci}
+                          style={{
+                            padding: '0.55rem 0.7rem',
+                            color: ci === row.length - 1 && /^\$/.test(String(cell)) ? 'var(--ds-accent)' : 'var(--ds-text)',
+                            fontWeight: ci === 0 || (ci === row.length - 1 && /^\$/.test(String(cell))) ? 700 : 400,
+                            lineHeight: 1.45,
+                          }}
+                        >
+                          {renderInlineText(String(cell), `it-${idx}-${ri}-${ci}`)}
+                        </td>
+                      ))}
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          );
+        }
         if (blk.kind === 'navbar') {
           return (
             <div
@@ -1325,8 +1403,9 @@ export default function SplitPassageReader({
                   })}
                 </div>
 
-                {/* Explanation & Evidence Box (Basic for Free Exam Review, Deep AI for VIP & Practice) */}
+                {/* Explanation & Evidence Box — Practice Mode shows Answer ONLY by default; Explanation expands on demand */}
                 {showFeedback && (() => {
+                  const isExplanationExpanded = isReviewMode ? (expandedExplanations[q.id] ?? true) : Boolean(expandedExplanations[q.id]);
                   const canSeeDeepAi = isVip || examMode === 'practice';
                   const qCrowd = crowdStats?.[q.id];
                   const showCrowd = Boolean(qCrowd && qCrowd.visible && qCrowd.attemptCount >= 20);
@@ -1334,21 +1413,52 @@ export default function SplitPassageReader({
                     ? Math.round((qCrowd.optionSelectionCounts[userAns] / qCrowd.attemptCount) * 100)
                     : null;
                   return (
-                    <div
-                      style={{
-                        marginTop: '0.9rem',
-                        padding: '0.85rem 1rem',
-                        borderRadius: 'var(--ds-radius-md)',
-                        backgroundColor: 'var(--ds-bg-elevated)',
-                        border: '1px solid var(--ds-border)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '0.45rem',
-                        fontSize: '0.82rem',
-                        lineHeight: 1.55,
-                        color: 'var(--ds-text-secondary)'
-                      }}
-                    >
+                    <div style={{ marginTop: '0.75rem', display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', flexWrap: 'wrap' }}>
+                        <button
+                          type="button"
+                          onClick={(e) => {
+                            e.stopPropagation();
+                            setExpandedExplanations((prev) => ({ ...prev, [q.id]: !isExplanationExpanded }));
+                            if (!isExplanationExpanded && onQuestionClick) {
+                              onQuestionClick(q.id);
+                            }
+                          }}
+                          style={{
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            gap: '0.35rem',
+                            padding: '0.38rem 0.78rem',
+                            borderRadius: 'var(--ds-radius-sm)',
+                            border: `1px solid ${isExplanationExpanded ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                            backgroundColor: isExplanationExpanded ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                            color: isExplanationExpanded ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                            fontSize: '0.78rem',
+                            fontWeight: 700,
+                            cursor: 'pointer',
+                            transition: 'all 0.15s ease',
+                          }}
+                        >
+                          <KitIcon name="bulb" size={13} />
+                          <span>{isExplanationExpanded ? 'Thu gọn giải thích' : 'Xem giải thích & dẫn chứng'}</span>
+                        </button>
+                      </div>
+
+                      {isExplanationExpanded && (
+                        <div
+                          style={{
+                            padding: '0.85rem 1rem',
+                            borderRadius: 'var(--ds-radius-md)',
+                            backgroundColor: 'var(--ds-bg-elevated)',
+                            border: '1px solid var(--ds-border)',
+                            display: 'flex',
+                            flexDirection: 'column',
+                            gap: '0.45rem',
+                            fontSize: '0.82rem',
+                            lineHeight: 1.55,
+                            color: 'var(--ds-text-secondary)'
+                          }}
+                        >
                       <div className="toeic-flex-between" style={{ gap: '0.5rem', flexWrap: 'wrap' }}>
                         <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontWeight: 800, color: 'var(--ds-accent)', fontSize: '0.8rem' }}>
                           <KitIcon name="bulb" size={13} />
@@ -1485,6 +1595,8 @@ export default function SplitPassageReader({
                               <KitIcon name="sparkles" size={12} />
                             </button>
                           )}
+                        </div>
+                      )}
                         </div>
                       )}
                     </div>
