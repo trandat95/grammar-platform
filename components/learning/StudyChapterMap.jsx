@@ -122,21 +122,21 @@ export default function StudyChapterMap({
       style={{
         display: "flex",
         flexDirection: "column",
-        gap: "0.75rem",
+        gap: "0.7rem",
         backgroundColor: T.card,
         border: `1px solid ${T.border}`,
-        borderRadius: "16px",
-        padding: "0.95rem",
+        borderRadius: "14px",
+        padding: "0.8rem",
         boxShadow: T.shadowSm,
       }}
     >
       {/* Header Summary */}
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.5rem" }}>
-        <div>
-          <div style={{ fontSize: "0.72rem", fontWeight: 800, color: T.accent, textTransform: "uppercase", letterSpacing: "0.04em" }}>
+      <div style={{ display: "flex", alignItems: "flex-start", justifyContent: "space-between", gap: "0.45rem", flexWrap: "wrap" }}>
+        <div style={{ minWidth: 0 }}>
+          <div style={{ fontSize: "0.68rem", fontWeight: 800, color: T.accent, textTransform: "uppercase", letterSpacing: "0.04em" }}>
             Bản Đồ Chinh Phục
           </div>
-          <div style={{ fontSize: "0.95rem", fontWeight: 900, color: T.textHeading }}>
+          <div style={{ fontSize: "0.9rem", fontWeight: 900, color: T.textHeading, lineHeight: 1.3 }}>
             {totalDoneLessons}/{totalLessons} bài hoàn thành
           </div>
         </div>
@@ -144,14 +144,15 @@ export default function StudyChapterMap({
           <span
             className="gp-gap-beacon"
             style={{
-              fontSize: "0.7rem",
+              fontSize: "0.68rem",
               fontWeight: 800,
-              padding: "0.22rem 0.55rem",
+              padding: "0.2rem 0.5rem",
               borderRadius: "999px",
               backgroundColor: T.dangerBg,
               color: T.danger,
               border: `1px solid ${T.dangerBorder}`,
               whiteSpace: "nowrap",
+              flexShrink: 0,
             }}
           >
             ⚠️ {totalGapChapters} chương cần vá
@@ -190,8 +191,8 @@ export default function StudyChapterMap({
         })}
       </div>
 
-      {/* 12-Chapter Accordion Map */}
-      <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", maxHeight: "64vh", overflowY: "auto", paddingRight: "2px" }}>
+      {/* 12-Chapter Accordion Map — scrolls naturally with parent sidebar/drawer without squashing items */}
+      <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
         {visibleChapters.length === 0 ? (
           <div style={{ padding: "1rem", textAlign: "center", fontSize: "0.82rem", color: T.textMuted }}>
             {filterMode === "gaps"
@@ -208,6 +209,7 @@ export default function StudyChapterMap({
               <div
                 key={ch.id}
                 style={{
+                  flexShrink: 0,
                   borderRadius: "12px",
                   border: `1.5px solid ${isSelectedCh ? T.accent : ch.gapMisses > 0 ? T.warningBorder : T.border}`,
                   backgroundColor: isSelectedCh ? T.accentBg : T.bgElevated,
@@ -226,28 +228,40 @@ export default function StudyChapterMap({
                   className="ds-focusable"
                   style={{
                     width: "100%",
-                    padding: "0.65rem 0.75rem",
+                    minHeight: "56px",
+                    padding: "0.6rem 0.7rem",
                     border: "none",
                     background: "transparent",
                     display: "flex",
                     alignItems: "center",
-                    gap: "0.65rem",
+                    gap: "0.6rem",
                     textAlign: "left",
                     cursor: "pointer",
                   }}
                 >
-                  <div style={{ position: "relative", width: 36, height: 36, display: "flex", alignItems: "center", justifyContent: "center" }}>
-                    <ProgressRing pct={ch.pct} size={36} stroke={3.5} color={ringColor} />
+                  <div style={{ position: "relative", width: 34, height: 34, flexShrink: 0, display: "flex", alignItems: "center", justifyContent: "center" }}>
+                    <ProgressRing pct={ch.pct} size={34} stroke={3.2} color={ringColor} />
                     <span style={{ position: "absolute", fontSize: "0.68rem", fontWeight: 900, color: T.textHeading }}>
                       {ch.chNum}
                     </span>
                   </div>
 
                   <div style={{ flex: 1, minWidth: 0 }}>
-                    <div style={{ fontSize: "0.82rem", fontWeight: 800, color: T.textHeading, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>
-                      {ch.titleVi || ch.title || `Chương ${ch.chNum}`}
+                    <div
+                      style={{
+                        fontSize: "0.8rem",
+                        fontWeight: 800,
+                        color: T.textHeading,
+                        lineHeight: 1.3,
+                        display: "-webkit-box",
+                        WebkitLineClamp: 2,
+                        WebkitBoxOrient: "vertical",
+                        overflow: "hidden",
+                      }}
+                    >
+                      {ch.title_vi || ch.titleVi || ch.title || `Chương ${ch.chNum}`}
                     </div>
-                    <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", marginTop: "0.15rem", flexWrap: "wrap" }}>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", marginTop: "0.18rem", flexWrap: "wrap" }}>
                       <span style={{ fontSize: "0.7rem", fontWeight: 700, color: ch.pct === 100 ? T.success : T.textMuted }}>
                         {ch.doneCount}/{ch.totalCount} bài
                       </span>
@@ -255,12 +269,13 @@ export default function StudyChapterMap({
                         <span
                           className="gp-gap-beacon"
                           style={{
-                            fontSize: "0.66rem",
+                            fontSize: "0.64rem",
                             fontWeight: 800,
-                            padding: "0.08rem 0.42rem",
+                            padding: "0.08rem 0.4rem",
                             borderRadius: "999px",
                             backgroundColor: T.dangerBg,
                             color: T.danger,
+                            whiteSpace: "nowrap",
                           }}
                         >
                           ⚠️ Sai {ch.gapMisses} câu TOEIC
@@ -269,7 +284,7 @@ export default function StudyChapterMap({
                     </div>
                   </div>
 
-                  <span style={{ fontSize: "0.72rem", color: T.textMuted, fontWeight: 800 }}>
+                  <span style={{ fontSize: "0.72rem", color: T.textMuted, fontWeight: 800, flexShrink: 0 }}>
                     {isExpanded ? "▾" : "▸"}
                   </span>
                 </button>
@@ -277,12 +292,12 @@ export default function StudyChapterMap({
                 {isExpanded && ch.lessons.length > 0 && (
                   <div
                     style={{
-                      padding: "0.35rem 0.55rem 0.55rem",
+                      padding: "0.4rem 0.5rem 0.55rem",
                       borderTop: `1px solid ${T.borderSubtle}`,
                       backgroundColor: T.card,
                       display: "flex",
                       flexDirection: "column",
-                      gap: "0.3rem",
+                      gap: "0.28rem",
                     }}
                   >
                     {ch.lessons.map((ls) => {
@@ -294,6 +309,7 @@ export default function StudyChapterMap({
                         <button
                           key={ls.id}
                           type="button"
+                          data-lesson-item="true"
                           onClick={() => {
                             if (typeof onSelectChapter === "function" && ch.id !== selectedChapterId) {
                               onSelectChapter(ch.id);
@@ -302,36 +318,38 @@ export default function StudyChapterMap({
                               onSelectLesson(ls.id, { hasToeicGap: Boolean(lsGap) });
                             }
                           }}
-                          className="ds-focusable"
+                          className="ds-focusable ge-drawer-lesson-btn"
                           style={{
                             width: "100%",
-                            padding: "0.45rem 0.6rem",
+                            flexShrink: 0,
+                            padding: "0.45rem 0.55rem",
                             borderRadius: "9px",
                             border: `1px solid ${isCur ? T.accent : lsGap ? T.dangerBorder : "transparent"}`,
                             backgroundColor: isCur ? T.accentBg : lsGap ? T.dangerBg : "transparent",
                             display: "flex",
                             alignItems: "center",
                             justifyContent: "space-between",
-                            gap: "0.45rem",
+                            gap: "0.4rem",
                             textAlign: "left",
                             cursor: "pointer",
                           }}
                         >
-                          <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", minWidth: 0 }}>
-                            <span style={{ fontSize: "0.78rem", flexShrink: 0, color: isDone ? T.success : T.textMuted }}>
-                              {isDone ? "✅" : lsGap ? "🎯" : "○"}
+                          <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", minWidth: 0, flex: 1 }}>
+                            <span style={{ fontSize: "0.76rem", flexShrink: 0, color: isDone ? T.success : T.textMuted }}>
+                              {isDone ? "✓" : lsGap ? "🎯" : "○"}
                             </span>
                             <span
                               style={{
-                                fontSize: "0.78rem",
+                                fontSize: "0.77rem",
                                 fontWeight: isCur || lsGap ? 800 : 600,
                                 color: isCur ? T.accent : T.textHeading,
+                                lineHeight: 1.35,
                                 overflow: "hidden",
                                 textOverflow: "ellipsis",
                                 whiteSpace: "nowrap",
                               }}
                             >
-                              {ls.titleVi || ls.title || ls.code}
+                              {ls.title_vi || ls.titleVi || ls.title || ls.code}
                             </span>
                           </div>
 
