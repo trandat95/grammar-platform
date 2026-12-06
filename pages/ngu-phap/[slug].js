@@ -2,6 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import InlineMiniQuiz from "../../components/seo/InlineMiniQuiz";
+import SeoLessonRichBlocks from "../../components/seo/SeoLessonRichBlocks";
 import {
   getAllGrammarLessonSlugs,
   getGrammarLessonBySlug,
@@ -32,6 +33,7 @@ export async function getStaticProps({ params }) {
 
 export default function GrammarLessonSeoPage({
   lesson,
+  enrichment,
   miniQuiz,
   faqs,
   prevLesson,
@@ -220,6 +222,8 @@ export default function GrammarLessonSeoPage({
         )}
 
         <InlineMiniQuiz questions={miniQuiz} lessonTitle={lesson.titleVi} />
+
+        <SeoLessonRichBlocks enrichment={enrichment} />
 
         {faqs.length > 0 && (
           <section style={cardStyle}>

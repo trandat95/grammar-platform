@@ -2,6 +2,7 @@ import React, { useState, useMemo } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import KitIcon from "../ui-2026/KitIcon";
 import AcademicSectionBody from "./AcademicSectionBody";
+import LessonEnrichmentPanel from "./LessonEnrichmentPanel";
 
 /**
  * Phase 18 (Milestone M18.4): Living Reference Handbook (Sổ Tay Sống)
@@ -141,6 +142,9 @@ export default function StudyReferenceHandbook({
           )}
         </div>
       </div>
+
+      {/* 1.5. PHASE 19 (M19.1): 5-LAYER RICH CONTENT & NEW TOEIC 2027 PRACTICE */}
+      <LessonEnrichmentPanel lesson={lesson} isLight={isLight} />
 
       {/* 2. COLLAPSIBLE ACCORDION SECTIONS */}
       {safeSections.map((sec, idx) => {
