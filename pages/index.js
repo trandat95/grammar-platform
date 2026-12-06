@@ -61,6 +61,7 @@ const StructuredExplanation = dynamic(() => import("../components/explanation/St
 import RemedialRecommendationCard from "../components/learning/RemedialRecommendationCard";
 import AcademicRichText, { stripMarkdownFormatting } from "../components/learning/AcademicRichText";
 import AcademicSectionBody from "../components/learning/AcademicSectionBody";
+import StudyChapterMap from "../components/learning/StudyChapterMap";
 const GamificationHub = dynamic(() => import("../components/gamification/GamificationHub"), { ssr: false });
 const MonetizationHub = dynamic(() => import("../components/monetization/MonetizationHub"), { ssr: false });
 const prefetchGamificationData = (args) =>
@@ -3204,135 +3205,24 @@ export default function Home() {
       </div>
 
       <div style={{ flex: 1, overflowY: "auto", padding: "0.6rem 0.5rem" }}>
-        <div
-          style={{
-            fontSize: "0.68rem",
-            fontWeight: "700",
-            color: T.textMuted,
-            letterSpacing: "0.08em",
-            textTransform: "uppercase",
-            padding: "0.4rem 0.65rem",
-            marginBottom: "0.25rem",
+        <StudyChapterMap
+          chapters={filteredChapters}
+          selectedChapterId={selectedChapterId}
+          selectedLessonId={selectedLessonId}
+          completedLessons={userTracker?.completedLessons || []}
+          onSelectChapter={(chId) => setSelectedChapterId(chId)}
+          onSelectLesson={(lsId, meta) => {
+            setSelectedLessonId(lsId);
+            setActiveTab("theory");
+            if (meta?.hasToeicGap) {
+              try {
+                window.localStorage.setItem("gp_preferred_study_track_v1", "commuter");
+              } catch {}
+              setStudyMode("quest");
+            }
           }}
-        >
-          DANH MỤC 12 CHUYÊN ĐỀ ({filteredChapters.length})
-        </div>
-
-        {filteredChapters.map((ch) => {
-          const isSelected = ch.id === selectedChapter?.id;
-          const chapterNum = Number(ch.number || 1);
-          const chIcon = CHAPTER_ICON_MAP[chapterNum] || CHAPTER_ICON_MAP[1];
-
-          return (
-            <div key={ch.id} style={{ marginBottom: "0.3rem" }}>
-              <button
-                type="button"
-                onClick={() => handleSelectChapter(ch)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  textAlign: "left",
-                  display: "flex",
-                  alignItems: "center",
-                  padding: "0.48rem 0.6rem",
-                  borderRadius: "8px",
-                  cursor: "pointer",
-                  backgroundColor: isSelected ? T.accentBg : "transparent",
-                  border: isSelected ? `1px solid ${T.accentBorder}` : "1px solid transparent",
-                  transition: "all 0.12s ease",
-                  gap: "0.6rem",
-                }}
-              >
-                <img src={chIcon} alt="" width={24} height={24} aria-hidden="true" style={{ flexShrink: 0 }} />
-                <span
-                  style={{
-                    fontSize: "0.82rem",
-                    color: isSelected ? T.textHeading : T.textSecondary,
-                    fontWeight: isSelected ? "700" : "500",
-                    flex: 1,
-                    lineHeight: 1.35,
-                  }}
-                >
-                  {ch.title_vi}
-                </span>
-                <span
-                  style={{
-                    fontSize: "0.68rem",
-                    fontFamily: "var(--font-sans)",
-                    color: T.textMuted,
-                    flexShrink: 0,
-                  }}
-                >
-                  {ch.lessons?.length || 0}b
-                </span>
-              </button>
-
-              {isSelected && ch.lessons && ch.lessons.length > 0 && (
-                <div
-                  style={{
-                    marginLeft: "1.45rem",
-                    paddingLeft: "0.55rem",
-                    borderLeft: `1px solid ${T.borderSubtle}`,
-                    marginTop: "0.25rem",
-                    marginBottom: "0.45rem",
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "2px",
-                  }}
-                >
-                  {ch.lessons.map((ls) => {
-                    const isLessonActive = selectedLesson?.id === ls.id;
-                    const isLessonCompleted = userTracker.completedLessons?.includes(ls.id);
-
-                    return (
-                      <button
-                        key={ls.id}
-                        type="button"
-                        data-lesson-item="true"
-                        onClick={() => {
-                          setSelectedLessonId(ls.id);
-                          setActiveTab("theory");
-                        }}
-                        className="ds-focusable ge-drawer-lesson-btn"
-                        style={{
-                          width: "100%",
-                          textAlign: "left",
-                          padding: "0.38rem 0.55rem",
-                          borderRadius: "6px",
-                          fontSize: "0.775rem",
-                          color: isLessonActive ? T.accent : isLessonCompleted ? T.success : T.textMuted,
-                          backgroundColor: isLessonActive ? T.accentBg : "transparent",
-                          border: "none",
-                          cursor: "pointer",
-                          fontWeight: isLessonActive ? "700" : "500",
-                          display: "flex",
-                          alignItems: "flex-start",
-                          justifyContent: "space-between",
-                          gap: "0.45rem",
-                        }}
-                      >
-                        <span className="ge-lesson-title-clamp" style={{ flex: 1 }}>
-                          {isLessonCompleted ? "✓ " : ""}
-                          {ls.title_vi}
-                        </span>
-                        <span
-                          style={{
-                            fontSize: "0.66rem",
-                            color: T.textMuted,
-                            fontFamily: "var(--font-sans)",
-                            flexShrink: 0,
-                          }}
-                        >
-                          {ls.sections?.length || 0}m
-                        </span>
-                      </button>
-                    );
-                  })}
-                </div>
-              )}
-            </div>
-          );
-        })}
+          isLight={isLight}
+        />
       </div>
     </>
   );

@@ -81,6 +81,15 @@ body.gp-study-zen-focus .gp-study-deck-shell {
   animation: gpStudyShake 0.34s ease-in-out;
 }
 
+@keyframes gpGapPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.35); }
+  50% { box-shadow: 0 0 0 5px rgba(239, 68, 68, 0); }
+}
+
+.gp-gap-beacon {
+  animation: gpGapPulse 2s ease-in-out infinite;
+}
+
 @keyframes gpFloatXp {
   0% {
     opacity: 0;
