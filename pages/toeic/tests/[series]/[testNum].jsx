@@ -16,9 +16,13 @@ import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-st
 export default function TestSimulationPage() {
   const router = useRouter();
   const { series = 'ETS2024', testNum = '1', mode = 'full' } = router.query;
-  const seriesLabel = String(series).toUpperCase() === 'ETS2026'
-    ? 'TOEIC New Format 2026 (Bộ 02)'
-    : 'TOEIC New Format 2026 (Bộ 01)';
+  const SERIES_LABELS = {
+    ETS2024: 'New TOEIC 2027 · Bộ 01 — Chuẩn Nền Tảng',
+    ETS2026: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến',
+    HACKER_2: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+',
+    HACKER_3: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+',
+  };
+  const seriesLabel = SERIES_LABELS[String(series).toUpperCase()] || 'New TOEIC 2027';
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const [testData, setTestData] = useState(null);
   const [activePart, setActivePart] = useState(5); // 5 | 6 | 7 | 'all'

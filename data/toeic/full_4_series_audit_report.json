@@ -1,0 +1,58 @@
+{
+  "audited_at": "2026-12-06T03:21:53.611Z",
+  "directory": "data\\toeic",
+  "fix_mode": true,
+  "total_fixes_applied": 23,
+  "series_summary": {
+    "ETS2024": {
+      "label": "New TOEIC 2027 · Bộ 01",
+      "status": "MISSING_DIR"
+    },
+    "ETS2026": {
+      "label": "New TOEIC 2027 · Bộ 02",
+      "status": "MISSING_DIR"
+    },
+    "HACKER_2": {
+      "label": "New TOEIC 2027 · Bộ 03 (Nâng cao 750+)",
+      "reading_questions": 1000,
+      "listening_questions": 1000,
+      "dictation_tracks": 540,
+      "fixes_applied": 13,
+      "total_issues": 1,
+      "issue_counts": {
+        "explanation_conflict": 1
+      },
+      "issue_samples": {
+        "explanation_conflict": [
+          "HACKER_2_T03_Q181: ans=B, expl=C"
+        ]
+      }
+    },
+    "HACKER_3": {
+      "label": "New TOEIC 2027 · Bộ 04 (Chinh phục 850+)",
+      "reading_questions": 1000,
+      "listening_questions": 1000,
+      "dictation_tracks": 540,
+      "fixes_applied": 10,
+      "total_issues": 8,
+      "issue_counts": {
+        "missing_passage_ref": 7,
+        "explanation_conflict": 1
+      },
+      "issue_samples": {
+        "missing_passage_ref": [
+          "HACKER_3_T04_Q156",
+          "HACKER_3_T04_Q157",
+          "HACKER_3_T08_Q196",
+          "HACKER_3_T08_Q197",
+          "HACKER_3_T08_Q198",
+          "HACKER_3_T08_Q199",
+          "HACKER_3_T08_Q200"
+        ],
+        "explanation_conflict": [
+          "HACKER_3_T06_Q118: ans=B, expl=C"
+        ]
+      }
+    }
+  }
+}

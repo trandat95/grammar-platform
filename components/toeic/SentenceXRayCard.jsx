@@ -1627,7 +1627,7 @@ export default function SentenceXRayCard({
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)' }}>
                       <KitIcon name="books" size={14} />
                       <span>
-                        Thẻ Flashcard 1,000 TOEIC Liên Kết
+                        Thẻ Flashcard 1.919 TOEIC Liên Kết
                         {isSubmitted && !isCorrect ? ' (Đã gợi ý vào hàng đợi FSRS)' : ''}
                       </span>
                     </div>

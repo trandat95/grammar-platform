@@ -61,7 +61,7 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
 
   const pagePath = `/tu-vung-toeic/${card.slug}`;
   const breadcrumbs = [
-    { name: "1.000 Từ vựng TOEIC", path: "/tu-vung-toeic" },
+    { name: "1.919 Từ vựng TOEIC", path: "/tu-vung-toeic" },
     { name: card.word, path: pagePath },
   ];
 

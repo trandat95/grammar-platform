@@ -13,7 +13,7 @@
         134
       ],
       "type": "letter",
-      "text": "March 15\nDear Mr. Weber,\nI would like to thank you for your comprehensive [131] -------. Your talk on creative problem-solving was informative and very enjoyable, not only for me but for all my students. I especially appreciated that you incorporated problem-solving examples applicable to several different fields of learning into your session. My students, [132] ------- major in various disciplines, all rated the session highly as they were able to gain something from your insights. [133] -------, I would like to invite you back next month. If you're available, please let me know so we can discuss the details.\nThank you again.\nMila Hyatt, Ph.D.\nRappleton University Professor"
+      "text": "March 15\nDear Mr. Weber,\nI would like to thank you for your comprehensive [131] -------. Your talk on creative problem-solving was informative and very enjoyable, not only for me but for all my students. I especially appreciated that you incorporated problem-solving examples applicable to several different fields of learning into your session. My students, [132] ------- major in various disciplines, all rated the session highly as they were able to gain something from your insights. [133] -------, I would like to invite you back next month. If you're available, please let me know so we can discuss the details.\nThank you again.\nMila Hyatt, Ph.D.\nRappleton University Professor\n[134] -------"
     },
     {
       "id": "HACKER_3_T09_P135-138_D1",
@@ -25,7 +25,7 @@
         138
       ],
       "type": "memo",
-      "text": "To: All deans of Mount Westerly University\nFrom: Patricia Griffin, Chief academic officer\nDate: April 29\nSubject: Promotions for next semester\nThe time has come for us to determine which faculty members will be promoted. [135] -------, please consider the potential candidates carefully. We advise you to keep in mind their teaching performance and academic accomplishments before writing letters of recommendation for the board to take into account. You will also need to submit some evaluative documents. Please answer all of the questions as [136] ------- as possible. I will forward the requisite paperwork to you later today with some instructions. These should [137] ------- the decision-making process."
+      "text": "To: All deans of Mount Westerly University\nFrom: Patricia Griffin, Chief academic officer\nDate: April 29\nSubject: Promotions for next semester\nThe time has come for us to determine which faculty members will be promoted. [135] -------, please consider the potential candidates carefully. We advise you to keep in mind their teaching performance and academic accomplishments before writing letters of recommendation for the board to take into account. You will also need to submit some evaluative documents. Please answer all of the questions as [136] ------- as possible. I will forward the requisite paperwork to you later today with some instructions. These should [137] ------- the decision-making process.\n[138] -------"
     },
     {
       "id": "HACKER_3_T09_P139-142_D1",
@@ -37,7 +37,7 @@
         142
       ],
       "type": "information",
-      "text": "Farmer's Market Rules of Operation for All Vendors\nThe market opens to the public at 8:30 a.m. but will be accessible to vendors at 6:00 a.m. Vendors should arrive [138] ------- 30 minutes before opening time in order to set up their stalls.\nAlso, please be reminded that vendors must adhere to the state regulations on food safety and customer protection listed on our Web site. It is the vendor's responsibility to stay informed about these guidelines. [139] -------\nFurthermore, any applicable fees should be paid on time. The amount will depend on your stall's [140] -------. Those closer to the entrance will be charged more.\nFinally, it is illegal to leave any litter in your sales area. [141] ------- vendors should have a receptacle on hand to dispose of any refuse."
+      "text": "Farmer's Market Rules of Operation for All Vendors\nThe market opens to the public at 8:30 a.m. but will be accessible to vendors at 6:00 a.m. Vendors should arrive [138] ------- 30 minutes before opening time in order to set up their stalls.\nAlso, please be reminded that vendors must adhere to the state regulations on food safety and customer protection listed on our Web site. It is the vendor's responsibility to stay informed about these guidelines. [139] -------\nFurthermore, any applicable fees should be paid on time. The amount will depend on your stall's [140] -------. Those closer to the entrance will be charged more.\nFinally, it is illegal to leave any litter in your sales area. [141] ------- vendors should have a receptacle on hand to dispose of any refuse.\n[142] -------"
     },
     {
       "id": "HACKER_3_T09_P143-146_D1",
@@ -49,7 +49,7 @@
         146
       ],
       "type": "article",
-      "text": "Sports Complex Put to a Vote\nGainesburg, June 3—Gainesburg residents [142] ------- on whether a sports complex should be built in town. It was concluded that 82 percent are [143] ------- of the project. In consideration of the results, the city approved its construction, and development plans are expected to commence in the coming months.\nGainesburg's one existing fitness club was [144] ------- last year after 30 years of use. This left the area without any functional leisure facilities at all, and residents had been pushing for a sports complex ever since.\n[145] -------\n\"Having a fitness center will make athletic resources readily accessible to a wider range of people. It will also help unite the community in a fun and healthy way,\" said council member Claire Faukes."
+      "text": "Sports Complex Put to a Vote\nGainesburg, June 3—Gainesburg residents [142] ------- on whether a sports complex should be built in town. It was concluded that 82 percent are [143] ------- of the project. In consideration of the results, the city approved its construction, and development plans are expected to commence in the coming months.\nGainesburg's one existing fitness club was [144] ------- last year after 30 years of use. This left the area without any functional leisure facilities at all, and residents had been pushing for a sports complex ever since.\n[145] -------\n\"Having a fitness center will make athletic resources readily accessible to a wider range of people. It will also help unite the community in a fun and healthy way,\" said council member Claire Faukes.\n[146] -------"
     },
     {
       "id": "HACKER_3_T09_P147-148_D1",
@@ -2678,7 +2678,7 @@
       "options": {
         "A": "under",
         "B": "among",
-        "C": "under",
+        "C": "within",
         "D": "behind"
       },
       "correct_answer": "A",
@@ -2739,7 +2739,7 @@
             "ai_feedback_vi": "'Among' không tạo thành cụm từ cố định ở đây."
           },
           "C": {
-            "text": "under",
+            "text": "within",
             "is_correct": false,
             "pos_or_role": "Distractor",
             "error_pattern_code": "ERR_VOCAB_COLLOCATION_MISMATCH",

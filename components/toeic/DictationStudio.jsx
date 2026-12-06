@@ -102,7 +102,13 @@ export default function DictationStudio({
   const [playbackSpeed, setPlaybackSpeed] = useState(1.0);
   const [audioProgressSec, setAudioProgressSec] = useState(0);
   const inputRefs = useRef([]);
-  const seriesLabel = series === 'ETS2024' ? 'TOEIC New Format 2026 (Bộ 01)' : 'TOEIC New Format 2026';
+  const DICTATION_SERIES_LABELS = {
+    ETS2024: 'New TOEIC 2027 · Bộ 01 — Chuẩn Nền Tảng',
+    ETS2026: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến',
+    HACKER_2: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+',
+    HACKER_3: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+',
+  };
+  const seriesLabel = DICTATION_SERIES_LABELS[String(series).toUpperCase()] || 'New TOEIC 2027';
 
   // Load all 54 tracks for the selected test via API (with offline sample fallback)
   useEffect(() => {

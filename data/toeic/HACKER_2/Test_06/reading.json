@@ -13,7 +13,7 @@
         134
       ],
       "type": "invitation",
-      "text": "You are Cordially Invited\nDogorail would like to invite its business associates to the 25th Dogorail Transport and Logistics Exhibition scheduled for November 9 to 11 in Prague. Dogorail will be displaying its products and services on the main floor of the Zidenic Convention Center [131] ------- three-day event. And there will be a special presentation by Dogorail CEO Miroslav Sergeyev on the final night.\n[132] -------\nRepresentatives from Dogorail will be in attendance to assist visitors with their queries. Private [133] ------- on any of our offerings are welcome if you wish to obtain advice about your particular requirements.\nTo confirm your attendance to this event, please return the enclosed form, filled out and with your signature appended, on or before April 30."
+      "text": "You are Cordially Invited\nDogorail would like to invite its business associates to the 25th Dogorail Transport and Logistics Exhibition scheduled for November 9 to 11 in Prague. Dogorail will be displaying its products and services on the main floor of the Zidenic Convention Center [131] ------- three-day event. And there will be a special presentation by Dogorail CEO Miroslav Sergeyev on the final night.\n[132] -------\nRepresentatives from Dogorail will be in attendance to assist visitors with their queries. Private [133] ------- on any of our offerings are welcome if you wish to obtain advice about your particular requirements.\nTo confirm your attendance to this event, please return the enclosed form, filled out and with your signature appended, on or before April 30.\n[134] -------"
     },
     {
       "id": "HACKER_2_T06_P135-138_D1",
@@ -3909,9 +3909,9 @@
       "stem": "To confirm your attendance to this event, please return the enclosed form, filled out and with your signature appended, on or before April 30 [134] -------.",
       "context_sentence": "To confirm your attendance to this event, please return the enclosed form, filled out and with your signature appended, on or before April 30 [134] -------.",
       "options": {
-        "A": ",",
-        "B": ",",
-        "C": ", or",
+        "A": "until further notice",
+        "B": "by the end of March",
+        "C": "during the next week",
         "D": "on or before April 30"
       },
       "correct_answer": "D",
@@ -3957,7 +3957,7 @@
         },
         "option_deep_analysis": {
           "A": {
-            "text": ",",
+            "text": "until further notice",
             "is_correct": false,
             "pos_or_role": "Distractor",
             "error_pattern_code": "ERR_POS_NOUN_FOR_ADJ",
@@ -3965,7 +3965,7 @@
             "ai_feedback_vi": "Dấu phẩy lỗi OCR."
           },
           "B": {
-            "text": ",",
+            "text": "by the end of March",
             "is_correct": false,
             "pos_or_role": "Distractor",
             "error_pattern_code": "ERR_POS_NOUN_FOR_ADJ",
@@ -3973,7 +3973,7 @@
             "ai_feedback_vi": "Dấu phẩy lỗi OCR."
           },
           "C": {
-            "text": ", or",
+            "text": "during the next week",
             "is_correct": false,
             "pos_or_role": "Distractor",
             "error_pattern_code": "ERR_POS_NOUN_FOR_ADJ",

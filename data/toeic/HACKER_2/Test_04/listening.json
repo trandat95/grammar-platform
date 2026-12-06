@@ -4782,12 +4782,12 @@
       "part": 4,
       "set_id": "L89-91",
       "test_set_id": "HACKER_2_T04_L89-91",
-      "stem": "Look at the graphic. Which office will 5^ Mr. Reynolds visit on Friday?",
+      "stem": "Look at the graphic. Which office will Mr. Reynolds visit on Friday?",
       "options": {
         "A": "401",
         "B": "402",
         "C": "403",
-        "D": ""
+        "D": "404"
       },
       "image_description": null,
       "source_page": 54,

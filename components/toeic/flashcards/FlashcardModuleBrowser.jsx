@@ -127,7 +127,7 @@ export default function FlashcardModuleBrowser({
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
-              placeholder="Tìm trong 1,000 từ TOEIC (Anh hoặc nghĩa Việt)..."
+              placeholder="Tìm trong 1.919 từ TOEIC (Anh hoặc nghĩa Việt)..."
               style={{
                 width: "100%",
                 height: "42px",
@@ -226,16 +226,16 @@ export default function FlashcardModuleBrowser({
         />
       )}
 
-      {/* 10 Modules Grid */}
+      {/* 12 Modules Grid */}
       {!searchQuery.trim() && (
         <>
           <div>
             <div className="toeic-flex-between" style={{ marginBottom: "0.6rem", flexWrap: "wrap", gap: "0.4rem" }}>
               <h3 style={{ margin: 0, fontSize: "0.95rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
-                10 Học Phần New TOEIC (Bấm chọn Module để xem 5 Chủ đề &amp; Học ngay)
+                12 Học Phần TOEIC 2026 &amp; New TOEIC 2027 (Bấm chọn Module để xem 59 Chủ đề &amp; Học ngay)
               </h3>
               <span style={{ fontSize: "0.75rem", color: "var(--ds-text-muted)" }}>
-                Miễn phí M01–M02 (200 từ) · VIP mở trọn 10 Modules
+                Miễn phí M01–M02 (200 từ) · VIP mở trọn 12 Modules (1.919 từ)
               </span>
             </div>
 

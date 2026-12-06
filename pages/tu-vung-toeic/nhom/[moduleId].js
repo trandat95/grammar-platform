@@ -45,7 +45,7 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
 
   const pagePath = `/tu-vung-toeic/nhom/${moduleData.slug}`;
   const breadcrumbs = [
-    { name: "1.000 Từ vựng TOEIC", path: "/tu-vung-toeic" },
+    { name: "1.919 Từ vựng TOEIC", path: "/tu-vung-toeic" },
     { name: `${moduleData.moduleId}: ${moduleData.moduleNameVi}`, path: pagePath },
   ];
 

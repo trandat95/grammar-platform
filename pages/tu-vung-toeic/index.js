@@ -12,12 +12,14 @@ export async function getStaticProps() {
 }
 
 export default function TuVungToeicHubPage({ hub }) {
-  const breadcrumbs = [{ name: "1.000 Từ vựng TOEIC", path: "/tu-vung-toeic" }];
+  const totalWordsLabel = (hub.totalWords || 1919).toLocaleString("vi-VN");
+  const totalModules = hub.totalModules || 12;
+  const totalTopics = hub.totalTopics || 59;
+  const breadcrumbs = [{ name: `${totalWordsLabel} Từ vựng TOEIC`, path: "/tu-vung-toeic" }];
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "1.000 Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC (10 Nhóm)",
-      description:
-        "Học 1.000 từ vựng TOEIC cốt lõi chia theo 10 nhóm và 50 chủ đề: IPA, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5.",
+      name: `${totalWordsLabel} Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC 2026 – New TOEIC 2027 (${totalModules} Nhóm)`,
+      description: `Học ${totalWordsLabel} từ vựng TOEIC 2026 & New TOEIC 2027 cốt lõi chia theo ${totalModules} nhóm và ${totalTopics} chủ đề: IPA, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5.`,
       path: "/tu-vung-toeic",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -26,8 +28,8 @@ export default function TuVungToeicHubPage({ hub }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="1.000 Từ vựng TOEIC (10 Nhóm · 50 Chủ đề) | GrammarPro"
-        description="Học 1.000 từ vựng TOEIC cốt lõi chia theo 10 nhóm chủ đề: phiên âm IPA, nghĩa sát ngữ cảnh, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5."
+        title={`${totalWordsLabel} Từ vựng TOEIC (${totalModules} Nhóm · ${totalTopics} Chủ đề) | GrammarPro`}
+        description={`Học ${totalWordsLabel} từ vựng TOEIC 2026 & New TOEIC 2027 chia theo ${totalModules} nhóm và ${totalTopics} chủ đề: phiên âm IPA, nghĩa sát ngữ cảnh, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5.`}
         path="/tu-vung-toeic"
         jsonLd={jsonLd}
       />
@@ -35,11 +37,11 @@ export default function TuVungToeicHubPage({ hub }) {
       <div style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
         <header style={cardStyle}>
           <span style={badgeStyle}>
-            {hub.totalWords} TỪ VỰNG · {hub.totalModules} NHÓM · {hub.totalTopics} CHỦ ĐỀ
+            {totalWordsLabel} TỪ VỰNG · {totalModules} NHÓM · {totalTopics} CHỦ ĐỀ
           </span>
-          <h1 style={h1Style}>1.000 Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC</h1>
+          <h1 style={h1Style}>{totalWordsLabel} Từ vựng Tiếng Anh Công sở &amp; Luyện thi TOEIC</h1>
           <p style={leadStyle}>
-            Chọn 1 trong 10 nhóm chủ đề bên dưới để học trọn bộ 100 từ mỗi nhóm kèm phiên âm IPA, collocation, ví dụ song ngữ và bài điền từ tự kiểm tra ngay trên trang.
+            Chọn 1 trong {totalModules} nhóm chủ đề ({totalTopics} chủ đề chuyên sâu TOEIC 2026 &amp; New TOEIC 2027) bên dưới để học kèm phiên âm IPA, collocation, ví dụ song ngữ và bài điền từ tự kiểm tra ngay trên trang.
           </p>
 
           <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
@@ -53,7 +55,7 @@ export default function TuVungToeicHubPage({ hub }) {
         </header>
 
         <section
-          aria-label="10 nhóm chủ đề từ vựng TOEIC"
+          aria-label={`${totalModules} nhóm chủ đề từ vựng TOEIC`}
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))",

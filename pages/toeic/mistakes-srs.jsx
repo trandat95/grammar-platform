@@ -78,7 +78,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
     return m;
   }, [srsRecords]);
 
-  const srsSummary = useMemo(() => summarizeFlashcardSrs(srsRecords, 1000), [srsRecords]);
+  const srsSummary = useMemo(() => summarizeFlashcardSrs(srsRecords, manifest?.total_words || 1919), [srsRecords, manifest]);
 
   // Initial load: Manifest + Crosslinks + User FSRS Records
   useEffect(() => {
@@ -437,11 +437,11 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
   return (
     <>
       <Head>
-        <title>Kho 1,000 Flashcard New TOEIC &amp; Ôn Tập FSRS-4.5 | GrammarPro</title>
+        <title>Kho 1.919 Flashcard New TOEIC 2027 &amp; Ôn Tập FSRS-4.5 | GrammarPro</title>
         <meta name="robots" content="noindex, follow" />
         <meta
           name="description"
-          content="Học 1,000 từ vựng New TOEIC (10 Modules, 50 Chủ đề) với thẻ lật 3D, hình ảnh 4 lớp offline fallback và thuật toán FSRS-4.5."
+          content="Học 1.919 từ vựng TOEIC 2026 & New TOEIC 2027 (12 Modules, 59 Chủ đề) với thẻ lật 3D, hình ảnh 4 lớp offline fallback và thuật toán FSRS-4.5."
         />
       </Head>
 
@@ -451,7 +451,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="1,000 Flashcard TOEIC (FSRS-4.5)"
+        currentChapterTitle="1.919 Flashcard TOEIC (FSRS-4.5)"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: "860px" }}>
@@ -475,7 +475,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
               <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", flexWrap: "wrap" }}>
                 <ToeicBadge variant={isVip ? "success" : "muted"} icon={isVip ? "crown" : "book"}>
                   {isVip
-                    ? "VIP · Mở khóa 1,000 thẻ FSRS"
+                    ? "VIP · Mở khóa 1.919 thẻ FSRS"
                     : `Miễn phí: ${srsSummary.tracked}/${FREE_TIER_LIMITS.maxSrsCards} thẻ đang theo dõi`}
                 </ToeicBadge>
               </div>
@@ -545,7 +545,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
 
               <div className="toeic-card" style={{ padding: "0.75rem 0.85rem" }}>
                 <div style={{ fontSize: "0.7rem", fontWeight: 700, color: "var(--ds-text-muted)" }}>
-                  Còn lại (1,000 từ)
+                  Còn lại ({(manifest?.total_words || 1919).toLocaleString("vi-VN")} từ)
                 </div>
                 <div style={{ fontSize: "1.35rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
                   {srsSummary.NEW}
@@ -573,7 +573,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
                 className={`toeic-hub-tab-btn ${activeTab === "browse" ? "is-active" : ""}`}
               >
                 <KitIcon name="books" size={14} />
-                <span>10 Modules · 50 Chủ Đề</span>
+                <span>12 Modules · 59 Chủ Đề</span>
               </button>
               <button
                 type="button"
@@ -595,7 +595,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
             {loading ? (
               <div className="toeic-card" style={{ padding: "3rem 1.5rem", textAlign: "center" }}>
                 <p style={{ margin: 0, fontWeight: 700, color: "var(--ds-text-muted)" }}>
-                  Đang nạp bộ 1,000 Flashcard New TOEIC &amp; lịch FSRS-4.5...
+                  Đang nạp bộ 1.919 Flashcard New TOEIC 2027 &amp; lịch FSRS-4.5...
                 </p>
               </div>
             ) : activeTab === "browse" && manifest ? (
@@ -752,7 +752,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
                   }}
                   className="toeic-btn toeic-btn-primary"
                 >
-                  Chọn từ 10 Modules / 50 Chủ đề &rarr;
+                  Chọn từ 12 Modules / 59 Chủ đề &rarr;
                 </button>
               </div>
             )}

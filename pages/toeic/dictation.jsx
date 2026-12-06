@@ -9,9 +9,21 @@ import usePersistentTheme from '../../hooks/usePersistentTheme';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
 const DICTATION_SERIES_OPTIONS = [
-  { id: 'ETS2026', label: 'TOEIC New Format 2026 (Bộ 02 · 540 Tracks)' },
-  { id: 'HACKER_2', label: 'TOEIC Hacker 2 · Nâng cao 750+ (540 Tracks)' },
-  { id: 'HACKER_3', label: 'TOEIC Hacker 3 · Chinh phục 850+ (540 Tracks)' },
+  {
+    id: 'ETS2026',
+    label: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến (540 Tracks)',
+    shortLabel: 'New TOEIC 2027 · Bộ 02',
+  },
+  {
+    id: 'HACKER_2',
+    label: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+ (540 Tracks)',
+    shortLabel: 'New TOEIC 2027 · Bộ 03',
+  },
+  {
+    id: 'HACKER_3',
+    label: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+ (540 Tracks)',
+    shortLabel: 'New TOEIC 2027 · Bộ 04',
+  },
 ];
 
 export default function DictationPage() {
@@ -46,8 +58,8 @@ export default function DictationPage() {
   return (
     <>
       <Head>
-        <title>Phòng Nghe Chép Chính Tả (Dictation Studio 1.620 Tracks) | GrammarPro.io.vn</title>
-        <meta name="description" content="Luyện nghe chép chính tả 1.620 tracks (3 bộ đề: TOEIC New Format 2026, Hacker 2 & Hacker 3) với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
+        <title>Phòng Nghe Chép Chính Tả New TOEIC 2027 (1.620 Tracks) | GrammarPro.io.vn</title>
+        <meta name="description" content="Luyện nghe chép chính tả 1.620 tracks chuẩn New TOEIC 2027 (Bộ 02, Bộ 03 Nâng Cao 750+ & Bộ 04 Chinh Phục 850+) với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/dictation" />
       </Head>
 
@@ -163,7 +175,7 @@ export default function DictationPage() {
                     const isLocked = !isVip && testNum > 1;
                     return (
                       <option key={testNum} value={testNum}>
-                        {selectedSeries} — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
+                        {activeSeriesMeta.shortLabel} — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
                       </option>
                     );
                   })}

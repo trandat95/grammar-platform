@@ -101,7 +101,7 @@ export default function ToeicHubPage() {
       id: 'practice',
       title: 'Luyện 24 Dạng Bài (Soi Câu X-Ray)',
       desc: 'Đánh dấu từ khóa trước/sau chỗ trống để chọn nhanh và luyện lại câu cùng dạng.',
-      badge: '1.451 câu • 24 Chủ Điểm',
+      badge: '2.371 câu • 24 Chủ Điểm',
       badgeVariant: 'success',
       cta: 'Chọn Dạng Bài',
       href: '/toeic/practice',
@@ -115,13 +115,13 @@ export default function ToeicHubPage() {
     },
     {
       id: 'tests',
-      title: 'Kho 20 Đề TOEIC New Format 2026',
-      desc: '4.000 câu chia đôi màn hình bài đọc, tự động bôi vàng câu chứa đáp án.',
-      badge: '20 Đề • 4.000 Câu',
+      title: 'Kho 40 Đề New TOEIC 2027',
+      desc: '8.000 câu chia 4 bộ từ Chuẩn Nền Tảng đến Chinh Phục 850+, chia đôi màn hình bài đọc & tự bôi vàng dẫn chứng.',
+      badge: '40 Đề • 8.000 Câu',
       badgeVariant: 'warning',
       cta: 'Chọn Đề Thi',
       href: '/toeic/tests',
-      stats: 'New Format 2026',
+      stats: 'New TOEIC 2027',
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
@@ -132,8 +132,8 @@ export default function ToeicHubPage() {
     {
       id: 'dictation',
       title: 'Phòng Nghe Chép Chính Tả',
-      desc: '540 đoạn nghe ngắn giúp luyện phản xạ tai và nhắc ôn đúng lúc sắp quên.',
-      badge: '540 Đoạn Nghe',
+      desc: '1.620 đoạn nghe ngắn chuẩn New TOEIC 2027 giúp luyện phản xạ tai và nhắc ôn đúng lúc sắp quên.',
+      badge: '1.620 Đoạn Nghe',
       badgeVariant: 'primary',
       cta: 'Vào Phòng Nghe',
       href: '/toeic/dictation',
@@ -169,8 +169,8 @@ export default function ToeicHubPage() {
   return (
     <>
       <Head>
-        <title>TOEIC AI Adaptive &amp; Practice Hub | GrammarPro.io.vn</title>
-        <meta name="description" content="Nền tảng luyện thi TOEIC thích ứng với 4.000 câu hỏi chuẩn hóa, Sentence X-Ray và Dictation Studio 540 tracks tại grammarpro.io.vn." />
+        <title>New TOEIC 2027 — AI Adaptive &amp; Practice Hub | GrammarPro.io.vn</title>
+        <meta name="description" content="Nền tảng luyện thi New TOEIC 2027 thích ứng với 40 đề thi (8.000 câu hỏi chuẩn hóa), Sentence X-Ray và Dictation Studio 1.620 tracks tại grammarpro.io.vn." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic" />
       </Head>
 
@@ -272,7 +272,7 @@ export default function ToeicHubPage() {
                   })}
                 </div>
 
-                {/* Quick Jump Strip: 1,000 New TOEIC Flashcards FSRS-4.5 */}
+                {/* Quick Jump Strip: 1,919 New TOEIC 2027 Flashcards FSRS-4.5 */}
                 <div
                   className="toeic-card"
                   style={{
@@ -293,9 +293,9 @@ export default function ToeicHubPage() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.25rem' }}>
                       <KitIcon name="books" size={16} color="var(--ds-accent)" />
                       <span style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--ds-text)' }}>
-                        Kho 1,000 Từ Vựng New TOEIC &amp; Flashcard 3D (FSRS-4.5)
+                        Kho 1.919 Từ Vựng New TOEIC 2027 &amp; Flashcard 3D (FSRS-4.5)
                       </span>
-                      <ToeicBadge variant="primary">10 Modules · 50 Chủ Đề</ToeicBadge>
+                      <ToeicBadge variant="primary">12 Modules · 59 Chủ Đề</ToeicBadge>
                     </div>
                     <div style={{ fontSize: '0.8rem', color: 'var(--ds-text-secondary)', lineHeight: 1.45 }}>
                       Thẻ lật 3D kèm ảnh 4 lớp offline, phát âm Mỹ, bài điền khuyết Cloze và tự động đồng bộ từ các câu làm sai.
@@ -307,7 +307,7 @@ export default function ToeicHubPage() {
                       className="toeic-btn toeic-btn-primary"
                       style={{ textDecoration: 'none', fontSize: '0.82rem', padding: '0.55rem 1rem' }}
                     >
-                      Học 1,000 Từ Vựng &rarr;
+                      Học 1.919 Từ Vựng &rarr;
                     </Link>
                     <Link
                       href="/toeic/mistakes-srs?tab=due"
