@@ -1,939 +1,779 @@
-import React, { useState, useRef, useEffect, useMemo } from 'react';
-import { KitIcon } from '../ui-2026/KitIcon';
-import { ToeicBadge } from './ui';
+import React, { useState, useEffect, useMemo, useRef } from "react";
+import { getThemeTokens } from "../../lib/tokens/design-tokens";
+
+const DOC_TYPE_LABELS = {
+  email: "EMAIL THƯƠNG MẠI",
+  memo: "THÔNG BÁO NỘI BỘ (MEMO)",
+  letter: "THƯ TÍN DOANH NGHIỆP",
+  text_message: "CHUỖI TIN NHẮN",
+  chat: "HỘI THOẠI TRỰC TUYẾN",
+  article: "BÀI BÁO / TIN TỨC",
+  notice: "THÔNG BÁO CHÍNH THỨC",
+  advertisement: "QUẢNG CÁO / TUYỂN DỤNG",
+  schedule: "LỊCH TRÌNH / BIỂU BẢNG",
+  invoice: "HÓA ĐƠN / CHỨNG TỪ",
+  form: "BIỂU MẪU",
+};
+
+function detectDocumentSkin(passage = {}) {
+  const rawType = String(passage.type || passage.doc_type || "").toLowerCase();
+  const text = String(passage.content || passage.text || "");
+  if (rawType.includes("chat") || rawType.includes("text_message") || rawType.includes("message")) return "chat";
+  if (rawType.includes("email") || rawType.includes("memo") || rawType.includes("letter")) return "email";
+  if (rawType.includes("invoice") || rawType.includes("schedule") || rawType.includes("form")) return "table_doc";
+  if (/^(To|From|Date|Subject)\s*:/im.test(text)) return "email";
+  if (/\b\d{1,2}:\d{2}\s*(AM|PM|am|pm)\b/.test(text) && text.split("\n").length >= 3) return "chat";
+  return rawType || "article";
+}
+
+function parseEmailHeaders(text = "") {
+  const lines = String(text || "").split("\n");
+  const headers = [];
+  let bodyStartIdx = 0;
+  for (let i = 0; i < Math.min(lines.length, 8); i++) {
+    const line = lines[i].trim();
+    const m = line.match(/^(To|From|Date|Sent|Subject|Cc)\s*:\s*(.+)$/i);
+    if (m) {
+      headers.push({ key: m[1], value: m[2] });
+      bodyStartIdx = i + 1;
+    } else if (line === "" && headers.length > 0) {
+      bodyStartIdx = i + 1;
+      break;
+    } else if (headers.length > 0) {
+      break;
+    }
+  }
+  return {
+    headers,
+    bodyText: headers.length > 0 ? lines.slice(bodyStartIdx).join("\n").trim() : text,
+  };
+}
+
+function parseChatMessages(text = "") {
+  const lines = String(text || "")
+    .split("\n")
+    .map((l) => l.trim())
+    .filter(Boolean);
+  const messages = [];
+  const speakers = [];
+
+  for (const line of lines) {
+    // Match patterns like "Minh Tran [10:15 AM]: Hello..." or "Sarah (9:30): Hi..."
+    const m = line.match(/^([A-Za-zÀ-ỹ\s.'-]+?)\s*[\[(]?\s*(\d{1,2}:\d{2}\s*(?:AM|PM|am|pm)?)\s*[\])]?\s*[:\-]\s*(.+)$/);
+    if (m) {
+      const sender = m[1].trim();
+      if (!speakers.includes(sender)) speakers.push(sender);
+      messages.push({
+        sender,
+        time: m[2].trim(),
+        body: m[3].trim(),
+        side: speakers.indexOf(sender) % 2 === 1 ? "right" : "left",
+      });
+    } else if (messages.length > 0) {
+      messages[messages.length - 1].body += " " + line;
+    } else {
+      return null; // Fallback to standard article rendering if not structured chat
+    }
+  }
+  return messages.length >= 2 ? messages : null;
+}
 
 /**
- * SplitPassageReader Component (Milestone U5 & Post-Launch UI/UX Optimization)
- * Set-based Split-Screen Reading Workspace for Part 6 & Part 7:
- * - Every passage set links the reading passage(s) directly to its matching 2-5 questions
- * - Independent smooth scrolling for Passage and Questions with Sticky left pane
- * - Multi-document support (Double/Triple texts with doc_order)
- * - Clean Table Rendering (invoices, schedules, price lists)
- * - Synchronized Evidence Auto-Highlighting with center scroll
- * - Set Switcher Stepper ensuring 100% alignment (zero empty white space)
- * - Mobile responsive mode switcher (Tabs / Stacked / Mobile Split Toggle)
- * Strict Design Token Discipline: var(--ds-*).
+ * Phase 21 (Milestone M21.2): Enhanced SplitPassageReader 2.0 (Part 6 & Part 7)
+ * - 5 Smart Document Skins: Email/Memo Header Box, Chat Bubbles, Article/Notice, Schedule/Invoice Tables
+ * - Part 6 Two-Way Interactive Inline Blanks: highlights active blank, previews selected option live, grades post-submit
+ * - E-Reader Comfort Bar: 3 font sizes (15/17/19px), warm paper reading mode, single-tab vs stacked view toggle
+ * - 1-Tap Vocab Chips linked to 1,919 Flashcards FSRS
+ * - Evidence X-Ray Auto-Highlight with explicit [Dẫn chứng Qxxx] badges
  */
 export default function SplitPassageReader({
   passages = [],
   questions = [],
+  answers = {},
   activeQuestionId = null,
-  examMode = 'practice',
-  isReviewMode = false,
-  isVip = false,
-  crowdStats = null,
-  onRequireVip = null,
-  userAnswers = {},
-  onSelectOption,
-  onQuestionClick
+  isSubmitted = false,
+  onSelectQuestion,
+  onSaveFlashcard,
+  isLight = false,
 }) {
-  const [activeSetIndex, setActiveSetIndex] = useState(0);
+  const T = getThemeTokens(isLight);
   const [activeDocTab, setActiveDocTab] = useState(0);
-  const [viewMode, setViewMode] = useState('tabs'); // 'tabs' | 'stacked'
-  const [mobileTab, setMobileTab] = useState('passage'); // 'passage' | 'questions' | 'split'
-  const [fontSize, setFontSize] = useState(15); // px
-  const passageContainerRef = useRef(null);
-  const setStripRef = useRef(null);
+  const [viewLayout, setViewLayout] = useState("tabs"); // 'tabs' | 'stacked'
+  const [fontStep, setFontStep] = useState(1); // 0: 15px, 1: 16.5px, 2: 18.5px
+  const [warmPaper, setWarmPaper] = useState(false);
+  const [selectedVocab, setSelectedVocab] = useState(null);
+  const [savedVocabIds, setSavedVocabIds] = useState(() => new Set());
+  const blankRefs = useRef({});
 
-  // Group passages & questions into unified Passage Sets
-  const passageSets = useMemo(() => {
-    if (!passages || passages.length === 0) {
-      // Fallback: If only questions provided without passages
-      return [{
-        setId: 'set_all',
-        label: `Tất cả (${questions.length} câu)`,
-        type: 'General',
-        passages: [],
-        questions
-      }];
+  const sortedPassages = useMemo(() => {
+    return [...(passages || [])].sort((a, b) => Number(a.order || a.index || 0) - Number(b.order || b.index || 0));
+  }, [passages]);
+
+  useEffect(() => {
+    setActiveDocTab(0);
+  }, [sortedPassages.length, sortedPassages[0]?.id]);
+
+  // Auto-scroll active Part 6 inline blank into view
+  useEffect(() => {
+    if (!activeQuestionId) return;
+    const el = blankRefs.current[activeQuestionId];
+    if (el && typeof el.scrollIntoView === "function") {
+      el.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
+  }, [activeQuestionId]);
 
-    const setsMap = new Map();
-
-    // 1. Group passage documents by set ID (e.g. P131-134, P147-148)
-    for (const p of passages) {
-      let setId = p.passage_group_id;
-      if (!setId && p.id) {
-        const parts = p.id.split('_D')[0].split('_');
-        setId = parts[parts.length - 1]; // e.g. P131-134
+  // Aggregate matched flashcards across group questions (from 1,919 FSRS bank)
+  const groupVocabChips = useMemo(() => {
+    const seen = new Set();
+    const list = [];
+    for (const q of questions || []) {
+      for (const fc of q.matched_flashcards || []) {
+        const key = String(fc.word || fc.id || "").toLowerCase();
+        if (!key || seen.has(key)) continue;
+        seen.add(key);
+        list.push(fc);
+        if (list.length >= 8) return list;
       }
-      if (!setId) setId = p.id || 'P_UNKNOWN';
+    }
+    return list;
+  }, [questions]);
 
-      if (!setsMap.has(setId)) {
-        setsMap.set(setId, {
-          setId,
-          passages: [],
-          questions: [],
-          type: p.type || 'Reading Document',
-          questionNumbers: new Set(p.questions || [])
+  // Collect evidence sentences mapped to question numbers for post-submit X-Ray
+  const evidenceItems = useMemo(() => {
+    if (!isSubmitted) return [];
+    const items = [];
+    for (const q of questions || []) {
+      const ev = String(q.evidence_sentence_en || q.evidenceSentence || q.ai_analysis?.evidence_sentence_en || "").trim();
+      if (ev && ev.length >= 12) {
+        items.push({
+          qNum: q.question_number || q.questionNumber || "",
+          sentence: ev,
         });
       }
+    }
+    return items;
+  }, [questions, isSubmitted]);
 
-      setsMap.get(setId).passages.push(p);
-      if (Array.isArray(p.questions)) {
-        p.questions.forEach(n => setsMap.get(setId).questionNumbers.add(n));
+  const fontSizePx = fontStep === 0 ? "15px" : fontStep === 2 ? "18.5px" : "16.5px";
+  const paperBg = warmPaper && isLight ? T.warningBg : T.card;
+
+  // Render paragraph text with Part 6 inline blanks + Part 7 Evidence X-Ray highlight
+  const renderRichText = (rawText) => {
+    const text = String(rawText || "");
+    if (!text) return null;
+
+    // Split by Part 6 blank markers like [131] or (131) or ---131--- or [131] -------
+    const tokenRegex = /(\[\d{3}\]\s*[-–—_]{0,12}|\(\d{3}\)\s*[-–—_]{0,12})/g;
+    const parts = text.split(tokenRegex);
+
+    return parts.map((segment, idx) => {
+      const blankMatch = segment.match(/^[\[(](\d{3})[\])]/);
+      if (blankMatch) {
+        const qNum = Number(blankMatch[1]);
+        const targetQ = (questions || []).find(
+          (q) => Number(q.question_number || q.questionNumber) === qNum
+        );
+        const qId = targetQ?.id || qNum;
+        const isCurrent = activeQuestionId === qId || activeQuestionId === qNum;
+        const chosenLetter = targetQ ? answers[targetQ.id] || answers[String(qNum)] : null;
+        const chosenText =
+          chosenLetter && targetQ?.options?.[chosenLetter]
+            ? String(targetQ.options[chosenLetter]).trim()
+            : null;
+        const correctLetter = String(targetQ?.correct_answer || "").trim().toUpperCase();
+        const isCorrect = isSubmitted && chosenLetter && String(chosenLetter).toUpperCase() === correctLetter;
+        const isWrong = isSubmitted && chosenLetter && String(chosenLetter).toUpperCase() !== correctLetter;
+
+        let pillBg = isCurrent ? T.accentBg : T.bgElevated;
+        let pillBorder = isCurrent ? T.accent : T.border;
+        let pillColor = isCurrent ? T.accent : T.textHeading;
+
+        if (isCorrect) {
+          pillBg = T.successBg;
+          pillBorder = T.successBorder;
+          pillColor = T.success;
+        } else if (isWrong) {
+          pillBg = T.dangerBg;
+          pillBorder = T.dangerBorder;
+          pillColor = T.danger;
+        } else if (chosenText) {
+          pillBg = T.accentBg;
+          pillBorder = T.accentBorder;
+          pillColor = T.accent;
+        }
+
+        return (
+          <button
+            key={`blank-${qNum}-${idx}`}
+            ref={(el) => {
+              if (el) blankRefs.current[qId] = el;
+            }}
+            type="button"
+            onClick={() => targetQ && typeof onSelectQuestion === "function" && onSelectQuestion(targetQ)}
+            className="ds-focusable"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              gap: "0.3rem",
+              padding: "0.12rem 0.55rem",
+              margin: "0 0.2rem",
+              borderRadius: "8px",
+              border: `1.5px solid ${pillBorder}`,
+              backgroundColor: pillBg,
+              color: pillColor,
+              fontSize: "0.88em",
+              fontWeight: 800,
+              cursor: "pointer",
+              verticalAlign: "baseline",
+              boxShadow: isCurrent ? `0 0 0 3px ${T.accentBg}` : "none",
+              transition: "all 0.16s ease",
+            }}
+          >
+            <span>[{qNum}]</span>
+            {chosenText ? (
+              <span style={{ textDecoration: isWrong ? "line-through" : "none" }}>
+                {chosenLetter}. {chosenText}
+              </span>
+            ) : (
+              <span style={{ opacity: 0.65 }}>••••••</span>
+            )}
+            {isWrong && correctLetter && targetQ?.options?.[correctLetter] && (
+              <span style={{ color: T.success, marginLeft: "0.25rem" }}>
+                → {correctLetter}. {targetQ.options[correctLetter]}
+              </span>
+            )}
+          </button>
+        );
       }
-    }
 
-    // Sort documents within each set by doc_order
-    for (const set of setsMap.values()) {
-      set.passages.sort((a, b) => (a.doc_order || 1) - (b.doc_order || 1));
-    }
-
-    // 2. Associate questions with their corresponding set
-    for (const q of questions) {
-      let matched = false;
-      const qGroup = q.passage_group_id || q.passage_id;
-
-      if (qGroup && setsMap.has(qGroup)) {
-        setsMap.get(qGroup).questions.push(q);
-        matched = true;
-      } else {
-        // Match by question number
-        for (const set of setsMap.values()) {
-          if (set.questionNumbers.has(q.number)) {
-            set.questions.push(q);
-            matched = true;
-            break;
+      // Highlight evidence sentences in Part 7 after submission
+      if (isSubmitted && evidenceItems.length > 0) {
+        for (const ev of evidenceItems) {
+          const pos = segment.toLowerCase().indexOf(ev.sentence.toLowerCase());
+          if (pos !== -1) {
+            const before = segment.slice(0, pos);
+            const matched = segment.slice(pos, pos + ev.sentence.length);
+            const after = segment.slice(pos + ev.sentence.length);
+            return (
+              <React.Fragment key={`ev-${idx}`}>
+                {before}
+                <mark
+                  style={{
+                    backgroundColor: T.warningBg,
+                    color: T.textHeading,
+                    borderBottom: `2px solid ${T.warning}`,
+                    padding: "0.08rem 0.25rem",
+                    borderRadius: "5px",
+                  }}
+                >
+                  {ev.qNum && (
+                    <span
+                      style={{
+                        fontSize: "0.72em",
+                        fontWeight: 900,
+                        color: T.warning,
+                        marginRight: "0.3rem",
+                        textTransform: "uppercase",
+                      }}
+                    >
+                      [Dẫn chứng Q{ev.qNum}]
+                    </span>
+                  )}
+                  {matched}
+                </mark>
+                {after}
+              </React.Fragment>
+            );
           }
         }
       }
 
-      // If unmatched, add to first set as fallback
-      if (!matched && setsMap.size > 0) {
-        setsMap.values().next().value.questions.push(q);
-      }
-    }
-
-    // 3. Format sets array with clean labels (e.g., Q131-134)
-    const result = Array.from(setsMap.values()).filter(s => s.questions.length > 0 || s.passages.length > 0);
-
-    return result.map(s => {
-      const qNums = s.questions.map(q => q.number).sort((a, b) => a - b);
-      const label = qNums.length > 0
-        ? qNums.length === 1
-          ? `Câu #${qNums[0]}`
-          : `Q${qNums[0]}-${qNums[qNums.length - 1]}`
-        : s.setId;
-
-      return {
-        ...s,
-        label
-      };
+      return <React.Fragment key={`txt-${idx}`}>{segment}</React.Fragment>;
     });
-  }, [passages, questions]);
-
-  // Sync activeSetIndex if activeQuestionId changes from outside
-  useEffect(() => {
-    if (!activeQuestionId) return;
-    const foundIdx = passageSets.findIndex(s =>
-      s.questions.some(q => q.id === activeQuestionId)
-    );
-    if (foundIdx !== -1 && foundIdx !== activeSetIndex) {
-      setActiveSetIndex(foundIdx);
-      setActiveDocTab(0);
-    }
-  }, [activeQuestionId, passageSets, activeSetIndex]);
-
-  const currentSet = passageSets[activeSetIndex] || passageSets[0] || { passages: [], questions: [] };
-  const currentPassages = currentSet.passages || [];
-  const setQuestions = currentSet.questions || [];
-
-  const activeQuestion = setQuestions.find(q => q.id === activeQuestionId) || setQuestions[0] || null;
-  const canShowEvidence = isReviewMode || (examMode === 'practice' && Boolean(userAnswers[activeQuestion?.id]));
-  const evidenceSentence = canShowEvidence ? (activeQuestion?.ai_analysis?.evidence_sentence_en || null) : null;
-
-  // Auto-scroll to evidence sentence in review mode or when clicking questions
-  useEffect(() => {
-    if (!evidenceSentence) return;
-    const markEl = passageContainerRef.current?.querySelector('mark.toeic-evidence-highlight');
-    if (markEl) {
-      markEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-  }, [evidenceSentence, activeQuestionId, activeDocTab, viewMode, activeSetIndex, mobileTab]);
-
-  // Auto-center active passage set chip inside horizontal scroll strip
-  useEffect(() => {
-    const activeChip = setStripRef.current?.querySelector('[data-active-set="true"]');
-    if (activeChip && typeof activeChip.scrollIntoView === 'function') {
-      activeChip.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
-    }
-  }, [activeSetIndex]);
-
-  const handleJumpToEvidence = (questionId) => {
-    if (onQuestionClick) onQuestionClick(questionId);
-    if (mobileTab === 'questions') {
-      setMobileTab('passage');
-    }
-    setTimeout(() => {
-      const markEl = passageContainerRef.current?.querySelector('mark.toeic-evidence-highlight');
-      if (markEl) {
-        markEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      }
-    }, 80);
   };
 
-  // Helper to render passage content with highlighted evidence
-  const renderPassageContent = (text) => {
-    if (!text) return null;
-
-    if (evidenceSentence && text.includes(evidenceSentence.trim())) {
-      const parts = text.split(evidenceSentence.trim());
-      return (
-        <div
-          style={{
-            fontFamily: "'Merriweather', Georgia, serif",
-            fontSize: `${fontSize}px`,
-            lineHeight: 1.75,
-            whiteSpace: 'pre-line',
-            color: 'var(--ds-text)'
-          }}
-        >
-          {parts[0]}
-          <mark
-            className="toeic-evidence-highlight is-focused"
-            title={`Dẫn chứng câu #${activeQuestion?.number || ''}`}
-          >
-            {evidenceSentence.trim()}
-          </mark>
-          {parts.slice(1).join(evidenceSentence.trim())}
-        </div>
-      );
-    }
+  const renderSingleDocument = (doc, docIdx) => {
+    const skin = detectDocumentSkin(doc);
+    const label = doc.title || doc.header || DOC_TYPE_LABELS[skin] || `Tài liệu ${docIdx + 1}`;
+    const rawContent = String(doc.content || doc.text || "");
+    const tables = Array.isArray(doc.tables) ? doc.tables : [];
 
     return (
-      <div
+      <article
+        key={doc.id || docIdx}
         style={{
-          fontFamily: "'Merriweather', Georgia, serif",
-          fontSize: `${fontSize}px`,
-          lineHeight: 1.75,
-          whiteSpace: 'pre-line',
-          color: 'var(--ds-text)'
+          borderRadius: "14px",
+          border: `1px solid ${T.border}`,
+          backgroundColor: paperBg,
+          padding: "1.1rem 1.2rem",
+          boxShadow: T.shadowXs,
         }}
       >
-        {text}
-      </div>
-    );
-  };
-
-  return (
-    <div style={{ width: '100%' }}>
-      {/* 1. SET SWITCHER STEPPER (Milestone U5 / Synchronized Sets) */}
-      <div
-        className="toeic-card"
-        style={{
-          padding: '0.75rem 1rem',
-          marginBottom: '1rem',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: '0.75rem',
-          flexWrap: 'wrap'
-        }}
-      >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 240px', minWidth: 0 }}>
-          <span style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-text-secondary)', textTransform: 'uppercase', whiteSpace: 'nowrap' }}>
-            Bộ Đoạn:
-          </span>
-          <div
-            ref={setStripRef}
-            className="toeic-h-scroll-strip"
+        {/* Document Type Badge & Title */}
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "0.5rem",
+            marginBottom: "0.75rem",
+            paddingBottom: "0.55rem",
+            borderBottom: `1px solid ${T.borderSubtle}`,
+          }}
+        >
+          <span
             style={{
-              flex: 1,
-              minWidth: 0,
-              display: 'flex',
-              flexWrap: 'nowrap',
-              alignItems: 'center',
-              gap: '0.45rem',
-              overflowX: 'auto',
-              WebkitOverflowScrolling: 'touch',
-              scrollbarWidth: 'none',
-              paddingBottom: '2px',
+              fontSize: "0.7rem",
+              fontWeight: 900,
+              letterSpacing: "0.05em",
+              padding: "0.2rem 0.55rem",
+              borderRadius: "999px",
+              backgroundColor: T.accentBg,
+              color: T.accent,
+              border: `1px solid ${T.accentBorder}`,
             }}
           >
-            {passageSets.map((s, idx) => {
-              const isActive = idx === activeSetIndex;
-              const setAnsweredCount = s.questions.filter(q => Boolean(userAnswers[q.id])).length;
-              const hasAllAnswered = s.questions.length > 0 && setAnsweredCount === s.questions.length;
+            {DOC_TYPE_LABELS[skin] || `TÀI LIỆU ${docIdx + 1}`}
+          </span>
+          {doc.subtitle && (
+            <span style={{ fontSize: "0.76rem", fontWeight: 700, color: T.textMuted }}>{doc.subtitle}</span>
+          )}
+        </div>
 
-              return (
-                <button
-                  key={s.setId || idx}
-                  type="button"
-                  data-active-set={isActive ? 'true' : undefined}
-                  onClick={() => {
-                    setActiveSetIndex(idx);
-                    setActiveDocTab(0);
-                    if (s.questions.length > 0 && onQuestionClick) {
-                      onQuestionClick(s.questions[0].id);
-                    }
-                  }}
-                  className={`toeic-target-chip ${isActive ? 'active' : ''}`}
+        {doc.title && (
+          <h3
+            style={{
+              fontSize: "1.05rem",
+              fontWeight: 900,
+              color: T.textHeading,
+              margin: "0 0 0.75rem",
+              lineHeight: 1.35,
+            }}
+          >
+            {doc.title}
+          </h3>
+        )}
+
+        {/* Skin 1: Email / Memo Header Box */}
+        {skin === "email" ? (() => {
+          const { headers, bodyText } = parseEmailHeaders(rawContent);
+          return (
+            <div>
+              {headers.length > 0 && (
+                <div
                   style={{
-                    flexShrink: 0,
-                    minHeight: '36px',
-                    fontSize: '0.75rem',
-                    padding: '0.35rem 0.7rem',
-                    whiteSpace: 'nowrap',
-                    borderColor: hasAllAnswered && !isActive ? 'var(--ds-success)' : undefined
+                    padding: "0.75rem 0.9rem",
+                    borderRadius: "11px",
+                    backgroundColor: T.bgElevated,
+                    border: `1px solid ${T.border}`,
+                    marginBottom: "0.9rem",
+                    display: "grid",
+                    gridTemplateColumns: "auto 1fr",
+                    gap: "0.35rem 0.75rem",
+                    fontSize: "0.84rem",
                   }}
                 >
-                  {hasAllAnswered && !isActive ? '✓ ' : ''}{s.label}
-                  {!hasAllAnswered && s.questions.length > 0 ? ` (${setAnsweredCount}/${s.questions.length})` : ''}
-                </button>
+                  {headers.map((h, i) => (
+                    <React.Fragment key={i}>
+                      <span style={{ fontWeight: 800, color: T.textMuted }}>{h.key}:</span>
+                      <span style={{ fontWeight: h.key.toLowerCase() === "subject" ? 800 : 600, color: T.textHeading }}>
+                        {h.value}
+                      </span>
+                    </React.Fragment>
+                  ))}
+                </div>
+              )}
+              <div style={{ fontSize: fontSizePx, lineHeight: 1.78, color: T.text, whiteSpace: "pre-line" }}>
+                {bodyText.split("\n\n").map((para, pIdx) => (
+                  <p key={pIdx} style={{ margin: "0 0 0.85rem" }}>
+                    {renderRichText(para)}
+                  </p>
+                ))}
+              </div>
+            </div>
+          );
+        })() : skin === "chat" ? (() => {
+          const chatMsgs = parseChatMessages(rawContent);
+          if (chatMsgs) {
+            return (
+              <div style={{ display: "flex", flexDirection: "column", gap: "0.65rem" }}>
+                {chatMsgs.map((msg, mIdx) => {
+                  const isRight = msg.side === "right";
+                  return (
+                    <div
+                      key={mIdx}
+                      style={{
+                        display: "flex",
+                        flexDirection: "column",
+                        alignItems: isRight ? "flex-end" : "flex-start",
+                      }}
+                    >
+                      <div style={{ fontSize: "0.72rem", fontWeight: 800, color: T.textMuted, marginBottom: "0.2rem" }}>
+                        {msg.sender} · {msg.time}
+                      </div>
+                      <div
+                        style={{
+                          maxWidth: "86%",
+                          padding: "0.65rem 0.85rem",
+                          borderRadius: isRight ? "14px 14px 4px 14px" : "14px 14px 14px 4px",
+                          backgroundColor: isRight ? T.accentBg : T.bgElevated,
+                          border: `1px solid ${isRight ? T.accentBorder : T.border}`,
+                          fontSize: fontSizePx,
+                          lineHeight: 1.6,
+                          color: T.textHeading,
+                        }}
+                      >
+                        {renderRichText(msg.body)}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            );
+          }
+          return (
+            <div style={{ fontSize: fontSizePx, lineHeight: 1.78, color: T.text, whiteSpace: "pre-line" }}>
+              {renderRichText(rawContent)}
+            </div>
+          );
+        })() : (
+          /* Skin 3: Article / Notice / Standard Passage */
+          <div style={{ fontSize: fontSizePx, lineHeight: 1.8, color: T.text }}>
+            {rawContent.split("\n\n").map((para, pIdx) => (
+              <p key={pIdx} style={{ margin: "0 0 0.9rem", whiteSpace: "pre-line" }}>
+                {renderRichText(para)}
+              </p>
+            ))}
+          </div>
+        )}
+
+        {/* Structured Tables (Schedules / Invoices / Forms) */}
+        {tables.length > 0 && (
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem", marginTop: "0.9rem" }}>
+            {tables.map((tbl, tIdx) => {
+              const rows = Array.isArray(tbl.rows) ? tbl.rows : Array.isArray(tbl) ? tbl : [];
+              if (rows.length === 0) return null;
+              return (
+                <div
+                  key={tIdx}
+                  style={{
+                    overflowX: "auto",
+                    borderRadius: "11px",
+                    border: `1px solid ${T.border}`,
+                  }}
+                >
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.84rem" }}>
+                    <tbody>
+                      {rows.map((row, rIdx) => (
+                        <tr
+                          key={rIdx}
+                          style={{
+                            backgroundColor: rIdx === 0 ? T.bgElevated : rIdx % 2 === 0 ? T.bgSubtle : "transparent",
+                            borderBottom: rIdx < rows.length - 1 ? `1px solid ${T.borderSubtle}` : "none",
+                          }}
+                        >
+                          {(Array.isArray(row) ? row : Object.values(row)).map((cell, cIdx) => {
+                            const Tag = rIdx === 0 ? "th" : "td";
+                            return (
+                              <Tag
+                                key={cIdx}
+                                style={{
+                                  padding: "0.55rem 0.7rem",
+                                  textAlign: "left",
+                                  fontWeight: rIdx === 0 ? 800 : 500,
+                                  color: rIdx === 0 ? T.textHeading : T.text,
+                                  borderRight: `1px solid ${T.borderSubtle}`,
+                                }}
+                              >
+                                {renderRichText(String(cell ?? ""))}
+                              </Tag>
+                            );
+                          })}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
               );
             })}
           </div>
+        )}
+      </article>
+    );
+  };
+
+  if (sortedPassages.length === 0) return null;
+
+  const isMultiDoc = sortedPassages.length > 1;
+
+  return (
+    <section
+      aria-label="Khung đọc hiểu bài thi TOEIC"
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        gap: "0.75rem",
+      }}
+    >
+      {/* E-Reader Comfort Bar */}
+      <div
+        style={{
+          display: "flex",
+          alignItems: "center",
+          justifyContent: "space-between",
+          flexWrap: "wrap",
+          gap: "0.5rem",
+          padding: "0.55rem 0.8rem",
+          borderRadius: "13px",
+          backgroundColor: T.card,
+          border: `1px solid ${T.border}`,
+        }}
+      >
+        {/* Multi-Passage Tabs / Stacked Toggle */}
+        <div style={{ display: "flex", alignItems: "center", gap: "0.35rem", flexWrap: "wrap" }}>
+          {isMultiDoc ? (
+            <>
+              {viewLayout === "tabs" &&
+                sortedPassages.map((p, idx) => {
+                  const active = activeDocTab === idx;
+                  return (
+                    <button
+                      key={p.id || idx}
+                      type="button"
+                      onClick={() => setActiveDocTab(idx)}
+                      className="ds-focusable"
+                      style={{
+                        padding: "0.35rem 0.7rem",
+                        borderRadius: "9px",
+                        border: `1px solid ${active ? T.accent : T.border}`,
+                        backgroundColor: active ? T.accentBg : T.bgElevated,
+                        color: active ? T.accent : T.textSecondary,
+                        fontSize: "0.76rem",
+                        fontWeight: 800,
+                        cursor: "pointer",
+                      }}
+                    >
+                      Tài liệu {idx + 1}
+                    </button>
+                  );
+                })}
+              <button
+                type="button"
+                onClick={() => setViewLayout((v) => (v === "tabs" ? "stacked" : "tabs"))}
+                className="ds-focusable"
+                style={{
+                  padding: "0.35rem 0.65rem",
+                  borderRadius: "9px",
+                  border: `1px solid ${T.border}`,
+                  backgroundColor: T.bgElevated,
+                  color: T.textHeading,
+                  fontSize: "0.74rem",
+                  fontWeight: 800,
+                  cursor: "pointer",
+                }}
+              >
+                {viewLayout === "tabs" ? "📑 Xem tất cả" : "🗂️ Xem theo Tab"}
+              </button>
+            </>
+          ) : (
+            <span style={{ fontSize: "0.78rem", fontWeight: 800, color: T.textSecondary }}>
+              📖 Đoạn văn đọc hiểu
+            </span>
+          )}
         </div>
 
-        {/* Set Prev/Next Steppers */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', marginLeft: 'auto' }}>
+        {/* Font Size & Warm Paper Controls */}
+        <div style={{ display: "flex", alignItems: "center", gap: "0.35rem" }}>
           <button
             type="button"
-            disabled={activeSetIndex === 0}
-            onClick={() => {
-              const prevIdx = Math.max(0, activeSetIndex - 1);
-              setActiveSetIndex(prevIdx);
-              setActiveDocTab(0);
-              if (passageSets[prevIdx]?.questions?.length > 0 && onQuestionClick) {
-                onQuestionClick(passageSets[prevIdx].questions[0].id);
-              }
-            }}
-            className="toeic-btn toeic-btn-secondary"
+            onClick={() => setFontStep((s) => Math.max(0, s - 1))}
+            disabled={fontStep === 0}
+            className="ds-focusable"
+            title="Giảm cỡ chữ"
             style={{
-              padding: '0.3rem 0.65rem',
-              fontSize: '0.75rem',
-              opacity: activeSetIndex === 0 ? 0.4 : 1,
-              cursor: activeSetIndex === 0 ? 'default' : 'pointer'
+              width: "30px",
+              height: "30px",
+              borderRadius: "8px",
+              border: `1px solid ${T.border}`,
+              backgroundColor: T.bgElevated,
+              color: T.textHeading,
+              fontSize: "0.75rem",
+              fontWeight: 800,
+              cursor: fontStep === 0 ? "not-allowed" : "pointer",
+              opacity: fontStep === 0 ? 0.45 : 1,
             }}
           >
-            &larr; Đoạn trước
+            A-
           </button>
-
-          <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-            {activeSetIndex + 1}/{passageSets.length}
-          </span>
-
           <button
             type="button"
-            disabled={activeSetIndex >= passageSets.length - 1}
-            onClick={() => {
-              const nextIdx = Math.min(passageSets.length - 1, activeSetIndex + 1);
-              setActiveSetIndex(nextIdx);
-              setActiveDocTab(0);
-              if (passageSets[nextIdx]?.questions?.length > 0 && onQuestionClick) {
-                onQuestionClick(passageSets[nextIdx].questions[0].id);
-              }
-            }}
-            className="toeic-btn toeic-btn-secondary"
+            onClick={() => setFontStep((s) => Math.min(2, s + 1))}
+            disabled={fontStep === 2}
+            className="ds-focusable"
+            title="Tăng cỡ chữ"
             style={{
-              padding: '0.3rem 0.65rem',
-              fontSize: '0.75rem',
-              opacity: activeSetIndex >= passageSets.length - 1 ? 0.4 : 1,
-              cursor: activeSetIndex >= passageSets.length - 1 ? 'default' : 'pointer'
+              width: "30px",
+              height: "30px",
+              borderRadius: "8px",
+              border: `1px solid ${T.border}`,
+              backgroundColor: T.bgElevated,
+              color: T.textHeading,
+              fontSize: "0.82rem",
+              fontWeight: 800,
+              cursor: fontStep === 2 ? "not-allowed" : "pointer",
+              opacity: fontStep === 2 ? 0.45 : 1,
             }}
           >
-            Đoạn tiếp &rarr;
+            A+
           </button>
+          {isLight && (
+            <button
+              type="button"
+              onClick={() => setWarmPaper((w) => !w)}
+              className="ds-focusable"
+              title="Nền giấy dịu mắt"
+              style={{
+                padding: "0 0.55rem",
+                height: "30px",
+                borderRadius: "8px",
+                border: `1px solid ${warmPaper ? T.warningBorder : T.border}`,
+                backgroundColor: warmPaper ? T.warningBg : T.bgElevated,
+                color: warmPaper ? T.warning : T.textSecondary,
+                fontSize: "0.72rem",
+                fontWeight: 800,
+                cursor: "pointer",
+              }}
+            >
+              📜 Dịu mắt
+            </button>
+          )}
         </div>
       </div>
 
-      {/* MOBILE VIEW MODE TOGGLE (< 1024px) */}
-      <div className="toeic-mobile-tabs-bar" style={{ marginBottom: '0.85rem', width: '100%' }}>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '0.35rem', width: '100%', padding: '0.25rem', backgroundColor: 'var(--ds-bg-elevated)', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)' }}>
-          <button
-            type="button"
-            onClick={() => setMobileTab('passage')}
-            className={`toeic-target-chip ${mobileTab === 'passage' ? 'active' : ''}`}
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.25rem', padding: '0.38rem 0.25rem', fontSize: '0.76rem', whiteSpace: 'nowrap' }}
-          >
-            <KitIcon name="book" size={12} />
-            <span>Bài Đọc ({currentPassages.length})</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setMobileTab('questions')}
-            className={`toeic-target-chip ${mobileTab === 'questions' ? 'active' : ''}`}
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.25rem', padding: '0.38rem 0.25rem', fontSize: '0.76rem', whiteSpace: 'nowrap' }}
-          >
-            <KitIcon name="question" size={12} />
-            <span>Câu Hỏi ({setQuestions.length})</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => setMobileTab('split')}
-            className={`toeic-target-chip ${mobileTab === 'split' ? 'active' : ''}`}
-            style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.25rem', padding: '0.38rem 0.25rem', fontSize: '0.76rem', whiteSpace: 'nowrap' }}
-          >
-            <KitIcon name="layout" size={12} />
-            <span>Chia Đôi</span>
-          </button>
-        </div>
-      </div>
-
-      {/* 2. SPLIT-SCREEN WORKSPACE */}
-      <div className="toeic-split-reader">
-        {/* LEFT COLUMN: PASSAGES PANE (Sticky only on Desktop >= 1024px via CSS) */}
+      {/* 1-Tap Flashcard Vocab Strip (Linked to 1,919 FSRS Bank) */}
+      {groupVocabChips.length > 0 && (
         <div
-          ref={passageContainerRef}
-          className={`toeic-card toeic-passage-pane ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''} ${mobileTab === 'split' ? 'is-split-mobile' : ''}`}
           style={{
-            padding: '1.15rem 1.25rem'
+            display: "flex",
+            alignItems: "center",
+            gap: "0.4rem",
+            flexWrap: "wrap",
+            padding: "0.5rem 0.75rem",
+            borderRadius: "12px",
+            backgroundColor: T.bgElevated,
+            border: `1px solid ${T.borderSubtle}`,
           }}
         >
-          {/* Passage Toolbar */}
-          <div className="toeic-flex-between" style={{ paddingBottom: '0.85rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-              <ToeicBadge variant="primary">
-                {currentPassages.length > 1 ? `Bài đọc ${currentPassages.length} văn bản` : 'Bài đọc đơn'}
-              </ToeicBadge>
-              <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
-                {currentSet.label}
-              </span>
-              {evidenceSentence && (
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-warning)', backgroundColor: 'var(--ds-warning-bg)', padding: '0.2rem 0.5rem', borderRadius: 'var(--ds-radius-sm)' }}>
-                  <KitIcon name="pin" size={12} />
-                  <span>Đang soi dẫn chứng</span>
+          <span style={{ fontSize: "0.72rem", fontWeight: 800, color: T.textMuted }}>
+            💡 Từ khóa bài đọc:
+          </span>
+          {groupVocabChips.map((fc) => {
+            const isSelected = selectedVocab?.word === fc.word;
+            return (
+              <button
+                key={fc.id || fc.word}
+                type="button"
+                onClick={() => setSelectedVocab(isSelected ? null : fc)}
+                className="ds-focusable"
+                style={{
+                  padding: "0.2rem 0.55rem",
+                  borderRadius: "999px",
+                  border: `1px solid ${isSelected ? T.accent : T.border}`,
+                  backgroundColor: isSelected ? T.accentBg : T.card,
+                  color: isSelected ? T.accent : T.textHeading,
+                  fontSize: "0.74rem",
+                  fontWeight: 800,
+                  cursor: "pointer",
+                }}
+              >
+                {fc.word}
+              </button>
+            );
+          })}
+        </div>
+      )}
+
+      {/* Instant Vocab Definition Popover Card */}
+      {selectedVocab && (
+        <div
+          style={{
+            padding: "0.75rem 0.9rem",
+            borderRadius: "12px",
+            backgroundColor: T.accentBg,
+            border: `1px solid ${T.accentBorder}`,
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            gap: "0.75rem",
+            flexWrap: "wrap",
+          }}
+        >
+          <div>
+            <div style={{ fontSize: "0.92rem", fontWeight: 900, color: T.textHeading }}>
+              {selectedVocab.word}{" "}
+              {selectedVocab.ipa_us && (
+                <span style={{ fontSize: "0.78rem", fontWeight: 600, color: T.textMuted }}>
+                  {selectedVocab.ipa_us}
+                </span>
+              )}{" "}
+              {selectedVocab.part_of_speech && (
+                <span style={{ fontSize: "0.72rem", fontWeight: 800, color: T.accent }}>
+                  ({selectedVocab.part_of_speech})
                 </span>
               )}
             </div>
-
-            {/* Controls: Multi-text switcher + Font Size */}
-            <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              {/* Font Size Adjuster */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.25rem' }}>
-                <button
-                  type="button"
-                  onClick={() => setFontSize(prev => Math.max(13, prev - 1))}
-                  title="Giảm cỡ chữ"
-                  style={{
-                    padding: '0.2rem 0.5rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)',
-                    color: 'var(--ds-text)',
-                    fontSize: '0.75rem',
-                    cursor: 'pointer'
-                  }}
-                >
-                  A-
-                </button>
-                <button
-                  type="button"
-                  onClick={() => setFontSize(prev => Math.min(19, prev + 1))}
-                  title="Tăng cỡ chữ"
-                  style={{
-                    padding: '0.2rem 0.5rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)',
-                    color: 'var(--ds-text)',
-                    fontSize: '0.75rem',
-                    cursor: 'pointer'
-                  }}
-                >
-                  A+
-                </button>
-              </div>
-
-              {currentPassages.length > 1 && (
-                <div style={{ display: 'flex', gap: '0.25rem', padding: '0.2rem', backgroundColor: 'var(--ds-bg-elevated)', borderRadius: 'var(--ds-radius-sm)', border: '1px solid var(--ds-border)' }}>
-                  <button
-                    type="button"
-                    onClick={() => setViewMode('tabs')}
-                    style={{
-                      padding: '0.2rem 0.5rem',
-                      borderRadius: 'var(--ds-radius-sm)',
-                      fontSize: '0.75rem',
-                      fontWeight: 700,
-                      border: 'none',
-                      backgroundColor: viewMode === 'tabs' ? 'var(--ds-card)' : 'transparent',
-                      color: viewMode === 'tabs' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                      cursor: 'pointer'
-                    }}
-                  >
-                    Tabs
-                  </button>
-                  <button
-                    type="button"
-                    onClick={() => setViewMode('stacked')}
-                    style={{
-                      padding: '0.2rem 0.5rem',
-                      borderRadius: 'var(--ds-radius-sm)',
-                      fontSize: '0.75rem',
-                      fontWeight: 700,
-                      border: 'none',
-                      backgroundColor: viewMode === 'stacked' ? 'var(--ds-card)' : 'transparent',
-                      color: viewMode === 'stacked' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                      cursor: 'pointer'
-                    }}
-                  >
-                    Xếp Chồng
-                  </button>
-                </div>
-              )}
+            <div style={{ fontSize: "0.82rem", fontWeight: 600, color: T.text, marginTop: "0.15rem" }}>
+              {selectedVocab.meaning_vi || selectedVocab.definition_vi || "Từ vựng trọng tâm TOEIC"}
             </div>
           </div>
 
-          {/* DOCUMENT TABS (When Multi-Passages) */}
-          {currentPassages.length > 1 && viewMode === 'tabs' && (
-            <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-              {currentPassages.map((p, idx) => (
-                <button
-                  key={p.id || idx}
-                  type="button"
-                  onClick={() => setActiveDocTab(idx)}
-                  className={`toeic-target-chip ${activeDocTab === idx ? 'active' : ''}`}
-                  style={{ fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
-                >
-                  Văn bản {idx + 1} {p.type ? `(${p.type})` : ''}
-                </button>
-              ))}
-            </div>
-          )}
-
-          {/* PASSAGE TEXT CONTENT */}
-          {currentPassages.length === 0 ? (
-            <div style={{ textAlign: 'center', padding: '2rem 1rem', color: 'var(--ds-text-muted)' }}>
-              Đoạn văn đọc hiểu đang được nạp...
-            </div>
-          ) : viewMode === 'tabs' ? (
-            currentPassages[activeDocTab] && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {currentPassages[activeDocTab].type && (
-                  <div style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-text-muted)', letterSpacing: '0.04em' }}>
-                    Thể loại tài liệu: {currentPassages[activeDocTab].type}
-                  </div>
-                )}
-
-                {/* Render ETS Table if present (AC-U5.3) */}
-                {currentPassages[activeDocTab].tables?.map((table, tIdx) => (
-                  <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.75rem 0' }}>
-                    <table style={{ width: '100%', fontSize: '0.8rem', borderCollapse: 'collapse', textAlign: 'left' }}>
-                      {table.headers && (
-                        <thead style={{ backgroundColor: 'var(--ds-bg-elevated)' }}>
-                          <tr>
-                            {table.headers.map((h, hi) => (
-                              <th key={hi} style={{ padding: '0.65rem 0.85rem', fontWeight: 800, borderBottom: '1px solid var(--ds-border)', color: 'var(--ds-text)' }}>
-                                {h}
-                              </th>
-                            ))}
-                          </tr>
-                        </thead>
-                      )}
-                      <tbody>
-                        {table.rows?.map((row, ri) => (
-                          <tr key={ri} style={{ borderBottom: '1px solid var(--ds-border-subtle)', backgroundColor: ri % 2 === 1 ? 'var(--ds-bg-elevated)' : 'transparent' }}>
-                            {row.map((cell, ci) => (
-                              <td key={ci} style={{ padding: '0.65rem 0.85rem', color: 'var(--ds-text)' }}>
-                                {cell}
-                              </td>
-                            ))}
-                          </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                ))}
-
-                {renderPassageContent(currentPassages[activeDocTab].text)}
-              </div>
-            )
-          ) : (
-            // Stacked Cards Mode
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-              {currentPassages.map((p, idx) => (
-                <div key={p.id || idx} style={{ padding: '1rem', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)' }}>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', marginBottom: '0.75rem' }}>
-                    Văn bản {idx + 1} {p.type ? `• ${p.type}` : ''}
-                  </div>
-                  {renderPassageContent(p.text)}
-                </div>
-              ))}
-            </div>
-          )}
-        </div>
-
-        {/* RIGHT COLUMN: QUESTIONS PANE (Only matching questions for current set!) */}
-        <div
-          className={`${mobileTab === 'passage' ? 'toeic-pane-hidden-mobile' : ''}`}
-          style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}
-        >
-          <div className="toeic-flex-between" style={{ paddingBottom: '0.5rem', borderBottom: '1px solid var(--ds-border)' }}>
-            <h3 style={{ fontSize: '0.95rem', fontWeight: 800, margin: 0, color: 'var(--ds-text)' }}>
-              Câu Hỏi Cho Bài Đọc Này ({setQuestions.length} câu)
-            </h3>
-            <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)' }}>
-              {isReviewMode ? 'Bấm câu hỏi để dò dẫn chứng' : 'Chọn đáp án trực tiếp'}
-            </span>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.4rem" }}>
+            <button
+              type="button"
+              onClick={() => {
+                setSavedVocabIds((prev) => new Set([...prev, selectedVocab.id || selectedVocab.word]));
+                if (typeof onSaveFlashcard === "function") onSaveFlashcard(selectedVocab);
+              }}
+              className="ds-focusable"
+              style={{
+                padding: "0.35rem 0.7rem",
+                borderRadius: "9px",
+                border: "none",
+                backgroundColor: savedVocabIds.has(selectedVocab.id || selectedVocab.word) ? T.success : T.accent,
+                color: "#ffffff",
+                fontSize: "0.74rem",
+                fontWeight: 800,
+                cursor: "pointer",
+              }}
+            >
+              {savedVocabIds.has(selectedVocab.id || selectedVocab.word) ? "✓ Đã lưu FSRS" : "+ Lưu FSRS"}
+            </button>
+            <button
+              type="button"
+              onClick={() => setSelectedVocab(null)}
+              style={{
+                width: "28px",
+                height: "28px",
+                borderRadius: "50%",
+                border: `1px solid ${T.border}`,
+                backgroundColor: T.card,
+                color: T.textHeading,
+                fontWeight: 800,
+                cursor: "pointer",
+              }}
+            >
+              ✕
+            </button>
           </div>
-
-          {setQuestions.map((q, qIdx) => {
-            const isActive = q.id === activeQuestionId || q.id === activeQuestion?.id;
-            const userAns = userAnswers[q.id];
-            const hasAnswered = Boolean(userAns);
-            const showFeedback = isReviewMode || (examMode === 'practice' && hasAnswered);
-            const isCorrectAnswer = userAns === q.correct_answer;
-            const ai = q.ai_analysis || {};
-            const selectedAnalysis = userAns ? ai.option_deep_analysis?.[userAns] : null;
-            const correctAnalysis = q.correct_answer ? ai.option_deep_analysis?.[q.correct_answer] : null;
-
-            return (
-              <div
-                key={q.id || qIdx}
-                onClick={() => onQuestionClick && onQuestionClick(q.id)}
-                className="toeic-card"
-                style={{
-                  padding: '1.15rem',
-                  border: `1.5px solid ${isActive ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                  boxShadow: isActive ? 'var(--ds-shadow-sm)' : 'none',
-                  cursor: 'pointer'
-                }}
-              >
-                {/* Question Header */}
-                <div className="toeic-flex-between" style={{ marginBottom: '0.75rem' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
-                    <ToeicBadge variant={isActive ? 'primary' : 'muted'}>
-                      Câu #{q.number || qIdx + 1}
-                    </ToeicBadge>
-                    {ai.primary_topic_name_vi && (
-                      <span style={{ fontSize: '0.72rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>
-                        {ai.primary_topic_name_vi}
-                      </span>
-                    )}
-                  </div>
-
-                  {showFeedback && (
-                    <span
-                      style={{
-                        fontSize: '0.75rem',
-                        fontWeight: 700,
-                        padding: '0.2rem 0.5rem',
-                        borderRadius: 'var(--ds-radius-sm)',
-                        backgroundColor: isCorrectAnswer ? 'var(--ds-success-bg)' : 'var(--ds-danger-bg)',
-                        color: isCorrectAnswer ? 'var(--ds-success)' : 'var(--ds-danger)',
-                        flexShrink: 0
-                      }}
-                    >
-                      {isCorrectAnswer ? '✓ Đúng' : `✗ Sai (Đáp án: ${q.correct_answer})`}
-                    </span>
-                  )}
-                </div>
-
-                {/* Question Stem */}
-                <p style={{ fontSize: '0.92rem', fontWeight: 600, color: 'var(--ds-text)', lineHeight: 1.5, margin: '0 0 0.85rem 0' }}>
-                  {q.stem || q.context_sentence}
-                </p>
-
-                {/* 4 Options */}
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
-                  {(['A', 'B', 'C', 'D']).map(optKey => {
-                    const optText = q.options?.[optKey];
-                    if (!optText) return null;
-
-                    const isOptSelected = userAns === optKey;
-                    const isRight = optKey === q.correct_answer;
-
-                    let optBg = 'var(--ds-card)';
-                    let optBorder = 'var(--ds-border)';
-                    let badgeBg = 'var(--ds-bg-elevated)';
-                    let badgeColor = 'var(--ds-text)';
-                    if (showFeedback) {
-                      if (isRight) {
-                        optBg = 'var(--ds-success-bg)';
-                        optBorder = 'var(--ds-success)';
-                        badgeBg = 'var(--ds-success)';
-                        badgeColor = 'var(--ds-text-on-accent)';
-                      } else if (isOptSelected && !isRight) {
-                        optBg = 'var(--ds-danger-bg)';
-                        optBorder = 'var(--ds-danger)';
-                        badgeBg = 'var(--ds-danger)';
-                        badgeColor = 'var(--ds-text-on-accent)';
-                      }
-                    } else if (isOptSelected) {
-                      optBg = 'var(--ds-accent-bg)';
-                      optBorder = 'var(--ds-accent)';
-                      badgeBg = 'var(--ds-accent)';
-                      badgeColor = 'var(--ds-text-on-accent)';
-                    }
-
-                    return (
-                      <button
-                        key={optKey}
-                        type="button"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          if (onSelectOption) onSelectOption(q.id, optKey);
-                          if (onQuestionClick) onQuestionClick(q.id);
-                        }}
-                        style={{
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'space-between',
-                          gap: '0.65rem',
-                          padding: '0.65rem 0.85rem',
-                          borderRadius: 'var(--ds-radius-md)',
-                          border: `1.5px solid ${optBorder}`,
-                          backgroundColor: optBg,
-                          textAlign: 'left',
-                          cursor: 'pointer',
-                          transition: 'all 0.15s ease'
-                        }}
-                      >
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
-                          <span
-                            style={{
-                              width: '24px',
-                              height: '24px',
-                              borderRadius: '4px',
-                              display: 'flex',
-                              alignItems: 'center',
-                              justifyContent: 'center',
-                              fontWeight: 800,
-                              fontSize: '0.75rem',
-                              backgroundColor: badgeBg,
-                              color: badgeColor,
-                              flexShrink: 0
-                            }}
-                          >
-                            {optKey}
-                          </span>
-                          <span style={{ fontSize: '0.88rem', color: 'var(--ds-text)', lineHeight: 1.4 }}>
-                            {optText}
-                          </span>
-                        </div>
-                        {showFeedback && isRight && (
-                          <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-success)', flexShrink: 0 }}>
-                            ✓ Đáp án đúng
-                          </span>
-                        )}
-                      </button>
-                    );
-                  })}
-                </div>
-
-                {/* Explanation & Evidence Box (Basic for Free Exam Review, Deep AI for VIP & Practice) */}
-                {showFeedback && (() => {
-                  const canSeeDeepAi = isVip || examMode === 'practice';
-                  const qCrowd = crowdStats?.[q.id];
-                  const showCrowd = Boolean(qCrowd && qCrowd.visible && qCrowd.attemptCount >= 20);
-                  const crowdWrongPct = showCrowd && userAns && qCrowd?.optionSelectionCounts?.[userAns]
-                    ? Math.round((qCrowd.optionSelectionCounts[userAns] / qCrowd.attemptCount) * 100)
-                    : null;
-                  return (
-                    <div
-                      style={{
-                        marginTop: '0.9rem',
-                        padding: '0.85rem 1rem',
-                        borderRadius: 'var(--ds-radius-md)',
-                        backgroundColor: 'var(--ds-bg-elevated)',
-                        border: '1px solid var(--ds-border)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '0.45rem',
-                        fontSize: '0.82rem',
-                        lineHeight: 1.55,
-                        color: 'var(--ds-text-secondary)'
-                      }}
-                    >
-                      <div className="toeic-flex-between" style={{ gap: '0.5rem', flexWrap: 'wrap' }}>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontWeight: 800, color: 'var(--ds-accent)', fontSize: '0.8rem' }}>
-                          <KitIcon name="bulb" size={13} />
-                          <span>{canSeeDeepAi ? 'Giải thích AI & Dẫn chứng' : 'Đáp án & Giải thích cơ bản'} (Câu #{q.number})</span>
-                        </span>
-                        <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center' }}>
-                          {showCrowd && qCrowd.correctRate !== null && (
-                            <ToeicBadge variant="muted" icon="chart">
-                              {qCrowd.correctRate}% làm đúng ({qCrowd.attemptCount} lượt{qCrowd.sampleTier === 'preliminary' ? ' • Sơ bộ' : ''})
-                            </ToeicBadge>
-                          )}
-                          {!canSeeDeepAi && (
-                            <ToeicBadge variant="warning">VIP AI Locked</ToeicBadge>
-                          )}
-                        </div>
-                      </div>
-
-                      {!isCorrectAnswer && crowdWrongPct !== null && crowdWrongPct > 0 && (
-                        <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.35rem', fontSize: '0.76rem', color: 'var(--ds-warning)', fontWeight: 700 }}>
-                          <KitIcon name="warning" size={13} style={{ flexShrink: 0, marginTop: '2px' }} />
-                          <span>Bẫy phổ biến: {crowdWrongPct}% học viên cũng chọn nhầm đáp án ({userAns}) ở câu này{qCrowd.sampleTier === 'preliminary' ? ' (dữ liệu sơ bộ)' : ''}.</span>
-                        </div>
-                      )}
-
-                      {(q.explanation_vi || correctAnalysis?.ai_feedback_vi) && (
-                        <div style={{ color: 'var(--ds-text)' }}>
-                          • Đáp án đúng <strong>({q.correct_answer})</strong>: {q.explanation_vi || correctAnalysis?.ai_feedback_vi}
-                        </div>
-                      )}
-
-                      {(ai.evidence_sentence_en || q.key_clue) && (
-                        <div
-                          style={{
-                            padding: '0.45rem 0.65rem',
-                            borderRadius: 'var(--ds-radius-sm)',
-                            backgroundColor: 'var(--ds-warning-bg)',
-                            borderLeft: '3px solid var(--ds-warning)',
-                            color: 'var(--ds-text)',
-                            fontSize: '0.8rem',
-                            display: 'flex',
-                            flexDirection: 'column',
-                            gap: '0.4rem'
-                          }}
-                        >
-                          <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.3rem' }}>
-                            <KitIcon name="pin" size={13} color="var(--ds-warning)" style={{ flexShrink: 0, marginTop: '2px' }} />
-                            <span><strong>Dẫn chứng:</strong> &ldquo;{ai.evidence_sentence_en || q.key_clue}&rdquo;</span>
-                          </div>
-                          {ai.evidence_sentence_en && (
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                handleJumpToEvidence(q.id);
-                              }}
-                              className="toeic-mobile-only-inline"
-                              style={{
-                                alignSelf: 'flex-start',
-                                display: 'inline-flex',
-                                alignItems: 'center',
-                                gap: '0.3rem',
-                                padding: '0.25rem 0.6rem',
-                                borderRadius: '6px',
-                                border: '1px solid var(--ds-warning-border)',
-                                backgroundColor: 'var(--ds-card)',
-                                color: 'var(--ds-warning)',
-                                fontSize: '0.74rem',
-                                fontWeight: 700,
-                                cursor: 'pointer'
-                              }}
-                            >
-                              <KitIcon name="search" size={12} />
-                              <span>Xem vị trí tô sáng trong bài đọc &rarr;</span>
-                            </button>
-                          )}
-                        </div>
-                      )}
-
-                      {canSeeDeepAi ? (
-                        <>
-                          {selectedAnalysis && !isCorrectAnswer && selectedAnalysis.ai_feedback_vi && (
-                            <div style={{ color: 'var(--ds-danger)', fontWeight: 600 }}>
-                              • Bẫy lỗi ở ({userAns}): {selectedAnalysis.ai_feedback_vi}
-                            </div>
-                          )}
-
-                          {Array.isArray(ai.solving_steps_vi) && ai.solving_steps_vi.length > 0 && (
-                            <div style={{ display: 'flex', flexDirection: 'column', gap: '0.2rem', marginTop: '0.15rem' }}>
-                              {ai.solving_steps_vi.map((step, sIdx) => (
-                                <div key={sIdx} style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)' }}>
-                                  {step}
-                                </div>
-                              ))}
-                            </div>
-                          )}
-
-                          {ai.micro_rule_formula_vi && (
-                            <div style={{ display: 'flex', alignItems: 'flex-start', gap: '0.3rem', fontSize: '0.78rem', color: 'var(--ds-text-muted)', borderTop: '1px dashed var(--ds-border)', paddingTop: '0.4rem', marginTop: '0.15rem' }}>
-                              <KitIcon name="ruler" size={13} color="var(--ds-accent)" style={{ flexShrink: 0, marginTop: '2px' }} />
-                              <span><strong>Mẹo / Công thức:</strong> {ai.micro_rule_formula_vi}</span>
-                            </div>
-                          )}
-                        </>
-                      ) : (
-                        <div
-                          style={{
-                            marginTop: '0.25rem',
-                            padding: '0.65rem 0.85rem',
-                            borderRadius: 'var(--ds-radius-sm)',
-                            border: '1px dashed var(--ds-warning)',
-                            backgroundColor: 'var(--ds-card)',
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'space-between',
-                            flexWrap: 'wrap',
-                            gap: '0.5rem'
-                          }}
-                        >
-                          <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.78rem', color: 'var(--ds-text-secondary)' }}>
-                            <KitIcon name="lock" size={13} color="var(--ds-warning)" />
-                            <span><strong>Phân tích bẫy lỗi AI &amp; Công thức xử lý nhanh</strong> cho dạng câu <em>{ai.primary_topic_name_vi || 'Đọc hiểu'}</em></span>
-                          </span>
-                          {onRequireVip && (
-                            <button
-                              type="button"
-                              onClick={(e) => {
-                                e.stopPropagation();
-                                onRequireVip();
-                              }}
-                              className="toeic-btn toeic-btn-primary"
-                              style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.74rem', padding: '0.3rem 0.7rem', fontWeight: 700 }}
-                            >
-                              <span>Mở Khóa VIP</span>
-                              <KitIcon name="sparkles" size={12} />
-                            </button>
-                          )}
-                        </div>
-                      )}
-                    </div>
-                  );
-                })()}
-              </div>
-            );
-          })}
-
-          {/* Set Bottom Navigation: Advance to Next Set */}
-          {activeSetIndex < passageSets.length - 1 && (
-            <div style={{ marginTop: '0.5rem', textAlign: 'right' }}>
-              <button
-                type="button"
-                onClick={() => {
-                  const nextIdx = activeSetIndex + 1;
-                  setActiveSetIndex(nextIdx);
-                  setActiveDocTab(0);
-                  if (passageSets[nextIdx]?.questions.length > 0 && onQuestionClick) {
-                    onQuestionClick(passageSets[nextIdx].questions[0].id);
-                  }
-                  window.scrollTo({ top: 120, behavior: 'smooth' });
-                }}
-                className="toeic-btn toeic-btn-primary"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.4rem',
-                  padding: '0.6rem 1.25rem',
-                  fontWeight: 800
-                }}
-              >
-                <span>Sang Đoạn Tiếp Theo ({passageSets[activeSetIndex + 1]?.label})</span>
-                <span>&rarr;</span>
-              </button>
-            </div>
-          )}
         </div>
-      </div>
-
-      {/* FLOATING QUICK-SWITCH PILL ON MOBILE/TABLET (< 1024px) */}
-      {mobileTab !== 'split' && (
-        <button
-          type="button"
-          onClick={() => setMobileTab(prev => (prev === 'passage' ? 'questions' : 'passage'))}
-          className="toeic-floating-mobile-switch"
-          style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}
-          aria-label={mobileTab === 'passage' ? 'Chuyển sang làm câu hỏi' : 'Quay lại đọc bài đọc'}
-        >
-          {mobileTab === 'passage' ? (
-            <>
-              <KitIcon name="question" size={14} />
-              <span>Câu Hỏi ({setQuestions.filter(q => Boolean(userAnswers[q.id])).length}/{setQuestions.length})</span>
-            </>
-          ) : (
-            <>
-              <KitIcon name="book" size={14} />
-              <span>Xem Bài Đọc</span>
-            </>
-          )}
-        </button>
       )}
-    </div>
+
+      {/* Rendered Document(s) */}
+      <div className="gp-passage-scroll-container" style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+        {isMultiDoc && viewLayout === "tabs"
+          ? renderSingleDocument(sortedPassages[activeDocTab] || sortedPassages[0], activeDocTab)
+          : sortedPassages.map((doc, idx) => renderSingleDocument(doc, idx))}
+      </div>
+    </section>
   );
 }

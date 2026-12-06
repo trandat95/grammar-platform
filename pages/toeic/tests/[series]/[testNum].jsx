@@ -4,6 +4,7 @@ import Head from 'next/head';
 import AppShell2026 from '../../../../components/ui-2026/AppShell2026';
 import { KitIcon, StatusDot } from '../../../../components/ui-2026/KitIcon';
 import SplitPassageReader from '../../../../components/toeic/SplitPassageReader';
+import RightSidebarQuestionPalette from '../../../../components/toeic/RightSidebarQuestionPalette';
 import SentenceXRayCard from '../../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../../components/toeic/ui';
 import ToeicGrammarBridgeCard from '../../../../components/toeic/ToeicGrammarBridgeCard';
@@ -42,6 +43,8 @@ export default function TestSimulationPage() {
   const [examSubmitted, setExamSubmitted] = useState(false);
   const [showUnansweredDrawer, setShowUnansweredDrawer] = useState(false);
   const [showQuestionGrid, setShowQuestionGrid] = useState(true);
+  const [flaggedIds, setFlaggedIds] = useState([]);
+  const handleToggleFlag = (id) => setFlaggedIds((prev) => (prev.includes(id) ? prev.filter((x) => x !== id) : [...prev, id]));
   const [gridFilter, setGridFilter] = useState('all'); // 'all' | 'unanswered' | 'wrong'
   const [questionTimings, setQuestionTimings] = useState({});
   const [clientAttemptId, setClientAttemptId] = useState(null);
@@ -576,156 +579,6 @@ export default function TestSimulationPage() {
                   )}
                 </div>
               </div>
-            )}
-
-            {/* UNIFIED FULL QUESTION NAVIGATOR GRID (101 - 200) */}
-            {examSessionMode && showQuestionGrid && !isLoading && !isVipLocked && !errorMsg && readingQuestions.length > 0 && (
-              <>
-                <div
-                  className="toeic-qgrid-backdrop"
-                  onClick={() => setShowQuestionGrid(false)}
-                  aria-hidden="true"
-                />
-                <div
-                  className="toeic-card toeic-qgrid-drawer-panel"
-                  style={{
-                    padding: '0.9rem 1rem',
-                    marginBottom: '1rem',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)'
-                  }}
-                >
-                  <div className="toeic-flex-between" style={{ flexWrap: 'wrap', gap: '0.6rem', marginBottom: '0.75rem' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
-                      <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.82rem', fontWeight: 800, color: 'var(--ds-text)' }}>
-                        <KitIcon name="hash" size={14} color="var(--ds-accent)" />
-                        <span>{questionRangeLabel}</span>
-                      </span>
-                      <div style={{ display: 'flex', gap: '0.55rem', flexWrap: 'wrap', fontSize: '0.72rem', color: 'var(--ds-text-muted)', alignItems: 'center' }}>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}><StatusDot tone="accent" size={8} /> Đã làm ({answeredCount})</span>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}><StatusDot tone="neutral" size={8} /> Chưa làm ({unansweredQuestions.length})</span>
-                        <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}><StatusDot tone="warning" size={8} /> Đang làm</span>
-                        {(examSubmitted || examSessionMode === 'practice') && (
-                          <>
-                            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', color: 'var(--ds-success)', fontWeight: 700 }}><StatusDot tone="success" size={8} /> Đúng</span>
-                            <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', color: 'var(--ds-danger)', fontWeight: 700 }}><StatusDot tone="danger" size={8} /> Sai</span>
-                          </>
-                        )}
-                      </div>
-                    </div>
-
-                    <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center', flexWrap: 'wrap' }}>
-                      {[
-                        { id: 'all', label: `Tất cả (${readingQuestions.length})` },
-                        { id: 'unanswered', label: `Chưa làm (${unansweredQuestions.length})` },
-                        ...(examSubmitted && examSummary ? [{ id: 'wrong', label: `Câu sai (${examSummary.wrongCount})` }] : []),
-                      ].map(f => (
-                        <button
-                          key={f.id}
-                          type="button"
-                          onClick={() => setGridFilter(f.id)}
-                          className={`toeic-target-chip ${gridFilter === f.id ? 'active' : ''}`}
-                          style={{ fontSize: '0.72rem', padding: '0.2rem 0.55rem' }}
-                        >
-                          {f.label}
-                        </button>
-                      ))}
-                      <button
-                        type="button"
-                        onClick={() => setShowQuestionGrid(false)}
-                        className="ge-show-mobile-only"
-                        style={{
-                          padding: '0.25rem 0.6rem',
-                          borderRadius: '8px',
-                          border: '1px solid var(--ds-border)',
-                          backgroundColor: 'var(--ds-bg-elevated)',
-                          color: 'var(--ds-text)',
-                          fontSize: '0.74rem',
-                          fontWeight: 700,
-                          cursor: 'pointer'
-                        }}
-                      >
-                        Đóng ✕
-                      </button>
-                    </div>
-                  </div>
-
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
-                  {[
-                    { label: 'Part 5 (101–130)', list: part5Questions },
-                    { label: 'Part 6 (131–146)', list: part6Questions },
-                    { label: 'Part 7 (147–200)', list: part7Questions },
-                  ].map(group => {
-                    const filtered = group.list.filter(q => {
-                      const ans = userAnswers[q.id];
-                      if (gridFilter === 'unanswered') return !ans;
-                      if (gridFilter === 'wrong') return Boolean(ans) && ans !== q.correct_answer;
-                      return true;
-                    });
-                    if (filtered.length === 0) return null;
-
-                    return (
-                      <div key={group.label} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.5rem', flexWrap: 'wrap' }}>
-                        <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)', minWidth: '102px', paddingTop: '0.25rem' }}>
-                          {group.label}:
-                        </span>
-                        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.28rem', flex: 1 }}>
-                          {filtered.map(q => {
-                            const ans = userAnswers[q.id];
-                            const isCur = q.id === activeQuestionId;
-                            const showGrade = examSubmitted || (examSessionMode === 'practice' && Boolean(ans));
-                            const isRight = ans && ans === q.correct_answer;
-
-                            let bg = 'var(--ds-bg-elevated)';
-                            let color = 'var(--ds-text-secondary)';
-                            let border = '1px solid var(--ds-border)';
-
-                            if (showGrade && ans) {
-                              bg = isRight ? 'var(--ds-success-bg)' : 'var(--ds-danger-bg)';
-                              color = isRight ? 'var(--ds-success)' : 'var(--ds-danger)';
-                              border = `1px solid ${isRight ? 'var(--ds-success)' : 'var(--ds-danger)'}`;
-                            } else if (ans) {
-                              bg = 'var(--ds-accent-bg)';
-                              color = 'var(--ds-accent)';
-                              border = '1px solid var(--ds-accent)';
-                            }
-
-                            if (isCur) {
-                              border = '2px solid var(--ds-accent)';
-                            }
-
-                            return (
-                              <button
-                                key={q.id}
-                                type="button"
-                                onClick={() => jumpToQuestion(q)}
-                                title={`Câu ${q.number}${ans ? ` • Đã chọn: ${ans}` : ' • Chưa làm'}`}
-                                className="toeic-qgrid-btn"
-                                style={{
-                                  minWidth: '34px',
-                                  height: '26px',
-                                  padding: '0 0.25rem',
-                                  borderRadius: 'var(--ds-radius-sm)',
-                                  fontSize: '0.7rem',
-                                  fontWeight: 800,
-                                  backgroundColor: bg,
-                                  color,
-                                  border,
-                                  cursor: 'pointer',
-                                  boxShadow: isCur ? '0 0 0 2px rgba(37,99,235,0.2)' : 'none'
-                                }}
-                              >
-                                {q.number}{ans ? `·${ans}` : ''}
-                              </button>
-                            );
-                          })}
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
-                </div>
-              </>
             )}
 
             {/* EXAM SCORE SUMMARY & AI CONVERSION FUNNEL (AFTER SUBMISSION) */}
@@ -1289,7 +1142,8 @@ export default function TestSimulationPage() {
                 </div>
               </div>
             ) : (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
+              <div className="gp-toeic-exam-workspace">
+                <div style={{ minWidth: 0, display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
 
                 {/* 1. PART 5 SECTION */}
                 {(activePart === 5 || activePart === 'all') && part5Questions.length > 0 && (
@@ -1509,6 +1363,21 @@ export default function TestSimulationPage() {
                   </div>
                 )}
 
+                </div>
+
+                <RightSidebarQuestionPalette
+                  questions={readingQuestions}
+                  answers={userAnswers}
+                  flaggedIds={flaggedIds}
+                  activeQuestionId={activeQuestionId}
+                  isSubmitted={examSubmitted || examSessionMode === 'practice'}
+                  formattedTime={examSessionMode === 'exam' ? formatTimer(examTimeLeftSec) : formatTimer(examElapsedSec)}
+                  isTimeLow={examSessionMode === 'exam' && examTimeLeftSec <= 300}
+                  onJumpToQuestion={(q) => jumpToQuestion(q)}
+                  onToggleFlag={handleToggleFlag}
+                  onSubmitExam={handleSubmitExam}
+                  isLight={isLight}
+                />
               </div>
             )}
           </div>

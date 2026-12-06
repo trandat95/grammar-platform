@@ -1,0 +1,75 @@
+/* Phase 21 — TOEIC Exam Studio 2.0 (Split-Screen Reading + Sticky Right Question Palette) */
+/* Strict Design Token discipline: 0 hardcoded hex colors */
+
+.gp-toeic-exam-workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 310px;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.gp-toeic-split-reader-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: 1.15rem;
+  align-items: start;
+}
+
+.gp-passage-scroll-container {
+  max-height: calc(100vh - 190px);
+  overflow-y: auto;
+  padding-right: 0.25rem;
+}
+
+.gp-right-palette-scroll::-webkit-scrollbar,
+.gp-passage-scroll-container::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.gp-right-palette-scroll::-webkit-scrollbar-thumb,
+.gp-passage-scroll-container::-webkit-scrollbar-thumb {
+  background: var(--ds-border);
+  border-radius: 999px;
+}
+
+.gp-keycap-btn {
+  transition: transform 0.12s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.gp-keycap-btn:hover {
+  transform: translateY(-1px);
+  border-color: var(--ds-accent);
+}
+
+.gp-keycap-btn:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 1200px) {
+  .gp-toeic-split-reader-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .gp-passage-scroll-container {
+    max-height: 48vh;
+  }
+}
+
+@media (max-width: 1023px) {
+  .gp-toeic-exam-workspace {
+    grid-template-columns: minmax(0, 1fr);
+    padding-bottom: 4.5rem;
+  }
+  .gp-toeic-right-sidebar {
+    display: none !important;
+  }
+  .gp-toeic-mobile-thumb-bar {
+    display: flex !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gp-keycap-btn {
+    transition: none;
+  }
+}
