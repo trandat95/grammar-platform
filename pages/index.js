@@ -9314,18 +9314,19 @@ export default function Home() {
               gap: "0.75rem",
             }}
           >
-            <nav aria-label="Liên kết thư viện học tập" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem 1.1rem" }}>
-              <a href="/ngu-phap" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>53 Bài Ngữ pháp</a>
-              <a href="/tu-vung-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>1.000 Từ vựng TOEIC</a>
-              <a href="/de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none" }}>20 Đề Mô phỏng</a>
-              <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bóc tách câu</a>
-              <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Top 15 Bẫy Ngữ pháp</a>
-              <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Lịch thi TOEIC</a>
-              <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bài viết</a>
-              <a href="/bang-gia" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Bảng giá VIP</a>
-              <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Về chúng tôi</a>
-              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Bảo mật</a>
-              <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Điều khoản</a>
+            <nav aria-label="Liên kết thư viện học tập" style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem 1rem", alignItems: "center" }}>
+              <a href="/ngu-phap" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>53 Bài Ngữ pháp</a>
+              <a href="/tu-vung-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>1.919 Từ vựng TOEIC</a>
+              <a href="/de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>40 Đề Mô phỏng</a>
+              <a href="/tro-choi-tieng-anh" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>5 Trò chơi Tiếng Anh</a>
+              <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bóc tách câu</a>
+              <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Top 15 Bẫy Ngữ pháp</a>
+              <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Lịch thi TOEIC</a>
+              <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bài viết</a>
+              <a href="/bang-gia" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảng giá VIP</a>
+              <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Về chúng tôi</a>
+              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật</a>
+              <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Điều khoản</a>
             </nav>
             <span>© 2026 GrammarPro.io.vn</span>
           </div>

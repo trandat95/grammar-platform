@@ -668,7 +668,7 @@ export default function GrammarGameArcadeHub({
       : "Tân Binh Đấu Trường";
 
   return (
-    <div style={{ maxWidth: "1020px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "1.35rem" }}>
+    <div style={{ width: "100%", maxWidth: "1020px", minWidth: 0, boxSizing: "border-box", margin: "0 auto", display: "flex", flexDirection: "column", gap: "1.35rem" }}>
       <style>{`
         @keyframes gpBuzzerPulse {
           0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55); transform: scale(1); }
@@ -703,6 +703,9 @@ export default function GrammarGameArcadeHub({
         @media (max-width: 768px) {
           .gp-arcade-deck-grid {
             display: flex;
+            width: 100%;
+            max-width: 100%;
+            box-sizing: border-box;
             overflow-x: auto;
             scroll-snap-type: x mandatory;
             padding-bottom: 0.35rem;

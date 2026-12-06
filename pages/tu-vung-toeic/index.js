@@ -93,7 +93,10 @@ export default function TuVungToeicHubPage({ hub }) {
                     href={`/tu-vung-toeic/${w.slug}`}
                     className="ds-focusable"
                     style={{
-                      padding: "0.25rem 0.6rem",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      minHeight: "36px",
+                      padding: "0.3rem 0.7rem",
                       borderRadius: "var(--ds-radius-md, 8px)",
                       backgroundColor: "var(--ds-bg-elevated)",
                       border: "1px solid var(--ds-border)",

@@ -175,7 +175,8 @@ export default function StudyChapterMap({
               onClick={() => setFilterMode(tab.id)}
               className="ds-focusable"
               style={{
-                padding: "0.3rem 0.6rem",
+                minHeight: "36px",
+                padding: "0.35rem 0.7rem",
                 borderRadius: "999px",
                 border: `1px solid ${active ? T.accent : T.border}`,
                 backgroundColor: active ? T.accentBg : T.bgElevated,

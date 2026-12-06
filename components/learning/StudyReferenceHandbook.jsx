@@ -21,6 +21,7 @@ export default function StudyReferenceHandbook({
   const safeSections = Array.isArray(sections) ? sections : [];
 
   const [openIndices, setOpenIndices] = useState(() => new Set([0]));
+  const [expandedRulesMap, setExpandedRulesMap] = useState({});
 
   const coreFormula = useMemo(() => {
     if (lesson?.formula) return lesson.formula;
@@ -208,7 +209,15 @@ export default function StudyReferenceHandbook({
 
             {isOpen && (
               <div style={{ padding: "1rem 1.1rem", display: "flex", flexDirection: "column", gap: "0.85rem" }}>
-                <AcademicSectionBody section={sec} isLight={isLight} onPlayAudio={onPlayAudio} />
+                <AcademicSectionBody
+                  sec={sec}
+                  secIdx={idx}
+                  lessonId={lesson?.id}
+                  isLight={isLight}
+                  expandedRulesMap={expandedRulesMap}
+                  setExpandedRulesMap={setExpandedRulesMap}
+                  playWordAudio={onPlayAudio}
+                />
 
                 {typeof onSwitchToQuest === "function" && (
                   <div

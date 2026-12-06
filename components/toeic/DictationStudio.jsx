@@ -296,7 +296,8 @@ export default function DictationStudio({
               type="button"
               onClick={() => setDictationMode('cloze')}
               style={{
-                padding: '0.25rem 0.65rem',
+                minHeight: '36px',
+                padding: '0.35rem 0.75rem',
                 borderRadius: '0.35rem',
                 fontSize: '0.75rem',
                 fontWeight: 700,
@@ -312,7 +313,8 @@ export default function DictationStudio({
               type="button"
               onClick={() => setDictationMode('full')}
               style={{
-                padding: '0.25rem 0.65rem',
+                minHeight: '36px',
+                padding: '0.35rem 0.75rem',
                 borderRadius: '0.35rem',
                 fontSize: '0.75rem',
                 fontWeight: 700,
