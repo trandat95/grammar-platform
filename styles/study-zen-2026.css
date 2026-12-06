@@ -1,0 +1,90 @@
+/* ==========================================================================
+ * Phase 18 (M18.1): Study Experience 2.0 — Zen Focus Mode & Mobile Fold Polish
+ * ========================================================================== */
+
+/* 1. Sticky safety: ensure ancestor containers never break position: sticky */
+.gp-study-sticky-safe {
+  overflow-x: clip !important;
+}
+
+/* 2. Compact 1-row 3-column Segmented Track Bar on Mobile (< 768px) */
+.gp-track-selector-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.65rem;
+}
+
+@media (max-width: 768px) {
+  .gp-track-selector-grid {
+    gap: 0.35rem;
+    padding: 0.25rem;
+    border-radius: 14px;
+    background: var(--ds-bg-elevated);
+    border: 1px solid var(--ds-border);
+  }
+
+  .gp-track-selector-btn {
+    padding: 0.45rem 0.4rem !important;
+    min-height: 44px !important;
+    border-radius: 10px !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    justify-content: center !important;
+    gap: 0.35rem !important;
+    text-align: center !important;
+  }
+
+  .gp-track-selector-desc,
+  .gp-track-selector-meta {
+    display: none !important;
+  }
+}
+
+/* 3. Zen Focus Mode: hide secondary sidebars & page clutter while running a Quest */
+body.gp-study-zen-focus .ge-sidebar,
+body.gp-study-zen-focus .ge-study-chapter-sidebar,
+body.gp-study-zen-focus .ge-study-mode-header {
+  display: none !important;
+}
+
+body.gp-study-zen-focus .gp-study-deck-shell {
+  max-width: 760px !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* 4. Tactile 3D Keycap & Floating Micro-XP Feedback */
+.gp-study-keycap {
+  border-bottom-width: 3px !important;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+.gp-study-keycap:active {
+  transform: translateY(2px);
+  border-bottom-width: 1px !important;
+}
+
+@keyframes gpFloatXp {
+  0% {
+    opacity: 0;
+    transform: translateY(6px) scale(0.92);
+  }
+  20% {
+    opacity: 1;
+    transform: translateY(-4px) scale(1.04);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-28px) scale(1);
+  }
+}
+
+.gp-float-xp-badge {
+  pointer-events: none;
+  animation: gpFloatXp 0.95s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gp-float-xp-badge {
+    animation: none;
+  }
+}

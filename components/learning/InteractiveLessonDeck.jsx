@@ -77,6 +77,7 @@ export default function InteractiveLessonDeck({
   const [completedQuest, setCompletedQuest] = useState(false);
   const [sfxMuted, setSfxMuted] = useState(() => questSfx.isMuted());
   const [isMobileViewport, setIsMobileViewport] = useState(false);
+  const [isZenFocus, setIsZenFocus] = useState(false);
 
   // M11.3: Commuter Pre-Check & Speed Blitz state
   const [preCheckPassedCount, setPreCheckPassedCount] = useState(0);
@@ -95,6 +96,15 @@ export default function InteractiveLessonDeck({
     window.addEventListener("resize", syncMob);
     return () => window.removeEventListener("resize", syncMob);
   }, []);
+
+  // M18.1: Zen Focus Mode body class sync + guaranteed cleanup on unmount
+  useEffect(() => {
+    if (typeof document === "undefined") return undefined;
+    document.body.classList.toggle("gp-study-zen-focus", isZenFocus);
+    return () => {
+      document.body.classList.remove("gp-study-zen-focus");
+    };
+  }, [isZenFocus]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -496,7 +506,10 @@ export default function InteractiveLessonDeck({
     isSummary30s || (isQuestionCard && cardResult?.isCorrect) ? "success" : "primary";
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+    <div
+      className="gp-study-deck-shell gp-study-sticky-safe"
+      style={{ display: "flex", flexDirection: "column", gap: "1rem" }}
+    >
       {/* 1. M11.3: Dedicated 3-Track Smart Entry Selector Header */}
       <TrackSelectorHeader
         track={track}
@@ -560,6 +573,30 @@ export default function InteractiveLessonDeck({
                 <span>Combo x{combo}</span>
               </span>
             )}
+            <button
+              type="button"
+              onClick={() => setIsZenFocus((prev) => !prev)}
+              aria-pressed={isZenFocus}
+              title={isZenFocus ? "Thoát chế độ Tập trung (Zen Focus)" : "Bật chế độ Tập trung (Zen Focus)"}
+              className="ds-focusable"
+              style={{
+                minHeight: "36px",
+                padding: "0.25rem 0.65rem",
+                borderRadius: "8px",
+                border: `1px solid ${isZenFocus ? T.accent : T.border}`,
+                backgroundColor: isZenFocus ? T.accentBg : T.bgElevated,
+                color: isZenFocus ? T.accent : T.textSecondary,
+                fontSize: "0.72rem",
+                fontWeight: 700,
+                cursor: "pointer",
+                display: "inline-flex",
+                alignItems: "center",
+                gap: "0.3rem",
+              }}
+            >
+              <KitIcon name="target" size={13} />
+              <span>{isZenFocus ? "Thoát tập trung" : "Tập trung"}</span>
+            </button>
             <button
               type="button"
               onClick={() => setSfxMuted(questSfx.toggleMute())}
@@ -1428,6 +1465,10 @@ export default function InteractiveLessonDeck({
           onPrimaryAction={handleNextCard}
           audioText={activeAudioText}
           onPlayAudio={onPlayAudio}
+          hideAudioButton={
+            activeCard?.type === CARD_TYPES.SIGNAL_SPOTTER ||
+            activeCard?.type === CARD_TYPES.AUDIO_CLOZE_BLITZ
+          }
           showOptionHints={Boolean(
             isQuestionCard &&
               !cardResult?.checked &&

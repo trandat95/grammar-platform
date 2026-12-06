@@ -9,6 +9,7 @@ import "../styles/design-system.css";
 import "../styles/design-system-2026.css";
 import "../styles/toeic-ui-2026.css";
 import "../styles/pastel-glass-2026.css";
+import "../styles/study-zen-2026.css";
 
 export default function MyApp({ Component, pageProps }) {
   const router = useRouter();

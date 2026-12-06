@@ -17,8 +17,10 @@ export default function QuestThumbActionBar({
   audioText = "",
   onPlayAudio,
   showOptionHints = false,
+  hideAudioButton = false,
 }) {
   const T = getThemeTokens(isLight);
+  const showAudioControl = !hideAudioButton && Boolean(audioText) && typeof onPlayAudio === "function";
 
   if (!isMobile) {
     return (
@@ -47,7 +49,7 @@ export default function QuestThumbActionBar({
         <span>
           <kbd style={kbdStyle(T)}>Enter</kbd> {canAdvance ? "Thẻ tiếp theo" : "Kiểm tra"}
         </span>
-        {audioText && typeof onPlayAudio === "function" && (
+        {showAudioControl && (
           <span>
             <kbd style={kbdStyle(T)}>Space</kbd> Nghe phát âm
           </span>
@@ -57,7 +59,7 @@ export default function QuestThumbActionBar({
   }
 
   // Mobile Sticky Thumb-Zone Action Bar
-  if (!canAdvance && !audioText) return null;
+  if (!canAdvance && !showAudioControl) return null;
 
   return (
     <div
@@ -75,7 +77,7 @@ export default function QuestThumbActionBar({
         gap: "0.5rem",
       }}
     >
-      {audioText && typeof onPlayAudio === "function" && (
+      {showAudioControl && (
         <button
           type="button"
           onClick={() => onPlayAudio(audioText)}

@@ -1,6 +1,7 @@
 import React from "react";
 import { getThemeTokens } from "../../../lib/tokens/design-tokens";
 import KitIcon from "../../ui-2026/KitIcon";
+import StudyTrackIcon3D from "./StudyTrackIcon3D";
 import { QUEST_TRACKS } from "../../../lib/learning/lesson-quest-builder";
 
 /**
@@ -21,11 +22,7 @@ export default function TrackSelectorHeader({
     <div
       role="tablist"
       aria-label="Chọn lộ trình học tương tác"
-      style={{
-        display: "grid",
-        gridTemplateColumns: "repeat(auto-fit, minmax(min(185px, 100%), 1fr))",
-        gap: "0.55rem",
-      }}
+      className="gp-track-selector-grid"
     >
       {QUEST_TRACKS.map((t) => {
         const isActive = track === t.id;
@@ -37,7 +34,7 @@ export default function TrackSelectorHeader({
             role="tab"
             aria-selected={isActive}
             onClick={() => onSelectTrack && onSelectTrack(t.id)}
-            className="ds-focusable"
+            className="ds-focusable gp-track-selector-btn"
             style={{
               textAlign: "left",
               minHeight: "64px",
@@ -68,7 +65,7 @@ export default function TrackSelectorHeader({
                 style={{
                   display: "inline-flex",
                   alignItems: "center",
-                  gap: "0.35rem",
+                  gap: "0.4rem",
                   fontSize: "0.82rem",
                   fontWeight: 800,
                   color: isActive
@@ -78,10 +75,12 @@ export default function TrackSelectorHeader({
                     : T.textHeading,
                 }}
               >
-                <KitIcon name={isLocked ? "lock" : t.icon} size={14} />
+                <StudyTrackIcon3D trackId={t.id} size={28} />
+                {isLocked && <KitIcon name="lock" size={12} />}
                 <span>{t.label}</span>
               </span>
               <span
+                className="gp-track-selector-meta"
                 style={{
                   fontSize: "0.66rem",
                   fontWeight: 700,
@@ -95,7 +94,7 @@ export default function TrackSelectorHeader({
                 {isLocked ? "VIP" : t.badge}
               </span>
             </div>
-            <span style={{ fontSize: "0.72rem", color: T.textMuted, lineHeight: 1.35 }}>
+            <span className="gp-track-selector-desc" style={{ fontSize: "0.72rem", color: T.textMuted, lineHeight: 1.35 }}>
               {t.subtitle}
             </span>
           </button>
