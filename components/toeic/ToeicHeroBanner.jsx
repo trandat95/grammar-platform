@@ -119,7 +119,7 @@ export default function ToeicHeroBanner({
             <svg width={compact ? "11" : "13"} height={compact ? "11" : "13"} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
               <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
             </svg>
-            GRAMMARPRO.IO.VN • TOEIC AI ADAPTIVE 2026
+            GRAMMARPRO.IO.VN • TOEIC AI ADAPTIVE 2026 – 2027
           </span>
         </div>
 
@@ -290,7 +290,31 @@ export default function ToeicHeroBanner({
                 <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
                 <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
               </svg>
-              Kho 20 Đề TOEIC New Format 2026
+              Kho 20 Đề TOEIC 2026
+            </span>
+          </Link>
+
+          <Link href="/toeic/new-2027" style={{ textDecoration: 'none' }}>
+            <span
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.4rem',
+                padding: compact ? '0.55rem 0.95rem' : '0.75rem 1.25rem',
+                borderRadius: '0.55rem',
+                backgroundColor: isLight ? 'var(--ds-accent-bg)' : 'rgba(56, 189, 248, 0.16)',
+                border: isLight ? '1.5px solid var(--ds-accent-border)' : '1.5px solid rgba(56, 189, 248, 0.45)',
+                color: 'var(--ds-accent)',
+                fontSize: compact ? '0.82rem' : '0.88rem',
+                fontWeight: 800,
+                cursor: 'pointer',
+                boxShadow: isLight ? '0 2px 6px rgba(37, 99, 235, 0.1)' : 'none',
+                backdropFilter: 'blur(4px)',
+                transition: 'background-color 0.15s ease'
+              }}
+            >
+              <KitIcon name="sparkles" size={compact ? 13 : 15} />
+              <span>Kho 20 Đề New TOEIC 2027</span>
             </span>
           </Link>
 
