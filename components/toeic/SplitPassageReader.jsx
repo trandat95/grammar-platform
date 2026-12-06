@@ -1,6 +1,7 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
+import { formatPassageToSemanticDocs } from '../../lib/toeic/passage-formatter';
 
 /**
  * SplitPassageReader Component (Milestone U5 & Post-Launch UI/UX Optimization)
@@ -139,6 +140,33 @@ export default function SplitPassageReader({
   const currentPassages = currentSet.passages || [];
   const setQuestions = currentSet.questions || [];
 
+  // Phase 22 (M22.1–M22.4): Unwrap OCR line breaks, split glued Double/Triple passages, and parse semantic structure
+  const formattedDocs = useMemo(() => {
+    const docs = [];
+    for (const p of currentPassages) {
+      const subDocs = formatPassageToSemanticDocs(p);
+      for (const sd of subDocs) {
+        docs.push({
+          ...sd,
+          id: `${p.id || 'doc'}_${docs.length}`,
+          rawType: p.type || '',
+        });
+      }
+    }
+    return docs;
+  }, [currentPassages]);
+
+  const safeDocTab = Math.min(activeDocTab, Math.max(0, formattedDocs.length - 1));
+
+  // Quick lookup of Part 6 / Part 7 question by number for interactive inline blank chips
+  const questionByNumber = useMemo(() => {
+    const map = new Map();
+    for (const q of setQuestions) {
+      if (q.number != null) map.set(Number(q.number), q);
+    }
+    return map;
+  }, [setQuestions]);
+
   const activeQuestion = setQuestions.find(q => q.id === activeQuestionId) || setQuestions[0] || null;
   const canShowEvidence = isReviewMode || (examMode === 'practice' && Boolean(userAnswers[activeQuestion?.id]));
   const evidenceSentence = canShowEvidence ? (activeQuestion?.ai_analysis?.evidence_sentence_en || null) : null;
@@ -173,45 +201,426 @@ export default function SplitPassageReader({
     }, 80);
   };
 
-  // Helper to render passage content with highlighted evidence
-  const renderPassageContent = (text) => {
-    if (!text) return null;
+  // Helper: render inline text with Part 6/7 blank chips AND synchronized Evidence Auto-Highlighting
+  const renderInlineSegment = (segmentText, keyPrefix = 'seg') => {
+    if (!segmentText) return null;
 
-    if (evidenceSentence && text.includes(evidenceSentence.trim())) {
-      const parts = text.split(evidenceSentence.trim());
+    // Match Part 6 blanks like [131], [131] -------, (131), ___131___ or Part 7 insertion slots like [1]..[4]
+    const BLANK_RE = /(\[(?:1[3-4]\d)\](?:\s*[-_—]{3,})?|\((?:1[3-4]\d)\)(?:\s*[-_—]{3,})?|_{2,}\s*(?:1[3-4]\d)\s*_{2,}|\[[1-4]\])/g;
+    const tokens = segmentText.split(BLANK_RE);
+    if (tokens.length === 1) return segmentText;
+
+    return tokens.map((tok, i) => {
+      const numMatch = tok.match(/(\d{1,3})/);
+      if (i % 2 === 1 && numMatch) {
+        const qNum = Number(numMatch[1]);
+        const matchedQ = questionByNumber.get(qNum);
+        const userAns = matchedQ ? userAnswers[matchedQ.id] : null;
+        const isFocusedBlank = matchedQ && (matchedQ.id === activeQuestionId || matchedQ.id === activeQuestion?.id);
+
+        if (matchedQ) {
+          return (
+            <button
+              key={`${keyPrefix}-b-${i}`}
+              type="button"
+              onClick={() => onQuestionClick && onQuestionClick(matchedQ.id)}
+              title={`Chuyển tới câu #${qNum}`}
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.2rem',
+                padding: '0.05rem 0.45rem',
+                margin: '0 0.15rem',
+                borderRadius: '6px',
+                border: `1.5px solid ${isFocusedBlank ? 'var(--ds-accent)' : userAns ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                backgroundColor: isFocusedBlank ? 'var(--ds-accent-bg)' : userAns ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                color: isFocusedBlank ? 'var(--ds-accent)' : userAns ? 'var(--ds-success)' : 'var(--ds-text)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontSize: '0.82em',
+                fontWeight: 800,
+                cursor: 'pointer',
+                verticalAlign: 'baseline',
+                lineHeight: 1.4,
+              }}
+            >
+              <span>{qNum}</span>
+              {userAns ? <span>: {userAns}</span> : <span style={{ opacity: 0.6 }}>•••</span>}
+            </button>
+          );
+        }
+
+        // Part 7 sentence-insertion slot [1]..[4]
+        return (
+          <span
+            key={`${keyPrefix}-s-${i}`}
+            style={{
+              display: 'inline-block',
+              padding: '0 0.35rem',
+              margin: '0 0.15rem',
+              borderRadius: '4px',
+              border: '1px solid var(--ds-accent)',
+              backgroundColor: 'var(--ds-accent-bg)',
+              color: 'var(--ds-accent)',
+              fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+              fontSize: '0.8em',
+              fontWeight: 800,
+              lineHeight: 1.4,
+            }}
+          >
+            {tok}
+          </span>
+        );
+      }
+      return <React.Fragment key={`${keyPrefix}-t-${i}`}>{tok}</React.Fragment>;
+    });
+  };
+
+  const renderInlineText = (text, keyPrefix = 'txt') => {
+    if (!text) return null;
+    const ev = evidenceSentence ? evidenceSentence.trim() : '';
+    if (ev && text.includes(ev)) {
+      const parts = text.split(ev);
       return (
-        <div
-          style={{
-            fontFamily: "'Merriweather', Georgia, serif",
-            fontSize: `${fontSize}px`,
-            lineHeight: 1.75,
-            whiteSpace: 'pre-line',
-            color: 'var(--ds-text)'
-          }}
-        >
-          {parts[0]}
+        <>
+          {renderInlineSegment(parts[0], `${keyPrefix}-pre`)}
           <mark
             className="toeic-evidence-highlight is-focused"
             title={`Dẫn chứng câu #${activeQuestion?.number || ''}`}
           >
-            {evidenceSentence.trim()}
+            {renderInlineSegment(ev, `${keyPrefix}-ev`)}
           </mark>
-          {parts.slice(1).join(evidenceSentence.trim())}
+          {renderInlineSegment(parts.slice(1).join(ev), `${keyPrefix}-post`)}
+        </>
+      );
+    }
+    return renderInlineSegment(text, keyPrefix);
+  };
+
+  // Render structured body blocks (paragraphs, bullets, subheadings, notes)
+  const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => (
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
+      {blocks.map((blk, idx) => {
+        if (blk.kind === 'subheading') {
+          return (
+            <div
+              key={idx}
+              style={{
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontWeight: 800,
+                fontSize: `${fontSize + 0.5}px`,
+                color: 'var(--ds-text)',
+                marginTop: idx > 0 ? '0.35rem' : 0,
+                lineHeight: 1.4,
+              }}
+            >
+              {renderInlineText(blk.text, `sub-${idx}`)}
+            </div>
+          );
+        }
+        if (blk.kind === 'bullet') {
+          return (
+            <div key={idx} style={{ display: 'flex', alignItems: 'flex-start', gap: '0.55rem', paddingLeft: '0.35rem' }}>
+              <span style={{ fontWeight: 800, color: 'var(--ds-accent)', flexShrink: 0, lineHeight: 1.75 }}>
+                {blk.marker === '-' || blk.marker === '*' ? '•' : blk.marker}
+              </span>
+              <div style={{ flex: 1 }}>{renderInlineText(blk.text, `bul-${idx}`)}</div>
+            </div>
+          );
+        }
+        if (blk.kind === 'note') {
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: '0.6rem 0.85rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                borderLeft: '3px solid var(--ds-warning)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                fontSize: `${Math.max(13, fontSize - 1)}px`,
+                lineHeight: 1.65,
+                color: 'var(--ds-text-secondary)',
+              }}
+            >
+              {renderInlineText(blk.text, `note-${idx}`)}
+            </div>
+          );
+        }
+        return (
+          <p key={idx} style={{ margin: 0 }}>
+            {renderInlineText(blk.text, `p-${idx}`)}
+          </p>
+        );
+      })}
+    </div>
+  );
+
+  // Phase 22 (M22.3 & M22.4): Semantic Document Renderer for all 8 TOEIC passage skins
+  const renderSemanticDocument = (doc) => {
+    if (!doc || !doc.parsed) return null;
+    const { parsed } = doc;
+    const speakerAccents = ['var(--ds-accent)', 'var(--ds-success)', 'var(--ds-warning)'];
+
+    // 1. ONLINE CHAT / TEXT-MESSAGE CHAIN
+    if (parsed.kind === 'chat') {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
+          {parsed.intro && (
+            <div
+              style={{
+                padding: '0.55rem 0.85rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                fontSize: `${Math.max(13, fontSize - 1)}px`,
+                fontWeight: 600,
+                color: 'var(--ds-text-secondary)',
+              }}
+            >
+              {renderInlineText(parsed.intro, 'chat-intro')}
+            </div>
+          )}
+          {parsed.turns.map((turn, idx) => {
+            const accent = speakerAccents[turn.speakerIndex % speakerAccents.length];
+            const isPrimary = turn.speakerIndex === 0;
+            return (
+              <div
+                key={idx}
+                style={{
+                  padding: '0.72rem 0.95rem',
+                  borderRadius: 'var(--ds-radius-md)',
+                  border: '1px solid var(--ds-border)',
+                  borderLeft: `3.5px solid ${accent}`,
+                  backgroundColor: isPrimary ? 'var(--ds-card)' : 'var(--ds-bg-elevated)',
+                }}
+              >
+                <div
+                  style={{
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    flexWrap: 'wrap',
+                    gap: '0.4rem',
+                    marginBottom: '0.35rem',
+                  }}
+                >
+                  <span style={{ fontWeight: 800, fontSize: '0.88rem', color: 'var(--ds-text)' }}>
+                    {turn.sender}
+                  </span>
+                  <span
+                    style={{
+                      fontSize: '0.72rem',
+                      fontWeight: 700,
+                      color: 'var(--ds-text-muted)',
+                      backgroundColor: 'var(--ds-bg-subtle)',
+                      padding: '0.12rem 0.48rem',
+                      borderRadius: '999px',
+                      fontVariantNumeric: 'tabular-nums',
+                    }}
+                  >
+                    {turn.time}
+                  </span>
+                </div>
+                <div
+                  style={{
+                    fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                    fontSize: `${fontSize}px`,
+                    lineHeight: 1.68,
+                    color: 'var(--ds-text)',
+                  }}
+                >
+                  {renderInlineText(turn.body, `chat-${idx}`)}
+                </div>
+              </div>
+            );
+          })}
         </div>
       );
     }
 
+    // 2. EMAIL / MEMO
+    if (parsed.kind === 'email') {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+          {parsed.headers && parsed.headers.length > 0 && (
+            <div
+              style={{
+                padding: '0.8rem 1rem',
+                borderRadius: 'var(--ds-radius-md)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                display: 'grid',
+                gridTemplateColumns: 'auto 1fr',
+                columnGap: '0.75rem',
+                rowGap: '0.35rem',
+                fontSize: `${Math.max(13, fontSize - 1)}px`,
+                lineHeight: 1.5,
+              }}
+            >
+              {parsed.headers.map((h, hi) => {
+                const isSubject = /^(subject|re)$/i.test(h.key);
+                return (
+                  <React.Fragment key={hi}>
+                    <span style={{ fontWeight: 800, color: 'var(--ds-text-secondary)', whiteSpace: 'nowrap' }}>
+                      {h.key}:
+                    </span>
+                    <span style={{ fontWeight: isSubject ? 800 : 500, color: 'var(--ds-text)', wordBreak: 'break-word' }}>
+                      {renderInlineText(h.value, `hdr-${hi}`)}
+                    </span>
+                  </React.Fragment>
+                );
+              })}
+            </div>
+          )}
+
+          {parsed.salutation && (
+            <div
+              style={{
+                fontFamily: "'Merriweather', Georgia, serif",
+                fontSize: `${fontSize}px`,
+                fontWeight: 700,
+                color: 'var(--ds-text)',
+              }}
+            >
+              {renderInlineText(parsed.salutation, 'email-sal')}
+            </div>
+          )}
+
+          {renderBodyBlocks(parsed.blocks)}
+
+          {parsed.signOffLines && parsed.signOffLines.length > 0 && (
+            <div
+              style={{
+                marginTop: '0.25rem',
+                paddingTop: '0.65rem',
+                borderTop: '1px dashed var(--ds-border-subtle)',
+                fontFamily: "'Merriweather', Georgia, serif",
+                fontSize: `${fontSize}px`,
+                lineHeight: 1.5,
+                color: 'var(--ds-text)',
+              }}
+            >
+              {parsed.signOffLines.map((line, si) => (
+                <div key={si} style={{ fontWeight: si === 1 ? 700 : 400, fontStyle: si === 0 ? 'italic' : 'normal' }}>
+                  {renderInlineText(line, `esign-${si}`)}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      );
+    }
+
+    // 3. BUSINESS LETTER
+    if (parsed.kind === 'letter') {
+      return (
+        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+          {parsed.letterheadLines && parsed.letterheadLines.length > 0 && (
+            <div
+              style={{
+                paddingBottom: '0.75rem',
+                borderBottom: '1px solid var(--ds-border-subtle)',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.18rem',
+              }}
+            >
+              {parsed.letterheadLines.map((line, li) => (
+                <div
+                  key={li}
+                  style={{
+                    fontFamily: li === 0 ? 'var(--ds-font-sans, system-ui, sans-serif)' : "'Merriweather', Georgia, serif",
+                    fontWeight: li === 0 ? 800 : 400,
+                    fontSize: li === 0 ? `${fontSize + 2}px` : `${Math.max(13, fontSize - 1)}px`,
+                    color: li === 0 ? 'var(--ds-text)' : 'var(--ds-text-secondary)',
+                    lineHeight: 1.45,
+                  }}
+                >
+                  {renderInlineText(line, `lh-${li}`)}
+                </div>
+              ))}
+            </div>
+          )}
+
+          {parsed.salutation && (
+            <div
+              style={{
+                fontFamily: "'Merriweather', Georgia, serif",
+                fontSize: `${fontSize}px`,
+                fontWeight: 700,
+                color: 'var(--ds-text)',
+              }}
+            >
+              {renderInlineText(parsed.salutation, 'let-sal')}
+            </div>
+          )}
+
+          {renderBodyBlocks(parsed.blocks)}
+
+          {parsed.signOffLines && parsed.signOffLines.length > 0 && (
+            <div
+              style={{
+                marginTop: '0.25rem',
+                paddingTop: '0.65rem',
+                borderTop: '1px dashed var(--ds-border-subtle)',
+                fontFamily: "'Merriweather', Georgia, serif",
+                fontSize: `${fontSize}px`,
+                lineHeight: 1.5,
+                color: 'var(--ds-text)',
+              }}
+            >
+              {parsed.signOffLines.map((line, si) => (
+                <div key={si} style={{ fontWeight: si === 1 ? 700 : 400, fontStyle: si === 0 ? 'italic' : 'normal' }}>
+                  {renderInlineText(line, `lsign-${si}`)}
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      );
+    }
+
+    // 4. GENERAL DOCUMENT (Article / Notice / Advertisement / Web Page / Table Doc)
     return (
-      <div
-        style={{
-          fontFamily: "'Merriweather', Georgia, serif",
-          fontSize: `${fontSize}px`,
-          lineHeight: 1.75,
-          whiteSpace: 'pre-line',
-          color: 'var(--ds-text)'
-        }}
-      >
-        {text}
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
+        {parsed.url && (
+          <div
+            style={{
+              padding: '0.4rem 0.75rem',
+              borderRadius: 'var(--ds-radius-sm)',
+              backgroundColor: 'var(--ds-bg-elevated)',
+              border: '1px solid var(--ds-border)',
+              fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
+              fontSize: '0.78rem',
+              color: 'var(--ds-accent)',
+              wordBreak: 'break-all',
+            }}
+          >
+            {parsed.url}
+          </div>
+        )}
+
+        {parsed.headline && (
+          <h4
+            style={{
+              margin: 0,
+              fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+              fontWeight: 800,
+              fontSize: `${fontSize + 2.5}px`,
+              lineHeight: 1.35,
+              color: 'var(--ds-text)',
+            }}
+          >
+            {renderInlineText(parsed.headline, 'doc-hl')}
+          </h4>
+        )}
+
+        {parsed.byline && (
+          <div style={{ fontSize: '0.82rem', fontStyle: 'italic', color: 'var(--ds-text-muted)', marginTop: '-0.3rem' }}>
+            {renderInlineText(parsed.byline, 'doc-by')}
+          </div>
+        )}
+
+        {renderBodyBlocks(parsed.blocks)}
       </div>
     );
   };
@@ -348,7 +757,7 @@ export default function SplitPassageReader({
             style={{ display: 'inline-flex', alignItems: 'center', justifyContent: 'center', gap: '0.25rem', padding: '0.38rem 0.25rem', fontSize: '0.76rem', whiteSpace: 'nowrap' }}
           >
             <KitIcon name="book" size={12} />
-            <span>Bài Đọc ({currentPassages.length})</span>
+            <span>Bài Đọc ({formattedDocs.length})</span>
           </button>
           <button
             type="button"
@@ -385,7 +794,13 @@ export default function SplitPassageReader({
           <div className="toeic-flex-between" style={{ paddingBottom: '0.85rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
               <ToeicBadge variant="primary">
-                {currentPassages.length > 1 ? `Bài đọc ${currentPassages.length} văn bản` : 'Bài đọc đơn'}
+                {formattedDocs.length === 2
+                  ? 'Bài đọc đôi (2 văn bản)'
+                  : formattedDocs.length === 3
+                    ? 'Bài đọc ba (3 văn bản)'
+                    : formattedDocs.length > 3
+                      ? `Bài đọc ${formattedDocs.length} văn bản`
+                      : 'Bài đọc đơn'}
               </ToeicBadge>
               <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
                 {currentSet.label}
@@ -436,7 +851,7 @@ export default function SplitPassageReader({
                 </button>
               </div>
 
-              {currentPassages.length > 1 && (
+              {formattedDocs.length > 1 && (
                 <div style={{ display: 'flex', gap: '0.25rem', padding: '0.2rem', backgroundColor: 'var(--ds-bg-elevated)', borderRadius: 'var(--ds-radius-sm)', border: '1px solid var(--ds-border)' }}>
                   <button
                     type="button"
@@ -476,39 +891,37 @@ export default function SplitPassageReader({
           </div>
 
           {/* DOCUMENT TABS (When Multi-Passages) */}
-          {currentPassages.length > 1 && viewMode === 'tabs' && (
+          {formattedDocs.length > 1 && viewMode === 'tabs' && (
             <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
-              {currentPassages.map((p, idx) => (
+              {formattedDocs.map((doc, idx) => (
                 <button
-                  key={p.id || idx}
+                  key={doc.id || idx}
                   type="button"
                   onClick={() => setActiveDocTab(idx)}
-                  className={`toeic-target-chip ${activeDocTab === idx ? 'active' : ''}`}
+                  className={`toeic-target-chip ${safeDocTab === idx ? 'active' : ''}`}
                   style={{ fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
                 >
-                  Văn bản {idx + 1} {p.type ? `(${p.type})` : ''}
+                  Văn bản {idx + 1}: {doc.skinLabelVi}
                 </button>
               ))}
             </div>
           )}
 
           {/* PASSAGE TEXT CONTENT */}
-          {currentPassages.length === 0 ? (
+          {formattedDocs.length === 0 ? (
             <div style={{ textAlign: 'center', padding: '2rem 1rem', color: 'var(--ds-text-muted)' }}>
               Đoạn văn đọc hiểu đang được nạp...
             </div>
           ) : viewMode === 'tabs' ? (
-            currentPassages[activeDocTab] && (
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {currentPassages[activeDocTab].type && (
-                  <div style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-text-muted)', letterSpacing: '0.04em' }}>
-                    Thể loại tài liệu: {currentPassages[activeDocTab].type}
-                  </div>
-                )}
+            formattedDocs[safeDocTab] && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+                <div style={{ fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', letterSpacing: '0.04em' }}>
+                  {formattedDocs[safeDocTab].skinLabelVi}
+                </div>
 
-                {/* Render ETS Table if present (AC-U5.3) */}
-                {currentPassages[activeDocTab].tables?.map((table, tIdx) => (
-                  <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.75rem 0' }}>
+                {/* Render Structured Table if present */}
+                {formattedDocs[safeDocTab].tables?.map((table, tIdx) => (
+                  <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.25rem 0' }}>
                     <table style={{ width: '100%', fontSize: '0.8rem', borderCollapse: 'collapse', textAlign: 'left' }}>
                       {table.headers && (
                         <thead style={{ backgroundColor: 'var(--ds-bg-elevated)' }}>
@@ -536,18 +949,46 @@ export default function SplitPassageReader({
                   </div>
                 ))}
 
-                {renderPassageContent(currentPassages[activeDocTab].text)}
+                {renderSemanticDocument(formattedDocs[safeDocTab])}
               </div>
             )
           ) : (
             // Stacked Cards Mode
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
-              {currentPassages.map((p, idx) => (
-                <div key={p.id || idx} style={{ padding: '1rem', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)' }}>
-                  <div style={{ fontSize: '0.8rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', marginBottom: '0.75rem' }}>
-                    Văn bản {idx + 1} {p.type ? `• ${p.type}` : ''}
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+              {formattedDocs.map((doc, idx) => (
+                <div key={doc.id || idx} style={{ padding: '1rem 1.1rem', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)' }}>
+                  <div style={{ fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', marginBottom: '0.75rem', paddingBottom: '0.45rem', borderBottom: '1px solid var(--ds-border-subtle)' }}>
+                    Văn bản {idx + 1} • {doc.skinLabelVi}
                   </div>
-                  {renderPassageContent(p.text)}
+                  {doc.tables?.map((table, tIdx) => (
+                    <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.5rem 0 0.85rem' }}>
+                      <table style={{ width: '100%', fontSize: '0.8rem', borderCollapse: 'collapse', textAlign: 'left' }}>
+                        {table.headers && (
+                          <thead style={{ backgroundColor: 'var(--ds-bg-elevated)' }}>
+                            <tr>
+                              {table.headers.map((h, hi) => (
+                                <th key={hi} style={{ padding: '0.6rem 0.8rem', fontWeight: 800, borderBottom: '1px solid var(--ds-border)', color: 'var(--ds-text)' }}>
+                                  {h}
+                                </th>
+                              ))}
+                            </tr>
+                          </thead>
+                        )}
+                        <tbody>
+                          {table.rows?.map((row, ri) => (
+                            <tr key={ri} style={{ borderBottom: '1px solid var(--ds-border-subtle)', backgroundColor: ri % 2 === 1 ? 'var(--ds-bg-elevated)' : 'transparent' }}>
+                              {row.map((cell, ci) => (
+                                <td key={ci} style={{ padding: '0.6rem 0.8rem', color: 'var(--ds-text)' }}>
+                                  {cell}
+                                </td>
+                              ))}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ))}
+                  {renderSemanticDocument(doc)}
                 </div>
               ))}
             </div>
