@@ -193,6 +193,54 @@ export default function SplitPassageReader({
 
   const safeDocTab = Math.min(activeDocTab, Math.max(0, formattedDocs.length - 1));
 
+  // Phase 22D: Official TOEIC direction line (e.g. "Questions 196–200 refer to the following e-mail, schedule, and form.")
+  const officialDirectionLine = useMemo(() => {
+    if (!formattedDocs || formattedDocs.length === 0) return '';
+    const SKIN_EN_LABELS = {
+      chat: 'online chat discussion',
+      email: 'e-mail',
+      memo: 'memo',
+      letter: 'letter',
+      webpage: 'Web page',
+      review: 'customer review',
+      notice: 'notice',
+      schedule: 'schedule',
+      form: 'form',
+      invoice: 'invoice',
+      table_doc: 'chart',
+      article: 'article',
+    };
+    const qRange = currentSet.label
+      ? currentSet.label.replace(/^Q/, '').replace('-', '–')
+      : '';
+    const docNames = formattedDocs.map((d) => SKIN_EN_LABELS[d.skin] || 'document');
+    let joined = docNames[0];
+    if (docNames.length === 2) joined = `${docNames[0]} and ${docNames[1]}`;
+    else if (docNames.length >= 3) joined = `${docNames.slice(0, -1).join(', ')}, and ${docNames[docNames.length - 1]}`;
+    return qRange
+      ? `Questions ${qRange} refer to the following ${joined}.`
+      : `Refer to the following ${joined}.`;
+  }, [formattedDocs, currentSet.label]);
+
+  // Phase 22D: Keyboard shortcuts 1 / 2 / 3 to switch instantly between Document 1, 2, 3 in Double/Triple Passages
+  useEffect(() => {
+    if (typeof window === 'undefined' || formattedDocs.length <= 1) return undefined;
+    const onKeyDown = (e) => {
+      if (e.ctrlKey || e.metaKey || e.altKey) return;
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) return;
+      if (e.key === '1' || e.key === '2' || e.key === '3') {
+        const targetIdx = Number(e.key) - 1;
+        if (targetIdx < formattedDocs.length) {
+          setActiveDocTab(targetIdx);
+          if (viewMode !== 'tabs') setViewMode('tabs');
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [formattedDocs.length, viewMode]);
+
   // Quick lookup of Part 6 / Part 7 question by number for interactive inline blank chips
   const questionByNumber = useMemo(() => {
     const map = new Map();
@@ -346,10 +394,14 @@ export default function SplitPassageReader({
     return renderInlineSegment(text, keyPrefix);
   };
 
-  // Render structured body blocks (paragraphs, bullets, subheadings, notes, navbars, schedules, courses, forms)
-  const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
-      {blocks.map((blk, idx) => {
+  // Render structured body blocks (paragraphs with ¶1/¶2 markers, bullets, subheadings, notes, navbars, schedules, courses, forms, tables)
+  const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => {
+    const proseCount = blocks.filter((b) => b.kind === 'paragraph').length;
+    let paraIndex = 0;
+
+    return (
+      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
+        {blocks.map((blk, idx) => {
         if (blk.kind === 'inline_table') {
           return (
             <div
@@ -636,14 +688,36 @@ export default function SplitPassageReader({
             </div>
           );
         }
+        paraIndex += 1;
         return (
-          <p key={idx} style={{ margin: 0 }}>
-            {renderInlineText(blk.text, `p-${idx}`)}
-          </p>
+          <div key={idx} style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem' }}>
+            {proseCount >= 2 && (
+              <span
+                aria-hidden="true"
+                title={`Đoạn ${paraIndex}`}
+                style={{
+                  fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                  fontSize: '0.68rem',
+                  fontWeight: 700,
+                  color: 'var(--ds-text-muted)',
+                  opacity: 0.65,
+                  userSelect: 'none',
+                  flexShrink: 0,
+                  minWidth: '18px',
+                }}
+              >
+                ¶{paraIndex}
+              </span>
+            )}
+            <p style={{ margin: 0, flex: 1 }}>
+              {renderInlineText(blk.text, `p-${idx}`)}
+            </p>
+          </div>
         );
       })}
     </div>
-  );
+    );
+  };
 
   // Phase 22 (M22.3 & M22.4): Semantic Document Renderer for all 8 TOEIC passage skins
   const renderSemanticDocument = (doc) => {
@@ -651,92 +725,154 @@ export default function SplitPassageReader({
     const { parsed } = doc;
     const speakerAccents = ['var(--ds-accent)', 'var(--ds-success)', 'var(--ds-warning)'];
 
-    // 1. ONLINE CHAT / TEXT-MESSAGE CHAIN
+    // 1. ONLINE CHAT / TEXT-MESSAGE CHAIN (Authentic Chat Window Frame)
     if (parsed.kind === 'chat') {
       return (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem' }}>
-          {parsed.intro && (
-            <div
-              style={{
-                padding: '0.55rem 0.85rem',
-                borderRadius: 'var(--ds-radius-sm)',
-                backgroundColor: 'var(--ds-bg-elevated)',
-                border: '1px solid var(--ds-border)',
-                fontSize: `${Math.max(13, fontSize - 1)}px`,
-                fontWeight: 600,
-                color: 'var(--ds-text-secondary)',
-              }}
-            >
-              {renderInlineText(parsed.intro, 'chat-intro')}
+        <div
+          style={{
+            borderRadius: 'var(--ds-radius-lg)',
+            border: '1px solid var(--ds-border)',
+            overflow: 'hidden',
+            backgroundColor: 'var(--ds-card)',
+          }}
+        >
+          {/* Authentic Chat Window Header Bar */}
+          <div
+            style={{
+              padding: '0.55rem 0.9rem',
+              backgroundColor: 'var(--ds-bg-elevated)',
+              borderBottom: '1px solid var(--ds-border)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '0.5rem',
+              flexWrap: 'wrap',
+              fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0 }}>
+              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: 'var(--ds-success)', flexShrink: 0 }} />
+              <span style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-text)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                {(parsed.speakers || []).join(', ') || 'Online Chat'}
+              </span>
             </div>
-          )}
-          {parsed.turns.map((turn, idx) => {
-            const accent = speakerAccents[turn.speakerIndex % speakerAccents.length];
-            const isPrimary = turn.speakerIndex === 0;
-            return (
+            <span style={{ fontSize: '0.7rem', fontWeight: 700, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>
+              {parsed.turns.length} tin nhắn
+            </span>
+          </div>
+
+          <div style={{ padding: '0.8rem', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+            {parsed.intro && (
               <div
-                key={idx}
                 style={{
-                  padding: '0.72rem 0.95rem',
-                  borderRadius: 'var(--ds-radius-md)',
+                  padding: '0.55rem 0.85rem',
+                  borderRadius: 'var(--ds-radius-sm)',
+                  backgroundColor: 'var(--ds-bg-elevated)',
                   border: '1px solid var(--ds-border)',
-                  borderLeft: `3.5px solid ${accent}`,
-                  backgroundColor: isPrimary ? 'var(--ds-card)' : 'var(--ds-bg-elevated)',
+                  fontSize: `${Math.max(13, fontSize - 1)}px`,
+                  fontWeight: 600,
+                  color: 'var(--ds-text-secondary)',
                 }}
               >
+                {renderInlineText(parsed.intro, 'chat-intro')}
+              </div>
+            )}
+            {parsed.turns.map((turn, idx) => {
+              const accent = speakerAccents[turn.speakerIndex % speakerAccents.length];
+              const isPrimary = turn.speakerIndex === 0;
+              return (
                 <div
+                  key={idx}
                   style={{
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    flexWrap: 'wrap',
-                    gap: '0.4rem',
-                    marginBottom: '0.35rem',
+                    padding: '0.7rem 0.9rem',
+                    borderRadius: 'var(--ds-radius-md)',
+                    border: '1px solid var(--ds-border)',
+                    borderLeft: `3.5px solid ${accent}`,
+                    backgroundColor: isPrimary ? 'var(--ds-card)' : 'var(--ds-bg-elevated)',
                   }}
                 >
-                  <span style={{ fontWeight: 800, fontSize: '0.88rem', color: 'var(--ds-text)' }}>
-                    {turn.sender}
-                  </span>
-                  <span
+                  <div
                     style={{
-                      fontSize: '0.72rem',
-                      fontWeight: 700,
-                      color: 'var(--ds-text-muted)',
-                      backgroundColor: 'var(--ds-bg-subtle)',
-                      padding: '0.12rem 0.48rem',
-                      borderRadius: '999px',
-                      fontVariantNumeric: 'tabular-nums',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'space-between',
+                      flexWrap: 'wrap',
+                      gap: '0.4rem',
+                      marginBottom: '0.32rem',
                     }}
                   >
-                    {turn.time}
-                  </span>
+                    <span style={{ fontWeight: 800, fontSize: '0.86rem', color: 'var(--ds-text)' }}>
+                      {turn.sender}
+                    </span>
+                    <span
+                      style={{
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                        color: 'var(--ds-text-muted)',
+                        backgroundColor: 'var(--ds-bg-subtle)',
+                        padding: '0.12rem 0.48rem',
+                        borderRadius: '999px',
+                        fontVariantNumeric: 'tabular-nums',
+                      }}
+                    >
+                      {turn.time}
+                    </span>
+                  </div>
+                  <div
+                    style={{
+                      fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                      fontSize: `${fontSize}px`,
+                      lineHeight: 1.68,
+                      color: 'var(--ds-text)',
+                    }}
+                  >
+                    {renderInlineText(turn.body, `chat-${idx}`)}
+                  </div>
                 </div>
-                <div
-                  style={{
-                    fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
-                    fontSize: `${fontSize}px`,
-                    lineHeight: 1.68,
-                    color: 'var(--ds-text)',
-                  }}
-                >
-                  {renderInlineText(turn.body, `chat-${idx}`)}
-                </div>
-              </div>
-            );
-          })}
+              );
+            })}
+          </div>
         </div>
       );
     }
 
-    // 2. EMAIL / MEMO
+    // 2. EMAIL / MEMO (Authentic Envelope / Memorandum Frame)
     if (parsed.kind === 'email') {
+      const isMemoDoc = doc.skin === 'memo';
       return (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+        <div
+          style={{
+            borderRadius: 'var(--ds-radius-md)',
+            border: '1px solid var(--ds-border)',
+            borderTop: `3.5px solid ${isMemoDoc ? 'var(--ds-warning)' : 'var(--ds-accent)'}`,
+            backgroundColor: 'var(--ds-card)',
+            padding: '1rem 1.1rem',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '0.85rem',
+          }}
+        >
+          {isMemoDoc && (
+            <div
+              style={{
+                textAlign: 'center',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontWeight: 900,
+                fontSize: '0.92rem',
+                letterSpacing: '0.18em',
+                color: 'var(--ds-text)',
+                paddingBottom: '0.45rem',
+                borderBottom: '2px solid var(--ds-border)',
+              }}
+            >
+              MEMORANDUM
+            </div>
+          )}
           {parsed.headers && parsed.headers.length > 0 && (
             <div
               style={{
-                padding: '0.8rem 1rem',
-                borderRadius: 'var(--ds-radius-md)',
+                padding: '0.75rem 0.95rem',
+                borderRadius: 'var(--ds-radius-sm)',
                 backgroundColor: 'var(--ds-bg-elevated)',
                 border: '1px solid var(--ds-border)',
                 display: 'grid',
@@ -801,10 +937,21 @@ export default function SplitPassageReader({
       );
     }
 
-    // 3. BUSINESS LETTER
+    // 3. BUSINESS LETTER (Authentic Stationery Frame)
     if (parsed.kind === 'letter') {
       return (
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
+        <div
+          style={{
+            borderRadius: 'var(--ds-radius-md)',
+            border: '1px solid var(--ds-border)',
+            borderTop: '3px solid var(--ds-text-secondary)',
+            backgroundColor: 'var(--ds-card)',
+            padding: '1.05rem 1.15rem',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '0.9rem',
+          }}
+        >
           {parsed.letterheadLines && parsed.letterheadLines.length > 0 && (
             <div
               style={{
@@ -870,48 +1017,104 @@ export default function SplitPassageReader({
       );
     }
 
-    // 4. GENERAL DOCUMENT (Article / Notice / Advertisement / Web Page / Table Doc)
+    // 4. GENERAL DOCUMENT (Authentic Frames for Web Page, Article, Notice/Ad, Schedule/Form/Invoice)
+    const isWebPage = doc.skin === 'webpage';
+    const isArticle = doc.skin === 'article';
+    const isNotice = doc.skin === 'notice';
+    const isStructuredFormOrTable = ['form', 'schedule', 'invoice', 'table_doc'].includes(doc.skin);
+
     return (
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
-        {parsed.url && (
+      <div
+        style={{
+          borderRadius: 'var(--ds-radius-md)',
+          border: isNotice ? '1.5px solid var(--ds-border)' : '1px solid var(--ds-border)',
+          borderTop: isArticle ? '3.5px double var(--ds-border)' : undefined,
+          backgroundColor: 'var(--ds-card)',
+          overflow: 'hidden',
+        }}
+      >
+        {/* Authentic Browser Window Bar for Web Pages */}
+        {isWebPage && (
           <div
             style={{
-              padding: '0.4rem 0.75rem',
-              borderRadius: 'var(--ds-radius-sm)',
+              padding: '0.45rem 0.75rem',
               backgroundColor: 'var(--ds-bg-elevated)',
-              border: '1px solid var(--ds-border)',
-              fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
-              fontSize: '0.78rem',
-              color: 'var(--ds-accent)',
-              wordBreak: 'break-all',
+              borderBottom: '1px solid var(--ds-border)',
+              display: 'flex',
+              alignItems: 'center',
+              gap: '0.55rem',
             }}
           >
-            {parsed.url}
+            <div style={{ display: 'flex', gap: '0.28rem', flexShrink: 0 }} aria-hidden="true">
+              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: 'var(--ds-border)' }} />
+              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: 'var(--ds-border)' }} />
+              <span style={{ width: '8px', height: '8px', borderRadius: '50%', backgroundColor: 'var(--ds-border)' }} />
+            </div>
+            <div
+              style={{
+                flex: 1,
+                minWidth: 0,
+                padding: '0.2rem 0.6rem',
+                borderRadius: '999px',
+                backgroundColor: 'var(--ds-card)',
+                border: '1px solid var(--ds-border-subtle)',
+                fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
+                fontSize: '0.74rem',
+                color: 'var(--ds-accent)',
+                overflow: 'hidden',
+                textOverflow: 'ellipsis',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              {parsed.url || 'https://www.web-portal.info'}
+            </div>
           </div>
         )}
 
-        {parsed.headline && (
-          <h4
-            style={{
-              margin: 0,
-              fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
-              fontWeight: 800,
-              fontSize: `${fontSize + 2.5}px`,
-              lineHeight: 1.35,
-              color: 'var(--ds-text)',
-            }}
-          >
-            {renderInlineText(parsed.headline, 'doc-hl')}
-          </h4>
-        )}
+        <div style={{ padding: '0.95rem 1.05rem', display: 'flex', flexDirection: 'column', gap: '0.8rem' }}>
+          {!isWebPage && parsed.url && (
+            <div
+              style={{
+                padding: '0.4rem 0.75rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                fontFamily: 'ui-monospace, SFMono-Regular, Menlo, monospace',
+                fontSize: '0.78rem',
+                color: 'var(--ds-accent)',
+                wordBreak: 'break-all',
+              }}
+            >
+              {parsed.url}
+            </div>
+          )}
 
-        {parsed.byline && (
-          <div style={{ fontSize: '0.82rem', fontStyle: 'italic', color: 'var(--ds-text-muted)', marginTop: '-0.3rem' }}>
-            {renderInlineText(parsed.byline, 'doc-by')}
-          </div>
-        )}
+          {parsed.headline && (
+            <h4
+              style={{
+                margin: 0,
+                fontFamily: isArticle ? "'Merriweather', Georgia, serif" : 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontWeight: 800,
+                fontSize: `${fontSize + (isArticle ? 3 : 2.2)}px`,
+                lineHeight: 1.35,
+                color: 'var(--ds-text)',
+                textAlign: isNotice && parsed.headline.length <= 58 ? 'center' : 'left',
+                paddingBottom: isNotice || isStructuredFormOrTable ? '0.5rem' : 0,
+                borderBottom: isNotice || isStructuredFormOrTable ? '1px solid var(--ds-border-subtle)' : 'none',
+              }}
+            >
+              {renderInlineText(parsed.headline, 'doc-hl')}
+            </h4>
+          )}
 
-        {renderBodyBlocks(parsed.blocks)}
+          {parsed.byline && (
+            <div style={{ fontSize: '0.82rem', fontStyle: 'italic', color: 'var(--ds-text-muted)', marginTop: '-0.3rem' }}>
+              {renderInlineText(parsed.byline, 'doc-by')}
+            </div>
+          )}
+
+          {renderBodyBlocks(parsed.blocks)}
+        </div>
       </div>
     );
   };
@@ -1290,18 +1493,51 @@ export default function SplitPassageReader({
             </div>
           )}
 
-          {/* DOCUMENT TABS (When Multi-Passages) */}
+          {/* OFFICIAL TOEIC DIRECTION BANNER */}
+          {officialDirectionLine && (
+            <div
+              style={{
+                fontFamily: "'Merriweather', Georgia, serif",
+                fontStyle: 'italic',
+                fontSize: '0.84rem',
+                fontWeight: 600,
+                color: 'var(--ds-text-secondary)',
+                marginBottom: '0.8rem',
+                paddingBottom: '0.55rem',
+                borderBottom: '1px dashed var(--ds-border-subtle)',
+              }}
+            >
+              {officialDirectionLine}
+            </div>
+          )}
+
+          {/* DOCUMENT TABS (When Multi-Passages — supports 1/2/3 keyboard shortcuts!) */}
           {formattedDocs.length > 1 && viewMode === 'tabs' && (
-            <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '0.5rem', marginBottom: '1rem', flexWrap: 'wrap', alignItems: 'center' }}>
               {formattedDocs.map((doc, idx) => (
                 <button
                   key={doc.id || idx}
                   type="button"
                   onClick={() => setActiveDocTab(idx)}
+                  title={`Phím tắt [${idx + 1}] để chuyển nhanh sang Văn bản ${idx + 1}`}
                   className={`toeic-target-chip ${safeDocTab === idx ? 'active' : ''}`}
-                  style={{ fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
+                  style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
                 >
-                  Văn bản {idx + 1}: {doc.skinLabelVi}
+                  <kbd
+                    className="ge-hide-mobile"
+                    style={{
+                      fontSize: '0.68rem',
+                      fontWeight: 800,
+                      padding: '0.05rem 0.32rem',
+                      borderRadius: '4px',
+                      border: '1px solid currentColor',
+                      opacity: 0.72,
+                      lineHeight: 1.2,
+                    }}
+                  >
+                    {idx + 1}
+                  </kbd>
+                  <span>Văn bản {idx + 1}: {doc.skinLabelVi}</span>
                 </button>
               ))}
             </div>
