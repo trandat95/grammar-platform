@@ -2,6 +2,7 @@ import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
 import { formatPassageSetToSemanticDocs } from '../../lib/toeic/passage-formatter';
+import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
 
 /**
  * SplitPassageReader Component (Milestone U5 & Post-Launch UI/UX Optimization)
@@ -34,8 +35,48 @@ export default function SplitPassageReader({
   const [mobileTab, setMobileTab] = useState('passage'); // 'passage' | 'questions' | 'split'
   const [fontSize, setFontSize] = useState(15); // px
   const [expandedExplanations, setExpandedExplanations] = useState({}); // { [questionId]: boolean }
+  const [dictLookup, setDictLookup] = useState(null); // { word, loading, data, saved, error }
   const passageContainerRef = useRef(null);
   const setStripRef = useRef(null);
+
+  const canUseReadingDict = examMode === 'practice' || isReviewMode;
+
+  const handlePassageDoubleClick = async () => {
+    if (!canUseReadingDict || typeof window === 'undefined') return;
+    const rawSel = window.getSelection ? window.getSelection().toString() : '';
+    const cleanWord = String(rawSel || '').trim().replace(/^[^a-zA-Z]+|[^a-zA-Z-]+$/g, '').toLowerCase();
+    if (!cleanWord || cleanWord.length < 2 || cleanWord.length > 32 || !/^[a-z][a-z-]*$/.test(cleanWord)) return;
+
+    setDictLookup({ word: cleanWord, loading: true, data: null, saved: false, error: null });
+    try {
+      const res = await fetch(`/api/dictionary?word=${encodeURIComponent(cleanWord)}`);
+      if (!res.ok) throw new Error('Không tra được từ này');
+      const data = await res.json();
+      setDictLookup({ word: cleanWord, loading: false, data, saved: false, error: null });
+    } catch {
+      setDictLookup({ word: cleanWord, loading: false, data: null, saved: false, error: 'Chưa tìm thấy nghĩa cho từ này.' });
+    }
+  };
+
+  const handleSaveDictFlashcard = () => {
+    if (!dictLookup?.word || !dictLookup?.data) return;
+    try {
+      queueLinkedFlashcards([
+        {
+          id: `dict_${dictLookup.word}`,
+          word: dictLookup.word,
+          meaning_vi: dictLookup.data.vietnamese || dictLookup.data.englishDefinition || '',
+          phonetic: dictLookup.data.phonetic || '',
+          part_of_speech: dictLookup.data.partOfSpeech || '',
+          example_en: dictLookup.data.examples?.[0] || '',
+          source: 'reading_double_click',
+        },
+      ]);
+      setDictLookup((prev) => (prev ? { ...prev, saved: true } : prev));
+    } catch {
+      // ignore storage errors
+    }
+  };
 
   // Group passages & questions into unified Passage Sets
   const passageSets = useMemo(() => {
@@ -1035,6 +1076,7 @@ export default function SplitPassageReader({
         {/* LEFT COLUMN: PASSAGES PANE (Sticky only on Desktop >= 1024px via CSS) */}
         <div
           ref={passageContainerRef}
+          onDoubleClick={handlePassageDoubleClick}
           className={`toeic-card toeic-passage-pane ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''} ${mobileTab === 'split' ? 'is-split-mobile' : ''}`}
           style={{
             padding: '1.15rem 1.25rem'
@@ -1059,6 +1101,11 @@ export default function SplitPassageReader({
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem', fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-warning)', backgroundColor: 'var(--ds-warning-bg)', padding: '0.2rem 0.5rem', borderRadius: 'var(--ds-radius-sm)' }}>
                   <KitIcon name="pin" size={12} />
                   <span>Đang soi dẫn chứng</span>
+                </span>
+              )}
+              {canUseReadingDict && !evidenceSentence && (
+                <span className="ge-hide-mobile" style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                  · Nhấp đúp từ để tra nghĩa
                 </span>
               )}
             </div>
@@ -1139,6 +1186,109 @@ export default function SplitPassageReader({
               )}
             </div>
           </div>
+
+          {/* INSTANT DOUBLE-CLICK DICTIONARY POPOVER (Practice / Review Mode only) */}
+          {canUseReadingDict && dictLookup && (
+            <div
+              role="region"
+              aria-label="Tra từ nhanh trong bài đọc"
+              style={{
+                marginBottom: '0.9rem',
+                padding: '0.75rem 0.95rem',
+                borderRadius: 'var(--ds-radius-md)',
+                border: '1.5px solid var(--ds-accent)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                boxShadow: 'var(--ds-shadow-sm)',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.35rem',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                  <span style={{ fontWeight: 800, fontSize: '0.96rem', color: 'var(--ds-accent)' }}>
+                    {dictLookup.word}
+                  </span>
+                  {dictLookup.data?.phonetic && (
+                    <span style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)', fontFamily: 'ui-monospace, monospace' }}>
+                      {dictLookup.data.phonetic}
+                    </span>
+                  )}
+                  {dictLookup.data?.partOfSpeech && (
+                    <ToeicBadge variant="muted">{dictLookup.data.partOfSpeech}</ToeicBadge>
+                  )}
+                </div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
+                  {dictLookup.data?.audioUrl && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        try { new Audio(dictLookup.data.audioUrl).play(); } catch {}
+                      }}
+                      title="Nghe phát âm"
+                      style={{
+                        padding: '0.2rem 0.5rem',
+                        borderRadius: 'var(--ds-radius-sm)',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-text)',
+                        fontSize: '0.74rem',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Nghe
+                    </button>
+                  )}
+                  {dictLookup.data && (
+                    <button
+                      type="button"
+                      disabled={dictLookup.saved}
+                      onClick={handleSaveDictFlashcard}
+                      style={{
+                        padding: '0.2rem 0.6rem',
+                        borderRadius: 'var(--ds-radius-sm)',
+                        border: `1px solid ${dictLookup.saved ? 'var(--ds-success)' : 'var(--ds-accent)'}`,
+                        backgroundColor: dictLookup.saved ? 'var(--ds-success-bg)' : 'var(--ds-accent-bg)',
+                        color: dictLookup.saved ? 'var(--ds-success)' : 'var(--ds-accent)',
+                        fontSize: '0.74rem',
+                        fontWeight: 800,
+                        cursor: dictLookup.saved ? 'default' : 'pointer',
+                      }}
+                    >
+                      {dictLookup.saved ? '✓ Đã lưu Flashcard' : '+ Lưu Flashcard'}
+                    </button>
+                  )}
+                  <button
+                    type="button"
+                    onClick={() => setDictLookup(null)}
+                    aria-label="Đóng tra từ"
+                    style={{
+                      padding: '0.18rem 0.48rem',
+                      borderRadius: 'var(--ds-radius-sm)',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-card)',
+                      color: 'var(--ds-text-muted)',
+                      fontSize: '0.75rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    ✕
+                  </button>
+                </div>
+              </div>
+              {dictLookup.loading ? (
+                <div style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)' }}>Đang tra nghĩa tiếng Việt...</div>
+              ) : dictLookup.error ? (
+                <div style={{ fontSize: '0.8rem', color: 'var(--ds-danger)' }}>{dictLookup.error}</div>
+              ) : (
+                <div style={{ fontSize: '0.84rem', color: 'var(--ds-text)', lineHeight: 1.5 }}>
+                  <strong>Nghĩa:</strong> {dictLookup.data?.vietnamese || dictLookup.data?.englishDefinition || 'Chưa có dữ liệu nghĩa.'}
+                </div>
+              )}
+            </div>
+          )}
 
           {/* DOCUMENT TABS (When Multi-Passages) */}
           {formattedDocs.length > 1 && viewMode === 'tabs' && (

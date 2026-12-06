@@ -550,7 +550,7 @@ export default function TestSimulationPage() {
                     }}
                   >
                     <KitIcon name="hash" size={13} />
-                    <span>Bảng <span className="ge-hide-mobile">Câu Hỏi </span>(101–200)</span>
+                    <span>{showQuestionGrid ? 'Mở rộng khung đọc' : 'Hiện bảng câu hỏi'}</span>
                   </button>
 
                   {examSessionMode === 'practice' && (
@@ -1148,7 +1148,7 @@ export default function TestSimulationPage() {
                 </div>
               </div>
             ) : (
-              <div className="gp-toeic-exam-workspace">
+              <div className="gp-toeic-exam-workspace" style={!showQuestionGrid ? { gridTemplateColumns: 'minmax(0, 1fr)' } : undefined}>
                 <div style={{ minWidth: 0, display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
 
                 {/* 1. PART 5 SECTION */}
@@ -1371,7 +1371,7 @@ export default function TestSimulationPage() {
 
                 </div>
 
-                <RightSidebarQuestionPalette
+                {showQuestionGrid && <RightSidebarQuestionPalette
                   questions={readingQuestions}
                   answers={userAnswers}
                   flaggedIds={flaggedIds}
@@ -1383,7 +1383,7 @@ export default function TestSimulationPage() {
                   onToggleFlag={handleToggleFlag}
                   onSubmitExam={handleSubmitExam}
                   isLight={isLight}
-                />
+                />}
               </div>
             )}
           </div>
