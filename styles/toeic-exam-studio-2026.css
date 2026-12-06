@@ -3,8 +3,8 @@
 
 .gp-toeic-exam-workspace {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) 310px;
-  gap: 1.25rem;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  gap: 1.15rem;
   align-items: start;
 }
 
