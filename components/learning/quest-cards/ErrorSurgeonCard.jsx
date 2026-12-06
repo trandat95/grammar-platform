@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import { getThemeTokens } from "../../../lib/tokens/design-tokens";
 import KitIcon from "../../ui-2026/KitIcon";
 import { questSfx } from "../../../lib/audio/quest-sfx";
@@ -21,6 +21,15 @@ export default function ErrorSurgeonCard({
   const [wrongTokenIdx, setWrongTokenIdx] = useState(null);
   const [selectedFix, setSelectedFix] = useState("");
   const [healed, setHealed] = useState(false);
+  const [showXpBurst, setShowXpBurst] = useState(false);
+
+  useEffect(() => {
+    setSelectedTokenIdx(null);
+    setWrongTokenIdx(null);
+    setSelectedFix("");
+    setHealed(false);
+    setShowXpBurst(false);
+  }, [card?.id]);
 
   if (!card || !Array.isArray(card.tokens)) return null;
 
@@ -47,6 +56,7 @@ export default function ErrorSurgeonCard({
     setSelectedFix(opt);
     if (opt === card.correctFix) {
       setHealed(true);
+      setShowXpBurst(true);
       questSfx.playCorrect(2);
       if (typeof onSuccess === "function") onSuccess();
     } else {
@@ -56,7 +66,29 @@ export default function ErrorSurgeonCard({
   };
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+    <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+      {showXpBurst && (
+        <div
+          aria-live="polite"
+          className="gp-float-xp-badge"
+          style={{
+            position: "absolute",
+            top: "-6px",
+            right: "8px",
+            zIndex: 10,
+            padding: "0.24rem 0.65rem",
+            borderRadius: "999px",
+            backgroundColor: T.successBg,
+            border: `1.5px solid ${T.success}`,
+            color: T.success,
+            fontSize: "0.8rem",
+            fontWeight: 900,
+            boxShadow: "0 6px 16px rgba(16, 185, 129, 0.22)",
+          }}
+        >
+          +5 XP ✨
+        </div>
+      )}
       <div>
         <div style={{ fontSize: "1.06rem", fontWeight: 800, color: T.textHeading }}>
           {card.title || "Phẫu thuật lỗi sai trong câu"}
@@ -111,7 +143,7 @@ export default function ErrorSurgeonCard({
               type="button"
               disabled={healed || wordFound}
               onClick={() => handleTapToken(idx)}
-              className="ds-focusable"
+              className={`ds-focusable gp-study-keycap ${isWrongTap ? "gp-study-shake" : ""}`}
               style={{
                 minHeight: "38px",
                 padding: "0.28rem 0.62rem",
@@ -154,7 +186,7 @@ export default function ErrorSurgeonCard({
                 key={opt}
                 type="button"
                 onClick={() => handlePickFix(opt)}
-                className="ds-focusable"
+                className={`ds-focusable gp-study-keycap ${isWrongPick ? "gp-study-shake" : ""}`}
                 style={{
                   minHeight: "44px",
                   padding: "0.5rem 0.85rem",

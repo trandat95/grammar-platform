@@ -36,11 +36,13 @@ export default function FormulaBuilderCard({
   const [placedIds, setPlacedIds] = useState([]);
   const [status, setStatus] = useState("idle"); // 'idle' | 'wrong' | 'correct'
   const [hintsUsed, setHintsUsed] = useState(0);
+  const [showXpBurst, setShowXpBurst] = useState(false);
 
   useEffect(() => {
     setPlacedIds([]);
     setStatus("idle");
     setHintsUsed(0);
+    setShowXpBurst(false);
   }, [card?.id]);
 
   const bankById = useMemo(() => {
@@ -99,8 +101,9 @@ export default function FormulaBuilderCard({
     );
     if (allMatch) {
       setStatus("correct");
+      setShowXpBurst(true);
       if (typeof onSuccess === "function") onSuccess({ hintsUsed });
-    } else {
+    }else {
       setStatus("wrong");
       if (typeof onWrong === "function") onWrong();
     }
@@ -124,7 +127,29 @@ export default function FormulaBuilderCard({
   const canCheck = placedItems.length === expected.length && status !== "correct";
 
   return (
-    <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+    <div style={{ position: "relative", display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+      {showXpBurst && (
+        <div
+          aria-live="polite"
+          className="gp-float-xp-badge"
+          style={{
+            position: "absolute",
+            top: "-6px",
+            right: "8px",
+            zIndex: 10,
+            padding: "0.24rem 0.65rem",
+            borderRadius: "999px",
+            backgroundColor: T.successBg,
+            border: `1.5px solid ${T.success}`,
+            color: T.success,
+            fontSize: "0.8rem",
+            fontWeight: 900,
+            boxShadow: "0 6px 16px rgba(16, 185, 129, 0.22)",
+          }}
+        >
+          +5 XP ✨
+        </div>
+      )}
       <div>
         <h2 style={{ margin: 0, fontSize: "1.12rem", fontWeight: 800, color: T.textHeading, lineHeight: 1.35 }}>
           {card.title || "Ghép đúng công thức ngữ pháp"}
@@ -168,12 +193,12 @@ export default function FormulaBuilderCard({
               status === "wrong" && expected[idx] && item.text !== expected[idx].text;
             return (
               <React.Fragment key={item.id}>
-                <button
-                  type="button"
-                  disabled={status === "correct"}
-                  onClick={() => handleRemovePlaced(idx)}
-                  title="Chạm để bỏ mảnh này"
-                  className="ds-focusable"
+                                  <button
+                    type="button"
+                    disabled={status === "correct"}
+                    onClick={() => handleRemovePlaced(idx)}
+                    title="Chạm để bỏ mảnh này"
+                    className={`ds-focusable gp-study-keycap ${isSlotWrong ? "gp-study-shake" : ""}`}
                   style={{
                     minHeight: "40px",
                     padding: "0.38rem 0.78rem",
@@ -211,7 +236,7 @@ export default function FormulaBuilderCard({
               type="button"
               disabled={isUsed || status === "correct"}
               onClick={() => handleTapBank(item)}
-              className="ds-focusable"
+              className="ds-focusable gp-study-keycap"
               style={{
                 minHeight: "42px",
                 padding: "0.4rem 0.85rem",
@@ -297,9 +322,33 @@ export default function FormulaBuilderCard({
                 gap: "0.3rem",
               }}
             >
-              <KitIcon name="bulb" size={14} />
-              <span>Gợi ý (+1 khối)</span>
+                          <KitIcon name="bulb" size={14}/>
+            <span>Gợi ý (+1 khối)</span>
+          </button>
+          {placedIds.length > 0 && (
+            <button
+              type="button"
+              onClick={() => {
+                questSfx.playTap();
+                setPlacedIds((prev) => prev.slice(0, -1));
+                if (status === "wrong") setStatus("idle");
+              }}
+              className="ds-focusable gp-study-keycap"
+              style={{
+                minHeight: "40px",
+                padding: "0.4rem 0.78rem",
+                borderRadius: "8px",
+                border: `1px solid ${T.border}`,
+                backgroundColor: T.bgElevated,
+                color: T.textHeading,
+                fontSize: "0.78rem",
+                fontWeight: 700,
+                cursor: "pointer",
+              }}
+            >
+              ↶ Hoàn tác
             </button>
+          )}
             {hintsUsed >= 1 && (
               <button
                 type="button"

@@ -56,11 +56,29 @@ body.gp-study-zen-focus .gp-study-deck-shell {
 /* 4. Tactile 3D Keycap & Floating Micro-XP Feedback */
 .gp-study-keycap {
   border-bottom-width: 3px !important;
-  transition: transform 0.12s ease, box-shadow 0.12s ease;
+  box-shadow: 0 2px 0 rgba(15, 23, 42, 0.08);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.14s ease;
 }
-.gp-study-keycap:active {
+.gp-study-keycap:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.1);
+}
+.gp-study-keycap:active:not(:disabled) {
   transform: translateY(2px);
   border-bottom-width: 1px !important;
+  box-shadow: none;
+}
+
+@keyframes gpStudyShake {
+  0%, 100% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  45% { transform: translateX(5px); }
+  70% { transform: translateX(-3px); }
+  85% { transform: translateX(3px); }
+}
+
+.gp-study-shake {
+  animation: gpStudyShake 0.34s ease-in-out;
 }
 
 @keyframes gpFloatXp {
