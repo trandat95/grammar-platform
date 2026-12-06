@@ -11,18 +11,18 @@ import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPay
 const DICTATION_SERIES_OPTIONS = [
   {
     id: 'ETS2026',
-    label: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến (540 Tracks)',
-    shortLabel: 'New TOEIC 2027 · Bộ 02',
+    label: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến (540 Tracks)',
+    shortLabel: 'TOEIC 2026 · Bộ 02',
   },
   {
     id: 'HACKER_2',
-    label: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+ (540 Tracks)',
-    shortLabel: 'New TOEIC 2027 · Bộ 03',
+    label: 'New TOEIC 2027 · Bộ 01 — Nâng Cao 750+ (540 Tracks)',
+    shortLabel: 'New TOEIC 2027 · Bộ 01',
   },
   {
     id: 'HACKER_3',
-    label: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+ (540 Tracks)',
-    shortLabel: 'New TOEIC 2027 · Bộ 04',
+    label: 'New TOEIC 2027 · Bộ 02 — Chinh Phục 850+ (540 Tracks)',
+    shortLabel: 'New TOEIC 2027 · Bộ 02',
   },
 ];
 

@@ -118,6 +118,7 @@ export default function AppShell2026({
   const currentPath = router.pathname || (typeof window !== "undefined" ? window.location.pathname : "");
   const activeToeicSub = toeicSubView || (
     currentPath.startsWith("/toeic/diagnostic") ? "diagnostic" :
+    currentPath.startsWith("/toeic/new-2027") ? "new2027" :
     currentPath.startsWith("/toeic/tests") ? "tests" :
     currentPath.startsWith("/toeic/dictation") ? "dictation" :
     (currentPath.startsWith("/toeic/mistakes") || currentPath.startsWith("/toeic/flashcards")) ? "srs" :
@@ -556,7 +557,17 @@ export default function AppShell2026({
               className={`ge-subnav-btn ds-focusable ${activeToeicSub === "tests" ? "is-active" : ""}`}
             >
               <KitIcon name="books" size={15} />
-              <span>20 Đề TOEIC New Format 2026</span>
+              <span>20 Đề TOEIC 2026</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeToeicSub === "new2027"}
+              onClick={() => handleToeicNav("/toeic/new-2027")}
+              className={`ge-subnav-btn ds-focusable ${activeToeicSub === "new2027" ? "is-active" : ""}`}
+            >
+              <KitIcon name="sparkles" size={15} />
+              <span>New TOEIC 2027</span>
             </button>
             <button
               type="button"
@@ -667,7 +678,10 @@ export default function AppShell2026({
                 TOEIC AI Hub
               </button>
               <button type="button" onClick={() => handleToeicNav("/toeic/tests")} className="ge-brand-footer-link">
-                20 Đề New Format 2026
+                20 Đề TOEIC 2026
+              </button>
+              <button type="button" onClick={() => handleToeicNav("/toeic/new-2027")} className="ge-brand-footer-link">
+                New TOEIC 2027
               </button>
               <button type="button" onClick={() => handleSelectHub("vip")} className="ge-brand-footer-link" style={{ color: "var(--ds-warning)", display: "inline-flex", alignItems: "center", gap: "4px" }}>
                 <KitIcon name="crown" size={13} />
@@ -690,7 +704,7 @@ export default function AppShell2026({
               </a>
             </div>
             <div style={{ fontSize: "0.72rem", color: "var(--ds-text-muted)", display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
-              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 20 Đề TOEIC New Format 2026</span>
+              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 40 Đề TOEIC 2026 &amp; New TOEIC 2027</span>
               <span className="ge-mobile-hide">•</span>
               <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
                 Zalo hỗ trợ: 0901 569 147

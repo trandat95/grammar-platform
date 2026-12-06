@@ -13,7 +13,7 @@ import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmart
 
 export default function TestsCatalogPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026' | 'HACKER_2' | 'HACKER_3'
+  const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026'
 
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
@@ -21,12 +21,10 @@ export default function TestsCatalogPage() {
 
   const tests = Array.from({ length: 10 }, (_, i) => i + 1);
   const SERIES_LABELS = {
-    ETS2024: 'New TOEIC 2027 · Bộ 01 — Chuẩn Nền Tảng',
-    ETS2026: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến',
-    HACKER_2: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+',
-    HACKER_3: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+',
+    ETS2024: 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
+    ETS2026: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
   };
-  const formatSeriesLabel = (s) => SERIES_LABELS[s] || 'New TOEIC 2027';
+  const formatSeriesLabel = (s) => SERIES_LABELS[s] || 'TOEIC 2026';
 
   const handleSelectView = (v) => {
     if (v === 'toeic') {
@@ -43,8 +41,8 @@ export default function TestsCatalogPage() {
   return (
     <>
       <Head>
-        <title>Ngân Hàng 40 Đề Thi New TOEIC 2027 (8.000 Câu) | GrammarPro.io.vn</title>
-        <meta name="description" content="Luyện trọn vẹn 40 đề thi New TOEIC 2027 (8.000 câu hỏi chia 4 bộ từ Chuẩn Nền Tảng đến Chinh Phục 850+) kèm chia đôi màn hình Split-Passage Reader." />
+        <title>Ngân Hàng 20 Đề Thi TOEIC New Format 2026 (4.000 Câu) | GrammarPro.io.vn</title>
+        <meta name="description" content="Luyện trọn vẹn 20 đề thi TOEIC New Format 2026 (4.000 câu hỏi chia 2 bộ Chuẩn Nền Tảng & Bám Sát Thực Chiến) kèm chia đôi màn hình Split-Passage Reader." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/tests" />
       </Head>
 
@@ -54,12 +52,12 @@ export default function TestsCatalogPage() {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="40 Đề Thi New TOEIC 2027"
+        currentChapterTitle="20 Đề Thi TOEIC New Format 2026"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container">
-            {/* BACK LINK */}
-            <div style={{ marginBottom: '1.25rem' }}>
+            {/* BACK LINK + SWITCH TO NEW TOEIC 2027 */}
+            <div className="toeic-flex-between" style={{ marginBottom: '1.25rem', flexWrap: 'wrap', gap: '0.6rem' }}>
               <Link
                 href="/toeic"
                 style={{
@@ -74,6 +72,26 @@ export default function TestsCatalogPage() {
               >
                 <span>&larr; Quay lại TOEIC Hub</span>
               </Link>
+
+              <Link
+                href="/toeic/new-2027"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.35rem',
+                  fontSize: '0.82rem',
+                  fontWeight: 700,
+                  color: 'var(--ds-accent)',
+                  textDecoration: 'none',
+                  padding: '0.35rem 0.75rem',
+                  borderRadius: '9999px',
+                  border: '1px solid var(--ds-accent-border)',
+                  backgroundColor: 'var(--ds-accent-bg)'
+                }}
+              >
+                <KitIcon name="sparkles" size={13} />
+                <span>Mở phân khu 20 Đề New TOEIC 2027 &rarr;</span>
+              </Link>
             </div>
 
             {/* HEADER HERO — Pastel Glass Mint + 3D Exam Sheet */}
@@ -82,15 +100,15 @@ export default function TestsCatalogPage() {
               <div className="ge-hero-banner-content ge-hero-banner-content--safe">
                 <span className="pg-fc-pill pg-fc-pill--mint" style={{ marginBottom: '0.5rem' }}>
                   <KitIcon name="book" size={13} />
-                  <span>New TOEIC 2027 • 40 Đề • 8.000 Câu</span>
+                  <span>TOEIC 2026 • 20 Đề • 4.000 Câu</span>
                 </span>
 
                 <h1 className="toeic-hero-title" style={{ margin: '0.25rem 0 0.4rem' }}>
-                  Ngân Hàng 40 Đề Thi New TOEIC 2027
+                  Luyện Đề TOEIC New Format 2026
                 </h1>
 
                 <p className="toeic-hero-desc" style={{ maxWidth: '580px', margin: '0 0 0.9rem' }}>
-                  4 bộ đề New TOEIC 2027 chuẩn hóa theo lộ trình từ Nền Tảng đến 850+ — chia đôi màn hình đọc hiểu, tự bôi vàng dẫn chứng &amp; soi cấu trúc X-Ray 2.0.
+                  20 đề nền tảng và thực chiến chuẩn 2026 — chia đôi màn hình đọc hiểu, tự bôi vàng dẫn chứng &amp; soi cấu trúc X-Ray 2.0.
                 </p>
 
                 {/* SERIES SWITCHER TABS */}
@@ -108,23 +126,7 @@ export default function TestsCatalogPage() {
                     icon="headphones"
                     onClick={() => setSelectedSeries('ETS2026')}
                   >
-                    Bộ 02 — Bám Sát Thực Chiến (Test 01–10)
-                  </ToeicButton>
-
-                  <ToeicButton
-                    variant={selectedSeries === 'HACKER_2' ? 'primary' : 'secondary'}
-                    icon="target"
-                    onClick={() => setSelectedSeries('HACKER_2')}
-                  >
-                    Bộ 03 — Nâng Cao 750+ (Test 01–10)
-                  </ToeicButton>
-
-                  <ToeicButton
-                    variant={selectedSeries === 'HACKER_3' ? 'primary' : 'secondary'}
-                    icon="trophy"
-                    onClick={() => setSelectedSeries('HACKER_3')}
-                  >
-                    Bộ 04 — Chinh Phục 850+ (Test 01–10)
+                    Bộ 02 — Bám Sát Thực Chiến (Test 01–10 • 540 Tracks)
                   </ToeicButton>
                 </div>
               </div>
@@ -133,10 +135,7 @@ export default function TestsCatalogPage() {
             {/* TESTS BENTO GRID (Milestone U5.4 / AC-U5.4 & E7.2 Locked Progression) */}
             <div className="toeic-grid-3">
               {tests.map(num => {
-                const isFreeTest =
-                  (selectedSeries === 'ETS2024' && num <= 2) ||
-                  (selectedSeries === 'HACKER_2' && num === 1) ||
-                  (selectedSeries === 'HACKER_3' && num === 1);
+                const isFreeTest = selectedSeries === 'ETS2024' && num <= 2;
                 const canAccess = isVip || isFreeTest;
                 const difficultyText = num <= 3 ? 'Độ khó: Tiêu chuẩn' : num <= 7 ? 'Độ khó: Nâng cao' : 'Độ khó: Chinh phục 850+';
                 const difficultyBadge = num <= 3 ? 'success' : num <= 7 ? 'primary' : 'warning';

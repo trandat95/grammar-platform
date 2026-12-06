@@ -115,17 +115,32 @@ export default function ToeicHubPage() {
     },
     {
       id: 'tests',
-      title: 'Kho 40 Đề New TOEIC 2027',
-      desc: '8.000 câu chia 4 bộ từ Chuẩn Nền Tảng đến Chinh Phục 850+, chia đôi màn hình bài đọc & tự bôi vàng dẫn chứng.',
-      badge: '40 Đề • 8.000 Câu',
+      title: 'Kho 20 Đề TOEIC 2026',
+      desc: '4.000 câu chuẩn nền tảng & bám sát thực chiến, chia đôi màn hình bài đọc & tự bôi vàng dẫn chứng.',
+      badge: '20 Đề • 4.000 Câu',
       badgeVariant: 'warning',
-      cta: 'Chọn Đề Thi',
+      cta: 'Vào Đề 2026',
       href: '/toeic/tests',
-      stats: 'New TOEIC 2027',
+      stats: 'TOEIC 2026',
       icon: (
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
           <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
           <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
+        </svg>
+      )
+    },
+    {
+      id: 'new2027',
+      title: 'Phân Khu New TOEIC 2027 (750+ / 850+)',
+      desc: '20 đề chuyên sâu bứt phá 750+ & 850+ (4.000 câu mới), liên kết trực tiếp Flashcard 3D & X-Ray 2.0.',
+      badge: 'Mới • 20 Đề • 4.000 Câu',
+      badgeVariant: 'primary',
+      cta: 'Vào New TOEIC 2027',
+      href: '/toeic/new-2027',
+      stats: 'New TOEIC 2027',
+      icon: (
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
         </svg>
       )
     },
@@ -238,7 +253,7 @@ export default function ToeicHubPage() {
                         ? 'toeic-diag'
                         : fc.id === 'practice'
                         ? 'toeic-xray'
-                        : fc.id === 'tests'
+                        : fc.id === 'tests' || fc.id === 'new2027'
                         ? 'toeic-tests'
                         : 'toeic-dictation';
                     return (

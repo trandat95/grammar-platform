@@ -16,13 +16,15 @@ import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-st
 export default function TestSimulationPage() {
   const router = useRouter();
   const { series = 'ETS2024', testNum = '1', mode = 'full' } = router.query;
+  const normalizedSeries = String(series).toUpperCase();
+  const isNew2027Series = normalizedSeries === 'HACKER_2' || normalizedSeries === 'HACKER_3';
   const SERIES_LABELS = {
-    ETS2024: 'New TOEIC 2027 · Bộ 01 — Chuẩn Nền Tảng',
-    ETS2026: 'New TOEIC 2027 · Bộ 02 — Bám Sát Thực Chiến',
-    HACKER_2: 'New TOEIC 2027 · Bộ 03 — Nâng Cao 750+',
-    HACKER_3: 'New TOEIC 2027 · Bộ 04 — Chinh Phục 850+',
+    ETS2024: 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
+    ETS2026: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
+    HACKER_2: 'New TOEIC 2027 · Bộ 01 — Nâng Cao 750+',
+    HACKER_3: 'New TOEIC 2027 · Bộ 02 — Chinh Phục 850+',
   };
-  const seriesLabel = SERIES_LABELS[String(series).toUpperCase()] || 'New TOEIC 2027';
+  const seriesLabel = SERIES_LABELS[normalizedSeries] || 'TOEIC 2026';
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const [testData, setTestData] = useState(null);
   const [activePart, setActivePart] = useState(5); // 5 | 6 | 7 | 'all'
@@ -400,7 +402,7 @@ export default function TestSimulationPage() {
 
       <AppShell2026
         activeView="toeic"
-        toeicSubView="tests"
+        toeicSubView={isNew2027Series ? 'new2027' : 'tests'}
         onSelectView={(v) => {
           if (v === 'toeic') {
             if (typeof window !== 'undefined' && window.location.pathname !== '/toeic') {
@@ -421,7 +423,7 @@ export default function TestSimulationPage() {
             {/* TOP BREADCRUMB ROW */}
             <div className="toeic-flex-between" style={{ marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
               <a
-                href="/toeic/tests"
+                href={isNew2027Series ? '/toeic/new-2027' : '/toeic/tests'}
                 style={{
                   display: 'inline-flex',
                   alignItems: 'center',
@@ -1181,7 +1183,7 @@ export default function TestSimulationPage() {
                   </ToeicButton>
 
                   <a
-                    href="/toeic/tests"
+                    href={isNew2027Series ? '/toeic/new-2027' : '/toeic/tests'}
                     className="toeic-btn toeic-btn-secondary"
                     style={{ padding: '0.75rem 1.25rem', fontWeight: 700 }}
                   >
@@ -1193,7 +1195,7 @@ export default function TestSimulationPage() {
               <div className="toeic-card" style={{ textAlign: 'center', padding: '2rem', border: '1px solid var(--ds-danger-border)', backgroundColor: 'var(--ds-danger-bg)' }}>
                 <p style={{ fontSize: '0.9rem', fontWeight: 800, color: 'var(--ds-danger)', marginBottom: '1rem' }}>{errorMsg}</p>
                 <a
-                  href="/toeic/tests"
+                  href={isNew2027Series ? '/toeic/new-2027' : '/toeic/tests'}
                   className="toeic-btn toeic-btn-primary"
                 >
                   Quay Lại
