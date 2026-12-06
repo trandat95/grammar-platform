@@ -8415,6 +8415,9 @@ export default function Home() {
             />
           )}
 
+          {/* Only render Standard Quiz & its sticky Focus bar when Quiz Chuẩn (null) is active */}
+          {activePracticeArenaMode === null && (
+            <>
           {/* Score Banner when Submitted */}
               {quizSubmitted && quizResults && (
                 <div
@@ -8930,6 +8933,8 @@ export default function Home() {
                   </button>
                 </div>
               )}
+            </>
+          )}
             </div>
           </div>
         )}
