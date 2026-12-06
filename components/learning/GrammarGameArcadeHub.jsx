@@ -109,36 +109,42 @@ const TRAP_SPOTTER_5S = [
   {
     id: "ts5_1",
     sentence: "Although the severe storm warning, all flights departed on time.",
+    trapPhrase: "Although",
     isGrammaticallyCorrect: false,
     correction: "Sai! Sau 'Although' phải là mệnh đề (S + V). Cụm danh từ phải dùng 'Despite'.",
   },
   {
     id: "ts5_2",
     sentence: "The list of approved vendors has been sent to the accounting department.",
+    trapPhrase: "has been sent",
     isGrammaticallyCorrect: true,
     correction: "Đúng! Chủ ngữ chính là 'The list' (số ít) nên chia 'has been sent' hoàn toàn chuẩn.",
   },
   {
     id: "ts5_3",
     sentence: "We will notify all clients as soon as the shipment will arrive at the port.",
+    trapPhrase: "will arrive",
     isGrammaticallyCorrect: false,
     correction: "Sai! Mệnh đề thời gian 'as soon as' dùng Hiện tại đơn ('arrives'), cấm dùng 'will'.",
   },
   {
     id: "ts5_4",
     sentence: "We hired a consultant whose expertise in logistics saved us twenty percent.",
+    trapPhrase: "whose expertise",
     isGrammaticallyCorrect: true,
     correction: "Đúng! Đại từ quan hệ sở hữu 'whose + danh từ expertise' chính xác.",
   },
   {
     id: "ts5_5",
     sentence: "Investors were deeply impressing by the company's rapid revenue growth.",
+    trapPhrase: "impressing",
     isGrammaticallyCorrect: false,
     correction: "Sai! Diễn tả cảm xúc bị tác động của con người phải dùng tính từ đuôi -ed ('impressed').",
   },
   {
     id: "ts5_6",
     sentence: "By the end of next week, our team will have finalized the Q4 budget.",
+    trapPhrase: "will have finalized",
     isGrammaticallyCorrect: true,
     correction: "Đúng! Dấu hiệu 'By + mốc tương lai' đi với Tương lai hoàn thành 'will have finalized'.",
   },
@@ -191,6 +197,7 @@ export const ARCADE_GAMES_META = [
   {
     id: "pvp_buzzer",
     icon: "⚔️",
+    icon3d: "/assets/arcade/arcade-pvp-buzzer.png",
     title: "PK Cướp Ghế 1v1",
     badge: "ĐỐI KHÁNG HOT",
     accentTone: "amber",
@@ -200,6 +207,7 @@ export const ARCADE_GAMES_META = [
   {
     id: "streak_tower",
     icon: "🔥",
+    icon3d: "/assets/arcade/arcade-streak-tower.png",
     title: "Leo Tháp Chuỗi Thắng",
     badge: "KỶ LỤC BXH",
     accentTone: "rose",
@@ -209,6 +217,7 @@ export const ARCADE_GAMES_META = [
   {
     id: "syntax_rush",
     icon: "🧩",
+    icon3d: "/assets/arcade/arcade-syntax-rush.png",
     title: "Xếp Hình Cú Pháp",
     badge: "GHÉP CÂU",
     accentTone: "sky",
@@ -218,6 +227,7 @@ export const ARCADE_GAMES_META = [
   {
     id: "trap_spotter_5s",
     icon: "🕵️",
+    icon3d: "/assets/arcade/arcade-trap-spotter.png",
     title: "Săn Bẫy 5 Giây",
     badge: "PHẢN XẠ 5S",
     accentTone: "lavender",
@@ -227,6 +237,7 @@ export const ARCADE_GAMES_META = [
   {
     id: "collocation_wheel",
     icon: "🎡",
+    icon3d: "/assets/arcade/arcade-collocation-wheel.png",
     title: "Vòng Quay Collocation",
     badge: "TỪ VỰNG TOEIC",
     accentTone: "mint",
@@ -238,9 +249,43 @@ export const ARCADE_GAMES_META = [
 const STREAK_RECORD_KEY = "gp_game_endless_streak_v1";
 const ARCADE_WINS_KEY = "gp_game_pvp_wins_v1";
 
+function ArcadeIcon3D({ src, fallback, alt, size = 44 }) {
+  const [imgErr, setImgErr] = useState(false);
+  if (!src || imgErr) {
+    return <span style={{ fontSize: Math.round(size * 0.56), lineHeight: 1 }}>{fallback}</span>;
+  }
+  return (
+    <img
+      src={src}
+      alt={alt}
+      width={size}
+      height={size}
+      onError={() => setImgErr(true)}
+      style={{
+        width: size,
+        height: size,
+        objectFit: "cover",
+        borderRadius: "12px",
+        display: "block",
+        filter: "drop-shadow(0 4px 10px rgba(15, 23, 42, 0.14))",
+      }}
+    />
+  );
+}
+
+function speakEnglish(text) {
+  if (typeof window === "undefined" || !window.speechSynthesis || !text) return;
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.96;
+    window.speechSynthesis.speak(u);
+  } catch {}
+}
+
 /**
- * Phase 15 + 16: Dedicated Standalone 5-Game Arcade Hub
- * Rich Esports-meets-Pastel-Glass UI/UX, Hero Banner, Live Rank/Wins HUD, and 5 Interactive Modes.
+ * Phase 17 (M17.1 + M17.2): Arcade 2.0 — 3D Icons + Game Juice Interactive Hub
  */
 export default function GrammarGameArcadeHub({
   isLight = false,
@@ -258,7 +303,6 @@ export default function GrammarGameArcadeHub({
     }
   }, [initialGameId]);
 
-  // --- Shared Streak & Wins State ---
   const [bestStreak, setBestStreak] = useState(0);
   const [pvpWins, setPvpWins] = useState(0);
 
@@ -295,7 +339,7 @@ export default function GrammarGameArcadeHub({
   const [pvpRoomCode, setPvpRoomCode] = useState(() =>
     "GP-" + Math.random().toString(36).substring(2, 6).toUpperCase()
   );
-  const [pvpStatus, setPvpStatus] = useState("lobby"); // lobby | open_buzzer | player_seat | rival_seat | round_result | finished
+  const [pvpStatus, setPvpStatus] = useState("lobby");
   const [pvpRound, setPvpRound] = useState(0);
   const [playerScore, setPlayerScore] = useState(0);
   const [rivalScore, setRivalScore] = useState(0);
@@ -412,6 +456,10 @@ export default function GrammarGameArcadeHub({
     setPvpStatus("open_buzzer");
   };
 
+  // Tug-of-War percentage
+  const totalPvpPts = Math.max(1, playerScore + rivalScore);
+  const playerBarPct = playerScore === rivalScore ? 50 : Math.min(88, Math.max(12, Math.round((playerScore / totalPvpPts) * 100)));
+
   // --- GAME 2: Streak Endless Leaderboard ---
   const [streakIdx, setStreakIdx] = useState(0);
   const [curStreak, setCurStreak] = useState(0);
@@ -420,6 +468,7 @@ export default function GrammarGameArcadeHub({
 
   const endlessPool = useMemo(() => [...ARENA_QUESTIONS, ...ARENA_QUESTIONS], []);
   const curStreakQ = endlessPool[streakIdx % endlessPool.length];
+  const flameColor = curStreak >= 10 ? "#06B6D4" : curStreak >= 5 ? "#A855F7" : "#F59E0B";
 
   const handleStreakPick = (opt) => {
     if (streakOver) return;
@@ -505,13 +554,39 @@ export default function GrammarGameArcadeHub({
     }
   };
 
+  // Highlight trap phrase in sentence after answering
+  const renderTrapSentence = () => {
+    if (!tsResult || !curTs.trapPhrase || !curTs.sentence.includes(curTs.trapPhrase)) {
+      return `“${curTs.sentence}”`;
+    }
+    const parts = curTs.sentence.split(curTs.trapPhrase);
+    return (
+      <>
+        “{parts[0]}
+        <mark
+          style={{
+            padding: "0.1rem 0.35rem",
+            borderRadius: "6px",
+            backgroundColor: curTs.isGrammaticallyCorrect ? T.successBg : T.dangerBg,
+            color: curTs.isGrammaticallyCorrect ? T.success : T.danger,
+            fontWeight: 900,
+          }}
+        >
+          {curTs.trapPhrase}
+        </mark>
+        {parts.slice(1).join(curTs.trapPhrase)}”
+      </>
+    );
+  };
+
   // --- GAME 5: Collocation Wheel ---
   const [cwIdx, setCwIdx] = useState(0);
   const [cwPicked, setCwPicked] = useState("");
+  const [cwSpinning, setCwSpinning] = useState(false);
   const curCw = COLLOCATION_WHEEL_BANK[cwIdx % COLLOCATION_WHEEL_BANK.length];
 
   const handleCwPick = (opt) => {
-    if (cwPicked) return;
+    if (cwPicked || cwSpinning) return;
     setCwPicked(opt);
     if (opt === curCw.answer) {
       questSfx.playCorrect(2);
@@ -521,9 +596,18 @@ export default function GrammarGameArcadeHub({
     }
   };
 
+  const spinNextCollocation = () => {
+    questSfx.playTap();
+    setCwPicked("");
+    setCwSpinning(true);
+    setTimeout(() => {
+      setCwIdx((i) => i + 1);
+      setCwSpinning(false);
+    }, 650);
+  };
+
   const userDisplayName =
     currentUser && !currentUser.isGuest ? currentUser.name : "Bạn (Challenger)";
-
   const activeMeta = ARCADE_GAMES_META.find((g) => g.id === activeGame) || ARCADE_GAMES_META[0];
   const arenaRankTitle =
     pvpWins >= 10 || bestStreak >= 15
@@ -534,6 +618,34 @@ export default function GrammarGameArcadeHub({
 
   return (
     <div style={{ maxWidth: "1020px", margin: "0 auto", display: "flex", flexDirection: "column", gap: "1.35rem" }}>
+      <style>{`
+        @keyframes gpBuzzerPulse {
+          0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.55); transform: scale(1); }
+          70% { box-shadow: 0 0 0 14px rgba(245, 158, 11, 0); transform: scale(1.015); }
+          100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); transform: scale(1); }
+        }
+        @keyframes gpWheelSpin {
+          0% { transform: rotate(0deg); }
+          100% { transform: rotate(720deg); }
+        }
+        .gp-buzzer-3d {
+          animation: gpBuzzerPulse 1.35s infinite;
+          border-bottom: 4px solid #b45309 !important;
+          transition: transform 0.1s ease;
+        }
+        .gp-buzzer-3d:active {
+          transform: translateY(3px) !important;
+          border-bottom-width: 1px !important;
+        }
+        .gp-keycap-3d {
+          border-bottom-width: 3px !important;
+          transition: transform 0.12s ease, box-shadow 0.12s ease;
+        }
+        .gp-keycap-3d:active {
+          transform: translateY(2px);
+        }
+      `}</style>
+
       {/* 1. VIBRANT ESPORTS-MEETS-PASTEL-GLASS HERO BANNER */}
       <div className="ge-hero-banner-card pg-hero--violet" style={{ padding: "1.4rem 1.55rem", position: "relative", overflow: "hidden" }}>
         <HeroBannerVisual kind="diagnostic" webpSrc={BANNER_PATHS.diagnostic} object3dSrc={OBJECT_3D_PATHS.trophyGold} />
@@ -541,7 +653,7 @@ export default function GrammarGameArcadeHub({
           <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap", marginBottom: "0.45rem" }}>
             <span className="pg-fc-pill pg-fc-pill--gold">
               <KitIcon name="trophy" size={12} />
-              <span>GRAMMARPRO GAME ARCADE · 5 ĐẤU TRƯỜNG</span>
+              <span>GRAMMARPRO ARCADE 2.0 · 5 ĐẤU TRƯỜNG</span>
             </span>
             <span className="pg-fc-pill pg-fc-pill--mint">
               <span>{arenaRankTitle}</span>
@@ -555,7 +667,6 @@ export default function GrammarGameArcadeHub({
             Vừa giải trí đối kháng 1v1 cướp ghế, leo tháp chuỗi thắng bất bại, vừa rèn phản xạ 5 giây bắt bẫy đề thi và nhận XP trực tiếp.
           </p>
 
-          {/* Live Arcade Stats Strip */}
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem" }}>
             <div style={{ padding: "0.45rem 0.85rem", borderRadius: "12px", backgroundColor: T.card, border: `1px solid ${T.border}`, display: "inline-flex", alignItems: "center", gap: "0.45rem" }}>
               <span style={{ fontSize: "1rem" }}>🔥</span>
@@ -584,7 +695,7 @@ export default function GrammarGameArcadeHub({
         </div>
       </div>
 
-      {/* 2. 5-GAME BENTO DECK SELECTOR (Vibrant Cards with Hover Lift & Active Glow) */}
+      {/* 2. 5-GAME BENTO DECK SELECTOR WITH 3D CLAY ICONS */}
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(182px, 100%), 1fr))", gap: "0.75rem" }}>
         {ARCADE_GAMES_META.map((g, idx) => {
           const isAct = activeGame === g.id;
@@ -603,9 +714,9 @@ export default function GrammarGameArcadeHub({
                 borderRadius: "16px",
                 border: isAct ? "2px solid var(--ds-accent)" : `1px solid ${T.border}`,
                 backgroundColor: isAct ? "var(--ds-accent-bg)" : T.card,
-                boxShadow: isAct ? "0 8px 24px rgba(37, 99, 235, 0.16)" : T.shadowSm,
-                transform: isAct ? "translateY(-2px)" : "none",
-                transition: "all 0.16s ease",
+                boxShadow: isAct ? "0 10px 26px rgba(37, 99, 235, 0.18)" : T.shadowSm,
+                transform: isAct ? "translateY(-3px)" : "none",
+                transition: "all 0.18s ease",
                 cursor: "pointer",
                 display: "flex",
                 flexDirection: "column",
@@ -614,27 +725,13 @@ export default function GrammarGameArcadeHub({
               }}
             >
               <div>
-                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.35rem", marginBottom: "0.45rem" }}>
+                <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", gap: "0.35rem", marginBottom: "0.55rem" }}>
+                  <ArcadeIcon3D src={g.icon3d} fallback={g.icon} alt={g.title} size={46} />
                   <span
                     style={{
-                      width: "36px",
-                      height: "36px",
-                      borderRadius: "10px",
-                      backgroundColor: isAct ? "var(--ds-accent)" : T.bgElevated,
-                      color: isAct ? "#ffffff" : T.textHeading,
-                      display: "inline-flex",
-                      alignItems: "center",
-                      justifyContent: "center",
-                      fontSize: "1.15rem",
-                    }}
-                  >
-                    {g.icon}
-                  </span>
-                  <span
-                    style={{
-                      fontSize: "0.66rem",
+                      fontSize: "0.65rem",
                       fontWeight: 800,
-                      padding: "0.16rem 0.5rem",
+                      padding: "0.18rem 0.5rem",
                       borderRadius: "999px",
                       backgroundColor: isAct ? "var(--ds-accent)" : T.bgElevated,
                       color: isAct ? "#ffffff" : T.textMuted,
@@ -673,14 +770,14 @@ export default function GrammarGameArcadeHub({
           gap: "1rem",
         }}
       >
-        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem", paddingBottom: "0.75rem", borderBottom: `1px solid ${T.borderSubtle}` }}>
-          <div style={{ display: "flex", alignItems: "center", gap: "0.55rem" }}>
-            <span style={{ fontSize: "1.35rem" }}>{activeMeta.icon}</span>
+        <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.6rem", paddingBottom: "0.8rem", borderBottom: `1px solid ${T.borderSubtle}` }}>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
+            <ArcadeIcon3D src={activeMeta.icon3d} fallback={activeMeta.icon} alt={activeMeta.title} size={48} />
             <div>
-              <h2 style={{ margin: 0, fontSize: "1.12rem", fontWeight: 800, color: T.textHeading }}>
+              <h2 style={{ margin: 0, fontSize: "1.14rem", fontWeight: 800, color: T.textHeading }}>
                 {activeMeta.title}
               </h2>
-              <div style={{ fontSize: "0.76rem", color: T.textSecondary }}>{activeMeta.desc}</div>
+              <div style={{ fontSize: "0.78rem", color: T.textSecondary }}>{activeMeta.desc}</div>
             </div>
           </div>
           <span className="pg-fc-pill pg-fc-pill--sky">{activeMeta.rewardLabel}</span>
@@ -691,7 +788,6 @@ export default function GrammarGameArcadeHub({
         {/* ================================================================= */}
         {activeGame === "pvp_buzzer" && (
           <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
-            {/* Esports Split Scoreboard */}
             <div style={{ display: "grid", gridTemplateColumns: "1fr auto 1fr", gap: "0.75rem", alignItems: "center" }}>
               <div
                 style={{
@@ -726,6 +822,7 @@ export default function GrammarGameArcadeHub({
                   border: `2px solid ${pvpStatus === "rival_seat" ? T.danger : T.border}`,
                   textAlign: "center",
                   transition: "all 0.2s ease",
+                  opacity: pvpStatus === "player_seat" ? 0.65 : 1,
                 }}
               >
                 <div style={{ fontSize: "0.76rem", fontWeight: 700, color: T.textMuted }}>Đối thủ (Rank B2)</div>
@@ -735,6 +832,14 @@ export default function GrammarGameArcadeHub({
                 </div>
               </div>
             </div>
+
+            {/* Tug-of-War Progress Bar */}
+            {pvpStatus !== "lobby" && (
+              <div style={{ height: "10px", borderRadius: "999px", overflow: "hidden", display: "flex", backgroundColor: T.dangerBg, border: `1px solid ${T.border}` }}>
+                <div style={{ width: `${playerBarPct}%`, backgroundColor: T.accent, transition: "width 0.35s ease" }} />
+                <div style={{ flex: 1, backgroundColor: T.danger, opacity: 0.8 }} />
+              </div>
+            )}
 
             {pvpStatus === "lobby" ? (
               <div style={{ textAlign: "center", padding: "1.1rem 0.5rem", display: "flex", flexDirection: "column", alignItems: "center", gap: "0.85rem" }}>
@@ -851,18 +956,17 @@ export default function GrammarGameArcadeHub({
                   <button
                     type="button"
                     onClick={handlePlayerBuzz}
-                    className="ds-focusable"
+                    className="ds-focusable gp-buzzer-3d"
                     style={{
-                      minHeight: "58px",
-                      padding: "0.8rem 1.5rem",
-                      borderRadius: "14px",
+                      minHeight: "60px",
+                      padding: "0.85rem 1.5rem",
+                      borderRadius: "16px",
                       border: "none",
-                      backgroundColor: "var(--ds-btn-warning)",
-                      color: "var(--ds-text-on-accent)",
-                      fontSize: "1.05rem",
+                      background: "linear-gradient(135deg, #f59e0b 0%, #d97706 100%)",
+                      color: "#ffffff",
+                      fontSize: "1.08rem",
                       fontWeight: 900,
                       cursor: "pointer",
-                      boxShadow: "0 8px 24px rgba(245, 158, 11, 0.38)",
                     }}
                   >
                     🔔 BẤM NHANH CƯỚP GHẾ TRẢ LỜI!
@@ -879,7 +983,7 @@ export default function GrammarGameArcadeHub({
                         type="button"
                         disabled={disabled}
                         onClick={() => handlePlayerPvpAnswer(opt)}
-                        className="ds-focusable"
+                        className="ds-focusable gp-keycap-3d"
                         style={{
                           minHeight: "48px",
                           padding: "0.6rem 0.9rem",
@@ -951,18 +1055,43 @@ export default function GrammarGameArcadeHub({
         {activeGame === "streak_tower" && (
           <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
             <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-              <span style={{ fontSize: "0.88rem", fontWeight: 800, color: T.warning }}>
-                🔥 Chuỗi hiện tại: {curStreak} câu đúng liên tiếp (Sai 1 câu là dừng!)
+              <span style={{ fontSize: "0.9rem", fontWeight: 900, color: flameColor }}>
+                🔥 Tầng hiện tại: {curStreak} {curStreak >= 10 ? "· SIÊU PHẢN XẠ x3" : curStreak >= 5 ? "· COMBO x2" : ""}
               </span>
               <span style={{ fontSize: "0.8rem", fontWeight: 700, color: T.accent }}>
-                Top 1 BXH Tuần: 18 câu • Kỷ lục của bạn: {bestStreak} câu
+                Top 1 BXH Tuần: 18 tầng • Kỷ lục của bạn: {bestStreak} tầng
               </span>
+            </div>
+
+            {/* Tower Milestone Bar */}
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(4, 1fr)", gap: "0.4rem" }}>
+              {[3, 6, 10, 18].map((milestone) => {
+                const reached = curStreak >= milestone;
+                return (
+                  <div
+                    key={milestone}
+                    style={{
+                      padding: "0.38rem 0.5rem",
+                      borderRadius: "9px",
+                      textAlign: "center",
+                      fontSize: "0.74rem",
+                      fontWeight: 800,
+                      border: `1.5px solid ${reached ? flameColor : T.border}`,
+                      backgroundColor: reached ? `${flameColor}1f` : T.bgElevated,
+                      color: reached ? flameColor : T.textMuted,
+                      transition: "all 0.2s ease",
+                    }}
+                  >
+                    {reached ? "✓ " : ""}Mốc {milestone}
+                  </div>
+                );
+              })}
             </div>
 
             {streakOver ? (
               <div style={{ padding: "1.15rem", borderRadius: "14px", backgroundColor: T.dangerBg, border: `1px solid ${T.dangerBorder}`, textAlign: "center" }}>
                 <div style={{ fontSize: "1.08rem", fontWeight: 800, color: T.danger, marginBottom: "0.4rem" }}>
-                  Chuỗi bất bại dừng lại ở mốc {curStreak} câu!
+                  Chuỗi bất bại dừng lại ở tầng {curStreak}!
                 </div>
                 <div style={{ fontSize: "0.86rem", color: T.text, marginBottom: "0.9rem" }}>{streakLastTip}</div>
                 <button
@@ -999,7 +1128,7 @@ export default function GrammarGameArcadeHub({
                       key={opt}
                       type="button"
                       onClick={() => handleStreakPick(opt)}
-                      className="ds-focusable"
+                      className="ds-focusable gp-keycap-3d"
                       style={{
                         minHeight: "48px",
                         padding: "0.6rem 0.9rem",
@@ -1023,7 +1152,7 @@ export default function GrammarGameArcadeHub({
         )}
 
         {/* ================================================================= */}
-        {/* GAME 3: SYNTAX RUSH (SENTENCE BLOCK BUILDER)                      */}
+        {/* GAME 3: SYNTAX RUSH (3D KEYCAP BLOCK BUILDER + UNDO/RESET)        */}
         {/* ================================================================= */}
         {activeGame === "syntax_rush" && (
           <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
@@ -1033,11 +1162,11 @@ export default function GrammarGameArcadeHub({
 
             <div
               style={{
-                minHeight: "58px",
-                padding: "0.8rem",
-                borderRadius: "12px",
+                minHeight: "62px",
+                padding: "0.85rem",
+                borderRadius: "14px",
                 backgroundColor: T.bgElevated,
-                border: `1.5px dashed ${srChecked === "correct" ? T.success : srChecked === "wrong" ? T.danger : T.accentBorder}`,
+                border: `2px dashed ${srChecked === "correct" ? T.success : srChecked === "wrong" ? T.danger : T.accentBorder}`,
                 display: "flex",
                 flexWrap: "wrap",
                 gap: "0.5rem",
@@ -1045,17 +1174,18 @@ export default function GrammarGameArcadeHub({
               }}
             >
               {srChosen.length === 0 ? (
-                <span style={{ fontSize: "0.82rem", color: T.textMuted }}>Chạm các khối bên dưới để ghép câu...</span>
+                <span style={{ fontSize: "0.82rem", color: T.textMuted }}>Chạm các khối phím 3D bên dưới để ghép câu...</span>
               ) : (
                 srChosen.map((c) => (
                   <button
                     key={c}
                     type="button"
                     onClick={() => handleSrToggle(c)}
+                    className="gp-keycap-3d"
                     style={{
-                      padding: "0.38rem 0.75rem",
-                      borderRadius: "8px",
-                      border: `1px solid ${T.accent}`,
+                      padding: "0.42rem 0.8rem",
+                      borderRadius: "10px",
+                      border: `1.5px solid ${T.accent}`,
                       backgroundColor: T.accentBg,
                       color: T.accent,
                       fontSize: "0.88rem",
@@ -1069,7 +1199,7 @@ export default function GrammarGameArcadeHub({
               )}
             </div>
 
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.55rem" }}>
               {srShuffled.map((chunk) => {
                 const used = srChosen.includes(chunk);
                 return (
@@ -1078,16 +1208,17 @@ export default function GrammarGameArcadeHub({
                     type="button"
                     disabled={used}
                     onClick={() => handleSrToggle(chunk)}
+                    className="gp-keycap-3d"
                     style={{
-                      padding: "0.45rem 0.85rem",
-                      borderRadius: "9px",
-                      border: `1px solid ${T.border}`,
+                      padding: "0.5rem 0.9rem",
+                      borderRadius: "10px",
+                      border: `1.5px solid ${T.border}`,
                       backgroundColor: used ? T.bgElevated : T.card,
                       color: used ? T.textMuted : T.textHeading,
                       fontSize: "0.88rem",
                       fontWeight: 700,
                       cursor: used ? "default" : "pointer",
-                      opacity: used ? 0.45 : 1,
+                      opacity: used ? 0.4 : 1,
                     }}
                   >
                     {chunk}
@@ -1096,7 +1227,7 @@ export default function GrammarGameArcadeHub({
               })}
             </div>
 
-            <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", alignItems: "center" }}>
+            <div style={{ display: "flex", gap: "0.55rem", flexWrap: "wrap", alignItems: "center" }}>
               <button
                 type="button"
                 onClick={verifySyntaxRush}
@@ -1115,6 +1246,52 @@ export default function GrammarGameArcadeHub({
               >
                 Kiểm tra cú pháp (+15 XP)
               </button>
+              {srChosen.length > 0 && srChecked !== "correct" && (
+                <>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      questSfx.playTap();
+                      setSrChecked(null);
+                      setSrChosen((prev) => prev.slice(0, -1));
+                    }}
+                    style={{
+                      minHeight: "42px",
+                      padding: "0.5rem 0.9rem",
+                      borderRadius: "10px",
+                      border: `1px solid ${T.border}`,
+                      backgroundColor: T.bgElevated,
+                      color: T.textHeading,
+                      fontSize: "0.82rem",
+                      fontWeight: 700,
+                      cursor: "pointer",
+                    }}
+                  >
+                    ↶ Hoàn tác
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      questSfx.playTap();
+                      setSrChecked(null);
+                      setSrChosen([]);
+                    }}
+                    style={{
+                      minHeight: "42px",
+                      padding: "0.5rem 0.9rem",
+                      borderRadius: "10px",
+                      border: `1px solid ${T.border}`,
+                      backgroundColor: T.bgElevated,
+                      color: T.textMuted,
+                      fontSize: "0.82rem",
+                      fontWeight: 700,
+                      cursor: "pointer",
+                    }}
+                  >
+                    Xóa hết
+                  </button>
+                </>
+              )}
               {srChecked === "correct" && (
                 <button
                   type="button"
@@ -1150,7 +1327,7 @@ export default function GrammarGameArcadeHub({
         )}
 
         {/* ================================================================= */}
-        {/* GAME 4: TRAP SPOTTER 5-SECOND SPEED RUN                           */}
+        {/* GAME 4: TRAP SPOTTER 5-SECOND SPEED RUN (ENERGY BAR + HIGHLIGHT)  */}
         {/* ================================================================= */}
         {activeGame === "trap_spotter_5s" && (
           <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
@@ -1172,8 +1349,20 @@ export default function GrammarGameArcadeHub({
               </span>
             </div>
 
-            <div style={{ padding: "1.1rem", borderRadius: "12px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, fontSize: "1.05rem", fontWeight: 700, color: T.textHeading }}>
-              “{curTs.sentence}”
+            {/* Smooth 5s Countdown Energy Bar */}
+            <div style={{ height: "8px", borderRadius: "999px", backgroundColor: T.bgElevated, overflow: "hidden", border: `1px solid ${T.border}` }}>
+              <div
+                style={{
+                  height: "100%",
+                  width: `${(tsTime / 5) * 100}%`,
+                  backgroundColor: tsTime <= 2 ? T.danger : tsTime === 3 ? T.warning : T.success,
+                  transition: "width 0.9s linear, background-color 0.25s ease",
+                }}
+              />
+            </div>
+
+            <div style={{ padding: "1.1rem", borderRadius: "12px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, fontSize: "1.05rem", fontWeight: 700, color: T.textHeading, lineHeight: 1.55 }}>
+              {renderTrapSentence()}
             </div>
 
             <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.7rem" }}>
@@ -1181,6 +1370,7 @@ export default function GrammarGameArcadeHub({
                 type="button"
                 disabled={Boolean(tsResult)}
                 onClick={() => handleTsJudge(true)}
+                className="gp-keycap-3d"
                 style={{
                   minHeight: "48px",
                   borderRadius: "11px",
@@ -1198,6 +1388,7 @@ export default function GrammarGameArcadeHub({
                 type="button"
                 disabled={Boolean(tsResult)}
                 onClick={() => handleTsJudge(false)}
+                className="gp-keycap-3d"
                 style={{
                   minHeight: "48px",
                   borderRadius: "11px",
@@ -1245,15 +1436,44 @@ export default function GrammarGameArcadeHub({
         )}
 
         {/* ================================================================= */}
-        {/* GAME 5: COLLOCATION WHEEL                                         */}
+        {/* GAME 5: COLLOCATION WHEEL (SVG SPINNING WHEEL + TTS AUDIO)        */}
         {/* ================================================================= */}
         {activeGame === "collocation_wheel" && (
-          <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
-            <div style={{ padding: "1.1rem", borderRadius: "14px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, textAlign: "center" }}>
-              <span style={{ fontSize: "1.45rem", fontWeight: 900, color: T.accent }}>{curCw.baseWord}</span>
-              <span style={{ fontSize: "1.25rem", fontWeight: 700, color: T.textMuted }}> + [ ? ]</span>
-              <div style={{ fontSize: "0.84rem", color: T.textSecondary, marginTop: "0.35rem" }}>
-                Nghĩa mục tiêu: <strong>{curCw.meaningVi}</strong>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
+            <div style={{ padding: "1.15rem", borderRadius: "16px", backgroundColor: T.bgElevated, border: `1px solid ${T.border}`, display: "flex", alignItems: "center", justifyContent: "center", gap: "1.25rem", flexWrap: "wrap" }}>
+              {/* Interactive Mini SVG Wheel */}
+              <div style={{ position: "relative", width: 74, height: 74, flexShrink: 0 }}>
+                <div style={{ position: "absolute", top: -6, left: "50%", transform: "translateX(-50%)", width: 0, height: 0, borderLeft: "6px solid transparent", borderRight: "6px solid transparent", borderTop: "10px solid #f59e0b", zIndex: 2 }} />
+                <svg
+                  viewBox="0 0 100 100"
+                  width="74"
+                  height="74"
+                  style={{
+                    animation: cwSpinning ? "gpWheelSpin 0.65s cubic-bezier(0.2, 0.8, 0.2, 1)" : "none",
+                    filter: "drop-shadow(0 4px 10px rgba(0,0,0,0.12))",
+                  }}
+                >
+                  <circle cx="50" cy="50" r="46" fill="#fff" stroke="#cbd5e1" strokeWidth="4" />
+                  <path d="M50,50 L50,4 A46,46 0 0,1 96,50 Z" fill="#34d399" />
+                  <path d="M50,50 L96,50 A46,46 0 0,1 50,96 Z" fill="#60a5fa" />
+                  <path d="M50,50 L50,96 A46,46 0 0,1 4,50 Z" fill="#fbbf24" />
+                  <path d="M50,50 L4,50 A46,46 0 0,1 50,4 Z" fill="#a78bfa" />
+                  <circle cx="50" cy="50" r="12" fill="#f59e0b" stroke="#fff" strokeWidth="3" />
+                </svg>
+              </div>
+
+              <div style={{ textAlign: "left" }}>
+                <div>
+                  <span style={{ fontSize: "1.45rem", fontWeight: 900, color: T.accent }}>
+                    {cwSpinning ? "..." : curCw.baseWord}
+                  </span>
+                  <span style={{ fontSize: "1.25rem", fontWeight: 700, color: cwPicked === curCw.answer ? T.success : T.textMuted }}>
+                    {cwPicked === curCw.answer ? ` ${curCw.answer}` : " + [ ? ]"}
+                  </span>
+                </div>
+                <div style={{ fontSize: "0.84rem", color: T.textSecondary, marginTop: "0.25rem" }}>
+                  Nghĩa mục tiêu: <strong>{curCw.meaningVi}</strong>
+                </div>
               </div>
             </div>
 
@@ -1265,8 +1485,9 @@ export default function GrammarGameArcadeHub({
                   <button
                     key={opt}
                     type="button"
-                    disabled={Boolean(cwPicked)}
+                    disabled={Boolean(cwPicked) || cwSpinning}
                     onClick={() => handleCwPick(opt)}
+                    className="gp-keycap-3d"
                     style={{
                       minHeight: "46px",
                       padding: "0.55rem 0.9rem",
@@ -1286,16 +1507,31 @@ export default function GrammarGameArcadeHub({
             </div>
 
             {cwPicked && (
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
-                <span style={{ fontSize: "0.86rem", color: T.text }}>
-                  <strong>Ví dụ thực tế:</strong> “{curCw.exampleEn}”
-                </span>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem" }}>
+                <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(curCw.exampleEn)}
+                    style={{
+                      padding: "0.3rem 0.65rem",
+                      borderRadius: "8px",
+                      border: `1px solid ${T.accentBorder}`,
+                      backgroundColor: T.accentBg,
+                      color: T.accent,
+                      fontSize: "0.78rem",
+                      fontWeight: 800,
+                      cursor: "pointer",
+                    }}
+                  >
+                    🔊 Nghe câu mẫu
+                  </button>
+                  <span style={{ fontSize: "0.86rem", color: T.text }}>
+                    “{curCw.exampleEn}”
+                  </span>
+                </div>
                 <button
                   type="button"
-                  onClick={() => {
-                    setCwIdx((i) => i + 1);
-                    setCwPicked("");
-                  }}
+                  onClick={spinNextCollocation}
                   style={{
                     minHeight: "40px",
                     padding: "0.45rem 1.05rem",
@@ -1308,7 +1544,7 @@ export default function GrammarGameArcadeHub({
                     cursor: "pointer",
                   }}
                 >
-                  Cụm từ tiếp theo →
+                  🎡 Quay cụm tiếp theo →
                 </button>
               </div>
             )}
