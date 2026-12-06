@@ -701,20 +701,23 @@ export default function GrammarGameArcadeHub({
           gap: 0.75rem;
         }
         @media (max-width: 768px) {
+          /* Zero-Horizontal-Scroll 2-Column Bento Grid: all 5 games visible without swiping */
           .gp-arcade-deck-grid {
-            display: flex;
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
             width: 100%;
             max-width: 100%;
             box-sizing: border-box;
-            overflow-x: auto;
-            scroll-snap-type: x mandatory;
-            padding-bottom: 0.35rem;
-            gap: 0.6rem;
-            -webkit-overflow-scrolling: touch;
+            overflow: visible;
+            gap: 0.55rem;
           }
           .gp-arcade-deck-grid > button {
-            flex: 0 0 210px;
-            scroll-snap-align: start;
+            width: 100%;
+            min-width: 0;
+            padding: 0.75rem 0.7rem !important;
+          }
+          .gp-arcade-deck-grid > button:last-child:nth-child(odd) {
+            grid-column: 1 / -1;
           }
         }
       `}</style>

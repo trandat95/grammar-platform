@@ -901,25 +901,27 @@ h1, h2, h3, h4, h5, h6 {
     padding: 4px;
     box-sizing: border-box;
   }
+  /* Zero-Horizontal-Scroll Mobile Grid: show all 6 TOEIC sub-nav tabs cleanly in 3x2 grid (no hidden items) */
   .ge-subnav-pills:has(> *:nth-child(3)) {
-    flex-wrap: nowrap;
-    justify-content: flex-start;
-    overflow-x: auto;
-    scrollbar-width: none;
-    -ms-overflow-style: none;
-    -webkit-overflow-scrolling: touch;
-    padding-right: 20px;
-    mask-image: linear-gradient(to right, #000 90%, transparent 100%);
-    -webkit-mask-image: linear-gradient(to right, #000 90%, transparent 100%);
-  }
-  .ge-subnav-pills:has(> *:nth-child(3))::-webkit-scrollbar {
-    display: none;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 5px;
+    overflow: visible;
+    padding: 5px;
+    mask-image: none;
+    -webkit-mask-image: none;
   }
   .ge-subnav-pills:has(> *:nth-child(3)) .ge-subnav-btn {
-    flex: 0 0 auto;
-    white-space: nowrap;
+    width: 100%;
+    min-width: 0;
     min-height: 40px;
-    padding: 6px 12px;
+    padding: 6px 6px;
+    font-size: 0.7rem;
+    line-height: 1.2;
+    white-space: normal;
+    justify-content: center;
+    text-align: center;
+    gap: 4px;
   }
   /* UX-11: Slide-up Bottom Sheet Drawer (80vh) for 12-Chapter Sidebar on Mobile */
   .ge-chapter-sidebar {
@@ -944,19 +946,17 @@ h1, h2, h3, h4, h5, h6 {
   .ge-vip-plan-card.is-recommended {
     order: -1;
   }
-  /* UX-12: Swipeable 3-tier Formula Cards on Mobile */
+  /* Zero-Horizontal-Scroll Formula Cards: clean vertical stack on Mobile */
   .ge-formula-cards-grid {
-    display: flex !important;
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    gap: 0.75rem !important;
-    padding-bottom: 0.5rem;
-    -webkit-overflow-scrolling: touch;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 0.65rem !important;
+    overflow: visible !important;
+    padding-bottom: 0.25rem;
   }
   .ge-formula-cards-grid > div {
-    flex: 0 0 85%;
-    min-width: 245px;
-    scroll-snap-align: start;
+    width: 100%;
+    min-width: 0;
   }
   .ge-subnav-btn {
     flex: 1 1 auto;
