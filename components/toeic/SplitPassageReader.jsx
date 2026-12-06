@@ -222,13 +222,26 @@ export default function SplitPassageReader({
       : `Refer to the following ${joined}.`;
   }, [formattedDocs, currentSet.label]);
 
-  // Phase 22D: Keyboard shortcuts 1 / 2 / 3 to switch instantly between Document 1, 2, 3 in Double/Triple Passages
+  // Phase 22D & 22E: Keyboard shortcuts 1/2/3 (switch doc tabs) & Alt+ArrowRight (advance to next passage set)
   useEffect(() => {
-    if (typeof window === 'undefined' || formattedDocs.length <= 1) return undefined;
+    if (typeof window === 'undefined') return undefined;
     const onKeyDown = (e) => {
-      if (e.ctrlKey || e.metaKey || e.altKey) return;
       const tag = (e.target?.tagName || '').toLowerCase();
       if (tag === 'input' || tag === 'textarea' || tag === 'select' || e.target?.isContentEditable) return;
+
+      if (e.altKey && e.key === 'ArrowRight' && activeSetIndex < passageSets.length - 1) {
+        e.preventDefault();
+        const nextIdx = activeSetIndex + 1;
+        setActiveSetIndex(nextIdx);
+        setActiveDocTab(0);
+        if (passageSets[nextIdx]?.questions?.length > 0 && onQuestionClick) {
+          onQuestionClick(passageSets[nextIdx].questions[0].id);
+        }
+        window.scrollTo({ top: 100, behavior: 'smooth' });
+        return;
+      }
+
+      if (e.ctrlKey || e.metaKey || e.altKey || formattedDocs.length <= 1) return;
       if (e.key === '1' || e.key === '2' || e.key === '3') {
         const targetIdx = Number(e.key) - 1;
         if (targetIdx < formattedDocs.length) {
@@ -239,7 +252,7 @@ export default function SplitPassageReader({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [formattedDocs.length, viewMode]);
+  }, [formattedDocs.length, viewMode, activeSetIndex, passageSets, onQuestionClick]);
 
   // Quick lookup of Part 6 / Part 7 question by number for interactive inline blank chips
   const questionByNumber = useMemo(() => {
@@ -1992,34 +2005,78 @@ export default function SplitPassageReader({
             );
           })}
 
-          {/* Set Bottom Navigation: Advance to Next Set */}
-          {activeSetIndex < passageSets.length - 1 && (
-            <div style={{ marginTop: '0.5rem', textAlign: 'right' }}>
-              <button
-                type="button"
-                onClick={() => {
-                  const nextIdx = activeSetIndex + 1;
-                  setActiveSetIndex(nextIdx);
-                  setActiveDocTab(0);
-                  if (passageSets[nextIdx]?.questions.length > 0 && onQuestionClick) {
-                    onQuestionClick(passageSets[nextIdx].questions[0].id);
-                  }
-                  window.scrollTo({ top: 120, behavior: 'smooth' });
-                }}
-                className="toeic-btn toeic-btn-primary"
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '0.4rem',
-                  padding: '0.6rem 1.25rem',
-                  fontWeight: 800
-                }}
-              >
-                <span>Sang Đoạn Tiếp Theo ({passageSets[activeSetIndex + 1]?.label})</span>
-                <span>&rarr;</span>
-              </button>
-            </div>
-          )}
+          {/* Set Bottom Navigation: Smart Auto-Completed Banner + Advance to Next Set */}
+          {activeSetIndex < passageSets.length - 1 && (() => {
+            const doneCount = setQuestions.filter((q) => Boolean(userAnswers[q.id])).length;
+            const isSetComplete = setQuestions.length > 0 && doneCount === setQuestions.length;
+            const nextSet = passageSets[activeSetIndex + 1];
+            const goNextSet = () => {
+              const nextIdx = activeSetIndex + 1;
+              setActiveSetIndex(nextIdx);
+              setActiveDocTab(0);
+              if (passageSets[nextIdx]?.questions.length > 0 && onQuestionClick) {
+                onQuestionClick(passageSets[nextIdx].questions[0].id);
+              }
+              window.scrollTo({ top: 100, behavior: 'smooth' });
+            };
+
+            if (isSetComplete) {
+              return (
+                <div
+                  role="status"
+                  style={{
+                    marginTop: '0.5rem',
+                    padding: '0.85rem 1rem',
+                    borderRadius: 'var(--ds-radius-md)',
+                    backgroundColor: 'var(--ds-success-bg)',
+                    border: '1.5px solid var(--ds-success)',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    flexWrap: 'wrap',
+                    gap: '0.65rem',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', color: 'var(--ds-success)', fontWeight: 800, fontSize: '0.84rem' }}>
+                    <KitIcon name="check-circle" size={16} color="var(--ds-success)" />
+                    <span>Hoàn thành cụm {currentSet.label} ({doneCount}/{setQuestions.length})</span>
+                  </div>
+                  <button
+                    type="button"
+                    onClick={goNextSet}
+                    className="toeic-btn toeic-btn-primary"
+                    style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', padding: '0.5rem 1rem', fontWeight: 800, fontSize: '0.82rem' }}
+                  >
+                    <span>Sang cụm {nextSet?.label} &rarr;</span>
+                    <kbd className="ge-hide-mobile" style={{ fontSize: '0.66rem', padding: '0.06rem 0.28rem', borderRadius: '4px', backgroundColor: 'rgba(255,255,255,0.2)', color: '#fff' }}>
+                      Alt+&rarr;
+                    </kbd>
+                  </button>
+                </div>
+              );
+            }
+
+            return (
+              <div style={{ marginTop: '0.5rem', textAlign: 'right' }}>
+                <button
+                  type="button"
+                  onClick={goNextSet}
+                  className="toeic-btn toeic-btn-secondary"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.4rem',
+                    padding: '0.5rem 1rem',
+                    fontWeight: 700,
+                    fontSize: '0.82rem',
+                  }}
+                >
+                  <span>Sang Đoạn Tiếp Theo ({nextSet?.label})</span>
+                  <span>&rarr;</span>
+                </button>
+              </div>
+            );
+          })()}
         </div>
       </div>
 

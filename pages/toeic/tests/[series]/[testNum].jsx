@@ -495,6 +495,28 @@ export default function TestSimulationPage() {
                     <strong style={{ color: 'var(--ds-accent)' }}>{answeredCount}</strong>/{readingQuestions.length}
                   </span>
 
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', flexWrap: 'wrap' }}>
+                    {[
+                      { key: 5, label: `Part 5 (${part5Questions.length})`, first: part5Questions[0] },
+                      { key: 6, label: `Part 6 (${part6Questions.length})`, first: part6Questions[0] },
+                      { key: 7, label: `Part 7 (${part7Questions.length})`, first: part7Questions[0] },
+                      { key: 'all', label: 'Toàn Đề', first: null },
+                    ].map((pt) => (
+                      <button
+                        key={String(pt.key)}
+                        type="button"
+                        onClick={() => {
+                          setActivePart(pt.key);
+                          if (pt.first) setActiveQuestionId(pt.first.id);
+                        }}
+                        className={`toeic-target-chip ${activePart === pt.key ? 'active' : ''}`}
+                        style={{ fontSize: '0.74rem', padding: '0.26rem 0.6rem', minHeight: '30px', whiteSpace: 'nowrap' }}
+                      >
+                        {pt.label}
+                      </button>
+                    ))}
+                  </div>
+
                   {examSessionMode === 'exam' && (
                     <span
                       style={{
@@ -909,77 +931,6 @@ export default function TestSimulationPage() {
             )}
 
             {/* PART NAVIGATION SWITCHER */}
-            {examSessionMode && !isLoading && !isVipLocked && !errorMsg && (
-              <div
-                className="toeic-card"
-                style={{
-                  padding: '0.65rem 0.9rem',
-                  marginBottom: '1.25rem',
-                  display: 'flex',
-                  gap: '0.5rem',
-                  flexWrap: 'wrap',
-                  alignItems: 'center',
-                  backgroundColor: 'var(--ds-bg-elevated)',
-                  border: '1px solid var(--ds-border)'
-                }}
-              >
-                <span className="ge-hide-mobile" style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-text-secondary)', marginRight: '0.25rem' }}>
-                  Chọn Phần Thi:
-                </span>
-
-                <div className="toeic-h-scroll-strip" style={{ flex: 1 }}>
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setActivePart(5);
-                      if (part5Questions[0]) setActiveQuestionId(part5Questions[0].id);
-                    }}
-                    className={`toeic-target-chip ${activePart === 5 ? 'active' : ''}`}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '0.28rem', fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
-                  >
-                    <KitIcon name="edit" size={13} />
-                    <span>Part 5 ({part5Questions.length})</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setActivePart(6);
-                      if (part6Questions[0]) setActiveQuestionId(part6Questions[0].id);
-                    }}
-                    className={`toeic-target-chip ${activePart === 6 ? 'active' : ''}`}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '0.28rem', fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
-                  >
-                    <KitIcon name="doc-export" size={13} />
-                    <span>Part 6 ({part6Questions.length})</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => {
-                      setActivePart(7);
-                      if (part7Questions[0]) setActiveQuestionId(part7Questions[0].id);
-                    }}
-                    className={`toeic-target-chip ${activePart === 7 ? 'active' : ''}`}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '0.28rem', fontSize: '0.8rem', padding: '0.35rem 0.75rem' }}
-                  >
-                    <KitIcon name="book" size={13} />
-                    <span>Part 7 ({part7Questions.length})</span>
-                  </button>
-
-                  <button
-                    type="button"
-                    onClick={() => setActivePart('all')}
-                    className={`toeic-target-chip ${activePart === 'all' ? 'active' : ''}`}
-                    style={{ display: 'inline-flex', alignItems: 'center', gap: '0.28rem', fontSize: '0.8rem', padding: '0.35rem 0.75rem', marginLeft: 'auto' }}
-                  >
-                    <KitIcon name="clipboard" size={13} />
-                    <span>Xem Toàn Đề</span>
-                  </button>
-                </div>
-              </div>
-            )}
-
             {isLoading ? (
               <div style={{ minHeight: '350px', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '0.75rem', textAlign: 'center' }}>
                 <div style={{ width: '32px', height: '32px', border: '3px solid var(--ds-accent)', borderTopColor: 'transparent', borderRadius: '50%', animation: 'spin 0.8s linear infinite' }} />
