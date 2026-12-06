@@ -13,7 +13,7 @@ import ToeicSmartPaywallModal from '../../../components/toeic/premium/ToeicSmart
 
 export default function TestsCatalogPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [selectedSeries, setSelectedSeries] = useState('ETS2024'); // 'ETS2024' | 'ETS2026'
+  const [selectedSeries, setSelectedSeries] = useState('bo-de-2026-01'); // 'bo-de-2026-01' | 'bo-de-2026-02'
 
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
@@ -21,8 +21,8 @@ export default function TestsCatalogPage() {
 
   const tests = Array.from({ length: 10 }, (_, i) => i + 1);
   const SERIES_LABELS = {
-    ETS2024: 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
-    ETS2026: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
+    'bo-de-2026-01': 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
+    'bo-de-2026-02': 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
   };
   const formatSeriesLabel = (s) => SERIES_LABELS[s] || 'TOEIC 2026';
 
@@ -114,17 +114,17 @@ export default function TestsCatalogPage() {
                 {/* SERIES SWITCHER TABS */}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem' }}>
                   <ToeicButton
-                    variant={selectedSeries === 'ETS2024' ? 'primary' : 'secondary'}
+                    variant={selectedSeries === 'bo-de-2026-01' ? 'primary' : 'secondary'}
                     icon="book"
-                    onClick={() => setSelectedSeries('ETS2024')}
+                    onClick={() => setSelectedSeries('bo-de-2026-01')}
                   >
                     Bộ 01 — Chuẩn Nền Tảng (Test 01–10)
                   </ToeicButton>
 
                   <ToeicButton
-                    variant={selectedSeries === 'ETS2026' ? 'primary' : 'secondary'}
+                    variant={selectedSeries === 'bo-de-2026-02' ? 'primary' : 'secondary'}
                     icon="headphones"
-                    onClick={() => setSelectedSeries('ETS2026')}
+                    onClick={() => setSelectedSeries('bo-de-2026-02')}
                   >
                     Bộ 02 — Bám Sát Thực Chiến (Test 01–10 • 540 Tracks)
                   </ToeicButton>
@@ -135,7 +135,7 @@ export default function TestsCatalogPage() {
             {/* TESTS BENTO GRID (Milestone U5.4 / AC-U5.4 & E7.2 Locked Progression) */}
             <div className="toeic-grid-3">
               {tests.map(num => {
-                const isFreeTest = selectedSeries === 'ETS2024' && num <= 2;
+                const isFreeTest = selectedSeries === 'bo-de-2026-01' && num <= 2;
                 const canAccess = isVip || isFreeTest;
                 const difficultyText = num <= 3 ? 'Độ khó: Tiêu chuẩn' : num <= 7 ? 'Độ khó: Nâng cao' : 'Độ khó: Chinh phục 850+';
                 const difficultyBadge = num <= 3 ? 'success' : num <= 7 ? 'primary' : 'warning';

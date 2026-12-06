@@ -5,6 +5,7 @@ import AppShell2026 from '../../../components/ui-2026/AppShell2026';
 import { KitIcon, StatusDot } from '../../../components/ui-2026/KitIcon';
 import SentenceXRayCard from '../../../components/toeic/SentenceXRayCard';
 import { ToeicBadge, ToeicButton } from '../../../components/toeic/ui';
+import { getSeriesMeta, toPublicSeriesSlug } from '../../../lib/toeic/series-slugs';
 import ToeicGrammarBridgeCard from '../../../components/toeic/ToeicGrammarBridgeCard';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
@@ -94,7 +95,7 @@ export default function RemediationPlanPage() {
   const questions = planData?.questions || [];
   const currentQuestion = questions[activeIdx] || null;
   const quadrants = dna?.skill_quadrant_matrix || {};
-  const formatSeries = (s) => (s === 'ETS2026' ? 'TOEIC New Format 2026 (Bộ 02)' : 'TOEIC New Format 2026 (Bộ 01)');
+  const formatSeries = (s) => getSeriesMeta(s).label;
 
   return (
     <>
@@ -301,7 +302,7 @@ export default function RemediationPlanPage() {
                     </div>
                   </div>
                   <a
-                    href={`/toeic/tests/${plan.series}/${plan.target_next_test_number}`}
+                    href={`/toeic/tests/${toPublicSeriesSlug(plan.series)}/${plan.target_next_test_number}`}
                     className="toeic-btn toeic-btn-primary toeic-cta-wrap"
                     style={{ textDecoration: 'none', fontWeight: 800 }}
                   >

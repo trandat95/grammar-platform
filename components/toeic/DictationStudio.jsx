@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useRef } from 'react';
 import KitIcon from '../ui-2026/KitIcon';
 import { ToeicBadge, ToeicButton } from './ui';
+import { getSeriesMeta } from '../../lib/toeic/series-slugs';
 
 /**
  * DictationStudio Component (Milestone U6 / AC-U6.1 - AC-U6.3)
@@ -82,7 +83,7 @@ export const formatTrackLabel = (t) => {
 };
 
 export default function DictationStudio({
-  series = 'ETS2026',
+  series = 'bo-de-2026-02',
   testNum = 1,
   authToken = null,
   userRole = 'FREE',
@@ -102,13 +103,7 @@ export default function DictationStudio({
   const [playbackSpeed, setPlaybackSpeed] = useState(1.0);
   const [audioProgressSec, setAudioProgressSec] = useState(0);
   const inputRefs = useRef([]);
-  const DICTATION_SERIES_LABELS = {
-    ETS2024: 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
-    ETS2026: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
-    HACKER_2: 'New TOEIC 2027 · Bộ 01 — Nâng Cao 750+',
-    HACKER_3: 'New TOEIC 2027 · Bộ 02 — Chinh Phục 850+',
-  };
-  const seriesLabel = DICTATION_SERIES_LABELS[String(series).toUpperCase()] || 'TOEIC 2026';
+  const seriesLabel = getSeriesMeta(series).label;
 
   // Load all 54 tracks for the selected test via API (with offline sample fallback)
   useEffect(() => {

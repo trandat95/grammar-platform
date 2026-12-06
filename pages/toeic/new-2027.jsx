@@ -12,12 +12,12 @@ import useToeicEntitlement from '../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
 const SERIES_META = {
-  HACKER_2: {
+  'new-2027-01': {
     badge: 'New TOEIC 2027 · Bộ 01 (750+)',
     tabLabel: 'Bộ 01 — Nâng Cao 750+ (Test 01–10)',
     difficultyLabel: 'Mục tiêu 750+',
   },
-  HACKER_3: {
+  'new-2027-02': {
     badge: 'New TOEIC 2027 · Bộ 02 (850+)',
     tabLabel: 'Bộ 02 — Chinh Phục 850+ (Test 01–10)',
     difficultyLabel: 'Mục tiêu 850+',
@@ -26,14 +26,14 @@ const SERIES_META = {
 
 export default function NewToeic2027CatalogPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [selectedSeries, setSelectedSeries] = useState('HACKER_2'); // 'HACKER_2' | 'HACKER_3'
+  const [selectedSeries, setSelectedSeries] = useState('new-2027-01'); // 'new-2027-01' | 'new-2027-02'
 
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;
 
   const tests = Array.from({ length: 10 }, (_, i) => i + 1);
-  const currentMeta = SERIES_META[selectedSeries] || SERIES_META.HACKER_2;
+  const currentMeta = SERIES_META[selectedSeries] || SERIES_META['new-2027-01'];
 
   const handleSelectView = (v) => {
     if (v === 'toeic') {
@@ -126,17 +126,17 @@ export default function NewToeic2027CatalogPage() {
                 {/* SERIES SWITCHER TABS (2 Dedicated New TOEIC 2027 Sets) */}
                 <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem' }}>
                   <ToeicButton
-                    variant={selectedSeries === 'HACKER_2' ? 'primary' : 'secondary'}
+                    variant={selectedSeries === 'new-2027-01' ? 'primary' : 'secondary'}
                     icon="target"
-                    onClick={() => setSelectedSeries('HACKER_2')}
+                    onClick={() => setSelectedSeries('new-2027-01')}
                   >
                     Bộ 01 — Nâng Cao 750+ (Test 01–10)
                   </ToeicButton>
 
                   <ToeicButton
-                    variant={selectedSeries === 'HACKER_3' ? 'primary' : 'secondary'}
+                    variant={selectedSeries === 'new-2027-02' ? 'primary' : 'secondary'}
                     icon="trophy"
-                    onClick={() => setSelectedSeries('HACKER_3')}
+                    onClick={() => setSelectedSeries('new-2027-02')}
                   >
                     Bộ 02 — Chinh Phục 850+ (Test 01–10)
                   </ToeicButton>
@@ -149,7 +149,7 @@ export default function NewToeic2027CatalogPage() {
               {tests.map((num) => {
                 const isFreeTest = num === 1;
                 const canAccess = isVip || isFreeTest;
-                const difficultyBadge = selectedSeries === 'HACKER_3' ? 'warning' : 'primary';
+                const difficultyBadge = selectedSeries === 'new-2027-02' ? 'warning' : 'primary';
 
                 return (
                   <div

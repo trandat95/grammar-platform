@@ -1,7 +1,7 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
-import { formatPassageToSemanticDocs } from '../../lib/toeic/passage-formatter';
+import { formatPassageSetToSemanticDocs } from '../../lib/toeic/passage-formatter';
 
 /**
  * SplitPassageReader Component (Milestone U5 & Post-Launch UI/UX Optimization)
@@ -140,21 +140,14 @@ export default function SplitPassageReader({
   const currentPassages = currentSet.passages || [];
   const setQuestions = currentSet.questions || [];
 
-  // Phase 22 (M22.1–M22.4): Unwrap OCR line breaks, split glued Double/Triple passages, and parse semantic structure
+  // Phase 22 (M22.1–M22.4 + Set-Level Precision): Unwrap OCR line breaks, split glued Double/Triple passages, and parse semantic structure
   const formattedDocs = useMemo(() => {
-    const docs = [];
-    for (const p of currentPassages) {
-      const subDocs = formatPassageToSemanticDocs(p);
-      for (const sd of subDocs) {
-        docs.push({
-          ...sd,
-          id: `${p.id || 'doc'}_${docs.length}`,
-          rawType: p.type || '',
-        });
-      }
-    }
-    return docs;
-  }, [currentPassages]);
+    const subDocs = formatPassageSetToSemanticDocs(currentPassages);
+    return subDocs.map((sd, idx) => ({
+      ...sd,
+      id: `${currentSet.setId || 'doc'}_${idx}`,
+    }));
+  }, [currentPassages, currentSet.setId]);
 
   const safeDocTab = Math.min(activeDocTab, Math.max(0, formattedDocs.length - 1));
 
@@ -296,10 +289,189 @@ export default function SplitPassageReader({
     return renderInlineSegment(text, keyPrefix);
   };
 
-  // Render structured body blocks (paragraphs, bullets, subheadings, notes)
+  // Render structured body blocks (paragraphs, bullets, subheadings, notes, navbars, schedules, courses, forms)
   const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => (
-    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
+    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
       {blocks.map((blk, idx) => {
+        if (blk.kind === 'navbar') {
+          return (
+            <div
+              key={idx}
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                gap: '0.35rem',
+                padding: '0.45rem 0.65rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontSize: '0.78rem',
+                fontWeight: 700,
+              }}
+            >
+              {(blk.items || []).map((item, ni) => (
+                <span
+                  key={ni}
+                  style={{
+                    padding: '0.18rem 0.55rem',
+                    borderRadius: '999px',
+                    backgroundColor: ni === 0 ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                    color: ni === 0 ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                    border: '1px solid var(--ds-border-subtle)',
+                  }}
+                >
+                  {item}
+                </span>
+              ))}
+            </div>
+          );
+        }
+        if (blk.kind === 'review_meta') {
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: '0.5rem 0.8rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-accent-bg)',
+                border: '1px solid var(--ds-border)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontSize: `${Math.max(13, fontSize - 1)}px`,
+                fontWeight: 700,
+                color: 'var(--ds-accent)',
+                lineHeight: 1.5,
+              }}
+            >
+              {renderInlineText(blk.text, `rev-${idx}`)}
+            </div>
+          );
+        }
+        if (blk.kind === 'schedule_row') {
+          return (
+            <div
+              key={idx}
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'minmax(76px, auto) 1fr',
+                gap: '0.75rem',
+                alignItems: 'baseline',
+                padding: '0.55rem 0.75rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: idx % 2 === 0 ? 'var(--ds-bg-elevated)' : 'transparent',
+                border: '1px solid var(--ds-border-subtle)',
+              }}
+            >
+              <span
+                style={{
+                  fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                  fontSize: '0.8rem',
+                  fontWeight: 800,
+                  color: 'var(--ds-accent)',
+                  whiteSpace: 'nowrap',
+                  fontVariantNumeric: 'tabular-nums',
+                }}
+              >
+                {blk.time}
+              </span>
+              <div style={{ lineHeight: 1.6 }}>
+                {blk.label && (
+                  <strong style={{ fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)', marginRight: '0.35rem', color: 'var(--ds-text)' }}>
+                    {blk.label}:
+                  </strong>
+                )}
+                {renderInlineText(blk.text, `sch-${idx}`)}
+              </div>
+            </div>
+          );
+        }
+        if (blk.kind === 'course_row') {
+          return (
+            <div
+              key={idx}
+              style={{
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '0.5rem',
+                padding: '0.6rem 0.85rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+              }}
+            >
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.15rem' }}>
+                <span style={{ fontWeight: 800, fontSize: `${fontSize}px`, color: 'var(--ds-text)' }}>
+                  {renderInlineText(blk.title, `ct-${idx}`)}
+                </span>
+                <span style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)' }}>
+                  <strong>Instructor:</strong> {renderInlineText(blk.instructor, `ci-${idx}`)}
+                </span>
+              </div>
+              <span
+                style={{
+                  padding: '0.2rem 0.6rem',
+                  borderRadius: '999px',
+                  backgroundColor: 'var(--ds-accent-bg)',
+                  color: 'var(--ds-accent)',
+                  fontWeight: 800,
+                  fontSize: '0.82rem',
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                {blk.cost}
+              </span>
+            </div>
+          );
+        }
+        if (blk.kind === 'form_field') {
+          return (
+            <div
+              key={idx}
+              style={{
+                display: 'grid',
+                gridTemplateColumns: 'minmax(115px, auto) 1fr',
+                gap: '0.65rem',
+                padding: '0.42rem 0.75rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border-subtle)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontSize: `${Math.max(13, fontSize - 0.5)}px`,
+                lineHeight: 1.5,
+              }}
+            >
+              <span style={{ fontWeight: 800, color: 'var(--ds-text-secondary)' }}>
+                {blk.label}:
+              </span>
+              <span style={{ fontWeight: 600, color: 'var(--ds-text)', wordBreak: 'break-word' }}>
+                {renderInlineText(blk.value, `ff-${idx}`)}
+              </span>
+            </div>
+          );
+        }
+        if (blk.kind === 'form_checkbox') {
+          return (
+            <div
+              key={idx}
+              style={{
+                padding: '0.55rem 0.8rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                backgroundColor: 'var(--ds-bg-elevated)',
+                border: '1px solid var(--ds-border)',
+                fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
+                fontSize: `${Math.max(13, fontSize - 0.5)}px`,
+                fontWeight: 600,
+                color: 'var(--ds-text)',
+                lineHeight: 1.55,
+              }}
+            >
+              {renderInlineText(blk.text, `fc-${idx}`)}
+            </div>
+          );
+        }
         if (blk.kind === 'subheading') {
           return (
             <div

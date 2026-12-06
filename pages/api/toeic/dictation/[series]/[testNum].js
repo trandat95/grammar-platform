@@ -1,6 +1,7 @@
 import { checkApiRateLimit, sendSafeServerError, getCorrelationId } from '../../../../../lib/api/security-guard';
 import ToeicRepository from '../../../../../lib/toeic/toeic-repository';
 import { verifyDictationServerAccess } from '../../../../../lib/toeic/subscription/server-gate';
+import { toInternalSeriesCode } from '../../../../../lib/toeic/series-slugs';
 
 export default async function handler(req, res) {
   const correlationId = getCorrelationId(req);
@@ -14,9 +15,9 @@ export default async function handler(req, res) {
   if (!rate.allowed) return;
 
   try {
-    const { series = 'ETS2026', testNum = '1' } = req.query;
+    const { series = 'bo-de-2026-02', testNum = '1' } = req.query;
 
-    const s = String(series || '').trim().toUpperCase();
+    const s = toInternalSeriesCode(series);
     const tNum = Number.parseInt(String(testNum), 10);
     if (!['ETS2024', 'ETS2026', 'HACKER_2', 'HACKER_3'].includes(s) || !Number.isInteger(tNum) || tNum < 1 || tNum > 10) {
       return res.status(400).json({

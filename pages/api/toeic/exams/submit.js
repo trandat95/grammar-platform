@@ -9,6 +9,7 @@ import { resolveServerUserRole } from '../../../../lib/toeic/subscription/server
 import { FREE_TIER_LIMITS } from '../../../../lib/toeic/subscription/toeic-entitlement';
 import { analyzeUserExamPerformance } from '../../../../lib/toeic/data-science/quadrant-analyzer';
 import { DS_THRESHOLDS } from '../../../../lib/toeic/data-science/threshold-config';
+import { toInternalSeriesCode } from '../../../../lib/toeic/series-slugs';
 
 /**
  * Phase 3 Enhanced (DS-001 through DS-012):
@@ -31,7 +32,7 @@ export default async function handler(req, res) {
   try {
     const {
       clientAttemptId,
-      series = 'ETS2024',
+      series = 'bo-de-2026-01',
       testNum = 1,
       sessionMode = 'exam',
       status = 'submitted',
@@ -40,7 +41,7 @@ export default async function handler(req, res) {
       questionTimings = {},
     } = req.body || {};
 
-    const s = String(series).toUpperCase();
+    const s = toInternalSeriesCode(series);
     const tNum = parseInt(testNum, 10) || 1;
     const safeClientAttemptId = isValidUuid(clientAttemptId) ? clientAttemptId : crypto.randomUUID();
     const safeMode = sessionMode === 'practice' ? 'practice' : 'exam';

@@ -13,19 +13,25 @@ import usePersistentTheme from '../../../../hooks/usePersistentTheme';
 import useToeicEntitlement from '../../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../../components/toeic/premium/ToeicSmartPaywallModal';
 import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-store';
+import { getSeriesMeta, toPublicSeriesSlug } from '../../../../lib/toeic/series-slugs';
 
 export default function TestSimulationPage() {
   const router = useRouter();
-  const { series = 'ETS2024', testNum = '1', mode = 'full' } = router.query;
-  const normalizedSeries = String(series).toUpperCase();
-  const isNew2027Series = normalizedSeries === 'HACKER_2' || normalizedSeries === 'HACKER_3';
-  const SERIES_LABELS = {
-    ETS2024: 'TOEIC 2026 · Bộ 01 — Chuẩn Nền Tảng',
-    ETS2026: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến',
-    HACKER_2: 'New TOEIC 2027 · Bộ 01 — Nâng Cao 750+',
-    HACKER_3: 'New TOEIC 2027 · Bộ 02 — Chinh Phục 850+',
-  };
-  const seriesLabel = SERIES_LABELS[normalizedSeries] || 'TOEIC 2026';
+  const { series = 'bo-de-2026-01', testNum = '1', mode = 'full' } = router.query;
+  const seriesMeta = getSeriesMeta(series);
+  const publicSeriesSlug = seriesMeta.publicSlug;
+  const isNew2027Series = seriesMeta.isNew2027;
+  const seriesLabel = seriesMeta.label;
+
+  // Auto-canonicalize legacy URLs so the browser address bar never shows third-party names
+  useEffect(() => {
+    if (!router.isReady || !series) return;
+    const canonical = toPublicSeriesSlug(series);
+    if (String(series) !== canonical) {
+      const q = mode && mode !== 'full' ? `?mode=${encodeURIComponent(mode)}` : '';
+      router.replace(`/toeic/tests/${canonical}/${testNum}${q}`, undefined, { shallow: true });
+    }
+  }, [router, series, testNum, mode]);
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const [testData, setTestData] = useState(null);
   const [activePart, setActivePart] = useState(5); // 5 | 6 | 7 | 'all'
@@ -85,7 +91,7 @@ export default function TestSimulationPage() {
       headers.Authorization = `Bearer ${globalAuth.activeAuthToken}`;
     }
 
-    fetch(`/api/toeic/tests/${series}/${testNum}?mode=${mode}`, { headers })
+    fetch(`/api/toeic/tests/${publicSeriesSlug}/${testNum}?mode=${mode}`, { headers })
       .then(res => res.json())
       .then(data => {
         if (!isMounted) return;

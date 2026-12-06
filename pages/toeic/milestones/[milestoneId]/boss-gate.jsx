@@ -145,7 +145,7 @@ export default function BossGatePage() {
       headers,
       body: JSON.stringify({
         clientAttemptId: `boss_gate_${milestoneId}_${Date.now()}`,
-        series: 'ETS2024',
+        series: 'bo-de-2026-01',
         testNum: 1,
         sessionMode: `boss_gate_${milestoneId}`,
         elapsedSec,

@@ -10,17 +10,17 @@ import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPay
 
 const DICTATION_SERIES_OPTIONS = [
   {
-    id: 'ETS2026',
+    id: 'bo-de-2026-02',
     label: 'TOEIC 2026 · Bộ 02 — Bám Sát Thực Chiến (540 Tracks)',
     shortLabel: 'TOEIC 2026 · Bộ 02',
   },
   {
-    id: 'HACKER_2',
+    id: 'new-2027-01',
     label: 'New TOEIC 2027 · Bộ 01 — Nâng Cao 750+ (540 Tracks)',
     shortLabel: 'New TOEIC 2027 · Bộ 01',
   },
   {
-    id: 'HACKER_3',
+    id: 'new-2027-02',
     label: 'New TOEIC 2027 · Bộ 02 — Chinh Phục 850+ (540 Tracks)',
     shortLabel: 'New TOEIC 2027 · Bộ 02',
   },
@@ -28,7 +28,7 @@ const DICTATION_SERIES_OPTIONS = [
 
 export default function DictationPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [selectedSeries, setSelectedSeries] = useState('ETS2026');
+  const [selectedSeries, setSelectedSeries] = useState('bo-de-2026-02');
   const [selectedTestNum, setSelectedTestNum] = useState(1);
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
