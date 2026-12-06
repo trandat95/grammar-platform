@@ -12,6 +12,8 @@ import {
   pickPreferredVoice,
   loadDictationProgress,
   saveTrackProgress,
+  buildAdaptiveCloze,
+  buildSentenceClozeUnits,
 } from '../../lib/toeic/dictation-engine';
 
 /**
@@ -116,9 +118,17 @@ export default function DictationStudio({
   const [inputs, setInputs] = useState({});
   const [lockedBlanks, setLockedBlanks] = useState({});
   const [wrongBlanks, setWrongBlanks] = useState({});
+  const [wrongAttemptCounts, setWrongAttemptCounts] = useState({});
   const [hintLevels, setHintLevels] = useState({});
   const [focusedBlankIdx, setFocusedBlankIdx] = useState(0);
   const [isSolutionRevealed, setIsSolutionRevealed] = useState(false);
+
+  // Phase 23B: Difficulty (easy | standard | hard), Sentence Focus Mode, Listening Mistake Bank
+  const [difficulty, setDifficulty] = useState('standard'); // 'easy' | 'standard' | 'hard'
+  const [sentenceFocusMode, setSentenceFocusMode] = useState(false);
+  const [focusedSentenceIdx, setFocusedSentenceIdx] = useState(0);
+  const [misheardWords, setMisheardWords] = useState([]); // string[] unique session words
+  const [savedMisheardAll, setSavedMisheardAll] = useState(false);
 
   // Full Sentence Diff state
   const [fullSentenceInput, setFullSentenceInput] = useState('');
@@ -182,8 +192,10 @@ export default function DictationStudio({
     setInputs({});
     setLockedBlanks({});
     setWrongBlanks({});
+    setWrongAttemptCounts({});
     setHintLevels({});
     setFocusedBlankIdx(0);
+    setFocusedSentenceIdx(0);
     setIsSolutionRevealed(false);
     setFullSentenceInput('');
     setFullDiffResult(null);
@@ -191,6 +203,13 @@ export default function DictationStudio({
     setDictLookup(null);
     setTranslationVi(null);
   }, [stopAudio]);
+
+  const recordMisheardWord = useCallback((word = '') => {
+    const clean = String(word || '').trim().toLowerCase();
+    if (!clean || clean.length < 2) return;
+    setMisheardWords((prev) => (prev.includes(clean) ? prev : [...prev, clean]));
+    setSavedMisheardAll(false);
+  }, []);
 
   // Fetch tracks for selected series & test
   useEffect(() => {
@@ -304,16 +323,23 @@ export default function DictationStudio({
     speakSegment(activeSegmentIdx, false);
   }, [speakSegment, activeSegmentIdx]);
 
-  // Sanitize Cloze segments & format Part 1 / Part 2 options onto clean lines
-  const clozeSegments = useMemo(() => {
-    if (!currentTrack) return [];
-    const sanitized = String(currentTrack.cloze_text || '')
-      .replace(/\[(?:Part\s*\d+\s*:\s*Q?\d+(?:-\d+)?|Câu\s*\d+\s*:\s*\([A-D]\))\]\s*/gi, '')
-      .replace(/\s+(?=\([A-D]\)\s*)/g, '\n');
-    return sanitized.split('_____');
-  }, [currentTrack]);
+  // Adaptive Cloze (easy | standard | hard) & Sentence Focus units
+  const adaptiveCloze = useMemo(
+    () => buildAdaptiveCloze(currentTrack || {}, difficulty),
+    [currentTrack, difficulty]
+  );
+  const activeBlankAnswers = adaptiveCloze.blankAnswers;
+  const clozeSegments = useMemo(
+    () => (adaptiveCloze.clozeText ? adaptiveCloze.clozeText.split('_____') : []),
+    [adaptiveCloze.clozeText]
+  );
+  const sentenceUnits = useMemo(
+    () => buildSentenceClozeUnits(adaptiveCloze.clozeText, activeBlankAnswers),
+    [adaptiveCloze.clozeText, activeBlankAnswers]
+  );
+  const safeSentenceIdx = Math.min(focusedSentenceIdx, Math.max(0, sentenceUnits.length - 1));
 
-  const totalBlanks = currentTrack?.blank_answers?.length || 0;
+  const totalBlanks = activeBlankAnswers.length;
   const correctCount = Object.keys(lockedBlanks).filter((k) => lockedBlanks[k]).length;
   const isClozeCompleted = totalBlanks > 0 && !isSolutionRevealed && correctCount === totalBlanks;
 
@@ -336,16 +362,37 @@ export default function DictationStudio({
 
   const checkBlank = (blankIdx) => {
     if (!currentTrack) return;
-    const expectedVal = currentTrack.blank_answers?.[blankIdx] || '';
+    const expectedVal = activeBlankAnswers[blankIdx] || '';
     const userVal = inputs[blankIdx] || '';
 
     if (isBlankAnswerMatch(userVal, expectedVal)) {
+      const nextLocked = { ...lockedBlanks, [blankIdx]: true };
       setInputs((prev) => ({ ...prev, [blankIdx]: expectedVal }));
-      setLockedBlanks((prev) => ({ ...prev, [blankIdx]: true }));
+      setLockedBlanks(nextLocked);
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: false }));
+
+      // In Sentence Focus Mode: if all blanks in current sentence are now solved, auto-advance & speak next sentence!
+      if (sentenceFocusMode && sentenceUnits[safeSentenceIdx]) {
+        const curUnit = sentenceUnits[safeSentenceIdx];
+        const allCurSolved = curUnit.blankIndices.every((bi) => Boolean(nextLocked[bi]));
+        if (allCurSolved && safeSentenceIdx + 1 < sentenceUnits.length) {
+          const nextSIdx = safeSentenceIdx + 1;
+          setFocusedSentenceIdx(nextSIdx);
+          if (segments[nextSIdx]) {
+            setTimeout(() => speakSegment(nextSIdx, false), 220);
+          }
+          const nextFirstBlank = sentenceUnits[nextSIdx]?.blankIndices?.[0];
+          if (nextFirstBlank !== undefined) {
+            setFocusedBlankIdx(nextFirstBlank);
+            setTimeout(() => inputRefs.current[nextFirstBlank]?.focus(), 120);
+          }
+          return;
+        }
+      }
+
       // Auto-focus next unlocked blank
       for (let next = blankIdx + 1; next < totalBlanks; next++) {
-        if (!lockedBlanks[next] && inputRefs.current[next]) {
+        if (!nextLocked[next] && inputRefs.current[next]) {
           inputRefs.current[next].focus();
           setFocusedBlankIdx(next);
           break;
@@ -353,11 +400,16 @@ export default function DictationStudio({
       }
     } else if (userVal.trim().length > 0) {
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: true }));
+      const nextCount = (wrongAttemptCounts[blankIdx] || 0) + 1;
+      setWrongAttemptCounts((prev) => ({ ...prev, [blankIdx]: nextCount }));
+      if (nextCount >= 2 && expectedVal) {
+        recordMisheardWord(expectedVal);
+      }
     }
   };
 
   const handleBlankKeyDown = (blankIdx, e) => {
-    const expectedVal = currentTrack?.blank_answers?.[blankIdx] || '';
+    const expectedVal = activeBlankAnswers[blankIdx] || '';
     const allowSpaceInside = isMultiWordAnswer(expectedVal);
 
     if (e.key === 'Enter' || (e.key === ' ' && !allowSpaceInside)) {
@@ -369,17 +421,23 @@ export default function DictationStudio({
   const handleHintForFocusedBlank = useCallback(() => {
     if (!currentTrack || dictationMode !== 'cloze') return;
     let targetIdx = focusedBlankIdx;
-    if (lockedBlanks[targetIdx]) {
+    if (sentenceFocusMode && sentenceUnits[safeSentenceIdx]) {
+      const openInSentence = sentenceUnits[safeSentenceIdx].blankIndices.find((bi) => !lockedBlanks[bi]);
+      if (openInSentence !== undefined) targetIdx = openInSentence;
+    } else if (lockedBlanks[targetIdx]) {
       const firstOpen = Array.from({ length: totalBlanks }, (_, i) => i).find((i) => !lockedBlanks[i]);
       if (firstOpen === undefined) return;
       targetIdx = firstOpen;
       setFocusedBlankIdx(firstOpen);
     }
     setHintLevels((prev) => ({ ...prev, [targetIdx]: (prev[targetIdx] || 0) + 1 }));
+    if (activeBlankAnswers[targetIdx]) {
+      recordMisheardWord(activeBlankAnswers[targetIdx]);
+    }
     if (inputRefs.current[targetIdx]) {
       inputRefs.current[targetIdx].focus();
     }
-  }, [currentTrack, dictationMode, focusedBlankIdx, lockedBlanks, totalBlanks]);
+  }, [currentTrack, dictationMode, focusedBlankIdx, sentenceFocusMode, sentenceUnits, safeSentenceIdx, lockedBlanks, totalBlanks, activeBlankAnswers, recordMisheardWord]);
 
   const handleRevealAll = () => {
     if (!currentTrack) return;
@@ -394,7 +452,8 @@ export default function DictationStudio({
     }
     const newInputs = {};
     const newLocked = {};
-    (currentTrack.blank_answers || []).forEach((ans, i) => {
+    activeBlankAnswers.forEach((ans, i) => {
+      if (!lockedBlanks[i] && ans) recordMisheardWord(ans);
       newInputs[i] = ans;
       newLocked[i] = true;
     });
@@ -402,6 +461,34 @@ export default function DictationStudio({
     setLockedBlanks(newLocked);
     setWrongBlanks({});
     setIsSolutionRevealed(true);
+  };
+
+  const handleSaveAllMisheardFlashcards = () => {
+    if (misheardWords.length === 0) return;
+    try {
+      queueLinkedFlashcards(
+        misheardWords.map((w) => ({
+          id: `dict_misheard_${w.replace(/\s+/g, '_')}`,
+          word: w,
+          meaning_vi: 'Từ hay nghe nhầm trong Dictation Studio',
+          source: 'dictation_misheard_bank',
+        }))
+      );
+      setSavedMisheardAll(true);
+    } catch {
+      // ignore storage errors
+    }
+  };
+
+  const speakSingleWord = (word) => {
+    if (typeof window === 'undefined' || !('speechSynthesis' in window) || !word) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(word);
+    u.lang = accent;
+    u.rate = Math.min(1.0, playbackSpeed);
+    const v = pickPreferredVoice(voices, accent, 0);
+    if (v) u.voice = v;
+    window.speechSynthesis.speak(u);
   };
 
   const handleScoreFullSentence = () => {
@@ -883,10 +970,66 @@ export default function DictationStudio({
         <div style={{ padding: '1.25rem', borderRadius: '0.9rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', marginBottom: '1rem' }}>
           {dictationMode === 'cloze' ? (
             <>
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.9rem' }}>
-                <span style={{ fontSize: '0.75rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>
-                  Gõ từ còn thiếu → nhấn <strong>Enter</strong> (hoặc <strong>Space</strong> cho từ đơn) để kiểm tra tức thì.
-                </span>
+              {/* Phase 23B Toolbar: 3 Difficulty Levels + Sentence Focus Mode + Hint */}
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.9rem', paddingBottom: '0.65rem', borderBottom: '1px dashed var(--ds-border-subtle)' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Độ khó:</span>
+                  {[
+                    { id: 'easy', label: 'Cơ bản' },
+                    { id: 'standard', label: 'Chuẩn đề' },
+                    { id: 'hard', label: 'Thử thách' },
+                  ].map((d) => (
+                    <button
+                      key={d.id}
+                      type="button"
+                      onClick={() => {
+                        setDifficulty(d.id);
+                        setInputs({});
+                        setLockedBlanks({});
+                        setWrongBlanks({});
+                        setHintLevels({});
+                        setIsSolutionRevealed(false);
+                        setFocusedSentenceIdx(0);
+                      }}
+                      style={{
+                        padding: '0.24rem 0.58rem',
+                        borderRadius: '999px',
+                        fontSize: '0.72rem',
+                        fontWeight: 800,
+                        border: `1px solid ${difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                        backgroundColor: difficulty === d.id ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                        color: difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {d.label}
+                    </button>
+                  ))}
+
+                  {sentenceUnits.length > 1 && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setSentenceFocusMode((v) => !v);
+                        setFocusedSentenceIdx(0);
+                      }}
+                      style={{
+                        padding: '0.24rem 0.62rem',
+                        borderRadius: '999px',
+                        fontSize: '0.72rem',
+                        fontWeight: 800,
+                        border: `1px solid ${sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                        backgroundColor: sentenceFocusMode ? 'var(--ds-success-bg)' : 'var(--ds-card)',
+                        color: sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                        cursor: 'pointer',
+                        marginLeft: '0.2rem',
+                      }}
+                    >
+                      {sentenceFocusMode ? '✓ Từng câu (Focus): BẬT' : 'Từng câu (Focus)'}
+                    </button>
+                  )}
+                </div>
+
                 <button
                   type="button"
                   onClick={handleHintForFocusedBlank}
@@ -906,48 +1049,157 @@ export default function DictationStudio({
                 </button>
               </div>
 
-              <div style={{ fontSize: '1.04rem', lineHeight: 2.25, fontWeight: 500, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
-                {clozeSegments.map((segment, idx) => {
-                  const isLast = idx === clozeSegments.length - 1;
-                  const isLocked = Boolean(lockedBlanks[idx]);
-                  const isWrong = Boolean(wrongBlanks[idx]);
-                  const expectedVal = currentTrack.blank_answers?.[idx] || '';
-                  const hintLvl = hintLevels[idx] || 0;
-                  const placeholderText = hintLvl > 0 ? getProgressiveHint(expectedVal, hintLvl) : isMultiWordAnswer(expectedVal) ? '2+ từ...' : '...';
+              {sentenceFocusMode && sentenceUnits[safeSentenceIdx] ? (
+                /* PHASE 23B (#1): SENTENCE FOCUS MODE — 1 sentence at a time + auto-play */
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.45rem' }}>
+                    <ToeicBadge variant="primary">
+                      Câu {safeSentenceIdx + 1} / {sentenceUnits.length}
+                    </ToeicBadge>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+                      <button
+                        type="button"
+                        onClick={() => speakSegment(safeSentenceIdx, false)}
+                        style={{
+                          padding: '0.26rem 0.65rem',
+                          borderRadius: '999px',
+                          border: '1px solid var(--ds-accent)',
+                          backgroundColor: 'var(--ds-accent-bg)',
+                          color: 'var(--ds-accent)',
+                          fontSize: '0.74rem',
+                          fontWeight: 800,
+                          cursor: 'pointer',
+                        }}
+                      >
+                        ▶ Nghe câu này
+                      </button>
+                      <button
+                        type="button"
+                        disabled={safeSentenceIdx === 0}
+                        onClick={() => setFocusedSentenceIdx((i) => Math.max(0, i - 1))}
+                        style={{
+                          padding: '0.26rem 0.55rem',
+                          borderRadius: '6px',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-card)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.74rem',
+                          fontWeight: 700,
+                          opacity: safeSentenceIdx === 0 ? 0.4 : 1,
+                          cursor: safeSentenceIdx === 0 ? 'default' : 'pointer',
+                        }}
+                      >
+                        ←
+                      </button>
+                      <button
+                        type="button"
+                        disabled={safeSentenceIdx >= sentenceUnits.length - 1}
+                        onClick={() => setFocusedSentenceIdx((i) => Math.min(sentenceUnits.length - 1, i + 1))}
+                        style={{
+                          padding: '0.26rem 0.55rem',
+                          borderRadius: '6px',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-card)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.74rem',
+                          fontWeight: 700,
+                          opacity: safeSentenceIdx >= sentenceUnits.length - 1 ? 0.4 : 1,
+                          cursor: safeSentenceIdx >= sentenceUnits.length - 1 ? 'default' : 'pointer',
+                        }}
+                      >
+                        →
+                      </button>
+                    </div>
+                  </div>
 
-                  return (
-                    <React.Fragment key={idx}>
-                      <span>{segment}</span>
-                      {!isLast && (
-                        <input
-                          ref={(el) => {
-                            inputRefs.current[idx] = el;
-                          }}
-                          type="text"
-                          disabled={isLocked}
-                          value={inputs[idx] || ''}
-                          placeholder={placeholderText}
-                          autoCapitalize="none"
-                          autoCorrect="off"
-                          autoComplete="off"
-                          spellCheck={false}
-                          enterKeyHint="next"
-                          onFocus={() => setFocusedBlankIdx(idx)}
-                          onChange={(e) => handleInputChange(idx, e.target.value)}
-                          onKeyDown={(e) => handleBlankKeyDown(idx, e)}
-                          className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
-                          style={{
-                            width: `${Math.max(82, Math.min(210, (expectedVal.length + 3) * 11))}px`,
-                            margin: '0 0.3rem',
-                            borderColor: isWrong ? 'var(--ds-danger)' : undefined,
-                            backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
-                          }}
-                        />
-                      )}
-                    </React.Fragment>
-                  );
-                })}
-              </div>
+                  <div style={{ padding: '1rem 1.1rem', borderRadius: 'var(--ds-radius-md)', backgroundColor: 'var(--ds-card)', border: '1px solid var(--ds-border)', fontSize: '1.12rem', lineHeight: 2.35, fontWeight: 500, color: 'var(--ds-text)' }}>
+                    {sentenceUnits[safeSentenceIdx].pieces.map((piece, pIdx) => {
+                      const isLastPiece = pIdx === sentenceUnits[safeSentenceIdx].pieces.length - 1;
+                      const gIdx = sentenceUnits[safeSentenceIdx].blankIndices[pIdx];
+                      const isLocked = gIdx !== undefined && Boolean(lockedBlanks[gIdx]);
+                      const isWrong = gIdx !== undefined && Boolean(wrongBlanks[gIdx]);
+                      const expectedVal = gIdx !== undefined ? (activeBlankAnswers[gIdx] || '') : '';
+                      const hintLvl = gIdx !== undefined ? (hintLevels[gIdx] || 0) : 0;
+                      const placeholderText = hintLvl > 0 ? getProgressiveHint(expectedVal, hintLvl) : isMultiWordAnswer(expectedVal) ? '2+ từ...' : '...';
+
+                      return (
+                        <React.Fragment key={pIdx}>
+                          <span>{piece}</span>
+                          {!isLastPiece && gIdx !== undefined && (
+                            <input
+                              ref={(el) => {
+                                inputRefs.current[gIdx] = el;
+                              }}
+                              type="text"
+                              disabled={isLocked}
+                              value={inputs[gIdx] || ''}
+                              placeholder={placeholderText}
+                              autoCapitalize="none"
+                              autoCorrect="off"
+                              autoComplete="off"
+                              spellCheck={false}
+                              enterKeyHint="next"
+                              onFocus={() => setFocusedBlankIdx(gIdx)}
+                              onChange={(e) => handleInputChange(gIdx, e.target.value)}
+                              onKeyDown={(e) => handleBlankKeyDown(gIdx, e)}
+                              className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
+                              style={{
+                                width: `${Math.max(82, Math.min(210, (expectedVal.length + 3) * 11))}px`,
+                                margin: '0 0.3rem',
+                                borderColor: isWrong ? 'var(--ds-danger)' : undefined,
+                                backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
+                              }}
+                            />
+                          )}
+                        </React.Fragment>
+                      );
+                    })}
+                  </div>
+                </div>
+              ) : (
+                <div style={{ fontSize: '1.04rem', lineHeight: 2.25, fontWeight: 500, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
+                  {clozeSegments.map((segment, idx) => {
+                    const isLast = idx === clozeSegments.length - 1;
+                    const isLocked = Boolean(lockedBlanks[idx]);
+                    const isWrong = Boolean(wrongBlanks[idx]);
+                    const expectedVal = activeBlankAnswers[idx] || '';
+                    const hintLvl = hintLevels[idx] || 0;
+                    const placeholderText = hintLvl > 0 ? getProgressiveHint(expectedVal, hintLvl) : isMultiWordAnswer(expectedVal) ? '2+ từ...' : '...';
+
+                    return (
+                      <React.Fragment key={idx}>
+                        <span>{segment}</span>
+                        {!isLast && (
+                          <input
+                            ref={(el) => {
+                              inputRefs.current[idx] = el;
+                            }}
+                            type="text"
+                            disabled={isLocked}
+                            value={inputs[idx] || ''}
+                            placeholder={placeholderText}
+                            autoCapitalize="none"
+                            autoCorrect="off"
+                            autoComplete="off"
+                            spellCheck={false}
+                            enterKeyHint="next"
+                            onFocus={() => setFocusedBlankIdx(idx)}
+                            onChange={(e) => handleInputChange(idx, e.target.value)}
+                            onKeyDown={(e) => handleBlankKeyDown(idx, e)}
+                            className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
+                            style={{
+                              width: `${Math.max(82, Math.min(210, (expectedVal.length + 3) * 11))}px`,
+                              margin: '0 0.3rem',
+                              borderColor: isWrong ? 'var(--ds-danger)' : undefined,
+                              backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
+                            }}
+                          />
+                        )}
+                      </React.Fragment>
+                    );
+                  })}
+                </div>
+              )}
 
               {Object.values(wrongBlanks).some(Boolean) && (
                 <div style={{ marginTop: '0.65rem', fontSize: '0.78rem', fontWeight: 700, color: 'var(--ds-danger)' }}>
@@ -1062,6 +1314,69 @@ export default function DictationStudio({
                   </div>
                 </div>
               )}
+            </div>
+          )}
+
+          {/* PHASE 23B (#3): LISTENING MISTAKE BANK -> 1-CLICK FLASHCARD SAVE */}
+          {misheardWords.length > 0 && (
+            <div
+              role="region"
+              aria-label="Sổ tay từ hay nghe nhầm"
+              style={{
+                marginTop: '1rem',
+                padding: '0.85rem 1rem',
+                borderRadius: 'var(--ds-radius-md)',
+                border: '1px solid var(--ds-warning)',
+                backgroundColor: 'var(--ds-warning-bg)',
+                display: 'flex',
+                flexDirection: 'column',
+                gap: '0.55rem',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                <span style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-warning)' }}>
+                  Từ hay nghe nhầm trong phiên này ({misheardWords.length} từ — bấm để nghe phát âm):
+                </span>
+                <button
+                  type="button"
+                  disabled={savedMisheardAll}
+                  onClick={handleSaveAllMisheardFlashcards}
+                  style={{
+                    padding: '0.28rem 0.7rem',
+                    borderRadius: 'var(--ds-radius-sm)',
+                    border: `1px solid ${savedMisheardAll ? 'var(--ds-success)' : 'var(--ds-accent)'}`,
+                    backgroundColor: savedMisheardAll ? 'var(--ds-success-bg)' : 'var(--ds-card)',
+                    color: savedMisheardAll ? 'var(--ds-success)' : 'var(--ds-accent)',
+                    fontSize: '0.74rem',
+                    fontWeight: 800,
+                    cursor: savedMisheardAll ? 'default' : 'pointer',
+                  }}
+                >
+                  {savedMisheardAll ? `✓ Đã lưu ${misheardWords.length} từ vào Flashcard` : '+ Lưu tất cả vào Flashcard SRS'}
+                </button>
+              </div>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
+                {misheardWords.map((w) => (
+                  <button
+                    key={w}
+                    type="button"
+                    onClick={() => speakSingleWord(w)}
+                    style={{
+                      padding: '0.2rem 0.6rem',
+                      borderRadius: '999px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-card)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                    title="Bấm để nghe phát âm chuẩn"
+                  >
+                    🔊 {w}
+                  </button>
+                ))}
+              </div>
             </div>
           )}
 
