@@ -4,6 +4,7 @@ import KitIcon from "../ui-2026/KitIcon";
 import { BANNER_PATHS, MASCOT_PATHS, OBJECT_3D_PATHS } from "../ui-2026/assetMap";
 import { HeroBannerVisual } from "../ui-2026/EditorialArtwork";
 import { questSfx } from "../../lib/audio/quest-sfx";
+import { resolveToeicToGrammarQuest } from "../../lib/toeic/toeic-grammar-bridge";
 
 const ARENA_QUESTIONS = [
   {
@@ -250,17 +251,21 @@ const STREAK_RECORD_KEY = "gp_game_endless_streak_v1";
 const ARCADE_WINS_KEY = "gp_game_pvp_wins_v1";
 
 function ArcadeIcon3D({ src, fallback, alt, size = 44 }) {
-  const [imgErr, setImgErr] = useState(false);
-  if (!src || imgErr) {
+  const [srcStep, setSrcStep] = useState(0);
+  const webpSrc = src ? src.replace(/\.png$/i, ".webp") : "";
+  const activeSrc = srcStep === 0 ? webpSrc : srcStep === 1 ? src : "";
+  if (!activeSrc) {
     return <span style={{ fontSize: Math.round(size * 0.56), lineHeight: 1 }}>{fallback}</span>;
   }
   return (
     <img
-      src={src}
+      src={activeSrc}
       alt={alt}
       width={size}
       height={size}
-      onError={() => setImgErr(true)}
+      loading="lazy"
+      decoding="async"
+      onError={() => setSrcStep((s) => s + 1)}
       style={{
         width: size,
         height: size,
@@ -305,6 +310,28 @@ export default function GrammarGameArcadeHub({
 
   const [bestStreak, setBestStreak] = useState(0);
   const [pvpWins, setPvpWins] = useState(0);
+  const [liveQuestions, setLiveQuestions] = useState(ARENA_QUESTIONS);
+  const [liveCollocations, setLiveCollocations] = useState(COLLOCATION_WHEEL_BANK);
+  const [feedBatch, setFeedBatch] = useState(0);
+
+  useEffect(() => {
+    let cancelled = false;
+    fetch("/api/toeic/arcade/questions?limit=18")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (cancelled || !data?.success) return;
+        if (Array.isArray(data.questions) && data.questions.length >= 6) {
+          setLiveQuestions(data.questions);
+        }
+        if (Array.isArray(data.collocations) && data.collocations.length >= 5) {
+          setLiveCollocations([...COLLOCATION_WHEEL_BANK, ...data.collocations]);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [feedBatch]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -348,7 +375,7 @@ export default function GrammarGameArcadeHub({
   const [rivalCanSteal, setRivalCanSteal] = useState(true);
   const [copiedInvite, setCopiedInvite] = useState(false);
 
-  const pvpQuestions = useMemo(() => ARENA_QUESTIONS.slice(0, 6), []);
+  const pvpQuestions = useMemo(() => liveQuestions.slice(0, 6), [liveQuestions]);
   const curPvpQ = pvpQuestions[pvpRound] || pvpQuestions[0];
 
   useEffect(() => {
@@ -466,7 +493,7 @@ export default function GrammarGameArcadeHub({
   const [streakOver, setStreakOver] = useState(false);
   const [streakLastTip, setStreakLastTip] = useState("");
 
-  const endlessPool = useMemo(() => [...ARENA_QUESTIONS, ...ARENA_QUESTIONS], []);
+  const endlessPool = useMemo(() => liveQuestions, [liveQuestions]);
   const curStreakQ = endlessPool[streakIdx % endlessPool.length];
   const flameColor = curStreak >= 10 ? "#06B6D4" : curStreak >= 5 ? "#A855F7" : "#F59E0B";
 
@@ -583,7 +610,7 @@ export default function GrammarGameArcadeHub({
   const [cwIdx, setCwIdx] = useState(0);
   const [cwPicked, setCwPicked] = useState("");
   const [cwSpinning, setCwSpinning] = useState(false);
-  const curCw = COLLOCATION_WHEEL_BANK[cwIdx % COLLOCATION_WHEEL_BANK.length];
+  const curCw = liveCollocations[cwIdx % liveCollocations.length];
 
   const handleCwPick = (opt) => {
     if (cwPicked || cwSpinning) return;
@@ -605,6 +632,30 @@ export default function GrammarGameArcadeHub({
       setCwSpinning(false);
     }, 650);
   };
+
+  // Desktop keyboard shortcuts: Space to buzz, 1-4 to pick option, Enter for next round
+  useEffect(() => {
+    if (typeof window === "undefined") return undefined;
+    const onKey = (e) => {
+      if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
+      if (activeGame === "pvp_buzzer") {
+        if (e.code === "Space" && pvpStatus === "open_buzzer") {
+          e.preventDefault();
+          handlePlayerBuzz();
+        } else if (pvpStatus === "player_seat" && ["1", "2", "3", "4"].includes(e.key)) {
+          const opt = curPvpQ?.options?.[Number(e.key) - 1];
+          if (opt) handlePlayerPvpAnswer(opt);
+        } else if (e.key === "Enter" && pvpStatus === "round_result") {
+          nextPvpRound();
+        }
+      } else if (activeGame === "trap_spotter_5s" && !tsResult) {
+        if (e.key === "1") handleTsJudge(true);
+        else if (e.key === "2") handleTsJudge(false);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [activeGame, pvpStatus, curPvpQ, tsResult]);
 
   const userDisplayName =
     currentUser && !currentUser.isGuest ? currentUser.name : "Bạn (Challenger)";
@@ -643,6 +694,25 @@ export default function GrammarGameArcadeHub({
         }
         .gp-keycap-3d:active {
           transform: translateY(2px);
+        }
+        .gp-arcade-deck-grid {
+          display: grid;
+          grid-template-columns: repeat(auto-fit, minmax(min(182px, 100%), 1fr));
+          gap: 0.75rem;
+        }
+        @media (max-width: 768px) {
+          .gp-arcade-deck-grid {
+            display: flex;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding-bottom: 0.35rem;
+            gap: 0.6rem;
+            -webkit-overflow-scrolling: touch;
+          }
+          .gp-arcade-deck-grid > button {
+            flex: 0 0 210px;
+            scroll-snap-align: start;
+          }
         }
       `}</style>
 
@@ -695,8 +765,8 @@ export default function GrammarGameArcadeHub({
         </div>
       </div>
 
-      {/* 2. 5-GAME BENTO DECK SELECTOR WITH 3D CLAY ICONS */}
-      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(min(182px, 100%), 1fr))", gap: "0.75rem" }}>
+      {/* 2. 5-GAME BENTO DECK SELECTOR (Desktop Grid + Mobile Horizontal Strip) */}
+      <div className="gp-arcade-deck-grid">
         {ARCADE_GAMES_META.map((g, idx) => {
           const isAct = activeGame === g.id;
           return (
@@ -780,7 +850,28 @@ export default function GrammarGameArcadeHub({
               <div style={{ fontSize: "0.78rem", color: T.textSecondary }}>{activeMeta.desc}</div>
             </div>
           </div>
-          <span className="pg-fc-pill pg-fc-pill--sky">{activeMeta.rewardLabel}</span>
+          <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
+            <span className="pg-fc-pill pg-fc-pill--sky">{activeMeta.rewardLabel}</span>
+            <button
+              type="button"
+              onClick={() => {
+                questSfx.playTap();
+                setFeedBatch((b) => b + 1);
+              }}
+              style={{
+                padding: "0.28rem 0.65rem",
+                borderRadius: "999px",
+                border: `1px solid ${T.border}`,
+                backgroundColor: T.bgElevated,
+                color: T.textSecondary,
+                fontSize: "0.72rem",
+                fontWeight: 800,
+                cursor: "pointer",
+              }}
+            >
+              Đổi bộ đề mới ↻
+            </button>
+          </div>
         </div>
 
         {/* ================================================================= */}
@@ -1093,7 +1184,27 @@ export default function GrammarGameArcadeHub({
                 <div style={{ fontSize: "1.08rem", fontWeight: 800, color: T.danger, marginBottom: "0.4rem" }}>
                   Chuỗi bất bại dừng lại ở tầng {curStreak}!
                 </div>
-                <div style={{ fontSize: "0.86rem", color: T.text, marginBottom: "0.9rem" }}>{streakLastTip}</div>
+                <div style={{ fontSize: "0.86rem", color: T.text, marginBottom: "0.7rem" }}>{streakLastTip}</div>
+                {curStreakQ?.topicId && (
+                  <div style={{ marginBottom: "0.85rem" }}>
+                    <a
+                      href={`/ngu-phap/${resolveToeicToGrammarQuest({ topicId: curStreakQ.topicId }).fallbackSlug}`}
+                      style={{
+                        display: "inline-block",
+                        padding: "0.35rem 0.8rem",
+                        borderRadius: "9px",
+                        backgroundColor: T.card,
+                        border: `1px solid ${T.accentBorder}`,
+                        color: T.accent,
+                        fontSize: "0.8rem",
+                        fontWeight: 800,
+                        textDecoration: "none",
+                      }}
+                    >
+                      📖 Xem công thức bài này →
+                    </a>
+                  </div>
+                )}
                 <button
                   type="button"
                   onClick={() => {

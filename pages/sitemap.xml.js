@@ -3,6 +3,7 @@ import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
 import { getAllVocabModuleSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 import { getAllBlogSlugs } from "../lib/seo/blog-loader";
+import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 
 /**
  * Milestone 6.1 + 6.2: Dynamic XML Sitemap (SSR with 24h Vercel Edge Cache)
@@ -10,7 +11,7 @@ import { getAllBlogSlugs } from "../lib/seo/blog-loader";
  * - Includes 10 Vocab Module Silo pages -> 295 high-value URLs in Wave 1
  */
 
-const CONTENT_LASTMOD = "2026-12-03";
+const CONTENT_LASTMOD = "2026-12-06";
 
 function escapeXml(value) {
   return String(value)
@@ -82,8 +83,17 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  const arcadeRoutes = [
+    { path: "/tro-choi-tieng-anh", changefreq: "weekly", priority: "0.9" },
+    ...getAllArcadeGameSlugs().map((slug) => ({
+      path: `/tro-choi-tieng-anh/${slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+    })),
+  ];
+
   const xml = generateSitemapXml(
-    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes, ...blogRoutes],
+    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes, ...blogRoutes, ...arcadeRoutes],
     CONTENT_LASTMOD
   );
 
