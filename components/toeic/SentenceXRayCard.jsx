@@ -928,14 +928,14 @@ export default function SentenceXRayCard({
           <ToeicBadge variant="muted">
             Part {question.part} • #{question.number || 101}
           </ToeicBadge>
-          <span className="ge-hide-mobile" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
+          {isSubmitted && showFullAnalysis && (<span className="ge-hide-mobile" style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem' }}>
             <ToeicBadge variant="primary">
               {aiAnalysis.primary_topic_name_vi || question.primary_grammar_topic_id}
             </ToeicBadge>
             <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
               Band {question.target_score_band || 500}+
             </span>
-          </span>
+          </span>)}
         </div>
 
         {/* Pacing Timer & Quick Actions */}

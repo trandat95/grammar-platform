@@ -759,7 +759,7 @@ export default function SplitPassageReader({
               </span>
             </div>
             <span style={{ fontSize: '0.7rem', fontWeight: 700, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>
-              {parsed.turns.length} tin nhắn
+              {parsed.turns.length} messages
             </span>
           </div>
 
@@ -1308,11 +1308,6 @@ export default function SplitPassageReader({
                   <span>Đang soi dẫn chứng</span>
                 </span>
               )}
-              {canUseReadingDict && !evidenceSentence && (
-                <span className="ge-hide-mobile" style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                  · Nhấp đúp từ để tra nghĩa
-                </span>
-              )}
             </div>
 
             {/* Controls: Multi-text switcher + Font Size */}
@@ -1539,7 +1534,7 @@ export default function SplitPassageReader({
                   >
                     {idx + 1}
                   </kbd>
-                  <span>Văn bản {idx + 1}: {doc.skinLabelVi}</span>
+                  <span>Document {idx + 1}</span>
                 </button>
               ))}
             </div>
@@ -1553,10 +1548,6 @@ export default function SplitPassageReader({
           ) : viewMode === 'tabs' ? (
             formattedDocs[safeDocTab] && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.9rem' }}>
-                <div style={{ fontSize: '0.74rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', letterSpacing: '0.04em' }}>
-                  {formattedDocs[safeDocTab].skinLabelVi}
-                </div>
-
                 {/* Render Structured Table if present */}
                 {formattedDocs[safeDocTab].tables?.map((table, tIdx) => (
                   <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.25rem 0' }}>
@@ -1596,7 +1587,7 @@ export default function SplitPassageReader({
               {formattedDocs.map((doc, idx) => (
                 <div key={doc.id || idx} style={{ padding: '1rem 1.1rem', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)' }}>
                   <div style={{ fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)', marginBottom: '0.75rem', paddingBottom: '0.45rem', borderBottom: '1px solid var(--ds-border-subtle)' }}>
-                    Văn bản {idx + 1} • {doc.skinLabelVi}
+                    Document {idx + 1}
                   </div>
                   {doc.tables?.map((table, tIdx) => (
                     <div key={tIdx} style={{ overflowX: 'auto', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', margin: '0.5rem 0 0.85rem' }}>
@@ -1675,11 +1666,6 @@ export default function SplitPassageReader({
                     <ToeicBadge variant={isActive ? 'primary' : 'muted'}>
                       Câu #{q.number || qIdx + 1}
                     </ToeicBadge>
-                    {ai.primary_topic_name_vi && (
-                      <span style={{ fontSize: '0.72rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>
-                        {ai.primary_topic_name_vi}
-                      </span>
-                    )}
                   </div>
 
                   {showFeedback && (
