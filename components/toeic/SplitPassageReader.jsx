@@ -407,11 +407,8 @@ export default function SplitPassageReader({
     return renderInlineSegment(text, keyPrefix);
   };
 
-  // Render structured body blocks (paragraphs with ¶1/¶2 markers, bullets, subheadings, notes, navbars, schedules, courses, forms, tables)
+  // Render structured body blocks (clean paragraphs with bold lead-in labels, bullets, subheadings, notes, navbars, schedules, courses, forms, tables)
   const renderBodyBlocks = (blocks = [], baseFontFamily = "'Merriweather', Georgia, serif") => {
-    const proseCount = blocks.filter((b) => b.kind === 'paragraph').length;
-    let paraIndex = 0;
-
     return (
       <div style={{ display: 'flex', flexDirection: 'column', gap: '0.7rem', fontFamily: baseFontFamily, fontSize: `${fontSize}px`, lineHeight: 1.75, color: 'var(--ds-text)' }}>
         {blocks.map((blk, idx) => {
@@ -701,31 +698,23 @@ export default function SplitPassageReader({
             </div>
           );
         }
-        paraIndex += 1;
-        return (
-          <div key={idx} style={{ display: 'flex', alignItems: 'baseline', gap: '0.45rem' }}>
-            {proseCount >= 2 && (
-              <span
-                aria-hidden="true"
-                title={`Đoạn ${paraIndex}`}
-                style={{
-                  fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)',
-                  fontSize: '0.68rem',
-                  fontWeight: 700,
-                  color: 'var(--ds-text-muted)',
-                  opacity: 0.65,
-                  userSelect: 'none',
-                  flexShrink: 0,
-                  minWidth: '18px',
-                }}
-              >
-                ¶{paraIndex}
-              </span>
-            )}
-            <p style={{ margin: 0, flex: 1 }}>
-              {renderInlineText(blk.text, `p-${idx}`)}
+        // Auto-bold clean lead-in labels like "Energy Assessment:", "Tree removal:", "Water analysis:"
+        const leadInMatch = String(blk.text || '').match(/^([A-Z][A-Za-z0-9\s/&,'’-]{2,38}:)\s+(.+)$/);
+        if (leadInMatch && !/[.?!]/.test(leadInMatch[1])) {
+          return (
+            <p key={idx} style={{ margin: 0 }}>
+              <strong style={{ fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)', color: 'var(--ds-text)' }}>
+                {renderInlineText(leadInMatch[1], `pl-${idx}`)}
+              </strong>{' '}
+              {renderInlineText(leadInMatch[2], `pb-${idx}`)}
             </p>
-          </div>
+          );
+        }
+
+        return (
+          <p key={idx} style={{ margin: 0 }}>
+            {renderInlineText(blk.text, `p-${idx}`)}
+          </p>
         );
       })}
     </div>
