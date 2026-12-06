@@ -71,7 +71,7 @@ export default function TuVungToeicHubPage({ hub }) {
                 <Link
                   href={`/tu-vung-toeic/nhom/${mod.slug}`}
                   className="ds-focusable"
-                  style={{ color: "var(--ds-text-heading)", textDecoration: "none" }}
+                  style={{ display: "inline-flex", alignItems: "center", minHeight: "36px", color: "var(--ds-text-heading)", textDecoration: "none" }}
                 >
                   {mod.moduleNameVi}
                 </Link>

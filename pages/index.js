@@ -58,11 +58,10 @@ import SyncStatusIndicator from "../components/sync/SyncStatusIndicator";
 import { getThemeTokens } from "../lib/tokens/design-tokens";
 import { speechService } from "../lib/audio/speech.service";
 const StructuredExplanation = dynamic(() => import("../components/explanation/StructuredExplanation"), { ssr: false });
-import RemedialRecommendationCard from "../components/learning/RemedialRecommendationCard";
+const RemedialRecommendationCard = dynamic(() => import("../components/learning/RemedialRecommendationCard"), { ssr: false });
 import AcademicRichText, { stripMarkdownFormatting } from "../components/learning/AcademicRichText";
-import AcademicSectionBody from "../components/learning/AcademicSectionBody";
-import StudyChapterMap from "../components/learning/StudyChapterMap";
-import StudyReferenceHandbook from "../components/learning/StudyReferenceHandbook";
+const StudyChapterMap = dynamic(() => import("../components/learning/StudyChapterMap"), { ssr: false });
+const StudyReferenceHandbook = dynamic(() => import("../components/learning/StudyReferenceHandbook"), { ssr: false });
 const GamificationHub = dynamic(() => import("../components/gamification/GamificationHub"), { ssr: false });
 const MonetizationHub = dynamic(() => import("../components/monetization/MonetizationHub"), { ssr: false });
 const prefetchGamificationData = (args) =>
@@ -7826,7 +7825,7 @@ export default function Home() {
         {/* VIEW 2: QUIZ ENGINE (50 RANDOM QUESTIONS BY TOPIC)             */}
         {/* ============================================================== */}
         {currentView === "quiz" && (
-          <div id="quiz-area" className="ge-quiz-area" data-dict-area="true" style={{ flex: 1, backgroundColor: T.bg, padding: "2rem 1.5rem" }}>
+          <div id="quiz-area" className="ge-quiz-area gp-quiz-shell" data-dict-area="true" style={{ flex: 1, backgroundColor: T.bg }}>
             <div style={{ maxWidth: "860px", margin: "0 auto" }}>
               
               {/* Daily Quiz Limit Notice for Free User */}
@@ -8318,7 +8317,7 @@ export default function Home() {
               )}
 
               {/* Phase 14 (M14.3 & M14.4): Multi-Mode Practice Arena Switcher (Survival 3-Hearts / Trap Buster 12s / Sentence Forge Writing) */}
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginBottom: "1.15rem" }}>
+          <div className="gp-mobile-snap-rail" style={{ marginBottom: "1rem" }}>
             {[
               { id: null, label: "📝 Quiz Chuẩn" },
               { id: "survival", label: "🛡️ Sinh Tồn (3 Tim)" },

@@ -115,3 +115,65 @@ body.gp-study-zen-focus .gp-study-deck-shell {
     animation: none;
   }
 }
+
+
+/* ==========================================================================
+ * Mobile App-Feel 3.0: Zero-Delay Touch, 1-Row Horizontal Snap Rail & Density
+ * ========================================================================== */
+button,
+a,
+select,
+input {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.gp-quiz-shell {
+  padding: 2rem 1.5rem;
+}
+
+.gp-mobile-snap-rail {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.gp-mobile-snap-rail > button {
+  transition: transform 0.12s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.gp-mobile-snap-rail > button:active {
+  transform: scale(0.96);
+}
+
+@media (max-width: 768px) {
+  .gp-quiz-shell {
+    padding: 0.9rem 0.75rem 2.5rem !important;
+  }
+
+  .gp-mobile-snap-rail {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding: 0.15rem 0.05rem 0.45rem;
+    gap: 0.45rem;
+  }
+
+  .gp-mobile-snap-rail::-webkit-scrollbar {
+    display: none;
+  }
+
+  .gp-mobile-snap-rail > button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    scroll-snap-align: start;
+    min-height: 40px !important;
+  }
+}
+
+.ge-mobile-drawer,
+[role="dialog"] {
+  overscroll-behavior: contain;
+}
