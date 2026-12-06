@@ -173,6 +173,7 @@ export default function TestSimulationPage() {
 
   const handleStartMode = (selectedMode) => {
     setExamSessionMode(selectedMode);
+    setShowQuestionGrid(selectedMode === 'exam' && typeof window !== 'undefined' && window.innerWidth >= 768);
     setClientAttemptId(generateClientUuid());
     setUserAnswers({});
     setQuestionTimings({});
