@@ -3,6 +3,7 @@ import KitIcon from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
 import { getSeriesMeta } from '../../lib/toeic/series-slugs';
 import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
+import { addCustomSavedVocab, incrementDailyGoal } from '../../lib/toeic/daily-goal-store';
 import {
   isMultiWordAnswer,
   isBlankAnswerMatch,
@@ -351,6 +352,7 @@ export default function DictationStudio({
     const estAcc = Math.max(70, 100 - hintsUsed * 5);
     const updated = saveTrackProgress(series, testNum, key, estAcc);
     setProgressMap(updated);
+    incrementDailyGoal('dictationTracks', 1);
   }, [isClozeCompleted, currentTrack, currentTrackIndex, series, testNum, hintLevels]);
 
   const handleInputChange = (blankIdx, value) => {
@@ -466,14 +468,14 @@ export default function DictationStudio({
   const handleSaveAllMisheardFlashcards = () => {
     if (misheardWords.length === 0) return;
     try {
-      queueLinkedFlashcards(
-        misheardWords.map((w) => ({
-          id: `dict_misheard_${w.replace(/\s+/g, '_')}`,
-          word: w,
-          meaning_vi: 'Từ hay nghe nhầm trong Dictation Studio',
-          source: 'dictation_misheard_bank',
-        }))
-      );
+      const items = misheardWords.map((w) => ({
+        id: `dict_misheard_${w.replace(/\s+/g, '_')}`,
+        word: w,
+        meaning_vi: 'Từ hay nghe nhầm trong Dictation Studio',
+        source: 'dictation_misheard_bank',
+      }));
+      queueLinkedFlashcards(items);
+      addCustomSavedVocab(items);
       setSavedMisheardAll(true);
     } catch {
       // ignore storage errors
@@ -499,6 +501,7 @@ export default function DictationStudio({
       const key = getTrackKey(currentTrack, currentTrackIndex);
       const updated = saveTrackProgress(series, testNum, key, diff.accuracyPct);
       setProgressMap(updated);
+      incrementDailyGoal('dictationTracks', 1);
     }
   };
 
@@ -560,17 +563,17 @@ export default function DictationStudio({
   const handleSaveDictFlashcard = () => {
     if (!dictLookup?.word || !dictLookup?.data) return;
     try {
-      queueLinkedFlashcards([
-        {
-          id: `dict_${dictLookup.word}`,
-          word: dictLookup.word,
-          meaning_vi: dictLookup.data.vietnamese || dictLookup.data.englishDefinition || '',
-          phonetic: dictLookup.data.phonetic || '',
-          part_of_speech: dictLookup.data.partOfSpeech || '',
-          example_en: dictLookup.data.examples?.[0] || '',
-          source: 'dictation_studio',
-        },
-      ]);
+      const entry = {
+        id: `dict_${dictLookup.word}`,
+        word: dictLookup.word,
+        meaning_vi: dictLookup.data.vietnamese || dictLookup.data.englishDefinition || '',
+        phonetic: dictLookup.data.phonetic || '',
+        part_of_speech: dictLookup.data.partOfSpeech || '',
+        example_en: dictLookup.data.examples?.[0] || '',
+        source: 'dictation_studio',
+      };
+      queueLinkedFlashcards([entry]);
+      addCustomSavedVocab([entry]);
       setDictLookup((prev) => (prev ? { ...prev, saved: true } : prev));
     } catch {
       // ignore storage errors

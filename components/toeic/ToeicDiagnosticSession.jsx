@@ -4,6 +4,7 @@ import DiagnosticRadarDashboard from './DiagnosticRadarDashboard';
 import MilestoneSkillTree from './MilestoneSkillTree';
 import { ToeicCard, ToeicButton, ToeicBadge, ToeicChoiceCard, ToeicQuestionPalette } from './ui';
 import { supabase } from '../../lib/supabase/client';
+import { incrementDailyGoal } from '../../lib/toeic/daily-goal-store';
 
 export default function ToeicDiagnosticSession({
   userId = 'guest_user',
@@ -100,6 +101,9 @@ export default function ToeicDiagnosticSession({
   const handleSelectOption = useCallback((optionKey) => {
     if (!currentQ) return;
     const baseSec = baseTimeByQuestionRef.current[currentQ.id] || 0;
+    if (!answers[currentQ.id]) {
+      incrementDailyGoal('readingQuestions', 1);
+    }
     setAnswers(prev => ({
       ...prev,
       [currentQ.id]: {

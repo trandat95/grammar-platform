@@ -7,6 +7,7 @@ import { SectionCardWatermark } from '../../components/ui-2026/EditorialArtwork'
 import AiPowerShowcase2026 from '../../components/ui-2026/AiPowerShowcase2026';
 import { ToeicCard, ToeicButton, ToeicBadge } from '../../components/toeic/ui';
 import ToeicHeroBanner from '../../components/toeic/ToeicHeroBanner';
+import DailyToeicGoalCard from '../../components/toeic/DailyToeicGoalCard';
 import taxonomyData from '../../data/toeic/grammar_taxonomy.json';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../hooks/usePersistentTheme';
@@ -208,6 +209,9 @@ export default function ToeicHubPage() {
               compact={true}
               isLight={isLight}
             />
+
+            {/* PHASE 24 (M24.1): DAILY TOEIC GOAL WIDGET */}
+            <DailyToeicGoalCard />
 
             {/* USER-CENTERED 3-TAB HUB SWITCHER (shadcn/ui & ant-design-mobile CapsuleTabs pattern) */}
             <div className="toeic-hub-tabs" role="tablist" aria-label="Phân khu TOEIC AI Hub">

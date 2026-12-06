@@ -7,6 +7,8 @@ import { KitIcon } from "../../components/ui-2026/KitIcon";
 import { ToeicBadge } from "../../components/toeic/ui";
 import ToeicFlashcard3D from "../../components/toeic/flashcards/ToeicFlashcard3D";
 import FlashcardModuleBrowser from "../../components/toeic/flashcards/FlashcardModuleBrowser";
+import FlashcardAudioQuizPanel from "../../components/toeic/flashcards/FlashcardAudioQuizPanel";
+import { incrementDailyGoal, loadCustomSavedVocab, removeCustomSavedVocab } from "../../lib/toeic/daily-goal-store";
 import ToeicSmartPaywallModal from "../../components/toeic/premium/ToeicSmartPaywallModal";
 import useGlobalAuth from "../../hooks/useGlobalAuth";
 import usePersistentTheme from "../../hooks/usePersistentTheme";
@@ -27,7 +29,7 @@ const LEGACY_MISTAKE_CARDS = [
   {
     id: "srs_01",
     card_type: "MISTAKE_QUESTION",
-    questionId: "ETS2024_T01_Q105",
+    questionId: "BO01_T01_Q105",
     stem: "The marketing team is currently _______ new strategies to enhance customer engagement.",
     correct_answer: "B",
     options: { A: "update", B: "updating", C: "updates", D: "updated" },
@@ -48,8 +50,13 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
   const userRole = globalAuth.currentUser?.role || "FREE";
 
   const { isLight, toggleTheme } = usePersistentTheme(true);
-  const [activeTab, setActiveTab] = useState(initialTab); // 'due' | 'browse' | 'mistakes'
+  const [activeTab, setActiveTab] = useState(initialTab); // 'due' | 'browse' | 'mistakes' | 'audio_quiz' | 'saved_words'
   const [onlyMistakeLinked, setOnlyMistakeLinked] = useState(false);
+  const [customSavedWords, setCustomSavedWords] = useState([]);
+
+  useEffect(() => {
+    setCustomSavedWords(loadCustomSavedVocab());
+  }, []);
 
   const [manifest, setManifest] = useState(null);
   const [crosslinks, setCrosslinks] = useState({});
@@ -368,6 +375,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
         return [...next, res.record];
       });
     }
+    incrementDailyGoal("flashcardsReviewed", 1);
 
     setIsFlipped(false);
     cardOpenTimeRef.current = Date.now();
@@ -589,6 +597,29 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
                 <KitIcon name="danger" size={14} />
                 <span>Câu Ngữ Pháp Sai ({mistakeQuestionCards.length})</span>
               </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === "audio_quiz"}
+                onClick={() => setActiveTab("audio_quiz")}
+                className={`toeic-hub-tab-btn ${activeTab === "audio_quiz" ? "is-active" : ""}`}
+              >
+                <KitIcon name="headphones" size={14} />
+                <span>Ôn Nhanh Audio</span>
+              </button>
+              <button
+                type="button"
+                role="tab"
+                aria-selected={activeTab === "saved_words"}
+                onClick={() => {
+                  setCustomSavedWords(loadCustomSavedVocab());
+                  setActiveTab("saved_words");
+                }}
+                className={`toeic-hub-tab-btn ${activeTab === "saved_words" ? "is-active" : ""}`}
+              >
+                <KitIcon name="pin" size={14} />
+                <span>Từ Tôi Vừa Lưu ({customSavedWords.length})</span>
+              </button>
             </div>
 
             {/* MAIN CONTENT */}
@@ -598,6 +629,19 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
                   Đang nạp bộ 1.919 Flashcard New TOEIC 2027 &amp; lịch FSRS-4.5...
                 </p>
               </div>
+            ) : activeTab === "audio_quiz" ? (
+              <FlashcardAudioQuizPanel
+                mode="audio_quiz"
+                deckCards={activeDeckCards}
+                savedWords={customSavedWords}
+              />
+            ) : activeTab === "saved_words" ? (
+              <FlashcardAudioQuizPanel
+                mode="saved_words"
+                deckCards={activeDeckCards}
+                savedWords={customSavedWords}
+                onRemoveSavedWord={(w) => setCustomSavedWords(removeCustomSavedVocab(w))}
+              />
             ) : activeTab === "browse" && manifest ? (
               <FlashcardModuleBrowser
                 modules={manifest.modules || []}

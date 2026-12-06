@@ -3,6 +3,7 @@ import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
 import { formatPassageSetToSemanticDocs } from '../../lib/toeic/passage-formatter';
 import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
+import { addCustomSavedVocab } from '../../lib/toeic/daily-goal-store';
 
 /**
  * SplitPassageReader Component (Milestone U5 & Post-Launch UI/UX Optimization)
@@ -61,17 +62,17 @@ export default function SplitPassageReader({
   const handleSaveDictFlashcard = () => {
     if (!dictLookup?.word || !dictLookup?.data) return;
     try {
-      queueLinkedFlashcards([
-        {
-          id: `dict_${dictLookup.word}`,
-          word: dictLookup.word,
-          meaning_vi: dictLookup.data.vietnamese || dictLookup.data.englishDefinition || '',
-          phonetic: dictLookup.data.phonetic || '',
-          part_of_speech: dictLookup.data.partOfSpeech || '',
-          example_en: dictLookup.data.examples?.[0] || '',
-          source: 'reading_double_click',
-        },
-      ]);
+      const savedEntry = {
+        id: `dict_${dictLookup.word}`,
+        word: dictLookup.word,
+        meaning_vi: dictLookup.data.vietnamese || dictLookup.data.englishDefinition || '',
+        phonetic: dictLookup.data.phonetic || '',
+        part_of_speech: dictLookup.data.partOfSpeech || '',
+        example_en: dictLookup.data.examples?.[0] || '',
+        source: 'reading_double_click',
+      };
+      queueLinkedFlashcards([savedEntry]);
+      addCustomSavedVocab([savedEntry]);
       setDictLookup((prev) => (prev ? { ...prev, saved: true } : prev));
     } catch {
       // ignore storage errors
