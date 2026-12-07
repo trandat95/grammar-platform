@@ -2,6 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import { buildBreadcrumbJsonLd } from "../lib/seo/constants";
+import { SITE_OWNER } from "../lib/legal/site-owner";
 
 export default function BaoMatPage() {
   const breadcrumbs = [{ name: "Chính sách quyền riêng tư", path: "/bao-mat" }];
@@ -19,11 +20,11 @@ export default function BaoMatPage() {
         <span style={badgeStyle}>BẢO VỆ DỮ LIỆU CÁ NHÂN</span>
         <h1 style={h1Style}>Chính sách quyền riêng tư</h1>
         <p style={metaStyle}>
-          Cập nhật ngày 02/12/2026 · Xây dựng bám sát <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong> và <strong>Nghị định 356/2025/NĐ-CP</strong>.
+          Cập nhật ngày 07/12/2026 · Xây dựng bám sát <strong>Nghị định 52/2013/NĐ-CP (Điều 68–73)</strong>, <strong>Nghị định 85/2021/NĐ-CP</strong> và <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong>.
         </p>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>1. Dữ liệu chúng tôi thu thập</h2>
+          <h2 style={h2Style}>1. Mục đích và phạm vi thu thập thông tin</h2>
           <ul style={listStyle}>
             <li><strong>Thông tin tài khoản (khi đăng ký):</strong> Email, tên hiển thị và ảnh đại diện (nếu đăng nhập bằng Google). Mật khẩu được mã hóa một chiều an toàn; chúng tôi không bao giờ lưu mật khẩu dạng văn bản thuần.</li>
             <li><strong>Dữ liệu học tập:</strong> Tiến độ bài học, kết quả kiểm tra chẩn đoán, lịch sử làm bài, danh sách câu sai, lịch ôn tập FSRS-4.5, chuỗi ngày học (streak) và điểm thành thạo từng chủ điểm. Khi chưa đăng nhập, dữ liệu này chỉ lưu cục bộ trên trình duyệt của bạn (IndexedDB / LocalStorage).</li>
@@ -33,19 +34,46 @@ export default function BaoMatPage() {
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>2. Biện pháp bảo vệ dữ liệu</h2>
+          <h2 style={h2Style}>2. Phạm vi sử dụng thông tin</h2>
           <ul style={listStyle}>
-            <li>Toàn bộ kết nối được mã hóa HTTPS với chuẩn bảo mật HSTS, CSP và kiểm soát nguồn truy cập nghiêm ngặt.</li>
-            <li>Cơ sở dữ liệu PostgreSQL áp dụng <strong>Row-Level Security (RLS) 100%</strong>, đảm bảo mỗi người dùng chỉ truy cập được đúng dữ liệu học tập của chính mình.</li>
-            <li>Không bán, trao đổi hoặc chia sẻ dữ liệu cá nhân của người học cho bên thứ ba phục vụ quảng cáo.</li>
+            <li>Đồng bộ tiến độ học tập, cá nhân hóa lộ trình ôn tập và lịch nhắc FSRS giữa các thiết bị của chính người dùng.</li>
+            <li>Đối soát giao dịch chuyển khoản VietQR, kích hoạt gói VIP và hỗ trợ kỹ thuật khi người dùng yêu cầu.</li>
+            <li>Gửi thông báo kỹ thuật quan trọng hoặc báo cáo học tập định kỳ (người dùng có thể tắt bất kỳ lúc nào).</li>
+            <li>Không bán, trao đổi hoặc chia sẻ dữ liệu cá nhân của người học cho bên thứ ba phục vụ mục đích quảng cáo. Chỉ cung cấp thông tin khi có yêu cầu hợp pháp bằng văn bản từ cơ quan nhà nước có thẩm quyền.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>3. Quyền của người dùng đối với dữ liệu cá nhân</h2>
+          <h2 style={h2Style}>3. Thời gian lưu trữ thông tin</h2>
           <p style={bodyStyle}>
-            Bạn có toàn quyền xem, xuất, chỉnh sửa hoặc yêu cầu xóa vĩnh viễn dữ liệu tài khoản bất kỳ lúc nào. Để gửi yêu cầu xóa dữ liệu, vui lòng liên hệ qua trang <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link> (email: <strong>trandat120995@gmail.com</strong>); yêu cầu sẽ được xác minh và xử lý theo đúng thời hạn pháp luật quy định.
+            Dữ liệu tài khoản và tiến độ học tập được lưu trữ trong suốt thời gian người dùng duy trì tài khoản tại {SITE_OWNER.brandName} cho đến khi có yêu cầu xóa bỏ hoặc người dùng tự thực hiện xóa tài khoản. Dữ liệu đối soát giao dịch được lưu trữ theo thời hạn quy định của pháp luật kế toán và thương mại điện tử hiện hành.
           </p>
+        </section>
+
+        <section style={sectionStyle}>
+          <h2 style={h2Style}>4. Địa chỉ của đơn vị thu thập và quản lý thông tin cá nhân</h2>
+          <ul style={listStyle}>
+            <li><strong>Chủ sở hữu website:</strong> {SITE_OWNER.ownerName} ({SITE_OWNER.ownerType})</li>
+            <li><strong>Mã số thuế cá nhân:</strong> {SITE_OWNER.taxId}</li>
+            <li><strong>Địa chỉ liên hệ:</strong> {SITE_OWNER.address}</li>
+            <li><strong>Điện thoại / Zalo:</strong> {SITE_OWNER.phoneDisplay}</li>
+            <li><strong>Email:</strong> {SITE_OWNER.email}</li>
+          </ul>
+        </section>
+
+        <section style={sectionStyle}>
+          <h2 style={h2Style}>5. Phương tiện và công cụ để người dùng tiếp cận, chỉnh sửa và xóa dữ liệu</h2>
+          <p style={bodyStyle}>
+            Bạn có toàn quyền xem, cập nhật thông tin tài khoản trực tiếp trên nền tảng hoặc gửi yêu cầu trích xuất/xóa vĩnh viễn toàn bộ dữ liệu cá nhân bất kỳ lúc nào qua trang <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link>, email <strong>{SITE_OWNER.email}</strong> hoặc SĐT <strong>{SITE_OWNER.phoneDisplay}</strong>. Yêu cầu sẽ được xác minh và xử lý trong vòng <strong>03 ngày làm việc</strong>.
+          </p>
+        </section>
+
+        <section style={sectionStyle}>
+          <h2 style={h2Style}>6. Cam kết bảo mật &amp; cơ chế giải quyết khiếu nại liên quan đến dữ liệu</h2>
+          <ul style={listStyle}>
+            <li>Toàn bộ kết nối được mã hóa HTTPS với chuẩn bảo mật HSTS, CSP và cơ sở dữ liệu PostgreSQL áp dụng <strong>Row-Level Security (RLS) 100%</strong>, đảm bảo mỗi người dùng chỉ truy cập được đúng dữ liệu học tập của chính mình.</li>
+            <li>Trường hợp phát hiện thông tin cá nhân bị sử dụng sai mục đích hoặc phạm vi đã thông báo, người dùng có thể gửi khiếu nại về email <strong>{SITE_OWNER.email}</strong> hoặc SĐT <strong>{SITE_OWNER.phoneDisplay}</strong>. Chủ sở hữu website cam kết xác minh, phản hồi trong <strong>24 giờ</strong> và phối hợp xử lý triệt để trong vòng <strong>03 ngày làm việc</strong>.</li>
+          </ul>
         </section>
       </article>
     </PublicSeoLayout>

@@ -9331,8 +9331,19 @@ export default function Home() {
               <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Về chúng tôi</a>
               <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật</a>
               <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Điều khoản</a>
+              <a href="/chinh-sach-thanh-toan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Thanh toán</a>
+              <a href="/chinh-sach-cung-cap-dich-vu" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Cung cấp dịch vụ</a>
+              <a href="/chinh-sach-hoan-tien" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Hoàn tiền &amp; Khiếu nại</a>
+              <a href="/lien-he" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Liên hệ</a>
             </nav>
-            <span>© 2026 GrammarPro.io.vn</span>
+            <div style={{ width: "100%", paddingTop: "0.65rem", marginTop: "0.25rem", borderTop: "1px solid var(--ds-border)", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "0.35rem 1rem", fontSize: "0.78rem", lineHeight: 1.6 }}>
+              <span>
+                <strong>Chủ sở hữu:</strong> Trần Đạt (Cá nhân) · <strong>MST:</strong> 075097017992 · <strong>Địa chỉ:</strong> 102 Phan Văn Hớn, Phường Đông Hưng Thuận, TP. Hồ Chí Minh
+              </span>
+              <span>
+                <strong>ĐT:</strong> 0901 569 147 · <strong>Email:</strong> trandat120995@gmail.com · © 2026 GrammarPro.io.vn
+              </span>
+            </div>
           </div>
         </footer>
             <TwinDrillModal

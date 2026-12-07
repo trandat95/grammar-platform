@@ -2,6 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import { buildBreadcrumbJsonLd, buildOrganizationJsonLd, OFFICIAL_SOCIAL_LINKS } from "../lib/seo/constants";
+import { SITE_OWNER } from "../lib/legal/site-owner";
 
 export default function LienHePage() {
   const breadcrumbs = [{ name: "Liên hệ", path: "/lien-he" }];
@@ -106,6 +107,17 @@ export default function LienHePage() {
               </a>
             ))}
           </div>
+        </section>
+
+        <section style={cardStyle}>
+          <h2 style={h2Style}>Thông tin chủ sở hữu website</h2>
+          <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.2rem", display: "flex", flexDirection: "column", gap: "0.4rem", fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text)" }}>
+            <li><strong>Chủ sở hữu:</strong> {SITE_OWNER.ownerName} ({SITE_OWNER.ownerType})</li>
+            <li><strong>Mã số thuế cá nhân:</strong> {SITE_OWNER.taxId}</li>
+            <li><strong>Địa chỉ liên hệ:</strong> {SITE_OWNER.address}</li>
+            <li><strong>Điện thoại / Zalo:</strong> {SITE_OWNER.phoneDisplay}</li>
+            <li><strong>Email:</strong> {SITE_OWNER.email}</li>
+          </ul>
         </section>
 
         <section style={cardStyle}>

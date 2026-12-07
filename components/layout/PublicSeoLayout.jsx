@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import GrammarProLogo from "../ui-2026/GrammarProLogo";
+import { SITE_OWNER, LEGAL_POLICY_LINKS } from "../../lib/legal/site-owner";
 
 const SEO_NAV_LINKS = [
   { href: "/ngu-phap", label: "Ngữ pháp" },
@@ -354,18 +355,15 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
           </div>
 
           <div>
-            <h2 style={footerHeadingStyle}>Pháp lý & Dữ liệu</h2>
+            <h2 style={footerHeadingStyle}>Pháp lý &amp; Chính sách</h2>
             <ul style={footerListStyle}>
-              <li>
-                <Link href="/dieu-khoan" style={footerLinkStyle}>
-                  Điều khoản sử dụng
-                </Link>
-              </li>
-              <li>
-                <Link href="/bao-mat" style={footerLinkStyle}>
-                  Chính sách quyền riêng tư
-                </Link>
-              </li>
+              {LEGAL_POLICY_LINKS.map((item) => (
+                <li key={item.href}>
+                  <Link href={item.href} style={footerLinkStyle}>
+                    {item.label}
+                  </Link>
+                </li>
+              ))}
               <li>
                 <a href="/sitemap.xml" style={footerLinkStyle}>
                   Sơ đồ trang (Sitemap)
@@ -384,13 +382,32 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             fontSize: "0.8rem",
             color: "var(--ds-text-secondary)",
             display: "flex",
-            justifyContent: "space-between",
-            flexWrap: "wrap",
-            gap: "0.75rem",
+            flexDirection: "column",
+            gap: "0.45rem",
+            lineHeight: 1.6,
           }}
         >
-          <span>© 2026 GrammarPro · grammarpro.io.vn</span>
-          <span>Hệ thống Ngữ pháp Tiếng Anh Chuẩn hóa & Luyện thi TOEIC Thích ứng</span>
+          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem 1.25rem" }}>
+            <span>
+              <strong>Chủ sở hữu website:</strong> {SITE_OWNER.ownerName} ({SITE_OWNER.ownerType}) · <strong>MST cá nhân:</strong> {SITE_OWNER.taxId}
+            </span>
+            <span>
+              <strong>Điện thoại:</strong>{" "}
+              <a href={SITE_OWNER.phoneHref} style={{ color: "var(--ds-text-secondary)", textDecoration: "none", fontWeight: 600 }}>
+                {SITE_OWNER.phoneDisplay}
+              </a>{" "}
+              · <strong>Email:</strong>{" "}
+              <a href={SITE_OWNER.emailHref} style={{ color: "var(--ds-text-secondary)", textDecoration: "none", fontWeight: 600 }}>
+                {SITE_OWNER.email}
+              </a>
+            </span>
+          </div>
+          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem 1.25rem" }}>
+            <span>
+              <strong>Địa chỉ liên hệ:</strong> {SITE_OWNER.address}
+            </span>
+            <span>© 2026 {SITE_OWNER.brandName}</span>
+          </div>
         </div>
       </footer>
     </div>
