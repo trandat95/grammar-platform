@@ -1459,8 +1459,8 @@ export default function DictationStudio({
             </div>
           )}
 
-          {/* PHASE 23B (#3): LISTENING MISTAKE BANK -> 1-CLICK FLASHCARD SAVE */}
-          {misheardWords.length > 0 && (
+          {/* PHASE 23B (#3): LISTENING MISTAKE BANK -> ONLY SHOW AFTER TRACK COMPLETED/REVEALED (ZERO SPOILER!) */}
+          {showTranscriptPanel && misheardWords.length > 0 && (
             <div
               role="region"
               aria-label="Sổ tay từ hay nghe nhầm"
