@@ -16,6 +16,7 @@ import {
   buildAdaptiveCloze,
   buildSentenceClozeUnits,
   detectConnectedSpeechTraps,
+  playDictationSfx,
 } from '../../lib/toeic/dictation-engine';
 
 /**
@@ -132,9 +133,13 @@ export default function DictationStudio({
   const [misheardWords, setMisheardWords] = useState([]); // string[] unique session words
   const [savedMisheardAll, setSavedMisheardAll] = useState(false);
 
-  // Full Sentence Diff state
+  // Full Sentence Diff + Blind Sentence-by-Sentence state (Phase 23D #3)
   const [fullSentenceInput, setFullSentenceInput] = useState('');
   const [fullDiffResult, setFullDiffResult] = useState(null);
+  const [blindSentenceMode, setBlindSentenceMode] = useState(false);
+  const [blindSegIdx, setBlindSegIdx] = useState(0);
+  const [blindInput, setBlindInput] = useState('');
+  const [blindDiffBySeg, setBlindDiffBySeg] = useState({}); // { [segIdx]: diffResult }
 
   // Audio Lab Pro state
   const [isPlaying, setIsPlaying] = useState(false);
@@ -143,6 +148,7 @@ export default function DictationStudio({
   const [activeSegmentIdx, setActiveSegmentIdx] = useState(0);
   const [loopSegment, setLoopSegment] = useState(false);
   const [autoPlayOnSwitch, setAutoPlayOnSwitch] = useState(false); // Phase 23C (#2): Hands-free Auto-Play
+  const [sfxEnabled, setSfxEnabled] = useState(true); // Phase 23D (#2): Sound FX toggle
   const [voices, setVoices] = useState([]);
   const loopRef = useRef(false);
   const stopFlagRef = useRef(false);
@@ -204,6 +210,9 @@ export default function DictationStudio({
     setIsSolutionRevealed(false);
     setFullSentenceInput('');
     setFullDiffResult(null);
+    setBlindSegIdx(0);
+    setBlindInput('');
+    setBlindDiffBySeg({});
     setActiveSegmentIdx(0);
     setDictLookup(null);
     setTranslationVi(null);
@@ -377,6 +386,8 @@ export default function DictationStudio({
 
     if (isBlankAnswerMatch(userVal, expectedVal)) {
       const nextLocked = { ...lockedBlanks, [blankIdx]: true };
+      const allNowDone = totalBlanks > 0 && Object.keys(nextLocked).filter((k) => nextLocked[k]).length === totalBlanks;
+      if (sfxEnabled) playDictationSfx(allNowDone ? 'complete' : 'correct');
       setInputs((prev) => ({ ...prev, [blankIdx]: expectedVal }));
       setLockedBlanks(nextLocked);
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: false }));
@@ -409,6 +420,7 @@ export default function DictationStudio({
         }
       }
     } else if (userVal.trim().length > 0) {
+      if (sfxEnabled) playDictationSfx('wrong');
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: true }));
       const nextCount = (wrongAttemptCounts[blankIdx] || 0) + 1;
       setWrongAttemptCounts((prev) => ({ ...prev, [blankIdx]: nextCount }));
@@ -419,6 +431,29 @@ export default function DictationStudio({
   };
 
   const handleBlankKeyDown = (blankIdx, e) => {
+    // Phase 23D (#2): Tab skips cleanly to next unlocked blank without getting stuck
+    if (e.key === 'Tab') {
+      e.preventDefault();
+      for (let step = 1; step <= totalBlanks; step++) {
+        const cand = (blankIdx + step) % totalBlanks;
+        if (!lockedBlanks[cand] && inputRefs.current[cand]) {
+          inputRefs.current[cand].focus();
+          setFocusedBlankIdx(cand);
+          return;
+        }
+      }
+      if (sentenceFocusMode && safeSentenceIdx + 1 < sentenceUnits.length) {
+        const nextSIdx = safeSentenceIdx + 1;
+        setFocusedSentenceIdx(nextSIdx);
+        const nextFirst = sentenceUnits[nextSIdx]?.blankIndices?.[0];
+        if (nextFirst !== undefined) {
+          setFocusedBlankIdx(nextFirst);
+          setTimeout(() => inputRefs.current[nextFirst]?.focus(), 80);
+        }
+      }
+      return;
+    }
+
     const expectedVal = activeBlankAnswers[blankIdx] || '';
     const allowSpaceInside = isMultiWordAnswer(expectedVal);
 
@@ -505,11 +540,36 @@ export default function DictationStudio({
     if (!currentTrack) return;
     const diff = computeWordDiffScore(fullSentenceInput, currentTrack.full_text);
     setFullDiffResult(diff);
+    if (sfxEnabled) playDictationSfx(diff.accuracyPct >= 80 ? 'complete' : 'wrong');
     if (diff.accuracyPct >= 80) {
       const key = getTrackKey(currentTrack, currentTrackIndex);
       const updated = saveTrackProgress(series, testNum, key, diff.accuracyPct);
       setProgressMap(updated);
       incrementDailyGoal('dictationTracks', 1);
+    }
+  };
+
+  // Phase 23D (#3): Score a single sentence in Blind Sentence-by-Sentence mode
+  const handleScoreBlindSentence = () => {
+    const seg = segments[blindSegIdx];
+    if (!seg) return;
+    const diff = computeWordDiffScore(blindInput, seg.text);
+    const nextMap = { ...blindDiffBySeg, [blindSegIdx]: diff };
+    setBlindDiffBySeg(nextMap);
+    if (sfxEnabled) playDictationSfx(diff.accuracyPct >= 80 ? 'correct' : 'wrong');
+
+    // If all segments scored with avg >= 80%, mark track completed!
+    if (Object.keys(nextMap).length === segments.length && currentTrack) {
+      const avg = Math.round(
+        Object.values(nextMap).reduce((sum, d) => sum + (d.accuracyPct || 0), 0) / segments.length
+      );
+      if (avg >= 75) {
+        if (sfxEnabled) playDictationSfx('complete');
+        const key = getTrackKey(currentTrack, currentTrackIndex);
+        const updated = saveTrackProgress(series, testNum, key, avg);
+        setProgressMap(updated);
+        incrementDailyGoal('dictationTracks', 1);
+      }
     }
   };
 
@@ -642,7 +702,8 @@ export default function DictationStudio({
       ? Math.round(completedKeys.reduce((acc, k) => acc + (progressMap[k]?.bestAccuracy || 100), 0) / completedKeys.length)
       : 0;
 
-  const showTranscriptPanel = isClozeCompleted || isSolutionRevealed || Boolean(fullDiffResult);
+  const isBlindAllScored = blindSentenceMode && segments.length > 0 && Object.keys(blindDiffBySeg).length >= segments.length;
+  const showTranscriptPanel = isClozeCompleted || isSolutionRevealed || Boolean(fullDiffResult) || isBlindAllScored;
 
   return (
     <div className="toeic-card" style={{ padding: '1.2rem', marginBottom: '1.5rem', overflow: 'visible' }}>
@@ -805,6 +866,25 @@ export default function DictationStudio({
               }}
             >
               {autoPlayOnSwitch ? '✓ Tự phát: BẬT' : 'Tự phát'}
+            </button>
+
+            <button
+              type="button"
+              onClick={() => setSfxEnabled((v) => !v)}
+              title="Bật / Tắt hiệu ứng âm thanh phản hồi khi gõ đúng hoặc sai"
+              style={{
+                minHeight: '38px',
+                padding: '0 0.72rem',
+                borderRadius: 'var(--ds-radius-sm)',
+                border: `1px solid ${sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                backgroundColor: sfxEnabled ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                color: sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-text-muted)',
+                fontSize: '0.74rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+              }}
+            >
+              {sfxEnabled ? '🔊 Âm báo' : '🔇 Tắt âm'}
             </button>
           </div>
 
@@ -1345,116 +1425,403 @@ export default function DictationStudio({
 
               {Object.values(wrongBlanks).some(Boolean) && (
                 <div style={{ marginTop: '0.65rem', fontSize: '0.78rem', fontWeight: 700, color: 'var(--ds-danger)' }}>
-                  ✕ Ô viền đỏ chưa chính xác — hãy nghe lại câu (Ctrl+Space) hoặc bấm Gợi ý chữ cái (Alt+H).
+                  ✕ Ô viền đỏ chưa chính xác — nghe lại câu (Ctrl+Space), bấm Tab để nhảy qua ô khó, hoặc Gợi ý chữ cái (Alt+H).
                 </div>
               )}
             </>
           ) : (
-            /* FULL SENTENCE DICTATION + REAL WORD-LEVEL DIFF SCORER */
+            /* FULL SENTENCE DICTATION + BLIND SENTENCE-BY-SENTENCE MODE (PHASE 23D) */
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-              <textarea
-                value={fullSentenceInput}
-                onChange={(e) => setFullSentenceInput(e.target.value)}
-                placeholder="Nghe audio (có thể nghe từng câu ở trên) và gõ trọn vẹn đoạn tiếng Anh vào đây..."
-                rows={4}
-                autoCapitalize="none"
-                autoCorrect="off"
-                autoComplete="off"
-                spellCheck={false}
-                style={{
-                  width: '100%',
-                  padding: '0.9rem 1rem',
-                  borderRadius: '0.75rem',
-                  border: '1px solid var(--ds-border)',
-                  backgroundColor: 'var(--ds-card)',
-                  color: 'var(--ds-text)',
-                  fontSize: '0.98rem',
-                  fontFamily: 'inherit',
-                  lineHeight: 1.6,
-                  boxSizing: 'border-box',
-                }}
-              />
-              <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setFullSentenceInput('');
-                    setFullDiffResult(null);
-                  }}
-                  className="toeic-btn toeic-btn-secondary"
-                  style={{ fontSize: '0.8rem', padding: '0.45rem 0.9rem' }}
-                >
-                  Xóa gõ lại
-                </button>
-                <button
-                  type="button"
-                  onClick={handleScoreFullSentence}
-                  className="toeic-btn toeic-btn-primary"
-                  style={{ fontSize: '0.8rem', padding: '0.45rem 1rem', fontWeight: 800 }}
-                >
-                  Chấm Điểm Từng Từ
-                </button>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Kiểu chép:</span>
+                  <button
+                    type="button"
+                    onClick={() => setBlindSentenceMode(false)}
+                    style={{
+                      padding: '0.25rem 0.65rem',
+                      borderRadius: '999px',
+                      fontSize: '0.74rem',
+                      fontWeight: 800,
+                      border: `1px solid ${!blindSentenceMode ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: !blindSentenceMode ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                      color: !blindSentenceMode ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    Chép cả bài
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => {
+                      setBlindSentenceMode(true);
+                      setBlindSegIdx(0);
+                      setBlindInput('');
+                    }}
+                    style={{
+                      padding: '0.25rem 0.65rem',
+                      borderRadius: '999px',
+                      fontSize: '0.74rem',
+                      fontWeight: 800,
+                      border: `1px solid ${blindSentenceMode ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: blindSentenceMode ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                      color: blindSentenceMode ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    Nghe mù từng câu (Blind)
+                  </button>
+                </div>
+
+                {blindSentenceMode && segments.length > 0 && (
+                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
+                    Đã chấm {Object.keys(blindDiffBySeg).length}/{segments.length} câu
+                  </span>
+                )}
               </div>
 
-              {fullDiffResult && (
-                <div
-                  style={{
-                    padding: '0.9rem 1rem',
-                    borderRadius: 'var(--ds-radius-md)',
-                    border: `1.5px solid ${fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`,
-                    backgroundColor: 'var(--ds-card)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '0.6rem',
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                    <span
+              {blindSentenceMode && segments.length > 0 ? (
+                (() => {
+                  const safeBlindIdx = Math.min(blindSegIdx, Math.max(0, segments.length - 1));
+                  const activeBlindDiff = blindDiffBySeg[safeBlindIdx] || null;
+                  const canGoNextBlind = safeBlindIdx + 1 < segments.length;
+
+                  const jumpBlindSegment = (targetIdx, shouldAutoPlay = false) => {
+                    const clamped = Math.max(0, Math.min(segments.length - 1, targetIdx));
+                    setBlindSegIdx(clamped);
+                    setBlindInput('');
+                    if (shouldAutoPlay) {
+                      speakSegment(clamped, false);
+                    }
+                  };
+
+                  return (
+                    <div
                       style={{
-                        fontWeight: 800,
-                        fontSize: '0.92rem',
-                        color: fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '0.75rem',
+                        padding: '0.9rem',
+                        borderRadius: 'var(--ds-radius-md)',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
                       }}
                     >
-                      Độ chính xác: {fullDiffResult.accuracyPct}% ({fullDiffResult.matchedCount}/{fullDiffResult.totalWords} từ đúng)
-                    </span>
-                    <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                      Sai: {fullDiffResult.wrongCount} • Thiếu: {fullDiffResult.missingCount}
-                    </span>
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                          <span
+                            style={{
+                              padding: '0.2rem 0.6rem',
+                              borderRadius: '999px',
+                              fontSize: '0.74rem',
+                              fontWeight: 800,
+                              backgroundColor: 'var(--ds-accent-bg)',
+                              color: 'var(--ds-accent)',
+                            }}
+                          >
+                            Câu {safeBlindIdx + 1} / {segments.length}
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => speakSegment(safeBlindIdx, false)}
+                            style={{
+                              padding: '0.28rem 0.72rem',
+                              borderRadius: '999px',
+                              border: '1px solid var(--ds-accent)',
+                              backgroundColor: 'var(--ds-card)',
+                              color: 'var(--ds-accent)',
+                              fontSize: '0.75rem',
+                              fontWeight: 800,
+                              cursor: 'pointer',
+                            }}
+                          >
+                            ▶ Nghe câu {safeBlindIdx + 1}
+                          </button>
+                        </div>
+
+                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
+                          <button
+                            type="button"
+                            disabled={safeBlindIdx === 0}
+                            onClick={() => jumpBlindSegment(safeBlindIdx - 1, false)}
+                            style={{
+                              padding: '0.24rem 0.55rem',
+                              borderRadius: 'var(--ds-radius-sm)',
+                              border: '1px solid var(--ds-border)',
+                              backgroundColor: 'var(--ds-bg-elevated)',
+                              color: 'var(--ds-text)',
+                              fontSize: '0.74rem',
+                              fontWeight: 700,
+                              cursor: safeBlindIdx === 0 ? 'not-allowed' : 'pointer',
+                              opacity: safeBlindIdx === 0 ? 0.45 : 1,
+                            }}
+                          >
+                            ← Câu trước
+                          </button>
+                          <button
+                            type="button"
+                            disabled={!canGoNextBlind}
+                            onClick={() => jumpBlindSegment(safeBlindIdx + 1, false)}
+                            style={{
+                              padding: '0.24rem 0.55rem',
+                              borderRadius: 'var(--ds-radius-sm)',
+                              border: '1px solid var(--ds-border)',
+                              backgroundColor: 'var(--ds-bg-elevated)',
+                              color: 'var(--ds-text)',
+                              fontSize: '0.74rem',
+                              fontWeight: 700,
+                              cursor: !canGoNextBlind ? 'not-allowed' : 'pointer',
+                              opacity: !canGoNextBlind ? 0.45 : 1,
+                            }}
+                          >
+                            Câu sau →
+                          </button>
+                        </div>
+                      </div>
+
+                      <textarea
+                        value={blindInput}
+                        onChange={(e) => setBlindInput(e.target.value)}
+                        onKeyDown={(e) => {
+                          if (e.key === 'Enter' && !e.shiftKey) {
+                            e.preventDefault();
+                            handleScoreBlindSentence();
+                          }
+                        }}
+                        placeholder={`Nghe mù hoàn toàn (không gợi ý độ dài) — gõ trọn câu ${safeBlindIdx + 1} rồi nhấn Enter để chấm ngay...`}
+                        rows={2}
+                        autoCapitalize="none"
+                        autoCorrect="off"
+                        autoComplete="off"
+                        spellCheck={false}
+                        style={{
+                          width: '100%',
+                          padding: '0.8rem 0.95rem',
+                          borderRadius: '0.65rem',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-bg-elevated)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.98rem',
+                          fontFamily: 'inherit',
+                          lineHeight: 1.55,
+                          boxSizing: 'border-box',
+                        }}
+                      />
+
+                      <div style={{ display: 'flex', justifyContent: 'flex-end', flexWrap: 'wrap', gap: '0.5rem' }}>
+                        <button
+                          type="button"
+                          onClick={() => {
+                            setBlindInput('');
+                            setBlindDiffBySeg((prev) => {
+                              const next = { ...prev };
+                              delete next[safeBlindIdx];
+                              return next;
+                            });
+                          }}
+                          className="toeic-btn toeic-btn-secondary"
+                          style={{ fontSize: '0.78rem', padding: '0.42rem 0.85rem' }}
+                        >
+                          Xóa gõ lại
+                        </button>
+                        <button
+                          type="button"
+                          onClick={handleScoreBlindSentence}
+                          className="toeic-btn toeic-btn-primary"
+                          style={{ fontSize: '0.78rem', padding: '0.42rem 0.95rem', fontWeight: 800 }}
+                        >
+                          Chấm Câu Này
+                        </button>
+                        {activeBlindDiff && canGoNextBlind && (
+                          <button
+                            type="button"
+                            onClick={() => jumpBlindSegment(safeBlindIdx + 1, true)}
+                            style={{
+                              fontSize: '0.78rem',
+                              padding: '0.42rem 0.95rem',
+                              fontWeight: 800,
+                              borderRadius: 'var(--ds-radius-sm)',
+                              border: '1px solid var(--ds-success)',
+                              backgroundColor: 'var(--ds-success-bg)',
+                              color: 'var(--ds-success)',
+                              cursor: 'pointer',
+                            }}
+                          >
+                            Câu tiếp theo →
+                          </button>
+                        )}
+                      </div>
+
+                      {activeBlindDiff && (
+                        <div
+                          style={{
+                            padding: '0.85rem 0.95rem',
+                            borderRadius: 'var(--ds-radius-md)',
+                            border: `1.5px solid ${activeBlindDiff.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`,
+                            backgroundColor: 'var(--ds-bg-elevated)',
+                            display: 'flex',
+                            flexDirection: 'column',
+                            gap: '0.55rem',
+                          }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                            <span
+                              style={{
+                                fontWeight: 800,
+                                fontSize: '0.88rem',
+                                color: activeBlindDiff.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)',
+                              }}
+                            >
+                              Độ chính xác: {activeBlindDiff.accuracyPct}% ({activeBlindDiff.matchedCount}/{activeBlindDiff.totalWords} từ đúng)
+                            </span>
+                            <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                              Sai: {activeBlindDiff.wrongCount} • Thiếu: {activeBlindDiff.missingCount}
+                            </span>
+                          </div>
+
+                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.32rem', lineHeight: 1.8, fontSize: '0.92rem' }}>
+                            {activeBlindDiff.diffItems.map((item, di) => {
+                              if (item.status === 'correct') {
+                                return (
+                                  <span key={di} style={{ color: 'var(--ds-success)', fontWeight: 600 }}>
+                                    {item.word}
+                                  </span>
+                                );
+                              }
+                              if (item.status === 'wrong') {
+                                return (
+                                  <span key={di} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', padding: '0 0.3rem', borderRadius: '4px', backgroundColor: 'var(--ds-danger-bg)' }}>
+                                    <s style={{ color: 'var(--ds-danger)' }}>{item.typed}</s>
+                                    <strong style={{ color: 'var(--ds-success)' }}>{item.expected}</strong>
+                                  </span>
+                                );
+                              }
+                              if (item.status === 'missing') {
+                                return (
+                                  <span key={di} style={{ padding: '0 0.35rem', borderRadius: '4px', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', fontWeight: 700 }}>
+                                    +{item.expected}
+                                  </span>
+                                );
+                              }
+                              return (
+                                <s key={di} style={{ color: 'var(--ds-text-muted)', opacity: 0.7 }}>
+                                  {item.typed}
+                                </s>
+                              );
+                            })}
+                          </div>
+                        </div>
+                      )}
+                    </div>
+                  );
+                })()
+              ) : (
+                <>
+                  <textarea
+                    value={fullSentenceInput}
+                    onChange={(e) => setFullSentenceInput(e.target.value)}
+                    placeholder="Nghe audio (có thể nghe từng câu ở trên) và gõ trọn vẹn đoạn tiếng Anh vào đây..."
+                    rows={4}
+                    autoCapitalize="none"
+                    autoCorrect="off"
+                    autoComplete="off"
+                    spellCheck={false}
+                    style={{
+                      width: '100%',
+                      padding: '0.9rem 1rem',
+                      borderRadius: '0.75rem',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-card)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.98rem',
+                      fontFamily: 'inherit',
+                      lineHeight: 1.6,
+                      boxSizing: 'border-box',
+                    }}
+                  />
+                  <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setFullSentenceInput('');
+                        setFullDiffResult(null);
+                      }}
+                      className="toeic-btn toeic-btn-secondary"
+                      style={{ fontSize: '0.8rem', padding: '0.45rem 0.9rem' }}
+                    >
+                      Xóa gõ lại
+                    </button>
+                    <button
+                      type="button"
+                      onClick={handleScoreFullSentence}
+                      className="toeic-btn toeic-btn-primary"
+                      style={{ fontSize: '0.8rem', padding: '0.45rem 1rem', fontWeight: 800 }}
+                    >
+                      Chấm Điểm Từng Từ
+                    </button>
                   </div>
 
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.32rem', lineHeight: 1.8, fontSize: '0.92rem' }}>
-                    {fullDiffResult.diffItems.map((item, di) => {
-                      if (item.status === 'correct') {
-                        return (
-                          <span key={di} style={{ color: 'var(--ds-success)', fontWeight: 600 }}>
-                            {item.word}
-                          </span>
-                        );
-                      }
-                      if (item.status === 'wrong') {
-                        return (
-                          <span key={di} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', padding: '0 0.3rem', borderRadius: '4px', backgroundColor: 'var(--ds-danger-bg)' }}>
-                            <s style={{ color: 'var(--ds-danger)' }}>{item.typed}</s>
-                            <strong style={{ color: 'var(--ds-success)' }}>{item.expected}</strong>
-                          </span>
-                        );
-                      }
-                      if (item.status === 'missing') {
-                        return (
-                          <span key={di} style={{ padding: '0 0.35rem', borderRadius: '4px', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', fontWeight: 700 }}>
-                            +{item.expected}
-                          </span>
-                        );
-                      }
-                      return (
-                        <s key={di} style={{ color: 'var(--ds-text-muted)', opacity: 0.7 }}>
-                          {item.typed}
-                        </s>
-                      );
-                    })}
-                  </div>
-                </div>
+                  {fullDiffResult && (
+                    <div
+                      style={{
+                        padding: '0.9rem 1rem',
+                        borderRadius: 'var(--ds-radius-md)',
+                        border: `1.5px solid ${fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`,
+                        backgroundColor: 'var(--ds-card)',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        gap: '0.6rem',
+                      }}
+                    >
+                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
+                        <span
+                          style={{
+                            fontWeight: 800,
+                            fontSize: '0.92rem',
+                            color: fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)',
+                          }}
+                        >
+                          Độ chính xác: {fullDiffResult.accuracyPct}% ({fullDiffResult.matchedCount}/{fullDiffResult.totalWords} từ đúng)
+                        </span>
+                        <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                          Sai: {fullDiffResult.wrongCount} • Thiếu: {fullDiffResult.missingCount}
+                        </span>
+                      </div>
+
+                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.32rem', lineHeight: 1.8, fontSize: '0.92rem' }}>
+                        {fullDiffResult.diffItems.map((item, di) => {
+                          if (item.status === 'correct') {
+                            return (
+                              <span key={di} style={{ color: 'var(--ds-success)', fontWeight: 600 }}>
+                                {item.word}
+                              </span>
+                            );
+                          }
+                          if (item.status === 'wrong') {
+                            return (
+                              <span key={di} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', padding: '0 0.3rem', borderRadius: '4px', backgroundColor: 'var(--ds-danger-bg)' }}>
+                                <s style={{ color: 'var(--ds-danger)' }}>{item.typed}</s>
+                                <strong style={{ color: 'var(--ds-success)' }}>{item.expected}</strong>
+                              </span>
+                            );
+                          }
+                          if (item.status === 'missing') {
+                            return (
+                              <span key={di} style={{ padding: '0 0.35rem', borderRadius: '4px', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', fontWeight: 700 }}>
+                                +{item.expected}
+                              </span>
+                            );
+                          }
+                          return (
+                            <s key={di} style={{ color: 'var(--ds-text-muted)', opacity: 0.7 }}>
+                              {item.typed}
+                            </s>
+                          );
+                        })}
+                      </div>
+                    </div>
+                  )}
+                </>
               )}
             </div>
           )}
