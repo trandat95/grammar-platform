@@ -312,18 +312,31 @@ export default function DictationStudio({
       setIsPlaying(true);
 
       const utt = new SpeechSynthesisUtterance(normalizeTextForNaturalSpeech(seg.speakText));
-      utt.lang = accent;
       utt.rate = playbackSpeed;
 
-      const primaryVoice = pickPreferredVoice(voices, accent, 0, preferredVoiceURI);
       const chosenVoice = pickPreferredVoice(voices, accent, seg.speaker, preferredVoiceURI);
-      if (chosenVoice) utt.voice = chosenVoice;
+      if (chosenVoice) {
+        utt.voice = chosenVoice;
+        utt.lang = chosenVoice.lang || accent;
+      } else {
+        utt.lang = accent;
+      }
 
-      // Keep natural pitch (1.0) when distinct Male/Female voices exist; subtle shift only if sharing 1 voice
-      const hasDistinctSpeakerVoice = Boolean(
-        primaryVoice && chosenVoice && primaryVoice.voiceURI !== chosenVoice.voiceURI
-      );
-      utt.pitch = hasDistinctSpeakerVoice ? 1.0 : seg.speaker === 1 ? 1.04 : 0.98;
+      // Keep natural pitch (1.0) whenever this speaker has a distinct voice from peer speakers;
+      // apply subtle pitch separation only when a minimal device shares the exact same voice.
+      const peerSpeakerIdx = seg.speaker === 2 ? 0 : seg.speaker === 3 ? 1 : seg.speaker === 1 ? 0 : 1;
+      const peerVoice = pickPreferredVoice(voices, accent, peerSpeakerIdx, preferredVoiceURI);
+      const sharesVoiceWithPeer = Boolean(chosenVoice && peerVoice && chosenVoice.voiceURI === peerVoice.voiceURI);
+
+      if (!sharesVoiceWithPeer) {
+        utt.pitch = 1.0;
+      } else if (seg.speaker === 2) {
+        utt.pitch = 1.08;
+      } else if (seg.speaker === 3) {
+        utt.pitch = 0.93;
+      } else {
+        utt.pitch = seg.speaker === 1 ? 1.06 : 0.94;
+      }
 
       utt.onend = () => {
         if (stopFlagRef.current) return;
