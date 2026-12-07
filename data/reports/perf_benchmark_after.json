@@ -1,0 +1,499 @@
+{
+  "mode": "after",
+  "version": "2.0",
+  "timestamp": "2026-12-07T14:32:40.601Z",
+  "results": {
+    "home": {
+      "group": "PAGE",
+      "name": "Home /",
+      "status": 200,
+      "firstMs": 871,
+      "minMs": 238,
+      "warmMs": 312,
+      "p95Ms": 1255,
+      "maxMs": 1255,
+      "samples": [
+        871,
+        411,
+        1255,
+        238,
+        312
+      ],
+      "kb": 121.5,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1",
+      "encoding": "br",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "toeic_hub": {
+      "group": "PAGE",
+      "name": "TOEIC Hub /toeic",
+      "status": 200,
+      "firstMs": 67,
+      "minMs": 61,
+      "warmMs": 61,
+      "p95Ms": 325,
+      "maxMs": 325,
+      "samples": [
+        67,
+        61,
+        63,
+        325,
+        61
+      ],
+      "kb": 124.3,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1",
+      "encoding": "br",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "seo_grammar": {
+      "group": "PAGE",
+      "name": "SEO /ngu-phap/thi-hien-tai-don",
+      "status": 200,
+      "firstMs": 453,
+      "minMs": 64,
+      "warmMs": 67,
+      "p95Ms": 1259,
+      "maxMs": 1259,
+      "samples": [
+        453,
+        1259,
+        105,
+        67,
+        64
+      ],
+      "kb": 137.9,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1",
+      "encoding": "br",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "seo_exam": {
+      "group": "PAGE",
+      "name": "SEO /de-thi-toeic/de-mo-phong-01",
+      "status": 200,
+      "firstMs": 362,
+      "minMs": 75,
+      "warmMs": 328,
+      "p95Ms": 344,
+      "maxMs": 344,
+      "samples": [
+        362,
+        328,
+        75,
+        344,
+        334
+      ],
+      "kb": 111.1,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1",
+      "encoding": "br",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "pricing": {
+      "group": "PAGE",
+      "name": "ISR /bang-gia",
+      "status": 200,
+      "firstMs": 765,
+      "minMs": 58,
+      "warmMs": 67,
+      "p95Ms": 643,
+      "maxMs": 643,
+      "samples": [
+        765,
+        67,
+        643,
+        322,
+        58
+      ],
+      "kb": 106.3,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1",
+      "encoding": "br",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "health_zero_db": {
+      "group": "API",
+      "name": "GET /api/health (Zero-DB)",
+      "status": 200,
+      "firstMs": 706,
+      "minMs": 106,
+      "warmMs": 109,
+      "p95Ms": 377,
+      "maxMs": 377,
+      "samples": [
+        706,
+        128,
+        109,
+        377,
+        106
+      ],
+      "kb": 0.1,
+      "edge": "MISS",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "none",
+      "cacheControl": "no-store, max-age=0"
+    },
+    "health_deep": {
+      "group": "API",
+      "name": "GET /api/health?deep=1 (Supabase)",
+      "status": 200,
+      "firstMs": 236,
+      "minMs": 145,
+      "warmMs": 158,
+      "p95Ms": 432,
+      "maxMs": 432,
+      "samples": [
+        236,
+        162,
+        145,
+        158,
+        432
+      ],
+      "kb": 0.1,
+      "edge": "MISS",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "none",
+      "cacheControl": "no-store, max-age=0"
+    },
+    "sync_status": {
+      "group": "API",
+      "name": "GET /api/sync/status (L1+L2)",
+      "status": 200,
+      "firstMs": 199,
+      "minMs": 112,
+      "warmMs": 117,
+      "p95Ms": 380,
+      "maxMs": 380,
+      "samples": [
+        199,
+        364,
+        112,
+        117,
+        380
+      ],
+      "kb": 0.4,
+      "edge": "MISS",
+      "redis": "L1_HIT",
+      "region": "hkg1->sin1",
+      "encoding": "none",
+      "cacheControl": "no-store"
+    },
+    "leaderboard_public": {
+      "group": "API",
+      "name": "GET /api/gamification/leaderboard",
+      "status": 200,
+      "firstMs": 233,
+      "minMs": 59,
+      "warmMs": 60,
+      "p95Ms": 660,
+      "maxMs": 660,
+      "samples": [
+        233,
+        60,
+        59,
+        60,
+        660
+      ],
+      "kb": 2,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "br",
+      "cacheControl": "public"
+    },
+    "gamification_summary": {
+      "group": "API",
+      "name": "GET /api/gamification/summary (Guest)",
+      "status": 200,
+      "firstMs": 451,
+      "minMs": 59,
+      "warmMs": 62,
+      "p95Ms": 82,
+      "maxMs": 82,
+      "samples": [
+        451,
+        62,
+        59,
+        82,
+        68
+      ],
+      "kb": 8.8,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "br",
+      "cacheControl": "public"
+    },
+    "monetization_overview": {
+      "group": "API",
+      "name": "GET /api/monetization/overview",
+      "status": 200,
+      "firstMs": 811,
+      "minMs": 103,
+      "warmMs": 110,
+      "p95Ms": 125,
+      "maxMs": 125,
+      "samples": [
+        811,
+        103,
+        125,
+        118,
+        110
+      ],
+      "kb": 7.8,
+      "edge": "MISS",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "br",
+      "cacheControl": "no-store, max-age=0, must-revalidate"
+    },
+    "knowledge_graph": {
+      "group": "API",
+      "name": "GET /api/learning/knowledge-graph",
+      "status": 200,
+      "firstMs": 65,
+      "minMs": 56,
+      "warmMs": 77,
+      "p95Ms": 2432,
+      "maxMs": 2432,
+      "samples": [
+        65,
+        304,
+        2432,
+        77,
+        56
+      ],
+      "kb": 0.2,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "none",
+      "cacheControl": "public"
+    },
+    "toeic_free_test": {
+      "group": "API",
+      "name": "GET /api/toeic/tests/ETS2024/1 (Free)",
+      "status": 200,
+      "firstMs": 877,
+      "minMs": 191,
+      "warmMs": 301,
+      "p95Ms": 790,
+      "maxMs": 790,
+      "samples": [
+        877,
+        639,
+        191,
+        790,
+        301
+      ],
+      "kb": 1032.3,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "br",
+      "cacheControl": "public"
+    },
+    "integrity_toeic_xray": {
+      "questionCount": 200,
+      "hasSentenceXRay": true,
+      "hasMatchedFlashcards": true,
+      "ragContextStripped": true
+    },
+    "toeic_free_test_2": {
+      "group": "API",
+      "name": "GET /api/toeic/tests/ETS2024/2 (Free)",
+      "status": 200,
+      "firstMs": 921,
+      "minMs": 147,
+      "warmMs": 286,
+      "p95Ms": 539,
+      "maxMs": 539,
+      "samples": [
+        921,
+        286,
+        147,
+        539,
+        378
+      ],
+      "kb": 1048,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sin1",
+      "encoding": "br",
+      "cacheControl": "public"
+    },
+    "asset_banner": {
+      "group": "CDN",
+      "name": "IMG /assets/banners/01-hero...jpg",
+      "status": 200,
+      "firstMs": 533,
+      "minMs": 138,
+      "warmMs": 222,
+      "p95Ms": 367,
+      "maxMs": 367,
+      "samples": [
+        533,
+        236,
+        367,
+        138,
+        222
+      ],
+      "kb": 115,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->sbx5",
+      "encoding": "none",
+      "cacheControl": "public, max-age=604800, stale-while-revalidate=2592000"
+    },
+    "asset_flashcards": {
+      "group": "CDN",
+      "name": "JSON /data/toeic-flashcards/lite.json",
+      "status": 200,
+      "firstMs": 937,
+      "minMs": 194,
+      "warmMs": 198,
+      "p95Ms": 239,
+      "maxMs": 239,
+      "samples": [
+        937,
+        239,
+        198,
+        194,
+        217
+      ],
+      "kb": 2527.5,
+      "edge": "HIT",
+      "redis": "-",
+      "region": "hkg1->knb8",
+      "encoding": "br",
+      "cacheControl": "public, max-age=86400, stale-while-revalidate=604800"
+    },
+    "analytics_track": {
+      "name": "POST /api/analytics/track (Turso)",
+      "status": 200,
+      "firstMs": 1511,
+      "minMs": 128,
+      "warmMs": 131,
+      "p95Ms": 736,
+      "backend": "turso",
+      "atomicCounterCheck": {
+        "visitCount": 1,
+        "visitorTotalEvents": 5,
+        "actualEventRows": 5,
+        "pass": true
+      }
+    },
+    "burstTests": [
+      {
+        "label": "10x /api/sync/status",
+        "concurrency": 10,
+        "okCount": 10,
+        "wallMs": 457,
+        "minMs": 361,
+        "p50Ms": 397,
+        "p95Ms": 455,
+        "maxMs": 455,
+        "edgeHits": 0,
+        "redisHits": 10
+      },
+      {
+        "label": "10x /api/gamification/leaderboard",
+        "concurrency": 10,
+        "okCount": 10,
+        "wallMs": 356,
+        "minMs": 323,
+        "p50Ms": 326,
+        "p95Ms": 355,
+        "maxMs": 355,
+        "edgeHits": 10,
+        "redisHits": 0
+      },
+      {
+        "label": "10x /api/monetization/overview",
+        "concurrency": 10,
+        "okCount": 10,
+        "wallMs": 565,
+        "minMs": 369,
+        "p50Ms": 504,
+        "p95Ms": 564,
+        "maxMs": 564,
+        "edgeHits": 0,
+        "redisHits": 0
+      }
+    ],
+    "directDbLatency": {
+      "supabase": {
+        "samples": [
+          1111,
+          1018,
+          59
+        ],
+        "p50Ms": 1018
+      },
+      "turso": {
+        "samples": [
+          33,
+          34,
+          285
+        ],
+        "p50Ms": 34
+      },
+      "upstash": {
+        "samples": [
+          266,
+          85,
+          116
+        ],
+        "p50Ms": 116
+      }
+    },
+    "gates": {
+      "vipGate": {
+        "status": 403,
+        "cacheControl": "private, no-store",
+        "pass": true
+      },
+      "leaderboardPrivateGate": {
+        "status": 200,
+        "cacheControl": "private, no-store, max-age=0, must-revalidate",
+        "pass": true
+      },
+      "toeicXRayIntegrity": {
+        "questionCount": 200,
+        "hasSentenceXRay": true,
+        "hasMatchedFlashcards": true,
+        "ragContextStripped": true
+      },
+      "tursoAtomicUpsert": {
+        "visitCount": 1,
+        "visitorTotalEvents": 5,
+        "actualEventRows": 5,
+        "pass": true
+      },
+      "securityHeaders": {
+        "pass": true,
+        "hsts": "max-age=63072000; includeSubDomains",
+        "nosniff": "nosniff",
+        "xfo": "DENY"
+      },
+      "staticCacheHeaders": {
+        "assetsCC": "public, max-age=604800, stale-while-revalidate=2592000",
+        "dataCC": "public, max-age=86400, stale-while-revalidate=604800",
+        "pass": true
+      }
+    },
+    "public_assets_png_jpg": {
+      "count": 38,
+      "totalMB": 2.3
+    }
+  }
+}
