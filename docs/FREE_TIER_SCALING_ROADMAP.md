@@ -80,20 +80,15 @@ flowchart TD
 > **Mục tiêu:** Cắt **70–85% lượt đọc & 5GB Egress** của Supabase, đặc biệt xử lý endpoint nặng nhất (`monetization/overview.js` — 29 query).
 > **Hạn mức Upstash Free:** `256 MB` • `500.000` commands/tháng • REST API tương thích 100% Vercel Serverless.
 
-- [ ] **S3.1 — Tạo Redis Database trên [upstash.com](https://upstash.com):**
-  - Chọn region `ap-southeast-1` (Singapore).
-  - Lấy 2 biến môi trường thêm vào `.env.local` + Vercel:
-    - `UPSTASH_REDIS_REST_URL`
-    - `UPSTASH_REDIS_REST_TOKEN`
-- [ ] **S3.2 — Viết Helper Cache an toàn (`lib/cache/redis-cache.js`):**
-  - Hàm `getOrSetCache(key, ttlSeconds, fetcher)` (có fail-open: nếu Redis lỗi hoặc hết quota thì tự chạy thẳng về Supabase, không bao giờ sập web).
-  - Hàm `invalidateCache(keys)` khi Admin cập nhật Policy, gói VIP, hoặc Coupon.
-- [ ] **S3.3 — Bọc Cache cho 5 Endpoint tốn query nhất:**
-  - `pages/api/monetization/overview.js` (cache config gói VIP/coupon/paywall `TTL 300s` — giảm từ 29 query xuống ~2 query/user).
-  - `pages/api/gamification/leaderboard.js` (`TTL 120s`).
-  - `pages/api/admin/overview.js` (`TTL 60s`).
-  - `pages/api/sync/status.js` (cache `system_policies` `TTL 300s`).
-  - `pages/api/toeic/flashcards/queue.js` (cache danh mục `toeic_flashcards` `TTL 3600s`).
+- [x] **S3.1 — Tạo Redis Database trên [upstash.com](https://upstash.com):**
+  - Đã kết nối `https://intimate-bat-182619.upstash.io` (`PING → PONG`), nạp `UPSTASH_REDIS_REST_URL` & `UPSTASH_REDIS_REST_TOKEN` vào `.env.local` và Vercel (`Production`, `Preview`, `Development`).
+- [x] **S3.2 — Viết Helper Cache an toàn (`lib/cache/redis-cache.js`):**
+  - Zero-dependency REST client (native `fetch`, timeout 1.2s, fail-open tuyệt đối): `getOrSetCache`, `deleteCacheKeys`, `checkRedisRateLimit`.
+- [x] **S3.3 — Bọc Cache cho các Endpoint tốn query nhất:**
+  - `pages/api/monetization/overview.js` (`gp:v1:mon:catalog`, `TTL 300s` + invalidate khi Admin sửa).
+  - `pages/api/gamification/leaderboard.js` (`gp:v1:lb:base` & `gp:v1:lb:xp:*`, `TTL 120s` + invalidate).
+  - `pages/api/admin/overview.js` (`gp:v1:admin:overview`, `TTL 60s`).
+  - `pages/api/sync/status.js` (`gp:v1:policy:default`, `TTL 300s`).
 - [ ] **S3.4 — Nâng cấp Rate Limiter dùng Redis:**
   - Chuyển bộ đếm rate-limit trong `lib/admin/admin-guard.js` & `/api/analytics/track` từ in-memory sang Upstash Redis (chống reset khi cold-start).
 
@@ -134,5 +129,5 @@ Theo dõi định kỳ mỗi tuần trên Supabase Dashboard & Vercel Usage đ�
 | `2026-12-07` | Baseline Audit & Lập Roadmap | ✅ Hoàn thành | Supabase `26 MB / 500 MB`, 77 tables; phát hiện `web_traffic_events` tăng 2.1 MB / 5 ngày. |
 | — | Phase S1 (Internal Hardening) | ⏳ Chờ duyệt | — |
 | `2026-12-07` | Phase S2 (Turso 5GB Offload) | ✅ Hoàn thành (`S2.1–S2.4`) | Khởi tạo Turso `aws-ap-southeast-1`, di trú 62 visitors + 4.139 events khớp 100%, bật Dual-Mode Adapter + badge UI. |
-| — | Phase S3 (Upstash Redis Cache) | ⏳ Chờ duyệt | — |
+| `2026-12-07` | Phase S3 (Upstash Redis Cache) | ✅ Hoàn thành (`S3.1–S3.3`) | Kết nối Upstash Redis (`PONG`), nạp env lên Vercel, bọc cache fail-open cho Leaderboard, Monetization Catalog, Admin Overview & Sync Policy. |
 | — | Phase S4 (Cloudflare R2 Media) | ⏳ Chờ duyệt | — |

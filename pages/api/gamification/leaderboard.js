@@ -8,15 +8,19 @@ import {
   getLocalMonthKey,
 } from "../../../lib/gamification/challenge-streak-engine";
 import { attachCorrelationId, sendSafeServerError } from "../../../lib/api/security-guard";
+import { getOrSetCache, deleteCacheKeys } from "../../../lib/cache/redis-cache";
 
 const ALLOWED_BOARDS = ["weekly_xp", "monthly_xp", "all_time_xp", "weekly_consistency", "grammar_mastery"];
 const LEADERBOARD_CACHE_TTL_MS = 10 * 1000;
+const REDIS_LB_TTL_SEC = 120;
+const REDIS_LB_BASE_KEY = "gp:v1:lb:base";
 let leaderboardTablesCache = { data: null, expiresAt: 0 };
 const xpWindowCache = new Map();
 
 export function invalidateLeaderboardServerCache() {
   leaderboardTablesCache = { data: null, expiresAt: 0 };
   xpWindowCache.clear();
+  deleteCacheKeys(REDIS_LB_BASE_KEY, "gp:v1:lb:xp:weekly_xp", "gp:v1:lb:xp:monthly_xp").catch(() => {});
 }
 
 async function getLeaderboardBaseTables(serverClient) {
@@ -24,15 +28,17 @@ async function getLeaderboardBaseTables(serverClient) {
   if (leaderboardTablesCache.data && nowMs < leaderboardTablesCache.expiresAt) {
     return leaderboardTablesCache.data;
   }
-  const [{ data: profiles }, { data: xpRows }, { data: trackerRows }, { data: streakRows }, { data: progRows }] =
-    await Promise.all([
-      serverClient.from("profiles").select("id, full_name, email, status").eq("status", "ACTIVE").limit(500),
-      serverClient.from("user_xp").select("*"),
-      serverClient.from("user_learning_trackers").select("user_id, xp, streak, active_days"),
-      serverClient.from("user_streaks").select("*"),
-      serverClient.from("user_concept_progress").select("user_id, mastery_score, attempts, correct_attempts"),
-    ]);
-  const payload = { profiles, xpRows, trackerRows, streakRows, progRows };
+  const { data: payload } = await getOrSetCache(REDIS_LB_BASE_KEY, REDIS_LB_TTL_SEC, async () => {
+    const [{ data: profiles }, { data: xpRows }, { data: trackerRows }, { data: streakRows }, { data: progRows }] =
+      await Promise.all([
+        serverClient.from("profiles").select("id, full_name, email, status").eq("status", "ACTIVE").limit(500),
+        serverClient.from("user_xp").select("*"),
+        serverClient.from("user_learning_trackers").select("user_id, xp, streak, active_days"),
+        serverClient.from("user_streaks").select("*"),
+        serverClient.from("user_concept_progress").select("user_id, mastery_score, attempts, correct_attempts"),
+      ]);
+    return { profiles, xpRows, trackerRows, streakRows, progRows };
+  });
   leaderboardTablesCache = { data: payload, expiresAt: nowMs + LEADERBOARD_CACHE_TTL_MS };
   return payload;
 }
@@ -44,15 +50,17 @@ async function getXpWindowRows(serverClient, board, now) {
   if (cached && nowMs < cached.expiresAt) {
     return cached.rows;
   }
-  const lookbackDays = board === "monthly_xp" ? 30 : 7;
-  const sinceIso = new Date(now.getTime() - lookbackDays * 86400000).toISOString();
-  const { data: txWindow } = await serverClient
-    .from("xp_transactions")
-    .select("user_id, xp_amount")
-    .gte("created_at", sinceIso);
-  const rows = txWindow || [];
-  xpWindowCache.set(board, { rows, expiresAt: nowMs + LEADERBOARD_CACHE_TTL_MS });
-  return rows;
+  const { data: rows } = await getOrSetCache(`gp:v1:lb:xp:${board}`, REDIS_LB_TTL_SEC, async () => {
+    const lookbackDays = board === "monthly_xp" ? 30 : 7;
+    const sinceIso = new Date(now.getTime() - lookbackDays * 86400000).toISOString();
+    const { data: txWindow } = await serverClient
+      .from("xp_transactions")
+      .select("user_id, xp_amount")
+      .gte("created_at", sinceIso);
+    return txWindow || [];
+  });
+  xpWindowCache.set(board, { rows: rows || [], expiresAt: nowMs + LEADERBOARD_CACHE_TTL_MS });
+  return rows || [];
 }
 
 function formatDisplayName(profile, userId, visibility) {

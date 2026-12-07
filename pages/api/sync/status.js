@@ -6,6 +6,7 @@ import {
   isValidUuid,
   sendSafeServerError,
 } from "../../../lib/api/security-guard";
+import { getOrSetCache } from "../../../lib/cache/redis-cache";
 
 /**
  * Milestone 2.3.9: Bidirectional Sync Status & Server Clock Endpoint
@@ -35,11 +36,15 @@ export default async function handler(req, res) {
   const verifiedUserId = authUser?.id || null;
 
   try {
-    const { data: policy } = await serverClient
-      .from("system_policies")
-      .select("key, policy_version, free_exercise_limit, free_daily_quiz_limit, diagnostic_cooldown_days, offline_sync_max_batch, updated_at")
-      .eq("key", "default")
-      .maybeSingle();
+    const { data: policy, cacheStatus } = await getOrSetCache("gp:v1:policy:default", 300, async () => {
+      const { data } = await serverClient
+        .from("system_policies")
+        .select("key, policy_version, free_exercise_limit, free_daily_quiz_limit, diagnostic_cooldown_days, offline_sync_max_batch, updated_at")
+        .eq("key", "default")
+        .maybeSingle();
+      return data || null;
+    });
+    res.setHeader("X-Redis-Cache", cacheStatus);
 
     let lastSyncedAt = null;
     let totalEventsProcessed = 0;

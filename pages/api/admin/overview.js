@@ -2,6 +2,7 @@ import { getAdminClient } from "../../../lib/supabase/server";
 import { verifyAdminWithGuard } from "../../../lib/admin/admin-guard";
 import { attachCorrelationId, sendSafeServerError } from "../../../lib/api/security-guard";
 import { computeEightCoreKpis } from "../../../lib/learning/behavioral-engine";
+import { getOrSetCache } from "../../../lib/cache/redis-cache";
 
 /**
  * Milestone 2.4.5: Real-Time Operational Health Dashboard API (/api/admin/overview)
@@ -22,6 +23,7 @@ export default async function handler(req, res) {
   const dayAgoIso = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();
 
   try {
+    const { data: payload, cacheStatus } = await getOrSetCache("gp:v1:admin:overview", 60, async () => {
     const [
       profilesRes,
       trackersRes,
@@ -102,8 +104,7 @@ export default async function handler(req, res) {
     const helpfulRatePercent =
       feedback.length > 0 ? Math.round((helpfulFeedback / feedback.length) * 1000) / 10 : 100;
 
-    res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
-    return res.status(200).json({
+    return {
       success: true,
       generatedAt: new Date().toISOString(),
       users: {
@@ -137,7 +138,12 @@ export default async function handler(req, res) {
         immutableAuditTrigger: true,
       },
       analytics8Kpis,
+    };
     });
+
+    res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
+    res.setHeader("X-Redis-Cache", cacheStatus);
+    return res.status(200).json({ ...payload, cacheStatus });
   } catch (err) {
     console.error("[Admin Overview Error]:", err);
     return sendSafeServerError(res, { correlationId: typeof correlationId !== "undefined" ? correlationId : null, route: "/api/admin/overview", err: err.message });

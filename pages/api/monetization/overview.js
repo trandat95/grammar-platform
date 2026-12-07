@@ -14,59 +14,50 @@ import {
 } from "../../../lib/monetization/paywall-ab-engine";
 import { calculateServerOrderPricing } from "../../../lib/monetization/payment-provider-adapter";
 import { attachCorrelationId, checkApiRateLimit, sendSafeServerError } from "../../../lib/api/security-guard";
+import { getOrSetCache, deleteCacheKeys } from "../../../lib/cache/redis-cache";
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-// Warm Lambda 5-minute catalog cache for plans, features, campaigns, paywalls & experiments
+// Warm Lambda + Upstash Redis 5-minute catalog cache for plans, features, campaigns, paywalls & experiments
 let monetizationCatalogCache = { ts: 0, data: null };
 const MON_CATALOG_TTL_MS = 5 * 60 * 1000;
+const REDIS_MON_CATALOG_KEY = "gp:v1:mon:catalog";
 
 export function invalidateMonetizationCatalogCache() {
   monetizationCatalogCache = { ts: 0, data: null };
+  deleteCacheKeys(REDIS_MON_CATALOG_KEY).catch(() => {});
 }
 
 async function getMonetizationCatalog(serverClient) {
-  // Always fetch live subscription_plans & sepay gateway config so Admin zero-code changes take effect immediately
-  const livePlansPromise = serverClient
-    .from("subscription_plans")
-    .select("*")
-    .eq("is_active", true)
-    .order("sort_order", { ascending: true });
-
-  const liveGatewayPromise = serverClient
-    .from("payment_gateway_configs")
-    .select("provider, bank_code, account_number, account_name, va_prefix, qr_template, is_active")
-    .eq("provider", "sepay")
-    .maybeSingle();
-
   if (monetizationCatalogCache.data && Date.now() - monetizationCatalogCache.ts < MON_CATALOG_TTL_MS) {
-    const [{ data: livePlans }, { data: sepayGateway }] = await Promise.all([livePlansPromise, liveGatewayPromise]);
-    return {
-      ...monetizationCatalogCache.data,
-      plans: livePlans || monetizationCatalogCache.data.plans,
-      sepayGateway: sepayGateway || monetizationCatalogCache.data.sepayGateway || null,
-    };
+    return monetizationCatalogCache.data;
   }
-  const [{ data: plans }, { data: sepayGateway }, { data: features }, { data: campaigns }, { data: paywallConfigs }, { data: experiments }] =
-    await Promise.all([
-      livePlansPromise,
-      liveGatewayPromise,
-      serverClient.from("feature_entitlements").select("*").order("sort_order", { ascending: true }),
-      serverClient.from("pricing_campaigns").select("*").eq("is_active", true),
-      serverClient.from("paywall_configs").select("*").eq("is_active", true),
-      serverClient.from("ab_experiments").select("*").eq("is_active", true),
-    ]);
-  const bundle = {
-    plans: plans || [],
-    sepayGateway: sepayGateway || null,
-    features: features || [],
-    ethicalCampaigns: (campaigns || []).filter((c) => validateEthicalCampaign(c).valid),
-    paywallConfigs: paywallConfigs || [],
-    mainExp: (experiments || [])[0] || {
-      experiment_key: "paywall_copy_value_v1",
-      variants: ["control", "progress_anchored"],
-    },
-  };
+  const { data: bundle } = await getOrSetCache(REDIS_MON_CATALOG_KEY, 300, async () => {
+    const [{ data: plans }, { data: sepayGateway }, { data: features }, { data: campaigns }, { data: paywallConfigs }, { data: experiments }] =
+      await Promise.all([
+        serverClient.from("subscription_plans").select("*").eq("is_active", true).order("sort_order", { ascending: true }),
+        serverClient
+          .from("payment_gateway_configs")
+          .select("provider, bank_code, account_number, account_name, va_prefix, qr_template, is_active")
+          .eq("provider", "sepay")
+          .maybeSingle(),
+        serverClient.from("feature_entitlements").select("*").order("sort_order", { ascending: true }),
+        serverClient.from("pricing_campaigns").select("*").eq("is_active", true),
+        serverClient.from("paywall_configs").select("*").eq("is_active", true),
+        serverClient.from("ab_experiments").select("*").eq("is_active", true),
+      ]);
+    return {
+      plans: plans || [],
+      sepayGateway: sepayGateway || null,
+      features: features || [],
+      ethicalCampaigns: (campaigns || []).filter((c) => validateEthicalCampaign(c).valid),
+      paywallConfigs: paywallConfigs || [],
+      mainExp: (experiments || [])[0] || {
+        experiment_key: "paywall_copy_value_v1",
+        variants: ["control", "progress_anchored"],
+      },
+    };
+  });
   monetizationCatalogCache = { ts: Date.now(), data: bundle };
   return bundle;
 }
