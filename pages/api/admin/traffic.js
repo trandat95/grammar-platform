@@ -1,6 +1,13 @@
 import { getAdminClient } from "../../../lib/supabase/server";
 import { verifyAdminWithGuard } from "../../../lib/admin/admin-guard";
 import { attachCorrelationId, sendSafeServerError } from "../../../lib/api/security-guard";
+import {
+  isTursoConfigured,
+  getTursoClient,
+  ensureTursoTelemetrySchema,
+  normalizeTursoVisitorRow,
+  normalizeTursoEventRow,
+} from "../../../lib/db/turso-client";
 
 const RANGE_DAYS = {
   "1d": 1,
@@ -60,23 +67,54 @@ export default async function handler(req, res) {
   const format = String(req.query?.format || "json").toLowerCase();
 
   try {
+    const useTurso = isTursoConfigured();
+    if (useTurso) {
+      await ensureTursoTelemetrySchema();
+    }
+    const turso = useTurso ? getTursoClient() : null;
+
     // 1. Individual Visitor / User Activity Timeline Drilldown
     if (detailVisitorId) {
-      const [visitorRes, eventsRes] = await Promise.all([
-        serverClient
-          .from("web_visitors")
-          .select("*")
-          .eq("visitor_id", detailVisitorId)
-          .maybeSingle(),
-        serverClient
-          .from("web_traffic_events")
-          .select("id, session_id, event_type, event_name, path, referrer, utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city, duration_ms, metadata, created_at")
-          .eq("visitor_id", detailVisitorId)
-          .order("created_at", { ascending: false })
-          .limit(250),
-      ]);
+      let visitor = null;
+      let timeline = [];
 
-      const visitor = visitorRes.data || null;
+      if (useTurso) {
+        const [vRes, eRes] = await Promise.all([
+          turso.execute({
+            sql: "SELECT * FROM web_visitors WHERE visitor_id = ? LIMIT 1",
+            args: [detailVisitorId],
+          }),
+          turso.execute({
+            sql: `SELECT id, visitor_id, user_id, session_id, event_type, event_name, path, referrer,
+                         utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city,
+                         duration_ms, metadata, created_at
+                  FROM web_traffic_events
+                  WHERE visitor_id = ?
+                  ORDER BY created_at DESC
+                  LIMIT 250`,
+            args: [detailVisitorId],
+          }),
+        ]);
+        visitor = normalizeTursoVisitorRow(vRes.rows?.[0]);
+        timeline = (eRes.rows || []).map(normalizeTursoEventRow);
+      } else {
+        const [visitorRes, eventsRes] = await Promise.all([
+          serverClient
+            .from("web_visitors")
+            .select("*")
+            .eq("visitor_id", detailVisitorId)
+            .maybeSingle(),
+          serverClient
+            .from("web_traffic_events")
+            .select("id, session_id, event_type, event_name, path, referrer, utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city, duration_ms, metadata, created_at")
+            .eq("visitor_id", detailVisitorId)
+            .order("created_at", { ascending: false })
+            .limit(250),
+        ]);
+        visitor = visitorRes.data || null;
+        timeline = eventsRes.data || [];
+      }
+
       let userProfile = null;
       if (visitor?.user_id) {
         const { data: prof } = await serverClient
@@ -89,9 +127,10 @@ export default async function handler(req, res) {
 
       return res.status(200).json({
         success: true,
+        storageBackend: useTurso ? "turso" : "supabase",
         visitor,
         userProfile,
-        timeline: eventsRes.data || [],
+        timeline,
       });
     }
 
@@ -99,26 +138,54 @@ export default async function handler(req, res) {
     const sinceIso = new Date(Date.now() - days * 24 * 60 * 60 * 1000).toISOString();
     const liveThresholdMs = Date.now() - 5 * 60 * 1000;
 
-    const [visitorsRes, eventsRes, profilesRes] = await Promise.all([
-      serverClient
-        .from("web_visitors")
-        .select("*")
-        .gte("last_seen_at", sinceIso)
-        .order("last_seen_at", { ascending: false })
-        .limit(2000),
-      serverClient
-        .from("web_traffic_events")
-        .select("id, visitor_id, user_id, session_id, event_type, event_name, path, referrer, utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city, duration_ms, metadata, created_at")
-        .gte("created_at", sinceIso)
-        .order("created_at", { ascending: false })
-        .limit(5000),
-      serverClient
-        .from("profiles")
-        .select("id, email, full_name, role"),
-    ]);
+    let rawVisitors = [];
+    let rawEvents = [];
+    let profilesData = [];
 
-    const profileMap = new Map((profilesRes.data || []).map((p) => [p.id, p]));
-    let visitors = (visitorsRes.data || []).map((v) => {
+    if (useTurso) {
+      const [vRes, eRes, profilesRes] = await Promise.all([
+        turso.execute({
+          sql: "SELECT * FROM web_visitors WHERE last_seen_at >= ? ORDER BY last_seen_at DESC LIMIT 2000",
+          args: [sinceIso],
+        }),
+        turso.execute({
+          sql: `SELECT id, visitor_id, user_id, session_id, event_type, event_name, path, referrer,
+                       utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city,
+                       duration_ms, metadata, created_at
+                FROM web_traffic_events
+                WHERE created_at >= ?
+                ORDER BY created_at DESC
+                LIMIT 5000`,
+          args: [sinceIso],
+        }),
+        serverClient.from("profiles").select("id, email, full_name, role"),
+      ]);
+      rawVisitors = (vRes.rows || []).map(normalizeTursoVisitorRow);
+      rawEvents = (eRes.rows || []).map(normalizeTursoEventRow);
+      profilesData = profilesRes.data || [];
+    } else {
+      const [visitorsRes, eventsRes, profilesRes] = await Promise.all([
+        serverClient
+          .from("web_visitors")
+          .select("*")
+          .gte("last_seen_at", sinceIso)
+          .order("last_seen_at", { ascending: false })
+          .limit(2000),
+        serverClient
+          .from("web_traffic_events")
+          .select("id, visitor_id, user_id, session_id, event_type, event_name, path, referrer, utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city, duration_ms, metadata, created_at")
+          .gte("created_at", sinceIso)
+          .order("created_at", { ascending: false })
+          .limit(5000),
+        serverClient.from("profiles").select("id, email, full_name, role"),
+      ]);
+      rawVisitors = visitorsRes.data || [];
+      rawEvents = eventsRes.data || [];
+      profilesData = profilesRes.data || [];
+    }
+
+    const profileMap = new Map(profilesData.map((p) => [p.id, p]));
+    let visitors = rawVisitors.map((v) => {
       const prof = v.user_id ? profileMap.get(v.user_id) : null;
       return {
         ...v,
@@ -147,7 +214,7 @@ export default async function handler(req, res) {
     }
 
     const allowedVisitorIds = new Set(visitors.map((v) => v.visitor_id));
-    const events = (eventsRes.data || []).filter((e) => allowedVisitorIds.has(e.visitor_id));
+    const events = rawEvents.filter((e) => allowedVisitorIds.has(e.visitor_id));
 
     // CSV Export Mode (UTF-8 BOM)
     if (format === "csv") {
@@ -364,6 +431,7 @@ export default async function handler(req, res) {
     res.setHeader("Cache-Control", "private, no-store, no-cache, must-revalidate");
     return res.status(200).json({
       success: true,
+      storageBackend: useTurso ? "turso" : "supabase",
       generatedAt: new Date().toISOString(),
       range: rangeKey,
       summary: {

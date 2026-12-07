@@ -159,6 +159,21 @@ export default function AdminTrafficPanel({ authHeaders = {}, isLight = false })
           </h3>
           <div style={{ fontSize: "0.8rem", color: T.textSecondary, marginTop: "0.2rem" }}>
             Theo dõi khách truy cập mới/quay lại, nguồn traffic, thiết bị, giờ cao điểm và lịch sử thao tác từng người.
+            {data?.storageBackend && (
+              <span
+                style={{
+                  marginLeft: "0.5rem",
+                  padding: "0.12rem 0.45rem",
+                  borderRadius: "999px",
+                  fontSize: "0.7rem",
+                  fontWeight: 700,
+                  backgroundColor: data.storageBackend === "turso" ? "rgba(16,185,129,0.16)" : "rgba(148,163,184,0.16)",
+                  color: data.storageBackend === "turso" ? "var(--ds-success)" : T.textSecondary,
+                }}
+              >
+                DB: {data.storageBackend === "turso" ? "Turso 5GB (Offloaded)" : "Supabase"}
+              </span>
+            )}
           </div>
         </div>
 

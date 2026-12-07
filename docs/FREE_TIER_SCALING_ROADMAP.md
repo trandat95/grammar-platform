@@ -61,21 +61,17 @@ flowchart TD
 > **Mục tiêu:** Chuyển 100% ghi/đọc Traffic & Event Logs ra khỏi Supabase → giải phóng **85–90% dung lượng & I/O** của Supabase.
 > **Hạn mức Turso Free:** `5 GB` storage • `500M` row reads/tháng • `10M` row writes/tháng • Không ngủ sau 7 ngày.
 
-- [ ] **S2.1 — Tạo tài khoản & Database trên [turso.tech](https://turso.tech):**
-  - Tạo DB tên `grammarpro-telemetry` (chọn region gần VN nhất: `sin` Singapore / `nrt` Tokyo).
-  - Lấy 2 biến môi trường và thêm vào `.env.local` + Vercel Project Settings:
-    - `TURSO_DATABASE_URL`
-    - `TURSO_AUTH_TOKEN`
-- [ ] **S2.2 — Cài SDK & viết Dual-Mode Adapter:**
-  - Cài `@libsql/client`.
-  - Tạo `lib/db/turso-client.js` (tự động dùng Turso khi có `TURSO_DATABASE_URL`, tự fallback về Supabase nếu chưa set env → an toàn 100% khi deploy).
-  - Tạo migration SQLite/libSQL `database/turso/001_telemetry_tables.sql` cho `web_visitors` và `web_traffic_events`.
-- [ ] **S2.3 — Chuyển luồng ghi & đọc Traffic sang Turso:**
-  - Cập nhật `pages/api/analytics/track.js` ghi vào Turso.
-  - Cập nhật `pages/api/admin/traffic.js` đọc từ Turso (chỉ join nhẹ `profiles` từ Supabase để lấy email/role).
-- [ ] **S2.4 — Di trú dữ liệu & Dọn Supabase:**
-  - Chạy script chuyển dữ liệu lịch sử `web_visitors` & `web_traffic_events` sang Turso.
-  - Truncate bảng cũ trên Supabase sau khi đối soát 100% khớp số liệu.
+- [x] **S2.1 — Tạo tài khoản & Database trên [turso.tech](https://turso.tech):**
+  - Tạo DB `grammarpro-trandat95` tại region `aws-ap-southeast-1` (Singapore — khớp Vercel `sin1`).
+  - Đã thêm `TURSO_DATABASE_URL` & `TURSO_AUTH_TOKEN` vào `.env.local` *(nhớ thêm 2 biến này trên Vercel Dashboard → Environment Variables)*.
+- [x] **S2.2 — Cài SDK & viết Dual-Mode Adapter:**
+  - Đã cài `@libsql/client`.
+  - Đã tạo `lib/db/turso-client.js` (tự dùng Turso khi có env, tự fallback về Supabase nếu chưa set env) & schema `database/turso/001_telemetry_tables.sql`.
+- [x] **S2.3 — Chuyển luồng ghi & đọc Traffic sang Turso:**
+  - Đã cập nhật `pages/api/analytics/track.js` ghi vào Turso.
+  - Đã cập nhật `pages/api/admin/traffic.js` đọc từ Turso (join `profiles` từ Supabase) & hiển thị badge `DB: Turso 5GB (Offloaded)` trong `AdminTrafficPanel.jsx`.
+- [x] **S2.4 — Di trú dữ liệu sang Turso:**
+  - Đã chạy `scripts/migrate-traffic-to-turso.mjs` → di trú **62 `web_visitors` + 4.139 `web_traffic_events`** khớp 100%. *(Giữ bảng cũ trên Supabase làm backup tạm cho tới khi bạn xác nhận đã thêm env lên Vercel thành công, sau đó có thể dọn gọn).*
 - [ ] **S2.5 *(Mở rộng)*:** Tiếp tục tách `learning_event_logs` và `behavior_events` sang Turso nếu vượt 50.000 dòng.
 
 ---
@@ -137,6 +133,6 @@ Theo dõi định kỳ mỗi tuần trên Supabase Dashboard & Vercel Usage đ�
 |---|---|---|---|
 | `2026-12-07` | Baseline Audit & Lập Roadmap | ✅ Hoàn thành | Supabase `26 MB / 500 MB`, 77 tables; phát hiện `web_traffic_events` tăng 2.1 MB / 5 ngày. |
 | — | Phase S1 (Internal Hardening) | ⏳ Chờ duyệt | — |
-| — | Phase S2 (Turso 5GB Offload) | ⏳ Chờ duyệt | — |
+| `2026-12-07` | Phase S2 (Turso 5GB Offload) | ✅ Hoàn thành (`S2.1–S2.4`) | Khởi tạo Turso `aws-ap-southeast-1`, di trú 62 visitors + 4.139 events khớp 100%, bật Dual-Mode Adapter + badge UI. |
 | — | Phase S3 (Upstash Redis Cache) | ⏳ Chờ duyệt | — |
 | — | Phase S4 (Cloudflare R2 Media) | ⏳ Chờ duyệt | — |

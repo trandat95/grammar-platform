@@ -2,6 +2,11 @@ import crypto from "crypto";
 import { getAdminClient } from "../../../lib/supabase/server";
 import { verifyServerSession } from "../../../lib/supabase/middleware";
 import { attachCorrelationId, checkApiRateLimit } from "../../../lib/api/security-guard";
+import {
+  isTursoConfigured,
+  getTursoClient,
+  ensureTursoTelemetrySchema,
+} from "../../../lib/db/turso-client";
 
 const BOT_UA_RE = /bot|crawler|spider|slurp|bingpreview|facebookexternalhit|whatsapp|telegrambot|headlesschrome|lighthouse|pingdom|uptimerobot|vercel-screenshot/i;
 const ALLOWED_EVENT_TYPES = new Set(["page_view", "action", "session_end", "auth"]);
@@ -171,7 +176,121 @@ export default async function handler(req, res) {
       });
     }
 
-    // Fetch existing visitor to accurately compute visit_count & is_returning
+    // Primary Offload Path: Turso (libSQL 5GB Free Tier)
+    if (isTursoConfigured()) {
+      await ensureTursoTelemetrySchema();
+      const turso = getTursoClient();
+
+      const existingRes = await turso.execute({
+        sql: `SELECT visitor_id, user_id, first_seen_at, last_seen_at, visit_count, total_pageviews, total_events, total_duration_ms, is_returning, first_referrer, first_landing_path
+              FROM web_visitors WHERE visitor_id = ? LIMIT 1`,
+        args: [visitorId],
+      });
+      const existingVisitor = existingRes.rows?.[0] || null;
+
+      const batchStatements = [];
+      if (!existingVisitor) {
+        batchStatements.push({
+          sql: `INSERT INTO web_visitors (
+                  visitor_id, user_id, first_seen_at, last_seen_at, visit_count, total_pageviews, total_events, total_duration_ms,
+                  is_returning, first_referrer, last_referrer, first_landing_path, last_path,
+                  first_utm_source, first_utm_medium, first_utm_campaign,
+                  device_type, browser, os, screen_resolution, language, country, city, ip_hash, updated_at
+                ) VALUES (?, ?, ?, ?, 1, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          args: [
+            visitorId,
+            topUserId,
+            nowIso,
+            nowIso,
+            pageviewsInBatch,
+            normalizedEvents.length,
+            durationInBatch,
+            firstRef,
+            firstRef,
+            firstLanding || "/",
+            lastPath || "/",
+            firstUtm.source,
+            firstUtm.medium,
+            firstUtm.campaign,
+            device_type,
+            browser,
+            os,
+            clientCtx.screen_resolution ? String(clientCtx.screen_resolution).slice(0, 32) : null,
+            clientCtx.language ? String(clientCtx.language).slice(0, 24) : null,
+            country,
+            city,
+            ipHash,
+            nowIso,
+          ],
+        });
+      } else {
+        const gapMs = Date.now() - new Date(existingVisitor.last_seen_at).getTime();
+        const countedNewVisit = hasNewSession || gapMs > 30 * 60 * 1000;
+        const nextVisitCount = Number(existingVisitor.visit_count || 1) + (countedNewVisit ? 1 : 0);
+        const isReturning = Number(existingVisitor.is_returning || 0) === 1 || nextVisitCount >= 2 ? 1 : 0;
+
+        batchStatements.push({
+          sql: `UPDATE web_visitors
+                SET user_id = ?, last_seen_at = ?, visit_count = ?, total_pageviews = ?, total_events = ?, total_duration_ms = ?,
+                    is_returning = ?, last_referrer = ?, last_path = ?, device_type = ?, browser = ?, os = ?,
+                    country = COALESCE(?, country), city = COALESCE(?, city), updated_at = ?
+                WHERE visitor_id = ?`,
+          args: [
+            existingVisitor.user_id || topUserId || null,
+            nowIso,
+            nextVisitCount,
+            Number(existingVisitor.total_pageviews || 0) + pageviewsInBatch,
+            Number(existingVisitor.total_events || 0) + normalizedEvents.length,
+            Number(existingVisitor.total_duration_ms || 0) + durationInBatch,
+            isReturning,
+            firstRef || existingVisitor.first_referrer || null,
+            lastPath || existingVisitor.first_landing_path || "/",
+            device_type,
+            browser,
+            os,
+            country,
+            city,
+            nowIso,
+            visitorId,
+          ],
+        });
+      }
+
+      for (const ev of normalizedEvents) {
+        batchStatements.push({
+          sql: `INSERT INTO web_traffic_events (
+                  visitor_id, user_id, session_id, event_type, event_name, path, referrer,
+                  utm_source, utm_medium, utm_campaign, device_type, browser, os, country, city,
+                  duration_ms, metadata, created_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          args: [
+            ev.visitor_id,
+            ev.user_id,
+            ev.session_id,
+            ev.event_type,
+            ev.event_name,
+            ev.path,
+            ev.referrer,
+            ev.utm_source,
+            ev.utm_medium,
+            ev.utm_campaign,
+            ev.device_type,
+            ev.browser,
+            ev.os,
+            ev.country,
+            ev.city,
+            ev.duration_ms,
+            JSON.stringify(ev.metadata || {}),
+            ev.created_at,
+          ],
+        });
+      }
+
+      await turso.batch(batchStatements, "write");
+      return res.status(200).json({ ok: true, accepted: normalizedEvents.length, backend: "turso" });
+    }
+
+    // Fallback Path: Supabase (when Turso env vars are not configured)
     const { data: existingVisitor } = await serverClient
       .from("web_visitors")
       .select("visitor_id, user_id, first_seen_at, last_seen_at, visit_count, total_pageviews, total_events, total_duration_ms, is_returning, first_referrer, first_landing_path, first_utm_source, first_utm_medium, first_utm_campaign")
