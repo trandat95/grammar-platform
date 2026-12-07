@@ -24,7 +24,7 @@ export default async function handler(req, res) {
   if (!rate.allowed) return;
 
   const serverClient = getAdminClient(req);
-  const authUser = await verifyServerSession(req);
+  const authUser = req.headers?.authorization ? await verifyServerSession(req) : null;
   if (req.headers?.authorization && !authUser) {
     return res.status(401).json({ success: false, error: "Invalid Bearer session token.", correlationId });
   }

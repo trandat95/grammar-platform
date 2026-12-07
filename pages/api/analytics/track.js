@@ -176,27 +176,45 @@ export default async function handler(req, res) {
       });
     }
 
-    // Primary Offload Path: Turso (libSQL 5GB Free Tier)
+    // Primary Offload Path: Turso (libSQL 5GB Free Tier) — Single Atomic Round-Trip Batch!
     if (isTursoConfigured()) {
       await ensureTursoTelemetrySchema();
       const turso = getTursoClient();
 
-      const existingRes = await turso.execute({
-        sql: `SELECT visitor_id, user_id, first_seen_at, last_seen_at, visit_count, total_pageviews, total_events, total_duration_ms, is_returning, first_referrer, first_landing_path
-              FROM web_visitors WHERE visitor_id = ? LIMIT 1`,
-        args: [visitorId],
-      });
-      const existingVisitor = existingRes.rows?.[0] || null;
-
-      const batchStatements = [];
-      if (!existingVisitor) {
-        batchStatements.push({
+      const newSessionFlag = hasNewSession ? 1 : 0;
+      const batchStatements = [
+        {
           sql: `INSERT INTO web_visitors (
                   visitor_id, user_id, first_seen_at, last_seen_at, visit_count, total_pageviews, total_events, total_duration_ms,
                   is_returning, first_referrer, last_referrer, first_landing_path, last_path,
                   first_utm_source, first_utm_medium, first_utm_campaign,
                   device_type, browser, os, screen_resolution, language, country, city, ip_hash, updated_at
-                ) VALUES (?, ?, ?, ?, 1, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+                ) VALUES (?, ?, ?, ?, 1, ?, ?, ?, 0, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                ON CONFLICT(visitor_id) DO UPDATE SET
+                  user_id = COALESCE(web_visitors.user_id, excluded.user_id),
+                  visit_count = web_visitors.visit_count + CASE
+                    WHEN ? = 1 OR (unixepoch(excluded.last_seen_at) - unixepoch(web_visitors.last_seen_at)) > 1800 THEN 1
+                    ELSE 0
+                  END,
+                  is_returning = CASE
+                    WHEN web_visitors.is_returning = 1
+                      OR web_visitors.visit_count >= 2
+                      OR ? = 1
+                      OR (unixepoch(excluded.last_seen_at) - unixepoch(web_visitors.last_seen_at)) > 1800
+                    THEN 1 ELSE 0
+                  END,
+                  last_seen_at = excluded.last_seen_at,
+                  total_pageviews = web_visitors.total_pageviews + excluded.total_pageviews,
+                  total_events = web_visitors.total_events + excluded.total_events,
+                  total_duration_ms = web_visitors.total_duration_ms + excluded.total_duration_ms,
+                  last_referrer = COALESCE(excluded.last_referrer, web_visitors.last_referrer),
+                  last_path = COALESCE(excluded.last_path, web_visitors.last_path),
+                  device_type = excluded.device_type,
+                  browser = excluded.browser,
+                  os = excluded.os,
+                  country = COALESCE(excluded.country, web_visitors.country),
+                  city = COALESCE(excluded.city, web_visitors.city),
+                  updated_at = excluded.updated_at`,
           args: [
             visitorId,
             topUserId,
@@ -221,40 +239,11 @@ export default async function handler(req, res) {
             city,
             ipHash,
             nowIso,
+            newSessionFlag,
+            newSessionFlag,
           ],
-        });
-      } else {
-        const gapMs = Date.now() - new Date(existingVisitor.last_seen_at).getTime();
-        const countedNewVisit = hasNewSession || gapMs > 30 * 60 * 1000;
-        const nextVisitCount = Number(existingVisitor.visit_count || 1) + (countedNewVisit ? 1 : 0);
-        const isReturning = Number(existingVisitor.is_returning || 0) === 1 || nextVisitCount >= 2 ? 1 : 0;
-
-        batchStatements.push({
-          sql: `UPDATE web_visitors
-                SET user_id = ?, last_seen_at = ?, visit_count = ?, total_pageviews = ?, total_events = ?, total_duration_ms = ?,
-                    is_returning = ?, last_referrer = ?, last_path = ?, device_type = ?, browser = ?, os = ?,
-                    country = COALESCE(?, country), city = COALESCE(?, city), updated_at = ?
-                WHERE visitor_id = ?`,
-          args: [
-            existingVisitor.user_id || topUserId || null,
-            nowIso,
-            nextVisitCount,
-            Number(existingVisitor.total_pageviews || 0) + pageviewsInBatch,
-            Number(existingVisitor.total_events || 0) + normalizedEvents.length,
-            Number(existingVisitor.total_duration_ms || 0) + durationInBatch,
-            isReturning,
-            firstRef || existingVisitor.first_referrer || null,
-            lastPath || existingVisitor.first_landing_path || "/",
-            device_type,
-            browser,
-            os,
-            country,
-            city,
-            nowIso,
-            visitorId,
-          ],
-        });
-      }
+        },
+      ];
 
       for (const ev of normalizedEvents) {
         batchStatements.push({

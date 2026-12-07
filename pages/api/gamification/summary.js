@@ -11,27 +11,22 @@ import {
 import { ensureActiveChallengesForUser } from "../../../lib/gamification/gamification-processor";
 import { invalidateLeaderboardServerCache } from "./leaderboard";
 import { attachCorrelationId, checkApiRateLimit, sendSafeServerError } from "../../../lib/api/security-guard";
+import { getOrSetCache } from "../../../lib/cache/redis-cache";
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
-// Warm Lambda 5-minute catalog cache (achievements + daily_challenges rarely change)
-let catalogCache = { ts: 0, achievements: null, templates: null };
-const CATALOG_TTL_MS = 5 * 60 * 1000;
-
 async function getGamificationCatalog(serverClient) {
-  if (catalogCache.achievements && catalogCache.templates && Date.now() - catalogCache.ts < CATALOG_TTL_MS) {
-    return catalogCache;
-  }
-  const [{ data: achs }, { data: tpls }] = await Promise.all([
-    serverClient.from("achievements").select("*").order("sort_order", { ascending: true }),
-    serverClient.from("daily_challenges").select("*").eq("is_active", true),
-  ]);
-  catalogCache = {
-    ts: Date.now(),
-    achievements: achs?.length ? achs : DEFAULT_ACHIEVEMENT_CATALOG,
-    templates: tpls || [],
-  };
-  return catalogCache;
+  const { data } = await getOrSetCache("gp:v1:gam:catalog", 600, async () => {
+    const [{ data: achs }, { data: tpls }] = await Promise.all([
+      serverClient.from("achievements").select("*").order("sort_order", { ascending: true }),
+      serverClient.from("daily_challenges").select("*").eq("is_active", true),
+    ]);
+    return {
+      achievements: achs?.length ? achs : DEFAULT_ACHIEVEMENT_CATALOG,
+      templates: tpls || [],
+    };
+  });
+  return data;
 }
 
 /**

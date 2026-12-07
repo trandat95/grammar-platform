@@ -1,0 +1,158 @@
+{
+  "mode": "before",
+  "timestamp": "2026-12-07T14:11:37.184Z",
+  "results": {
+    "home": {
+      "name": "Home /",
+      "status": 200,
+      "firstMs": 1420,
+      "warmMs": 812,
+      "samples": [
+        1420,
+        324,
+        1300
+      ],
+      "kb": 121.4,
+      "edge": "HIT",
+      "redis": "-",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "toeic_hub": {
+      "name": "TOEIC Hub /toeic",
+      "status": 200,
+      "firstMs": 570,
+      "warmMs": 98,
+      "samples": [
+        570,
+        94,
+        102
+      ],
+      "kb": 124.2,
+      "edge": "HIT",
+      "redis": "-",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "health_zero_db": {
+      "name": "GET /api/health",
+      "status": 200,
+      "firstMs": 419,
+      "warmMs": 869,
+      "samples": [
+        419,
+        1299,
+        439
+      ],
+      "kb": 0.1,
+      "edge": "MISS",
+      "redis": "-",
+      "cacheControl": "no-store, max-age=0"
+    },
+    "sync_status": {
+      "name": "GET /api/sync/status",
+      "status": 200,
+      "firstMs": 1028,
+      "warmMs": 135,
+      "samples": [
+        1028,
+        127,
+        142
+      ],
+      "kb": 0.4,
+      "edge": "MISS",
+      "redis": "HIT",
+      "cacheControl": "no-store"
+    },
+    "leaderboard_public": {
+      "name": "GET /api/gamification/leaderboard (Public)",
+      "status": 200,
+      "firstMs": 430,
+      "warmMs": 300,
+      "samples": [
+        430,
+        152,
+        448
+      ],
+      "kb": 2,
+      "edge": "MISS",
+      "redis": "-",
+      "cacheControl": "no-store, max-age=0, must-revalidate"
+    },
+    "monetization_overview": {
+      "name": "GET /api/monetization/overview",
+      "status": 200,
+      "firstMs": 1415,
+      "warmMs": 440,
+      "samples": [
+        1415,
+        492,
+        388
+      ],
+      "kb": 7.8,
+      "edge": "MISS",
+      "redis": "-",
+      "cacheControl": "no-store, max-age=0, must-revalidate"
+    },
+    "knowledge_graph": {
+      "name": "GET /api/learning/knowledge-graph",
+      "status": 200,
+      "firstMs": 119,
+      "warmMs": 59,
+      "samples": [
+        119,
+        58,
+        60
+      ],
+      "kb": 0.2,
+      "edge": "HIT",
+      "redis": "-",
+      "cacheControl": "public"
+    },
+    "toeic_free_test": {
+      "name": "GET /api/toeic/tests/ETS2024/1 (Free)",
+      "status": 200,
+      "firstMs": 966,
+      "warmMs": 602,
+      "samples": [
+        966,
+        380,
+        823
+      ],
+      "kb": 1134,
+      "edge": "MISS",
+      "redis": "-",
+      "cacheControl": "public, max-age=0, must-revalidate"
+    },
+    "integrity_toeic_xray": {
+      "questionCount": 200,
+      "hasSentenceXRay": true,
+      "hasMatchedFlashcards": true,
+      "ragContextStripped": false
+    },
+    "analytics_track": {
+      "name": "POST /api/analytics/track (Turso)",
+      "status": 200,
+      "firstMs": 546,
+      "warmMs": 288,
+      "samples": [
+        546,
+        149,
+        427
+      ],
+      "backend": "turso"
+    },
+    "security_vip_gate": {
+      "status": 403,
+      "cacheControl": "public, max-age=0, must-revalidate",
+      "pass": true
+    },
+    "security_leaderboard_private": {
+      "status": 200,
+      "cacheControl": "no-store, max-age=0, must-revalidate",
+      "pass": true
+    },
+    "public_assets_png_jpg": {
+      "count": 63,
+      "totalMB": 22.95
+    }
+  }
+}

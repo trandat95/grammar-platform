@@ -47,6 +47,7 @@ export default function MyApp({ Component, pageProps }) {
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
+        <link rel="preconnect" href="https://bhlhmhvzqcwqenlhioxr.supabase.co" crossOrigin="anonymous" />
         {/* Anti-Flicker theme script */}
         <script
           dangerouslySetInnerHTML={{

@@ -260,6 +260,14 @@ export default async function handler(req, res) {
       isCurrentUser: e.isCurrentUser,
     }));
 
+    // Safety Guardrail G2: ONLY purely public anonymous leaderboard requests may use Edge CDN cache
+    const isPublicAnonRequest = !req.headers?.authorization && !req.query?.userId;
+    if (isPublicAnonRequest) {
+      res.setHeader("Cache-Control", "public, s-maxage=30, stale-while-revalidate=60");
+    } else {
+      res.setHeader("Cache-Control", "private, no-store, max-age=0, must-revalidate");
+    }
+
     return res.status(200).json({
       success: true,
       board,
