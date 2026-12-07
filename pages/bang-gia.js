@@ -101,7 +101,7 @@ const FAQS = [
   {
     question: "Thanh toán gói VIP bằng cách nào và mất bao lâu để kích hoạt?",
     answer:
-      "Bạn thanh toán bằng chuyển khoản ngân hàng quét mã VietQR ngay trong ứng dụng. Hệ thống tự động đối soát và kích hoạt quyền lợi VIP chỉ sau vài giây. Nếu cần hỗ trợ, liên hệ support@grammarpro.io.vn.",
+      "Bạn thanh toán bằng chuyển khoản ngân hàng quét mã VietQR ngay trong ứng dụng. Hệ thống tự động đối soát và kích hoạt quyền lợi VIP chỉ sau vài giây. Nếu cần hỗ trợ, liên hệ trandat120995@gmail.com.",
   },
   {
     question: "Gói VIP có tự động gia hạn hay trừ tiền thẻ không?",

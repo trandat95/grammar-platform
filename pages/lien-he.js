@@ -56,7 +56,7 @@ export default function LienHePage() {
               </a>
             </div>
             <p style={{ margin: "0.75rem 0 0", fontWeight: 700, color: "var(--ds-accent)", fontSize: "0.88rem" }}>
-              Email: support@grammarpro.io.vn
+              Email: trandat120995@gmail.com
             </p>
           </div>
 
@@ -111,7 +111,7 @@ export default function LienHePage() {
         <section style={cardStyle}>
           <h2 style={h2Style}>Yêu cầu về dữ liệu cá nhân</h2>
           <p style={bodyStyle}>
-            Theo quy định tại <Link href="/bao-mat" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Chính sách quyền riêng tư</Link>, bạn có quyền yêu cầu truy cập, chỉnh sửa hoặc xóa toàn bộ dữ liệu tài khoản của mình bằng cách gửi email từ địa chỉ đã đăng ký tới <strong>support@grammarpro.io.vn</strong> với tiêu đề <em>[Yêu cầu dữ liệu cá nhân]</em>.
+            Theo quy định tại <Link href="/bao-mat" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Chính sách quyền riêng tư</Link>, bạn có quyền yêu cầu truy cập, chỉnh sửa hoặc xóa toàn bộ dữ liệu tài khoản của mình bằng cách gửi email từ địa chỉ đã đăng ký tới <strong>trandat120995@gmail.com</strong> với tiêu đề <em>[Yêu cầu dữ liệu cá nhân]</em>.
           </p>
         </section>
       </article>

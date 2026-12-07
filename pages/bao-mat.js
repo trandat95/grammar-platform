@@ -44,7 +44,7 @@ export default function BaoMatPage() {
         <section style={sectionStyle}>
           <h2 style={h2Style}>3. Quyền của người dùng đối với dữ liệu cá nhân</h2>
           <p style={bodyStyle}>
-            Bạn có toàn quyền xem, xuất, chỉnh sửa hoặc yêu cầu xóa vĩnh viễn dữ liệu tài khoản bất kỳ lúc nào. Để gửi yêu cầu xóa dữ liệu, vui lòng liên hệ qua trang <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link> (email: <strong>support@grammarpro.io.vn</strong>); yêu cầu sẽ được xác minh và xử lý theo đúng thời hạn pháp luật quy định.
+            Bạn có toàn quyền xem, xuất, chỉnh sửa hoặc yêu cầu xóa vĩnh viễn dữ liệu tài khoản bất kỳ lúc nào. Để gửi yêu cầu xóa dữ liệu, vui lòng liên hệ qua trang <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link> (email: <strong>trandat120995@gmail.com</strong>); yêu cầu sẽ được xác minh và xử lý theo đúng thời hạn pháp luật quy định.
           </p>
         </section>
       </article>

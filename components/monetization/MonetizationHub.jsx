@@ -1494,7 +1494,7 @@ export default function MonetizationHub({
                     >
                       Facebook GrammarPro
                     </a>
-                    <span style={{ color: T.textMuted }}>• support@grammarpro.io.vn</span>
+                    <span style={{ color: T.textMuted }}>• trandat120995@gmail.com</span>
                   </div>
                 </div>
 
