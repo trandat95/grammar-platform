@@ -11,6 +11,9 @@ import {
   computeWordDiffScore,
   splitTrackIntoSegments,
   pickPreferredVoice,
+  getRankedVoicesForAccent,
+  normalizeTextForNaturalSpeech,
+  getInterSegmentPauseMs,
   loadDictationProgress,
   saveTrackProgress,
   buildAdaptiveCloze,
@@ -150,6 +153,7 @@ export default function DictationStudio({
   const [autoPlayOnSwitch, setAutoPlayOnSwitch] = useState(false); // Phase 23C (#2): Hands-free Auto-Play
   const [sfxEnabled, setSfxEnabled] = useState(true); // Phase 23D (#2): Sound FX toggle
   const [voices, setVoices] = useState([]);
+  const [preferredVoiceURI, setPreferredVoiceURI] = useState('');
   const loopRef = useRef(false);
   const stopFlagRef = useRef(false);
   const pendingAutoPlayRef = useRef(false);
@@ -171,9 +175,15 @@ export default function DictationStudio({
     loopRef.current = loopSegment;
   }, [loopSegment]);
 
-  // Load available browser SpeechSynthesis voices
+  // Load available browser SpeechSynthesis voices + restore user's preferred voice
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return undefined;
+    try {
+      const savedVoice = window.localStorage.getItem('gp_dictation_voice_v1');
+      if (savedVoice) setPreferredVoiceURI(savedVoice);
+    } catch {
+      // ignore storage errors
+    }
     const loadVoices = () => {
       const list = window.speechSynthesis.getVoices() || [];
       if (list.length > 0) setVoices(list);
@@ -184,6 +194,11 @@ export default function DictationStudio({
       window.speechSynthesis.onvoiceschanged = null;
     };
   }, []);
+
+  const rankedAccentVoices = useMemo(
+    () => getRankedVoicesForAccent(voices, accent),
+    [voices, accent]
+  );
 
   // Load saved local progress for current series + test
   useEffect(() => {
@@ -296,25 +311,33 @@ export default function DictationStudio({
       setActiveSegmentIdx(safeIdx);
       setIsPlaying(true);
 
-      const utt = new SpeechSynthesisUtterance(seg.speakText);
+      const utt = new SpeechSynthesisUtterance(normalizeTextForNaturalSpeech(seg.speakText));
       utt.lang = accent;
       utt.rate = playbackSpeed;
-      utt.pitch = seg.speaker === 1 ? 1.08 : 0.96;
-      const chosenVoice = pickPreferredVoice(voices, accent, seg.speaker);
+
+      const primaryVoice = pickPreferredVoice(voices, accent, 0, preferredVoiceURI);
+      const chosenVoice = pickPreferredVoice(voices, accent, seg.speaker, preferredVoiceURI);
       if (chosenVoice) utt.voice = chosenVoice;
+
+      // Keep natural pitch (1.0) when distinct Male/Female voices exist; subtle shift only if sharing 1 voice
+      const hasDistinctSpeakerVoice = Boolean(
+        primaryVoice && chosenVoice && primaryVoice.voiceURI !== chosenVoice.voiceURI
+      );
+      utt.pitch = hasDistinctSpeakerVoice ? 1.0 : seg.speaker === 1 ? 1.04 : 0.98;
 
       utt.onend = () => {
         if (stopFlagRef.current) return;
         if (!sequential && loopRef.current) {
           setTimeout(() => {
             if (!stopFlagRef.current) speakSegment(safeIdx, false);
-          }, 450);
+          }, 650);
           return;
         }
         if (sequential && safeIdx + 1 < segments.length) {
+          const pauseMs = getInterSegmentPauseMs(currentTrack?.part, seg, segments[safeIdx + 1]);
           setTimeout(() => {
             if (!stopFlagRef.current) speakSegment(safeIdx + 1, true);
-          }, 320);
+          }, pauseMs);
           return;
         }
         setIsPlaying(false);
@@ -326,7 +349,7 @@ export default function DictationStudio({
 
       window.speechSynthesis.speak(utt);
     },
-    [segments, accent, playbackSpeed, voices]
+    [segments, accent, playbackSpeed, voices, preferredVoiceURI, currentTrack?.part]
   );
 
   const handlePlayFullTrack = useCallback(() => {
@@ -531,7 +554,7 @@ export default function DictationStudio({
     const u = new SpeechSynthesisUtterance(word);
     u.lang = accent;
     u.rate = Math.min(1.0, playbackSpeed);
-    const v = pickPreferredVoice(voices, accent, 0);
+    const v = pickPreferredVoice(voices, accent, 0, preferredVoiceURI);
     if (v) u.voice = v;
     window.speechSynthesis.speak(u);
   };
@@ -888,7 +911,7 @@ export default function DictationStudio({
             </button>
           </div>
 
-          {/* Accent (US / UK / AU) & Speed Controls */}
+          {/* Accent (US / UK / AU / CA) & Speed Controls */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
               <span style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 700 }}>Giọng:</span>
@@ -896,11 +919,20 @@ export default function DictationStudio({
                 { code: 'en-US', label: 'US' },
                 { code: 'en-GB', label: 'UK' },
                 { code: 'en-AU', label: 'AU' },
+                { code: 'en-CA', label: 'CA' },
               ].map((ac) => (
                 <button
                   key={ac.code}
                   type="button"
-                  onClick={() => setAccent(ac.code)}
+                  onClick={() => {
+                    setAccent(ac.code);
+                    setPreferredVoiceURI('');
+                    try {
+                      window.localStorage.removeItem('gp_dictation_voice_v1');
+                    } catch {
+                      // ignore
+                    }
+                  }}
                   style={{
                     padding: '0.2rem 0.48rem',
                     borderRadius: '0.35rem',
@@ -916,6 +948,45 @@ export default function DictationStudio({
                 </button>
               ))}
             </div>
+
+            {rankedAccentVoices.length > 0 && (
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+                <select
+                  aria-label="Chọn giọng đọc tự nhiên"
+                  value={preferredVoiceURI}
+                  onChange={(e) => {
+                    const nextUri = e.target.value;
+                    setPreferredVoiceURI(nextUri);
+                    try {
+                      if (nextUri) window.localStorage.setItem('gp_dictation_voice_v1', nextUri);
+                      else window.localStorage.removeItem('gp_dictation_voice_v1');
+                    } catch {
+                      // ignore
+                    }
+                  }}
+                  style={{
+                    maxWidth: '185px',
+                    padding: '0.22rem 0.45rem',
+                    borderRadius: '0.35rem',
+                    fontSize: '0.72rem',
+                    fontWeight: 600,
+                    border: '1px solid var(--ds-border)',
+                    backgroundColor: 'var(--ds-card)',
+                    color: 'var(--ds-text)',
+                    cursor: 'pointer',
+                  }}
+                >
+                  <option value="">
+                    Auto ({rankedAccentVoices[0].score >= 80 ? '★ Natural' : rankedAccentVoices[0].voice.name.split(' ').slice(0, 2).join(' ')})
+                  </option>
+                  {rankedAccentVoices.slice(0, 12).map(({ voice, score }) => (
+                    <option key={voice.voiceURI} value={voice.voiceURI}>
+                      {score >= 80 ? '★ ' : ''}{voice.name.replace(/^Microsoft\s+/i, '').replace(/\s*\(Natural\)/i, ' Natural')}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            )}
 
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
               <span style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 700 }}>Tốc độ:</span>
@@ -965,6 +1036,12 @@ export default function DictationStudio({
                 ▶ {seg.label}
               </button>
             ))}
+          </div>
+        )}
+
+        {rankedAccentVoices.length > 0 && rankedAccentVoices[0].score < 70 && (
+          <div style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
+            <span>💡 Trình duyệt hiện tại chỉ có giọng hệ thống cơ bản. Mẹo: Mở bằng <strong>Microsoft Edge</strong> để nghe miễn phí giọng <strong>★ AI Natural</strong> siêu thật.</span>
           </div>
         )}
       </div>
