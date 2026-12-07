@@ -18,6 +18,7 @@ import {
   saveTrackProgress,
   buildAdaptiveCloze,
   buildSentenceClozeUnits,
+  buildStructuredClozeBlocks,
   detectConnectedSpeechTraps,
   playDictationSfx,
 } from '../../lib/toeic/dictation-engine';
@@ -387,9 +388,13 @@ export default function DictationStudio({
     () => (adaptiveCloze.clozeText ? adaptiveCloze.clozeText.split('_____') : []),
     [adaptiveCloze.clozeText]
   );
-  const sentenceUnits = useMemo(
-    () => buildSentenceClozeUnits(adaptiveCloze.clozeText, activeBlankAnswers),
-    [adaptiveCloze.clozeText, activeBlankAnswers]
+  const sentenceUnits = useMemo(() => {
+    const blocks = buildStructuredClozeBlocks(adaptiveCloze.clozeText, activeBlankAnswers, currentTrack?.part);
+    return blocks.length > 0 ? blocks : buildSentenceClozeUnits(adaptiveCloze.clozeText, activeBlankAnswers);
+  }, [adaptiveCloze.clozeText, activeBlankAnswers, currentTrack?.part]);
+  const structuredBlocks = useMemo(
+    () => buildStructuredClozeBlocks(adaptiveCloze.clozeText, activeBlankAnswers, currentTrack?.part),
+    [adaptiveCloze.clozeText, activeBlankAnswers, currentTrack?.part]
   );
   const safeSentenceIdx = Math.min(focusedSentenceIdx, Math.max(0, sentenceUnits.length - 1));
 
@@ -1365,9 +1370,13 @@ export default function DictationStudio({
                 /* PHASE 23B (#1): SENTENCE FOCUS MODE — 1 sentence at a time + auto-play */
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.45rem' }}>
-                    <ToeicBadge variant="primary">
-                      Câu {safeSentenceIdx + 1} / {sentenceUnits.length}
-                    </ToeicBadge>
+                    <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                      <ToeicBadge variant="primary">
+                        {sentenceUnits[safeSentenceIdx]?.label
+                          ? `${sentenceUnits[safeSentenceIdx].label} • ${safeSentenceIdx + 1}/${sentenceUnits.length}`
+                          : `Câu ${safeSentenceIdx + 1} / ${sentenceUnits.length}`}
+                      </ToeicBadge>
+                    </div>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                       <button
                         type="button"
@@ -1469,45 +1478,128 @@ export default function DictationStudio({
                   </div>
                 </div>
               ) : (
-                <div style={{ fontSize: '1.04rem', lineHeight: 2.25, fontWeight: 500, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
-                  {clozeSegments.map((segment, idx) => {
-                    const isLast = idx === clozeSegments.length - 1;
-                    const isLocked = Boolean(lockedBlanks[idx]);
-                    const isWrong = Boolean(wrongBlanks[idx]);
-                    const expectedVal = activeBlankAnswers[idx] || '';
-                    const hintLvl = hintLevels[idx] || 0;
-                    const placeholderText = hintLvl > 0 ? getProgressiveHint(expectedVal, hintLvl) : isMultiWordAnswer(expectedVal) ? '2+ từ...' : '...';
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+                  {(structuredBlocks.length > 0 ? structuredBlocks : [{ blockIdx: 0, kind: 'monologue', label: '01', speaker: 0, pieces: clozeSegments, blankIndices: activeBlankAnswers.map((_, i) => i) }]).map((blk) => {
+                    const isDialogue = blk.kind === 'dialogue';
+                    const isActiveAudio = isPlaying && activeSegmentIdx === blk.blockIdx;
+                    const isFocusedRow = blk.blankIndices.includes(focusedBlankIdx);
+                    const isHighlighted = isActiveAudio || isFocusedRow;
+                    const isRowSolved = blk.blankIndices.length > 0 && blk.blankIndices.every((bi) => Boolean(lockedBlanks[bi]));
+
+                    // Speaker-coded accent palette (strictly var(--ds-*) tokens)
+                    const speakerTone = isDialogue
+                      ? blk.speaker === 1
+                        ? { accent: 'var(--ds-accent)', bg: 'var(--ds-accent-bg)' }
+                        : blk.speaker === 0
+                        ? { accent: 'var(--ds-success)', bg: 'var(--ds-success-bg)' }
+                        : { accent: 'var(--ds-warning)', bg: 'var(--ds-warning-bg)' }
+                      : { accent: 'var(--ds-accent)', bg: 'var(--ds-accent-bg)' };
 
                     return (
-                      <React.Fragment key={idx}>
-                        <span>{segment}</span>
-                        {!isLast && (
-                          <input
-                            ref={(el) => {
-                              inputRefs.current[idx] = el;
-                            }}
-                            type="text"
-                            disabled={isLocked}
-                            value={inputs[idx] || ''}
-                            placeholder={placeholderText}
-                            autoCapitalize="none"
-                            autoCorrect="off"
-                            autoComplete="off"
-                            spellCheck={false}
-                            enterKeyHint="next"
-                            onFocus={() => setFocusedBlankIdx(idx)}
-                            onChange={(e) => handleInputChange(idx, e.target.value)}
-                            onKeyDown={(e) => handleBlankKeyDown(idx, e)}
-                            className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
+                      <div
+                        key={blk.blockIdx}
+                        style={{
+                          display: 'flex',
+                          alignItems: 'flex-start',
+                          gap: '0.7rem',
+                          padding: '0.72rem 0.9rem',
+                          borderRadius: 'var(--ds-radius-md)',
+                          border: `1px solid ${isHighlighted ? speakerTone.accent : 'var(--ds-border)'}`,
+                          borderLeft: `3.5px solid ${isRowSolved ? 'var(--ds-success)' : isDialogue || isHighlighted ? speakerTone.accent : 'var(--ds-border)'}`,
+                          backgroundColor: isHighlighted ? 'var(--ds-card)' : 'var(--ds-bg-elevated)',
+                          transition: 'border-color 0.15s ease, background-color 0.15s ease',
+                        }}
+                      >
+                        <button
+                          type="button"
+                          onClick={() => speakSegment(blk.blockIdx, false)}
+                          title={`Nghe riêng ${blk.label}`}
+                          style={{
+                            flexShrink: 0,
+                            marginTop: '0.32rem',
+                            minWidth: isDialogue ? '84px' : '56px',
+                            padding: '0.24rem 0.55rem',
+                            borderRadius: '999px',
+                            border: `1px solid ${isDialogue || isHighlighted ? speakerTone.accent : 'var(--ds-border)'}`,
+                            backgroundColor: isDialogue || isHighlighted ? speakerTone.bg : 'var(--ds-card)',
+                            color: isDialogue || isHighlighted ? speakerTone.accent : 'var(--ds-text-secondary)',
+                            fontSize: '0.74rem',
+                            fontWeight: 800,
+                            cursor: 'pointer',
+                            display: 'inline-flex',
+                            alignItems: 'center',
+                            justifyContent: 'center',
+                            gap: '0.25rem',
+                          }}
+                        >
+                          <span>{isActiveAudio ? '❚❚' : '▶'}</span>
+                          <span>{blk.label}</span>
+                        </button>
+
+                        <div style={{ flex: 1, minWidth: 0, fontSize: '1.02rem', lineHeight: 2.2, fontWeight: 500, color: 'var(--ds-text)' }}>
+                          {blk.pieces.map((piece, pIdx) => {
+                            const isLastPiece = pIdx === blk.pieces.length - 1;
+                            const gIdx = blk.blankIndices[pIdx];
+                            const isLocked = gIdx !== undefined && Boolean(lockedBlanks[gIdx]);
+                            const isWrong = gIdx !== undefined && Boolean(wrongBlanks[gIdx]);
+                            const expectedVal = gIdx !== undefined ? (activeBlankAnswers[gIdx] || '') : '';
+                            const hintLvl = gIdx !== undefined ? (hintLevels[gIdx] || 0) : 0;
+                            const placeholderText = hintLvl > 0 ? getProgressiveHint(expectedVal, hintLvl) : isMultiWordAnswer(expectedVal) ? '2+ từ...' : '...';
+                            const nextStartsWithPunct = !isLastPiece && /^[.,?!;:]/.test(blk.pieces[pIdx + 1] || '');
+
+                            return (
+                              <React.Fragment key={pIdx}>
+                                <span>{piece}</span>
+                                {!isLastPiece && gIdx !== undefined && (
+                                  <input
+                                    ref={(el) => {
+                                      inputRefs.current[gIdx] = el;
+                                    }}
+                                    type="text"
+                                    disabled={isLocked}
+                                    value={inputs[gIdx] || ''}
+                                    placeholder={placeholderText}
+                                    autoCapitalize="none"
+                                    autoCorrect="off"
+                                    autoComplete="off"
+                                    spellCheck={false}
+                                    enterKeyHint="next"
+                                    onFocus={() => {
+                                      setFocusedBlankIdx(gIdx);
+                                      setActiveSegmentIdx(blk.blockIdx);
+                                    }}
+                                    onChange={(e) => handleInputChange(gIdx, e.target.value)}
+                                    onKeyDown={(e) => handleBlankKeyDown(gIdx, e)}
+                                    className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
+                                    style={{
+                                      width: `${Math.max(82, Math.min(205, (expectedVal.length + 3) * 10.5))}px`,
+                                      marginLeft: '0.28rem',
+                                      marginRight: nextStartsWithPunct ? '0.08rem' : '0.28rem',
+                                      borderColor: isWrong ? 'var(--ds-danger)' : undefined,
+                                      backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
+                                    }}
+                                  />
+                                )}
+                              </React.Fragment>
+                            );
+                          })}
+                        </div>
+
+                        {isRowSolved && (
+                          <span
+                            title="Đã điền đúng tất cả ô trong câu này"
                             style={{
-                              width: `${Math.max(82, Math.min(210, (expectedVal.length + 3) * 11))}px`,
-                              margin: '0 0.3rem',
-                              borderColor: isWrong ? 'var(--ds-danger)' : undefined,
-                              backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
+                              flexShrink: 0,
+                              marginTop: '0.4rem',
+                              fontSize: '0.82rem',
+                              fontWeight: 900,
+                              color: 'var(--ds-success)',
                             }}
-                          />
+                          >
+                            ✓
+                          </span>
                         )}
-                      </React.Fragment>
+                      </div>
                     );
                   })}
                 </div>
