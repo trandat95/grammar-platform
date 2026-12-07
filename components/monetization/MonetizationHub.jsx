@@ -1325,6 +1325,12 @@ export default function MonetizationHub({
                     </Button>
                   )}
                 </div>
+                <p style={{ margin: "0.55rem 0 0", fontSize: "0.75rem", lineHeight: 1.55, color: T.textMuted, textAlign: "right" }}>
+                  Bằng việc tạo mã &amp; thanh toán, bạn xác nhận đã đọc và đồng ý với{" "}
+                  <a href="/dieu-khoan" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 600 }}>Điều khoản sử dụng</a>,{" "}
+                  <a href="/bao-mat" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 600 }}>Chính sách bảo mật</a> &amp;{" "}
+                  <a href="/chinh-sach-hoan-tien" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 600 }}>Chính sách hoàn tiền</a>.
+                </p>
               </>
             ) : (
               <>

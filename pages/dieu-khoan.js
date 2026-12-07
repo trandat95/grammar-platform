@@ -66,6 +66,45 @@ export default function DieuKhoanPage() {
             </li>
           </ul>
         </section>
+
+        <section id="ban-quyen" style={sectionStyle}>
+          <h2 style={h2Style}>6. Tuyên bố nhãn hiệu độc lập &amp; Cơ chế Thông báo – Gỡ bỏ (24–48 giờ)</h2>
+          <ul style={listStyle}>
+            <li>
+              <strong>Tuyên bố nhãn hiệu (Trademark Disclaimer):</strong> Mọi tên kỳ thi chuẩn hóa (như TOEIC) hoặc nhãn hiệu thương mại được nhắc tới trên website thuộc quyền sở hữu của chủ sở hữu hợp pháp tương ứng. Việc đề cập chỉ nhằm mục đích mô tả mục tiêu tự luyện tập; {SITE_OWNER.brandName} không liên kết, không được tài trợ hay chứng thực bởi bất kỳ tổ chức khảo thí nào.
+            </li>
+            <li>
+              <strong>Cơ chế Thông báo &amp; Gỡ bỏ (Notice &amp; Takedown):</strong> {SITE_OWNER.brandName} tôn trọng tuyệt đối quyền sở hữu trí tuệ. Nếu bất kỳ cá nhân hoặc tổ chức nào cho rằng nội dung nào trên nền tảng có dấu hiệu trùng lặp hoặc xâm phạm quyền sở hữu trí tuệ hợp pháp, vui lòng gửi thông báo kèm đường dẫn (URL) và tài liệu chứng minh về email <strong>{SITE_OWNER.email}</strong> (tiêu đề: <em>[Yêu cầu bản quyền]</em>). Chủ sở hữu website ({SITE_OWNER.ownerName}) cam kết tiếp nhận và <strong>tạm ẩn hoặc gỡ bỏ nội dung liên quan trong vòng 24 – 48 giờ</strong> để xác minh và xử lý thiện chí.
+            </li>
+          </ul>
+        </section>
+
+        <section id="gioi-han-trach-nhiem" style={sectionStyle}>
+          <h2 style={h2Style}>7. Miễn trừ cam kết điểm số &amp; Giới hạn trách nhiệm pháp lý</h2>
+          <ul style={listStyle}>
+            <li>
+              <strong>Không cam kết điểm thi thật:</strong> Điểm thi thử, điểm chẩn đoán AI và lộ trình gợi ý trên {SITE_OWNER.brandName} chỉ mang tính chất tham khảo phục vụ tự ôn luyện, không phải cam kết hay bảo đảm cho kết quả kỳ thi chứng chỉ thực tế.
+            </li>
+            <li>
+              <strong>Giới hạn mức bồi thường tối đa:</strong> Trong phạm vi tối đa pháp luật Việt Nam cho phép, tổng trách nhiệm tài chính của chủ sở hữu website đối với mọi khiếu nại phát sinh từ việc sử dụng dịch vụ (nếu có) <strong>không vượt quá tổng số tiền gói VIP thực tế người dùng đã thanh toán</strong> cho chu kỳ gần nhất.
+            </li>
+            <li>
+              <strong>Sự kiện bất khả kháng:</strong> Chủ sở hữu website được miễn trừ trách nhiệm đối với các gián đoạn dịch vụ phát sinh do sự kiện bất khả kháng, bao gồm nhưng không giới hạn ở: sự cố đường truyền Internet, bảo trì hoặc gián đoạn từ ngân hàng trung gian thanh toán VietQR, nhà cung cấp hạ tầng máy chủ đám mây bên thứ ba hoặc thiên tai.
+            </li>
+          </ul>
+        </section>
+
+        <section id="do-tuoi" style={sectionStyle}>
+          <h2 style={h2Style}>8. Độ tuổi người dùng &amp; Luật áp dụng</h2>
+          <ul style={listStyle}>
+            <li>
+              <strong>Người dùng dưới 16 tuổi:</strong> Theo quy định pháp luật về bảo vệ dữ liệu cá nhân, người dùng dưới 16 tuổi chỉ được đăng ký tài khoản và thực hiện thanh toán gói VIP khi có sự đồng ý và giám sát của cha, mẹ hoặc người giám hộ hợp pháp.
+            </li>
+            <li>
+              <strong>Luật áp dụng:</strong> Các điều khoản này được điều chỉnh và giải thích theo pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam. Mọi tranh chấp (nếu có) sẽ được ưu tiên giải quyết thông qua thương lượng thiện chí trước khi đưa ra cơ quan có thẩm quyền tại Việt Nam.
+            </li>
+          </ul>
+        </section>
       </article>
     </PublicSeoLayout>
   );

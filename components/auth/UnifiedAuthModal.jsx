@@ -353,6 +353,14 @@ export default function UnifiedAuthModal({
                 : 'Đăng Ký Tài Khoản'}
             </button>
 
+            <p style={{ margin: '0.35rem 0 0', fontSize: '0.74rem', lineHeight: 1.5, color: 'var(--ds-text-muted)', textAlign: 'center' }}>
+              Bằng việc tiếp tục, bạn đồng ý với{' '}
+              <a href="/dieu-khoan" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ds-accent)', fontWeight: 600 }}>Điều khoản sử dụng</a>{' '}
+              và{' '}
+              <a href="/bao-mat" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--ds-accent)', fontWeight: 600 }}>Chính sách bảo mật</a>{' '}
+              (người dùng dưới 16 tuổi cần có sự đồng ý của phụ huynh/người giám hộ).
+            </p>
+
             {!isGuest && showSwitchForm && (
               <button
                 type="button"
