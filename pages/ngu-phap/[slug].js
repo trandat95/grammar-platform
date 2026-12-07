@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import InlineMiniQuiz from "../../components/seo/InlineMiniQuiz";
 import SeoLessonRichBlocks from "../../components/seo/SeoLessonRichBlocks";
 import {
@@ -70,9 +71,12 @@ export default function GrammarLessonSeoPage({
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
         <header style={cardStyle}>
-          <span style={badgeStyle}>
-            CHƯƠNG {lesson.chapterNumber} · {lesson.chapterTitleVi.toUpperCase()}
-          </span>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
+            <span style={{ ...badgeStyle, marginBottom: 0 }}>
+              CHƯƠNG {lesson.chapterNumber} · {lesson.chapterTitleVi.toUpperCase()}
+            </span>
+            <AiContentBadge label="Nội dung tạo bởi AI" compact />
+          </div>
           <h1 style={h1Style}>
             {lesson.titleVi}
             {lesson.titleEn ? (

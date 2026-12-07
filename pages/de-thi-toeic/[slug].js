@@ -3,6 +3,7 @@ import { toPublicSeriesSlug } from "../../lib/toeic/series-slugs";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import { getAllMockExamSlugs, getMockExamBySlug } from "../../lib/seo/exam-loader";
 import {
   buildBreadcrumbJsonLd,
@@ -67,7 +68,10 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
         <header style={cardStyle}>
-          <span style={badgeStyle}>{exam.setLabel}</span>
+          <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
+            <span style={{ ...badgeStyle, marginBottom: 0 }}>{exam.setLabel}</span>
+            <AiContentBadge label="Đề mô phỏng & lời giải tạo bởi AI" compact />
+          </div>
           <h1 style={h1Style}>{exam.title}</h1>
           <p style={leadStyle}>{exam.description}</p>
 

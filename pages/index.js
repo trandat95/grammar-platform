@@ -9343,6 +9343,10 @@ export default function Home() {
               <span>
                 <strong>ĐT:</strong> 0901 569 147 · <strong>Email:</strong> trandat120995@gmail.com · © 2026 GrammarPro.io.vn
               </span>
+              <span style={{ width: "100%", fontSize: "0.74rem", color: "var(--ds-text-muted)" }}>
+                ✦ <strong>Minh bạch nội dung AI:</strong> Toàn bộ bài học, câu hỏi mô phỏng, lời giải, ví dụ từ vựng và âm thanh luyện nghe trên GrammarPro.io.vn được tạo lập bởi hệ thống AI chuyên biệt phục vụ mục đích tự học.{" "}
+                <a href="/dieu-khoan#minh-bach-ai" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Xem chi tiết</a>
+              </span>
             </div>
           </div>
         </footer>

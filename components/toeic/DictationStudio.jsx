@@ -1,5 +1,6 @@
 import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react';
 import KitIcon from '../ui-2026/KitIcon';
+import AiContentBadge from '../ui-2026/AiContentBadge';
 import { ToeicBadge } from './ui';
 import { getSeriesMeta } from '../../lib/toeic/series-slugs';
 import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
@@ -759,6 +760,7 @@ export default function DictationStudio({
               Test {String(testNum).padStart(2, '0')} • {completedTrackCount}/{tracks.length || 54} hoàn thành
               {avgAccuracy > 0 ? ` • TB ${avgAccuracy}%` : ''}
             </ToeicBadge>
+            <AiContentBadge label="Kịch bản & âm thanh tạo bởi AI" compact />
           </div>
           <h2 style={{ fontSize: '1.15rem', fontWeight: 800, margin: 0, color: 'var(--ds-text)' }}>
             Luyện Nghe Chép Chính Tả Chuẩn Phòng Lab

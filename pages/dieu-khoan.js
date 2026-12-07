@@ -2,6 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import { buildBreadcrumbJsonLd } from "../lib/seo/constants";
+import { SITE_OWNER } from "../lib/legal/site-owner";
 
 export default function DieuKhoanPage() {
   const breadcrumbs = [{ name: "Điều khoản sử dụng", path: "/dieu-khoan" }];
@@ -49,6 +50,21 @@ export default function DieuKhoanPage() {
           <p style={bodyStyle}>
             Giao diện, mã nguồn, sơ đồ trực quan hóa, lời giải sư phạm biên soạn riêng, hệ thống thẻ từ vựng và các thuật toán chẩn đoán thuộc quyền sở hữu của GrammarPro. Nghiêm cấm sao chép hàng loạt nhằm mục đích thương mại khi chưa có sự đồng ý bằng văn bản.
           </p>
+        </section>
+
+        <section id="minh-bach-ai" style={sectionStyle}>
+          <h2 style={h2Style}>5. Minh bạch nội dung do AI tạo lập &amp; Miễn trừ trách nhiệm</h2>
+          <ul style={listStyle}>
+            <li>
+              <strong>Nguồn gốc nội dung AI:</strong> Toàn bộ bài học ngữ pháp, câu hỏi luyện tập, đề thi mô phỏng, lời giải chi tiết, câu ví dụ từ vựng, bài viết hướng dẫn và âm thanh luyện nghe trên {SITE_OWNER.brandName} được <strong>tạo lập bởi hệ thống trí tuệ nhân tạo (AI-Generated Educational Content)</strong> và định dạng sư phạm cho mục đích tự học cá nhân.
+            </li>
+            <li>
+              <strong>Độc lập với tổ chức khảo thí:</strong> {SITE_OWNER.brandName} là nền tảng phần mềm tự học độc lập, không liên kết, không đại diện và không sử dụng đề thi chính thức của bất kỳ tổ chức khảo thí quốc tế nào.
+            </li>
+            <li>
+              <strong>Cơ chế tiếp nhận báo lỗi &amp; hiệu đính:</strong> Dù hệ thống đã áp dụng quy trình kiểm tra tự động, nội dung do AI tạo lập vẫn có thể phát sinh sai sót học thuật hoặc diễn đạt chưa tối ưu. Người học có thể gửi góp ý/báo lỗi trực tiếp qua email <strong>{SITE_OWNER.email}</strong> hoặc SĐT/Zalo <strong>{SITE_OWNER.phoneDisplay}</strong> để đội ngũ rà soát và hiệu đính kịp thời.
+            </li>
+          </ul>
         </section>
       </article>
     </PublicSeoLayout>

@@ -408,6 +408,12 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             </span>
             <span>© 2026 {SITE_OWNER.brandName}</span>
           </div>
+          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", paddingTop: "0.25rem" }}>
+            ✦ <strong>Minh bạch nội dung AI:</strong> {SITE_OWNER.aiDisclosureShort}{" "}
+            <Link href="/dieu-khoan#minh-bach-ai" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+              Xem chi tiết
+            </Link>
+          </div>
         </div>
       </footer>
     </div>

@@ -2,6 +2,7 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import {
   getBalancedVocabSlugs,
   getVocabWordBySlug,
@@ -119,6 +120,7 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
             <span style={badgeStyle}>{card.topicNameVi}</span>
             {card.toeicScoreBand && <span style={badgeStyle}>Band {card.toeicScoreBand}</span>}
             {card.cefrLevel && <span style={badgeStyle}>CEFR {card.cefrLevel}</span>}
+            <AiContentBadge label="Ví dụ & tổng hợp tạo bởi AI" compact />
           </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.85rem" }}>

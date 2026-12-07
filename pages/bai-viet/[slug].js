@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import { getAllBlogSlugs, getBlogPostBySlug } from "../../lib/seo/blog-loader";
 import {
   SITE_NAME,
@@ -71,6 +72,7 @@ export default function BlogArticlePage({ post, related = [] }) {
             <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
               Cập nhật {post.publishedAt} · {post.readMinutes} phút đọc
             </span>
+            <AiContentBadge label="Bài viết tổng hợp tạo bởi AI" compact />
           </div>
           <h1 style={h1Style}>{post.title}</h1>
           <p style={leadStyle}>{post.summary}</p>
