@@ -525,8 +525,8 @@ export default function AdminSeoAgentDashboard() {
                     <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.6rem", fontSize: "0.78rem" }}>
                       {[
                         { day: "Hằng ngày (09h–20h)", task: "Kiểm tra web có lỗi không, đo khách Google & tự dừng nếu bất thường." },
-                        { day: "Thứ 3 & Thứ 5", task: "Tự dùng Gemini viết 1 bài hướng dẫn sâu (900–1.200 từ) qua 12 lớp kiểm duyệt." },
-                        { day: "Thứ 4 hằng tuần", task: "Tự mở thêm +15–20 từ vựng TOEIC Gold lên bản đồ Google (Sitemap)." },
+                        { day: "2 ngày ngẫu nhiên/tuần", task: "Tự chọn ngày & giờ tự nhiên (Jitter) để Gemini viết 1 bài sâu qua 12 lớp kiểm duyệt." },
+                        { day: "1 ngày ngẫu nhiên/tuần", task: "Tự mở thêm +15–20 từ vựng TOEIC Gold lên bản đồ Google (Sitemap)." },
                         { day: "Chủ Nhật hằng tuần", task: "Quét đối thủ, tìm link lỗi 404, kiểm tra bài cũ cần làm mới & gửi báo cáo." },
                       ].map((sch) => (
                         <div key={sch.day} style={{ padding: "0.65rem 0.8rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>

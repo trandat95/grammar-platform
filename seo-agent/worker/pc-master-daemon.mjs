@@ -785,33 +785,61 @@ server.listen(PORT, "127.0.0.1", async () => {
   await sendHeartbeat();
   setInterval(sendHeartbeat, HEARTBEAT_INTERVAL_MS);
 
-  // Automatic 24/7 PC Phase 3 Weekly Scheduler (VN daytime 09:00-20:00)
+  // Compute deterministic-per-week natural random schedule (different days & hours every week!)
+  function getWeeklyNaturalPlan(vnNow) {
+    const startOfYear = new Date(Date.UTC(vnNow.getUTCFullYear(), 0, 1));
+    const weekNum = Math.ceil(((vnNow - startOfYear) / 86400000 + startOfYear.getUTCDay() + 1) / 7);
+    const seed = vnNow.getUTCFullYear() * 100 + weekNum;
+    const hash = (salt) => ((seed * 1103515245 + salt * 12345) >>> 0);
+    const weekdays = [1, 2, 3, 4, 5, 6]; // Mon..Sat
+    const d1 = weekdays[hash(1) % weekdays.length];
+    let d2 = weekdays[(hash(2) % (weekdays.length - 1))];
+    if (d2 >= d1) d2 = d2 === 6 ? 1 : d2 + 1;
+    let dVocab = weekdays[hash(3) % weekdays.length];
+    if (dVocab === d1 || dVocab === d2) dVocab = weekdays[(hash(4) % weekdays.length)];
+    return {
+      pillarDays: [d1, d2],
+      pillarHour: 10 + (hash(5) % 8), // 10:00..17:59 VN
+      vocabDay: dVocab,
+      vocabHour: 11 + (hash(6) % 7),  // 11:00..17:59 VN
+      sundayHour: 10 + (hash(7) % 7), // 10:00..16:59 VN
+    };
+  }
+
+  const initPlan = getWeeklyNaturalPlan(new Date(Date.now() + 7 * 3600000));
+  const dayNames = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
+  addLog(
+    `Lịch tự nhiên tuần này (Jitter): Viết bài AI [${initPlan.pillarDays.map((d) => dayNames[d]).join(", ")} ~${initPlan.pillarHour}h] · Mở Vocab [${dayNames[initPlan.vocabDay]} ~${initPlan.vocabHour}h] · Radar/Phase4 [CN ~${initPlan.sundayHour}h]`
+  );
+
+  // Automatic 24/7 PC Phase 3-4 Weekly Scheduler (Natural Random Day & Hour Jitter)
   setInterval(async () => {
     const vnNow = new Date(Date.now() + 7 * 3600000);
     const today = vnNow.toISOString().slice(0, 10);
     const hourVn = vnNow.getUTCHours();
-    const dayOfWeek = vnNow.getUTCDay(); // 0=Sun, 2=Tue, 3=Wed, 4=Thu
+    const dayOfWeek = vnNow.getUTCDay();
+    const plan = getWeeklyNaturalPlan(vnNow);
 
     // Daily Health & Circuit Breaker Check
     if (hourVn >= 9 && hourVn <= 20 && state.lastDailyRunDate !== today) {
       await runDailyCycleOnPc();
     }
-    // Tue & Thu: Auto AI Pillar Writer (using Gemini Multi-Key Pool, respecting weekly quota)
-    if ((dayOfWeek === 2 || dayOfWeek === 4) && hourVn >= 10 && hourVn <= 18 && state.lastAiPillarDate !== today) {
+    // 2 random weekdays/week: Auto AI Pillar Writer (using Gemini Multi-Key Pool, respecting weekly quota)
+    if (plan.pillarDays.includes(dayOfWeek) && hourVn >= plan.pillarHour && hourVn <= 20 && state.lastAiPillarDate !== today) {
       state.lastAiPillarDate = today;
       try {
         await fetch(`http://127.0.0.1:${PORT}/api/generate-pillar`, { method: "POST" });
       } catch {}
     }
-    // Wed: Auto +15..20 Gold Vocab Sitemap Drip-Feed
-    if (dayOfWeek === 3 && hourVn >= 11 && hourVn <= 18 && state.lastVocabDripDate !== today) {
+    // 1 random weekday/week: Auto +15..20 Gold Vocab Sitemap Drip-Feed
+    if (dayOfWeek === plan.vocabDay && hourVn >= plan.vocabHour && hourVn <= 20 && state.lastVocabDripDate !== today) {
       state.lastVocabDripDate = today;
       try {
         await fetch(`http://127.0.0.1:${PORT}/api/drip-vocab`, { method: "POST" });
       } catch {}
     }
     // Sun: Competitor Radar + Phase 4 404 Hygiene + Auto-Healing Refresher (max 1 stale pillar/week) + Telegram Digest
-    if (dayOfWeek === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
+    if (dayOfWeek === 0 && hourVn >= plan.sundayHour && state.lastRadarDate !== today) {
       await runCompetitorRadarOnPc();
       try {
         const hyg = await audit404RedirectHygiene();

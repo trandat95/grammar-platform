@@ -1,3 +1,5 @@
+import fs from "fs";
+import path from "path";
 import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
 import { getAllVocabModuleSlugs, getGoldVocabSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
@@ -13,14 +15,24 @@ import { supabaseServer } from "../lib/supabase/server";
  * - Zero Supabase queries for crawlers (24h Vercel Edge Cache).
  */
 
+function getFileLastmod(relPath, fallbackDate) {
+  try {
+    const full = path.join(process.cwd(), relPath);
+    if (fs.existsSync(full)) {
+      return fs.statSync(full).mtime.toISOString().slice(0, 10);
+    }
+  } catch {}
+  return fallbackDate;
+}
+
 const CLUSTER_LASTMOD = {
   core: "2026-12-08",
-  grammar: "2026-12-02",
-  vocab: "2026-12-08",
-  confusable: "2026-12-08",
-  exam: "2026-12-06",
+  grammar: getFileLastmod("data/ui/preview_data.json", "2026-12-02"),
+  vocab: getFileLastmod("data/seo/vocab_xray_enrichment.json", "2026-12-08"),
+  confusable: getFileLastmod("data/seo/confusable_pairs.json", "2026-12-08"),
+  exam: getFileLastmod("lib/seo/exam-loader.js", "2026-12-08"),
   arcade: "2026-12-06",
-  blog: "2026-12-06",
+  blog: getFileLastmod("data/seo/blog_posts.json", "2026-12-06"),
 };
 
 function escapeXml(value) {
