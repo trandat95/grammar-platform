@@ -214,6 +214,8 @@ export default function AdminSeoAgentDashboard() {
   const competitorSnapshots = data?.competitorSnapshots || [];
   const recentRuns = data?.recentRuns || [];
   const tursoOrganic = data?.tursoOrganic || { organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
+  const phase4 = data?.phase4 || { hygiene404: { brokenPaths: [] }, linkJuicePlan: { recommendations: [] }, publishedPillars: [] };
+  const geminiPool = data?.geminiPool || { totalKeys: 0 };
   const lastAudit = liveAuditOverride || memory.last_audit || {};
   const clusters = memory.site_inventory?.clusters || [];
   const backlogItems = [...(data?.backlog?.items || [])].sort(
@@ -550,6 +552,14 @@ export default function AdminSeoAgentDashboard() {
                         >
                           {actionBusy === "scan_gsc_opportunities" ? "Đang quét GSC..." : "Quét GSC Top 4–15"}
                         </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("run_phase4_audit", { sendWebhook: true })}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "run_phase4_audit" ? "Đang tổng hợp Phase 4..." : "Báo cáo Điều hành Phase 4"}
+                        </button>
                       </div>
                       {gscScanResult && (
                         <div style={{ marginTop: "0.75rem", padding: "0.75rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", fontSize: "0.8rem" }}>
@@ -592,6 +602,65 @@ export default function AdminSeoAgentDashboard() {
                         <div style={{ marginTop: "0.7rem", fontSize: "0.78rem", color: "var(--ds-warning)", fontWeight: 600 }}>
                           Pogo-Sticking Alert ({tursoOrganic.pogoAlerts.length} trang):{" "}
                           {tursoOrganic.pogoAlerts.map((p) => `${p.path} (${p.bounceRate}% bounce, ${p.avgSec}s)`).join(", ")}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Phase 4 Executive Intelligence: 404 Hygiene + Link Juice Router + AI Refresher */}
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.5rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Phase 4 · Link Juice Router &amp; 404 Hygiene
+                      </h2>
+                      <p style={{ margin: "0 0 0.65rem", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                        {phase4.hygiene404?.summaryVi || "Đang theo dõi 404 trên Turso 30 ngày."} · Gemini Pool: <strong>{geminiPool.totalKeys || 0} keys</strong>
+                      </p>
+                      {(phase4.hygiene404?.brokenPaths || []).length > 0 && (
+                        <div style={{ marginBottom: "0.75rem", padding: "0.65rem 0.8rem", borderRadius: "8px", border: "1px solid var(--ds-warning)", fontSize: "0.78rem" }}>
+                          <strong>Đề xuất 301 Redirect:</strong>{" "}
+                          {phase4.hygiene404.brokenPaths.slice(0, 3).map((b) => `${b.path} (${b.hits} lượt → ${b.suggested301Target})`).join(" · ")}
+                        </div>
+                      )}
+                      <div style={{ display: "flex", flexDirection: "column", gap: "0.45rem", fontSize: "0.8rem" }}>
+                        {(phase4.linkJuicePlan?.recommendations || []).slice(0, 4).map((rec, idx) => (
+                          <div key={idx} style={{ padding: "0.5rem 0.7rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                            <code>{rec.fromPowerPage}</code> → <code>{rec.toTargetPage}</code>
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.5rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Phase 4 · AI Content Refresher ({(phase4.publishedPillars || []).length} bài ISR Live)
+                      </h2>
+                      {(phase4.publishedPillars || []).length === 0 ? (
+                        <p style={{ margin: 0, fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                          Chưa có bài AI Pillar nào xuất bản qua ISR. Bấm <strong>AI Viết bài Pillar (Gemini + 12 Gates)</strong> rồi Duyệt để bài lên sóng ngay không cần redeploy!
+                        </p>
+                      ) : (
+                        <div style={{ display: "flex", flexDirection: "column", gap: "0.55rem" }}>
+                          {phase4.publishedPillars.slice(0, 5).map((p) => (
+                            <div key={p.slug} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem", flexWrap: "wrap", padding: "0.55rem 0.75rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ fontSize: "0.82rem" }}>
+                                <a href={`/bai-viet/${p.slug}`} target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
+                                  {p.title}
+                                </a>
+                                <div style={{ fontSize: "0.75rem", color: "var(--ds-text-secondary)" }}>
+                                  Score {p.quality_score}/100 · Cập nhật {formatDate(p.updated_at)}
+                                </div>
+                              </div>
+                              <button
+                                type="button"
+                                disabled={Boolean(actionBusy)}
+                                onClick={() => triggerAdminAction("refresh_published_pillar", { slug: p.slug })}
+                                style={secondaryBtnStyle}
+                              >
+                                AI Refresh
+                              </button>
+                            </div>
+                          ))}
                         </div>
                       )}
                     </div>

@@ -24,6 +24,7 @@ import {
 } from "../../lib/seo-agent/guardrails-engine.js";
 import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
 import { getGeminiPoolStatus } from "../../lib/seo-agent/gemini-key-pool.js";
+import { audit404RedirectHygiene } from "../../lib/seo-agent/phase4-intelligence.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
 const CLOUDFLARED_BIN = "D:\\fb-growth-agent\\bin\\cloudflared.exe";
@@ -809,9 +810,25 @@ server.listen(PORT, "127.0.0.1", async () => {
         await fetch(`http://127.0.0.1:${PORT}/api/drip-vocab`, { method: "POST" });
       } catch {}
     }
-    // Sun: Competitor Radar
+    // Sun: Competitor Radar + Phase 4 404 Hygiene Check + Optional Telegram Digest
     if (dayOfWeek === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
       await runCompetitorRadarOnPc();
+      try {
+        const hyg = await audit404RedirectHygiene();
+        addLog(`[Phase 4 Chủ Nhật] ${hyg.summaryVi}`);
+        const tgToken = process.env.TELEGRAM_BOT_TOKEN || "";
+        const tgChatId = process.env.TELEGRAM_CHAT_ID || "";
+        if (tgToken && tgChatId) {
+          await fetch(`https://api.telegram.org/bot${tgToken}/sendMessage`, {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              chat_id: tgChatId,
+              text: `📊 [PC Primary 24/7] Báo cáo SEO Chủ Nhật:\n• ${hyg.summaryVi}\n• Pool Gemini: ${getGeminiPoolStatus().totalKeys} keys\n• Tunnel HQ: ${state.tunnelUrl || "Local :3855"}`,
+            }),
+          });
+        }
+      } catch {}
     }
   }, SCHEDULER_INTERVAL_MS);
 

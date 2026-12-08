@@ -15,6 +15,12 @@ import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from 
 import { runTursoFeedbackLoop } from "../../../lib/seo-agent/turso-feedback-loop";
 import { getGeminiPoolStatus } from "../../../lib/seo-agent/gemini-key-pool";
 import { fetchGscStrikingDistanceOpportunities } from "../../../lib/seo-agent/gsc-optimizer";
+import {
+  audit404RedirectHygiene,
+  computeInternalLinkJuicePlan,
+  refreshPublishedPillarWithGemini,
+  buildAndSendExecutiveDigest,
+} from "../../../lib/seo-agent/phase4-intelligence";
 
 const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const INDEXNOW_KEY = "indexnow-grammarpro-2026";
@@ -735,6 +741,22 @@ export default async function handler(req, res) {
         const gscResult = await fetchGscStrikingDistanceOpportunities();
         return res.status(200).json({ ok: true, action, gscResult });
       }
+      if (action === "run_phase4_audit") {
+        const digest = await buildAndSendExecutiveDigest({
+          serverClient,
+          sendWebhook: Boolean(req.body?.sendWebhook),
+        });
+        return res.status(200).json({ ok: true, action, digest });
+      }
+      if (action === "refresh_published_pillar") {
+        const { slug } = req.body || {};
+        if (!slug) return res.status(400).json({ error: "Thiếu slug bài viết cần nâng cấp." });
+        const refreshed = await refreshPublishedPillarWithGemini({ serverClient, slug });
+        if (refreshed.ok) {
+          await pingIndexNowUrls([`${SITE_URL}/bai-viet/${slug}`]).catch(() => {});
+        }
+        return res.status(200).json({ ok: refreshed.ok, action, refreshed, error: refreshed.error });
+      }
       if (action === "run_turso_feedback_loop") {
         const feedback = await runTursoFeedbackLoop({ serverClient });
         return res.status(200).json({ ok: true, action, feedback });
@@ -773,7 +795,10 @@ export default async function handler(req, res) {
       { data: contentQueue },
       { data: competitorSnapshots },
       { data: recentRuns },
+      { data: publishedPillars },
       tursoOrganic,
+      hygiene404,
+      linkJuicePlan,
     ] = await Promise.all([
       serverClient
         .from("user_growth_preferences")
@@ -788,7 +813,10 @@ export default async function handler(req, res) {
       serverClient.from("seo_content_queue").select("*").order("created_at", { ascending: false }).limit(25),
       serverClient.from("seo_competitor_snapshots").select("*").order("snapshot_date", { ascending: false }).limit(15),
       serverClient.from("seo_agent_runs").select("*").order("created_at", { ascending: false }).limit(20),
+      serverClient.from("seo_published_pillars").select("slug, title, quality_score, published_at, updated_at").eq("status", "published").order("published_at", { ascending: false }).limit(20),
       fetchTursoOrganicSummary(),
+      audit404RedirectHygiene().catch(() => ({ ok: false, brokenPaths: [], summaryVi: "" })),
+      computeInternalLinkJuicePlan({ serverClient }).catch(() => ({ ok: false, powerPages: [], recommendations: [], summaryVi: "" })),
     ]);
 
     const vipUserIds = new Set((activeSubs || []).map((s) => s.user_id));
@@ -848,6 +876,11 @@ export default async function handler(req, res) {
       recentRuns: recentRuns || [],
       tursoOrganic,
       geminiPool: getGeminiPoolStatus(),
+      phase4: {
+        hygiene404,
+        linkJuicePlan,
+        publishedPillars: publishedPillars || [],
+      },
       gscStatus: {
         configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),
         siteUrl: `${SITE_URL}/`,
