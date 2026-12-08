@@ -20,7 +20,7 @@ const FORBIDDEN_PATTERNS = [
   { name: "Personal Gmail", regex: /trandat120995@gmail\.com/i },
   { name: "Owner Real Name", regex: /Trần Đạt/i },
   { name: "Public Pricing Link", regex: /href=["']\/bang-gia["']|path:\s*["']\/bang-gia["']/i },
-  { name: "Currency / Price Mention", regex: /29\.000đ|49\.000đ|79\.000đ|109\.000đ|199\.000đ|299\.000đ|499\.000đ|\(0đ\)|VIP 0đ|priceCurrency:\s*["']VND["']/i },
+  { name: "Currency / Price Mention", regex: /\d[\d.,]*\s*(?:đ\/|₫|VND|VNĐ)|(?:29|49|79|99|109|199|299|499)\.000đ|\(0đ\)|VIP 0đ|Chỉ từ\s*\d|priceCurrency:\s*["']VND["']/i },
   { name: "Google OAuth", regex: /signInWithOAuth/i },
   { name: "Email Account Prompt", regex: /tài khoản Email|đăng ký Email/i },
   { name: "Legacy 200m Trial Copy", regex: /200 phút|200p VIP/i },

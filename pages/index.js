@@ -5370,7 +5370,7 @@ export default function Home() {
                 }}
                 onRequireRegister={() => {
                   setAuthError("");
-                  setAuthSuccess("Vui lòng đăng ký tài khoản mới (hoặc chuyển sang Đăng nhập) để thanh toán nâng cấp VIP.");
+                  setAuthSuccess("Vui lòng tạo tài khoản mới (hoặc chuyển sang Đăng nhập) để nhập VIP Key hoặc mở khóa VIP.");
                   setAuthTab("register");
                   setShowSwitchAuthForm(false);
                   setAuthModalOpen(true);
@@ -7684,7 +7684,7 @@ export default function Home() {
                             }}
                           >
                             <KitIcon name="hub-vip" size={13} style={{ color: "var(--ds-text-on-accent)" }} />
-                            <span>Mở khóa VIP (Chỉ từ 8.250đ/tháng)</span>
+                            <span>Mở khóa VIP</span>
                           </button>
                         </div>
                       </div>
