@@ -6,10 +6,10 @@ import { SITE_OWNER, LEGAL_POLICY_LINKS } from "../../lib/legal/site-owner";
 const SEO_NAV_LINKS = [
   { href: "/ngu-phap", label: "Ngữ pháp" },
   { href: "/tu-vung-toeic", label: "Từ vựng" },
+  { href: "/phan-biet", label: "Phân biệt từ" },
   { href: "/de-thi-toeic", label: "Đề TOEIC" },
   { href: "/cong-cu/phan-tich-cau", label: "Bóc tách câu" },
   { href: "/bai-viet", label: "Bài viết" },
-  { href: "/lien-he", label: "Liên hệ" },
 ];
 
 /**

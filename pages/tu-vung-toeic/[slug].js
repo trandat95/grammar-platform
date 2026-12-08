@@ -9,6 +9,7 @@ import {
 } from "../../lib/seo/vocab-loader";
 import {
   buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
   buildLearningResourceJsonLd,
 } from "../../lib/seo/constants";
 
@@ -55,9 +56,17 @@ function getRelatedGrammarLesson(posRaw) {
   return { slug: "cach-thanh-lap-tu", label: "Cách thành lập từ (Word Formation)" };
 }
 
-export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWords }) {
+export default function VocabWordSeoPage({
+  card,
+  toeicQuestions = [],
+  wordFamily = [],
+  prevWord,
+  nextWord,
+  siblingWords,
+}) {
   const [clozeInput, setClozeInput] = useState("");
   const [clozeChecked, setClozeChecked] = useState(false);
+  const [selectedAnswers, setSelectedAnswers] = useState({});
   const relatedGrammar = getRelatedGrammarLesson(card.partOfSpeech);
 
   const pagePath = `/tu-vung-toeic/${card.slug}`;
@@ -66,7 +75,24 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
     { name: card.word, path: pagePath },
   ];
 
-  const metaDescription = `Từ vựng TOEIC "${card.word}" ${card.ipaUs ? `(${card.ipaUs})` : ""}: ${card.meaningVi}. Xem collocation, ví dụ song ngữ và bài tập điền từ miễn phí.`.slice(0, 155);
+  const metaDescription = `${card.word} (${card.partOfSpeech || "TOEIC"}) nghĩa là "${card.meaningVi}". Xem collocation${toeicQuestions.length > 0 ? `, ${toeicQuestions.length} câu đề TOEIC X-Ray thật` : ""} & bài tập miễn phí.`.slice(0, 155);
+
+  const faqs = [
+    {
+      question: `"${card.word}" trong TOEIC nghĩa là gì và thuộc từ loại nào?`,
+      answer: `"${card.word}" ${card.ipaUs ? `(phát âm ${card.ipaUs}) ` : ""}là ${card.partOfSpeech || "từ vựng TOEIC"} mang nghĩa "${card.meaningVi}", thường xuất hiện ở mức điểm TOEIC ${card.toeicScoreBand || "500–800"} thuộc chủ đề ${card.topicNameVi || card.moduleNameVi}.${card.collocation ? ` Cụm từ đi kèm chuẩn cần nhớ: "${card.collocation}".` : ""}`,
+    },
+    {
+      question: `Cách nhận diện và dùng "${card.word}" trong đề thi TOEIC Part 5 & Part 6?`,
+      answer: `Trong bài thi TOEIC, "${card.word}" thường được kiểm tra ở dạng ${relatedGrammar.label.toLowerCase()} hoặc kết hợp từ (collocation).${card.exampleEn ? ` Ví dụ thực tế: "${card.exampleEn}" (${card.exampleVi || card.meaningVi}).` : ""}${wordFamily.length > 0 ? ` Lưu ý phân biệt với các từ cùng họ: ${wordFamily.map((w) => `${w.word} (${w.partOfSpeech})`).join(", ")}.` : ""}`,
+    },
+    {
+      question: `Làm sao ghi nhớ từ "${card.word}" lâu dài không bị quên?`,
+      answer: `Thay vì học vẹt nghĩa đơn lẻ, hãy gắn "${card.word}" với cụm "${card.collocation || card.exampleEn || card.meaningVi}", luyện đọc to câu ví dụ và ôn lặp lại ngắt quãng theo thuật toán FSRS-4.5 ngay trên GrammarPro.`,
+    },
+  ];
+
+  const faqJsonLd = buildFaqJsonLd(faqs);
 
   const jsonLd = [
     buildLearningResourceJsonLd({
@@ -83,6 +109,7 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
       },
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
+    ...(faqJsonLd ? [faqJsonLd] : []),
   ];
 
   const speakWord = (text) => {
@@ -158,6 +185,29 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
               <strong>Định nghĩa:</strong> {card.definitionEn}
             </p>
           )}
+
+          {/* Answer-First Quick Summary Box (Featured Snippet & AI Overview ready) */}
+          <div
+            style={{
+              marginTop: "1rem",
+              padding: "0.9rem 1.05rem",
+              borderRadius: "var(--ds-radius-lg, 12px)",
+              backgroundColor: "var(--ds-bg-elevated)",
+              borderLeft: "4px solid var(--ds-accent)",
+              fontSize: "0.92rem",
+              lineHeight: 1.65,
+              color: "var(--ds-text)",
+            }}
+          >
+            <strong>Tóm tắt nhanh 5 giây:</strong>{" "}
+            <strong>{card.word}</strong> ({card.partOfSpeech || "TOEIC"}) có nghĩa là{" "}
+            <strong>{card.meaningVi}</strong>
+            {card.collocation ? `, thường gặp nhất trong cụm "${card.collocation}"` : ""}
+            {card.toeicScoreBand ? ` (mục tiêu TOEIC ${card.toeicScoreBand})` : ""}.{" "}
+            {toeicQuestions.length > 0
+              ? `Bên dưới có ${toeicQuestions.length} câu hỏi TOEIC thực tế kèm giải thích X-Ray giúp bạn nắm chắc cách dùng ngay.`
+              : `Kết hợp luyện điền từ và ôn bằng FSRS-4.5 để nhớ sâu trong ngữ cảnh công sở.`}
+          </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
@@ -249,6 +299,163 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
           </section>
         )}
 
+        {wordFamily && wordFamily.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Họ từ (Word Family) hay bị bẫy trong TOEIC Part 5</h2>
+            <p style={{ margin: "0 0 0.85rem", fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
+              Đề TOEIC rất hay đặt 4 dạng từ loại cùng gốc vào 4 đáp án A, B, C, D. Nhấn vào từng từ bên dưới để phân biệt vị trí đứng:
+            </p>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "0.65rem" }}>
+              {wordFamily.map((wf) => (
+                <Link
+                  key={wf.slug}
+                  href={`/tu-vung-toeic/${wf.slug}`}
+                  className="ds-focusable"
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "0.2rem",
+                    padding: "0.75rem 0.9rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-bg-elevated)",
+                    border: "1px solid var(--ds-border)",
+                    textDecoration: "none",
+                  }}
+                >
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.45rem" }}>
+                    <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{wf.word}</strong>
+                    {wf.partOfSpeech && (
+                      <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 700 }}>
+                        ({wf.partOfSpeech})
+                      </span>
+                    )}
+                  </div>
+                  <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>{wf.meaningVi}</span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {toeicQuestions && toeicQuestions.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>
+              Ứng dụng "{card.word}" trong đề TOEIC thực tế ({toeicQuestions.length} câu kèm X-Ray)
+            </h2>
+            <p style={{ margin: "0 0 1rem", fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
+              Chọn đáp án A, B, C hoặc D để tự kiểm tra ngay. Hệ thống sẽ mở khóa giải thích X-Ray chi tiết chỉ rõ dấu hiệu nhận diện trong câu:
+            </p>
+            <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
+              {toeicQuestions.map((q, idx) => {
+                const chosen = selectedAnswers[idx];
+                const isCorrect = chosen && chosen === q.answer;
+                return (
+                  <div
+                    key={idx}
+                    style={{
+                      padding: "1.1rem",
+                      borderRadius: "var(--ds-radius-lg, 12px)",
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
+                    }}
+                  >
+                    <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", marginBottom: "0.55rem" }}>
+                      <span style={badgeStyle}>Câu {idx + 1} · Part {q.part}</span>
+                      <span style={badgeStyle}>Band {q.band}+</span>
+                      <span style={{ ...badgeStyle, backgroundColor: "var(--ds-card)", color: "var(--ds-text-secondary)", borderColor: "var(--ds-border)" }}>
+                        {q.topicVi}
+                      </span>
+                    </div>
+                    <p style={{ margin: "0 0 0.85rem", fontSize: "0.98rem", fontWeight: 700, color: "var(--ds-text-heading)", lineHeight: 1.6 }}>
+                      {q.stem}
+                    </p>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(170px, 1fr))", gap: "0.5rem" }}>
+                      {["A", "B", "C", "D"].map((letter) => {
+                        const text = q.options?.[letter];
+                        if (!text) return null;
+                        const isPicked = chosen === letter;
+                        const isRightOpt = Boolean(chosen) && letter === q.answer;
+                        const isWrongPick = isPicked && letter !== q.answer;
+                        return (
+                          <button
+                            key={letter}
+                            type="button"
+                            onClick={() => setSelectedAnswers((prev) => ({ ...prev, [idx]: letter }))}
+                            className="ds-focusable"
+                            style={{
+                              textAlign: "left",
+                              minHeight: "42px",
+                              padding: "0.5rem 0.75rem",
+                              borderRadius: "var(--ds-radius-md, 8px)",
+                              border: `1px solid ${
+                                isRightOpt
+                                  ? "var(--ds-success)"
+                                  : isWrongPick
+                                  ? "var(--ds-danger)"
+                                  : isPicked
+                                  ? "var(--ds-accent)"
+                                  : "var(--ds-border)"
+                              }`,
+                              backgroundColor: isRightOpt
+                                ? "var(--ds-accent-bg)"
+                                : "var(--ds-card)",
+                              color: "var(--ds-text-heading)",
+                              fontSize: "0.9rem",
+                              fontWeight: isPicked || isRightOpt ? 700 : 500,
+                              cursor: "pointer",
+                            }}
+                          >
+                            <strong>({letter})</strong> {text}
+                          </button>
+                        );
+                      })}
+                    </div>
+                    {chosen && (
+                      <div
+                        style={{
+                          marginTop: "0.75rem",
+                          fontSize: "0.88rem",
+                          fontWeight: 700,
+                          color: isCorrect ? "var(--ds-success)" : "var(--ds-danger)",
+                        }}
+                      >
+                        {isCorrect
+                          ? `Chính xác! Đáp án là (${q.answer}) ${q.options?.[q.answer] || ""}.`
+                          : `Chưa đúng. Đáp án chuẩn là (${q.answer}) ${q.options?.[q.answer] || ""}.`}
+                      </div>
+                    )}
+                    <details
+                      open={Boolean(chosen)}
+                      style={{
+                        marginTop: "0.7rem",
+                        padding: "0.7rem 0.85rem",
+                        borderRadius: "var(--ds-radius-md, 8px)",
+                        backgroundColor: "var(--ds-card)",
+                        border: "1px solid var(--ds-border)",
+                        fontSize: "0.86rem",
+                        lineHeight: 1.6,
+                        color: "var(--ds-text-secondary)",
+                      }}
+                    >
+                      <summary style={{ cursor: "pointer", fontWeight: 700, color: "var(--ds-accent)" }}>
+                        Xem phân tích X-Ray &amp; Dấu hiệu nhận biết
+                      </summary>
+                      {q.keyClue && (
+                        <div style={{ marginTop: "0.45rem", color: "var(--ds-text-heading)" }}>
+                          <strong>Dấu hiệu vàng:</strong> {q.keyClue}
+                        </div>
+                      )}
+                      {q.explanationVi && (
+                        <div style={{ marginTop: "0.35rem" }}>{q.explanationVi}</div>
+                      )}
+                    </details>
+                  </div>
+                );
+              })}
+            </div>
+          </section>
+        )}
+
         {card.clozeSentenceEn && (
           <section style={cardStyle}>
             <h2 style={h2Style}>Tự kiểm tra nhanh trong ngữ cảnh</h2>
@@ -305,6 +512,31 @@ export default function VocabWordSeoPage({ card, prevWord, nextWord, siblingWord
             )}
           </section>
         )}
+
+        {/* FAQ Section matching FAQPage JSON-LD */}
+        <section style={cardStyle}>
+          <h2 style={h2Style}>Câu hỏi thường gặp về từ "{card.word}"</h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+            {faqs.map((item, i) => (
+              <div
+                key={i}
+                style={{
+                  padding: "0.9rem 1rem",
+                  borderRadius: "var(--ds-radius-lg, 12px)",
+                  backgroundColor: "var(--ds-bg-elevated)",
+                  border: "1px solid var(--ds-border)",
+                }}
+              >
+                <h3 style={{ margin: "0 0 0.35rem", fontSize: "0.96rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                  {item.question}
+                </h3>
+                <p style={{ margin: 0, fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.6 }}>
+                  {item.answer}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
 
         <nav aria-label="Điều hướng từ vựng" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.85rem" }}>
           {prevWord ? (

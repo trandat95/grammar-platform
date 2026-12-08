@@ -4,6 +4,7 @@ import { getAllVocabModuleSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-l
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 import { getAllBlogPosts } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
+import { getAllConfusablePairs } from "../lib/seo/confusable-loader";
 
 /**
  * Honest Per-URL / Per-Cluster XML Sitemap (Guardrail G5 — Zero Fake Freshness)
@@ -14,7 +15,8 @@ import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 const CLUSTER_LASTMOD = {
   core: "2026-12-08",
   grammar: "2026-12-02",
-  vocab: "2026-12-03",
+  vocab: "2026-12-08",
+  confusable: "2026-12-08",
   exam: "2026-12-06",
   arcade: "2026-12-06",
   blog: "2026-12-06",
@@ -112,10 +114,22 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  const confusablePairs = typeof getAllConfusablePairs === "function" ? getAllConfusablePairs() : [];
+  const confusableRoutes = [
+    { path: "/phan-biet", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.confusable },
+    ...confusablePairs.map((pair) => ({
+      path: `/phan-biet/${pair.slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+      lastmod: String(pair.updatedAt || CLUSTER_LASTMOD.confusable).slice(0, 10),
+    })),
+  ];
+
   const xml = generateSitemapXml([
     ...coreRoutes,
     ...grammarRoutes,
     ...vocabRoutes,
+    ...confusableRoutes,
     ...examRoutes,
     ...blogRoutes,
     ...arcadeRoutes,
