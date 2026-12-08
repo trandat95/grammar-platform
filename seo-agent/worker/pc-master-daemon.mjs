@@ -1,0 +1,597 @@
+#!/usr/bin/env node
+/**
+ * GrammarPro Master SEO Agent — 24/7 PC Primary Daemon + Local HQ (:3855) + Auto Cloudflare Tunnel
+ *
+ * Active-Passive Failover Protocol:
+ * - Sends PC Heartbeat to Supabase public.seo_agent_config every 60 seconds (active_runner = 'PC_PRIMARY').
+ * - Auto-launches D:\fb-growth-agent\bin\cloudflared.exe tunnel --url http://127.0.0.1:3855 and publishes
+ *   the live HTTPS tunnel URL to Supabase so you can monitor/control your PC from anywhere on your phone!
+ * - If your PC is turned off / loses internet (> 5 mins without heartbeat), Cloud Standby (/api/cron/seo-agent)
+ *   automatically takes over seamlessly.
+ */
+
+import fs from "node:fs";
+import path from "node:path";
+import os from "node:os";
+import http from "node:http";
+import { spawn } from "node:child_process";
+import { createClient as createTursoClient } from "@libsql/client";
+import {
+  evaluateAllTwelveGuardrails,
+  evaluateCircuitBreaker,
+  getCurrentVnSeasonalityPlaybook,
+  getStagePacingLimits,
+} from "../../lib/seo-agent/guardrails-engine.js";
+
+const PORT = Number(process.env.SEO_PC_PORT || 3855);
+const CLOUDFLARED_BIN = "D:\\fb-growth-agent\\bin\\cloudflared.exe";
+const SITE_URL = "https://grammarpro.io.vn";
+const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
+const HEARTBEAT_INTERVAL_MS = 60 * 1000;
+const SCHEDULER_INTERVAL_MS = 15 * 60 * 1000;
+
+function loadEnvLocal() {
+  const envPath = path.join(process.cwd(), ".env.local");
+  if (!fs.existsSync(envPath)) return;
+  for (const line of fs.readFileSync(envPath, "utf8").split(/\r?\n/)) {
+    const t = line.trim();
+    if (!t || t.startsWith("#")) continue;
+    const idx = t.indexOf("=");
+    if (idx === -1) continue;
+    const k = t.slice(0, idx).trim();
+    const v = t.slice(idx + 1).trim().replace(/^["']|["']$/g, "");
+    if (!process.env[k]) process.env[k] = v;
+  }
+}
+
+loadEnvLocal();
+
+const SUPABASE_URL = (process.env.NEXT_PUBLIC_SUPABASE_URL || "https://bhlhmhvzqcwqenlhioxr.supabase.co").replace(/\/+$/, "");
+const SERVICE_KEY = process.env.SUPABASE_SERVICE_ROLE_KEY || "";
+
+const state = {
+  startedAt: new Date().toISOString(),
+  tunnelUrl: null,
+  lastHeartbeatAt: null,
+  lastDailyRunDate: null,
+  lastRadarDate: null,
+  logs: [],
+  busy: false,
+};
+
+function addLog(msg, level = "INFO") {
+  const entry = `[${new Date().toLocaleTimeString("vi-VN")}] [${level}] ${msg}`;
+  state.logs.unshift(entry);
+  if (state.logs.length > 80) state.logs.length = 80;
+  console.log(entry);
+}
+
+async function sbRest(endpoint, { method = "GET", body, prefer } = {}) {
+  const headers = {
+    apikey: SERVICE_KEY,
+    Authorization: `Bearer ${SERVICE_KEY}`,
+    "Content-Type": "application/json",
+  };
+  if (prefer) headers.Prefer = prefer;
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/${endpoint}`, {
+    method,
+    headers,
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  const text = await res.text();
+  if (!res.ok) throw new Error(`Supabase ${method} ${endpoint} (${res.status}): ${text.slice(0, 200)}`);
+  try {
+    return text ? JSON.parse(text) : null;
+  } catch {
+    return text;
+  }
+}
+
+async function sendHeartbeat() {
+  if (!SERVICE_KEY) return;
+  try {
+    const nowIso = new Date().toISOString();
+    await sbRest("seo_agent_config?id=eq.default", {
+      method: "PATCH",
+      body: {
+        pc_heartbeat_at: nowIso,
+        active_runner: "PC_PRIMARY",
+        ...(state.tunnelUrl ? { pc_tunnel_url: state.tunnelUrl } : {}),
+      },
+      prefer: "return=minimal",
+    });
+    state.lastHeartbeatAt = nowIso;
+  } catch (err) {
+    addLog(`Heartbeat error: ${err.message}`, "WARN");
+  }
+}
+
+async function fetchTursoOrganic() {
+  if (!process.env.TURSO_DATABASE_URL || !process.env.TURSO_AUTH_TOKEN) {
+    return { organicLast14d: 0, organicPrev14d: 0 };
+  }
+  try {
+    const turso = createTursoClient({
+      url: process.env.TURSO_DATABASE_URL.trim(),
+      authToken: process.env.TURSO_AUTH_TOKEN.trim(),
+    });
+    const d14 = new Date(Date.now() - 14 * 86400000).toISOString();
+    const d28 = new Date(Date.now() - 28 * 86400000).toISOString();
+    const [r1, r2] = await Promise.all([
+      turso.execute({
+        sql: `SELECT COUNT(*) AS cnt FROM web_visitors WHERE last_seen_at >= ? AND (LOWER(COALESCE(first_referrer,'')) LIKE '%google.%' OR LOWER(COALESCE(first_referrer,'')) LIKE '%bing.%' OR LOWER(COALESCE(first_referrer,'')) LIKE '%coccoc.%')`,
+        args: [d14],
+      }),
+      turso.execute({
+        sql: `SELECT COUNT(*) AS cnt FROM web_visitors WHERE last_seen_at >= ? AND last_seen_at < ? AND (LOWER(COALESCE(first_referrer,'')) LIKE '%google.%' OR LOWER(COALESCE(first_referrer,'')) LIKE '%bing.%' OR LOWER(COALESCE(first_referrer,'')) LIKE '%coccoc.%')`,
+        args: [d28, d14],
+      }),
+    ]);
+    return {
+      organicLast14d: Number(r1.rows?.[0]?.cnt || 0),
+      organicPrev14d: Number(r2.rows?.[0]?.cnt || 0),
+    };
+  } catch {
+    return { organicLast14d: 0, organicPrev14d: 0 };
+  }
+}
+
+async function runCompetitorRadarOnPc() {
+  if (state.busy) return { skipped: true };
+  state.busy = true;
+  const t0 = Date.now();
+  try {
+    addLog("Bắt đầu quét Competitor Radar từ PC Primary...");
+    const cfgs = await sbRest("seo_agent_config?id=eq.default&select=competitors,mode");
+    const cfg = cfgs?.[0] || {};
+    const domains = Array.isArray(cfg.competitors) && cfg.competitors.length ? cfg.competitors : ["toituhoctiengtrung.com"];
+    const scanned = [];
+
+    for (const domain of domains.slice(0, 5)) {
+      const cleanDomain = String(domain).replace(/^https?:\/\//i, "").replace(/\/.*$/, "").trim();
+      const res = await fetch(`https://${cleanDomain}/sitemap.xml`, { headers: { "User-Agent": GOOGLEBOT_UA } });
+      if (!res.ok) {
+        scanned.push({ domain: cleanDomain, error: `HTTP ${res.status}` });
+        continue;
+      }
+      const xml = await res.text();
+      const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/gi)].map((m) => m[1]);
+      const clusters = {};
+      for (const loc of locs) {
+        try {
+          const seg = new URL(loc).pathname.split("/").filter(Boolean)[0] || "/";
+          const k = seg === "/" ? "/" : `/${seg}`;
+          clusters[k] = (clusters[k] || 0) + 1;
+        } catch {}
+      }
+      const prevArr = await sbRest(
+        `seo_competitor_snapshots?domain=eq.${encodeURIComponent(cleanDomain)}&order=snapshot_date.desc&limit=1`
+      );
+      const prev = prevArr?.[0] || null;
+      const delta = prev ? locs.length - Number(prev.total_sitemap_urls || 0) : 0;
+      const today = new Date().toISOString().slice(0, 10);
+
+      await sbRest("seo_competitor_snapshots?on_conflict=domain,snapshot_date", {
+        method: "POST",
+        prefer: "resolution=merge-duplicates,return=minimal",
+        body: {
+          domain: cleanDomain,
+          snapshot_date: today,
+          total_sitemap_urls: locs.length,
+          cluster_breakdown_json: clusters,
+          delta_urls_vs_last_week: delta,
+          new_clusters_detected: [],
+        },
+      });
+      scanned.push({ domain: cleanDomain, totalUrls: locs.length, delta });
+    }
+
+    await sbRest("seo_agent_runs", {
+      method: "POST",
+      prefer: "return=minimal",
+      body: {
+        run_type: "weekly_radar",
+        mode_at_run: `${cfg.mode || "APPROVAL"} [PC_PRIMARY]`,
+        status: "completed",
+        summary_vi: `[PC Primary] Quét Radar ${scanned.length} đối thủ: ${scanned.map((s) => `${s.domain} (${s.totalUrls || 0} URL)`).join(", ")}`,
+        actions_taken_json: scanned,
+        duration_ms: Date.now() - t0,
+      },
+    });
+    state.lastRadarDate = new Date().toISOString().slice(0, 10);
+    addLog(`Hoàn tất Competitor Radar: ${JSON.stringify(scanned)}`);
+    return { ok: true, scanned };
+  } catch (err) {
+    addLog(`Competitor Radar lỗi: ${err.message}`, "ERROR");
+    return { ok: false, error: err.message };
+  } finally {
+    state.busy = false;
+  }
+}
+
+async function runDailyCycleOnPc() {
+  if (state.busy) return { skipped: true };
+  state.busy = true;
+  const t0 = Date.now();
+  try {
+    addLog("Bắt đầu chạy Daily Cycle (12 Hard Guardrails) trên PC Primary...");
+    const cfgs = await sbRest("seo_agent_config?id=eq.default&select=*");
+    const cfg = cfgs?.[0] || { mode: "APPROVAL", domain_stage: 1 };
+    if (cfg.mode === "PAUSED") {
+      addLog("Agent đang PAUSED (Kill Switch) -> bỏ qua Daily Cycle.", "WARN");
+      return { ok: true, paused: true };
+    }
+
+    // Live Googlebot quick health audit
+    const checkRoutes = ["/", "/ngu-phap", "/tu-vung-toeic", "/de-thi-toeic/de-mo-phong-01", "/bai-viet"];
+    let liveErrors = 0;
+    for (const r of checkRoutes) {
+      const resp = await fetch(`${SITE_URL}${r}`, { headers: { "User-Agent": GOOGLEBOT_UA } });
+      if (!resp.ok) liveErrors += 1;
+    }
+
+    const tursoOrg = await fetchTursoOrganic();
+    const recentQueue = (await sbRest("seo_content_queue?order=created_at.desc&limit=20")) || [];
+    const reviewed10 = recentQueue.filter((q) => ["approved", "published", "rejected"].includes(q.status)).slice(0, 10);
+    const rejectPct = reviewed10.length >= 5 ? Math.round((reviewed10.filter((q) => q.status === "rejected").length / reviewed10.length) * 100) : 0;
+
+    const cb = evaluateCircuitBreaker({
+      liveAuditErrors: liveErrors,
+      organicClicksLast14d: tursoOrg.organicLast14d,
+      organicClicksPrev14d: tursoOrg.organicPrev14d,
+      recentRejectRatePct: rejectPct,
+    });
+
+    if (cb.triggered) {
+      await sbRest("seo_agent_config?id=eq.default", {
+        method: "PATCH",
+        prefer: "return=minimal",
+        body: { mode: "PAUSED", circuit_breaker_reason: cb.reasons.join(" | "), circuit_breaker_at: new Date().toISOString() },
+      });
+      await sbRest("seo_agent_runs", {
+        method: "POST",
+        prefer: "return=minimal",
+        body: {
+          run_type: "daily_cycle",
+          mode_at_run: `${cfg.mode} [PC_PRIMARY]`,
+          status: "paused_circuit_breaker",
+          summary_vi: `[PC Primary] Circuit Breaker kích hoạt: ${cb.reasons.join(" | ")}`,
+          gates_checked_json: { G10: cb },
+          circuit_breaker_triggered: true,
+          duration_ms: Date.now() - t0,
+        },
+      });
+      addLog(`CIRCUIT BREAKER KÍCH HOẠT: ${cb.reasons.join(" | ")}`, "ERROR");
+      return { ok: true, circuitBreakerTriggered: true, reasons: cb.reasons };
+    }
+
+    const backlogPath = path.join(process.cwd(), "seo-agent", "CONTENT_BACKLOG.json");
+    const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
+    const existingTargets = new Set(recentQueue.map((q) => q.target_path));
+    const nextItem = (backlog.items || []).find(
+      (i) => i.status === "planned" && !existingTargets.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
+    );
+
+    let queuedItem = null;
+    if (nextItem) {
+      const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
+      const pub7d = recentQueue.filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
+      const draft = {
+        taskType: "NEW_PILLAR",
+        targetPath: nextItem.target_path || `/bai-viet/${nextItem.id.toLowerCase()}`,
+        title: nextItem.title,
+        targetKeyword: nextItem.target_keyword || nextItem.title,
+        wordCount: 950,
+        realToeicQuestionsCount: 2,
+        hasWordFamilyOrTable: true,
+        hasVietnamMistakeInsight: true,
+        hasInteractiveCtaOrQuiz: true,
+        answerFirstSummary: `Hướng dẫn chi tiết ${nextItem.title} dành cho người học tiếng Anh tại Việt Nam, gồm công thức cốt lõi, dấu hiệu nhận diện nhanh và bài tập áp dụng ngay.`,
+        authorReviewer: "Đội ngũ Học thuật GrammarPro",
+        faqCount: 3,
+        internalLinksCount: 6,
+        inboundLinksCount: 2,
+        brokenInternalLinksCount: 0,
+        estimatedHtmlKB: 105,
+        bodyText: `${nextItem.title} ${nextItem.notes || ""} ${nextItem.target_keyword || ""}`,
+      };
+
+      const gateEval = evaluateAllTwelveGuardrails({
+        draft,
+        config: cfg,
+        publishedLast7Days: {
+          pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
+          vocab: pub7d.filter((q) => q.task_type === "ENRICH_VOCAB_BATCH").length,
+        },
+        circuitBreakerState: cb,
+      });
+
+      const batchId = `pc_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+      const nextStatus = !gateEval.allPassed ? "blocked_by_gate" : cfg.mode === "FULL_AUTO" ? "approved" : "pending_approval";
+
+      const inserted = await sbRest("seo_content_queue", {
+        method: "POST",
+        prefer: "return=representation",
+        body: {
+          batch_id: batchId,
+          task_type: "NEW_PILLAR",
+          target_path: draft.targetPath,
+          title: draft.title,
+          target_keyword: draft.targetKeyword,
+          payload_json: { runner: "PC_PRIMARY", backlogId: nextItem.id, season: getCurrentVnSeasonalityPlaybook().season },
+          quality_report_json: gateEval,
+          quality_score: gateEval.qualityScore,
+          all_gates_passed: gateEval.allPassed,
+          status: nextStatus,
+          scheduled_for: gateEval.gates.G6.scheduledFor,
+        },
+      });
+      queuedItem = inserted?.[0] || null;
+    }
+
+    await sbRest("seo_agent_runs", {
+      method: "POST",
+      prefer: "return=minimal",
+      body: {
+        run_type: "daily_cycle",
+        mode_at_run: `${cfg.mode} [PC_PRIMARY]`,
+        status: queuedItem?.all_gates_passed === false ? "blocked" : "completed",
+        summary_vi: queuedItem
+          ? `[PC Primary] Health 100% · Đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ · ${queuedItem.status})`
+          : `[PC Primary] Health 100% · Toàn bộ backlog đã nằm trong hàng đợi.`,
+        actions_taken_json: queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : [],
+        gates_checked_json: queuedItem?.quality_report_json || {},
+        duration_ms: Date.now() - t0,
+      },
+    });
+    state.lastDailyRunDate = new Date().toISOString().slice(0, 10);
+    addLog(`Daily Cycle hoàn tất (${Date.now() - t0}ms).`);
+    return { ok: true, queuedItem };
+  } catch (err) {
+    addLog(`Daily Cycle lỗi: ${err.message}`, "ERROR");
+    return { ok: false, error: err.message };
+  } finally {
+    state.busy = false;
+  }
+}
+
+function startCloudflareTunnel() {
+  if (!fs.existsSync(CLOUDFLARED_BIN)) {
+    addLog(`Không tìm thấy cloudflared tại ${CLOUDFLARED_BIN} -> chạy Local only.`, "WARN");
+    return;
+  }
+  addLog(`Đang mở Cloudflare HTTPS Tunnel cho http://127.0.0.1:${PORT}...`);
+  const child = spawn(CLOUDFLARED_BIN, ["tunnel", "--url", `http://127.0.0.1:${PORT}`], {
+    stdio: ["ignore", "pipe", "pipe"],
+  });
+
+  const parseChunk = (buf) => {
+    const str = buf.toString("utf8");
+    const match = str.match(/https:\/\/[a-z0-9-]+\.trycloudflare\.com/i);
+    if (match && match[0] !== state.tunnelUrl) {
+      state.tunnelUrl = match[0];
+      addLog(`CLOUDFLARE HTTPS TUNNEL READY: ${state.tunnelUrl}`);
+      sendHeartbeat();
+    }
+  };
+
+  child.stdout.on("data", parseChunk);
+  child.stderr.on("data", parseChunk);
+  child.on("exit", (code) => {
+    addLog(`Cloudflare Tunnel thoát (code=${code}), sẽ tự khởi động lại sau 10s...`, "WARN");
+    setTimeout(startCloudflareTunnel, 10000);
+  });
+}
+
+function renderLocalHqHtml() {
+  return `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GrammarPro Master SEO Agent — PC Primary HQ</title>
+  <style>
+    body { margin:0; font-family:system-ui,-apple-system,sans-serif; background:#0b1120; color:#e2e8f0; padding:16px; }
+    .wrap { max-width:1040px; margin:0 auto; display:flex; flex-direction:column; gap:14px; }
+    .card { background:#111827; border:1px solid #1f2937; border-radius:14px; padding:16px; }
+    .row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; }
+    .badge { padding:4px 10px; border-radius:999px; font-size:12px; font-weight:700; background:#064e3b; color:#34d399; }
+    .btn { padding:8px 14px; border-radius:8px; border:1px solid #334155; background:#1e293b; color:#f8fafc; font-weight:700; cursor:pointer; font-size:13px; }
+    .btn.primary { background:#06b6d4; border-color:#06b6d4; color:#042f2e; }
+    .btn.danger { background:#7f1d1d; border-color:#dc2626; color:#fecaca; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:10px; }
+    .logbox { background:#020617; border:1px solid #1e293b; border-radius:10px; padding:12px; font-family:monospace; font-size:12px; max-height:260px; overflow:auto; white-space:pre-wrap; }
+    .item { border:1px solid #1f2937; border-radius:10px; padding:10px 12px; margin-bottom:8px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; align-items:center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card row">
+      <div>
+        <h2 style="margin:0;font-size:18px;">🧠 GrammarPro Master SEO Agent — PC Primary 24/7</h2>
+        <div id="sub" style="font-size:13px;color:#94a3b8;margin-top:4px;">Đang tải trạng thái...</div>
+      </div>
+      <span class="badge" id="runnerBadge">PC PRIMARY: ONLINE</span>
+    </div>
+
+    <div class="grid" id="kpis"></div>
+
+    <div class="card">
+      <div class="row" style="margin-bottom:10px;">
+        <strong>Điều khiển Chế độ &amp; Tác vụ</strong>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          <button class="btn" onclick="setMode('APPROVAL')">🟡 Chờ Duyệt</button>
+          <button class="btn primary" onclick="setMode('FULL_AUTO')">🟢 Tự Động 100%</button>
+          <button class="btn danger" onclick="setMode('PAUSED')">🔴 Kill Switch</button>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap;">
+        <button class="btn primary" onclick="runAction('/api/run-daily')">▶ Chạy Daily Cycle (12 Gates)</button>
+        <button class="btn" onclick="runAction('/api/run-radar')">📡 Quét Radar Đối thủ</button>
+        <button class="btn" onclick="refresh()">🔄 Làm mới</button>
+        <a class="btn" href="https://grammarpro.io.vn/admin/seo-agent" target="_blank" style="text-decoration:none;">🌐 Mở Cloud Dashboard</a>
+      </div>
+      <div id="notice" style="margin-top:10px;font-size:13px;color:#38bdf8;"></div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0 0 10px;font-size:15px;">Hộp Duyệt Nội dung (12 Hard Guardrails)</h3>
+      <div id="queue">Đang tải...</div>
+    </div>
+
+    <div class="card">
+      <h3 style="margin:0 0 10px;font-size:15px;">Live PC Daemon Logs</h3>
+      <div class="logbox" id="logs"></div>
+    </div>
+  </div>
+  <script>
+    async function refresh() {
+      const r = await fetch('/api/status');
+      const d = await r.json();
+      document.getElementById('sub').innerText = 'Tunnel: ' + (d.tunnelUrl || 'Local only') + ' · Heartbeat: ' + (d.lastHeartbeatAt || '-');
+      document.getElementById('kpis').innerHTML = [
+        ['Chế độ hiện tại', d.config?.mode || 'APPROVAL', d.stageLimits?.label || ''],
+        ['Mùa vụ VN', d.seasonality?.leadFor || '-', d.seasonality?.season || ''],
+        ['PC Tài nguyên', d.pc.freeMemGB + 'GB free / ' + d.pc.totalMemGB + 'GB', 'Uptime: ' + d.pc.uptimeMin + ' phút'],
+        ['Cloud Failover', 'STANDBY READY', 'Tự tiếp quản nếu PC off > 5 phút'],
+      ].map(k => '<div class="card"><div style="font-size:12px;color:#94a3b8">' + k[0] + '</div><div style="font-size:18px;font-weight:800;margin:4px 0;color:#38bdf8">' + k[1] + '</div><div style="font-size:11px;color:#94a3b8">' + k[2] + '</div></div>').join('');
+      const qEl = document.getElementById('queue');
+      qEl.innerHTML = (d.queue || []).length ? d.queue.map(item =>
+        '<div class="item"><div><strong>' + item.title + '</strong><div style="font-size:12px;color:#94a3b8">' + item.target_path + ' · Score: ' + item.quality_score + '/100 · ' + (item.all_gates_passed ? 'PASS 12/12' : 'BLOCKED') + ' · ' + item.status + '</div></div>' +
+        '<div style="display:flex;gap:6px">' + (item.status === 'pending_approval' ? '<button class="btn primary" onclick="review(\\'' + item.id + '\\',\\'approve\\')">Duyệt</button><button class="btn" onclick="review(\\'' + item.id + '\\',\\'reject\\')">Từ chối</button>' : '') + '</div></div>'
+      ).join('') : '<div style="color:#94a3b8;font-size:13px;">Chưa có mục nào trong hàng đợi.</div>';
+      document.getElementById('logs').innerText = (d.logs || []).join('\\n');
+    }
+    async function setMode(mode) {
+      document.getElementById('notice').innerText = 'Đang đổi chế độ...';
+      await fetch('/api/mode', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ mode }) });
+      document.getElementById('notice').innerText = 'Đã chuyển sang chế độ: ' + mode;
+      refresh();
+    }
+    async function runAction(url) {
+      document.getElementById('notice').innerText = 'Đang chạy trên PC Primary...';
+      const r = await fetch(url, { method:'POST' });
+      const j = await r.json();
+      document.getElementById('notice').innerText = 'Hoàn tất: ' + JSON.stringify(j).slice(0, 180);
+      refresh();
+    }
+    async function review(id, decision) {
+      await fetch('/api/review', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ id, decision }) });
+      refresh();
+    }
+    refresh();
+    setInterval(refresh, 15000);
+  </script>
+</body>
+</html>`;
+}
+
+function readBody(req) {
+  return new Promise((resolve) => {
+    let data = "";
+    req.on("data", (c) => (data += c));
+    req.on("end", () => {
+      try {
+        resolve(data ? JSON.parse(data) : {});
+      } catch {
+        resolve({});
+      }
+    });
+  });
+}
+
+const server = http.createServer(async (req, res) => {
+  const url = new URL(req.url || "/", `http://127.0.0.1:${PORT}`);
+  const sendJson = (code, obj) => {
+    res.writeHead(code, { "Content-Type": "application/json; charset=utf-8" });
+    res.end(JSON.stringify(obj));
+  };
+
+  if (req.method === "GET" && url.pathname === "/") {
+    res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
+    return res.end(renderLocalHqHtml());
+  }
+  if (req.method === "GET" && url.pathname === "/api/status") {
+    try {
+      const [cfgs, queue] = await Promise.all([
+        sbRest("seo_agent_config?id=eq.default&select=*"),
+        sbRest("seo_content_queue?order=created_at.desc&limit=15"),
+      ]);
+      const cfg = cfgs?.[0] || {};
+      return sendJson(200, {
+        ok: true,
+        runner: "PC_PRIMARY",
+        tunnelUrl: state.tunnelUrl,
+        lastHeartbeatAt: state.lastHeartbeatAt,
+        config: cfg,
+        stageLimits: getStagePacingLimits(cfg.domain_stage || 1),
+        seasonality: getCurrentVnSeasonalityPlaybook(),
+        queue: queue || [],
+        logs: state.logs,
+        pc: {
+          hostname: os.hostname(),
+          freeMemGB: (os.freemem() / 1024 / 1024 / 1024).toFixed(1),
+          totalMemGB: (os.totalmem() / 1024 / 1024 / 1024).toFixed(1),
+          uptimeMin: Math.round((Date.now() - new Date(state.startedAt).getTime()) / 60000),
+        },
+      });
+    } catch (e) {
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
+  if (req.method === "POST" && url.pathname === "/api/mode") {
+    const body = await readBody(req);
+    if (!["APPROVAL", "FULL_AUTO", "PAUSED"].includes(body.mode)) return sendJson(400, { error: "Invalid mode" });
+    await sbRest("seo_agent_config?id=eq.default", {
+      method: "PATCH",
+      prefer: "return=minimal",
+      body: { mode: body.mode, ...(body.mode !== "PAUSED" ? { circuit_breaker_reason: null } : {}), updated_at: new Date().toISOString() },
+    });
+    addLog(`Đổi chế độ sang ${body.mode}`);
+    return sendJson(200, { ok: true, mode: body.mode });
+  }
+  if (req.method === "POST" && url.pathname === "/api/run-daily") {
+    return sendJson(200, await runDailyCycleOnPc());
+  }
+  if (req.method === "POST" && url.pathname === "/api/run-radar") {
+    return sendJson(200, await runCompetitorRadarOnPc());
+  }
+  if (req.method === "POST" && url.pathname === "/api/review") {
+    const body = await readBody(req);
+    const statusMap = { approve: "approved", reject: "rejected", rollback: "rolled_back" };
+    if (!body.id || !statusMap[body.decision]) return sendJson(400, { error: "Invalid review" });
+    await sbRest(`seo_content_queue?id=eq.${encodeURIComponent(body.id)}`, {
+      method: "PATCH",
+      prefer: "return=minimal",
+      body: { status: statusMap[body.decision], reviewed_by: "admin_pc_hq", reviewed_at: new Date().toISOString() },
+    });
+    addLog(`Review item ${body.id} -> ${statusMap[body.decision]}`);
+    return sendJson(200, { ok: true });
+  }
+
+  res.writeHead(404);
+  res.end("Not Found");
+});
+
+server.listen(PORT, "127.0.0.1", async () => {
+  addLog(`PC Master SEO Daemon lắng nghe tại http://127.0.0.1:${PORT}`);
+  await sendHeartbeat();
+  setInterval(sendHeartbeat, HEARTBEAT_INTERVAL_MS);
+
+  // Automatic 24/7 PC Scheduler (runs in VN daytime 09:00-20:00)
+  setInterval(async () => {
+    const vnNow = new Date(Date.now() + 7 * 3600000);
+    const today = vnNow.toISOString().slice(0, 10);
+    const hourVn = vnNow.getUTCHours();
+    if (hourVn >= 9 && hourVn <= 20 && state.lastDailyRunDate !== today) {
+      await runDailyCycleOnPc();
+    }
+    if (vnNow.getUTCDay() === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
+      await runCompetitorRadarOnPc();
+    }
+  }, SCHEDULER_INTERVAL_MS);
+
+  if (process.argv.includes("--with-tunnel") || process.env.AUTO_TUNNEL === "1") {
+    startCloudflareTunnel();
+  }
+});

@@ -7,6 +7,10 @@
     {
       "path": "/api/health?deep=1",
       "schedule": "0 2 */3 * *"
+    },
+    {
+      "path": "/api/cron/seo-agent",
+      "schedule": "0 4 * * *"
     }
   ]
 }

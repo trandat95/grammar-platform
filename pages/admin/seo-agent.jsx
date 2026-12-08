@@ -181,6 +181,11 @@ export default function AdminSeoAgentDashboard() {
 
   const memory = data?.memory || {};
   const brainConfig = data?.brainConfig || { mode: "APPROVAL", domain_stage: 1, max_pillars_per_week: 2, max_vocab_releases_per_week: 20, approved_burnin_count: 0 };
+  const pcHeartbeatAgeMs = brainConfig.pc_heartbeat_at
+    ? Date.now() - new Date(brainConfig.pc_heartbeat_at).getTime()
+    : Infinity;
+  const pcOnline = Number.isFinite(pcHeartbeatAgeMs) && pcHeartbeatAgeMs < 5 * 60 * 1000;
+  const pcTunnelUrl = brainConfig.pc_tunnel_url || "";
   const stageLimits = data?.stageLimits || { label: "Stage 1" };
   const seasonality = data?.seasonalityPlaybook || {};
   const contentQueue = data?.contentQueue || [];
@@ -235,6 +240,15 @@ export default function AdminSeoAgentDashboard() {
                       : brainConfig.mode === "PAUSED"
                       ? "MODE: TẠM DỪNG (KILL SWITCH)"
                       : "MODE: CHỜ DUYỆT (APPROVAL)"}
+                  </span>
+                  <span
+                    style={{
+                      ...badgeStyle,
+                      color: pcOnline ? "var(--ds-success)" : "var(--ds-warning)",
+                      borderColor: pcOnline ? "var(--ds-success)" : "var(--ds-warning)",
+                    }}
+                  >
+                    {pcOnline ? "PC PRIMARY: ONLINE" : "CLOUD STANDBY"}
                   </span>
                 </div>
                 <p style={{ margin: "0.2rem 0 0", fontSize: "0.84rem", color: "var(--ds-text-secondary)" }}>
@@ -376,6 +390,54 @@ export default function AdminSeoAgentDashboard() {
               {/* TAB BRAIN: MASTER SEO DIRECTOR 24/7 COMMAND CENTER */}
               {activeTab === "brain" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.15rem" }}>
+                  {/* Active-Passive Failover Status Bar (PC Primary 24/7 + Cloud Standby + Cloudflare HTTPS Tunnel) */}
+                  <div
+                    style={{
+                      ...cardStyle,
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      flexWrap: "wrap",
+                      gap: "0.85rem",
+                      borderColor: pcOnline ? "var(--ds-success)" : "var(--ds-warning)",
+                    }}
+                  >
+                    <div style={{ display: "flex", flexDirection: "column", gap: "0.25rem" }}>
+                      <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+                        <strong style={{ fontSize: "0.95rem", color: pcOnline ? "var(--ds-success)" : "var(--ds-warning)" }}>
+                          {pcOnline
+                            ? "PC PRIMARY: ONLINE — Máy tính đang làm Trưởng phòng SEO 24/7"
+                            : "CLOUD STANDBY: ACTIVE — PC đang tắt (Cloud tự động trực thay)"}
+                        </strong>
+                        <span style={badgeStyle}>
+                          Runner: {brainConfig.active_runner || (pcOnline ? "PC_PRIMARY" : "CLOUD_STANDBY")}
+                        </span>
+                      </div>
+                      <div style={{ fontSize: "0.8rem", color: "var(--ds-text-secondary)" }}>
+                        {brainConfig.pc_heartbeat_at
+                          ? `Heartbeat gần nhất: ${formatDate(brainConfig.pc_heartbeat_at)} · Ngưỡng Cloud tự nhảy vào: PC tắt ≥ 5 phút (Chống chạy trùng 100%).`
+                          : "Chưa nhận tín hiệu từ PC. Chạy file start_seo_master_pc.bat trên Windows để bật PC Primary + Tunnel HTTPS."}
+                      </div>
+                    </div>
+                    <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", alignItems: "center" }}>
+                      {pcOnline && pcTunnelUrl ? (
+                        <a
+                          href={pcTunnelUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="ds-focusable"
+                          style={{ ...primaryBtnStyle, textDecoration: "none", display: "inline-flex", alignItems: "center", gap: "0.35rem" }}
+                        >
+                          Mở PC HQ Tunnel (HTTPS) ↗
+                        </a>
+                      ) : (
+                        <span style={{ fontSize: "0.8rem", color: "var(--ds-text-secondary)" }}>
+                          Tunnel HTTPS đang chờ PC kết nối
+                        </span>
+                      )}
+                    </div>
+                  </div>
+
                   {/* 3-Mode Command Bar + Pacing + Seasonality */}
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
                     <div style={cardStyle}>

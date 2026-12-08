@@ -1,0 +1,17 @@
+name: Master SEO Agent — Cloud Standby Failover (24/7)
+
+on:
+  schedule:
+    # Runs daily at 03:30 UTC (10:30 AM Vietnam time) — auto-skips if PC Primary heartbeat is < 5m old!
+    - cron: '30 3 * * *'
+  workflow_dispatch:
+
+jobs:
+  cloud-standby-check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Cloud Standby Failover Check
+        run: |
+          curl -fsS -X POST "https://grammarpro.io.vn/api/cron/seo-agent" \
+            -H "Authorization: Bearer ${{ secrets.CRON_SECRET }}" \
+            -H "Content-Type: application/json"
