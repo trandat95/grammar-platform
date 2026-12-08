@@ -1,0 +1,109 @@
+# 🧠 MASTER SEO AGENT 24/7 — KIẾN TRÚC BỘ NÃO & 10 LỚP KHÓA CHỐNG GOOGLE SPAM (SPEC v2.0)
+
+> **Sản phẩm:** GrammarPro (`https://grammarpro.io.vn`)
+> **Mục tiêu:** Vận hành bền bỉ **24/7 năm này qua năm khác** với 2 chế độ (`🟡 Chờ Duyệt` ↔ `🟢 Tự Động 100%`), tối đa hóa Organic Traffic (Google, Bing, Cốc Cốc, AI Overviews / ChatGPT Search) → chuyển đổi sang **200 phút VIP & VietQR**, tuyệt đối **KHÔNG dính bất kỳ án phạt Google nào (hiện tại 2026 & tương lai 2027–2030)**.
+> **Ngày lập Spec:** 08/12/2026 (100% dựa trên số liệu thực tế của `grammar-platform`).
+
+---
+
+## 1. KIỂM KÊ TÀI SẢN DỮ LIỆU THẬT (REAL PRODUCT INVENTORY — 08/12/2026)
+
+Master SEO Agent **KHÔNG bịa nội dung AI rỗng**, mà khai thác mỏ dữ liệu độc bản đang nằm sẵn trong hệ thống:
+
+| Tài sản thật trong `grammar-platform` | Tổng kho hiện có | Đang mở trên `sitemap.xml` | Tiềm năng mở rộng an toàn (Information Gain cao) |
+|---|---:|---:|---|
+| **Từ vựng TOEIC (`flashcards_lite.json`)** | **`1.919` từ** | `200` từ | • **Tier 1 Gold (`1.135` từ):** khớp **`≥ 2` câu TOEIC thật** trong kho `2.371` câu → ưu tiên mở dần theo Drip-Feed!<br>• **Tier 2 Silver (`401` từ):** khớp `1` câu TOEIC thật → mở sau Tier 1.<br>• **Tier 3 Hold (`383` từ):** chưa khớp câu TOEIC thật → **giữ `noindex`** cho đến khi có ví dụ thật. |
+| **Ngân hàng câu TOEIC + X-Ray (`ets_toeic_ai_grammar_master.json`)** | **`2.371` câu Part 5/6** | Chưa nhúng vào trang từ vựng | Nhúng **2–3 câu TOEIC thật + giải thích X-Ray rút gọn** vào mỗi trang `/tu-vung-toeic/[slug]` → nâng độ sâu từ `390` từ lên **`750–900` từ độc bản**! |
+| **Bài học Ngữ pháp (`preview_data.json`)** | **`53` bài** | `53` bài | Đã mở 100% → Agent định kỳ làm mới, bổ sung FAQ & Answer-First Box cho GEO. |
+| **Đề thi Mô phỏng (`/de-thi-toeic`)** | **`40` đề** | `40` đề | Mở thêm cụm **`/de-thi-toeic/[slug]/dap-an`** (40 trang, rải 4–5 trang/tuần) đánh từ khóa *"đáp án & giải chi tiết đề..."*. |
+| **Cặp từ & Cấu trúc dễ nhầm (`/phan-biet`)** | `0` *(mới có 1 blog)* | `0` | Xây cụm mới **`100–150` trang `/phan-biet/[slug]`** (`although vs despite`, `other vs another`, `affect vs effect`...) liên kết chéo với `/tu-vung-toeic` & `/ngu-phap`. |
+| **Pillar Blog (`data/seo/blog_posts.json`)** | **`5` bài** | `5` bài | Đăng rải rác **1–2 bài sâu/tuần** (≥ 1.200 từ) theo `CONTENT_BACKLOG.json`. |
+| **Dữ liệu Traffic thật (Turso 5GB)** | Live 24/7 | — | Agent tự đọc lượt truy cập thật từ `google.com`, `bing.com`, `coccoc.com` vào từng URL để đo hiệu quả & quyết định sửa bài yếu! |
+
+---
+
+## 2. KIẾN TRÚC BỘ NÃO AGENT 24/7 (DATABASE + WORKER + DASHBOARD)
+
+### 2.1. 5 Bảng Trạng thái Bộ Não (Supabase — RLS Admin-only)
+1. **`seo_agent_config`** *(1 dòng cấu hình trung tâm)*:
+   - `mode`: `'APPROVAL' | 'FULL_AUTO' | 'PAUSED'` (Kill Switch tức thì)
+   - `domain_stage`: `1 | 2 | 3 | 4` (tự động nâng cấp theo Organic Clicks/30 ngày từ Turso)
+   - `max_pillars_per_week` (mặc định `2`), `max_vocab_releases_per_week` (mặc định `20`), `max_updates_per_week` (mặc định `5`)
+   - `min_word_count` (`700`), `min_quality_score` (`75`), `max_similarity_ratio` (`0.35`)
+   - `competitors`: `["toituhoctiengtrung.com", ...]`
+   - `circuit_breaker_reason`: `text | null`
+2. **`seo_url_registry`** *(Sổ cái mọi URL SEO của `grammarpro.io.vn`)*:
+   - `path` (PK), `cluster` (`vocab | grammar | exam | blog | compare | answer_key`), `tier` (`gold | silver | hold`), `status` (`queued | draft | published | noindex | pruned`), `content_sha256`, `honest_lastmod`, `word_count`, `quality_score`, `internal_links_count`, `organic_clicks_30d`, `last_audited_at`.
+3. **`seo_content_queue`** *(Hàng đợi bài viết / đợt mở rộng chờ duyệt hoặc tự đăng)*:
+   - `id`, `task_type` (`NEW_PILLAR | ENRICH_VOCAB_BATCH | NEW_COMPARE_PAGE | REFRESH_OLD_PAGE | EXAM_ANSWER_KEY`), `target_path`, `title`, `target_keyword`, `payload_json`, `quality_report_json` (điểm 10 lớp khóa cứng), `status` (`pending_approval | approved | published | rejected | blocked_by_gate`), `scheduled_for` (có jitter ngẫu nhiên), `reviewed_by`, `created_at`.
+4. **`seo_competitor_snapshots`** *(Radar Đối thủ hàng tuần)*:
+   - `domain`, `snapshot_date`, `total_sitemap_urls`, `cluster_breakdown_json`, `delta_urls_vs_last_week`, `new_clusters_detected`.
+5. **`seo_agent_runs`** *(Nhật ký hoạt động 365 ngày)*:
+   - `run_id`, `run_type` (`daily_cycle | weekly_radar | quarterly_prune | manual`), `status`, `actions_taken_json`, `gates_checked_json`, `circuit_breaker_triggered`, `duration_ms`, `created_at`.
+
+### 2.2. Cách chạy 24/7 Quanh Năm (0đ · Không cần bật máy tính)
+* **Daily Cycle (Vercel Cron / GitHub Actions chạy mỗi ngày 1 lần vào khung giờ jitter):**
+  1. Kiểm tra `seo_agent_config.mode !== 'PAUSED'`.
+  2. Chạy **Live Health Check** + kiểm tra **Circuit Breaker (G10)** bằng số liệu Organic Traffic 14 ngày từ **Turso**.
+  3. Kiểm tra hạn mức **Pacing Governor (G3)** tuần này còn slot không → nếu còn và hôm nay rơi vào ngày hoạt động theo **Human Jitter (G6)**:
+     - Ưu tiên 1: Làm giàu & mở **3–5 trang Tier-1 Gold Vocab** (nhúng 2–3 câu TOEIC thật từ `2.371` câu) hoặc **1 trang `/phan-biet`** hoặc **1 bài Pillar**.
+     - Chạy toàn bộ **10 lớp khóa cứng (`G1–G10`)** → chấm điểm `quality_score`.
+     - Nếu `mode === 'APPROVAL'`: đưa vào `seo_content_queue` (`pending_approval`) để bạn xem trước & bấm **`[Duyệt & Đăng]`** trên `/admin/seo-agent`.
+     - Nếu `mode === 'FULL_AUTO'` và **10/10 Gate PASS**: tự xuất bản (`published`), cập nhật `honest_lastmod`, trigger Next.js **ISR Revalidate** (lên web sau 60s không cần rebuild!), và ping **IndexNow**.
+* **Weekly Competitor Radar (Chủ nhật hàng tuần):**
+  - Tự quét `sitemap.xml` của các đối thủ (`toituhoctiengtrung.com` & các site TOEIC VN), tính `delta_urls` theo từng cụm, phát hiện cụm mới & đề xuất vào `CONTENT_BACKLOG`.
+* **Quarterly Content Pruning (Ngày 1 đầu mỗi quý):**
+  - Rà toàn bộ URL đã đăng > 90 ngày nhưng có `organic_clicks_30d === 0` trên Turso → tự tạo task `REFRESH_OLD_PAGE` (viết sâu hơn / đổi Title) hoặc đề xuất `noindex` để bảo vệ **Sitewide Quality Signal**.
+
+---
+
+## 3. CHI TIẾT KỸ THUẬT 10 LỚP KHÓA CỨNG (EXACT FORMULAS & BLOCK CODES)
+
+Mọi bài viết / trang mới đều đi qua hàm `evaluateAllTenGuardrails(draft, registry, tursoStats)` — chỉ cần **1 Gate trả `BLOCK_*`**, Agent **TUYỆT ĐỐI KHÔNG ĐƯỢC XUẤT BẢN** (kể cả ở chế độ `FULL_AUTO`):
+
+| Gate | Tên kỹ thuật | Công thức / Thuật toán chính xác | Ngưỡng PASS | Mã chặn khi vi phạm |
+|---|---|---|---|---|
+| **G1** | **Information Gain Score** | `score = (realToeicQs * 15, max 30) + (wordCount >= 700 ? 25 : 0) + (hasWordFamily ? 15 : 0) + (hasVietnamMistakeInsight ? 15 : 0) + (hasInteractiveCtaOrQuiz ? 15 : 0)` | **`score >= 75 / 100`** | `BLOCK_LOW_INFORMATION_GAIN` |
+| **G2** | **Trigram Similarity Dedup** | Tính Jaccard 3-gram giữa `draft.bodyText` và toàn bộ trang cùng `cluster` trong `seo_url_registry` (loại bỏ boilerplate header/footer). | **`maxSimilarity < 0.35`** | `BLOCK_SCALED_DUPLICATE` |
+| **G3** | **Index Budget Governor** | Đếm số URL `published` trong 7 ngày gần nhất theo `domain_stage`:<br>• Stage 1 (`<500` organic/30d): `≤ 2` Pillar & `≤ 20` Vocab/tuần.<br>• Stage 2 (`500–2k`): `≤ 2` Pillar & `≤ 35` Vocab/tuần.<br>• Stage 3 (`2k–10k`): `≤ 3` Pillar & `≤ 60` Vocab/tuần.<br>• Stage 4 (`>10k`): `≤ 4` Pillar & `≤ 100` Vocab/tuần. | **Trong hạn mức tuần** | `HOLD_PACING_LIMIT_REACHED` |
+| **G4** | **Cannibalization Guard** | Chuẩn hóa `target_keyword` (bỏ dấu, lowercase) → tính bigram overlap với toàn bộ `title` + `target_keyword` đã đăng trong `seo_url_registry`. | **`overlap < 0.70`** *(nếu ≥ 0.70 → tự đổi sang `REFRESH_OLD_PAGE`)* | `BLOCK_CANNIBALIZATION` |
+| **G5** | **Honest `lastmod` SHA-256** | Tính `newHash = sha256(canonicalBodyText)`. So sánh với `seo_url_registry.content_sha256`. Chỉ cập nhật `honest_lastmod = today` khi `newHash !== oldHash`. | **Hash khác thật sự mới đổi ngày** | *(Tự động giữ ngày cũ)* |
+| **G6** | **Human Jitter Scheduler** | Dùng hash ngày + seed tuần để chọn ngẫu nhiên 3–5 ngày hoạt động/tuần & khung giờ `08:15–20:45 UTC+7`. Tự động dành ít nhất **1 tuần/tháng** chỉ làm `REFRESH_OLD_PAGE` (không tạo URL mới). | **Không trùng nhịp robot cố định** | `HOLD_JITTER_WINDOW` |
+| **G7** | **E-E-A-T & GEO Validator** | Kiểm tra bắt buộc có: (1) `answer_first_summary` (`40–70` từ), (2) `author_reviewer` (*Đội ngũ Học thuật GrammarPro*), (3) `≥ 2` cặp FAQ cho `FAQPage` JSON-LD, (4) `≥ 5` internal links nội bộ hợp lệ (trỏ về `/ngu-phap`, `/tu-vung-toeic`, `/cong-cu/phan-tich-cau`, `/de-thi-toeic`). | **Đủ 4/4 thành phần** | `BLOCK_MISSING_EEAT_GEO` |
+| **G8** | **IP Hygiene Hard Gate** | Quét toàn bộ Title, Slug, Meta, Body, JSON-LD bằng bộ regex từ `scripts/validate-seo-hygiene.mjs` (cấm tuyệt đối tên tác giả giáo trình & tên tổ chức khảo thí bản quyền). | **`0 violations`** | `BLOCK_IP_HYGIENE_VIOLATION` |
+| **G9** | **No-Cloaking & Mobile UX Gate** | Kiểm tra response trả về cho `Googlebot UA` vs `Chrome Mobile UA` có tỷ lệ khác biệt độ dài text `< 2%` và không có `autoOpenPaywallOnLoad`. | **Diff `< 2%` · 0 Intrusive Popup** | `BLOCK_CLOAKING_RISK` |
+| **G10** | **Circuit Breaker (Auto-Pause)** | Trước mỗi lần xuất bản, kiểm tra:<br>1. `audit-live-seo` có trang nào `status >= 400` hoặc mất `canonical`/`H1`?<br>2. Organic traffic từ Google (Turso) 14 ngày gần nhất giảm **> 30%** so với 14 ngày trước đó?<br>3. Tỷ lệ bài bị Admin `rejected` trong 10 bài gần nhất **> 40%**? | **0 điều kiện kích hoạt** | **`AUTO_PAUSE_CIRCUIT_BREAKER`** |
+
+---
+
+## 4. DASHBOARD GIÁM SÁT HÀNG NGÀY (`/admin/seo-agent` v2)
+
+Nâng cấp trực tiếp trên trang `/admin/seo-agent` bạn đang có thành **Trung tâm Chỉ huy 5 Khu vực**:
+1. **Thanh Điều khiển Trạng thái (Command Bar):**
+   - Nút gạt 3 trạng thái: **`🟡 Chờ Duyệt (Approval)`** | **`🟢 Tự Động 100% (Full Auto)`** | **`🔴 Tạm Dừng (Kill Switch)`**.
+   - Hiển thị: `Domain Stage (1–4)`, `Quota tuần này (VD: 1/2 Pillar · 12/20 Vocab)`, `Lần chạy gần nhất`, `Lần chạy kế tiếp`, và đèn trạng thái **Circuit Breaker (10/10 Gates Healthy)**.
+2. **Hộp Duyệt Nội dung (Review Queue):**
+   - Xem trước bản nháp, điểm `Information Gain (VD: 88/100)`, kết quả `10/10 Gates`, nút **`[Duyệt & Xuất bản ngay]`**, **`[Hẹn lịch Jitter]`**, **`[Từ chối]`**.
+3. **Biểu đồ Organic Traffic & Conversion (Đọc trực tiếp từ Turso):**
+   - Số lượt truy cập từ `google.com / bing / coccoc` theo tuần, Top 10 trang kéo organic tốt nhất, và danh sách trang **> 90 ngày = 0 click** cần tối ưu lại.
+4. **Radar Đối thủ (Competitor Radar):**
+   - Bảng theo dõi `toituhoctiengtrung.com` và các đối thủ TOEIC VN: tổng số URL tuần trước vs tuần này (`+delta`), cụm mới họ vừa mở.
+5. **Nhật ký 365 ngày (`seo_agent_runs`):**
+   - Mọi hành động Agent đã làm, lý do bị chặn (nếu có), thời gian chạy.
+
+---
+
+## 5. LỘ TRÌNH XÂY DỰNG 3 PHASE (AN TOÀN · CHẠY THẬT NGAY TỪ PHASE 1)
+
+* **Phase 1 (Nền tảng Bộ Não + 10 Gates + Dashboard 2 Mode + Fix `lastmod` thật):**
+  1. Migration Supabase `022_master_seo_agent_247.sql` (5 bảng + RLS Admin-only).
+  2. Thư viện `lib/seo-agent/guardrails-engine.js` cài đặt đầy đủ **10 lớp khóa cứng (`G1–G10`)** + unit test cho cả 10 Gate.
+  3. Fix `pages/sitemap.xml.js` dùng `honest_lastmod` thật theo từng URL (hết lỗi 330 URL chung 1 ngày).
+  4. Nâng cấp `/api/admin/seo-agent` + `/admin/seo-agent` có công tắc `APPROVAL / FULL_AUTO / PAUSED`, chỉnh Pacing, hộp Duyệt bài & Radar Đối thủ.
+* **Phase 2 (Mở rộng Kho Dữ liệu Độc bản + Worker 24/7):**
+  1. Nâng cấp `/tu-vung-toeic/[slug]` tự động nhúng **2–3 câu TOEIC thật + X-Ray rút gọn + Word Family + Answer-First Box + FAQ Schema** (tăng từ `390` từ → `750–900` từ cho **1.135 từ Tier-1 Gold**!).
+  2. Xây cụm **`/phan-biet/[slug]`** & **`/de-thi-toeic/[slug]/dap-an`**.
+  3. Bật **GitHub Actions Cron / Vercel Cron 24/7** chạy Daily Cycle (drip-feed 15–20 Gold Vocab/tuần) & Weekly Competitor Radar.
+* **Phase 3 (AI Pillar Writer + Feedback Loop Tự Học từ Turso):**
+  1. Tích hợp Gemini API sinh 1–2 bài Pillar sâu/tuần từ `CONTENT_BACKLOG` (đi qua 10/10 Gates).
+  2. Tự động đọc Organic Traffic từ Turso để nâng `domain_stage` và chạy Quarterly Content Pruning cho bài 0 click.
