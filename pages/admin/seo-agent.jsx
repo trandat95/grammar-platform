@@ -82,7 +82,7 @@ export default function AdminSeoAgentDashboard() {
   const [liveAuditOverride, setLiveAuditOverride] = useState(null);
   const [actionBusy, setActionBusy] = useState("");
   const [actionNotice, setActionNotice] = useState("");
-  const [activeTab, setActiveTab] = useState("overview"); // overview | revenue | backlog | proposals | memory | gsc
+  const [activeTab, setActiveTab] = useState("brain"); // brain | overview | revenue | backlog | proposals | memory | gsc
   const tokenRef = useRef("");
 
   const loadDashboard = async () => {
@@ -125,7 +125,7 @@ export default function AdminSeoAgentDashboard() {
     loadDashboard();
   }, []);
 
-  const triggerAdminAction = async (action) => {
+  const triggerAdminAction = async (action, extraPayload = {}) => {
     if (!tokenRef.current || actionBusy) return;
     setActionBusy(action);
     setActionNotice("");
@@ -136,7 +136,7 @@ export default function AdminSeoAgentDashboard() {
           "Content-Type": "application/json",
           Authorization: `Bearer ${tokenRef.current}`,
         },
-        body: JSON.stringify({ action }),
+        body: JSON.stringify({ action, ...extraPayload }),
       });
       const json = await res.json();
       if (!res.ok) {
@@ -148,6 +148,29 @@ export default function AdminSeoAgentDashboard() {
         );
       } else if (action === "ping_indexnow" && json.indexNow) {
         setActionNotice(json.indexNow.message);
+      } else if (action === "update_config") {
+        setActionNotice(`Đã cập nhật chế độ Master Agent: ${json.brainConfig?.mode || "OK"}.`);
+        await loadDashboard();
+      } else if (action === "run_competitor_radar") {
+        const msg = (json.scanned || []).map((s) => `${s.domain}: ${s.totalUrls ?? "lỗi"} URL (${s.delta >= 0 ? "+" : ""}${s.delta || 0})`).join(" · ");
+        setActionNotice(`Radar Đối thủ hoàn tất: ${msg}`);
+        await loadDashboard();
+      } else if (action === "run_daily_cycle") {
+        if (json.circuitBreakerTriggered) {
+          setActionNotice(`CIRCUIT BREAKER ĐÃ TẠM DỪNG AGENT: ${(json.reasons || []).join(" | ")}`);
+        } else if (json.paused) {
+          setActionNotice(json.message);
+        } else {
+          setActionNotice(
+            json.queuedItem
+              ? `Daily Cycle xong: Đã tạo đề xuất "${json.queuedItem.title}" (${json.queuedItem.quality_score}/100đ · ${json.queuedItem.status}).`
+              : `Daily Cycle xong: Health ${json.liveAudit?.health_score ?? 100}/100.`
+          );
+        }
+        await loadDashboard();
+      } else if (action === "review_queue_item") {
+        setActionNotice(`Đã cập nhật mục "${json.item?.title || ""}" sang trạng thái ${json.item?.status}.`);
+        await loadDashboard();
       }
     } catch {
       setActionNotice("Lỗi mạng khi gửi lệnh điều khiển.");
@@ -157,6 +180,13 @@ export default function AdminSeoAgentDashboard() {
   };
 
   const memory = data?.memory || {};
+  const brainConfig = data?.brainConfig || { mode: "APPROVAL", domain_stage: 1, max_pillars_per_week: 2, max_vocab_releases_per_week: 20, approved_burnin_count: 0 };
+  const stageLimits = data?.stageLimits || { label: "Stage 1" };
+  const seasonality = data?.seasonalityPlaybook || {};
+  const contentQueue = data?.contentQueue || [];
+  const competitorSnapshots = data?.competitorSnapshots || [];
+  const recentRuns = data?.recentRuns || [];
+  const tursoOrganic = data?.tursoOrganic || { organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
   const lastAudit = liveAuditOverride || memory.last_audit || {};
   const clusters = memory.site_inventory?.clusters || [];
   const backlogItems = [...(data?.backlog?.items || [])].sort(
@@ -199,7 +229,13 @@ export default function AdminSeoAgentDashboard() {
                   <h1 style={{ margin: 0, fontSize: "1.2rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
                     SEO Chief Command Center
                   </h1>
-                  <span style={badgeStyle}>LEVEL A · DUYỆT TRƯỚC KHI PUSH</span>
+                  <span style={badgeStyle}>
+                    {brainConfig.mode === "FULL_AUTO"
+                      ? "MODE: TỰ ĐỘNG 100% (12 GATES)"
+                      : brainConfig.mode === "PAUSED"
+                      ? "MODE: TẠM DỪNG (KILL SWITCH)"
+                      : "MODE: CHỜ DUYỆT (APPROVAL)"}
+                  </span>
                 </div>
                 <p style={{ margin: "0.2rem 0 0", fontSize: "0.84rem", color: "var(--ds-text-secondary)" }}>
                   Quét live Googlebot · Ping IndexNow · Phễu SEO → 200p Trial → VIP VietQR · Trí nhớ dài hạn
@@ -317,6 +353,7 @@ export default function AdminSeoAgentDashboard() {
               {/* Tabs */}
               <nav style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
                 {[
+                  ["brain", `Master Brain 24/7 (${contentQueue.filter((q) => q.status === "pending_approval").length} chờ duyệt)`],
                   ["overview", "Tổng quan & Sức khỏe Live"],
                   ["revenue", "Phễu SEO → VIP VietQR"],
                   ["backlog", `Kho Nội dung (${backlogItems.length})`],
@@ -335,6 +372,230 @@ export default function AdminSeoAgentDashboard() {
                   </button>
                 ))}
               </nav>
+
+              {/* TAB BRAIN: MASTER SEO DIRECTOR 24/7 COMMAND CENTER */}
+              {activeTab === "brain" && (
+                <div style={{ display: "flex", flexDirection: "column", gap: "1.15rem" }}>
+                  {/* 3-Mode Command Bar + Pacing + Seasonality */}
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.5rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Chế độ Vận hành 24/7 &amp; Phanh Khẩn Cấp
+                      </h2>
+                      <p style={{ margin: "0 0 0.85rem", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                        {stageLimits.label} · Burn-in đã duyệt: <strong>{brainConfig.approved_burnin_count || 0}/5</strong>
+                      </p>
+                      <div style={{ display: "flex", gap: "0.45rem", flexWrap: "wrap", marginBottom: "0.85rem" }}>
+                        {[
+                          { m: "APPROVAL", label: "Chờ Duyệt (Khuyên dùng)" },
+                          { m: "FULL_AUTO", label: "Tự Động 100%" },
+                          { m: "PAUSED", label: "Kill Switch (Dừng)" },
+                        ].map(({ m, label }) => (
+                          <button
+                            key={m}
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("update_config", { mode: m })}
+                            style={brainConfig.mode === m ? primaryBtnStyle : secondaryBtnStyle}
+                          >
+                            {label}
+                          </button>
+                        ))}
+                      </div>
+                      {brainConfig.circuit_breaker_reason && (
+                        <div style={{ padding: "0.65rem 0.8rem", borderRadius: "8px", border: "1px solid var(--ds-danger)", color: "var(--ds-danger)", fontSize: "0.8rem", fontWeight: 600 }}>
+                          Circuit Breaker: {brainConfig.circuit_breaker_reason}
+                        </div>
+                      )}
+                      <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", marginTop: "0.75rem" }}>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("run_daily_cycle")}
+                          style={primaryBtnStyle}
+                        >
+                          {actionBusy === "run_daily_cycle" ? "Đang chạy 12 Gates..." : "Chạy Daily Cycle (12 Gates)"}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("run_competitor_radar")}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "run_competitor_radar" ? "Đang quét đối thủ..." : "Quét Radar Đối thủ"}
+                        </button>
+                      </div>
+                    </div>
+
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.5rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Mùa vụ Thi cử VN &amp; Organic Turso (14 ngày)
+                      </h2>
+                      <div style={{ fontSize: "0.84rem", fontWeight: 700, color: "var(--ds-accent)", marginBottom: "0.25rem" }}>
+                        {seasonality.leadFor || "Lịch mùa vụ Việt Nam"}
+                      </div>
+                      <p style={{ margin: "0 0 0.75rem", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                        {seasonality.focusVi}
+                      </p>
+                      <div style={{ display: "flex", gap: "1.25rem", flexWrap: "wrap", fontSize: "0.82rem" }}>
+                        <div>
+                          <div style={{ color: "var(--ds-text-secondary)" }}>Organic 14 ngày</div>
+                          <strong style={{ fontSize: "1.15rem", color: "var(--ds-text-heading)" }}>
+                            {tursoOrganic.organicLast14d} khách
+                          </strong>{" "}
+                          <span style={{ color: "var(--ds-text-secondary)" }}>(trước: {tursoOrganic.organicPrev14d})</span>
+                        </div>
+                        <div>
+                          <div style={{ color: "var(--ds-text-secondary)" }}>Pacing hiện tại</div>
+                          <strong style={{ fontSize: "1.05rem", color: "var(--ds-text-heading)" }}>
+                            ≤ {brainConfig.max_pillars_per_week} Pillar · ≤ {brainConfig.max_vocab_releases_per_week} Vocab/tuần
+                          </strong>
+                        </div>
+                      </div>
+                      {(tursoOrganic.pogoAlerts || []).length > 0 && (
+                        <div style={{ marginTop: "0.7rem", fontSize: "0.78rem", color: "var(--ds-warning)", fontWeight: 600 }}>
+                          Pogo-Sticking Alert ({tursoOrganic.pogoAlerts.length} trang):{" "}
+                          {tursoOrganic.pogoAlerts.map((p) => `${p.path} (${p.bounceRate}% bounce, ${p.avgSec}s)`).join(", ")}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+
+                  {/* Review Queue */}
+                  <div style={cardStyle}>
+                    <h2 style={{ margin: "0 0 0.75rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                      Hộp Duyệt Nội dung &amp; Chấm điểm 12 Lớp Khóa Cứng ({contentQueue.length})
+                    </h2>
+                    {contentQueue.length === 0 ? (
+                      <p style={{ margin: 0, fontSize: "0.84rem", color: "var(--ds-text-secondary)" }}>
+                        Chưa có bản nháp nào trong hàng đợi. Bấm <strong>Chạy Daily Cycle (12 Gates)</strong> để Agent kiểm định mục tiếp theo trong Backlog!
+                      </p>
+                    ) : (
+                      <div style={{ display: "flex", flexDirection: "column", gap: "0.65rem" }}>
+                        {contentQueue.map((item) => (
+                          <div
+                            key={item.id}
+                            style={{
+                              padding: "0.85rem 1rem",
+                              borderRadius: "10px",
+                              border: "1px solid var(--ds-card-border)",
+                              display: "flex",
+                              justifyContent: "space-between",
+                              alignItems: "center",
+                              flexWrap: "wrap",
+                              gap: "0.75rem",
+                            }}
+                          >
+                            <div>
+                              <div style={{ fontWeight: 700, fontSize: "0.9rem", color: "var(--ds-text-heading)" }}>
+                                {item.title}
+                              </div>
+                              <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                                <code>{item.target_path}</code> · Score: <strong>{item.quality_score}/100</strong> · 12 Gates:{" "}
+                                <strong style={{ color: item.all_gates_passed ? "var(--ds-success)" : "var(--ds-danger)" }}>
+                                  {item.all_gates_passed ? "PASS 12/12" : "BLOCKED"}
+                                </strong>{" "}
+                                · Trạng thái: <strong>{item.status}</strong>
+                              </div>
+                            </div>
+                            <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
+                              {item.status === "pending_approval" && (
+                                <>
+                                  <button
+                                    type="button"
+                                    disabled={Boolean(actionBusy)}
+                                    onClick={() => triggerAdminAction("review_queue_item", { queueId: item.id, decision: "approve" })}
+                                    style={primaryBtnStyle}
+                                  >
+                                    Duyệt
+                                  </button>
+                                  <button
+                                    type="button"
+                                    disabled={Boolean(actionBusy)}
+                                    onClick={() => triggerAdminAction("review_queue_item", { queueId: item.id, decision: "reject" })}
+                                    style={secondaryBtnStyle}
+                                  >
+                                    Từ chối
+                                  </button>
+                                </>
+                              )}
+                              {(item.status === "approved" || item.status === "published") && (
+                                <button
+                                  type="button"
+                                  disabled={Boolean(actionBusy)}
+                                  onClick={() => triggerAdminAction("review_queue_item", { queueId: item.id, decision: "rollback" })}
+                                  style={secondaryBtnStyle}
+                                >
+                                  Thu hồi
+                                </button>
+                              )}
+                            </div>
+                          </div>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+
+                  {/* Competitor Radar & Run History */}
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.65rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Radar Đối thủ ({competitorSnapshots.length} bản ghi)
+                      </h2>
+                      {competitorSnapshots.length === 0 ? (
+                        <p style={{ margin: 0, fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                          Bấm <strong>Quét Radar Đối thủ</strong> để lưu snapshot đầu tiên của <code>toituhoctiengtrung.com</code>.
+                        </p>
+                      ) : (
+                        <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                          {competitorSnapshots.slice(0, 6).map((snap) => (
+                            <div key={snap.id} style={{ padding: "0.6rem 0.75rem", borderRadius: "8px", border: "1px solid var(--ds-card-border)", fontSize: "0.8rem" }}>
+                              <div style={{ display: "flex", justifyContent: "space-between", fontWeight: 700 }}>
+                                <span>{snap.domain}</span>
+                                <span style={{ color: "var(--ds-accent)" }}>
+                                  {snap.total_sitemap_urls} URL ({snap.delta_urls_vs_last_week >= 0 ? "+" : ""}{snap.delta_urls_vs_last_week})
+                                </span>
+                              </div>
+                              <div style={{ fontSize: "0.74rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                                Ngày {snap.snapshot_date} · Top cụm:{" "}
+                                {Object.entries(snap.cluster_breakdown_json || {})
+                                  .sort((a, b) => b[1] - a[1])
+                                  .slice(0, 4)
+                                  .map(([k, v]) => `${k} (${v})`)
+                                  .join(", ")}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+
+                    <div style={cardStyle}>
+                      <h2 style={{ margin: "0 0 0.65rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                        Nhật ký Hoạt động 365 ngày ({recentRuns.length})
+                      </h2>
+                      {recentRuns.length === 0 ? (
+                        <p style={{ margin: 0, fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
+                          Chưa có phiên chạy nào được ghi nhận.
+                        </p>
+                      ) : (
+                        <div style={{ display: "flex", flexDirection: "column", gap: "0.45rem", maxHeight: "260px", overflowY: "auto" }}>
+                          {recentRuns.slice(0, 10).map((run) => (
+                            <div key={run.id} style={{ padding: "0.55rem 0.7rem", borderRadius: "8px", border: "1px solid var(--ds-card-border)", fontSize: "0.78rem" }}>
+                              <div style={{ fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                                [{run.run_type}] {run.summary_vi}
+                              </div>
+                              <div style={{ fontSize: "0.72rem", color: "var(--ds-text-secondary)", marginTop: "0.15rem" }}>
+                                Mode: {run.mode_at_run} · Status: {run.status} · {run.duration_ms}ms · {new Date(run.created_at).toLocaleString("vi-VN")}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  </div>
+                </div>
+              )}
 
               {/* TAB 1: OVERVIEW */}
               {activeTab === "overview" && (

@@ -2,16 +2,23 @@ import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
 import { getAllVocabModuleSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
-import { getAllBlogSlugs } from "../lib/seo/blog-loader";
+import { getAllBlogPosts } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 
 /**
- * Milestone 6.1 + 6.2: Dynamic XML Sitemap (SSR with 24h Vercel Edge Cache)
- * - Uses real static CONTENT_LASTMOD (never fakes daily new Date())
- * - Includes 10 Vocab Module Silo pages -> 295 high-value URLs in Wave 1
+ * Honest Per-URL / Per-Cluster XML Sitemap (Guardrail G5 — Zero Fake Freshness)
+ * - Uses genuine per-article updatedAt/publishedAt and per-cluster real content dates.
+ * - Zero Supabase queries for crawlers (24h Vercel Edge Cache).
  */
 
-const CONTENT_LASTMOD = "2026-12-06";
+const CLUSTER_LASTMOD = {
+  core: "2026-12-08",
+  grammar: "2026-12-02",
+  vocab: "2026-12-03",
+  exam: "2026-12-06",
+  arcade: "2026-12-06",
+  blog: "2026-12-06",
+};
 
 function escapeXml(value) {
   return String(value)
@@ -22,13 +29,14 @@ function escapeXml(value) {
     .replace(/'/g, "&apos;");
 }
 
-function generateSitemapXml(routes, lastmod) {
+function generateSitemapXml(routes) {
   const urls = routes
     .map((route) => {
       const loc = escapeXml(buildCanonicalUrl(route.path));
+      const lm = route.lastmod || CLUSTER_LASTMOD.core;
       return `  <url>
     <loc>${loc}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${lm}</lastmod>
     <changefreq>${route.changefreq || "weekly"}</changefreq>
     <priority>${route.priority || "0.7"}</priority>
   </url>`;
@@ -42,60 +50,76 @@ ${urls}
 }
 
 export async function getServerSideProps({ res }) {
+  const coreRoutes = CORE_SITEMAP_ROUTES.map((r) => ({
+    ...r,
+    lastmod: r.lastmod || CLUSTER_LASTMOD.core,
+  }));
+
   const grammarRoutes = [
-    { path: "/ngu-phap", changefreq: "weekly", priority: "0.9" },
+    { path: "/ngu-phap", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.grammar },
     ...getAllGrammarLessonSlugs().map((slug) => ({
       path: `/ngu-phap/${slug}`,
       changefreq: "monthly",
       priority: "0.8",
+      lastmod: CLUSTER_LASTMOD.grammar,
     })),
   ];
 
   const vocabRoutes = [
-    { path: "/tu-vung-toeic", changefreq: "weekly", priority: "0.9" },
+    { path: "/tu-vung-toeic", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.vocab },
     ...getAllVocabModuleSlugs().map((mod) => ({
       path: `/tu-vung-toeic/nhom/${mod}`,
       changefreq: "monthly",
       priority: "0.8",
+      lastmod: CLUSTER_LASTMOD.vocab,
     })),
     ...getSitemapVocabSlugs().map((slug) => ({
       path: `/tu-vung-toeic/${slug}`,
       changefreq: "monthly",
       priority: "0.7",
+      lastmod: CLUSTER_LASTMOD.vocab,
     })),
   ];
 
   const examRoutes = [
-    { path: "/de-thi-toeic", changefreq: "weekly", priority: "0.9" },
+    { path: "/de-thi-toeic", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.exam },
     ...getAllMockExamSlugs().map((slug) => ({
       path: `/de-thi-toeic/${slug}`,
       changefreq: "monthly",
       priority: "0.8",
+      lastmod: CLUSTER_LASTMOD.exam,
     })),
   ];
 
+  const blogPosts = typeof getAllBlogPosts === "function" ? getAllBlogPosts() : [];
   const blogRoutes = [
-    { path: "/bai-viet", changefreq: "weekly", priority: "0.8" },
-    ...getAllBlogSlugs().map((slug) => ({
-      path: `/bai-viet/${slug}`,
+    { path: "/bai-viet", changefreq: "weekly", priority: "0.8", lastmod: CLUSTER_LASTMOD.blog },
+    ...blogPosts.map((post) => ({
+      path: `/bai-viet/${post.slug}`,
       changefreq: "monthly",
       priority: "0.8",
+      lastmod: String(post.updatedAt || post.publishedAt || CLUSTER_LASTMOD.blog).slice(0, 10),
     })),
   ];
 
   const arcadeRoutes = [
-    { path: "/tro-choi-tieng-anh", changefreq: "weekly", priority: "0.9" },
+    { path: "/tro-choi-tieng-anh", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.arcade },
     ...getAllArcadeGameSlugs().map((slug) => ({
       path: `/tro-choi-tieng-anh/${slug}`,
       changefreq: "monthly",
       priority: "0.8",
+      lastmod: CLUSTER_LASTMOD.arcade,
     })),
   ];
 
-  const xml = generateSitemapXml(
-    [...CORE_SITEMAP_ROUTES, ...grammarRoutes, ...vocabRoutes, ...examRoutes, ...blogRoutes, ...arcadeRoutes],
-    CONTENT_LASTMOD
-  );
+  const xml = generateSitemapXml([
+    ...coreRoutes,
+    ...grammarRoutes,
+    ...vocabRoutes,
+    ...examRoutes,
+    ...blogRoutes,
+    ...arcadeRoutes,
+  ]);
 
   res.setHeader("Content-Type", "application/xml; charset=utf-8");
   res.setHeader("Cache-Control", "public, s-maxage=86400, stale-while-revalidate=604800");

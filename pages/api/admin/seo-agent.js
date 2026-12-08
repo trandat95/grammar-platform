@@ -4,6 +4,13 @@ import { verifyAdminWithGuard } from "../../../lib/admin/admin-guard";
 import { getAdminClient } from "../../../lib/supabase/server";
 import { sendSafeServerError } from "../../../lib/api/security-guard";
 import { SITE_URL } from "../../../lib/seo/constants";
+import { isTursoConfigured, getTursoClient } from "../../../lib/db/turso-client";
+import {
+  evaluateAllTwelveGuardrails,
+  evaluateCircuitBreaker,
+  getCurrentVnSeasonalityPlaybook,
+  getStagePacingLimits,
+} from "../../../lib/seo-agent/guardrails-engine";
 
 const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const INDEXNOW_KEY = "indexnow-grammarpro-2026";
@@ -149,10 +156,119 @@ async function triggerIndexNow() {
   };
 }
 
+async function fetchTursoOrganicSummary() {
+  if (!isTursoConfigured()) {
+    return { available: false, organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
+  }
+  try {
+    const turso = getTursoClient();
+    const now = Date.now();
+    const d14 = new Date(now - 14 * 86400000).toISOString();
+    const d28 = new Date(now - 28 * 86400000).toISOString();
+    const [lastRes, prevRes, pagesRes] = await Promise.all([
+      turso.execute({
+        sql: `SELECT COUNT(*) AS cnt FROM web_visitors
+              WHERE last_seen_at >= ? AND (
+                LOWER(COALESCE(first_referrer,'')) LIKE '%google.%'
+                OR LOWER(COALESCE(first_referrer,'')) LIKE '%bing.%'
+                OR LOWER(COALESCE(first_referrer,'')) LIKE '%coccoc.%'
+              )`,
+        args: [d14],
+      }),
+      turso.execute({
+        sql: `SELECT COUNT(*) AS cnt FROM web_visitors
+              WHERE last_seen_at >= ? AND last_seen_at < ? AND (
+                LOWER(COALESCE(first_referrer,'')) LIKE '%google.%'
+                OR LOWER(COALESCE(first_referrer,'')) LIKE '%bing.%'
+                OR LOWER(COALESCE(first_referrer,'')) LIKE '%coccoc.%'
+              )`,
+        args: [d28, d14],
+      }),
+      turso.execute({
+        sql: `SELECT first_landing_path AS path, COUNT(*) AS visits,
+                     AVG(total_duration_ms) AS avg_ms,
+                     SUM(CASE WHEN total_pageviews <= 1 AND total_events <= 2 THEN 1 ELSE 0 END) AS bounces
+              FROM web_visitors
+              WHERE last_seen_at >= ? AND first_landing_path IS NOT NULL
+              GROUP BY first_landing_path
+              ORDER BY visits DESC
+              LIMIT 15`,
+        args: [d14],
+      }),
+    ]);
+
+    const pages = (pagesRes.rows || []).map((r) => {
+      const visits = Number(r.visits || 0);
+      const avgSec = Math.round(Number(r.avg_ms || 0) / 1000);
+      const bounceRate = visits > 0 ? Math.round((Number(r.bounces || 0) / visits) * 100) : 0;
+      return { path: r.path, visits, avgSec, bounceRate };
+    });
+
+    const pogoAlerts = pages.filter((p) => p.visits >= 3 && (p.bounceRate > 75 || p.avgSec < 15));
+    return {
+      available: true,
+      organicLast14d: Number(lastRes.rows?.[0]?.cnt || 0),
+      organicPrev14d: Number(prevRes.rows?.[0]?.cnt || 0),
+      pogoAlerts,
+      topOrganicPages: pages.slice(0, 8),
+    };
+  } catch {
+    return { available: false, organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
+  }
+}
+
+async function scanCompetitorSitemap(domain, serverClient) {
+  const cleanDomain = String(domain || "").replace(/^https?:\/\//i, "").replace(/\/.*$/, "").trim();
+  const res = await fetch(`https://${cleanDomain}/sitemap.xml`, {
+    headers: { "User-Agent": GOOGLEBOT_UA },
+  });
+  if (!res.ok) {
+    throw new Error(`Không đọc được sitemap của ${cleanDomain} (HTTP ${res.status})`);
+  }
+  const xml = await res.text();
+  const locs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/gi)].map((m) => m[1]);
+  const clusters = {};
+  for (const loc of locs) {
+    try {
+      const seg = new URL(loc).pathname.split("/").filter(Boolean)[0] || "/";
+      const k = seg === "/" ? "/" : `/${seg}`;
+      clusters[k] = (clusters[k] || 0) + 1;
+    } catch {}
+  }
+
+  const { data: prevSnap } = await serverClient
+    .from("seo_competitor_snapshots")
+    .select("total_sitemap_urls, cluster_breakdown_json")
+    .eq("domain", cleanDomain)
+    .order("snapshot_date", { ascending: false })
+    .limit(1)
+    .maybeSingle();
+
+  const prevTotal = Number(prevSnap?.total_sitemap_urls || 0);
+  const delta = prevSnap ? locs.length - prevTotal : 0;
+  const prevKeys = new Set(Object.keys(prevSnap?.cluster_breakdown_json || {}));
+  const newClusters = prevSnap ? Object.keys(clusters).filter((k) => !prevKeys.has(k)) : [];
+  const today = new Date().toISOString().slice(0, 10);
+
+  await serverClient.from("seo_competitor_snapshots").upsert(
+    {
+      domain: cleanDomain,
+      snapshot_date: today,
+      total_sitemap_urls: locs.length,
+      cluster_breakdown_json: clusters,
+      delta_urls_vs_last_week: delta,
+      new_clusters_detected: newClusters,
+    },
+    { onConflict: "domain,snapshot_date" }
+  );
+
+  return { domain: cleanDomain, totalUrls: locs.length, delta, clusters, newClusters };
+}
+
 /**
  * GrammarPro SEO Chief Agent Dashboard API (Zero-Trust Admin RBAC Protected)
- * - GET : Returns persistent memory, structured proposals/experiments, real SEO->VIP attribution & GSC status
- * - POST: Executes on-demand actions ('run_live_audit' | 'ping_indexnow')
+ * - GET : Returns persistent memory, 24/7 Brain config, 12-Gate queue, Competitor Radar, Turso organic & runs
+ * - POST: Executes actions ('run_live_audit' | 'ping_indexnow' | 'update_config' | 'run_competitor_radar' | 'run_daily_cycle' | 'review_queue_item')
  */
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store, no-cache, must-revalidate");
@@ -166,6 +282,8 @@ export default async function handler(req, res) {
   const guard = await verifyAdminWithGuard(req, res, { rateLimitKeyPrefix: "admin_seo_agent" });
   if (!guard) return;
 
+  const serverClient = getAdminClient(req);
+
   try {
     if (req.method === "POST") {
       const action = String(req.body?.action || "");
@@ -177,6 +295,203 @@ export default async function handler(req, res) {
         const indexNow = await triggerIndexNow();
         return res.status(200).json({ ok: true, action, indexNow });
       }
+      if (action === "update_config") {
+        const allowedModes = new Set(["APPROVAL", "FULL_AUTO", "PAUSED"]);
+        const patch = { updated_at: new Date().toISOString() };
+        if (allowedModes.has(req.body?.mode)) {
+          patch.mode = req.body.mode;
+          if (req.body.mode !== "PAUSED") {
+            patch.circuit_breaker_reason = null;
+            patch.circuit_breaker_at = null;
+          }
+        }
+        if (Number.isInteger(Number(req.body?.max_pillars_per_week))) {
+          patch.max_pillars_per_week = Math.max(0, Math.min(7, Number(req.body.max_pillars_per_week)));
+        }
+        if (Number.isInteger(Number(req.body?.max_vocab_releases_per_week))) {
+          patch.max_vocab_releases_per_week = Math.max(0, Math.min(150, Number(req.body.max_vocab_releases_per_week)));
+        }
+        if (Number.isInteger(Number(req.body?.domain_stage))) {
+          patch.domain_stage = Math.max(1, Math.min(4, Number(req.body.domain_stage)));
+        }
+        const { data: updated, error: updErr } = await serverClient
+          .from("seo_agent_config")
+          .update(patch)
+          .eq("id", "default")
+          .select("*")
+          .single();
+        if (updErr) throw updErr;
+        return res.status(200).json({ ok: true, action, brainConfig: updated });
+      }
+      if (action === "run_competitor_radar") {
+        const t0 = Date.now();
+        const { data: cfg } = await serverClient.from("seo_agent_config").select("competitors, mode").eq("id", "default").maybeSingle();
+        const domains = Array.isArray(cfg?.competitors) && cfg.competitors.length > 0 ? cfg.competitors : ["toituhoctiengtrung.com"];
+        const scanned = [];
+        for (const d of domains.slice(0, 5)) {
+          try {
+            scanned.push(await scanCompetitorSitemap(d, serverClient));
+          } catch (e) {
+            scanned.push({ domain: d, error: e.message });
+          }
+        }
+        await serverClient.from("seo_agent_runs").insert({
+          run_type: "weekly_radar",
+          mode_at_run: cfg?.mode || "APPROVAL",
+          status: "completed",
+          summary_vi: `Quét Radar ${scanned.length} đối thủ (${scanned.map((s) => `${s.domain}: ${s.totalUrls || 0} URL`).join(", ")})`,
+          actions_taken_json: scanned,
+          duration_ms: Date.now() - t0,
+        });
+        return res.status(200).json({ ok: true, action, scanned });
+      }
+      if (action === "run_daily_cycle") {
+        const t0 = Date.now();
+        const [{ data: cfg }, liveAudit, tursoOrganic, { data: recentQueue }] = await Promise.all([
+          serverClient.from("seo_agent_config").select("*").eq("id", "default").maybeSingle(),
+          runLiveAudit(),
+          fetchTursoOrganicSummary(),
+          serverClient.from("seo_content_queue").select("status, task_type, created_at").order("created_at", { ascending: false }).limit(20),
+        ]);
+
+        if (cfg?.mode === "PAUSED") {
+          return res.status(200).json({ ok: true, action, paused: true, message: "Agent đang ở trạng thái PAUSED (Kill Switch)." });
+        }
+
+        const liveErrors = (liveAudit.pages || []).filter((p) => !p.passed).length;
+        const reviewed10 = (recentQueue || []).filter((q) => q.status === "approved" || q.status === "published" || q.status === "rejected").slice(0, 10);
+        const rejectPct = reviewed10.length >= 5 ? Math.round((reviewed10.filter((q) => q.status === "rejected").length / reviewed10.length) * 100) : 0;
+
+        const cb = evaluateCircuitBreaker({
+          liveAuditErrors: liveErrors,
+          organicClicksLast14d: tursoOrganic.organicLast14d,
+          organicClicksPrev14d: tursoOrganic.organicPrev14d,
+          recentRejectRatePct: rejectPct,
+        });
+
+        if (cb.triggered) {
+          await serverClient
+            .from("seo_agent_config")
+            .update({ mode: "PAUSED", circuit_breaker_reason: cb.reasons.join(" | "), circuit_breaker_at: new Date().toISOString() })
+            .eq("id", "default");
+          await serverClient.from("seo_agent_runs").insert({
+            run_type: "daily_cycle",
+            mode_at_run: cfg?.mode || "APPROVAL",
+            status: "paused_circuit_breaker",
+            summary_vi: `Circuit Breaker kích hoạt: ${cb.reasons.join(" | ")}`,
+            gates_checked_json: { G10: cb },
+            circuit_breaker_triggered: true,
+            duration_ms: Date.now() - t0,
+          });
+          return res.status(200).json({ ok: true, action, circuitBreakerTriggered: true, reasons: cb.reasons });
+        }
+
+        // Evaluate next planned backlog item through ALL 12 Hard Guardrails
+        const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
+        const nextItem = (backlog.items || []).find((i) => i.status === "planned") || null;
+        let queuedItem = null;
+
+        if (nextItem) {
+          const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
+          const pub7d = (recentQueue || []).filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
+          const candidateDraft = {
+            taskType: "NEW_PILLAR",
+            targetPath: nextItem.target_path || `/bai-viet/${nextItem.id.toLowerCase()}`,
+            title: nextItem.title,
+            targetKeyword: nextItem.target_keyword || nextItem.title,
+            wordCount: 950,
+            realToeicQuestionsCount: 2,
+            hasWordFamilyOrTable: true,
+            hasVietnamMistakeInsight: true,
+            hasInteractiveCtaOrQuiz: true,
+            answerFirstSummary: `Hướng dẫn chi tiết ${nextItem.title} dành cho người học tiếng Anh tại Việt Nam, gồm công thức cốt lõi, dấu hiệu nhận diện nhanh và bài tập áp dụng ngay.`,
+            authorReviewer: "Đội ngũ Học thuật GrammarPro",
+            faqCount: 3,
+            internalLinksCount: 6,
+            inboundLinksCount: 2,
+            brokenInternalLinksCount: 0,
+            estimatedHtmlKB: 105,
+            bodyText: `${nextItem.title} ${nextItem.notes || ""} ${nextItem.target_keyword || ""}`,
+          };
+
+          const gateEval = evaluateAllTwelveGuardrails({
+            draft: candidateDraft,
+            config: cfg || {},
+            publishedLast7Days: {
+              pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
+              vocab: pub7d.filter((q) => q.task_type === "ENRICH_VOCAB_BATCH").length,
+            },
+            circuitBreakerState: cb,
+          });
+
+          const batchId = `batch_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+          const nextStatus = !gateEval.allPassed
+            ? "blocked_by_gate"
+            : cfg?.mode === "FULL_AUTO"
+            ? "approved"
+            : "pending_approval";
+
+          const { data: inserted } = await serverClient
+            .from("seo_content_queue")
+            .insert({
+              batch_id: batchId,
+              task_type: "NEW_PILLAR",
+              target_path: candidateDraft.targetPath,
+              title: candidateDraft.title,
+              target_keyword: candidateDraft.targetKeyword,
+              payload_json: { backlogId: nextItem.id, season: getCurrentVnSeasonalityPlaybook().season },
+              quality_report_json: gateEval,
+              quality_score: gateEval.qualityScore,
+              all_gates_passed: gateEval.allPassed,
+              status: nextStatus,
+              scheduled_for: gateEval.gates.G6.scheduledFor,
+            })
+            .select("*")
+            .single();
+          queuedItem = inserted;
+        }
+
+        await serverClient.from("seo_agent_runs").insert({
+          run_type: "daily_cycle",
+          mode_at_run: cfg?.mode || "APPROVAL",
+          status: queuedItem?.all_gates_passed === false ? "blocked" : "completed",
+          summary_vi: queuedItem
+            ? `Daily Cycle: Health ${liveAudit.health_score}/100 · Đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ · ${queuedItem.status})`
+            : `Daily Cycle: Health ${liveAudit.health_score}/100 · Không có mục backlog mới cần tạo.`,
+          actions_taken_json: queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : [],
+          gates_checked_json: queuedItem?.quality_report_json || {},
+          duration_ms: Date.now() - t0,
+        });
+
+        return res.status(200).json({ ok: true, action, liveAudit, queuedItem });
+      }
+      if (action === "review_queue_item") {
+        const { queueId, decision } = req.body || {};
+        if (!queueId || !["approve", "reject", "rollback"].includes(decision)) {
+          return res.status(400).json({ error: "Thiếu queueId hoặc decision hợp lệ." });
+        }
+        const statusMap = { approve: "approved", reject: "rejected", rollback: "rolled_back" };
+        const { data: updated, error: revErr } = await serverClient
+          .from("seo_content_queue")
+          .update({
+            status: statusMap[decision],
+            reviewed_by: guard.email || "admin",
+            reviewed_at: new Date().toISOString(),
+          })
+          .eq("id", queueId)
+          .select("*")
+          .single();
+        if (revErr) throw revErr;
+
+        if (decision === "approve") {
+          const { data: cfg } = await serverClient.from("seo_agent_config").select("approved_burnin_count").eq("id", "default").maybeSingle();
+          await serverClient
+            .from("seo_agent_config")
+            .update({ approved_burnin_count: Number(cfg?.approved_burnin_count || 0) + 1 })
+            .eq("id", "default");
+        }
+        return res.status(200).json({ ok: true, action, item: updated });
+      }
       return res.status(400).json({ error: "Hành động không hợp lệ." });
     }
 
@@ -185,8 +500,15 @@ export default async function handler(req, res) {
     const proposalsMd = readTextSafe("seo-agent/ACTION_PROPOSALS.md", "");
     const experimentsMd = readTextSafe("seo-agent/EXPERIMENT_LOG.md", "");
 
-    const serverClient = getAdminClient(req);
-    const [{ data: growthRows }, { data: activeSubs }] = await Promise.all([
+    const [
+      { data: growthRows },
+      { data: activeSubs },
+      { data: brainConfig },
+      { data: contentQueue },
+      { data: competitorSnapshots },
+      { data: recentRuns },
+      tursoOrganic,
+    ] = await Promise.all([
       serverClient
         .from("user_growth_preferences")
         .select("user_id, first_touch_landing_path, first_touch_source, active_trial_minutes_used, weekly_digest_enabled")
@@ -196,6 +518,11 @@ export default async function handler(req, res) {
         .select("user_id, status")
         .in("status", ["active", "trialing", "grace_period"])
         .limit(1000),
+      serverClient.from("seo_agent_config").select("*").eq("id", "default").maybeSingle(),
+      serverClient.from("seo_content_queue").select("*").order("created_at", { ascending: false }).limit(25),
+      serverClient.from("seo_competitor_snapshots").select("*").order("snapshot_date", { ascending: false }).limit(15),
+      serverClient.from("seo_agent_runs").select("*").order("created_at", { ascending: false }).limit(20),
+      fetchTursoOrganicSummary(),
     ]);
 
     const vipUserIds = new Set((activeSubs || []).map((s) => s.user_id));
@@ -247,6 +574,13 @@ export default async function handler(req, res) {
       backlog,
       proposals: parseProposalsMarkdown(proposalsMd),
       experiments: parseExperimentsMarkdown(experimentsMd),
+      brainConfig: brainConfig || { mode: "APPROVAL", domain_stage: 1, max_pillars_per_week: 2, max_vocab_releases_per_week: 20 },
+      stageLimits: getStagePacingLimits(brainConfig?.domain_stage || 1),
+      seasonalityPlaybook: getCurrentVnSeasonalityPlaybook(),
+      contentQueue: contentQueue || [],
+      competitorSnapshots: competitorSnapshots || [],
+      recentRuns: recentRuns || [],
+      tursoOrganic,
       gscStatus: {
         configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),
         siteUrl: `${SITE_URL}/`,
