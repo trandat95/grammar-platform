@@ -14,6 +14,23 @@ import { supabase } from "../../lib/supabase/client";
  * - 100% Design System CSS tokens (zero hardcoded HEX)
  */
 
+function formatDate(iso) {
+  if (!iso) return "—";
+  try {
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return String(iso);
+    return d.toLocaleString("vi-VN", {
+      day: "2-digit",
+      month: "2-digit",
+      year: "numeric",
+      hour: "2-digit",
+      minute: "2-digit",
+    });
+  } catch {
+    return String(iso);
+  }
+}
+
 function SeoGrowthSvgChart({ history = [] }) {
   if (!Array.isArray(history) || history.length === 0) return null;
   const width = 460;
