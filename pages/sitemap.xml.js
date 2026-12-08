@@ -2,7 +2,7 @@ import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
 import { getAllVocabModuleSlugs, getGoldVocabSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
-import { getAllBlogPosts } from "../lib/seo/blog-loader";
+import { getAllBlogPostsWithDynamic } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 import { getAllConfusablePairs } from "../lib/seo/confusable-loader";
 import { supabaseServer } from "../lib/supabase/server";
@@ -117,7 +117,7 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
-  const blogPosts = typeof getAllBlogPosts === "function" ? getAllBlogPosts() : [];
+  const blogPosts = await getAllBlogPostsWithDynamic();
   const blogRoutes = [
     { path: "/bai-viet", changefreq: "weekly", priority: "0.8", lastmod: CLUSTER_LASTMOD.blog },
     ...blogPosts.map((post) => ({

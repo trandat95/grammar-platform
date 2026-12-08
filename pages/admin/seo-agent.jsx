@@ -489,6 +489,22 @@ export default function AdminSeoAgentDashboard() {
                         <button
                           type="button"
                           disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("generate_ai_pillar")}
+                          style={primaryBtnStyle}
+                        >
+                          {actionBusy === "generate_ai_pillar" ? "Gemini đang viết bài..." : "AI Viết bài Pillar (Gemini + 12 Gates)"}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("run_turso_feedback_loop")}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "run_turso_feedback_loop" ? "Đang học từ Turso..." : "Vòng lặp Tự học Turso (Stage/Pruning)"}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
                           onClick={() => triggerAdminAction("drip_release_vocab_batch")}
                           style={secondaryBtnStyle}
                         >

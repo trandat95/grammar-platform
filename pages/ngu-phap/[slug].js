@@ -37,6 +37,7 @@ export default function GrammarLessonSeoPage({
   enrichment,
   miniQuiz,
   faqs,
+  relatedConfusablePairs = [],
   prevLesson,
   nextLesson,
   siblingLessons,
@@ -261,6 +262,36 @@ export default function GrammarLessonSeoPage({
             </Link>
           )}
         </nav>
+
+        {relatedConfusablePairs.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Cặp từ dễ nhầm thuộc chuyên đề {lesson.titleVi}</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "0.7rem" }}>
+              {relatedConfusablePairs.map((cp) => (
+                <Link
+                  key={cp.slug}
+                  href={`/phan-biet/${cp.slug}`}
+                  className="ds-focusable"
+                  style={{
+                    display: "flex",
+                    flexDirection: "column",
+                    gap: "0.25rem",
+                    padding: "0.85rem 1rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-accent-bg)",
+                    border: "1px solid var(--ds-accent-border)",
+                    textDecoration: "none",
+                  }}
+                >
+                  <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{cp.label}</strong>
+                  <span style={{ fontSize: "0.82rem", color: "var(--ds-accent)", fontWeight: 700 }}>
+                    Xem bảng phân biệt 3 giây →
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         {siblingLessons.length > 0 && (
           <section style={cardStyle}>

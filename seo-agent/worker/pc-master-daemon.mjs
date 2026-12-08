@@ -22,6 +22,7 @@ import {
   getCurrentVnSeasonalityPlaybook,
   getStagePacingLimits,
 } from "../../lib/seo-agent/guardrails-engine.js";
+import { generatePillarArticleWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
 const CLOUDFLARED_BIN = "D:\\fb-growth-agent\\bin\\cloudflared.exe";
@@ -428,6 +429,7 @@ function renderLocalHqHtml() {
       </div>
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button class="btn primary" onclick="runAction('/api/run-daily')">▶ Chạy Daily Cycle (12 Gates)</button>
+        <button class="btn primary" onclick="runAction('/api/generate-pillar')">✨ AI Viết bài Pillar (Gemini)</button>
         <button class="btn" onclick="runAction('/api/run-radar')">📡 Quét Radar Đối thủ</button>
         <button class="btn" onclick="runAction('/api/drip-vocab')">📦 Mở +20 Từ Gold Sitemap</button>
         <button class="btn" onclick="refresh()">🔄 Làm mới</button>
@@ -622,6 +624,84 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "POST" && url.pathname === "/api/run-radar") {
     return sendJson(200, await runCompetitorRadarOnPc());
   }
+  if (req.method === "POST" && url.pathname === "/api/generate-pillar") {
+    try {
+      const [cfgs, recentQueue] = await Promise.all([
+        sbRest("seo_agent_config?id=eq.default&select=*"),
+        sbRest("seo_content_queue?order=created_at.desc&limit=50"),
+      ]);
+      const cfg = cfgs?.[0] || {};
+      const backlogPath = path.join(process.cwd(), "seo-agent", "CONTENT_BACKLOG.json");
+      const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
+      const existingPaths = new Set((recentQueue || []).map((q) => q.target_path));
+      const nextItem = (backlog.items || []).find(
+        (i) => i.status === "planned" && !existingPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
+      );
+      if (!nextItem) return sendJson(200, { ok: true, message: "Hết mục backlog mới." });
+
+      addLog(`Gemini đang viết bài Pillar: "${nextItem.title}"...`);
+      const gen = await generatePillarArticleWithGemini({
+        backlogItem: nextItem,
+        config: cfg,
+        existingPaths: Array.from(existingPaths),
+        existingKeywords: (recentQueue || []).map((q) => q.target_keyword).filter(Boolean),
+      });
+      if (!gen.ok) {
+        addLog(`AI Pillar Writer lỗi: ${gen.error}`, "ERROR");
+        return sendJson(200, gen);
+      }
+
+      const batchId = `pc_ai_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+      const isAuto = gen.gateEval.allPassed && cfg.mode === "FULL_AUTO";
+      const nextStatus = !gen.gateEval.allPassed ? "blocked_by_gate" : isAuto ? "published" : "pending_approval";
+
+      await sbRest("seo_content_queue", {
+        method: "POST",
+        prefer: "return=minimal",
+        body: {
+          batch_id: batchId,
+          task_type: "NEW_PILLAR",
+          target_path: gen.article.targetPath,
+          title: gen.article.title,
+          target_keyword: gen.article.targetKeyword,
+          payload_json: { runner: "PC_PRIMARY", model: gen.model, wordCount: gen.wordCount, article: gen.article },
+          quality_report_json: gen.gateEval,
+          quality_score: gen.gateEval.qualityScore,
+          all_gates_passed: gen.gateEval.allPassed,
+          status: nextStatus,
+          scheduled_for: gen.gateEval.gates.G6.scheduledFor,
+        },
+      });
+      if (isAuto) {
+        await sbRest("seo_published_pillars?on_conflict=slug", {
+          method: "POST",
+          prefer: "resolution=merge-duplicates,return=minimal",
+          body: {
+            slug: gen.article.slug,
+            title: gen.article.title,
+            description: gen.article.description,
+            category: gen.article.category,
+            target_keyword: gen.article.targetKeyword,
+            read_minutes: gen.article.readMinutes,
+            answer_first: gen.article.answerFirst,
+            sections_json: gen.article.sections,
+            faqs_json: gen.article.faqs,
+            related_links_json: gen.article.relatedLinks,
+            quality_score: gen.gateEval.qualityScore,
+            content_sha256: gen.gateEval.gates.G5.contentSha256,
+            status: "published",
+            published_at: new Date().toISOString(),
+            updated_at: new Date().toISOString(),
+          },
+        }).catch(() => {});
+      }
+      addLog(`AI Pillar xong: "${gen.article.title}" (${gen.wordCount} từ · ${gen.gateEval.qualityScore}/100đ · ${nextStatus})`);
+      return sendJson(200, { ok: true, title: gen.article.title, wordCount: gen.wordCount, status: nextStatus });
+    } catch (e) {
+      addLog(`Lỗi generate-pillar: ${e.message}`, "ERROR");
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
   if (req.method === "POST" && url.pathname === "/api/drip-vocab") {
     try {
       const cfgs = await sbRest("seo_agent_config?id=eq.default&select=vocab_sitemap_limit,max_vocab_releases_per_week,mode");
@@ -651,6 +731,29 @@ const server = http.createServer(async (req, res) => {
     });
     const item = updatedRows?.[0];
     if (body.decision === "approve" && item?.target_path) {
+      const aiArt = item.payload_json?.article;
+      if (aiArt?.slug && Array.isArray(aiArt.sections) && aiArt.sections.length > 0) {
+        await sbRest("seo_published_pillars?on_conflict=slug", {
+          method: "POST",
+          prefer: "resolution=merge-duplicates,return=minimal",
+          body: {
+            slug: aiArt.slug,
+            title: aiArt.title || item.title,
+            description: aiArt.description || aiArt.answerFirst || item.title,
+            category: aiArt.category || "Chuyên sâu Ngữ pháp & TOEIC",
+            target_keyword: aiArt.targetKeyword || item.target_keyword || item.title,
+            read_minutes: Number(aiArt.readMinutes || 7),
+            answer_first: aiArt.answerFirst || "",
+            sections_json: aiArt.sections,
+            faqs_json: aiArt.faqs || [],
+            related_links_json: aiArt.relatedLinks || [],
+            quality_score: Number(item.quality_score || 85),
+            status: "published",
+            published_at: new Date().toISOString(),
+            updated_at: new Date().toISOString(),
+          },
+        }).catch(() => {});
+      }
       await sbRest("seo_url_registry?on_conflict=path", {
         method: "POST",
         prefer: "resolution=merge-duplicates,return=minimal",

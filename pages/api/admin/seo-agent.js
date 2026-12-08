@@ -11,6 +11,8 @@ import {
   getCurrentVnSeasonalityPlaybook,
   getStagePacingLimits,
 } from "../../../lib/seo-agent/guardrails-engine";
+import { generatePillarArticleWithGemini } from "../../../lib/seo-agent/ai-pillar-writer";
+import { runTursoFeedbackLoop } from "../../../lib/seo-agent/turso-feedback-loop";
 
 const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const INDEXNOW_KEY = "indexnow-grammarpro-2026";
@@ -20,8 +22,11 @@ const AUDIT_ROUTES = [
   "/ngu-phap/thi-hien-tai-don",
   "/tu-vung-toeic",
   "/tu-vung-toeic/nhom/m01",
-  "/tu-vung-toeic/abide-by",
+  "/tu-vung-toeic/agreement",
+  "/phan-biet",
+  "/phan-biet/affect-va-effect",
   "/de-thi-toeic/de-mo-phong-01",
+  "/de-thi-toeic/de-mo-phong-01/dap-an",
   "/cong-cu/phan-tich-cau",
   "/bai-viet",
   "/lien-he",
@@ -528,6 +533,31 @@ export default async function handler(req, res) {
             : "blog";
           const sha = updated.quality_report_json?.gates?.G5?.contentSha256 || null;
 
+          // If this queue item holds a full AI Pillar article, publish it LIVE into seo_published_pillars (ISR)!
+          const aiArticle = updated.payload_json?.article;
+          if (aiArticle && aiArticle.slug && Array.isArray(aiArticle.sections) && aiArticle.sections.length > 0) {
+            await serverClient.from("seo_published_pillars").upsert(
+              {
+                slug: aiArticle.slug,
+                title: aiArticle.title || updated.title,
+                description: aiArticle.description || aiArticle.answerFirst || updated.title,
+                category: aiArticle.category || "Chuyên sâu Ngữ pháp & TOEIC",
+                target_keyword: aiArticle.targetKeyword || updated.target_keyword || updated.title,
+                read_minutes: Number(aiArticle.readMinutes || 7),
+                answer_first: aiArticle.answerFirst || "",
+                sections_json: aiArticle.sections,
+                faqs_json: aiArticle.faqs || [],
+                related_links_json: aiArticle.relatedLinks || [],
+                quality_score: Number(updated.quality_score || 85),
+                content_sha256: sha,
+                status: "published",
+                published_at: new Date().toISOString(),
+                updated_at: new Date().toISOString(),
+              },
+              { onConflict: "slug" }
+            );
+          }
+
           await serverClient.from("seo_url_registry").upsert(
             {
               path: targetPath,
@@ -550,6 +580,111 @@ export default async function handler(req, res) {
           return res.status(200).json({ ok: true, action, item: updated, indexNowResult, vocabSitemapLimit: cfgPatch.vocab_sitemap_limit });
         }
         return res.status(200).json({ ok: true, action, item: updated });
+      }
+      if (action === "generate_ai_pillar") {
+        const t0 = Date.now();
+        const { data: cfg } = await serverClient.from("seo_agent_config").select("*").eq("id", "default").maybeSingle();
+        if (cfg?.mode === "PAUSED") {
+          return res.status(200).json({ ok: false, error: "Agent đang ở chế độ PAUSED (Kill Switch)." });
+        }
+        const { data: existingQueue } = await serverClient
+          .from("seo_content_queue")
+          .select("target_path, target_keyword, task_type, status, created_at")
+          .order("created_at", { ascending: false })
+          .limit(50);
+
+        const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
+        const queuedPaths = new Set((existingQueue || []).map((q) => q.target_path));
+        const nextItem = (backlog.items || []).find(
+          (i) => i.status === "planned" && !queuedPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
+        );
+        if (!nextItem) {
+          return res.status(200).json({ ok: true, message: "Toàn bộ mục trong CONTENT_BACKLOG đã được xử lý hoặc đang chờ duyệt." });
+        }
+
+        const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
+        const pub7d = (existingQueue || []).filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
+
+        const gen = await generatePillarArticleWithGemini({
+          backlogItem: nextItem,
+          config: cfg || {},
+          existingPaths: Array.from(queuedPaths),
+          existingKeywords: (existingQueue || []).map((q) => q.target_keyword).filter(Boolean),
+          publishedLast7Days: {
+            pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
+            vocab: pub7d.filter((q) => q.task_type === "VOCAB_RELEASE").length,
+          },
+        });
+
+        if (!gen.ok) {
+          return res.status(200).json({ ok: false, error: gen.error });
+        }
+
+        const batchId = `ai_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+        const isAutoPublish = gen.gateEval.allPassed && cfg?.mode === "FULL_AUTO";
+        const nextStatus = !gen.gateEval.allPassed
+          ? "blocked_by_gate"
+          : isAutoPublish
+          ? "published"
+          : "pending_approval";
+
+        const { data: inserted } = await serverClient
+          .from("seo_content_queue")
+          .insert({
+            batch_id: batchId,
+            task_type: "NEW_PILLAR",
+            target_path: gen.article.targetPath,
+            title: gen.article.title,
+            target_keyword: gen.article.targetKeyword,
+            payload_json: { backlogId: nextItem.id, model: gen.model, wordCount: gen.wordCount, article: gen.article },
+            quality_report_json: gen.gateEval,
+            quality_score: gen.gateEval.qualityScore,
+            all_gates_passed: gen.gateEval.allPassed,
+            status: nextStatus,
+            scheduled_for: gen.gateEval.gates.G6.scheduledFor,
+          })
+          .select("*")
+          .single();
+
+        if (isAutoPublish) {
+          await serverClient.from("seo_published_pillars").upsert(
+            {
+              slug: gen.article.slug,
+              title: gen.article.title,
+              description: gen.article.description,
+              category: gen.article.category,
+              target_keyword: gen.article.targetKeyword,
+              read_minutes: gen.article.readMinutes,
+              answer_first: gen.article.answerFirst,
+              sections_json: gen.article.sections,
+              faqs_json: gen.article.faqs,
+              related_links_json: gen.article.relatedLinks,
+              quality_score: gen.gateEval.qualityScore,
+              content_sha256: gen.gateEval.gates.G5.contentSha256,
+              status: "published",
+              published_at: new Date().toISOString(),
+              updated_at: new Date().toISOString(),
+            },
+            { onConflict: "slug" }
+          );
+          await pingIndexNowUrls([`${SITE_URL}${gen.article.targetPath}`]).catch(() => {});
+        }
+
+        await serverClient.from("seo_agent_runs").insert({
+          run_type: "ai_pillar_writer",
+          mode_at_run: cfg?.mode || "APPROVAL",
+          status: gen.gateEval.allPassed ? "completed" : "blocked",
+          summary_vi: `AI Pillar Writer (${gen.model}): "${gen.article.title}" (${gen.wordCount} từ · ${gen.gateEval.qualityScore}/100đ · ${nextStatus})`,
+          actions_taken_json: [{ queueId: inserted?.id, slug: gen.article.slug, status: nextStatus }],
+          gates_checked_json: gen.gateEval,
+          duration_ms: Date.now() - t0,
+        });
+
+        return res.status(200).json({ ok: true, action, item: inserted, wordCount: gen.wordCount, status: nextStatus });
+      }
+      if (action === "run_turso_feedback_loop") {
+        const feedback = await runTursoFeedbackLoop({ serverClient });
+        return res.status(200).json({ ok: true, action, feedback });
       }
       if (action === "drip_release_vocab_batch") {
         const { data: cfg } = await serverClient

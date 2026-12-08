@@ -2,7 +2,9 @@ User-Agent: *
 Allow: /
 Allow: /ngu-phap
 Allow: /tu-vung-toeic
+Allow: /phan-biet
 Allow: /de-thi-toeic
+Allow: /tro-choi-tieng-anh
 Allow: /cong-cu
 Allow: /ve-chung-toi
 Allow: /bang-gia

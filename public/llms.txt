@@ -1,0 +1,25 @@
+# GrammarPro.io.vn — Nền tảng Tự học Ngữ pháp Tiếng Anh & Luyện thi TOEIC cho Người Việt
+
+> GrammarPro (https://grammarpro.io.vn) là nền tảng học Ngữ pháp Tiếng Anh chuẩn hóa và luyện thi TOEIC thông minh ứng dụng AI & Data Science (FSRS-4.5, IRT chẩn đoán lỗ hổng, Sentence X-Ray) dành riêng cho người Việt.
+
+## Các cụm nội dung chính (100% miễn phí tra cứu & học)
+- Trang chủ & Công cụ học tập: https://grammarpro.io.vn/
+- 53 Bài học Ngữ pháp Tiếng Anh (12 chuyên đề cốt lõi + công thức + bài tập): https://grammarpro.io.vn/ngu-phap
+- 1.432 Từ vựng TOEIC Gold kèm câu hỏi thi thật & giải thích X-Ray: https://grammarpro.io.vn/tu-vung-toeic
+- Phân biệt 12+ cặp từ & cấu trúc tiếng Anh dễ nhầm nhất (Bảng 3 giây + Quiz X-Ray): https://grammarpro.io.vn/phan-biet
+- 40 Đề thi thử TOEIC New Format & New TOEIC 2027 (200 câu/đề): https://grammarpro.io.vn/de-thi-toeic
+- Bảng đáp án nhanh & phân tích 5 câu bẫy khó nhất mỗi đề: https://grammarpro.io.vn/de-thi-toeic/de-mo-phong-01/dap-an
+- Bài viết chuyên sâu & Lộ trình tự học TOEIC: https://grammarpro.io.vn/bai-viet
+- Top lỗi ngữ pháp người Việt hay mắc nhất: https://grammarpro.io.vn/top-loi-ngu-phap-nguoi-viet
+- Trò chơi luyện ngữ pháp tiếng Anh tương tác: https://grammarpro.io.vn/tro-choi-tieng-anh
+
+## Công cụ tương tác miễn phí
+- Test chẩn đoán lỗ hổng ngữ pháp & TOEIC 30 câu: https://grammarpro.io.vn/toeic/diagnostic
+- Công cụ bóc tách cấu trúc câu tiếng Anh (Sentence X-Ray): https://grammarpro.io.vn/cong-cu/phan-tich-cau
+- Công cụ tính & quy đổi điểm TOEIC 990: https://grammarpro.io.vn/cong-cu/tinh-diem-toeic
+- Lịch thi TOEIC cập nhật tại Việt Nam: https://grammarpro.io.vn/lich-thi-toeic
+
+## Sitemap & Chính sách
+- XML Sitemap: https://grammarpro.io.vn/sitemap.xml
+- Giới thiệu: https://grammarpro.io.vn/ve-chung-toi
+- Liên hệ: https://grammarpro.io.vn/lien-he

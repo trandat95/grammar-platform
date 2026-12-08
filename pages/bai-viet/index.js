@@ -1,11 +1,11 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import { getAllBlogPosts } from "../../lib/seo/blog-loader";
+import { getAllBlogPostsWithDynamic } from "../../lib/seo/blog-loader";
 import { buildBreadcrumbJsonLd } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
-  const posts = getAllBlogPosts().map((p) => ({
+  const posts = (await getAllBlogPostsWithDynamic()).map((p) => ({
     slug: p.slug,
     title: p.title,
     description: p.description,
@@ -13,7 +13,7 @@ export async function getStaticProps() {
     publishedAt: p.publishedAt,
     readMinutes: p.readMinutes,
   }));
-  return { props: { posts } };
+  return { props: { posts }, revalidate: 3600 };
 }
 
 export default function BaiVietHubPage({ posts }) {

@@ -2,7 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import AiContentBadge from "../../components/ui-2026/AiContentBadge";
-import { getAllBlogSlugs, getBlogPostBySlug } from "../../lib/seo/blog-loader";
+import { getAllBlogSlugs, getBlogPostBySlugWithDynamic } from "../../lib/seo/blog-loader";
 import {
   SITE_NAME,
   SITE_URL,
@@ -15,14 +15,17 @@ export async function getStaticPaths() {
   const slugs = getAllBlogSlugs();
   return {
     paths: slugs.map((slug) => ({ params: { slug } })),
-    fallback: false,
+    fallback: "blocking",
   };
 }
 
 export async function getStaticProps({ params }) {
-  const data = getBlogPostBySlug(params.slug);
+  const data = await getBlogPostBySlugWithDynamic(params.slug);
   if (!data) return { notFound: true };
-  return { props: data };
+  return {
+    props: data,
+    revalidate: 3600,
+  };
 }
 
 export default function BlogArticlePage({ post, related = [] }) {

@@ -34,7 +34,15 @@ export default function SeoHead({
       <title key="title">{fullTitle}</title>
       {safeDescription && <meta key="description" name="description" content={safeDescription} />}
       <link key="canonical" rel="canonical" href={canonicalUrl} />
-      {noIndex && <meta key="robots" name="robots" content="noindex, follow" />}
+      <meta
+        key="robots"
+        name="robots"
+        content={
+          noIndex
+            ? "noindex, follow"
+            : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        }
+      />
 
       <meta key="og:type" property="og:type" content={ogType} />
       <meta key="og:site_name" property="og:site_name" content={SITE_DISPLAY_NAME} />
