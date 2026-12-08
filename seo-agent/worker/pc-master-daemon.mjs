@@ -22,7 +22,8 @@ import {
   getCurrentVnSeasonalityPlaybook,
   getStagePacingLimits,
 } from "../../lib/seo-agent/guardrails-engine.js";
-import { generatePillarArticleWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
+import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
+import { getGeminiPoolStatus } from "../../lib/seo-agent/gemini-key-pool.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
 const CLOUDFLARED_BIN = "D:\\fb-growth-agent\\bin\\cloudflared.exe";
@@ -57,6 +58,8 @@ const state = {
   lastHeartbeatAt: null,
   lastDailyRunDate: null,
   lastRadarDate: null,
+  lastAiPillarDate: null,
+  lastVocabDripDate: null,
   logs: [],
   busy: false,
 };
@@ -776,19 +779,38 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, "127.0.0.1", async () => {
-  addLog(`PC Master SEO Daemon lắng nghe tại http://127.0.0.1:${PORT}`);
+  const poolInfo = getGeminiPoolStatus();
+  addLog(`PC Master SEO Daemon lắng nghe tại http://127.0.0.1:${PORT} · Gemini Key Pool: ${poolInfo.totalKeys} keys (${poolInfo.source})`);
   await sendHeartbeat();
   setInterval(sendHeartbeat, HEARTBEAT_INTERVAL_MS);
 
-  // Automatic 24/7 PC Scheduler (runs in VN daytime 09:00-20:00)
+  // Automatic 24/7 PC Phase 3 Weekly Scheduler (VN daytime 09:00-20:00)
   setInterval(async () => {
     const vnNow = new Date(Date.now() + 7 * 3600000);
     const today = vnNow.toISOString().slice(0, 10);
     const hourVn = vnNow.getUTCHours();
+    const dayOfWeek = vnNow.getUTCDay(); // 0=Sun, 2=Tue, 3=Wed, 4=Thu
+
+    // Daily Health & Circuit Breaker Check
     if (hourVn >= 9 && hourVn <= 20 && state.lastDailyRunDate !== today) {
       await runDailyCycleOnPc();
     }
-    if (vnNow.getUTCDay() === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
+    // Tue & Thu: Auto AI Pillar Writer (using Gemini Multi-Key Pool, respecting weekly quota)
+    if ((dayOfWeek === 2 || dayOfWeek === 4) && hourVn >= 10 && hourVn <= 18 && state.lastAiPillarDate !== today) {
+      state.lastAiPillarDate = today;
+      try {
+        await fetch(`http://127.0.0.1:${PORT}/api/generate-pillar`, { method: "POST" });
+      } catch {}
+    }
+    // Wed: Auto +15..20 Gold Vocab Sitemap Drip-Feed
+    if (dayOfWeek === 3 && hourVn >= 11 && hourVn <= 18 && state.lastVocabDripDate !== today) {
+      state.lastVocabDripDate = today;
+      try {
+        await fetch(`http://127.0.0.1:${PORT}/api/drip-vocab`, { method: "POST" });
+      } catch {}
+    }
+    // Sun: Competitor Radar
+    if (dayOfWeek === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
       await runCompetitorRadarOnPc();
     }
   }, SCHEDULER_INTERVAL_MS);

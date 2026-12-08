@@ -11,8 +11,10 @@ import {
   getCurrentVnSeasonalityPlaybook,
   getStagePacingLimits,
 } from "../../../lib/seo-agent/guardrails-engine";
-import { generatePillarArticleWithGemini } from "../../../lib/seo-agent/ai-pillar-writer";
+import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../../lib/seo-agent/ai-pillar-writer";
 import { runTursoFeedbackLoop } from "../../../lib/seo-agent/turso-feedback-loop";
+import { getGeminiPoolStatus } from "../../../lib/seo-agent/gemini-key-pool";
+import { fetchGscStrikingDistanceOpportunities } from "../../../lib/seo-agent/gsc-optimizer";
 
 const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const INDEXNOW_KEY = "indexnow-grammarpro-2026";
@@ -682,6 +684,57 @@ export default async function handler(req, res) {
 
         return res.status(200).json({ ok: true, action, item: inserted, wordCount: gen.wordCount, status: nextStatus });
       }
+      if (action === "edit_queue_item") {
+        const { queueId, title, description } = req.body || {};
+        if (!queueId || !title) return res.status(400).json({ error: "Thiếu queueId hoặc title." });
+        const { data: existing } = await serverClient
+          .from("seo_content_queue")
+          .select("payload_json")
+          .eq("id", queueId)
+          .maybeSingle();
+        const nextPayload = { ...(existing?.payload_json || {}) };
+        if (nextPayload.article) {
+          nextPayload.article = {
+            ...nextPayload.article,
+            title: String(title).trim(),
+            ...(description ? { description: String(description).trim().slice(0, 160) } : {}),
+          };
+        }
+        const { data: updated, error: editErr } = await serverClient
+          .from("seo_content_queue")
+          .update({ title: String(title).trim(), payload_json: nextPayload })
+          .eq("id", queueId)
+          .select("*")
+          .single();
+        if (editErr) throw editErr;
+        return res.status(200).json({ ok: true, action, item: updated });
+      }
+      if (action === "refill_backlog") {
+        const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
+        const { data: existingQueue } = await serverClient.from("seo_content_queue").select("title, target_keyword").limit(100);
+        const existingTitles = [
+          ...(backlog.items || []).map((i) => i.title),
+          ...(existingQueue || []).map((q) => q.title),
+        ].filter(Boolean);
+        const existingKeywords = [
+          ...(backlog.items || []).map((i) => i.target_keyword),
+          ...(existingQueue || []).map((q) => q.target_keyword),
+        ].filter(Boolean);
+        const refill = await generateBacklogIdeasWithGemini({ existingTitles, existingKeywords });
+        if (!refill.ok) return res.status(200).json({ ok: false, error: refill.error });
+        if (refill.ideas.length > 0) {
+          await serverClient.from("seo_lessons_learned").insert({
+            category: "auto_backlog_refill",
+            lesson_vi: `AI đề xuất thêm ${refill.ideas.length} chủ đề Pillar mới: ${refill.ideas.map((i) => i.title).join(" | ")}`,
+            evidence_json: { ideas: refill.ideas, keyFingerprint: refill.keyFingerprint },
+          });
+        }
+        return res.status(200).json({ ok: true, action, ideas: refill.ideas, poolSize: refill.poolSize });
+      }
+      if (action === "scan_gsc_opportunities") {
+        const gscResult = await fetchGscStrikingDistanceOpportunities();
+        return res.status(200).json({ ok: true, action, gscResult });
+      }
       if (action === "run_turso_feedback_loop") {
         const feedback = await runTursoFeedbackLoop({ serverClient });
         return res.status(200).json({ ok: true, action, feedback });
@@ -794,6 +847,7 @@ export default async function handler(req, res) {
       competitorSnapshots: competitorSnapshots || [],
       recentRuns: recentRuns || [],
       tursoOrganic,
+      geminiPool: getGeminiPoolStatus(),
       gscStatus: {
         configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),
         siteUrl: `${SITE_URL}/`,

@@ -83,6 +83,10 @@ export default function AdminSeoAgentDashboard() {
   const [actionBusy, setActionBusy] = useState("");
   const [actionNotice, setActionNotice] = useState("");
   const [activeTab, setActiveTab] = useState("brain"); // brain | overview | revenue | backlog | proposals | memory | gsc
+  const [previewItem, setPreviewItem] = useState(null);
+  const [editTitle, setEditTitle] = useState("");
+  const [editDesc, setEditDesc] = useState("");
+  const [gscScanResult, setGscScanResult] = useState(null);
   const tokenRef = useRef("");
 
   const loadDashboard = async () => {
@@ -170,6 +174,24 @@ export default function AdminSeoAgentDashboard() {
         await loadDashboard();
       } else if (action === "review_queue_item") {
         setActionNotice(`Đã cập nhật mục "${json.item?.title || ""}" sang trạng thái ${json.item?.status}.`);
+        await loadDashboard();
+      } else if (action === "scan_gsc_opportunities") {
+        if (json.gscResult) setGscScanResult(json.gscResult);
+        setActionNotice(json.gscResult?.messageVi || `GSC: tìm thấy ${json.gscResult?.opportunities?.length || 0} cơ hội Top 4–15.`);
+      } else {
+        setActionNotice(
+          json?.error
+            ? json.error
+            : json?.feedback?.summaryVi
+            ? json.feedback.summaryVi
+            : json?.ideas
+            ? `AI vừa đề xuất ${json.ideas.length} chủ đề mới (Pool ${json.poolSize || 1} key) — đã lưu vào Trí nhớ.`
+            : json?.item?.title
+            ? `Hoàn tất: "${json.item.title}" (${json.wordCount ? `${json.wordCount} từ · ` : ""}${json.status || "OK"}).`
+            : json?.nextLimit
+            ? `Đã mở khóa Gold Vocab Sitemap lên ${json.nextLimit}/1.432 từ.`
+            : json?.message || "Đã thực hiện thành công."
+        );
         await loadDashboard();
       }
     } catch {
@@ -512,7 +534,33 @@ export default function AdminSeoAgentDashboard() {
                             ? "Đang mở khóa..."
                             : `Mở +20 Từ Gold Sitemap (${brainConfig.vocab_sitemap_limit || 200}/1.432)`}
                         </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("refill_backlog")}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "refill_backlog" ? "Đang đề xuất..." : "Nạp +5 Chủ đề (AI Refill)"}
+                        </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("scan_gsc_opportunities")}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "scan_gsc_opportunities" ? "Đang quét GSC..." : "Quét GSC Top 4–15"}
+                        </button>
                       </div>
+                      {gscScanResult && (
+                        <div style={{ marginTop: "0.75rem", padding: "0.75rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", fontSize: "0.8rem" }}>
+                          <strong>Google Search Console (Top 4–15 CTR Optimizer):</strong>{" "}
+                          {!gscScanResult.configured
+                            ? gscScanResult.messageVi
+                            : gscScanResult.opportunities?.length > 0
+                            ? `Tìm thấy ${gscScanResult.opportunities.length} cơ hội đẩy Top 3: ${gscScanResult.opportunities.slice(0, 3).map((o) => `"${o.query}" (#${o.position}, CTR ${o.ctrPct}%)`).join(" · ")}`
+                            : "Chưa có từ khóa hạng 4–15 nào có CTR thấp cần sửa."}
+                        </div>
+                      )}
                     </div>
 
                     <div style={cardStyle}>
@@ -587,6 +635,17 @@ export default function AdminSeoAgentDashboard() {
                               </div>
                             </div>
                             <div style={{ display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setPreviewItem(item);
+                                  setEditTitle(item.payload_json?.article?.title || item.title || "");
+                                  setEditDesc(item.payload_json?.article?.description || "");
+                                }}
+                                style={secondaryBtnStyle}
+                              >
+                                Xem trước &amp; Sửa
+                              </button>
                               {item.status === "pending_approval" && (
                                 <>
                                   <button
@@ -623,6 +682,111 @@ export default function AdminSeoAgentDashboard() {
                       </div>
                     )}
                   </div>
+
+                  {/* Full-Article Preview & Quick Title/Meta Editor Drawer */}
+                  {previewItem && (
+                    <div
+                      style={{
+                        ...cardStyle,
+                        borderColor: "var(--ds-accent)",
+                        borderWidth: "2px",
+                        display: "flex",
+                        flexDirection: "column",
+                        gap: "0.9rem",
+                      }}
+                    >
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+                        <h3 style={{ margin: 0, fontSize: "1.02rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                          Xem trước &amp; Chỉnh sửa nhanh: {previewItem.target_path}
+                        </h3>
+                        <button type="button" onClick={() => setPreviewItem(null)} style={secondaryBtnStyle}>
+                          Đóng xem trước
+                        </button>
+                      </div>
+
+                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "0.75rem" }}>
+                        <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.82rem", fontWeight: 700 }}>
+                          <span>Tiêu đề SEO ({editTitle.length} ký tự — chuẩn 48–62)</span>
+                          <input
+                            type="text"
+                            value={editTitle}
+                            onChange={(e) => setEditTitle(e.target.value)}
+                            style={{ padding: "0.55rem 0.75rem", borderRadius: "8px", border: "1px solid var(--ds-border)", backgroundColor: "var(--ds-bg-elevated)", color: "var(--ds-text)" }}
+                          />
+                        </label>
+                        <label style={{ display: "flex", flexDirection: "column", gap: "0.3rem", fontSize: "0.82rem", fontWeight: 700 }}>
+                          <span>Meta Description ({editDesc.length} ký tự — chuẩn 130–155)</span>
+                          <input
+                            type="text"
+                            value={editDesc}
+                            onChange={(e) => setEditDesc(e.target.value)}
+                            style={{ padding: "0.55rem 0.75rem", borderRadius: "8px", border: "1px solid var(--ds-border)", backgroundColor: "var(--ds-bg-elevated)", color: "var(--ds-text)" }}
+                          />
+                        </label>
+                      </div>
+
+                      <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={async () => {
+                            await triggerAdminAction("edit_queue_item", {
+                              queueId: previewItem.id,
+                              title: editTitle,
+                              description: editDesc,
+                            });
+                            setPreviewItem(null);
+                          }}
+                          style={secondaryBtnStyle}
+                        >
+                          Lưu chỉnh sửa Title/Meta
+                        </button>
+                        {previewItem.status === "pending_approval" && (
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={async () => {
+                              await triggerAdminAction("review_queue_item", {
+                                queueId: previewItem.id,
+                                decision: "approve",
+                              });
+                              setPreviewItem(null);
+                            }}
+                            style={primaryBtnStyle}
+                          >
+                            Duyệt &amp; Xuất bản Live ngay
+                          </button>
+                        )}
+                      </div>
+
+                      {previewItem.payload_json?.article ? (
+                        <div style={{ padding: "1rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", display: "flex", flexDirection: "column", gap: "0.75rem", maxHeight: "420px", overflowY: "auto", fontSize: "0.88rem", lineHeight: 1.65 }}>
+                          <div>
+                            <strong>Answer-First:</strong> {previewItem.payload_json.article.answerFirst}
+                          </div>
+                          {(previewItem.payload_json.article.sections || []).map((sec, idx) => (
+                            <div key={idx}>
+                              <div style={{ fontWeight: 800, color: "var(--ds-text-heading)", marginBottom: "0.25rem" }}>
+                                {idx + 1}. {sec.heading}
+                              </div>
+                              {(sec.paragraphs || []).map((p, pIdx) => (
+                                <p key={pIdx} style={{ margin: "0 0 0.4rem" }}>{p}</p>
+                              ))}
+                              {sec.bullets?.length > 0 && (
+                                <ul style={{ margin: "0.25rem 0 0", paddingLeft: "1.2rem" }}>
+                                  {sec.bullets.map((b, bIdx) => <li key={bIdx}>{b}</li>)}
+                                </ul>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      ) : (
+                        <div style={{ fontSize: "0.84rem", color: "var(--ds-text-secondary)" }}>
+                          Bản nháp khung (chưa có toàn văn AI). Bấm <strong>AI Viết bài Pillar (Gemini + 12 Gates)</strong> để sinh toàn văn 1.000 từ.
+                        </div>
+                      )}
+                    </div>
+                  )}
 
                   {/* Competitor Radar & Run History */}
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
