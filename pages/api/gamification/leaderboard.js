@@ -31,7 +31,7 @@ async function getLeaderboardBaseTables(serverClient) {
   const { data: payload } = await getOrSetCache(REDIS_LB_BASE_KEY, REDIS_LB_TTL_SEC, async () => {
     const [{ data: profiles }, { data: xpRows }, { data: trackerRows }, { data: streakRows }, { data: progRows }] =
       await Promise.all([
-        serverClient.from("profiles").select("id, full_name, email, status").eq("status", "ACTIVE").limit(500),
+        serverClient.from("profiles").select("id, username, status").eq("status", "ACTIVE").limit(500),
         serverClient.from("user_xp").select("*"),
         serverClient.from("user_learning_trackers").select("user_id, xp, streak, active_days"),
         serverClient.from("user_streaks").select("*"),
@@ -67,7 +67,7 @@ function formatDisplayName(profile, userId, visibility) {
   if (visibility === "anonymous") {
     return `Học viên Ẩn danh #${String(userId).slice(0, 4).toUpperCase()}`;
   }
-  const rawName = profile?.full_name || profile?.email?.split("@")[0] || "Học viên Grammar";
+  const rawName = profile?.username || `Học viên #${String(userId).slice(0, 4).toUpperCase()}`;
   return String(rawName).slice(0, 32);
 }
 

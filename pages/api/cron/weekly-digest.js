@@ -23,7 +23,7 @@ function buildDigestHtml({ displayName, streak, xp, completedLessons }) {
         <a href="${SITE_URL}/" style="display:inline-block;padding:10px 18px;background:#2563eb;color:#ffffff;text-decoration:none;border-radius:8px;font-weight:700;">Tiếp tục phiên ôn 5 phút hôm nay</a>
       </p>
       <p style="margin:0;font-size:12px;color:#64748b;">
-        Bạn nhận được email này vì đã bật Báo cáo học tập định kỳ trên GrammarPro.io.vn. Để tắt, truy cập Cài đặt tài khoản hoặc liên hệ trandat120995@gmail.com.
+        Bạn nhận được thông báo này vì đã bật Báo cáo học tập định kỳ trên GrammarPro.io.vn. Để tắt, truy cập Cài đặt tài khoản hoặc liên hệ qua trang Liên hệ.
       </p>
     </div>
   `;

@@ -5,6 +5,8 @@ import { getBadgeArtworkPath, getLevelIconPath } from "../ui-2026/assetMap";
 import KitIcon from "../ui-2026/KitIcon";
 import { getCachedMonetizationOverview } from "../monetization/MonetizationHub";
 import { getCachedGamificationSummary } from "../gamification/GamificationHub";
+import { formatPublicUsername } from "../../lib/auth/zero-pii-auth";
+import { AuthService } from "../../services/auth.service";
 
 function formatViDateTime(iso) {
   if (!iso) return "—";
@@ -58,6 +60,10 @@ export default function AccountProfileCard({
   const [monData, setMonData] = useState(cachedMon);
   const [gamData, setGamData] = useState(cachedGam);
   const [refreshing, setRefreshing] = useState(!cachedMon || !cachedGam);
+  const [showDeleteBox, setShowDeleteBox] = useState(false);
+  const [deleteConfirmText, setDeleteConfirmText] = useState("");
+  const [deleteBusy, setDeleteBusy] = useState(false);
+  const [deleteError, setDeleteError] = useState("");
   const onSyncRef = useRef(onEntitlementSync);
   onSyncRef.current = onEntitlementSync;
 
@@ -123,8 +129,26 @@ export default function AccountProfileCard({
   const lessonPct = totalLessonsCount > 0 ? Math.min(100, Math.round((completedLessonsCount / totalLessonsCount) * 100)) : 0;
 
   const isLifetime = sub?.plan?.billing_cycle === "lifetime";
-  const expiryIso = sub?.status === "trialing" && sub?.trial_ends_at ? sub.trial_ends_at : sub?.current_period_end;
+  const expiryIso = entitlement.vipExpiresAt || (sub?.status === "trialing" && sub?.trial_ends_at ? sub.trial_ends_at : sub?.current_period_end);
   const daysLeft = isLifetime ? null : getDaysRemaining(expiryIso);
+  const publicUsername = formatPublicUsername(currentUser);
+
+  const handleSelfDelete = async () => {
+    setDeleteError("");
+    if (deleteConfirmText.trim().toUpperCase() !== "XOA TAI KHOAN") {
+      setDeleteError('Vui lòng gõ chính xác "XOA TAI KHOAN" để xác nhận.');
+      return;
+    }
+    setDeleteBusy(true);
+    try {
+      await AuthService.deleteMyAccount(authToken, deleteConfirmText.trim());
+      if (onLogout) await onLogout();
+    } catch (err) {
+      setDeleteError(err?.message || "Không thể xóa tài khoản lúc này.");
+    } finally {
+      setDeleteBusy(false);
+    }
+  };
 
   const subStatusLabel =
     sub?.status === "active"
@@ -174,12 +198,12 @@ export default function AccountProfileCard({
           />
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
-              <span style={{ fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>{currentUser.name}</span>
+              <span style={{ fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>@{publicUsername}</span>
               <Badge tone={effectiveRole === "ADMIN" ? "danger" : effectiveRole === "TRIAL_200M" ? "accent" : hasVip ? "success" : "neutral"} icon={effectiveRole === "ADMIN" ? "shield" : hasVip ? "crown" : "user"} isLight={isLight}>
                 {effectiveRole === "ADMIN" ? "ADMIN" : effectiveRole === "TRIAL_200M" ? "TRIAL 200P" : hasVip ? "VIP" : "FREE"}
               </Badge>
             </div>
-            <div style={{ fontSize: "0.78rem", color: T.textSecondary, marginTop: "0.1rem" }}>{currentUser.email}</div>
+            <div style={{ fontSize: "0.75rem", color: T.textSecondary, marginTop: "0.1rem" }}>Tài khoản ẩn danh (Zero-PII)</div>
             <div style={{ fontSize: "0.7rem", color: T.textMuted, marginTop: "0.1rem" }}>
               Level {displayLevel} • {displayTitle} • Tham gia từ {currentUser.createdAt || "—"}
             </div>
@@ -217,10 +241,10 @@ export default function AccountProfileCard({
               {effectiveRole === "ADMIN"
                 ? "Quản trị viên hệ thống"
                 : effectiveRole === "TRIAL_200M"
-                ? "Dùng thử 200 phút VIP (0đ)"
+                ? "Trải nghiệm 200 phút VIP"
                 : hasVip
-                ? "VIP Đặc quyền"
-                : "Gói Miễn Phí"}
+                ? "VIP Đã Kích Hoạt"
+                : "Tài khoản Tiêu chuẩn"}
             </Badge>
           )}
         </div>
@@ -242,7 +266,7 @@ export default function AccountProfileCard({
                 {sub.plan?.name_vi || (sub.status === "trialing" ? "Dùng thử VIP" : "Thành viên VIP")}
               </div>
               <div style={{ fontSize: "0.69rem", color: T.textMuted, marginTop: "0.1rem" }}>
-                Cổng: {sub.provider === "sepay" ? "SePay VA (VietQR)" : sub.provider === "manual" ? "Hệ thống / Dùng thử" : sub.provider?.toUpperCase()}
+                Hình thức: Kích hoạt VIP Key / Hệ thống
               </div>
             </div>
 
@@ -251,11 +275,6 @@ export default function AccountProfileCard({
               <div style={{ fontWeight: 700, color: T.textSecondary, marginTop: "0.15rem" }}>
                 {formatViDateTime(sub.current_period_start)}
               </div>
-              {latestTx && (
-                <div style={{ fontSize: "0.69rem", color: T.textMuted, marginTop: "0.1rem" }}>
-                  Giao dịch: {latestTx.provider_tx_id || latestTx.coupon_code || `${Number(latestTx.final_amount_vnd || 0).toLocaleString()}đ`}
-                </div>
-              )}
             </div>
 
             <div style={{ backgroundColor: T.bgElevated, padding: "0.55rem 0.7rem", borderRadius: "8px", border: `1px solid ${T.borderSubtle}`, gridColumn: "1 / -1" }}>
@@ -277,10 +296,10 @@ export default function AccountProfileCard({
         ) : effectiveRole === "TRIAL_200M" ? (
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.65rem", flexWrap: "wrap" }}>
             <div style={{ fontSize: "0.78rem", color: T.textSecondary, lineHeight: 1.5 }}>
-              Bạn đang trong <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP (0đ). Hết 200 phút sẽ tự về gói Miễn phí; mua gói VIP sớm để bảo lưu phút dư và học không giới hạn.
+              Bạn đang trong <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP. Kích hoạt VIP Key hoặc liên hệ Zalo Admin để mở khóa không giới hạn.
             </div>
             <Button size="sm" variant="primary" icon="hub-vip" isLight={isLight} onClick={onOpenVipHub}>
-              Xem gói VIP
+              Mở khóa VIP
             </Button>
           </div>
         ) : hasVip ? (
@@ -479,9 +498,71 @@ export default function AccountProfileCard({
           Đổi / Đăng nhập tài khoản khác
         </Button>
         <Button size="sm" variant="primary" icon="hub-vip" isLight={isLight} onClick={onOpenVipHub}>
-          {hasVip ? "Xem chi tiết & Gia hạn VIP" : "Nâng cấp VIP ngay"}
+          {hasVip ? "Quản lý VIP & Nhập Key" : "Mở khóa VIP ngay"}
         </Button>
       </div>
+
+      {/* Zero-PII Data Hygiene: Self-Delete Account */}
+      {effectiveRole !== "ADMIN" && (
+        <div
+          style={{
+            marginTop: "0.25rem",
+            padding: "0.85rem 1rem",
+            borderRadius: "12px",
+            border: `1px solid ${T.borderSubtle}`,
+            backgroundColor: T.bgElevated,
+            display: "flex",
+            flexDirection: "column",
+            gap: "0.55rem",
+          }}
+        >
+          <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+            <div style={{ fontSize: "0.78rem", fontWeight: 700, color: T.textSecondary }}>
+              Quyền riêng tư &amp; Vệ sinh dữ liệu
+            </div>
+            <Button
+              size="sm"
+              variant="danger"
+              isLight={isLight}
+              onClick={() => {
+                setShowDeleteBox((v) => !v);
+                setDeleteError("");
+              }}
+            >
+              Xóa tài khoản &amp; toàn bộ dữ liệu
+            </Button>
+          </div>
+          {showDeleteBox && (
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", paddingTop: "0.35rem" }}>
+              <div style={{ fontSize: "0.76rem", color: T.textSecondary, lineHeight: 1.5 }}>
+                Thao tác này sẽ xóa vĩnh viễn tài khoản <strong>@{publicUsername}</strong> cùng toàn bộ tiến độ học tập, XP và lịch sử làm bài. Gõ <strong>XOA TAI KHOAN</strong> để xác nhận:
+              </div>
+              <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
+                <input
+                  type="text"
+                  value={deleteConfirmText}
+                  onChange={(e) => setDeleteConfirmText(e.target.value)}
+                  placeholder="XOA TAI KHOAN"
+                  style={{
+                    flex: 1,
+                    minWidth: "160px",
+                    padding: "0.45rem 0.7rem",
+                    borderRadius: "8px",
+                    border: `1px solid ${T.border}`,
+                    backgroundColor: T.card,
+                    color: T.text,
+                    fontSize: "0.82rem",
+                  }}
+                />
+                <Button size="sm" variant="danger" isLight={isLight} disabled={deleteBusy} onClick={handleSelfDelete}>
+                  {deleteBusy ? "Đang xóa..." : "Xác nhận xóa vĩnh viễn"}
+                </Button>
+              </div>
+              {deleteError && <div style={{ fontSize: "0.76rem", color: T.danger, fontWeight: 600 }}>{deleteError}</div>}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 }

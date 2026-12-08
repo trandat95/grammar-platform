@@ -221,7 +221,7 @@ export default function TopicPracticePage() {
                     })}
                     style={{ padding: '0.75rem 1.6rem', fontWeight: 800, fontSize: '0.95rem' }}
                   >
-                    Nâng Cấp VIP Mở Khóa Chủ Điểm Này (Từ 29.000đ) &rarr;
+                    Mở Khóa VIP Để Luyện Chủ Điểm Này &rarr;
                   </button>
                   <a
                     href="/toeic#topics"

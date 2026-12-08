@@ -1,17 +1,40 @@
+import crypto from "crypto";
 import { supabaseServer } from "../../../lib/supabase/server";
 import {
   attachCorrelationId,
   checkApiRateLimit,
-  sanitizeShortText,
   sendSafeServerError,
 } from "../../../lib/api/security-guard";
+import { validateUsername, toInternalAuthEmail } from "../../../lib/auth/zero-pii-auth";
 
-const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+const RECOVERY_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+function generateRecoverySegment(len = 4) {
+  const bytes = crypto.randomBytes(len);
+  let out = "";
+  for (let i = 0; i < len; i += 1) {
+    out += RECOVERY_ALPHABET[bytes[i] % RECOVERY_ALPHABET.length];
+  }
+  return out;
+}
+
+export function generateRecoveryCode() {
+  return `GP-REC-${generateRecoverySegment(4)}-${generateRecoverySegment(4)}`;
+}
+
+export function hashRecoveryCode(code) {
+  const pepper = process.env.SUPABASE_SERVICE_ROLE_KEY?.slice(0, 16) || "gp_zero_pii_pepper";
+  return crypto
+    .createHash("sha256")
+    .update(`${pepper}:${String(code || "").trim().toUpperCase()}`)
+    .digest("hex");
+}
 
 /**
- * Milestone 2.15.27: Instant Auto-Confirmed Registration API
- * Creates a Supabase Auth user with `email_confirm: true` via service_role
- * so learners can register and log in immediately without email verification.
+ * M10.4: Zero-PII Username-Only Registration API
+ * - Rejects email (@) and phone number (9-11 digits) formats
+ * - Maps username -> ${username}@local.grammarpro internally for Supabase Auth
+ * - Generates a one-time Recovery Code (GP-REC-XXXX-XXXX) and stores only its SHA-256 hash
  */
 export default async function handler(req, res) {
   const correlationId = attachCorrelationId(req, res);
@@ -33,22 +56,21 @@ export default async function handler(req, res) {
     return res.status(503).json({
       success: false,
       code: "SERVICE_ROLE_UNAVAILABLE",
-      error: "Auto-confirm registration unavailable; fallback to standard signUp.",
+      error: "Hệ thống đăng ký tạm thời gián đoạn.",
       correlationId,
     });
   }
 
   try {
-    const { email, password, fullName = "" } = req.body || {};
-    const cleanEmail = String(email || "").trim().toLowerCase();
-    const cleanPassword = String(password || "");
-    const cleanName = sanitizeShortText(String(fullName || cleanEmail.split("@")[0] || "Học viên"), 120);
+    const rawUsername = req.body?.username ?? "";
+    const cleanPassword = String(req.body?.password || "");
 
-    if (!EMAIL_REGEX.test(cleanEmail)) {
+    const check = validateUsername(rawUsername);
+    if (!check.valid) {
       return res.status(422).json({
         success: false,
-        code: "INVALID_EMAIL",
-        error: "Địa chỉ email không hợp lệ.",
+        code: "INVALID_USERNAME",
+        error: check.error,
         correlationId,
       });
     }
@@ -62,12 +84,34 @@ export default async function handler(req, res) {
       });
     }
 
+    const username = check.username;
+    const internalEmail = toInternalAuthEmail(username);
+
+    // Check username availability first
+    const { data: existing } = await supabaseServer
+      .from("profiles")
+      .select("id")
+      .ilike("username", username)
+      .maybeSingle();
+
+    if (existing) {
+      return res.status(409).json({
+        success: false,
+        code: "USERNAME_EXISTS",
+        error: `Biệt danh "${username}" đã có người sử dụng. Vui lòng chọn biệt danh khác.`,
+        correlationId,
+      });
+    }
+
+    const recoveryCode = generateRecoveryCode();
+    const recoveryCodeHash = hashRecoveryCode(recoveryCode);
+
     const { data, error } = await supabaseServer.auth.admin.createUser({
-      email: cleanEmail,
+      email: internalEmail,
       password: cleanPassword,
       email_confirm: true,
       user_metadata: {
-        full_name: cleanName,
+        username,
         role: "FREE",
       },
     });
@@ -77,15 +121,15 @@ export default async function handler(req, res) {
       if (/already been registered|already exists|duplicate|email_exists/i.test(msg)) {
         return res.status(409).json({
           success: false,
-          code: "EMAIL_EXISTS",
-          error: `Email "${cleanEmail}" đã được đăng ký trước đó. Vui lòng chuyển sang tab Đăng nhập!`,
+          code: "USERNAME_EXISTS",
+          error: `Biệt danh "${username}" đã được đăng ký trước đó. Vui lòng chuyển sang tab Đăng nhập!`,
           correlationId,
         });
       }
       return res.status(400).json({
         success: false,
         code: "REGISTER_FAILED",
-        error: msg || "Không thể tạo tài khoản lúc này.",
+        error: "Không thể tạo tài khoản lúc này. Vui lòng thử lại.",
         correlationId,
       });
     }
@@ -96,19 +140,28 @@ export default async function handler(req, res) {
         .upsert(
           {
             id: data.user.id,
-            email: cleanEmail,
-            full_name: cleanName,
+            username,
+            email: internalEmail,
+            full_name: username,
             role: "FREE",
             status: "ACTIVE",
+            is_vip: false,
+            recovery_code_hash: recoveryCodeHash,
           },
-          { onConflict: "id", ignoreDuplicates: true }
+          { onConflict: "id" }
         );
     }
 
     return res.status(200).json({
       success: true,
       autoConfirmed: true,
-      user: data.user,
+      username,
+      recoveryCode,
+      user: {
+        id: data.user?.id,
+        username,
+        role: "FREE",
+      },
       correlationId,
     });
   } catch (err) {

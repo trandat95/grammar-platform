@@ -330,8 +330,8 @@ export default function ToeicScoreCalculatorPage() {
             <Link href={diagnosis.secondaryLink.href} className="ds-focusable" style={secondaryCtaStyle}>
               {diagnosis.secondaryLink.label}
             </Link>
-            <Link href="/bang-gia" className="ds-focusable" style={secondaryCtaStyle}>
-              Dùng thử 200 phút học chủ động
+            <Link href="/?view=vip" className="ds-focusable" style={secondaryCtaStyle}>
+              Mở khóa VIP &amp; Luyện tập đầy đủ
             </Link>
           </div>
         </section>

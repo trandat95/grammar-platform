@@ -5,16 +5,17 @@ import {
   signUpWithSupabase,
   signOutSupabase,
   getProfile,
-  getTracker
+  getTracker,
 } from '../lib/supabase/client';
+import { formatPublicUsername } from '../lib/auth/zero-pii-auth';
 
 const GUEST_USER = {
   id: 'guest',
+  username: 'guest',
   name: 'Khách (Chưa đăng nhập)',
-  email: 'guest@grammarpro.com',
   role: 'FREE',
   status: 'ACTIVE',
-  createdAt: '2026-11-11',
+  createdAt: '2026-12-08',
   isGuest: true,
 };
 
@@ -22,13 +23,13 @@ const DEFAULT_TRACKER = {
   streak: 0,
   xp: 0,
   completedLessons: [],
-  quizzesCompletedToday: 0
+  quizzesCompletedToday: 0,
 };
 
 /**
- * useGlobalAuth Hook
+ * useGlobalAuth Hook (Zero-PII Edition)
  * Provides shared real-time user authentication, Supabase profile sync,
- * learning tracker (Streak, XP), and modal controls across all pages.
+ * learning tracker (Streak, XP), and modal controls without exposing real or synthetic emails.
  */
 export default function useGlobalAuth() {
   const [currentUser, setCurrentUser] = useState(GUEST_USER);
@@ -39,25 +40,32 @@ export default function useGlobalAuth() {
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
-  // Load user session from Supabase
   const refreshUser = useCallback(async () => {
     try {
-      const { data: { session } } = await supabase.auth.getSession();
+      const {
+        data: { session },
+      } = await supabase.auth.getSession();
 
       if (session?.user) {
         setActiveAuthToken(session.access_token || null);
 
-        // Fetch user profile from Supabase
         const profile = await getProfile(session.user.id).catch(() => null);
+        const publicUsername = formatPublicUsername({
+          username: profile?.username || session.user.user_metadata?.username,
+          name: profile?.name,
+          email: session.user.email,
+        });
 
         const loadedUser = {
           id: session.user.id,
-          name: profile?.name || session.user.user_metadata?.full_name || session.user.email?.split('@')[0] || 'Học viên',
-          email: session.user.email || profile?.email || '',
+          username: publicUsername,
+          name: publicUsername,
           role: profile?.role || 'FREE',
           status: profile?.status || 'ACTIVE',
-          createdAt: profile?.created_at || session.user.created_at || '2026-11-11',
-          isGuest: false
+          isVip: Boolean(profile?.is_vip || profile?.role === 'VIP' || profile?.role === 'ADMIN'),
+          vipExpiresAt: profile?.vip_expires_at || null,
+          createdAt: profile?.created_at || session.user.created_at || '2026-12-08',
+          isGuest: false,
         };
 
         setCurrentUser(loadedUser);
@@ -66,7 +74,6 @@ export default function useGlobalAuth() {
           localStorage.setItem('ge_user_role', loadedUser.role);
         }
 
-        // Fetch tracker
         const tracker = await getTracker(session.user.id).catch(() => null);
         if (tracker) {
           setUserTracker(tracker);
@@ -77,7 +84,6 @@ export default function useGlobalAuth() {
           } catch (e) {}
         }
       } else {
-        // Fallback to local guest profile (load guest or last active user tracker/counts)
         setCurrentUser(GUEST_USER);
         setActiveAuthToken(null);
         if (typeof window !== 'undefined') {
@@ -100,8 +106,7 @@ export default function useGlobalAuth() {
   useEffect(() => {
     refreshUser();
 
-    // Listen to Supabase Auth state changes
-    const { data: authListener } = supabase.auth.onAuthStateChange(async (event, session) => {
+    const { data: authListener } = supabase.auth.onAuthStateChange(async (event) => {
       if (event === 'SIGNED_IN' || event === 'USER_UPDATED' || event === 'TOKEN_REFRESHED') {
         refreshUser();
       } else if (event === 'SIGNED_OUT') {
@@ -120,7 +125,6 @@ export default function useGlobalAuth() {
     };
   }, [refreshUser]);
 
-  // Load counts from localStorage
   useEffect(() => {
     if (typeof window === 'undefined') return;
     try {
@@ -135,24 +139,39 @@ export default function useGlobalAuth() {
   const openAuthModal = useCallback(() => setIsAuthModalOpen(true), []);
   const closeAuthModal = useCallback(() => setIsAuthModalOpen(false), []);
 
-  const handleLogin = async (email, password) => {
-    const res = await signInWithSupabase(email, password);
-    if (res.success) {
-      await refreshUser();
-      closeAuthModal();
-      return { success: true };
+  const handleLogin = async (username, password) => {
+    try {
+      const res = await signInWithSupabase(username, password);
+      if (res?.user || res?.session || res?.success) {
+        await refreshUser();
+        closeAuthModal();
+        return { success: true };
+      }
+      return { success: false, error: 'Sai biệt danh hoặc mật khẩu.' };
+    } catch (err) {
+      return { success: false, error: err?.message || 'Đăng nhập không thành công.' };
     }
-    return { success: false, error: res.error || 'Đăng nhập không thành công' };
   };
 
-  const handleSignUp = async (email, password, name) => {
-    const res = await signUpWithSupabase(email, password, { full_name: name });
-    if (res.success) {
-      await refreshUser();
-      closeAuthModal();
-      return { success: true };
+  const handleSignUp = async (username, password) => {
+    try {
+      const res = await signUpWithSupabase(username, password);
+      if (res?.user || res?.session || res?.success) {
+        await refreshUser();
+        // Keep modal open when recoveryCode is returned so user can save it once
+        if (!res?.recoveryCode) {
+          closeAuthModal();
+        }
+        return {
+          success: true,
+          username: res?.username || username,
+          recoveryCode: res?.recoveryCode || null,
+        };
+      }
+      return { success: false, error: 'Đăng ký không thành công.' };
+    } catch (err) {
+      return { success: false, error: err?.message || 'Đăng ký không thành công.' };
     }
-    return { success: false, error: res.error || 'Đăng ký không thành công' };
   };
 
   const handleLogout = async () => {
@@ -177,6 +196,6 @@ export default function useGlobalAuth() {
     handleLogout,
     refreshUser,
     isLoading,
-    syncState: { status: 'synced', pendingCount: 0 }
+    syncState: { status: 'synced', pendingCount: 0 },
   };
 }

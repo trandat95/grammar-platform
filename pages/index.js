@@ -110,6 +110,7 @@ const DailyChallenge5Card = dynamic(() => import("../components/learning/DailyCh
 const CustomDrillBuilderPanel = dynamic(() => import("../components/learning/CustomDrillBuilderPanel"), { ssr: false });
 const MiniEmailProofreader = dynamic(() => import("../components/learning/MiniEmailProofreader"), { ssr: false });
 const TwinDrillModal = dynamic(() => import("../components/learning/TwinDrillModal"), { ssr: false });
+const UnifiedAuthModal = dynamic(() => import("../components/auth/UnifiedAuthModal"), { ssr: false });
 // @gp-anchor:dynamic-imports
 import {
   supabase,
@@ -253,10 +254,10 @@ export default function Home() {
   const [stepUpSubmitting, setStepUpSubmitting] = useState(false);
   const [stepUpError, setStepUpError] = useState("");
   const [adminVipPlans, setAdminVipPlans] = useState([
-    { code: "VIP_MONTHLY", name_vi: "VIP Tháng Linh Hoạt", billing_cycle: "monthly", price_vnd: 29000 },
-    { code: "VIP_QUARTERLY", name_vi: "VIP 3 Tháng Bứt Phá", billing_cycle: "quarterly", price_vnd: 49000 },
-    { code: "VIP_YEARLY", name_vi: "VIP Năm Chuyên Sâu", billing_cycle: "yearly", price_vnd: 79000 },
-    { code: "VIP_LIFETIME", name_vi: "VIP Trọn Đời Toàn Diện", billing_cycle: "lifetime", price_vnd: 109000 },
+    { code: "VIP_MONTHLY", name_vi: "VIP 30 Ngày", billing_cycle: "monthly" },
+    { code: "VIP_QUARTERLY", name_vi: "VIP 90 Ngày", billing_cycle: "quarterly" },
+    { code: "VIP_YEARLY", name_vi: "VIP 365 Ngày", billing_cycle: "yearly" },
+    { code: "VIP_LIFETIME", name_vi: "VIP Không Giới Hạn", billing_cycle: "lifetime" },
   ]);
   const [vipGrantModal, setVipGrantModal] = useState({
     open: false,
@@ -1347,7 +1348,7 @@ export default function Home() {
           setAuthEmail("");
           setAuthPassword("");
           setAuthConfirmPassword("");
-          triggerXpGain(50, `Chào mừng ${newUser.name}! Đã tặng 200 phút đầu dùng đủ VIP (0đ)!`);
+          triggerXpGain(50, `Chào mừng ${newUser.name}! Đã mở 200 phút trải nghiệm VIP!`);
           logActivity(data.user.id, email, "REGISTER", { full_name: name });
           // M9.2: Immediately sync 200-minute VIP trial entitlement so exercises unlock without reload
           fetch(`/api/monetization/overview?user_id=${encodeURIComponent(data.user.id)}`, {
@@ -2196,7 +2197,7 @@ export default function Home() {
     };
     const onOpenAuthRegister = () => {
       setAuthError("");
-      setAuthSuccess("Tạo tài khoản Email miễn phí để lưu kết quả học tập và nhận ngay 200 phút đầu dùng đủ tính năng VIP (0đ).");
+      setAuthSuccess("Tạo tài khoản bằng Biệt danh (Username) để lưu kết quả học tập và mở 200 phút trải nghiệm tính năng VIP.");
       setAuthTab("register");
       setShowSwitchAuthForm(false);
       setAuthModalOpen(true);
@@ -3382,9 +3383,8 @@ export default function Home() {
         </div>
       )}
 
-      {/* Auth Modal (WCAG 2.2 AA FocusTrapModal2026) */}
-      <FocusTrapModal2026
-        id="auth-modal"
+      {/* Zero-PII Unified Auth Modal (Username-Only + Recovery Code + Self-Delete) */}
+      <UnifiedAuthModal
         isOpen={authModalOpen}
         onClose={() => {
           setAuthModalOpen(false);
@@ -3392,508 +3392,66 @@ export default function Home() {
           setAuthError("");
           setAuthSuccess("");
         }}
-        title={
-          !currentUser.isGuest && !showSwitchAuthForm && authTab !== "reset"
-            ? "Hồ sơ Tài khoản, Gói VIP & Thành tích"
-            : authTab === "login"
-            ? "Đăng nhập tài khoản"
-            : authTab === "register"
-            ? "Đăng ký thành viên"
-            : authTab === "forgot"
-            ? "Khôi phục mật khẩu"
-            : "Đặt lại mật khẩu mới"
-        }
-        maxWidth={!currentUser.isGuest && !showSwitchAuthForm && authTab !== "reset" ? "580px" : "460px"}
-        padding="24px"
-      >
-        {!currentUser.isGuest && !showSwitchAuthForm && authTab !== "reset" ? (
-          <AccountProfileCard
-            currentUser={currentUser}
-            authToken={activeAuthToken}
-            completedLessonsCount={(userTracker?.completedLessons || []).length}
-            totalLessonsCount={53}
-            userTracker={userTracker}
-            savedMistakesCount={savedMistakes.length}
-            savedVocabCount={savedVocab.length}
-            isLight={isLight}
-            onEntitlementSync={handleServerEntitlementSync}
-            onOpenVipHub={() => {
+        currentUser={currentUser}
+        activeAuthToken={activeAuthToken}
+        userTracker={userTracker}
+        savedMistakesCount={savedMistakes.length}
+        savedVocabCount={savedVocab.length}
+        isLight={isLight}
+        onLogin={async (username, password) => {
+          try {
+            const data = await signInWithSupabase(username, password);
+            if (data?.session?.access_token) setActiveAuthToken(data.session.access_token);
+            if (data?.user) {
+              const prof = await getProfile(data.user.id).catch(() => null);
+              const displayUsername = prof?.username || data.user.user_metadata?.username || String(username).split("@")[0];
+              const loggedUser = {
+                id: data.user.id,
+                username: displayUsername,
+                name: displayUsername,
+                role: prof?.role || "FREE",
+                status: prof?.status || "ACTIVE",
+                createdAt: prof?.created_at || getTodayDateStr(),
+                isGuest: false,
+              };
+              setCurrentUser(loggedUser);
+              localStorage.setItem("grammar_active_user_id", data.user.id);
               setAuthModalOpen(false);
-              setCurrentView("vip");
-            }}
-            onOpenGamificationHub={() => {
-              setAuthModalOpen(false);
-              setCurrentView("gamification");
-            }}
-            onSwitchAccount={() => {
-              setAuthError("");
-              setAuthSuccess("");
-              setAuthTab("login");
-              setShowSwitchAuthForm(true);
-            }}
-            onLogout={handleLogout}
-          />
-        ) : (
-          <>
-            {!currentUser.isGuest && showSwitchAuthForm && authTab !== "reset" && (
-              <div style={{ marginBottom: "0.9rem" }}>
-                <button
-                  type="button"
-                  onClick={() => {
-                    setShowSwitchAuthForm(false);
-                    setAuthError("");
-                    setAuthSuccess("");
-                  }}
-                  className="ds-focusable"
-                  style={{
-                    background: "none",
-                    border: "none",
-                    padding: 0,
-                    color: T.accent,
-                    fontSize: "0.82rem",
-                    fontWeight: "700",
-                    cursor: "pointer",
-                  }}
-                >
-                  ← Quay lại Hồ sơ ({currentUser.name})
-                </button>
-              </div>
-            )}
-
-        {authError && (
-          <div style={{ padding: "0.65rem 0.85rem", backgroundColor: T.dangerBg, border: `1px solid ${T.dangerBorder}`, borderRadius: "6px", color: T.danger, fontSize: "0.84rem", marginBottom: "1rem", lineHeight: 1.45 }}>
-            <div>{authError}</div>
-            {authUnconfirmedEmail && (
-              <div style={{ marginTop: "0.55rem", display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
-                <button
-                  type="button"
-                  disabled={authSubmitting}
-                  onClick={handleResendConfirmation}
-                  className="ds-focusable"
-                  style={{
-                    padding: "0.35rem 0.7rem",
-                    backgroundColor: T.accentBg,
-                    border: `1px solid ${T.accentBorder}`,
-                    color: T.accent,
-                    borderRadius: "6px",
-                    fontSize: "0.78rem",
-                    fontWeight: "700",
-                    display: "inline-flex",
-                    alignItems: "center",
-                    gap: "0.35rem",
-                    cursor: authSubmitting ? "not-allowed" : "pointer",
-                  }}
-                >
-                  <KitIcon name="refresh" size={14} />
-                  <span>Gửi lại email xác nhận ({authUnconfirmedEmail})</span>
-                </button>
-              </div>
-            )}
-          </div>
-        )}
-
-        {authSuccess && (
-          <div style={{ padding: "0.65rem 0.85rem", backgroundColor: T.successBg, border: `1px solid ${T.successBorder}`, borderRadius: "6px", color: T.success, fontSize: "0.84rem", marginBottom: "1rem", lineHeight: 1.45 }}>
-            {authSuccess}
-          </div>
-        )}
-
-        {(authTab === "login" || authTab === "register") && (
-          <>
-            <GrammarProLogo variant="auth" />
-            <div style={{ display: "flex", backgroundColor: T.bgElevated, padding: "3px", borderRadius: "6px", marginBottom: "1.25rem" }}>
-            <button
-              type="button"
-              onClick={() => { setAuthTab("login"); setAuthError(""); setAuthSuccess(""); setAuthConfirmPassword(""); }}
-              className="ds-focusable"
-              style={{
-                flex: 1,
-                padding: "0.4rem",
-                borderRadius: "4px",
-                border: "none",
-                fontSize: "0.825rem",
-                fontWeight: authTab === "login" ? "700" : "500",
-                backgroundColor: authTab === "login" ? T.card : "transparent",
-                color: authTab === "login" ? T.text : T.textMuted,
-                boxShadow: authTab === "login" ? T.shadow : "none",
-                cursor: "pointer",
-              }}
-            >
-              Đăng nhập
-            </button>
-            <button
-              type="button"
-              onClick={() => { setAuthTab("register"); setAuthError(""); setAuthSuccess(""); setAuthConfirmPassword(""); }}
-              className="ds-focusable"
-              style={{
-                flex: 1,
-                padding: "0.4rem",
-                borderRadius: "4px",
-                border: "none",
-                fontSize: "0.825rem",
-                fontWeight: authTab === "register" ? "700" : "500",
-                backgroundColor: authTab === "register" ? T.card : "transparent",
-                color: authTab === "register" ? T.text : T.textMuted,
-                boxShadow: authTab === "register" ? T.shadow : "none",
-                cursor: "pointer",
-              }}
-            >
-              Đăng ký mới
-            </button>
-            </div>
-
-            {authTab === "register" && (
-              <div style={{ fontSize: "0.75rem", color: T.success, fontWeight: 600, textAlign: "center", marginBottom: "0.85rem" }}>
-                Tặng ngay 200 phút đầu dùng đủ tính năng VIP miễn phí (0đ) khi tạo tài khoản
-              </div>
-            )}
-          </>
-        )}
-
-        {authTab === "forgot" ? (
-          <form onSubmit={handleForgotPassword}>
-            <p style={{ margin: "0 0 0.9rem", fontSize: "0.82rem", color: T.textSecondary, lineHeight: 1.5 }}>
-              Nhập email tài khoản đã đăng ký. Hệ thống sẽ gửi đường dẫn đặt lại mật khẩu trực tiếp qua email cho bạn.
-            </p>
-            <div style={{ marginBottom: "1.25rem" }}>
-              <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                Email khôi phục:
-              </label>
-              <input
-                type="email"
-                required
-                value={authEmail}
-                placeholder="name@example.com"
-                onChange={(e) => setAuthEmail(e.target.value)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  padding: "0.55rem 0.75rem",
-                  backgroundColor: T.inputBg,
-                  border: `1px solid ${T.border}`,
-                  borderRadius: "6px",
-                  color: T.text,
-                  fontSize: "0.875rem",
-                }}
-              />
-            </div>
-            <button
-              type="submit"
-              disabled={authSubmitting}
-              className="ds-btn ds-focusable"
-              style={{
-                width: "100%",
-                padding: "0.65rem",
-                backgroundColor: "var(--ds-btn-primary)",
-                color: "#ffffff",
-                border: "none",
-                borderRadius: "6px",
-                fontWeight: "700",
-                fontSize: "0.9rem",
-                cursor: authSubmitting ? "not-allowed" : "pointer",
-                opacity: authSubmitting ? 0.75 : 1,
-              }}
-            >
-              {authSubmitting ? "Đang gửi email..." : "Gửi link khôi phục mật khẩu"}
-            </button>
-            <div style={{ marginTop: "0.85rem", textAlign: "center" }}>
-              <button
-                type="button"
-                onClick={() => { setAuthTab("login"); setAuthError(""); setAuthSuccess(""); }}
-                className="ds-focusable"
-                style={{
-                  background: "none",
-                  border: "none",
-                  color: T.accent,
-                  fontSize: "0.82rem",
-                  fontWeight: "600",
-                  cursor: "pointer",
-                }}
-              >
-                ← Quay lại đăng nhập
-              </button>
-            </div>
-          </form>
-        ) : authTab === "reset" ? (
-          <form onSubmit={handleResetPassword}>
-            <p style={{ margin: "0 0 0.9rem", fontSize: "0.82rem", color: T.textSecondary, lineHeight: 1.5 }}>
-              Vui lòng nhập mật khẩu mới (tối thiểu 6 ký tự) để hoàn tất khôi phục tài khoản.
-            </p>
-            <div style={{ marginBottom: "1rem" }}>
-              <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                Mật khẩu mới:
-              </label>
-              <input
-                type="password"
-                required
-                minLength={6}
-                value={authPassword}
-                placeholder="Tối thiểu 6 ký tự"
-                onChange={(e) => setAuthPassword(e.target.value)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  padding: "0.55rem 0.75rem",
-                  backgroundColor: T.inputBg,
-                  border: `1px solid ${T.border}`,
-                  borderRadius: "6px",
-                  color: T.text,
-                  fontSize: "0.875rem",
-                }}
-              />
-            </div>
-            <div style={{ marginBottom: "1.25rem" }}>
-              <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                Nhập lại mật khẩu mới:
-              </label>
-              <input
-                type="password"
-                required
-                minLength={6}
-                value={authConfirmPassword}
-                placeholder="Xác nhận mật khẩu mới"
-                onChange={(e) => setAuthConfirmPassword(e.target.value)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  padding: "0.55rem 0.75rem",
-                  backgroundColor: T.inputBg,
-                  border: `1px solid ${T.border}`,
-                  borderRadius: "6px",
-                  color: T.text,
-                  fontSize: "0.875rem",
-                }}
-              />
-            </div>
-            <button
-              type="submit"
-              disabled={authSubmitting}
-              className="ds-btn ds-focusable"
-              style={{
-                width: "100%",
-                padding: "0.65rem",
-                backgroundColor: "var(--ds-btn-primary)",
-                color: "#ffffff",
-                border: "none",
-                borderRadius: "6px",
-                fontWeight: "700",
-                fontSize: "0.9rem",
-                cursor: authSubmitting ? "not-allowed" : "pointer",
-                opacity: authSubmitting ? 0.75 : 1,
-              }}
-            >
-              {authSubmitting ? "Đang lưu mật khẩu..." : "Lưu mật khẩu mới"}
-            </button>
-            <div style={{ marginTop: "0.85rem", textAlign: "center" }}>
-              <button
-                type="button"
-                onClick={() => { setAuthTab("login"); setAuthError(""); setAuthSuccess(""); }}
-                className="ds-focusable"
-                style={{
-                  background: "none",
-                  border: "none",
-                  color: T.textMuted,
-                  fontSize: "0.8rem",
-                  fontWeight: "600",
-                  cursor: "pointer",
-                }}
-              >
-                Quay lại đăng nhập
-              </button>
-            </div>
-          </form>
-        ) : (
-          <form onSubmit={authTab === "login" ? handleLogin : handleRegister}>
-            {authTab === "register" && (
-              <div style={{ marginBottom: "1rem" }}>
-                <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                  Họ và tên:
-                </label>
-                <input
-                  type="text"
-                  required
-                  value={authName}
-                  placeholder="Nguyễn Văn A"
-                  onChange={(e) => setAuthName(e.target.value)}
-                  className="ds-focusable"
-                  style={{
-                    width: "100%",
-                    padding: "0.55rem 0.75rem",
-                    backgroundColor: T.inputBg,
-                    border: `1px solid ${T.border}`,
-                    borderRadius: "6px",
-                    color: T.text,
-                    fontSize: "0.875rem",
-                  }}
-                />
-              </div>
-            )}
-
-            <div style={{ marginBottom: "1rem" }}>
-              <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                Email:
-              </label>
-              <input
-                type="email"
-                required
-                value={authEmail}
-                placeholder="name@example.com"
-                onChange={(e) => setAuthEmail(e.target.value)}
-                className="ds-focusable"
-                style={{
-                  width: "100%",
-                  padding: "0.55rem 0.75rem",
-                  backgroundColor: T.inputBg,
-                  border: `1px solid ${T.border}`,
-                  borderRadius: "6px",
-                  color: T.text,
-                  fontSize: "0.875rem",
-                }}
-              />
-            </div>
-
-            <div style={{ marginBottom: authTab === "register" ? "1rem" : "1.5rem" }}>
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "0.35rem" }}>
-                <label style={{ fontSize: "0.8rem", color: T.textSecondary, fontWeight: "600" }}>
-                  Mật khẩu:
-                </label>
-                {authTab === "login" && (
-                  <button
-                    type="button"
-                    onClick={() => { setAuthTab("forgot"); setAuthError(""); setAuthSuccess(""); setAuthConfirmPassword(""); }}
-                    className="ds-focusable"
-                    style={{
-                      background: "none",
-                      border: "none",
-                      padding: 0,
-                      color: T.accent,
-                      fontSize: "0.78rem",
-                      fontWeight: "600",
-                      cursor: "pointer",
-                    }}
-                  >
-                    Quên mật khẩu?
-                  </button>
-                )}
-              </div>
-              <div style={{ position: "relative" }}>
-                <input
-                  type={showAuthPassword ? "text" : "password"}
-                  required
-                  minLength={authTab === "register" ? 6 : undefined}
-                  value={authPassword}
-                  placeholder={authTab === "register" ? "Tối thiểu 6 ký tự" : "••••••••"}
-                  onChange={(e) => setAuthPassword(e.target.value)}
-                  className="ds-focusable"
-                  style={{
-                    width: "100%",
-                    boxSizing: "border-box",
-                    padding: "0.55rem 3.2rem 0.55rem 0.75rem",
-                    backgroundColor: T.inputBg,
-                    border: `1px solid ${T.border}`,
-                    borderRadius: "6px",
-                    color: T.text,
-                    fontSize: "0.875rem",
-                  }}
-                />
-                <button
-                  type="button"
-                  onClick={() => setShowAuthPassword((p) => !p)}
-                  aria-label={showAuthPassword ? "Ẩn mật khẩu" : "Hiện mật khẩu"}
-                  style={{
-                    position: "absolute",
-                    right: "6px",
-                    top: "50%",
-                    transform: "translateY(-50%)",
-                    background: "none",
-                    border: "none",
-                    color: T.textMuted,
-                    fontSize: "0.75rem",
-                    fontWeight: 700,
-                    cursor: "pointer",
-                    padding: "0.25rem 0.4rem",
-                  }}
-                >
-                  {showAuthPassword ? "Ẩn" : "Hiện"}
-                </button>
-              </div>
-            </div>
-
-            {authTab === "register" && (
-              <div style={{ marginBottom: "1.5rem" }}>
-                <label style={{ display: "block", fontSize: "0.8rem", color: T.textSecondary, marginBottom: "0.35rem", fontWeight: "600" }}>
-                  Nhập lại mật khẩu:
-                </label>
-                <input
-                  type={showAuthPassword ? "text" : "password"}
-                  required
-                  minLength={6}
-                  value={authConfirmPassword}
-                  placeholder="Nhập lại mật khẩu giống ở trên"
-                  onChange={(e) => setAuthConfirmPassword(e.target.value)}
-                  className="ds-focusable"
-                  style={{
-                    width: "100%",
-                    boxSizing: "border-box",
-                    padding: "0.55rem 0.75rem",
-                    backgroundColor: T.inputBg,
-                    border: `1px solid ${
-                      authConfirmPassword.length > 0
-                        ? authPassword === authConfirmPassword
-                          ? T.successBorder
-                          : T.dangerBorder
-                        : T.border
-                    }`,
-                    borderRadius: "6px",
-                    color: T.text,
-                    fontSize: "0.875rem",
-                  }}
-                />
-                {authConfirmPassword.length > 0 && (
-                  <div
-                    style={{
-                      marginTop: "0.35rem",
-                      fontSize: "0.75rem",
-                      fontWeight: "600",
-                      color: authPassword === authConfirmPassword ? T.success : T.danger,
-                    }}
-                  >
-                    {authPassword === authConfirmPassword
-                      ? "✓ Hai mật khẩu đã khớp"
-                      : "Mật khẩu nhập lại chưa khớp"}
-                  </div>
-                )}
-              </div>
-            )}
-
-            <button
-              type="submit"
-              disabled={authSubmitting}
-              className="ds-btn ds-focusable"
-              style={{
-                width: "100%",
-                padding: "0.65rem",
-                backgroundColor: "var(--ds-btn-primary)",
-                color: "#ffffff",
-                border: "none",
-                borderRadius: "6px",
-                fontWeight: "700",
-                fontSize: "0.9rem",
-                cursor: authSubmitting ? "not-allowed" : "pointer",
-                opacity: authSubmitting ? 0.75 : 1,
-              }}
-            >
-              {authSubmitting
-                ? "Đang xử lý..."
-                : authTab === "login"
-                ? "Đăng nhập ngay"
-                : "Tạo tài khoản học tập"}
-            </button>
-          </form>
-        )}
-          </>
-        )}
-      </FocusTrapModal2026>
+              return { success: true };
+            }
+            return { success: false, error: "Sai biệt danh hoặc mật khẩu." };
+          } catch (err) {
+            return { success: false, error: err?.message || "Đăng nhập không thành công." };
+          }
+        }}
+        onSignUp={async (username, password) => {
+          try {
+            const data = await signUpWithSupabase(username, password);
+            if (data?.session?.access_token) setActiveAuthToken(data.session.access_token);
+            if (data?.user) {
+              const displayUsername = data.username || username;
+              const newUser = {
+                id: data.user.id,
+                username: displayUsername,
+                name: displayUsername,
+                role: "FREE",
+                status: "ACTIVE",
+                createdAt: getTodayDateStr(),
+                isGuest: false,
+              };
+              setCurrentUser(newUser);
+              localStorage.setItem("grammar_active_user_id", data.user.id);
+              triggerXpGain(50, `Chào mừng @${displayUsername}! Tài khoản Zero-PII đã sẵn sàng!`);
+              return { success: true, username: displayUsername, recoveryCode: data.recoveryCode || null };
+            }
+            return { success: false, error: "Đăng ký không thành công." };
+          } catch (err) {
+            return { success: false, error: err?.message || "Đăng ký không thành công." };
+          }
+        }}
+        onLogout={handleLogout}
+        onRefreshUser={handleServerEntitlementSync}
+      />
 
       {/* Admin: Modal Add New User (WCAG FocusTrapModal2026) */}
       <FocusTrapModal2026
@@ -5902,7 +5460,7 @@ export default function Home() {
                             <span>Học thử ngay · Không cần đăng ký</span>
                           </span>
                           <span className="pg-fc-pill pg-fc-pill--sky">
-                            <span>Tặng 200 phút đầu dùng đủ VIP (0đ)</span>
+                            <span>Tặng 200 phút đầu trải nghiệm VIP</span>
                           </span>
                         </div>
 
@@ -6260,7 +5818,7 @@ export default function Home() {
                       <div style={{ display: "flex", alignItems: "flex-start", gap: "0.65rem" }}>
                         <span className="pg-fc-pill pg-fc-pill--lavender" style={{ flexShrink: 0 }}>2</span>
                         <div>
-                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 200 phút đầu dùng đủ VIP (0đ)</div>
+                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 200 phút đầu trải nghiệm VIP</div>
                           <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Tạo tài khoản Email miễn phí để mở khóa trọn tính năng VIP trong 200 phút học đầu.</div>
                         </div>
                       </div>
@@ -7599,7 +7157,7 @@ export default function Home() {
                       <KitIcon name={currentUser.role === "VIP" ? "crown" : "info"} size={16} />
                       <span style={{ fontSize: "0.85rem", color: T.text, fontWeight: 500 }}>
                         {currentUser.entitlementRole === "TRIAL_200M"
-                          ? "Đang trải nghiệm 200 phút đầu VIP miễn phí (0đ): Mở khóa 100% toàn bộ 2,939 câu bài tập và lời giải chi tiết."
+                          ? "Đang trải nghiệm 200 phút đầu VIP: Mở khóa 100% toàn bộ 2,939 câu bài tập và lời giải chi tiết."
                           : currentUser.role === "VIP" || currentUser.role === "ADMIN"
                           ? "Tài khoản VIP: Bạn có toàn quyền truy cập 100% tất cả 2,939 câu bài tập và lời giải chi tiết."
                           : `Tài khoản Miễn phí: Được phép làm thử ${FREE_QUESTIONS_PER_EXERCISE} câu đầu tiên cho MỖI bài tập (Exercise) trong chuyên đề.`}
@@ -9327,22 +8885,24 @@ export default function Home() {
               <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Top 15 Bẫy Ngữ pháp</a>
               <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Lịch thi TOEIC</a>
               <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bài viết</a>
-              <a href="/bang-gia" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảng giá VIP</a>
+              <a href="/?view=vip" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Mở khóa VIP</a>
               <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Về chúng tôi</a>
-              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật</a>
+              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật (Zero-PII)</a>
               <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Điều khoản</a>
-              <a href="/chinh-sach-thanh-toan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Thanh toán</a>
-              <a href="/chinh-sach-cung-cap-dich-vu" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Cung cấp dịch vụ</a>
-              <a href="/chinh-sach-hoan-tien" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Hoàn tiền &amp; Khiếu nại</a>
               <a href="/lien-he" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Liên hệ</a>
             </nav>
             <div style={{ width: "100%", paddingTop: "0.65rem", marginTop: "0.25rem", borderTop: "1px solid var(--ds-border)", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "0.35rem 1rem", fontSize: "0.78rem", lineHeight: 1.6 }}>
-              <span>
-                <strong>Chủ sở hữu:</strong> Trần Đạt (Cá nhân) · <strong>MST:</strong> 075097017992 · <strong>Địa chỉ:</strong> 102 Phan Văn Hớn, Phường Đông Hưng Thuận, TP. Hồ Chí Minh
+              <span style={{ display: "inline-flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center" }}>
+                <strong>Kênh chính thức:</strong>
+                <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Facebook</a>
+                <span>·</span>
+                <a href="https://www.youtube.com/@grammarprovn" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>YouTube</a>
+                <span>·</span>
+                <a href="https://www.tiktok.com/@grammarpro7" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>TikTok</a>
+                <span>·</span>
+                <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Zalo Admin</a>
               </span>
-              <span>
-                <strong>ĐT:</strong> 0901 569 147 · <strong>Email:</strong> trandat120995@gmail.com · © 2026 GrammarPro.io.vn
-              </span>
+              <span>© 2026 GrammarPro.io.vn</span>
               <span style={{ width: "100%", fontSize: "0.74rem", color: "var(--ds-text-muted)" }}>
                 ✦ <strong>Minh bạch nội dung AI:</strong> Toàn bộ bài học, câu hỏi mô phỏng, lời giải, ví dụ từ vựng và âm thanh luyện nghe trên GrammarPro.io.vn được tạo lập bởi hệ thống AI chuyên biệt phục vụ mục đích tự học.{" "}
                 <a href="/dieu-khoan#minh-bach-ai" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Xem chi tiết</a>

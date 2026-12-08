@@ -17,7 +17,7 @@ const AUDIT_ROUTES = [
   "/de-thi-toeic/de-mo-phong-01",
   "/cong-cu/phan-tich-cau",
   "/bai-viet",
-  "/bang-gia",
+  "/lien-he",
 ];
 
 function readJsonSafe(relPath, fallback) {

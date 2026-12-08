@@ -112,15 +112,13 @@ export default async function handler(req, res) {
 
   try {
     const serverClient = getAdminClient(req);
-    const authUser = req.headers?.authorization ? await verifyServerSession(req) : null;
     const { device_type, browser, os } = parseUserAgent(ua);
     const country = safeDecodeHeader(req.headers["x-vercel-ip-country"]) || "VN";
-    const city = safeDecodeHeader(req.headers["x-vercel-ip-city"]) || null;
-    const ipHash = getClientIpHash(req);
+    // Zero-PII Compliance (Law 91/2025/QH15): never store IP hash, city, or link user_id to web telemetry
+    const city = null;
+    const ipHash = null;
     const clientCtx = body?.client_context || {};
-
-    // Zero-Trust: only attach user_id from verified server session, NEVER from req.body
-    const topUserId = authUser?.id && isUuid(authUser.id) ? authUser.id : null;
+    const topUserId = null;
     const nowIso = new Date().toISOString();
 
     const normalizedEvents = [];

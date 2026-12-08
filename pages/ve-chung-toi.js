@@ -82,7 +82,7 @@ export default function VeChungToiPage() {
           <ul style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.75rem", lineHeight: 1.7 }}>
             <li><strong>Chính xác & dễ hiểu trước:</strong> Giải thích ngữ pháp trực diện, ngắn gọn, có ví dụ song ngữ và chỉ rõ bẫy sai thường gặp của người Việt.</li>
             <li><strong>Học ngay không rào cản:</strong> Hỗ trợ chế độ Offline-first (PWA) lưu tiến độ ngay trên trình duyệt, đồng bộ đám mây an toàn khi đăng nhập.</li>
-            <li><strong>Minh bạch & tôn trọng người học:</strong> Công khai bảng giá, thanh toán VietQR tự kích hoạt, không tự động gia hạn ẩn và tuân thủ chuẩn bảo vệ dữ liệu cá nhân Việt Nam.</li>
+            <li><strong>Tôn trọng quyền riêng tư (Zero-PII):</strong> Không thu thập email thật, họ tên thật hay số điện thoại cá nhân; cho phép người học chủ động tự xóa toàn bộ tài khoản và dữ liệu bất kỳ lúc nào.</li>
           </ul>
         </section>
       </article>

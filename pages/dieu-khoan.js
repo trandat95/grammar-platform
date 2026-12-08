@@ -11,44 +11,47 @@ export default function DieuKhoanPage() {
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
         title="Điều khoản sử dụng | GrammarPro.io.vn"
-        description="Quy định sử dụng nền tảng tự học tiếng Anh GrammarPro.io.vn, tài khoản người dùng, gói VIP VietQR và quyền sở hữu trí tuệ."
+        description="Quy định sử dụng nền tảng tự học tiếng Anh GrammarPro.io.vn, tài khoản ẩn danh Zero-PII, kích hoạt VIP và quyền sở hữu trí tuệ."
         path="/dieu-khoan"
         jsonLd={buildBreadcrumbJsonLd(breadcrumbs)}
       />
 
       <article style={cardStyle}>
-        <span style={badgeStyle}>PHÁP LÝ</span>
+        <span style={badgeStyle}>ĐIỀU KHOẢN</span>
         <h1 style={h1Style}>Điều khoản sử dụng</h1>
-        <p style={metaStyle}>Cập nhật lần cuối: 02/12/2026</p>
+        <p style={metaStyle}>Cập nhật lần cuối: 08/12/2026</p>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>1. Phạm vi dịch vụ</h2>
+          <h2 style={h2Style}>1. Phạm vi nền tảng</h2>
           <p style={bodyStyle}>
-            GrammarPro.io.vn cung cấp nền tảng tự học Ngữ pháp Tiếng Anh và luyện thi trực tuyến. Khi truy cập hoặc tạo tài khoản trên hệ thống, bạn đồng ý tuân thủ các điều khoản dưới đây.
+            {SITE_OWNER.brandName} cung cấp nền tảng phần mềm tự học Ngữ pháp Tiếng Anh và luyện tập trực tuyến. Khi truy cập hoặc tạo tài khoản trên hệ thống, bạn đồng ý tuân thủ các điều khoản dưới đây.
           </p>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>2. Tài khoản & Sử dụng hợp lệ</h2>
+          <h2 style={h2Style}>2. Tài khoản ẩn danh &amp; Sử dụng hợp lệ</h2>
           <ul style={listStyle}>
-            <li>Mỗi tài khoản chỉ dành cho mục đích học tập cá nhân; không chia sẻ tài khoản thương mại hoặc sử dụng công cụ tự động cào dữ liệu (scraping) làm ảnh hưởng tới hệ thống.</li>
-            <li>Hệ thống áp dụng cơ chế bảo vệ công bằng (chống gian lận XP/bảng xếp hạng và giới hạn tần suất gọi API) nhằm duy trì môi trường học tập ổn định cho mọi người dùng.</li>
+            <li>Hệ thống áp dụng cơ chế đăng ký bằng biệt danh (Username) không chứa thông tin định danh cá nhân (không nhập tên thật, email hoặc số điện thoại).</li>
+            <li>Người dùng có trách nhiệm tự lưu giữ Mã khôi phục (Recovery Code) được cấp một lần khi tạo tài khoản để sử dụng khi quên mật khẩu.</li>
+            <li>Mỗi tài khoản chỉ dành cho mục đích tự học cá nhân; không sử dụng công cụ tự động cào dữ liệu (scraping) hoặc gây ảnh hưởng tới hệ thống.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>3. Gói VIP & Thanh toán</h2>
+          <h2 style={h2Style}>3. Quyền truy cập tính năng VIP</h2>
           <ul style={listStyle}>
-            <li>Các gói VIP được thanh toán một lần theo chu kỳ hiển thị rõ tại trang <Link href="/bang-gia" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Bảng giá</Link> thông qua chuyển khoản VietQR tự động.</li>
-            <li>GrammarPro <strong>không tự động gia hạn</strong>. Quyền lợi VIP tự động hết hiệu lực khi kết thúc thời hạn gói đã mua.</li>
-            <li>Trong trường hợp phát sinh lỗi kỹ thuật khiến gói không kích hoạt đúng sau khi chuyển khoản thành công, vui lòng liên hệ <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>hỗ trợ</Link> để được kích hoạt thủ công hoặc hoàn tiền trong vòng 3 ngày làm việc.</li>
+            <li>Website không tích hợp giỏ hàng hay cổng thanh toán trực tuyến.</li>
+            <li>Các tính năng học tập nâng cao (VIP) được mở khóa bằng <strong>Mã kích hoạt VIP (VIP Key)</strong> hoặc thông qua hướng dẫn trực tiếp từ{" "}
+              <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Zalo Admin</a>.
+            </li>
+            <li>Quyền VIP tự động hết hiệu lực khi kết thúc thời hạn kích hoạt và không tự động gia hạn.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
           <h2 style={h2Style}>4. Quyền sở hữu trí tuệ</h2>
           <p style={bodyStyle}>
-            Giao diện, mã nguồn, sơ đồ trực quan hóa, lời giải sư phạm biên soạn riêng, hệ thống thẻ từ vựng và các thuật toán chẩn đoán thuộc quyền sở hữu của GrammarPro. Nghiêm cấm sao chép hàng loạt nhằm mục đích thương mại khi chưa có sự đồng ý bằng văn bản.
+            Giao diện, mã nguồn, sơ đồ trực quan hóa, lời giải sư phạm biên soạn riêng, hệ thống thẻ từ vựng và các thuật toán chẩn đoán thuộc quyền sở hữu của {SITE_OWNER.brandName}. Nghiêm cấm sao chép hàng loạt nhằm mục đích thương mại khi chưa có sự đồng ý bằng văn bản.
           </p>
         </section>
 
@@ -56,13 +59,14 @@ export default function DieuKhoanPage() {
           <h2 style={h2Style}>5. Minh bạch nội dung do AI tạo lập &amp; Miễn trừ trách nhiệm</h2>
           <ul style={listStyle}>
             <li>
-              <strong>Nguồn gốc nội dung AI:</strong> Toàn bộ bài học ngữ pháp, câu hỏi luyện tập, đề thi mô phỏng, lời giải chi tiết, câu ví dụ từ vựng, bài viết hướng dẫn và âm thanh luyện nghe trên {SITE_OWNER.brandName} được <strong>tạo lập bởi hệ thống trí tuệ nhân tạo (AI-Generated Educational Content)</strong> và định dạng sư phạm cho mục đích tự học cá nhân.
+              <strong>Nguồn gốc nội dung AI:</strong> Toàn bộ bài học ngữ pháp, câu hỏi luyện tập, đề mô phỏng, lời giải chi tiết, câu ví dụ từ vựng, bài viết hướng dẫn và âm thanh luyện nghe trên {SITE_OWNER.brandName} được <strong>tạo lập bởi hệ thống trí tuệ nhân tạo (AI-Generated Educational Content)</strong> và định dạng sư phạm cho mục đích tự học cá nhân.
             </li>
             <li>
               <strong>Độc lập với tổ chức khảo thí:</strong> {SITE_OWNER.brandName} là nền tảng phần mềm tự học độc lập, không liên kết, không đại diện và không sử dụng đề thi chính thức của bất kỳ tổ chức khảo thí quốc tế nào.
             </li>
             <li>
-              <strong>Cơ chế tiếp nhận báo lỗi &amp; hiệu đính:</strong> Dù hệ thống đã áp dụng quy trình kiểm tra tự động, nội dung do AI tạo lập vẫn có thể phát sinh sai sót học thuật hoặc diễn đạt chưa tối ưu. Người học có thể gửi góp ý/báo lỗi trực tiếp qua email <strong>{SITE_OWNER.email}</strong> hoặc SĐT/Zalo <strong>{SITE_OWNER.phoneDisplay}</strong> để đội ngũ rà soát và hiệu đính kịp thời.
+              <strong>Tiếp nhận báo lỗi &amp; hiệu đính:</strong> Người học có thể gửi góp ý hoặc báo lỗi trực tiếp trong ứng dụng hoặc qua trang{" "}
+              <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link>.
             </li>
           </ul>
         </section>
@@ -71,39 +75,23 @@ export default function DieuKhoanPage() {
           <h2 style={h2Style}>6. Tuyên bố nhãn hiệu độc lập &amp; Cơ chế Thông báo – Gỡ bỏ (24–48 giờ)</h2>
           <ul style={listStyle}>
             <li>
-              <strong>Tuyên bố nhãn hiệu (Trademark Disclaimer):</strong> Mọi tên kỳ thi chuẩn hóa (như TOEIC) hoặc nhãn hiệu thương mại được nhắc tới trên website thuộc quyền sở hữu của chủ sở hữu hợp pháp tương ứng. Việc đề cập chỉ nhằm mục đích mô tả mục tiêu tự luyện tập; {SITE_OWNER.brandName} không liên kết, không được tài trợ hay chứng thực bởi bất kỳ tổ chức khảo thí nào.
+              <strong>Tuyên bố nhãn hiệu:</strong> Mọi tên kỳ thi chuẩn hóa (như TOEIC) hoặc nhãn hiệu thương mại được nhắc tới trên website thuộc quyền sở hữu của chủ sở hữu hợp pháp tương ứng. Việc đề cập chỉ nhằm mục đích mô tả mục tiêu tự ôn luyện.
             </li>
             <li>
-              <strong>Cơ chế Thông báo &amp; Gỡ bỏ (Notice &amp; Takedown):</strong> {SITE_OWNER.brandName} tôn trọng tuyệt đối quyền sở hữu trí tuệ. Nếu bất kỳ cá nhân hoặc tổ chức nào cho rằng nội dung nào trên nền tảng có dấu hiệu trùng lặp hoặc xâm phạm quyền sở hữu trí tuệ hợp pháp, vui lòng gửi thông báo kèm đường dẫn (URL) và tài liệu chứng minh về email <strong>{SITE_OWNER.email}</strong> (tiêu đề: <em>[Yêu cầu bản quyền]</em>). Chủ sở hữu website ({SITE_OWNER.ownerName}) cam kết tiếp nhận và <strong>tạm ẩn hoặc gỡ bỏ nội dung liên quan trong vòng 24 – 48 giờ</strong> để xác minh và xử lý thiện chí.
+              <strong>Thông báo &amp; Gỡ bỏ:</strong> Nếu bất kỳ cá nhân hoặc tổ chức nào cho rằng nội dung trên nền tảng có dấu hiệu trùng lặp hoặc xâm phạm quyền sở hữu trí tuệ hợp pháp, vui lòng gửi thông báo kèm đường dẫn (URL) qua{" "}
+              <a href={SITE_OWNER.facebookHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Facebook Fanpage</a>{" "}
+              hoặc{" "}
+              <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Zalo Admin</a>{" "}
+              để đội ngũ xác minh và <strong>tạm ẩn hoặc gỡ bỏ trong vòng 24 – 48 giờ</strong>.
             </li>
           </ul>
         </section>
 
         <section id="gioi-han-trach-nhiem" style={sectionStyle}>
-          <h2 style={h2Style}>7. Miễn trừ cam kết điểm số &amp; Giới hạn trách nhiệm pháp lý</h2>
-          <ul style={listStyle}>
-            <li>
-              <strong>Không cam kết điểm thi thật:</strong> Điểm thi thử, điểm chẩn đoán AI và lộ trình gợi ý trên {SITE_OWNER.brandName} chỉ mang tính chất tham khảo phục vụ tự ôn luyện, không phải cam kết hay bảo đảm cho kết quả kỳ thi chứng chỉ thực tế.
-            </li>
-            <li>
-              <strong>Giới hạn mức bồi thường tối đa:</strong> Trong phạm vi tối đa pháp luật Việt Nam cho phép, tổng trách nhiệm tài chính của chủ sở hữu website đối với mọi khiếu nại phát sinh từ việc sử dụng dịch vụ (nếu có) <strong>không vượt quá tổng số tiền gói VIP thực tế người dùng đã thanh toán</strong> cho chu kỳ gần nhất.
-            </li>
-            <li>
-              <strong>Sự kiện bất khả kháng:</strong> Chủ sở hữu website được miễn trừ trách nhiệm đối với các gián đoạn dịch vụ phát sinh do sự kiện bất khả kháng, bao gồm nhưng không giới hạn ở: sự cố đường truyền Internet, bảo trì hoặc gián đoạn từ ngân hàng trung gian thanh toán VietQR, nhà cung cấp hạ tầng máy chủ đám mây bên thứ ba hoặc thiên tai.
-            </li>
-          </ul>
-        </section>
-
-        <section id="do-tuoi" style={sectionStyle}>
-          <h2 style={h2Style}>8. Độ tuổi người dùng &amp; Luật áp dụng</h2>
-          <ul style={listStyle}>
-            <li>
-              <strong>Người dùng dưới 16 tuổi:</strong> Theo quy định pháp luật về bảo vệ dữ liệu cá nhân, người dùng dưới 16 tuổi chỉ được đăng ký tài khoản và thực hiện thanh toán gói VIP khi có sự đồng ý và giám sát của cha, mẹ hoặc người giám hộ hợp pháp.
-            </li>
-            <li>
-              <strong>Luật áp dụng:</strong> Các điều khoản này được điều chỉnh và giải thích theo pháp luật nước Cộng hòa Xã hội Chủ nghĩa Việt Nam. Mọi tranh chấp (nếu có) sẽ được ưu tiên giải quyết thông qua thương lượng thiện chí trước khi đưa ra cơ quan có thẩm quyền tại Việt Nam.
-            </li>
-          </ul>
+          <h2 style={h2Style}>7. Miễn trừ cam kết điểm số</h2>
+          <p style={bodyStyle}>
+            Điểm thi thử, điểm chẩn đoán AI và lộ trình gợi ý trên {SITE_OWNER.brandName} chỉ mang tính chất tham khảo phục vụ tự ôn luyện, không phải cam kết hay bảo đảm cho kết quả kỳ thi chứng chỉ thực tế.
+          </p>
         </section>
       </article>
     </PublicSeoLayout>

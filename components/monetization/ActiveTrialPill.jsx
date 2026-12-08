@@ -219,7 +219,7 @@ export default function ActiveTrialPill() {
 
   const pillLabel = isMobileViewport
     ? mode === "trial_200m"
-      ? `VIP 0đ: ${stats.remainingMinutes}p`
+      ? `VIP thử: ${stats.remainingMinutes}p`
       : mode === "guest"
       ? `Học thử: ${stats.remainingMinutes}p`
       : mode === "guest_locked"
@@ -299,7 +299,7 @@ export default function ActiveTrialPill() {
             <li>Hạn mức hôm nay: <strong>{stats.dailyRemainingMinutes}/{stats.dailyCapMinutes} phút</strong> (mở lại lúc 00:00)</li>
             <li>AI Study Coach còn lại: <strong>{stats.aiRemainingCalls} lượt</strong></li>
             <li><strong>Ôn FSRS-4.5, đọc lý thuyết & tra từ</strong> không bị trừ phút.</li>
-            <li>Mua gói VIP sớm sẽ <strong>bảo lưu toàn bộ phút dư</strong>.</li>
+            <li>Kích hoạt VIP sớm sẽ <strong>bảo lưu toàn bộ phút dư</strong>.</li>
           </ul>
 
           <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
@@ -322,10 +322,12 @@ export default function ActiveTrialPill() {
                 textDecoration: "none",
               }}
             >
-              Nâng cấp VIP (VietQR)
+              Mở khóa VIP
             </Link>
-            <Link
-              href="/bang-gia"
+            <a
+              href="https://zalo.me/0901569147"
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setExpanded(false)}
               className="ds-focusable"
               style={{
@@ -343,8 +345,8 @@ export default function ActiveTrialPill() {
                 textDecoration: "none",
               }}
             >
-              Bảng giá
-            </Link>
+              Zalo Admin
+            </a>
           </div>
         </div>
       )}

@@ -10,70 +10,61 @@ export default function BaoMatPage() {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Chính sách quyền riêng tư & Bảo vệ dữ liệu cá nhân | GrammarPro.io.vn"
-        description="Minh bạch cách GrammarPro.io.vn thu thập, bảo vệ bằng Row-Level Security (RLS) và xử lý dữ liệu học tập theo Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15."
+        title="Chính sách quyền riêng tư (Zero-PII) | GrammarPro.io.vn"
+        description="GrammarPro.io.vn áp dụng kiến trúc Zero-PII: không thu thập email thật, họ tên thật, số điện thoại hay thông tin định danh cá nhân."
         path="/bao-mat"
         jsonLd={buildBreadcrumbJsonLd(breadcrumbs)}
       />
 
       <article style={cardStyle}>
-        <span style={badgeStyle}>BẢO VỆ DỮ LIỆU CÁ NHÂN</span>
-        <h1 style={h1Style}>Chính sách quyền riêng tư</h1>
+        <span style={badgeStyle}>KIẾN TRÚC ZERO-PII</span>
+        <h1 style={h1Style}>Chính sách quyền riêng tư &amp; Bảo vệ dữ liệu</h1>
         <p style={metaStyle}>
-          Cập nhật ngày 07/12/2026 · Xây dựng bám sát <strong>Nghị định 52/2013/NĐ-CP (Điều 68–73)</strong>, <strong>Nghị định 85/2021/NĐ-CP</strong> và <strong>Luật Bảo vệ dữ liệu cá nhân số 91/2025/QH15</strong>.
+          Cập nhật ngày 08/12/2026 · Thiết kế theo nguyên tắc <strong>Zero-PII (Không thu thập dữ liệu định danh cá nhân)</strong> nhằm bảo vệ tối đa quyền riêng tư của người học.
         </p>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>1. Mục đích và phạm vi thu thập thông tin</h2>
+          <h2 style={h2Style}>1. Nguyên tắc Không thu thập Dữ liệu Định danh Cá nhân (Zero-PII)</h2>
           <ul style={listStyle}>
-            <li><strong>Thông tin tài khoản (khi đăng ký):</strong> Email, tên hiển thị và ảnh đại diện (nếu đăng nhập bằng Google). Mật khẩu được mã hóa một chiều an toàn; chúng tôi không bao giờ lưu mật khẩu dạng văn bản thuần.</li>
-            <li><strong>Dữ liệu học tập:</strong> Tiến độ bài học, kết quả kiểm tra chẩn đoán, lịch sử làm bài, danh sách câu sai, lịch ôn tập FSRS-4.5, chuỗi ngày học (streak) và điểm thành thạo từng chủ điểm. Khi chưa đăng nhập, dữ liệu này chỉ lưu cục bộ trên trình duyệt của bạn (IndexedDB / LocalStorage).</li>
-            <li><strong>Dữ liệu thanh toán:</strong> Mã giao dịch đối soát VietQR, gói dịch vụ và thời hạn hiệu lực. Chúng tôi <strong>không thu thập hay lưu trữ số thẻ ngân hàng hay mật khẩu ngân hàng</strong>.</li>
-            <li><strong>Thống kê cải thiện bài học (First-Party Telemetry):</strong> Số lượt làm đúng/sai ẩn danh ở cấp độ câu hỏi nhằm cải thiện chất lượng lời giải và độ chính xác thuật toán chẩn đoán. Mọi bản ghi telemetry đều qua bộ lọc loại bỏ thông tin định danh cá nhân (PII Sanitizer).</li>
+            <li><strong>Không thu thập PII:</strong> {SITE_OWNER.brandName} <strong>không</strong> yêu cầu và <strong>không</strong> lưu trữ email thật, họ tên thật, số điện thoại, địa chỉ, ảnh đại diện cá nhân hay dữ liệu đăng nhập mạng xã hội (Google/Facebook OAuth).</li>
+            <li><strong>Tài khoản bằng biệt danh (Username-Only):</strong> Người học chỉ tạo tài khoản bằng <strong>Biệt danh (Username)</strong> không định danh và mật khẩu. Hệ thống chủ động chặn nhập định dạng email hoặc số điện thoại khi đăng ký.</li>
+            <li><strong>Mã khôi phục (Recovery Code):</strong> Thay vì dùng email thật để đặt lại mật khẩu, hệ thống cấp một Mã khôi phục ngẫu nhiên hiển thị một lần duy nhất khi đăng ký và chỉ lưu bản băm mật mã (hash) trên máy chủ.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>2. Phạm vi sử dụng thông tin</h2>
+          <h2 style={h2Style}>2. Dữ liệu học tập ẩn danh được lưu trữ</h2>
           <ul style={listStyle}>
-            <li>Đồng bộ tiến độ học tập, cá nhân hóa lộ trình ôn tập và lịch nhắc FSRS giữa các thiết bị của chính người dùng.</li>
-            <li>Đối soát giao dịch chuyển khoản VietQR, kích hoạt gói VIP và hỗ trợ kỹ thuật khi người dùng yêu cầu.</li>
-            <li>Gửi thông báo kỹ thuật quan trọng hoặc báo cáo học tập định kỳ (người dùng có thể tắt bất kỳ lúc nào).</li>
-            <li>Không bán, trao đổi hoặc chia sẻ dữ liệu cá nhân của người học cho bên thứ ba phục vụ mục đích quảng cáo. Chỉ cung cấp thông tin khi có yêu cầu hợp pháp bằng văn bản từ cơ quan nhà nước có thẩm quyền.</li>
+            <li>Tiến độ bài học, kết quả kiểm tra chẩn đoán, lịch sử làm bài, danh sách câu sai, lịch ôn tập FSRS-4.5, chuỗi ngày học (streak) và điểm thành thạo từng chủ điểm gắn với mã định danh tài khoản ẩn danh (UUID).</li>
+            <li>Khi chưa đăng nhập, toàn bộ dữ liệu học tập chỉ lưu cục bộ ngay trên trình duyệt của bạn (IndexedDB / LocalStorage).</li>
+            <li>Thống kê cải thiện bài học được khử nhận dạng hoàn toàn và không lưu địa chỉ IP hay thông tin định danh cá nhân.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>3. Thời gian lưu trữ thông tin</h2>
+          <h2 style={h2Style}>3. Toàn quyền tự xóa dữ liệu bất kỳ lúc nào</h2>
           <p style={bodyStyle}>
-            Dữ liệu tài khoản và tiến độ học tập được lưu trữ trong suốt thời gian người dùng duy trì tài khoản tại {SITE_OWNER.brandName} cho đến khi có yêu cầu xóa bỏ hoặc người dùng tự thực hiện xóa tài khoản. Dữ liệu đối soát giao dịch được lưu trữ theo thời hạn quy định của pháp luật kế toán và thương mại điện tử hiện hành.
+            Người học có thể chủ động xóa vĩnh viễn tài khoản cùng toàn bộ dữ liệu tiến độ học tập liên quan ngay lập tức thông qua nút <strong>&ldquo;Xóa tài khoản &amp; toàn bộ dữ liệu&rdquo;</strong> trong mục Hồ sơ tài khoản trên ứng dụng, không cần chờ xét duyệt.
           </p>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>4. Địa chỉ của đơn vị thu thập và quản lý thông tin cá nhân</h2>
+          <h2 style={h2Style}>4. Bảo mật kỹ thuật</h2>
           <ul style={listStyle}>
-            <li><strong>Chủ sở hữu website:</strong> {SITE_OWNER.ownerName} ({SITE_OWNER.ownerType})</li>
-            <li><strong>Mã số thuế cá nhân:</strong> {SITE_OWNER.taxId}</li>
-            <li><strong>Địa chỉ liên hệ:</strong> {SITE_OWNER.address}</li>
-            <li><strong>Điện thoại / Zalo:</strong> {SITE_OWNER.phoneDisplay}</li>
-            <li><strong>Email:</strong> {SITE_OWNER.email}</li>
+            <li>Toàn bộ kết nối được mã hóa HTTPS với chuẩn bảo mật HSTS, CSP và cơ sở dữ liệu áp dụng <strong>Row-Level Security (RLS) 100%</strong>, đảm bảo mỗi tài khoản chỉ truy cập được đúng dữ liệu học tập của chính mình.</li>
+            <li>Không bán, trao đổi hoặc chia sẻ dữ liệu người học cho bên thứ ba phục vụ mục đích quảng cáo.</li>
           </ul>
         </section>
 
         <section style={sectionStyle}>
-          <h2 style={h2Style}>5. Phương tiện và công cụ để người dùng tiếp cận, chỉnh sửa và xóa dữ liệu</h2>
+          <h2 style={h2Style}>5. Kênh hỗ trợ chính thức</h2>
           <p style={bodyStyle}>
-            Bạn có toàn quyền xem, cập nhật thông tin tài khoản trực tiếp trên nền tảng hoặc gửi yêu cầu trích xuất/xóa vĩnh viễn toàn bộ dữ liệu cá nhân bất kỳ lúc nào qua trang <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link>, email <strong>{SITE_OWNER.email}</strong> hoặc SĐT <strong>{SITE_OWNER.phoneDisplay}</strong>. Yêu cầu sẽ được xác minh và xử lý trong vòng <strong>03 ngày làm việc</strong>.
+            Mọi thắc mắc hoặc góp ý về quyền riêng tư, vui lòng liên hệ đội ngũ {SITE_OWNER.brandName} qua trang{" "}
+            <Link href="/lien-he" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Liên hệ</Link>,{" "}
+            <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Zalo Admin</a>{" "}
+            hoặc{" "}
+            <a href={SITE_OWNER.facebookHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", fontWeight: 600 }}>Facebook Fanpage</a>.
           </p>
-        </section>
-
-        <section style={sectionStyle}>
-          <h2 style={h2Style}>6. Cam kết bảo mật &amp; cơ chế giải quyết khiếu nại liên quan đến dữ liệu</h2>
-          <ul style={listStyle}>
-            <li>Toàn bộ kết nối được mã hóa HTTPS với chuẩn bảo mật HSTS, CSP và cơ sở dữ liệu PostgreSQL áp dụng <strong>Row-Level Security (RLS) 100%</strong>, đảm bảo mỗi người dùng chỉ truy cập được đúng dữ liệu học tập của chính mình.</li>
-            <li>Trường hợp phát hiện thông tin cá nhân bị sử dụng sai mục đích hoặc phạm vi đã thông báo, người dùng có thể gửi khiếu nại về email <strong>{SITE_OWNER.email}</strong> hoặc SĐT <strong>{SITE_OWNER.phoneDisplay}</strong>. Chủ sở hữu website cam kết xác minh, phản hồi trong <strong>24 giờ</strong> và phối hợp xử lý triệt để trong vòng <strong>03 ngày làm việc</strong>.</li>
-          </ul>
         </section>
       </article>
     </PublicSeoLayout>

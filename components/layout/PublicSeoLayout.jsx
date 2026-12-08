@@ -9,7 +9,6 @@ const SEO_NAV_LINKS = [
   { href: "/de-thi-toeic", label: "Đề TOEIC" },
   { href: "/cong-cu/phan-tich-cau", label: "Bóc tách câu" },
   { href: "/bai-viet", label: "Bài viết" },
-  { href: "/bang-gia", label: "Bảng giá" },
   { href: "/lien-he", label: "Liên hệ" },
 ];
 
@@ -342,8 +341,8 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 </Link>
               </li>
               <li>
-                <Link href="/bang-gia" style={footerLinkStyle}>
-                  Bảng giá & Gói VIP
+                <Link href="/?view=vip" style={footerLinkStyle}>
+                  Mở khóa VIP
                 </Link>
               </li>
               <li>
@@ -387,24 +386,24 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             lineHeight: 1.6,
           }}
         >
-          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem 1.25rem" }}>
-            <span>
-              <strong>Chủ sở hữu website:</strong> {SITE_OWNER.ownerName} ({SITE_OWNER.ownerType}) · <strong>MST cá nhân:</strong> {SITE_OWNER.taxId}
-            </span>
-            <span>
-              <strong>Điện thoại:</strong>{" "}
-              <a href={SITE_OWNER.phoneHref} style={{ color: "var(--ds-text-secondary)", textDecoration: "none", fontWeight: 600 }}>
-                {SITE_OWNER.phoneDisplay}
-              </a>{" "}
-              · <strong>Email:</strong>{" "}
-              <a href={SITE_OWNER.emailHref} style={{ color: "var(--ds-text-secondary)", textDecoration: "none", fontWeight: 600 }}>
-                {SITE_OWNER.email}
+          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem 1.25rem", alignItems: "center" }}>
+            <span style={{ display: "inline-flex", flexWrap: "wrap", gap: "0.65rem", alignItems: "center" }}>
+              <strong>Kênh chính thức:</strong>
+              <a href={SITE_OWNER.facebookHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+                Facebook
               </a>
-            </span>
-          </div>
-          <div style={{ display: "flex", justifyContent: "space-between", flexWrap: "wrap", gap: "0.5rem 1.25rem" }}>
-            <span>
-              <strong>Địa chỉ liên hệ:</strong> {SITE_OWNER.address}
+              <span>·</span>
+              <a href={SITE_OWNER.youtubeHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+                YouTube
+              </a>
+              <span>·</span>
+              <a href={SITE_OWNER.tiktokHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+                TikTok
+              </a>
+              <span>·</span>
+              <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+                Zalo Admin
+              </a>
             </span>
             <span>© 2026 {SITE_OWNER.brandName}</span>
           </div>

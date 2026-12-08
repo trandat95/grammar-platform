@@ -2,11 +2,12 @@ import React from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import { Alert, Badge, Button, Modal } from "../design-system";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
+import { SITE_OWNER } from "../../lib/legal/site-owner";
 
 /**
- * Milestone 2.12.8 & 2.12.9: Contextual Smart Paywall Modal
- * - Grounded in genuine learner progress (Progress Principle & Goal Gradient)
- * - Strictly Anti-Dark-Pattern: transparent terms, requires account registration for guests before VIP upgrade
+ * Zero-PII & Compliance-First VIP Access Modal
+ * - Zero pricing, zero currency amounts, zero online checkout
+ * - Directs learners to redeem an anonymous VIP Key or contact Zalo Admin
  */
 export default function SmartPaywallModal({
   isOpen = false,
@@ -27,7 +28,7 @@ export default function SmartPaywallModal({
 
   const title =
     abVariant === "progress_anchored"
-      ? psychology.progressHighlight || cfg.title_vi || "Mở rộng Tốc độ Tiến bộ với Hệ thống VIP"
+      ? psychology.progressHighlight || cfg.title_vi || "Mở khóa Tính năng Học tập Nâng cao VIP"
       : cfg.title_vi || "Khám phá Hệ sinh thái Ngữ pháp Cá nhân hóa VIP";
 
   const handleDismiss = () => {
@@ -38,7 +39,7 @@ export default function SmartPaywallModal({
   };
 
   return (
-    <Modal isOpen={isOpen} onClose={handleDismiss} title="Lộ Trình Học Tập Nâng Cao VIP" isLight={isLight} maxWidth="580px">
+    <Modal isOpen={isOpen} onClose={handleDismiss} title="Mở Khóa Tính Năng VIP" isLight={isLight} maxWidth="560px">
       <div style={{ display: "flex", flexDirection: "column", gap: "0.95rem" }}>
         <div
           style={{
@@ -55,7 +56,7 @@ export default function SmartPaywallModal({
           <div style={{ flex: 1, minWidth: 0 }}>
             <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", marginBottom: "0.4rem" }}>
               <Badge tone="accent" isLight={isLight}>
-                Đề xuất theo Tiến độ Thực tế
+                Tính năng VIP nâng cao
               </Badge>
             </div>
             <h3 style={{ margin: "0 0 0.35rem", fontSize: "1.02rem", fontWeight: 800, color: T.textHeading }}>
@@ -64,7 +65,7 @@ export default function SmartPaywallModal({
             <p style={{ margin: 0, fontSize: "0.84rem", color: T.textSecondary, lineHeight: 1.5 }}>
               {cfg.subtitle_vi ||
                 psychology.personalizedHook ||
-                "Mở khóa toàn bộ 2,939 câu bài tập, AI Coach & Lộ trình cá nhân hóa."}
+                "Mở khóa toàn bộ 2.939 câu bài tập, AI Study Coach, Sentence X-Ray & Lộ trình cá nhân hóa."}
             </p>
           </div>
           <img
@@ -92,7 +93,7 @@ export default function SmartPaywallModal({
             }}
           >
             <div style={{ fontSize: "0.78rem", fontWeight: 800, color: T.textMuted, marginBottom: "0.25rem" }}>
-              XEM TRƯỚC TÍNH NĂNG ĐANG CHỌN:
+              TÍNH NĂNG ĐANG CHỌN:
             </div>
             <div style={{ fontSize: "0.9rem", fontWeight: 700, color: T.textHeading }}>{featurePreview.title}</div>
             <div style={{ fontSize: "0.8rem", color: T.textSecondary, marginTop: "0.2rem" }}>{featurePreview.description}</div>
@@ -101,34 +102,31 @@ export default function SmartPaywallModal({
 
         {isGuest && (
           <Alert tone="warning" isLight={isLight}>
-            <strong>Yêu cầu tài khoản:</strong> Bạn đang truy cập ở chế độ Khách. Vui lòng <strong>đăng ký tài khoản</strong> (hoặc đăng nhập) để hệ thống gắn quyền VIP vào hồ sơ cá nhân của bạn.
+            <strong>Yêu cầu tài khoản:</strong> Bạn đang truy cập ở chế độ Khách. Hãy tạo tài khoản bằng <strong>Biệt danh (Username)</strong> để kích hoạt và lưu quyền VIP của bạn.
           </Alert>
         )}
 
         <div
           style={{
-            fontSize: "0.78rem",
-            color: T.textMuted,
+            fontSize: "0.82rem",
+            color: T.textSecondary,
             backgroundColor: T.bgElevated,
-            padding: "0.7rem 0.85rem",
-            borderRadius: "8px",
+            padding: "0.8rem 0.9rem",
+            borderRadius: "10px",
             border: `1px solid ${T.borderSubtle}`,
-            lineHeight: 1.45,
+            lineHeight: 1.55,
           }}
         >
-          <strong>Cam kết Minh bạch 100%:</strong> Chuyển khoản VietQR ngân hàng kích hoạt VIP tự động sau 1–5 giây, không tự động gia hạn, bảo lưu trọn vẹn XP, Streak &amp; Sổ tay câu sai. Hỗ trợ nhanh qua{" "}
-          <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
-            Zalo 0901 569 147
+          <strong>Hướng dẫn mở khóa VIP:</strong> Bạn có thể nhập <strong>Mã kích hoạt VIP (VIP Key)</strong> ngay trong trung tâm VIP hoặc nhắn trực tiếp{" "}
+          <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
+            Zalo Admin
           </a>{" "}
-          hoặc{" "}
-          <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
-            Facebook GrammarPro
-          </a>.
+          (kèm tên đăng nhập Username) để được hướng dẫn mở khóa nhanh chóng.
         </div>
 
         <div style={{ display: "flex", justifyContent: "flex-end", flexWrap: "wrap", gap: "0.6rem" }}>
           <Button variant="ghost" isLight={isLight} onClick={handleDismiss}>
-            Để sau (Tiếp tục gói Free)
+            Để sau
           </Button>
           {isGuest && onRequireRegister && (
             <Button
@@ -140,9 +138,29 @@ export default function SmartPaywallModal({
                 onRequireRegister();
               }}
             >
-              Đăng ký để nâng cấp VIP
+              Tạo tài khoản
             </Button>
           )}
+          <a
+            href={SITE_OWNER.zaloHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            style={{
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+              padding: "0.55rem 1rem",
+              borderRadius: "8px",
+              backgroundColor: T.bgElevated,
+              border: `1px solid ${T.border}`,
+              color: T.textHeading,
+              fontWeight: 700,
+              fontSize: "0.85rem",
+              textDecoration: "none",
+            }}
+          >
+            Liên hệ Zalo Admin
+          </a>
           <Button
             variant="primary"
             isLight={isLight}
@@ -151,7 +169,7 @@ export default function SmartPaywallModal({
               if (onClose) onClose();
             }}
           >
-            {cfg.cta_label || "Xem Bảng Giá & Quyền Lợi VIP →"}
+            Nhập VIP Key &amp; Chi tiết →
           </Button>
         </div>
       </div>

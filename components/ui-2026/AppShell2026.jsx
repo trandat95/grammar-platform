@@ -685,11 +685,8 @@ export default function AppShell2026({
               </button>
               <button type="button" onClick={() => handleSelectHub("vip")} className="ge-brand-footer-link" style={{ color: "var(--ds-warning)", display: "inline-flex", alignItems: "center", gap: "4px" }}>
                 <KitIcon name="crown" size={13} />
-                <span>Nâng cấp VIP</span>
+                <span>Mở khóa VIP</span>
               </button>
-              <a href="/bang-gia" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
-                Bảng giá
-              </a>
               <a href="/ve-chung-toi" className="ge-brand-footer-link" style={{ textDecoration: "none" }}>
                 Về chúng tôi
               </a>
@@ -707,11 +704,19 @@ export default function AppShell2026({
               <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 40 Đề TOEIC 2026 &amp; New TOEIC 2027</span>
               <span className="ge-mobile-hide">•</span>
               <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
-                Zalo hỗ trợ: 0901 569 147
+                Zalo Admin
               </a>
               <span>•</span>
               <a href="https://www.facebook.com/Grammarprovn" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-text-secondary)", textDecoration: "none" }}>
-                Facebook GrammarPro
+                Facebook
+              </a>
+              <span>•</span>
+              <a href="https://www.youtube.com/@grammarprovn" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-text-secondary)", textDecoration: "none" }}>
+                YouTube
+              </a>
+              <span>•</span>
+              <a href="https://www.tiktok.com/@grammarpro7" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-text-secondary)", textDecoration: "none" }}>
+                TikTok
               </a>
               <span className="ge-mobile-hide">•</span>
               <span style={{ fontWeight: 700, color: "var(--ds-accent)" }}>© {new Date().getFullYear()} grammarpro.io.vn</span>
