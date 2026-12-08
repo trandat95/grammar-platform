@@ -1,6 +1,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import GrammarProLogo from "../ui-2026/GrammarProLogo";
+import DynamicLinkJuiceStrip from "../seo/DynamicLinkJuiceStrip";
 import { SITE_OWNER, LEGAL_POLICY_LINKS } from "../../lib/legal/site-owner";
 
 const SEO_NAV_LINKS = [
@@ -255,6 +256,8 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
 
         {children}
       </main>
+
+      <DynamicLinkJuiceStrip />
 
       <footer
         style={{

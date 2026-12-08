@@ -431,6 +431,111 @@ export default function AdminSeoAgentDashboard() {
               {/* TAB BRAIN: MASTER SEO DIRECTOR 24/7 COMMAND CENTER */}
               {activeTab === "brain" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.15rem" }}>
+                  {/* Beginner-Friendly 5-Second Progress Overview (Zero SEO Jargon) */}
+                  <div style={{ ...cardStyle, display: "flex", flexDirection: "column", gap: "1rem" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem" }}>
+                      <div>
+                        <h2 style={{ margin: 0, fontSize: "1.05rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                          Tóm tắt 5 giây: Hệ thống SEO đang ở đâu &amp; đang làm gì?
+                        </h2>
+                        <div style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                          Mọi chỉ số kỹ thuật được dịch sang tiếng Việt dễ hiểu để bạn theo dõi tiến độ tăng trưởng Google mỗi ngày.
+                        </div>
+                      </div>
+                      <span style={badgeStyle}>
+                        Hoàn thiện: Phase 1–4 (100%) · Pool {geminiPool.totalKeys || 0} Gemini Key
+                      </span>
+                    </div>
+
+                    {/* 4-Stage Growth Roadmap Stepper */}
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(195px, 1fr))", gap: "0.6rem" }}>
+                      {[
+                        { stage: 1, title: "Chặng 1: Xây nền uy tín", desc: "< 500 khách Google/tháng · Đi chậm, chắc (≤2 bài + 20 từ/tuần)" },
+                        { stage: 2, title: "Chặng 2: Tăng tốc", desc: "500 – 3.000 khách/tháng · Mở nhanh hơn (≤3 bài + 35 từ/tuần)" },
+                        { stage: 3, title: "Chặng 3: Mở rộng", desc: "3.000 – 15.000 khách/tháng · Phủ rộng từ khóa (≤4 bài + 50 từ/tuần)" },
+                        { stage: 4, title: "Chặng 4: Quy mô lớn", desc: "15.000+ khách/tháng · Tự tối ưu thứ hạng & doanh thu VIP" },
+                      ].map((s) => {
+                        const currentStage = Number(brainConfig.domain_stage || 1);
+                        const isActive = currentStage === s.stage;
+                        const isPassed = currentStage > s.stage;
+                        return (
+                          <div
+                            key={s.stage}
+                            style={{
+                              padding: "0.75rem 0.85rem",
+                              borderRadius: "10px",
+                              backgroundColor: isActive ? "var(--ds-accent-bg)" : "var(--ds-bg-elevated)",
+                              border: `1px solid ${isActive ? "var(--ds-accent)" : isPassed ? "var(--ds-success)" : "var(--ds-border)"}`,
+                            }}
+                          >
+                            <div style={{ fontSize: "0.8rem", fontWeight: 800, color: isActive ? "var(--ds-accent)" : isPassed ? "var(--ds-success)" : "var(--ds-text-heading)" }}>
+                              {isPassed ? "✓ " : isActive ? "● ĐANG Ở ĐÂY · " : ""}{s.title}
+                            </div>
+                            <div style={{ fontSize: "0.75rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem", lineHeight: 1.45 }}>
+                              {s.desc}
+                            </div>
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    {/* Visual Progress Bars: Gold Vocab & Burn-in Safety */}
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(260px, 1fr))", gap: "0.85rem" }}>
+                      {(() => {
+                        const vocabCur = Number(brainConfig.vocab_sitemap_limit || 200);
+                        const vocabPct = Math.min(100, Math.round((vocabCur / 1432) * 100));
+                        const burnCur = Number(brainConfig.approved_burnin_count || 0);
+                        const burnPct = Math.min(100, Math.round((burnCur / 5) * 100));
+                        return (
+                          <>
+                            <div style={{ padding: "0.8rem 0.95rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.82rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                                <span>Từ vựng TOEIC Gold đã đưa lên Google</span>
+                                <span>{vocabCur} / 1.432 ({vocabPct}%)</span>
+                              </div>
+                              <div style={{ height: "8px", borderRadius: "999px", backgroundColor: "var(--ds-border)", margin: "0.45rem 0", overflow: "hidden" }}>
+                                <div style={{ width: `${vocabPct}%`, height: "100%", backgroundColor: "var(--ds-accent)" }} />
+                              </div>
+                              <div style={{ fontSize: "0.75rem", color: "var(--ds-text-secondary)" }}>
+                                Mỗi Thứ 4 máy tự mở thêm 15–20 từ giàu dữ liệu X-Ray để Google index đều, không bị phạt spam.
+                              </div>
+                            </div>
+
+                            <div style={{ padding: "0.8rem 0.95rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ display: "flex", justifyContent: "space-between", fontSize: "0.82rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                                <span>Tiến độ Duyệt thử an toàn (Burn-in)</span>
+                                <span>{burnCur} / 5 bài ({burnPct}%)</span>
+                              </div>
+                              <div style={{ height: "8px", borderRadius: "999px", backgroundColor: "var(--ds-border)", margin: "0.45rem 0", overflow: "hidden" }}>
+                                <div style={{ width: `${burnPct}%`, height: "100%", backgroundColor: burnCur >= 5 ? "var(--ds-success)" : "var(--ds-warning)" }} />
+                              </div>
+                              <div style={{ fontSize: "0.75rem", color: "var(--ds-text-secondary)" }}>
+                                {burnCur >= 5
+                                  ? "Đã hoàn thành 5 bài duyệt thử — bạn có thể yên tâm bật chế độ Tự Động 100%!"
+                                  : `Còn ${5 - burnCur} bài nữa nên duyệt tay (chế độ Chờ Duyệt) trước khi giao toàn quyền Tự Động 100%.`}
+                              </div>
+                            </div>
+                          </>
+                        );
+                      })()}
+                    </div>
+
+                    {/* Plain-Vietnamese Weekly Autopilot Schedule */}
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.6rem", fontSize: "0.78rem" }}>
+                      {[
+                        { day: "Hằng ngày (09h–20h)", task: "Kiểm tra web có lỗi không, đo khách Google & tự dừng nếu bất thường." },
+                        { day: "Thứ 3 & Thứ 5", task: "Tự dùng Gemini viết 1 bài hướng dẫn sâu (900–1.200 từ) qua 12 lớp kiểm duyệt." },
+                        { day: "Thứ 4 hằng tuần", task: "Tự mở thêm +15–20 từ vựng TOEIC Gold lên bản đồ Google (Sitemap)." },
+                        { day: "Chủ Nhật hằng tuần", task: "Quét đối thủ, tìm link lỗi 404, kiểm tra bài cũ cần làm mới & gửi báo cáo." },
+                      ].map((sch) => (
+                        <div key={sch.day} style={{ padding: "0.65rem 0.8rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                          <div style={{ fontWeight: 800, color: "var(--ds-accent)" }}>{sch.day}</div>
+                          <div style={{ color: "var(--ds-text-secondary)", marginTop: "0.2rem", lineHeight: 1.45 }}>{sch.task}</div>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+
                   {/* Active-Passive Failover Status Bar (PC Primary 24/7 + Cloud Standby + Cloudflare HTTPS Tunnel) */}
                   <div
                     style={{
@@ -628,15 +733,39 @@ export default function AdminSeoAgentDashboard() {
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
                     <div style={cardStyle}>
                       <h2 style={{ margin: "0 0 0.5rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
-                        Phase 4 · Link Juice Router &amp; 404 Hygiene
+                        Phase 4 · Điều hướng sức mạnh nội bộ &amp; Sửa link lỗi 404
                       </h2>
                       <p style={{ margin: "0 0 0.65rem", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-                        {phase4.hygiene404?.summaryVi || "Đang theo dõi 404 trên Turso 30 ngày."} · Gemini Pool: <strong>{geminiPool.totalKeys || 0} keys</strong>
+                        {phase4.hygiene404?.summaryVi || "Đang theo dõi link lỗi 404 trong 30 ngày."} · <em>(Link lỗi 404 = khách bấm vào trang không tồn tại, bấm &ldquo;Bật 301&rdquo; để tự chuyển khách về đúng trang!)</em>
                       </p>
                       {(phase4.hygiene404?.brokenPaths || []).length > 0 && (
-                        <div style={{ marginBottom: "0.75rem", padding: "0.65rem 0.8rem", borderRadius: "8px", border: "1px solid var(--ds-warning)", fontSize: "0.78rem" }}>
-                          <strong>Đề xuất 301 Redirect:</strong>{" "}
-                          {phase4.hygiene404.brokenPaths.slice(0, 3).map((b) => `${b.path} (${b.hits} lượt → ${b.suggested301Target})`).join(" · ")}
+                        <div style={{ marginBottom: "0.75rem", display: "flex", flexDirection: "column", gap: "0.4rem" }}>
+                          {phase4.hygiene404.brokenPaths.slice(0, 4).map((b) => (
+                            <div key={b.path} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem", flexWrap: "wrap", padding: "0.5rem 0.7rem", borderRadius: "8px", border: "1px solid var(--ds-warning)", fontSize: "0.78rem" }}>
+                              <span>
+                                <code>{b.path}</code> ({b.hits} lượt) → <code>{b.suggested301Target}</code>
+                              </span>
+                              <button
+                                type="button"
+                                disabled={Boolean(actionBusy)}
+                                onClick={() =>
+                                  triggerAdminAction("create_301_redirect", {
+                                    sourcePath: b.path,
+                                    targetPath: b.suggested301Target,
+                                  })
+                                }
+                                style={primaryBtnStyle}
+                              >
+                                Bật 301
+                              </button>
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                      {(phase4.activeRedirects || []).length > 0 && (
+                        <div style={{ marginBottom: "0.75rem", fontSize: "0.78rem", color: "var(--ds-success)" }}>
+                          <strong>Đang hoạt động ({phase4.activeRedirects.length} rule 301):</strong>{" "}
+                          {phase4.activeRedirects.slice(0, 3).map((r) => `${r.source_path} → ${r.target_path}`).join(" · ")}
                         </div>
                       )}
                       <div style={{ display: "flex", flexDirection: "column", gap: "0.45rem", fontSize: "0.8rem" }}>

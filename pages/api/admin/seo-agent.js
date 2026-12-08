@@ -741,6 +741,36 @@ export default async function handler(req, res) {
         const gscResult = await fetchGscStrikingDistanceOpportunities();
         return res.status(200).json({ ok: true, action, gscResult });
       }
+      if (action === "create_301_redirect") {
+        const { sourcePath, targetPath, reason } = req.body || {};
+        if (!sourcePath || !targetPath) {
+          return res.status(400).json({ error: "Thiếu sourcePath hoặc targetPath." });
+        }
+        const cleanSrc = String(sourcePath).startsWith("/") ? String(sourcePath).trim() : `/${String(sourcePath).trim()}`;
+        const cleanDst = String(targetPath).startsWith("/") ? String(targetPath).trim() : `/${String(targetPath).trim()}`;
+        const { data: saved, error: redErr } = await serverClient
+          .from("seo_redirects")
+          .upsert(
+            {
+              source_path: cleanSrc,
+              target_path: cleanDst,
+              status_code: 301,
+              reason: String(reason || "404 Hygiene Auto-Fix").slice(0, 120),
+              active: true,
+            },
+            { onConflict: "source_path" }
+          )
+          .select("*")
+          .single();
+        if (redErr) throw redErr;
+        return res.status(200).json({ ok: true, action, redirect: saved, message: `Đã bật 301 Redirect: ${cleanSrc} → ${cleanDst}` });
+      }
+      if (action === "delete_301_redirect") {
+        const { sourcePath } = req.body || {};
+        if (!sourcePath) return res.status(400).json({ error: "Thiếu sourcePath." });
+        await serverClient.from("seo_redirects").delete().eq("source_path", sourcePath);
+        return res.status(200).json({ ok: true, action, message: `Đã xóa rule 301 cho ${sourcePath}` });
+      }
       if (action === "run_phase4_audit") {
         const digest = await buildAndSendExecutiveDigest({
           serverClient,
@@ -796,6 +826,7 @@ export default async function handler(req, res) {
       { data: competitorSnapshots },
       { data: recentRuns },
       { data: publishedPillars },
+      { data: activeRedirects },
       tursoOrganic,
       hygiene404,
       linkJuicePlan,
@@ -814,6 +845,7 @@ export default async function handler(req, res) {
       serverClient.from("seo_competitor_snapshots").select("*").order("snapshot_date", { ascending: false }).limit(15),
       serverClient.from("seo_agent_runs").select("*").order("created_at", { ascending: false }).limit(20),
       serverClient.from("seo_published_pillars").select("slug, title, quality_score, published_at, updated_at").eq("status", "published").order("published_at", { ascending: false }).limit(20),
+      serverClient.from("seo_redirects").select("*").eq("active", true).order("created_at", { ascending: false }).limit(30),
       fetchTursoOrganicSummary(),
       audit404RedirectHygiene().catch(() => ({ ok: false, brokenPaths: [], summaryVi: "" })),
       computeInternalLinkJuicePlan({ serverClient }).catch(() => ({ ok: false, powerPages: [], recommendations: [], summaryVi: "" })),
@@ -880,6 +912,7 @@ export default async function handler(req, res) {
         hygiene404,
         linkJuicePlan,
         publishedPillars: publishedPillars || [],
+        activeRedirects: activeRedirects || [],
       },
       gscStatus: {
         configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),

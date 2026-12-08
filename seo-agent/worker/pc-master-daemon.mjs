@@ -810,12 +810,24 @@ server.listen(PORT, "127.0.0.1", async () => {
         await fetch(`http://127.0.0.1:${PORT}/api/drip-vocab`, { method: "POST" });
       } catch {}
     }
-    // Sun: Competitor Radar + Phase 4 404 Hygiene Check + Optional Telegram Digest
+    // Sun: Competitor Radar + Phase 4 404 Hygiene + Auto-Healing Refresher (max 1 stale pillar/week) + Telegram Digest
     if (dayOfWeek === 0 && hourVn >= 10 && state.lastRadarDate !== today) {
       await runCompetitorRadarOnPc();
       try {
         const hyg = await audit404RedirectHygiene();
         addLog(`[Phase 4 Chủ Nhật] ${hyg.summaryVi}`);
+
+        // Auto-Healing Refresher: check for oldest published pillar > 60 days old
+        const cutoff60d = new Date(Date.now() - 60 * 86400000).toISOString();
+        const staleRows = await sbRest(
+          `seo_published_pillars?status=eq.published&updated_at=lte.${encodeURIComponent(cutoff60d)}&order=updated_at.asc&limit=1`
+        ).catch(() => []);
+        let healNote = "Chưa có bài Pillar nào quá 60 ngày cần làm mới.";
+        if (Array.isArray(staleRows) && staleRows[0]?.slug) {
+          healNote = `Đánh dấu bài cũ cần AI Refresh: /bai-viet/${staleRows[0].slug} (cập nhật cuối: ${staleRows[0].updated_at}).`;
+          addLog(`[Phase 4 Auto-Healing] ${healNote}`);
+        }
+
         const tgToken = process.env.TELEGRAM_BOT_TOKEN || "";
         const tgChatId = process.env.TELEGRAM_CHAT_ID || "";
         if (tgToken && tgChatId) {
@@ -824,7 +836,7 @@ server.listen(PORT, "127.0.0.1", async () => {
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
               chat_id: tgChatId,
-              text: `📊 [PC Primary 24/7] Báo cáo SEO Chủ Nhật:\n• ${hyg.summaryVi}\n• Pool Gemini: ${getGeminiPoolStatus().totalKeys} keys\n• Tunnel HQ: ${state.tunnelUrl || "Local :3855"}`,
+              text: `📊 [PC Primary 24/7] Báo cáo SEO Chủ Nhật:\n• ${hyg.summaryVi}\n• ${healNote}\n• Pool Gemini: ${getGeminiPoolStatus().totalKeys} keys\n• Tunnel HQ: ${state.tunnelUrl || "Local :3855"}`,
             }),
           });
         }
