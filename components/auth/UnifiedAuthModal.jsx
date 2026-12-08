@@ -28,6 +28,7 @@ export default function UnifiedAuthModal({
   const [authTab, setAuthTab] = useState('login'); // 'login' | 'register' | 'reset'
   const [username, setUsername] = useState('');
   const [password, setPassword] = useState('');
+  const [confirmPassword, setConfirmPassword] = useState('');
   const [recoveryInput, setRecoveryInput] = useState('');
   const [showPassword, setShowPassword] = useState(false);
   const [errorMsg, setErrorMsg] = useState('');
@@ -125,6 +126,10 @@ export default function UnifiedAuthModal({
           setErrorMsg('Mật khẩu cần tối thiểu 6 ký tự.');
           return;
         }
+        if (password !== confirmPassword) {
+          setErrorMsg('Mật khẩu nhập lại chưa khớp. Vui lòng kiểm tra lại.');
+          return;
+        }
         const res = await onSignUp(check.username, password);
         if (!res?.success) {
           setErrorMsg(res?.error || 'Đăng ký không thành công.');
@@ -132,8 +137,10 @@ export default function UnifiedAuthModal({
           setIssuedRecoveryCode(res.recoveryCode);
           setIssuedUsername(res.username || check.username);
           setSavedCodeConfirmed(false);
+          setConfirmPassword('');
           setShowSwitchForm(false);
         } else {
+          setConfirmPassword('');
           setShowSwitchForm(false);
         }
       } else if (authTab === 'reset') {
@@ -150,6 +157,10 @@ export default function UnifiedAuthModal({
           setErrorMsg('Mật khẩu mới cần tối thiểu 6 ký tự.');
           return;
         }
+        if (password !== confirmPassword) {
+          setErrorMsg('Mật khẩu mới nhập lại chưa khớp. Vui lòng kiểm tra lại.');
+          return;
+        }
         const res = await AuthService.resetPasswordWithRecoveryCode(
           check.username,
           recoveryInput.trim(),
@@ -161,6 +172,7 @@ export default function UnifiedAuthModal({
           setSavedCodeConfirmed(false);
           setSuccessMsg('Đặt lại mật khẩu thành công!');
           setPassword('');
+          setConfirmPassword('');
           setRecoveryInput('');
         }
       }
@@ -370,6 +382,7 @@ export default function UnifiedAuthModal({
                   setAuthTab(t.id);
                   setErrorMsg('');
                   setSuccessMsg('');
+                  setConfirmPassword('');
                 }}
                 style={{
                   flex: 1,
@@ -482,6 +495,49 @@ export default function UnifiedAuthModal({
                 </button>
               </div>
             </div>
+
+            {(authTab === 'register' || authTab === 'reset') && (
+              <div>
+                <label style={{ display: 'block', fontSize: '0.8rem', fontWeight: 700, color: 'var(--ds-text-heading)', marginBottom: '0.3rem' }}>
+                  {authTab === 'reset' ? 'Nhập lại mật khẩu mới' : 'Nhập lại mật khẩu'}
+                </label>
+                <input
+                  type={showPassword ? 'text' : 'password'}
+                  value={confirmPassword}
+                  onChange={(e) => setConfirmPassword(e.target.value)}
+                  placeholder="Nhập lại giống mật khẩu ở trên"
+                  autoComplete="new-password"
+                  style={{
+                    width: '100%',
+                    boxSizing: 'border-box',
+                    padding: '0.65rem 0.8rem',
+                    borderRadius: '8px',
+                    border: `1px solid ${
+                      confirmPassword.length > 0
+                        ? password === confirmPassword
+                          ? 'var(--ds-success)'
+                          : 'var(--ds-danger)'
+                        : 'var(--ds-border)'
+                    }`,
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    color: 'var(--ds-text)',
+                    fontSize: '0.9rem',
+                  }}
+                />
+                {confirmPassword.length > 0 && (
+                  <div
+                    style={{
+                      fontSize: '0.74rem',
+                      fontWeight: 700,
+                      marginTop: '0.28rem',
+                      color: password === confirmPassword ? 'var(--ds-success)' : 'var(--ds-danger)',
+                    }}
+                  >
+                    {password === confirmPassword ? '✓ Hai mật khẩu đã khớp' : '✕ Mật khẩu nhập lại chưa khớp'}
+                  </div>
+                )}
+              </div>
+            )}
 
             {errorMsg && (
               <div

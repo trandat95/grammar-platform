@@ -95,6 +95,7 @@ const GrammarDiagnosticEngine = dynamic(() => import("../components/diagnostic/G
 const AdminOverviewPanel = dynamic(() => import("../components/admin/AdminOverviewPanel"), { ssr: false });
 const AdminTrafficPanel = dynamic(() => import("../components/admin/AdminTrafficPanel"), { ssr: false });
 const AdminMonetizationPanel = dynamic(() => import("../components/admin/AdminMonetizationPanel"), { ssr: false });
+const AdminVipKeysPanel = dynamic(() => import("../components/admin/AdminVipKeysPanel"), { ssr: false });
 import { identifyTrafficUser, trackWebAction } from "../lib/analytics/traffic-tracker";
 const PedagogicalQualityDashboard = dynamic(() => import("../components/admin/PedagogicalQualityDashboard"), { ssr: false });
 const StepUpConfirmModal = dynamic(() => import("../components/admin/StepUpConfirmModal"), { ssr: false, loading: () => null });
@@ -4221,6 +4222,7 @@ export default function Home() {
               >
                 {[
                   { id: "overview", icon: "tool-chart", label: "Tổng quan Vận hành" },
+                  { id: "vip_keys", icon: "crown", label: "Cấp Mã VIP Key" },
                   { id: "traffic", icon: "trending", label: "Traffic & Dấu vết" },
                   { id: "users", icon: "users", label: `Quản lý Người dùng (${filteredAdminUsers.length})` },
                   { id: "policy", icon: "settings", label: `Chính sách Truy cập (v${adminPolicyForm.policyVersion || 1})` },
@@ -4296,6 +4298,10 @@ export default function Home() {
               {/* ========================================================= */}
               {/* TAB 0B: TRAFFIC INTELLIGENCE & USER ACTIVITY FOOTPRINT    */}
               {/* ========================================================= */}
+              {adminActiveTab === "vip_keys" && (
+                <AdminVipKeysPanel authToken={activeAuthToken} isLight={isLight} />
+              )}
+
               {adminActiveTab === "traffic" && (
                 <AdminTrafficPanel
                   authHeaders={adminAuthHeaders}

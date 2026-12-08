@@ -19,7 +19,7 @@ function generateVipKeyCode() {
 }
 
 /**
- * M10.3: Admin VIP Key Generator & Manual Username VIP Activation API
+ * M10.3+: Admin VIP Key Generator, Usage Tracker (1 Key = 1 User) & Manual Username VIP Activation API
  */
 export default async function handler(req, res) {
   const correlationId = attachCorrelationId(req, res);
@@ -32,10 +32,36 @@ export default async function handler(req, res) {
         .from("vip_keys")
         .select("id, code, duration_days, note, is_used, used_by_user_id, used_at, created_at")
         .order("created_at", { ascending: false })
-        .limit(100);
+        .limit(200);
 
       if (error) throw error;
-      return res.status(200).json({ success: true, keys: keys || [], correlationId });
+
+      const userIds = Array.from(
+        new Set((keys || []).map((k) => k.used_by_user_id).filter(Boolean))
+      );
+
+      let usernameMap = {};
+      if (userIds.length > 0) {
+        const { data: profiles } = await supabaseServer
+          .from("profiles")
+          .select("id, username, role, vip_expires_at")
+          .in("id", userIds);
+        for (const p of profiles || []) {
+          usernameMap[p.id] = {
+            username: p.username || `user_${String(p.id).slice(0, 6)}`,
+            role: p.role,
+            vip_expires_at: p.vip_expires_at,
+          };
+        }
+      }
+
+      const enriched = (keys || []).map((k) => ({
+        ...k,
+        used_by_username: k.used_by_user_id ? usernameMap[k.used_by_user_id]?.username || null : null,
+        used_by_vip_expires_at: k.used_by_user_id ? usernameMap[k.used_by_user_id]?.vip_expires_at || null : null,
+      }));
+
+      return res.status(200).json({ success: true, keys: enriched, correlationId });
     }
 
     if (req.method === "POST") {
@@ -103,7 +129,7 @@ export default async function handler(req, res) {
           success: true,
           username: target.username,
           vipExpiresAt: newExpiry,
-          message: `Đã bật VIP (+${durationDays} ngày) cho tài khoản "${target.username}".`,
+          message: `Đã bật VIP (+${durationDays} ngày) cho tài khoản "@${target.username}".`,
           correlationId,
         });
       }
@@ -111,7 +137,23 @@ export default async function handler(req, res) {
       return res.status(400).json({ success: false, error: "Unsupported action.", correlationId });
     }
 
-    res.setHeader("Allow", ["GET", "POST"]);
+    if (req.method === "DELETE") {
+      const keyId = String(req.query?.id || req.body?.id || "").trim();
+      if (!keyId) {
+        return res.status(400).json({ success: false, error: "Thiếu ID mã VIP Key.", correlationId });
+      }
+
+      const { error: delErr } = await supabaseServer
+        .from("vip_keys")
+        .delete()
+        .eq("id", keyId)
+        .eq("is_used", false);
+
+      if (delErr) throw delErr;
+      return res.status(200).json({ success: true, deletedId: keyId, correlationId });
+    }
+
+    res.setHeader("Allow", ["GET", "POST", "DELETE"]);
     return res.status(405).json({ success: false, error: "Method not allowed", correlationId });
   } catch (err) {
     return sendSafeServerError(res, {
