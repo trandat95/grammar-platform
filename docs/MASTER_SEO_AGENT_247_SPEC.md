@@ -125,6 +125,22 @@ Mọi bài viết / trang mới đều đi qua hàm `evaluateAllTenGuardrails(dr
 
 ---
 
+## 3D. 5 CHIẾN THUẬT THỰC CHIẾN CỦA TRƯỞNG PHÒNG SEO VIỆT NAM (BATTLE-TESTED STREET SMARTS)
+
+1. **Đánh Du Kích Từ Khóa Ngách trước, Cướp Top Ngắn sau (`Sandbox & KGR Strategy`):**
+   - **6 tháng đầu (Stage 1–2):** Cấm lãng phí sức đánh trực diện từ khóa siêu cạnh tranh (*"luyện thi TOEIC online"*) với các ông lớn DR 70+. Agent chỉ tập trung đánh từ khóa ngách ý định cao (*"sau consider dùng V-ing hay to V"*, *"phân biệt prior to và before"*, *"từ vựng hợp đồng abide by"*). Khi gom đủ **50–100 trang ngách vào Top 1–3** → tích đủ Domain Trust rồi mới bung bài Pillar lớn đánh thẳng từ khóa ngắn.
+2. **Diệt "Pogo-Sticking" bằng Luật 5 Giây Đầu Tiên (`POGO_STICKING_ALERT`):**
+   - Người dùng bấm từ Google vào mà thấy mở bài dài dòng → bấm Back ngay sau 8 giây (tín hiệu tụt top nhanh nhất của Google!).
+   - **Khóa thực chiến:** Ngay màn hình đầu tiên (Above-the-Fold, không cần cuộn) bắt buộc hiện **Đáp án / Công thức / Nghĩa cốt lõi + 1 ví dụ**. Agent tự quét Turso: trang SEO nào có **`Bounce Rate > 75%` hoặc `Avg Dwell < 15s`** từ nguồn Google → tự gắn cờ đỏ `POGO_STICKING_ALERT` ưu tiên sửa mở bài & chèn Mini-Quiz giữ chân!
+3. **Bơm Máu Nội Bộ từ Power Pages (`Internal Link Juice Router`):**
+   - Tự động nhận diện **Top 10 Power Pages** (nhiều traffic nhất trên Turso như `/`, `/cong-cu/phan-tich-cau`, `/cong-cu/tinh-diem-toeic`, `/top-loi-ngu-phap-nguoi-viet`). Khi có bài mới hoặc bài đang đứng **Top 5–10** cần cú hích vào Top 3, Agent tự đề xuất đặt link ngữ cảnh (contextual anchor text) từ Power Pages trỏ thẳng sang bài mục tiêu.
+4. **Tối ưu CTR Tâm lý Tìm kiếm Người Việt (`VN CTR Title Scorer`):**
+   - Chấm điểm Title trước khi duyệt: độ dài chuẩn Mobile `48–60` ký tự (không bị cắt cụt `...`), từ khóa chính nằm trong `30` ký tự đầu, có móc giá trị cụ thể (con số, bảng so sánh, có bài tập X-Ray, năm hiện tại) để đẩy CTR tự nhiên từ `2% → 5–7%`.
+5. **Chống Rò Rỉ Link Equity (`404 & 301 Redirect Hygiene`):**
+   - Định kỳ quét log `404` trên Turso; nếu có URL cũ/sai chính tả nhận traffic từ ngoài vào → tự đề xuất cấu hình `301 Redirect` về trang gần nghĩa nhất để không mất 1 giọt điểm SEO nào suốt nhiều năm!
+
+---
+
 ## 4. DASHBOARD GIÁM SÁT HÀNG NGÀY (`/admin/seo-agent` v2)
 
 Nâng cấp trực tiếp trên trang `/admin/seo-agent` bạn đang có thành **Trung tâm Chỉ huy 5 Khu vực**:
