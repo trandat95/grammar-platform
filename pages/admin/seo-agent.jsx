@@ -104,6 +104,7 @@ export default function AdminSeoAgentDashboard() {
   const [editTitle, setEditTitle] = useState("");
   const [editDesc, setEditDesc] = useState("");
   const [gscScanResult, setGscScanResult] = useState(null);
+  const [newCompetitorDomain, setNewCompetitorDomain] = useState("");
   const tokenRef = useRef("");
 
   const loadDashboard = async () => {
@@ -615,73 +616,79 @@ export default function AdminSeoAgentDashboard() {
                           Circuit Breaker: {brainConfig.circuit_breaker_reason}
                         </div>
                       )}
-                      <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", marginTop: "0.75rem" }}>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("run_daily_cycle")}
-                          style={primaryBtnStyle}
-                        >
-                          {actionBusy === "run_daily_cycle" ? "Đang chạy 12 Gates..." : "Chạy Daily Cycle (12 Gates)"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("run_competitor_radar")}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "run_competitor_radar" ? "Đang quét đối thủ..." : "Quét Radar Đối thủ"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("generate_ai_pillar")}
-                          style={primaryBtnStyle}
-                        >
-                          {actionBusy === "generate_ai_pillar" ? "Gemini đang viết bài..." : "AI Viết bài Pillar (Gemini + 12 Gates)"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("run_turso_feedback_loop")}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "run_turso_feedback_loop" ? "Đang học từ Turso..." : "Vòng lặp Tự học Turso (Stage/Pruning)"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("drip_release_vocab_batch")}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "drip_release_vocab_batch"
-                            ? "Đang mở khóa..."
-                            : `Mở +20 Từ Gold Sitemap (${brainConfig.vocab_sitemap_limit || 200}/1.432)`}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("refill_backlog")}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "refill_backlog" ? "Đang đề xuất..." : "Nạp +5 Chủ đề (AI Refill)"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("scan_gsc_opportunities")}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "scan_gsc_opportunities" ? "Đang quét GSC..." : "Quét GSC Top 4–15"}
-                        </button>
-                        <button
-                          type="button"
-                          disabled={Boolean(actionBusy)}
-                          onClick={() => triggerAdminAction("run_phase4_audit", { sendWebhook: true })}
-                          style={secondaryBtnStyle}
-                        >
-                          {actionBusy === "run_phase4_audit" ? "Đang tổng hợp Phase 4..." : "Báo cáo Điều hành Phase 4"}
-                        </button>
+                      {/* Grouped Control Deck: 2 Clear Zones instead of an 8-button wall */}
+                      <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.75rem", marginTop: "0.85rem" }}>
+                        <div style={{ padding: "0.75rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", display: "flex", flexDirection: "column", gap: "0.45rem" }}>
+                          <div style={{ fontSize: "0.74rem", fontWeight: 800, color: "var(--ds-accent)", textTransform: "uppercase", letterSpacing: "0.03em" }}>
+                            1. Sinh &amp; Xuất bản Nội dung
+                          </div>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("generate_ai_pillar")}
+                            style={{ ...primaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "generate_ai_pillar" ? "Gemini đang viết bài..." : "AI Viết bài mới (Gemini)"}
+                          </button>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("drip_release_vocab_batch")}
+                            style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "drip_release_vocab_batch"
+                              ? "Đang mở khóa..."
+                              : `Mở +20 Từ Gold (${brainConfig.vocab_sitemap_limit || 200}/1.432)`}
+                          </button>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("refill_backlog")}
+                            style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "refill_backlog" ? "Đang đề xuất..." : "Gợi ý +5 Chủ đề Mới"}
+                          </button>
+                        </div>
+
+                        <div style={{ padding: "0.75rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", display: "flex", flexDirection: "column", gap: "0.45rem" }}>
+                          <div style={{ fontSize: "0.74rem", fontWeight: 800, color: "var(--ds-accent)", textTransform: "uppercase", letterSpacing: "0.03em" }}>
+                            2. Kiểm tra &amp; Tối ưu Google
+                          </div>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("run_daily_cycle")}
+                            style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "run_daily_cycle" ? "Đang chạy 12 Gates..." : "Kiểm tra Sức khỏe 12 Gates"}
+                          </button>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("run_turso_feedback_loop")}
+                            style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "run_turso_feedback_loop" ? "Đang học từ Turso..." : "Tự học Turso (Chặng/Pruning)"}
+                          </button>
+                          <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.4rem" }}>
+                            <button
+                              type="button"
+                              disabled={Boolean(actionBusy)}
+                              onClick={() => triggerAdminAction("scan_gsc_opportunities")}
+                              style={{ ...secondaryBtnStyle, justifyContent: "center", fontSize: "0.76rem" }}
+                            >
+                              {actionBusy === "scan_gsc_opportunities" ? "Đang quét..." : "Quét GSC 4–15"}
+                            </button>
+                            <button
+                              type="button"
+                              disabled={Boolean(actionBusy)}
+                              onClick={() => triggerAdminAction("run_phase4_audit", { sendWebhook: true })}
+                              style={{ ...secondaryBtnStyle, justifyContent: "center", fontSize: "0.76rem" }}
+                            >
+                              {actionBusy === "run_phase4_audit" ? "Đang gửi..." : "Báo cáo Tuần"}
+                            </button>
+                          </div>
+                        </div>
                       </div>
                       {gscScanResult && (
                         <div style={{ marginTop: "0.75rem", padding: "0.75rem", borderRadius: "8px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", fontSize: "0.8rem" }}>
@@ -1006,16 +1013,108 @@ export default function AdminSeoAgentDashboard() {
                   {/* Competitor Radar & Run History */}
                   <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(310px, 1fr))", gap: "1rem" }}>
                     <div style={cardStyle}>
-                      <h2 style={{ margin: "0 0 0.65rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
-                        Radar Đối thủ ({competitorSnapshots.length} bản ghi)
-                      </h2>
+                      <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem", marginBottom: "0.65rem" }}>
+                        <div>
+                          <h2 style={{ margin: 0, fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                            Radar Theo dõi Website Đối thủ ({(brainConfig.competitors || []).length} site)
+                          </h2>
+                          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-secondary)", marginTop: "0.15rem" }}>
+                            Quét bản đồ Sitemap các trang TOEIC/Ngữ pháp VN để biết họ đang mở rộng cụm bài nào.
+                          </div>
+                        </div>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("run_competitor_radar")}
+                          style={primaryBtnStyle}
+                        >
+                          {actionBusy === "run_competitor_radar" ? "Đang quét..." : "Quét Radar ngay"}
+                        </button>
+                      </div>
+
+                      {/* Tracked Domain Chips + Add New Domain Input */}
+                      <div style={{ display: "flex", flexWrap: "wrap", gap: "0.4rem", marginBottom: "0.65rem" }}>
+                        {(brainConfig.competitors || []).map((dom) => (
+                          <span
+                            key={dom}
+                            style={{
+                              display: "inline-flex",
+                              alignItems: "center",
+                              gap: "0.35rem",
+                              padding: "0.28rem 0.6rem",
+                              borderRadius: "999px",
+                              backgroundColor: "var(--ds-bg-elevated)",
+                              border: "1px solid var(--ds-border)",
+                              fontSize: "0.78rem",
+                              fontWeight: 700,
+                              color: "var(--ds-text-heading)",
+                            }}
+                          >
+                            {dom}
+                            {(brainConfig.competitors || []).length > 1 && (
+                              <button
+                                type="button"
+                                disabled={Boolean(actionBusy)}
+                                onClick={() =>
+                                  triggerAdminAction("update_competitors", {
+                                    competitors: (brainConfig.competitors || []).filter((d) => d !== dom),
+                                  })
+                                }
+                                aria-label={`Xóa ${dom}`}
+                                style={{
+                                  border: "none",
+                                  background: "transparent",
+                                  color: "var(--ds-danger)",
+                                  cursor: "pointer",
+                                  fontWeight: 800,
+                                  padding: 0,
+                                  lineHeight: 1,
+                                }}
+                              >
+                                ×
+                              </button>
+                            )}
+                          </span>
+                        ))}
+                      </div>
+
+                      <div style={{ display: "flex", gap: "0.45rem", marginBottom: "0.85rem" }}>
+                        <input
+                          type="text"
+                          value={newCompetitorDomain}
+                          onChange={(e) => setNewCompetitorDomain(e.target.value)}
+                          placeholder="Thêm domain đối thủ (VD: toeicmax.com)..."
+                          style={{
+                            flex: 1,
+                            padding: "0.48rem 0.7rem",
+                            borderRadius: "8px",
+                            border: "1px solid var(--ds-border)",
+                            backgroundColor: "var(--ds-bg-elevated)",
+                            color: "var(--ds-text)",
+                            fontSize: "0.82rem",
+                          }}
+                        />
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy) || !newCompetitorDomain.trim()}
+                          onClick={async () => {
+                            const next = [...(brainConfig.competitors || []), newCompetitorDomain.trim()];
+                            setNewCompetitorDomain("");
+                            await triggerAdminAction("update_competitors", { competitors: next });
+                          }}
+                          style={secondaryBtnStyle}
+                        >
+                          + Thêm site
+                        </button>
+                      </div>
+
                       {competitorSnapshots.length === 0 ? (
                         <p style={{ margin: 0, fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-                          Bấm <strong>Quét Radar Đối thủ</strong> để lưu snapshot đầu tiên của <code>toituhoctiengtrung.com</code>.
+                          Bấm <strong>Quét Radar ngay</strong> để đo số lượng bài viết &amp; cụm nội dung của các site trên.
                         </p>
                       ) : (
                         <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
-                          {competitorSnapshots.slice(0, 6).map((snap) => (
+                          {competitorSnapshots.slice(0, 8).map((snap) => (
                             <div key={snap.id} style={{ padding: "0.6rem 0.75rem", borderRadius: "8px", border: "1px solid var(--ds-card-border)", fontSize: "0.8rem" }}>
                               <div style={{ display: "flex", justifyContent: "space-between", fontWeight: 700 }}>
                                 <span>{snap.domain}</span>

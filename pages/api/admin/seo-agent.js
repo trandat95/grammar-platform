@@ -741,6 +741,39 @@ export default async function handler(req, res) {
         const gscResult = await fetchGscStrikingDistanceOpportunities();
         return res.status(200).json({ ok: true, action, gscResult });
       }
+      if (action === "update_competitors") {
+        const rawList = Array.isArray(req.body?.competitors) ? req.body.competitors : [];
+        const cleaned = Array.from(
+          new Set(
+            rawList
+              .map((d) =>
+                String(d || "")
+                  .trim()
+                  .toLowerCase()
+                  .replace(/^https?:\/\//, "")
+                  .replace(/^www\./, "")
+                  .replace(/\/.*$/, "")
+              )
+              .filter((d) => /^[a-z0-9.-]+\.[a-z]{2,}$/.test(d))
+          )
+        ).slice(0, 12);
+        if (cleaned.length === 0) {
+          return res.status(400).json({ error: "Cần ít nhất 1 tên miền hợp lệ (VD: study4.com)." });
+        }
+        const { data: updatedCfg, error: compErr } = await serverClient
+          .from("seo_agent_config")
+          .update({ competitors: cleaned, updated_at: new Date().toISOString() })
+          .eq("id", "default")
+          .select("*")
+          .single();
+        if (compErr) throw compErr;
+        return res.status(200).json({
+          ok: true,
+          action,
+          brainConfig: updatedCfg,
+          message: `Đã cập nhật ${cleaned.length} website theo dõi trên Radar Đối thủ.`,
+        });
+      }
       if (action === "create_301_redirect") {
         const { sourcePath, targetPath, reason } = req.body || {};
         if (!sourcePath || !targetPath) {
