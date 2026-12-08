@@ -6,6 +6,42 @@ import {
   sendSafeServerError,
 } from "../../../lib/api/security-guard";
 import { validateUsername, toInternalAuthEmail } from "../../../lib/auth/zero-pii-auth";
+import { checkRedisRateLimit } from "../../../lib/cache/redis-cache";
+
+const localFallbackTrialIpSet = new Map(); // Fallback when Redis is not configured locally
+
+function getVietnamDateKey() {
+  const vnMs = Date.now() + 7 * 60 * 60 * 1000;
+  return new Date(vnMs).toISOString().slice(0, 10);
+}
+
+async function consumeDailyTrialBucketForIp(req) {
+  const fwd = String(req.headers?.["x-forwarded-for"] || req.socket?.remoteAddress || "").split(",")[0].trim();
+  if (!fwd) return true; // Fail-open if IP unavailable
+
+  const vnDate = getVietnamDateKey();
+  const pepper = process.env.SUPABASE_SERVICE_ROLE_KEY?.slice(0, 16) || "gp_daily_salt";
+  const bucketHash = crypto
+    .createHash("sha256")
+    .update(`${pepper}:${vnDate}:${fwd}`)
+    .digest("hex")
+    .slice(0, 20);
+  const redisKey = `gp:v1:trial_ip:${vnDate}:${bucketHash}`;
+
+  // Distributed Upstash Redis bucket (24h auto-TTL, never linked to user_id, never persisted in Postgres)
+  const redisRes = await checkRedisRateLimit(redisKey, 1, 86400);
+  if (redisRes !== null) {
+    return Boolean(redisRes.allowed);
+  }
+
+  // In-memory fallback (ephemeral RAM only)
+  const now = Date.now();
+  const prev = localFallbackTrialIpSet.get(redisKey);
+  if (prev && now < prev) return false;
+  if (localFallbackTrialIpSet.size > 5000) localFallbackTrialIpSet.clear();
+  localFallbackTrialIpSet.set(redisKey, now + 86400 * 1000);
+  return true;
+}
 
 const RECOVERY_ALPHABET = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
@@ -152,19 +188,38 @@ export default async function handler(req, res) {
           { onConflict: "id" }
         );
 
-      // Zero-PII anti-multi-account trial farming: if this browser already claimed a 100m trial,
-      // start subsequent accounts with 0 remaining trial minutes (normal FREE tier).
+      // Zero-PII anti-multi-account trial farming (works even in Incognito/Private Browsing):
+      // 1) Client browser localStorage flag OR 2) Ephemeral 24h Daily-Salt Redis IP bucket (1 trial / IP / 24h)
+      const ipTrialAllowed = trialAlreadyClaimedOnDevice
+        ? false
+        : await consumeDailyTrialBucketForIp(req);
+      const trialGranted = !trialAlreadyClaimedOnDevice && ipTrialAllowed;
+
       await supabaseServer
         .from("user_growth_preferences")
         .upsert(
           {
             user_id: data.user.id,
-            active_trial_minutes_used: trialAlreadyClaimedOnDevice ? 100 : 0,
+            active_trial_minutes_used: trialGranted ? 0 : 100,
             active_trial_minutes_cap: 100,
             updated_at: new Date().toISOString(),
           },
           { onConflict: "user_id" }
         );
+
+      return res.status(200).json({
+        success: true,
+        autoConfirmed: true,
+        username,
+        recoveryCode,
+        trialGranted,
+        user: {
+          id: data.user?.id,
+          username,
+          role: "FREE",
+        },
+        correlationId,
+      });
     }
 
     return res.status(200).json({
@@ -172,6 +227,7 @@ export default async function handler(req, res) {
       autoConfirmed: true,
       username,
       recoveryCode,
+      trialGranted: false,
       user: {
         id: data.user?.id,
         username,
