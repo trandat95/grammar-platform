@@ -1,8 +1,8 @@
-# 🧠 MASTER SEO AGENT 24/7 — KIẾN TRÚC BỘ NÃO & 10 LỚP KHÓA CHỐNG GOOGLE SPAM (SPEC v2.0)
+# 🧠 MASTER SEO AGENT 24/7 — KIẾN TRÚC BỘ NÃO & 12 LỚP KHÓA CHỐNG GOOGLE SPAM (SPEC v3.0 — MULTI-YEAR EDITION)
 
 > **Sản phẩm:** GrammarPro (`https://grammarpro.io.vn`)
-> **Mục tiêu:** Vận hành bền bỉ **24/7 năm này qua năm khác** với 2 chế độ (`🟡 Chờ Duyệt` ↔ `🟢 Tự Động 100%`), tối đa hóa Organic Traffic (Google, Bing, Cốc Cốc, AI Overviews / ChatGPT Search) → chuyển đổi sang **200 phút VIP & VietQR**, tuyệt đối **KHÔNG dính bất kỳ án phạt Google nào (hiện tại 2026 & tương lai 2027–2030)**.
-> **Ngày lập Spec:** 08/12/2026 (100% dựa trên số liệu thực tế của `grammar-platform`).
+> **Mục tiêu:** Vận hành bền bỉ **24/7 năm này qua năm khác** với 2 chế độ (`🟡 Chờ Duyệt` ↔ `🟢 Tự Động 100%`), tối đa hóa Organic Traffic chuyển đổi thật sang **200 phút VIP & VietQR**, tuyệt đối **KHÔNG dính bất kỳ án phạt Google nào (2026 & tương lai 2027–2030)**.
+> **Cập nhật v3.0 (08/12/2026):** Bổ sung **G11 (Chống Orphan Page)**, **G12 (Broken Link & Core Web Vitals Gate)**, **GSC Striking-Distance (Top 5–15) Optimizer**, **VIP ROI Attribution Scoring**, **1-Click Batch Rollback**, và kiến trúc **85% Deterministic-First (\$0 LLM, 0% ảo giác)**.
 
 ---
 
@@ -73,6 +73,30 @@ Mọi bài viết / trang mới đều đi qua hàm `evaluateAllTenGuardrails(dr
 | **G8** | **IP Hygiene Hard Gate** | Quét toàn bộ Title, Slug, Meta, Body, JSON-LD bằng bộ regex từ `scripts/validate-seo-hygiene.mjs` (cấm tuyệt đối tên tác giả giáo trình & tên tổ chức khảo thí bản quyền). | **`0 violations`** | `BLOCK_IP_HYGIENE_VIOLATION` |
 | **G9** | **No-Cloaking & Mobile UX Gate** | Kiểm tra response trả về cho `Googlebot UA` vs `Chrome Mobile UA` có tỷ lệ khác biệt độ dài text `< 2%` và không có `autoOpenPaywallOnLoad`. | **Diff `< 2%` · 0 Intrusive Popup** | `BLOCK_CLOAKING_RISK` |
 | **G10** | **Circuit Breaker (Auto-Pause)** | Trước mỗi lần xuất bản, kiểm tra:<br>1. `audit-live-seo` có trang nào `status >= 400` hoặc mất `canonical`/`H1`?<br>2. Organic traffic từ Google (Turso) 14 ngày gần nhất giảm **> 30%** so với 14 ngày trước đó?<br>3. Tỷ lệ bài bị Admin `rejected` trong 10 bài gần nhất **> 40%**? | **0 điều kiện kích hoạt** | **`AUTO_PAUSE_CIRCUIT_BREAKER`** |
+| **G11** | **Orphan Page Prevention (Inbound Links)** | Mọi URL mới trước khi vào `sitemap.xml` **BẮT BUỘC** phải có **`≥ 2` inbound internal links** từ trang Hub/Silo (`/tu-vung-toeic/nhom/mXX`, bài `/ngu-phap` liên quan, hoặc trang cùng cụm) — tuyệt đối không tạo trang mồ côi chỉ tồn tại trên sitemap! | **`inbound_links >= 2`** | `BLOCK_ORPHAN_PAGE` |
+| **G12** | **Broken Link & CWV Speed Gate** | Kiểm tra toàn bộ `<a href="/...">` trong bài nháp không có link `404`, kích thước HTML `< 160 KB`, TTFB trên Edge `< 500 ms` và có `loading="lazy"` cho ảnh dưới fold. | **`0` link 404 · TTFB `< 500ms`** | `BLOCK_BROKEN_OR_SLOW_PAGE` |
+
+---
+
+## 3B. 5 CƠ CHẾ TỰ HỌC & BẢO HIỂM ĐA NĂM (MULTI-YEAR INTELLIGENCE LAYER)
+
+1. **Vòng phản hồi Google Search Console — Striking-Distance Optimizer (Top 5–15):**
+   - Hỗ trợ đồng bộ GSC API *(hoặc upload file CSV từ Search Console ngay trên `/admin/seo-agent`)*.
+   - **Ưu tiên số 1 trước khi viết bài mới:** Nếu phát hiện bất kỳ URL nào đang đứng **Top 5–15**, có **Impressions cao** nhưng **CTR < 2.5%**, Agent tự tạo task **`OPTIMIZE_CTR_TITLE`** (đề xuất viết lại Title + Meta Description + Answer-First Box) để đẩy từ #8 → #3 nhanh gấp 5 lần viết bài mới!
+   - Nếu phát hiện tỷ lệ **"Crawled – currently not indexed" > 25%** trong GSC → tự động giảm `max_vocab_releases_per_week` xuống `50%` (tự phanh chống Index Bloat!).
+2. **Chấm điểm Ưu tiên theo Doanh thu VIP thật (VIP ROI Attribution):**
+   - Kết nối `web_visitors.first_landing_path` (Turso) với `user_subscriptions` / `200m_trial` (Supabase) để tính tỷ lệ chuyển đổi thật của từng cụm SEO.
+   - Công thức chọn việc tự động của Agent:
+     `PriorityScore = (SearchIntent × 0.30) + (ClusterVipConversionRate × 0.35) + (InformationGain × 0.20) + (CompetitorGap × 0.15)`
+   - → Agent tự tập trung nguồn lực vào các cụm **kéo được khách VIP thật**, không chạy theo traffic ảo!
+3. **Kiến trúc 85% Deterministic-First (\$0 LLM · 0% Ảo giác):**
+   - **85% công việc** (làm giàu `1.135` trang Tier-1 Gold Vocab bằng câu TOEIC thật, tạo `40` trang `/dap-an`, cập nhật `honest_lastmod`, Competitor Radar, gắn Inbound Link) chạy bằng **100% code deterministic đọc dữ liệu thật trong DB** → chi phí LLM = **\$0**, tỷ lệ bịa đặt = **0%**.
+   - **15% còn lại** (1–2 bài Pillar sâu/tuần) mới gọi LLM (Gemini API), bị khóa cứng **hard cap `max_llm_calls_per_week = 5`** (~vài nghìn đồng/tháng) và bắt buộc trích dẫn đúng `lesson_id` / `question_id` có thật trong DB.
+4. **An toàn chuyển chế độ (Burn-in Gate) & 1-Click Batch Rollback:**
+   - **Burn-in Gate:** Hệ thống khuyến nghị (và cảnh báo nếu bỏ qua) hoàn thành ít nhất **5 bản duyệt tay (`APPROVAL_MODE`)** với tỷ lệ từ chối `< 20%` trước khi bật `FULL_AUTO`.
+   - **1-Click Batch Rollback:** Mọi đợt xuất bản đều mang `batch_id`. Trên Dashboard có nút **`[Thu hồi đợt này]`** để chuyển toàn bộ URL của đợt đó về `draft / noindex` và gỡ khỏi `sitemap.xml` trong vòng **60 giây**.
+5. **Tối ưu Tỷ lệ Cập nhật vs Viết mới (70/30 Evergreen Rule):**
+   - Từ tháng thứ 6 trở đi, Agent tự chuyển tỷ lệ làm việc sang **70% viết mới / mở rộng + 30% làm mới & nâng cấp bài cũ** (cập nhật năm hiện tại, thêm câu ví dụ mới, sửa bài 0 click) — đúng cách các trang giáo dục top 1 giữ thứ hạng bền vững suốt 3–5 năm!
 
 ---
 
