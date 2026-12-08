@@ -486,6 +486,16 @@ export default function AdminSeoAgentDashboard() {
                         >
                           {actionBusy === "run_competitor_radar" ? "Đang quét đối thủ..." : "Quét Radar Đối thủ"}
                         </button>
+                        <button
+                          type="button"
+                          disabled={Boolean(actionBusy)}
+                          onClick={() => triggerAdminAction("drip_release_vocab_batch")}
+                          style={secondaryBtnStyle}
+                        >
+                          {actionBusy === "drip_release_vocab_batch"
+                            ? "Đang mở khóa..."
+                            : `Mở +20 Từ Gold Sitemap (${brainConfig.vocab_sitemap_limit || 200}/1.432)`}
+                        </button>
                       </div>
                     </div>
 

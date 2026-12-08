@@ -60,6 +60,7 @@ export default function VocabWordSeoPage({
   card,
   toeicQuestions = [],
   wordFamily = [],
+  relatedConfusablePairs = [],
   prevWord,
   nextWord,
   siblingWords,
@@ -294,6 +295,45 @@ export default function VocabWordSeoPage({
                 >
                   {syn}
                 </span>
+              ))}
+            </div>
+          </section>
+        )}
+
+        {relatedConfusablePairs && relatedConfusablePairs.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Cặp từ dễ nhầm liên quan đến "{card.word}"</h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.65rem" }}>
+              {relatedConfusablePairs.map((cp) => (
+                <Link
+                  key={cp.slug}
+                  href={`/phan-biet/${cp.slug}`}
+                  className="ds-focusable"
+                  style={{
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "space-between",
+                    gap: "0.75rem",
+                    flexWrap: "wrap",
+                    padding: "0.85rem 1rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-accent-bg)",
+                    border: "1px solid var(--ds-accent-border)",
+                    textDecoration: "none",
+                  }}
+                >
+                  <div>
+                    <div style={{ fontWeight: 800, color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>
+                      {cp.label}
+                    </div>
+                    <div style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", marginTop: "0.15rem" }}>
+                      {cp.title}
+                    </div>
+                  </div>
+                  <span style={{ fontWeight: 700, fontSize: "0.85rem", color: "var(--ds-accent)" }}>
+                    Xem bảng 3 giây →
+                  </span>
+                </Link>
               ))}
             </div>
           </section>

@@ -1,10 +1,11 @@
 import { CORE_SITEMAP_ROUTES, buildCanonicalUrl } from "../lib/seo/constants";
 import { getAllGrammarLessonSlugs } from "../lib/seo/grammar-loader";
-import { getAllVocabModuleSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
+import { getAllVocabModuleSlugs, getGoldVocabSlugs, getSitemapVocabSlugs } from "../lib/seo/vocab-loader";
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 import { getAllBlogPosts } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 import { getAllConfusablePairs } from "../lib/seo/confusable-loader";
+import { supabaseServer } from "../lib/supabase/server";
 
 /**
  * Honest Per-URL / Per-Cluster XML Sitemap (Guardrail G5 — Zero Fake Freshness)
@@ -52,6 +53,21 @@ ${urls}
 }
 
 export async function getServerSideProps({ res }) {
+  // Read dynamic Gold Vocab drip-feed limit from Supabase (cached 24h at Vercel Edge)
+  let dynamicVocabLimit = null;
+  try {
+    const { data: cfg } = await supabaseServer
+      .from("seo_agent_config")
+      .select("vocab_sitemap_limit")
+      .eq("id", "default")
+      .maybeSingle();
+    if (cfg && Number.isFinite(Number(cfg.vocab_sitemap_limit)) && Number(cfg.vocab_sitemap_limit) > 0) {
+      dynamicVocabLimit = Math.min(1432, Number(cfg.vocab_sitemap_limit));
+    }
+  } catch {
+    dynamicVocabLimit = null;
+  }
+
   const coreRoutes = CORE_SITEMAP_ROUTES.map((r) => ({
     ...r,
     lastmod: r.lastmod || CLUSTER_LASTMOD.core,
@@ -67,6 +83,7 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  const vocabSlugs = dynamicVocabLimit ? getGoldVocabSlugs(dynamicVocabLimit) : getSitemapVocabSlugs();
   const vocabRoutes = [
     { path: "/tu-vung-toeic", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.vocab },
     ...getAllVocabModuleSlugs().map((mod) => ({
@@ -75,7 +92,7 @@ export async function getServerSideProps({ res }) {
       priority: "0.8",
       lastmod: CLUSTER_LASTMOD.vocab,
     })),
-    ...getSitemapVocabSlugs().map((slug) => ({
+    ...vocabSlugs.map((slug) => ({
       path: `/tu-vung-toeic/${slug}`,
       changefreq: "monthly",
       priority: "0.7",
@@ -83,13 +100,20 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  const examSlugs = getAllMockExamSlugs();
   const examRoutes = [
     { path: "/de-thi-toeic", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.exam },
-    ...getAllMockExamSlugs().map((slug) => ({
+    ...examSlugs.map((slug) => ({
       path: `/de-thi-toeic/${slug}`,
       changefreq: "monthly",
       priority: "0.8",
       lastmod: CLUSTER_LASTMOD.exam,
+    })),
+    ...examSlugs.map((slug) => ({
+      path: `/de-thi-toeic/${slug}/dap-an`,
+      changefreq: "monthly",
+      priority: "0.8",
+      lastmod: "2026-12-08",
     })),
   ];
 

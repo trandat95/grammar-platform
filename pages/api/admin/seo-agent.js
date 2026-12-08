@@ -127,6 +127,22 @@ async function runLiveAudit() {
   };
 }
 
+async function pingIndexNowUrls(urlList = []) {
+  const clean = (urlList || []).filter((u) => typeof u === "string" && u.startsWith("https://")).slice(0, 100);
+  if (clean.length === 0) return { ok: false, skipped: true };
+  const pushRes = await fetch("https://api.indexnow.org/indexnow", {
+    method: "POST",
+    headers: { "Content-Type": "application/json; charset=utf-8" },
+    body: JSON.stringify({
+      host: "grammarpro.io.vn",
+      key: INDEXNOW_KEY,
+      keyLocation: `${SITE_URL}/${INDEXNOW_KEY}.txt`,
+      urlList: clean,
+    }),
+  });
+  return { ok: pushRes.status === 200 || pushRes.status === 202, status: pushRes.status, count: clean.length };
+}
+
 async function triggerIndexNow() {
   const smRes = await fetch(`${SITE_URL}/sitemap.xml`);
   if (!smRes.ok) throw new Error(`Không đọc được sitemap.xml (HTTP ${smRes.status})`);
@@ -483,14 +499,76 @@ export default async function handler(req, res) {
           .single();
         if (revErr) throw revErr;
 
-        if (decision === "approve") {
-          const { data: cfg } = await serverClient.from("seo_agent_config").select("approved_burnin_count").eq("id", "default").maybeSingle();
-          await serverClient
+        if (decision === "approve" && updated) {
+          const { data: cfg } = await serverClient
             .from("seo_agent_config")
-            .update({ approved_burnin_count: Number(cfg?.approved_burnin_count || 0) + 1 })
-            .eq("id", "default");
+            .select("approved_burnin_count, vocab_sitemap_limit, max_vocab_releases_per_week")
+            .eq("id", "default")
+            .maybeSingle();
+
+          const cfgPatch = {
+            approved_burnin_count: Number(cfg?.approved_burnin_count || 0) + 1,
+          };
+          if (updated.task_type === "VOCAB_RELEASE") {
+            const step = Math.min(25, Math.max(5, Number(cfg?.max_vocab_releases_per_week || 20)));
+            cfgPatch.vocab_sitemap_limit = Math.min(1432, Number(cfg?.vocab_sitemap_limit || 200) + step);
+          }
+          await serverClient.from("seo_agent_config").update(cfgPatch).eq("id", "default");
+
+          // Register in seo_url_registry (real published ledger with honest_lastmod)
+          const targetPath = String(updated.target_path || "").startsWith("/")
+            ? updated.target_path
+            : `/${updated.target_path || ""}`;
+          const cluster = targetPath.startsWith("/tu-vung-toeic")
+            ? "vocab"
+            : targetPath.startsWith("/phan-biet")
+            ? "confusable"
+            : targetPath.startsWith("/de-thi-toeic")
+            ? "exam"
+            : "blog";
+          const sha = updated.quality_report_json?.gates?.G5?.contentSha256 || null;
+
+          await serverClient.from("seo_url_registry").upsert(
+            {
+              path: targetPath,
+              cluster,
+              status: "published",
+              quality_score: Number(updated.quality_score || 80),
+              content_sha256: sha,
+              honest_lastmod: new Date().toISOString(),
+              published_at: new Date().toISOString(),
+            },
+            { onConflict: "path" }
+          );
+
+          // Best-effort IndexNow ping for instant Bing / CocCoc discovery
+          let indexNowResult = null;
+          try {
+            indexNowResult = await pingIndexNowUrls([`${SITE_URL}${targetPath}`]);
+          } catch {}
+
+          return res.status(200).json({ ok: true, action, item: updated, indexNowResult, vocabSitemapLimit: cfgPatch.vocab_sitemap_limit });
         }
         return res.status(200).json({ ok: true, action, item: updated });
+      }
+      if (action === "drip_release_vocab_batch") {
+        const { data: cfg } = await serverClient
+          .from("seo_agent_config")
+          .select("vocab_sitemap_limit, max_vocab_releases_per_week, mode")
+          .eq("id", "default")
+          .maybeSingle();
+        const current = Number(cfg?.vocab_sitemap_limit || 200);
+        const step = Math.min(20, Math.max(5, Number(cfg?.max_vocab_releases_per_week || 20)));
+        const nextLimit = Math.min(1432, current + step);
+        await serverClient.from("seo_agent_config").update({ vocab_sitemap_limit: nextLimit }).eq("id", "default");
+        await serverClient.from("seo_agent_runs").insert({
+          run_type: "vocab_drip_release",
+          mode_at_run: cfg?.mode || "APPROVAL",
+          status: "completed",
+          summary_vi: `Mở khóa Drip-Feed Gold Vocab Sitemap: ${current} → ${nextLimit} từ (+${nextLimit - current} từ Gold có X-Ray).`,
+          actions_taken_json: [{ prevLimit: current, nextLimit }],
+        });
+        return res.status(200).json({ ok: true, action, prevLimit: current, nextLimit });
       }
       return res.status(400).json({ error: "Hành động không hợp lệ." });
     }

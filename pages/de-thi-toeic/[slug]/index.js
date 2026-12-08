@@ -1,15 +1,15 @@
 import { useState } from "react";
-import { toPublicSeriesSlug } from "../../lib/toeic/series-slugs";
+import { toPublicSeriesSlug } from "../../../lib/toeic/series-slugs";
 import Link from "next/link";
-import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
-import SeoHead from "../../components/seo/SeoHead";
-import AiContentBadge from "../../components/ui-2026/AiContentBadge";
-import { getAllMockExamSlugs, getMockExamBySlug } from "../../lib/seo/exam-loader";
+import PublicSeoLayout from "../../../components/layout/PublicSeoLayout";
+import SeoHead from "../../../components/seo/SeoHead";
+import AiContentBadge from "../../../components/ui-2026/AiContentBadge";
+import { getAllMockExamSlugs, getMockExamBySlug } from "../../../lib/seo/exam-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
-} from "../../lib/seo/constants";
+} from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
   const slugs = getAllMockExamSlugs();
@@ -101,8 +101,11 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
             <Link href={`/toeic/tests/${toPublicSeriesSlug(exam.series)}/${exam.testNumber}`} className="ds-focusable" style={primaryCtaStyle}>
               Bắt đầu làm {exam.shortTitle}
             </Link>
+            <Link href={`/de-thi-toeic/${exam.slug}/dap-an`} className="ds-focusable" style={secondaryCtaStyle}>
+              Xem đáp án &amp; 5 câu bẫy X-Ray →
+            </Link>
             <Link href="/de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>
-              Xem đủ 20 đề mô phỏng
+              Xem đủ 40 đề mô phỏng
             </Link>
           </div>
         </header>

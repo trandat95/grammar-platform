@@ -29,6 +29,7 @@ const SITE_URL = "https://grammarpro.io.vn";
 const GOOGLEBOT_UA = "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)";
 const HEARTBEAT_INTERVAL_MS = 60 * 1000;
 const SCHEDULER_INTERVAL_MS = 15 * 60 * 1000;
+const PC_HQ_PIN = String(process.env.SEO_AGENT_PC_PIN || "202688").trim();
 
 function loadEnvLocal() {
   const envPath = path.join(process.cwd(), ".env.local");
@@ -428,6 +429,7 @@ function renderLocalHqHtml() {
       <div style="display:flex;gap:8px;flex-wrap:wrap;">
         <button class="btn primary" onclick="runAction('/api/run-daily')">▶ Chạy Daily Cycle (12 Gates)</button>
         <button class="btn" onclick="runAction('/api/run-radar')">📡 Quét Radar Đối thủ</button>
+        <button class="btn" onclick="runAction('/api/drip-vocab')">📦 Mở +20 Từ Gold Sitemap</button>
         <button class="btn" onclick="refresh()">🔄 Làm mới</button>
         <a class="btn" href="https://grammarpro.io.vn/admin/seo-agent" target="_blank" style="text-decoration:none;">🌐 Mở Cloud Dashboard</a>
       </div>
@@ -500,12 +502,76 @@ function readBody(req) {
   });
 }
 
+function renderPinLockHtml() {
+  return `<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mở khóa Trụ sở SEO Agent PC</title>
+  <style>
+    body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; font-family:system-ui,-apple-system,sans-serif; background:#0b1120; color:#e2e8f0; padding:16px; }
+    .box { width:100%; max-width:360px; background:#111827; border:1px solid #1f2937; border-radius:16px; padding:24px; box-sizing:border-box; }
+    input { width:100%; box-sizing:border-box; padding:12px; border-radius:10px; border:1px solid #334155; background:#020617; color:#f8fafc; font-size:18px; letter-spacing:4px; text-align:center; margin:12px 0; }
+    button { width:100%; padding:12px; border-radius:10px; border:none; background:#06b6d4; color:#042f2e; font-weight:800; font-size:15px; cursor:pointer; }
+    .err { color:#f87171; font-size:13px; margin-top:8px; min-height:18px; text-align:center; }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2 style="margin:0 0 6px;font-size:18px;">🔐 GrammarPro SEO Agent PC</h2>
+    <div style="font-size:13px;color:#94a3b8;">Nhập mã PIN bảo mật để mở bảng điều khiển từ xa (lưu phiên 7 ngày).</div>
+    <input id="pin" type="password" inputmode="numeric" placeholder="••••••" autofocus />
+    <button onclick="login()">Mở khóa Trụ sở</button>
+    <div class="err" id="err"></div>
+  </div>
+  <script>
+    async function login() {
+      const pin = document.getElementById('pin').value.trim();
+      const r = await fetch('/api/login', { method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify({ pin }) });
+      if (r.ok) { location.reload(); } else { document.getElementById('err').textContent = 'Sai mã PIN. Vui lòng thử lại.'; }
+    }
+    document.getElementById('pin').addEventListener('keydown', (e) => { if (e.key === 'Enter') login(); });
+  </script>
+</body>
+</html>`;
+}
+
+function isAuthorizedRequest(req) {
+  const isExternalTunnel = Boolean(req.headers["cf-connecting-ip"] || req.headers["x-forwarded-for"]);
+  if (!isExternalTunnel) return true; // Localhost loopback on owner's PC
+  const headerPin = String(req.headers["x-pc-pin"] || "").trim();
+  if (headerPin && headerPin === PC_HQ_PIN) return true;
+  const cookieHeader = String(req.headers.cookie || "");
+  return cookieHeader.includes(`seo_pc_pin=${encodeURIComponent(PC_HQ_PIN)}`);
+}
+
 const server = http.createServer(async (req, res) => {
   const url = new URL(req.url || "/", `http://127.0.0.1:${PORT}`);
   const sendJson = (code, obj) => {
     res.writeHead(code, { "Content-Type": "application/json; charset=utf-8" });
     res.end(JSON.stringify(obj));
   };
+
+  if (req.method === "POST" && url.pathname === "/api/login") {
+    const body = await readBody(req);
+    if (String(body.pin || "").trim() === PC_HQ_PIN) {
+      res.writeHead(200, {
+        "Content-Type": "application/json; charset=utf-8",
+        "Set-Cookie": `seo_pc_pin=${encodeURIComponent(PC_HQ_PIN)}; Path=/; HttpOnly; SameSite=Lax; Max-Age=604800`,
+      });
+      return res.end(JSON.stringify({ ok: true }));
+    }
+    return sendJson(401, { ok: false, error: "Sai mã PIN" });
+  }
+
+  if (!isAuthorizedRequest(req)) {
+    if (req.method === "GET" && url.pathname === "/") {
+      res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
+      return res.end(renderPinLockHtml());
+    }
+    return sendJson(401, { ok: false, error: "Unauthorized — PIN required for external tunnel access." });
+  }
 
   if (req.method === "GET" && url.pathname === "/") {
     res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
@@ -556,15 +622,48 @@ const server = http.createServer(async (req, res) => {
   if (req.method === "POST" && url.pathname === "/api/run-radar") {
     return sendJson(200, await runCompetitorRadarOnPc());
   }
+  if (req.method === "POST" && url.pathname === "/api/drip-vocab") {
+    try {
+      const cfgs = await sbRest("seo_agent_config?id=eq.default&select=vocab_sitemap_limit,max_vocab_releases_per_week,mode");
+      const cfg = cfgs?.[0] || {};
+      const current = Number(cfg.vocab_sitemap_limit || 200);
+      const step = Math.min(20, Math.max(5, Number(cfg.max_vocab_releases_per_week || 20)));
+      const nextLimit = Math.min(1432, current + step);
+      await sbRest("seo_agent_config?id=eq.default", {
+        method: "PATCH",
+        prefer: "return=minimal",
+        body: { vocab_sitemap_limit: nextLimit },
+      });
+      addLog(`Mở khóa Gold Vocab Sitemap: ${current} -> ${nextLimit} từ`);
+      return sendJson(200, { ok: true, prevLimit: current, nextLimit });
+    } catch (e) {
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
   if (req.method === "POST" && url.pathname === "/api/review") {
     const body = await readBody(req);
     const statusMap = { approve: "approved", reject: "rejected", rollback: "rolled_back" };
     if (!body.id || !statusMap[body.decision]) return sendJson(400, { error: "Invalid review" });
-    await sbRest(`seo_content_queue?id=eq.${encodeURIComponent(body.id)}`, {
+    const updatedRows = await sbRest(`seo_content_queue?id=eq.${encodeURIComponent(body.id)}`, {
       method: "PATCH",
-      prefer: "return=minimal",
+      prefer: "return=representation",
       body: { status: statusMap[body.decision], reviewed_by: "admin_pc_hq", reviewed_at: new Date().toISOString() },
     });
+    const item = updatedRows?.[0];
+    if (body.decision === "approve" && item?.target_path) {
+      await sbRest("seo_url_registry?on_conflict=path", {
+        method: "POST",
+        prefer: "resolution=merge-duplicates,return=minimal",
+        body: {
+          path: item.target_path,
+          cluster: item.target_path.startsWith("/tu-vung-toeic") ? "vocab" : "blog",
+          status: "published",
+          quality_score: Number(item.quality_score || 80),
+          honest_lastmod: new Date().toISOString(),
+          published_at: new Date().toISOString(),
+        },
+      }).catch(() => {});
+    }
     addLog(`Review item ${body.id} -> ${statusMap[body.decision]}`);
     return sendJson(200, { ok: true });
   }
