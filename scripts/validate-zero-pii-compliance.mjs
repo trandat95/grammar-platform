@@ -22,6 +22,8 @@ const FORBIDDEN_PATTERNS = [
   { name: "Public Pricing Link", regex: /href=["']\/bang-gia["']|path:\s*["']\/bang-gia["']/i },
   { name: "Currency / Price Mention", regex: /29\.000đ|49\.000đ|79\.000đ|109\.000đ|199\.000đ|299\.000đ|499\.000đ|\(0đ\)|VIP 0đ|priceCurrency:\s*["']VND["']/i },
   { name: "Google OAuth", regex: /signInWithOAuth/i },
+  { name: "Email Account Prompt", regex: /tài khoản Email|đăng ký Email/i },
+  { name: "Legacy 200m Trial Copy", regex: /200 phút|200p VIP/i },
 ];
 
 const REMOVED_FILES = [

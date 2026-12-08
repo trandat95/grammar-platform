@@ -280,7 +280,7 @@ export default function StructuredExplanation({
           </div>
 
           <p style={{ margin: 0, fontSize: "0.84rem", color: T.textSecondary, lineHeight: 1.55 }}>
-            Mở khóa gói VIP (hoặc dùng <strong>200 phút đầu VIP miễn phí</strong> sau khi tạo tài khoản) để xem trọn vẹn phân tích 5 bước nâng cao cho từng câu hỏi:
+            Mở khóa VIP (hoặc dùng <strong>100 phút đầu trải nghiệm VIP</strong> sau khi tạo tài khoản) để xem trọn vẹn phân tích 5 bước nâng cao cho từng câu hỏi:
           </p>
 
           {(expl.exam_tips?.[0]?.strategy || expl.rule?.exceptions?.[0]) && (

@@ -1414,7 +1414,7 @@ export default function Home() {
     setAuthSuccess("");
     const email = authEmail.trim();
     if (!email) {
-      setAuthError("Vui lòng nhập email tài khoản cần khôi phục mật khẩu!");
+      setAuthError("Vui lòng nhập Biệt danh (Username) cần khôi phục mật khẩu!");
       return;
     }
 
@@ -3241,7 +3241,7 @@ export default function Home() {
         <meta
           key="description"
           name="description"
-          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI. 200 phút đầu dùng đủ VIP miễn phí."
+          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI. 100 phút đầu trải nghiệm VIP."
         />
         <link key="canonical" rel="canonical" href="https://grammarpro.io.vn/" />
         <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/" />
@@ -5825,7 +5825,7 @@ export default function Home() {
                         <span className="pg-fc-pill pg-fc-pill--lavender" style={{ flexShrink: 0 }}>2</span>
                         <div>
                           <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 100 phút đầu trải nghiệm VIP</div>
-                          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Tạo tài khoản Email miễn phí để mở khóa trọn tính năng VIP trong 200 phút học đầu.</div>
+                          <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Tạo tài khoản bằng Biệt danh để mở khóa trọn tính năng VIP trong 100 phút học đầu.</div>
                         </div>
                       </div>
                       <div style={{ display: "flex", alignItems: "center", justifyContent: "flex-end", gap: "0.5rem", flexWrap: "wrap" }}>
@@ -5849,7 +5849,7 @@ export default function Home() {
                             cursor: "pointer",
                           }}
                         >
-                          Tạo tài khoản nhận 200p VIP →
+                          Tạo tài khoản nhận 100p VIP →
                         </button>
                       </div>
                     </div>

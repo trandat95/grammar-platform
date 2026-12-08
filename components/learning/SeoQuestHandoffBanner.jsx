@@ -150,7 +150,7 @@ export default function SeoQuestHandoffBanner({
               cursor: "pointer",
             }}
           >
-            Lưu +25 XP & Mở 200p VIP →
+            Lưu +25 XP & Mở 100p VIP →
           </button>
         )}
         {pending?.lessonId && typeof onJumpToLesson === "function" && (

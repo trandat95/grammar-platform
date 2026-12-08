@@ -145,7 +145,7 @@ export default function InteractiveLessonDeck({
         onRequireVip({
           title: "Mở khóa đường học Săn bẫy Nâng cao (VIP)",
           description:
-            "Bỏ qua lý thuyết cơ bản, đi thẳng vào ngoại lệ ngữ pháp, Speed Blitz 15s/câu và câu bẫy điểm 8.5–9+ dành riêng cho thành viên VIP hoặc 200 phút trải nghiệm VIP.",
+            "Bỏ qua lý thuyết cơ bản, đi thẳng vào ngoại lệ ngữ pháp, Speed Blitz 15s/câu và câu bẫy điểm 8.5–9+ dành riêng cho thành viên VIP hoặc 100 phút trải nghiệm VIP.",
         });
       }
       return;
