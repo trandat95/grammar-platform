@@ -595,6 +595,43 @@ export default async function handler(req, res) {
         if (cfg?.mode === "PAUSED") {
           return res.status(200).json({ ok: false, error: "Agent đang ở chế độ PAUSED (Kill Switch)." });
         }
+
+        // If Vercel Cloud has no GEMINI_API_KEY, transparently delegate to online PC Primary (17-Key Pool)!
+        const localPool = getGeminiPoolStatus();
+        const pcAlive =
+          cfg?.pc_heartbeat_at &&
+          Date.now() - new Date(cfg.pc_heartbeat_at).getTime() < 5 * 60 * 1000 &&
+          cfg?.pc_tunnel_url;
+        if (localPool.totalKeys === 0 && pcAlive) {
+          try {
+            const pcPin = String(process.env.SEO_AGENT_PC_PIN || "202688").trim();
+            const proxyRes = await fetch(`${String(cfg.pc_tunnel_url).replace(/\/+$/, "")}/api/generate-pillar`, {
+              method: "POST",
+              headers: { "Content-Type": "application/json", "x-pc-pin": pcPin },
+            });
+            const proxyJson = await proxyRes.json().catch(() => ({}));
+            if (proxyRes.ok && proxyJson?.ok) {
+              return res.status(200).json({
+                ok: true,
+                action,
+                delegatedToPc: true,
+                item: { title: proxyJson.title },
+                wordCount: proxyJson.wordCount,
+                status: proxyJson.status,
+                message: `PC Primary (Pool 17 key) đã viết xong: "${proxyJson.title}" (${proxyJson.wordCount} từ · ${proxyJson.status}).`,
+              });
+            }
+            return res.status(200).json({
+              ok: false,
+              error: proxyJson?.error || `PC Primary trả về HTTP ${proxyRes.status}`,
+            });
+          } catch (proxyErr) {
+            return res.status(200).json({
+              ok: false,
+              error: `Không gọi được PC Primary Tunnel (${proxyErr.message}). Hãy kiểm tra PC đang bật hoặc thêm GEMINI_API_KEY lên Vercel.`,
+            });
+          }
+        }
         const { data: existingQueue } = await serverClient
           .from("seo_content_queue")
           .select("target_path, target_keyword, task_type, status, created_at")
