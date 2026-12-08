@@ -1,8 +1,8 @@
-# 🧠 MASTER SEO AGENT 24/7 — KIẾN TRÚC BỘ NÃO & 12 LỚP KHÓA CHỐNG GOOGLE SPAM (SPEC v3.0 — MULTI-YEAR EDITION)
+# 🧠 MASTER SEO AGENT 24/7 — KIẾN TRÚC BỘ NÃO MASTER THỰC THỤ & 12 LỚP KHÓA CHỐNG SPAM (SPEC v3.5)
 
 > **Sản phẩm:** GrammarPro (`https://grammarpro.io.vn`)
-> **Mục tiêu:** Vận hành bền bỉ **24/7 năm này qua năm khác** với 2 chế độ (`🟡 Chờ Duyệt` ↔ `🟢 Tự Động 100%`), tối đa hóa Organic Traffic chuyển đổi thật sang **200 phút VIP & VietQR**, tuyệt đối **KHÔNG dính bất kỳ án phạt Google nào (2026 & tương lai 2027–2030)**.
-> **Cập nhật v3.0 (08/12/2026):** Bổ sung **G11 (Chống Orphan Page)**, **G12 (Broken Link & Core Web Vitals Gate)**, **GSC Striking-Distance (Top 5–15) Optimizer**, **VIP ROI Attribution Scoring**, **1-Click Batch Rollback**, và kiến trúc **85% Deterministic-First (\$0 LLM, 0% ảo giác)**.
+> **Mục tiêu:** Vận hành bền bỉ **24/7 năm này qua năm khác** như một **Trưởng phòng SEO 10 năm kinh nghiệm** với 2 chế độ (`🟡 Chờ Duyệt` ↔ `🟢 Tự Động 100%`), tối đa hóa Organic Traffic chuyển đổi thật sang **200 phút VIP & VietQR**, tuyệt đối **KHÔNG dính bất kỳ án phạt Google nào (2026–2030+)**.
+> **Cập nhật v3.5 (08/12/2026):** Bổ sung **5 Năng lực Tư duy cấp Master (Section 3C)**: Thí nghiệm A/B đối chứng 28 ngày (`Cohort Experiment Engine`), Lịch Mùa vụ Thi cử Việt Nam (kích hoạt sớm 45 ngày), Chiến lược đánh dứt điểm Topical Authority, Giao ban Thứ 2 nối thẳng hệ sinh thái Video TikTok/Facebook, và Trí nhớ Tự tiến hóa (`seo_lessons_learned`).
 
 ---
 
@@ -97,6 +97,31 @@ Mọi bài viết / trang mới đều đi qua hàm `evaluateAllTenGuardrails(dr
    - **1-Click Batch Rollback:** Mọi đợt xuất bản đều mang `batch_id`. Trên Dashboard có nút **`[Thu hồi đợt này]`** để chuyển toàn bộ URL của đợt đó về `draft / noindex` và gỡ khỏi `sitemap.xml` trong vòng **60 giây**.
 5. **Tối ưu Tỷ lệ Cập nhật vs Viết mới (70/30 Evergreen Rule):**
    - Từ tháng thứ 6 trở đi, Agent tự chuyển tỷ lệ làm việc sang **70% viết mới / mở rộng + 30% làm mới & nâng cấp bài cũ** (cập nhật năm hiện tại, thêm câu ví dụ mới, sửa bài 0 click) — đúng cách các trang giáo dục top 1 giữ thứ hạng bền vững suốt 3–5 năm!
+
+---
+
+## 3C. 5 NĂNG LỰC TƯ DUY CẤP MASTER THỰC THỤ (MASTER-LEVEL COGNITIVE BRAIN)
+
+Điểm phân biệt một **Master SEO 10 năm kinh nghiệm** với một **script auto-blog thông thường** nằm ở 5 năng lực chiến lược sau — tất cả đều được lập trình trực tiếp vào Bộ Não Agent:
+
+1. **Thí nghiệm Khoa học có Đối chứng (`Cohort A/B Experiment Engine` — KHÔNG bao giờ làm mò):**
+   - Trước khi áp dụng 1 thay đổi diện rộng (VD: đổi mẫu Title, thêm khối X-Ray vào trang từ vựng, đổi CTA VIP), Agent chạy **thí nghiệm 28 ngày trên 1 nhóm nhỏ (VD: 30 trang nhóm `m01` vs 30 trang đối chứng nhóm `m02`)**.
+   - Sau 28 ngày, tự đối chiếu Organic Clicks / CTR / VIP Conversion trên Turso & GSC → **chỉ nhân rộng toàn site nếu nhóm Thử nghiệm thắng ≥ +20%**. Nếu thua, tự động ghi bài học vào bảng **`seo_lessons_learned`** để vĩnh viễn không lặp lại.
+2. **Tư duy Mùa vụ Thi cử tại Việt Nam (`VN Exam Seasonality Playbook` — Đi trước 45 ngày):**
+   - Tự động điều chỉnh trọng tâm nội dung trước mùa cao điểm **45 ngày** (đủ thời gian Google index & leo top đúng đỉnh mùa):
+     - **Tháng 1–2 (chuẩn bị cho Tháng 3–5):** Cao điểm sinh viên thi TOEIC ra trường → ưu tiên cụm *lộ trình cấp tốc 30–60 ngày, đáp án đề mô phỏng, mẹo Part 5–6*.
+     - **Tháng 4–5 (chuẩn bị cho Tháng 6–7):** Mùa thi THPT & học hè nền tảng → ưu tiên cụm *53 bài Ngữ pháp cơ bản, cặp từ dễ nhầm `/phan-biet`, Trò chơi tiếng Anh*.
+     - **Tháng 7–8 (chuẩn bị cho Tháng 9–11):** Đợt thi TOEIC học kỳ mới → ưu tiên *từ vựng TOEIC Tier-1 Gold & chiến thuật Reading/Listening*.
+     - **Tháng 11–12:** Mùa lập kế hoạch năm mới → ưu tiên *bài test chẩn đoán 30 câu & lộ trình 90 ngày*.
+3. **Chiến lược Đánh Dứt Điểm Thẩm quyền Chủ đề (`Cluster-First Topical Authority`):**
+   - Không viết tản mạn mỗi nơi 1 bài. Agent chọn **1 cụm chủ đề duy nhất** (VD: trọn bộ *Câu Điều Kiện* hoặc *Giới từ vs Liên từ*) và phủ kín 100%: Bài Pillar + Các cặp `/phan-biet` + Từ vựng liên quan + Mini-Quiz + Link nội bộ 2 chiều chặt chẽ → chỉ chuyển sang cụm mới khi cụm hiện tại đạt độ phủ ≥ 90%.
+4. **Báo cáo Giao ban Thứ 2 & Cầu nối Off-Page Video (`Weekly Executive Brief`):**
+   - Mỗi sáng Thứ 2, Agent tự sinh **Báo cáo Giao ban ngắn gọn 1 màn hình** trên `/admin/seo-agent`:
+     - Tóm tắt 7 ngày qua: URL mới, Organic Traffic (+%), VIP chuyển đổi từ SEO, trạng thái 12 Gates.
+     - **Top 3 Đề xuất Hành động Off-Page cho Chủ web** (VD: *"Bài `/phan-biet/although-va-despite` đang đứng #7 Google — hãy làm 1 video ngắn 45s trên TikTok/Facebook `fb-growth-agent` kéo traffic & Brand Search để đẩy thẳng vào Top 3!"*).
+5. **Chẩn đoán Biến động theo Cụm & Trí nhớ Tự Tiến hóa (`Cluster Anomaly Watchdog` + `seo_lessons_learned`):**
+   - Theo dõi tăng/giảm Organic **riêng từng cụm** (`/ngu-phap` vs `/tu-vung-toeic` vs `/de-thi-toeic` vs `/bai-viet`). Nếu chỉ 1 cụm tụt sau Google Core Update trong khi cụm khác vẫn tăng → khoanh vùng đúng bệnh của cụm đó để sửa thay vì hoảng loạn dừng sai chỗ.
+   - Ghi nhận lâu dài mẫu Title nào có CTR cao nhất, cụm nào chuyển đổi VIP tốt nhất tại Việt Nam để **năm thứ 2, năm thứ 3 Agent chạy thông minh và sắc bén hơn hẳn năm đầu tiên!**
 
 ---
 
