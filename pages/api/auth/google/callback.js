@@ -26,14 +26,47 @@ function resolveRedirectUri(req) {
   return "https://grammarpro.io.vn/api/auth/google/callback";
 }
 
+const CUTE_NOUNS = [
+  "CuMeo",
+  "TraSua",
+  "GauTruc",
+  "MeoCon",
+  "ThoTrang",
+  "CunCon",
+  "BanhMi",
+  "Matcha",
+  "BanhBao",
+  "DauTay",
+  "VitVang",
+  "SocNau",
+  "CaoNho",
+  "BoSua",
+  "XoaiXanh",
+  "CaPhe",
+];
+
+const CUTE_TRAITS = [
+  "Cham",
+  "Pro",
+  "Xinh",
+  "Gioi",
+  "Vui",
+  "Nhanh",
+  "Sieu",
+  "Ngoan",
+];
+
 function deriveBlindIdentity(googleSub) {
   const pepper = process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.GOOGLE_CLIENT_SECRET || "gp_blind_pepper";
-  const anonKey = crypto
+  const digest = crypto
     .createHmac("sha256", pepper)
     .update(`google_openid_v1:${googleSub}`)
-    .digest("hex")
-    .slice(0, 14);
-  const username = `gp_${anonKey.slice(0, 10)}`;
+    .digest();
+  const anonKey = digest.toString("hex").slice(0, 14);
+  const noun = CUTE_NOUNS[digest[0] % CUTE_NOUNS.length];
+  const trait = CUTE_TRAITS[digest[1] % CUTE_TRAITS.length];
+  const numTag = String(((digest[2] << 8) | digest[3]) % 900 + 100);
+  const username = `${noun}${trait}_${numTag}`; // e.g. CuMeoCham_482, TraSuaPro_917 (<= 17 chars, Zero-PII)
   const internalEmail = `g_${anonKey}@${INTERNAL_EMAIL_DOMAIN}`;
   const derivedPassword = crypto
     .createHmac("sha256", pepper)
