@@ -3,7 +3,7 @@ import FocusTrapModal2026 from '../ui-2026/FocusTrapModal2026';
 import AccountProfileCard from './AccountProfileCard';
 import GrammarProLogo from '../ui-2026/GrammarProLogo';
 import { MASCOT_PATHS } from '../ui-2026/assetMap';
-import { validateUsername, USERNAME_UI_NOTICE } from '../../lib/auth/zero-pii-auth';
+import { validateUsername } from '../../lib/auth/zero-pii-auth';
 import { AuthService } from '../../services/auth.service';
 
 /**
@@ -423,9 +423,6 @@ export default function UnifiedAuthModal({
                   fontSize: '0.9rem',
                 }}
               />
-              <div style={{ fontSize: '0.73rem', color: 'var(--ds-text-muted)', marginTop: '0.3rem', lineHeight: 1.45 }}>
-                {USERNAME_UI_NOTICE}
-              </div>
             </div>
 
             {authTab === 'reset' && (

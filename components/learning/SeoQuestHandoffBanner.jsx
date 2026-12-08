@@ -126,7 +126,7 @@ export default function SeoQuestHandoffBanner({
           </div>
           <div style={{ fontSize: "0.78rem", color: T.textSecondary, marginTop: "0.12rem" }}>
             {isGuest
-              ? "Tạo tài khoản bằng Biệt danh (Username) để lưu vĩnh viễn XP và mở 200 phút trải nghiệm tính năng VIP."
+              ? "Tạo tài khoản bằng Biệt danh (Username) để lưu vĩnh viễn XP và mở 100 phút trải nghiệm tính năng VIP."
               : "Sẵn sàng mở khóa trọn bộ thẻ tương tác & Speed Blitz 15s của chuyên đề này."}
           </div>
         </div>

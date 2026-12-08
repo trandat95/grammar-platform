@@ -1349,7 +1349,7 @@ export default function Home() {
           setAuthEmail("");
           setAuthPassword("");
           setAuthConfirmPassword("");
-          triggerXpGain(50, `Chào mừng ${newUser.name}! Đã mở 200 phút trải nghiệm VIP!`);
+          triggerXpGain(50, `Chào mừng ${newUser.name}! Đã mở 100 phút trải nghiệm VIP!`);
           logActivity(data.user.id, email, "REGISTER", { full_name: name });
           // M9.2: Immediately sync 200-minute VIP trial entitlement so exercises unlock without reload
           fetch(`/api/monetization/overview?user_id=${encodeURIComponent(data.user.id)}`, {
@@ -2198,7 +2198,7 @@ export default function Home() {
     };
     const onOpenAuthRegister = () => {
       setAuthError("");
-      setAuthSuccess("Tạo tài khoản bằng Biệt danh (Username) để lưu kết quả học tập và mở 200 phút trải nghiệm tính năng VIP.");
+      setAuthSuccess("Tạo tài khoản bằng Biệt danh (Username) để lưu kết quả học tập và mở 100 phút trải nghiệm tính năng VIP.");
       setAuthTab("register");
       setShowSwitchAuthForm(false);
       setAuthModalOpen(true);
@@ -5466,7 +5466,7 @@ export default function Home() {
                             <span>Học thử ngay · Không cần đăng ký</span>
                           </span>
                           <span className="pg-fc-pill pg-fc-pill--sky">
-                            <span>Tặng 200 phút đầu trải nghiệm VIP</span>
+                            <span>Tặng 100 phút đầu trải nghiệm VIP</span>
                           </span>
                         </div>
 
@@ -5824,7 +5824,7 @@ export default function Home() {
                       <div style={{ display: "flex", alignItems: "flex-start", gap: "0.65rem" }}>
                         <span className="pg-fc-pill pg-fc-pill--lavender" style={{ flexShrink: 0 }}>2</span>
                         <div>
-                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 200 phút đầu trải nghiệm VIP</div>
+                          <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>Nhận 100 phút đầu trải nghiệm VIP</div>
                           <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", marginTop: "0.15rem" }}>Tạo tài khoản Email miễn phí để mở khóa trọn tính năng VIP trong 200 phút học đầu.</div>
                         </div>
                       </div>
@@ -7163,7 +7163,7 @@ export default function Home() {
                       <KitIcon name={currentUser.role === "VIP" ? "crown" : "info"} size={16} />
                       <span style={{ fontSize: "0.85rem", color: T.text, fontWeight: 500 }}>
                         {currentUser.entitlementRole === "TRIAL_200M"
-                          ? "Đang trải nghiệm 200 phút đầu VIP: Mở khóa 100% toàn bộ 2,939 câu bài tập và lời giải chi tiết."
+                          ? "Đang trải nghiệm 100 phút đầu VIP: Mở khóa 100% toàn bộ 2,939 câu bài tập và lời giải chi tiết."
                           : currentUser.role === "VIP" || currentUser.role === "ADMIN"
                           ? "Tài khoản VIP: Bạn có toàn quyền truy cập 100% tất cả 2,939 câu bài tập và lời giải chi tiết."
                           : `Tài khoản Miễn phí: Được phép làm thử ${FREE_QUESTIONS_PER_EXERCISE} câu đầu tiên cho MỖI bài tập (Exercise) trong chuyên đề.`}

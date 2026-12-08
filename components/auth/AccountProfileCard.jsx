@@ -200,7 +200,7 @@ export default function AccountProfileCard({
             <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
               <span style={{ fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>@{publicUsername}</span>
               <Badge tone={effectiveRole === "ADMIN" ? "danger" : effectiveRole === "TRIAL_200M" ? "accent" : hasVip ? "success" : "neutral"} icon={effectiveRole === "ADMIN" ? "shield" : hasVip ? "crown" : "user"} isLight={isLight}>
-                {effectiveRole === "ADMIN" ? "ADMIN" : effectiveRole === "TRIAL_200M" ? "TRIAL 200P" : hasVip ? "VIP" : "FREE"}
+                {effectiveRole === "ADMIN" ? "ADMIN" : effectiveRole === "TRIAL_200M" ? "TRIAL 100P" : hasVip ? "VIP" : "FREE"}
               </Badge>
             </div>
             <div style={{ fontSize: "0.75rem", color: T.textSecondary, marginTop: "0.1rem" }}>Tài khoản ẩn danh (Zero-PII)</div>
@@ -241,7 +241,7 @@ export default function AccountProfileCard({
               {effectiveRole === "ADMIN"
                 ? "Quản trị viên hệ thống"
                 : effectiveRole === "TRIAL_200M"
-                ? "Trải nghiệm 200 phút VIP"
+                ? "Trải nghiệm 100 phút VIP"
                 : hasVip
                 ? "VIP Đã Kích Hoạt"
                 : "Tài khoản Tiêu chuẩn"}
@@ -296,7 +296,7 @@ export default function AccountProfileCard({
         ) : effectiveRole === "TRIAL_200M" ? (
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.65rem", flexWrap: "wrap" }}>
             <div style={{ fontSize: "0.78rem", color: T.textSecondary, lineHeight: 1.5 }}>
-              Bạn đang trong <strong>200 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP. Kích hoạt VIP Key hoặc liên hệ Zalo Admin để mở khóa không giới hạn.
+              Bạn đang trong <strong>100 phút học chủ động đầu tiên</strong> dùng đủ tính năng VIP. Kích hoạt VIP Key hoặc liên hệ Zalo Admin để mở khóa không giới hạn.
             </div>
             <Button size="sm" variant="primary" icon="hub-vip" isLight={isLight} onClick={onOpenVipHub}>
               Mở khóa VIP

@@ -97,8 +97,8 @@ export default function ActiveTrialPill() {
           const t = data.activeTrial || {};
           setMode(t.remainingMinutes > 0 ? "trial_200m" : "free_tier");
           setStats({
-            remainingMinutes: Number(t.remainingMinutes ?? 200),
-            capMinutes: Number(t.capMinutes ?? 200),
+            remainingMinutes: Number(t.remainingMinutes ?? 100),
+            capMinutes: Number(t.capMinutes ?? 100),
             dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? 60),
             dailyCapMinutes: Number(t.dailyCapMinutes ?? 60),
             aiRemainingCalls: Number(t.aiRemainingCalls ?? 15),
@@ -171,7 +171,7 @@ export default function ActiveTrialPill() {
             setMode(t.remainingMinutes > 0 ? "trial_200m" : "free_tier");
             setStats({
               remainingMinutes: Number(t.remainingMinutes ?? 0),
-              capMinutes: Number(t.capMinutes ?? 200),
+              capMinutes: Number(t.capMinutes ?? 100),
               dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? 0),
               dailyCapMinutes: Number(t.dailyCapMinutes ?? 60),
               aiRemainingCalls: Number(t.aiRemainingCalls ?? 0),
@@ -223,14 +223,14 @@ export default function ActiveTrialPill() {
       : mode === "guest"
       ? `Học thử: ${stats.remainingMinutes}p`
       : mode === "guest_locked"
-      ? "Nhận 200p VIP"
+      ? "Nhận 100p VIP"
       : `Free: ${stats.dailyRemainingMinutes}p`
     : mode === "trial_200m"
     ? `Trải nghiệm VIP: Còn ${stats.remainingMinutes}/${stats.capMinutes} phút`
     : mode === "guest"
     ? `Học thử: Còn ${stats.remainingMinutes}/${GUEST_CAP} phút`
     : mode === "guest_locked"
-    ? "Đăng nhập để tiếp tục 200 phút VIP"
+    ? "Đăng nhập để tiếp tục 100 phút VIP"
     : `Miễn phí: Còn ${stats.dailyRemainingMinutes}/20 phút hôm nay`;
 
   const containerStyle = isCompactViewport
@@ -259,7 +259,7 @@ export default function ActiveTrialPill() {
       {expanded && (
         <div
           role="dialog"
-          aria-label="Chi tiết 200 phút trải nghiệm VIP"
+          aria-label="Chi tiết 100 phút trải nghiệm VIP"
           style={{
             width: "min(320px, calc(100vw - 2rem))",
             backgroundColor: "var(--ds-card)",
@@ -274,7 +274,7 @@ export default function ActiveTrialPill() {
         >
           <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "0.45rem" }}>
             <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.92rem" }}>
-              200 phút đầu dùng đủ tính năng VIP
+              100 phút đầu dùng đủ tính năng VIP
             </strong>
             <button
               type="button"

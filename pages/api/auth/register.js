@@ -46,8 +46,8 @@ export default async function handler(req, res) {
 
   const rate = checkApiRateLimit(req, res, {
     keyPrefix: "auth_register",
-    maxRequests: 15,
-    windowMs: 60 * 1000,
+    maxRequests: 3,
+    windowMs: 10 * 60 * 1000,
     correlationId,
   });
   if (!rate.allowed) return;
@@ -64,6 +64,7 @@ export default async function handler(req, res) {
   try {
     const rawUsername = req.body?.username ?? "";
     const cleanPassword = String(req.body?.password || "");
+    const trialAlreadyClaimedOnDevice = Boolean(req.body?.trialAlreadyClaimedOnDevice);
 
     const check = validateUsername(rawUsername);
     if (!check.valid) {
@@ -149,6 +150,20 @@ export default async function handler(req, res) {
             recovery_code_hash: recoveryCodeHash,
           },
           { onConflict: "id" }
+        );
+
+      // Zero-PII anti-multi-account trial farming: if this browser already claimed a 100m trial,
+      // start subsequent accounts with 0 remaining trial minutes (normal FREE tier).
+      await supabaseServer
+        .from("user_growth_preferences")
+        .upsert(
+          {
+            user_id: data.user.id,
+            active_trial_minutes_used: trialAlreadyClaimedOnDevice ? 100 : 0,
+            active_trial_minutes_cap: 100,
+            updated_at: new Date().toISOString(),
+          },
+          { onConflict: "user_id" }
         );
     }
 

@@ -35,15 +35,26 @@ export const AuthService = {
       throw new Error(check.error);
     }
 
+    const trialAlreadyClaimedOnDevice =
+      typeof window !== "undefined" && localStorage.getItem("gp_device_trial_claimed") === "1";
+
     const resp = await fetch("/api/auth/register", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ username: check.username, password }),
+      body: JSON.stringify({
+        username: check.username,
+        password,
+        trialAlreadyClaimedOnDevice,
+      }),
     });
     const json = await resp.json().catch(() => ({}));
 
     if (!resp.ok || !json?.success) {
       throw new Error(json?.error || "Không thể đăng ký tài khoản lúc này.");
+    }
+
+    if (typeof window !== "undefined") {
+      localStorage.setItem("gp_device_trial_claimed", "1");
     }
 
     const { data: signInData, error: signInErr } = await supabase.auth.signInWithPassword({

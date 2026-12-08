@@ -203,7 +203,7 @@ export default function DiagnosticAnalysisDashboard({
             </div>
             <div style={{ fontSize: "0.8rem", color: T.textSecondary, lineHeight: 1.5 }}>
               {currentUser?.isGuest || !currentUser
-                ? "Kết quả hiện chỉ lưu tạm trên trình duyệt này. Tạo tài khoản bằng Biệt danh (Username) để đồng bộ đa thiết bị và nhận 200 phút trải nghiệm tính năng VIP."
+                ? "Kết quả hiện chỉ lưu tạm trên trình duyệt này. Tạo tài khoản bằng Biệt danh (Username) để đồng bộ đa thiết bị và nhận 100 phút trải nghiệm tính năng VIP."
                 : "Tài khoản Miễn phí giới hạn 4 câu/bài tập. Nâng cấp VIP để luyện trọn bộ bài tập đúng lỗ hổng trong lộ trình 4 tuần và mở khóa giải thích Nâng cao."}
             </div>
           </div>
@@ -240,7 +240,7 @@ export default function DiagnosticAnalysisDashboard({
             }}
           >
             {currentUser?.isGuest || !currentUser
-              ? "Lưu kết quả & Nhận 200p trải nghiệm VIP →"
+              ? "Lưu kết quả & Nhận 100p trải nghiệm VIP →"
               : "Mở khóa trọn lộ trình VIP →"}
           </button>
         </div>
