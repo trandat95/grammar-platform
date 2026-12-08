@@ -191,7 +191,7 @@ export default async function handler(req, res) {
             status: "ACTIVE",
             is_vip: false,
           },
-          { onConflict: "id", ignoreDuplicates: true }
+          { onConflict: "id" }
         );
 
       await supabaseServer
@@ -227,6 +227,28 @@ export default async function handler(req, res) {
 
     if (signInErr || !signInData?.session?.access_token || !signInData?.session?.refresh_token) {
       return res.redirect(302, "/?auth_error=google_session_failed");
+    }
+
+    // Ensure profile has the cute mascot username (also upgrades any early g_* / gp_* test account)
+    const activeUserId = signInData.session.user?.id;
+    if (activeUserId) {
+      const { data: existingProf } = await supabaseServer
+        .from("profiles")
+        .select("id, username, full_name")
+        .eq("id", activeUserId)
+        .maybeSingle();
+
+      const curName = String(existingProf?.username || "");
+      if (!curName || /^g_[0-9a-f]+$/i.test(curName) || /^gp_[0-9a-f]+$/i.test(curName)) {
+        await supabaseServer
+          .from("profiles")
+          .update({
+            username,
+            full_name: username,
+            updated_at: new Date().toISOString(),
+          })
+          .eq("id", activeUserId);
+      }
     }
 
     // 6. Pass session strictly via URL #fragment (never hits server logs or Referer)
