@@ -621,7 +621,8 @@ export default function Home() {
           const profile = await getProfile(session.user.id);
           const activeUser = {
             id: session.user.id,
-            name: profile?.full_name || session.user.user_metadata?.full_name || session.user.email.split("@")[0],
+            username: profile?.username || session.user.user_metadata?.username || profile?.full_name || session.user.email.split("@")[0],
+            name: profile?.username || profile?.full_name || session.user.user_metadata?.username || session.user.email.split("@")[0],
             email: session.user.email,
             role: profile?.role || "FREE",
             status: profile?.status || "ACTIVE",
