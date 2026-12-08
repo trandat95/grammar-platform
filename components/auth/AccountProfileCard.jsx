@@ -64,6 +64,7 @@ export default function AccountProfileCard({
   const [deleteConfirmText, setDeleteConfirmText] = useState("");
   const [deleteBusy, setDeleteBusy] = useState(false);
   const [deleteError, setDeleteError] = useState("");
+  const [copiedUsername, setCopiedUsername] = useState(false);
   const onSyncRef = useRef(onEntitlementSync);
   onSyncRef.current = onEntitlementSync;
 
@@ -199,6 +200,29 @@ export default function AccountProfileCard({
           <div>
             <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap" }}>
               <span style={{ fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>@{publicUsername}</span>
+              <button
+                type="button"
+                onClick={() => {
+                  if (typeof navigator !== "undefined" && navigator.clipboard) {
+                    navigator.clipboard.writeText(publicUsername).catch(() => {});
+                    setCopiedUsername(true);
+                    setTimeout(() => setCopiedUsername(false), 1800);
+                  }
+                }}
+                style={{
+                  border: `1px solid ${T.border}`,
+                  backgroundColor: T.card,
+                  color: T.accent,
+                  borderRadius: "6px",
+                  padding: "0.15rem 0.45rem",
+                  fontSize: "0.7rem",
+                  fontWeight: 700,
+                  cursor: "pointer",
+                }}
+                title="Sao chép Username để gửi Zalo Admin nâng VIP"
+              >
+                {copiedUsername ? "✓ Đã copy" : "Copy ID"}
+              </button>
               <Badge tone={effectiveRole === "ADMIN" ? "danger" : effectiveRole === "TRIAL_200M" ? "accent" : hasVip ? "success" : "neutral"} icon={effectiveRole === "ADMIN" ? "shield" : hasVip ? "crown" : "user"} isLight={isLight}>
                 {effectiveRole === "ADMIN" ? "ADMIN" : effectiveRole === "TRIAL_200M" ? "TRIAL 100P" : hasVip ? "VIP" : "FREE"}
               </Badge>
