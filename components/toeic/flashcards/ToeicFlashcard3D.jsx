@@ -2,6 +2,7 @@ import React, { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { KitIcon } from "../../ui-2026/KitIcon";
 import { ToeicBadge } from "../ui";
+import DsVocabPmiCard from "../../ds/DsVocabPmiCard";
 import { buildClientOfflineFlashcardSvgDataUri } from "../../../lib/toeic/flashcard-client-store";
 import { FSRS_STATES, previewAllRatings } from "../../../lib/toeic/flashcard-fsrs";
 
@@ -710,6 +711,9 @@ export default function ToeicFlashcard3D({
                   {card.collocation}
                 </div>
               </div>
+
+              {/* Phase DS-1: PMI Collocation & 40-Test Corpus Frequency Widget */}
+              <DsVocabPmiCard flashcardId={card.id} />
 
               {/* Bilingual TOEIC Context Example */}
               <div className="toeic-fc-example-box">

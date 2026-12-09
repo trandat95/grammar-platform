@@ -11,11 +11,15 @@ const nextConfig = {
     outputFileTracingIncludes: {
       "/api/toeic/**/*": [
         "./data/toeic/**/*",
+        "./data/ds/*_lite.json",
         "./ETS_Corpus_Normalized_Enriched_Database/ETS2024/**/reading.json",
         "./ETS_Corpus_Normalized_Enriched_Database/ETS2024/**/listening.json",
         "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/reading.json",
         "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/listening.json",
         "./ETS_Corpus_Normalized_Enriched_Database/ETS2026/**/dictation.json",
+      ],
+      "/api/ds/**/*": [
+        "./data/ds/*_lite.json",
       ],
       "/api/diagnostic/**/*": [
         "./data/toeic/**/*",

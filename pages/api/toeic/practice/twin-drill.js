@@ -5,6 +5,7 @@ import {
 } from "../../../../lib/api/security-guard";
 import ToeicRepository from "../../../../lib/toeic/toeic-repository";
 import { sanitizePublicText } from "../../../../lib/seo/constants";
+import { getStructuralTwins } from "../../../../lib/ds/ds-enrichment-loader";
 
 const FALLBACK_CORE_TOPICS = [
   "GRM_VERB_TENSE",
@@ -92,49 +93,68 @@ export default async function handler(req, res) {
     const seenStems = new Set();
     const twins = [];
 
+    const pushCandidateQuestion = (q, fallbackTid, matchSource = "topic") => {
+      if (twins.length >= count) return;
+      if (
+        !q?.id ||
+        seenIds.has(String(q.id)) ||
+        Number(q.part) !== 5 ||
+        typeof q.stem !== "string" ||
+        q.stem.length < 20 ||
+        !q.options?.A ||
+        !q.options?.B ||
+        !q.options?.C ||
+        !q.options?.D ||
+        !q.correct_answer
+      ) {
+        return;
+      }
+      const normStem = q.stem.trim().toLowerCase().slice(0, 60);
+      if (seenStems.has(normStem)) return;
+
+      seenIds.add(String(q.id));
+      seenStems.add(normStem);
+
+      const is2027 = /^(HACKER_2|HACKER_3)/i.test(String(q.series || q.id || ""));
+      twins.push({
+        id: q.id,
+        sourceBadge: is2027 ? "New TOEIC 2027 · Câu Song Sinh" : "TOEIC 2026 · Câu Song Sinh",
+        matchSource,
+        topicId: q.primary_grammar_topic_id || fallbackTid,
+        topicNameVi: sanitizePublicText(q.ai_analysis?.primary_topic_name_vi || topicNameHint || "Ngữ pháp Trọng tâm"),
+        stem: sanitizePublicText(q.stem),
+        options: {
+          A: sanitizePublicText(String(q.options.A).trim()),
+          B: sanitizePublicText(String(q.options.B).trim()),
+          C: sanitizePublicText(String(q.options.C).trim()),
+          D: sanitizePublicText(String(q.options.D).trim()),
+        },
+        correctAnswer: String(q.correct_answer).trim().toUpperCase(),
+        explanationVi: sanitizePublicText(
+          q.explanation_vi || q.key_clue || q.ai_analysis?.micro_rule_formula_vi || ""
+        ).slice(0, 300),
+      });
+    };
+
+    // Phase DS-1 Primary Source: Structural Twin Drilling Index (Dual-Space Embeddings)
+    if (excludeId) {
+      const dsTwins = getStructuralTwins(excludeId, Math.max(5, count * 2));
+      for (const entry of dsTwins) {
+        if (twins.length >= count) break;
+        const twinId = typeof entry === "string" ? entry : entry?.id || entry?.[0];
+        if (!twinId) continue;
+        const q = ToeicRepository.getQuestionById(String(twinId));
+        if (q) pushCandidateQuestion(q, resolvedTopicId || FALLBACK_CORE_TOPICS[0], "ds1_structural_twin");
+      }
+    }
+
+    // Fallback: Topic-based pool if DS-1 index returned fewer than requested count
     for (const tid of candidateTopics) {
       if (twins.length >= count) break;
       const pool = shuffleArray(ToeicRepository.getQuestionsByTopic(tid, 40) || []);
       for (const q of pool) {
         if (twins.length >= count) break;
-        if (
-          !q?.id ||
-          seenIds.has(String(q.id)) ||
-          Number(q.part) !== 5 ||
-          typeof q.stem !== "string" ||
-          q.stem.length < 20 ||
-          !q.options?.A ||
-          !q.options?.B ||
-          !q.options?.C ||
-          !q.options?.D ||
-          !q.correct_answer
-        ) {
-          continue;
-        }
-        const normStem = q.stem.trim().toLowerCase().slice(0, 60);
-        if (seenStems.has(normStem)) continue;
-
-        seenIds.add(String(q.id));
-        seenStems.add(normStem);
-
-        const is2027 = /^(HACKER_2|HACKER_3)/i.test(String(q.series || q.id || ""));
-        twins.push({
-          id: q.id,
-          sourceBadge: is2027 ? "New TOEIC 2027 · Câu Song Sinh" : "TOEIC 2026 · Câu Song Sinh",
-          topicId: q.primary_grammar_topic_id || tid,
-          topicNameVi: sanitizePublicText(q.ai_analysis?.primary_topic_name_vi || topicNameHint || "Ngữ pháp Trọng tâm"),
-          stem: sanitizePublicText(q.stem),
-          options: {
-            A: sanitizePublicText(String(q.options.A).trim()),
-            B: sanitizePublicText(String(q.options.B).trim()),
-            C: sanitizePublicText(String(q.options.C).trim()),
-            D: sanitizePublicText(String(q.options.D).trim()),
-          },
-          correctAnswer: String(q.correct_answer).trim().toUpperCase(),
-          explanationVi: sanitizePublicText(
-            q.explanation_vi || q.key_clue || q.ai_analysis?.micro_rule_formula_vi || ""
-          ).slice(0, 300),
-        });
+        pushCandidateQuestion(q, tid, "topic_fallback");
       }
     }
 

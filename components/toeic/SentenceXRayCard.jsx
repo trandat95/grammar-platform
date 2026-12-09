@@ -1,6 +1,7 @@
 import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
+import DsQuestionComplexityBadge from '../ds/DsQuestionComplexityBadge';
 import { recordToeicWeakGap, resolveToeicToGrammarQuest } from '../../lib/toeic/toeic-grammar-bridge';
 
 /**
@@ -896,6 +897,7 @@ export default function SentenceXRayCard({
             </div>
           )}
 
+          <DsQuestionComplexityBadge questionId={question?.id} />
           <div className="toeic-super-xray-formula-line">
             {shortFormulaChain}
           </div>
