@@ -1,4 +1,6 @@
-import React, { useState, useEffect } from "react";
+import React, { useState, useEffect, useRef } from "react";
+import { createItemTelemetryTracker } from "../../lib/ds/telemetry-tracker";
+import DsStaminaDecayCard from "../ds/DsStaminaDecayCard";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
 import { questSfx } from "../../lib/audio/quest-sfx";
@@ -112,6 +114,14 @@ export default function PracticeArenaRunner({
   const [checked, setChecked] = useState(false);
   const [timeLeft, setTimeLeft] = useState(12);
   const [finished, setFinished] = useState(false);
+  const [telemetrySummary, setTelemetrySummary] = useState(null);
+  const telemetryRef = useRef(null);
+
+  useEffect(() => {
+    return () => {
+      if (telemetryRef.current) telemetryRef.current.destroy();
+    };
+  }, []);
   const [personalBest, setPersonalBest] = useState({ bestScore: 0, bestCombo: 0 });
   const [isNewRecord, setIsNewRecord] = useState(false);
 
@@ -168,9 +178,20 @@ export default function PracticeArenaRunner({
     setTimeLeft(12);
     setFinished(false);
     setIsNewRecord(false);
+    setTelemetrySummary(null);
+    if (telemetryRef.current) telemetryRef.current.destroy();
+    telemetryRef.current = createItemTelemetryTracker({ sourceMode: "practice_arena" });
   }, [mode, questionsPool]);
 
   const current = deck[idx] || null;
+
+  useEffect(() => {
+    if (finished || !current?.id) return;
+    if (!telemetryRef.current) {
+      telemetryRef.current = createItemTelemetryTracker({ sourceMode: "practice_arena" });
+    }
+    telemetryRef.current.enterQuestion(current.id, { part: 5, questionIndex: idx + 1 });
+  }, [current?.id, idx, finished]);
 
   const pushMistakeToNotebook = (item) => {
     if (!item || typeof onRecordMistake !== "function") return;
@@ -196,6 +217,13 @@ export default function PracticeArenaRunner({
           setCombo(0);
           questSfx.playWrong();
           pushMistakeToNotebook(current);
+          telemetryRef.current?.recordAnswer(current.id, {
+            selectedOption: "__TIMEOUT__",
+            isCorrect: false,
+            correctOption: current.answer,
+            part: 5,
+            questionIndex: idx + 1,
+          });
           return 0;
         }
         return t - 1;
@@ -215,6 +243,13 @@ export default function PracticeArenaRunner({
     setPicked(opt);
     setChecked(true);
     const right = opt.toLowerCase() === String(current.answer || "").toLowerCase();
+    telemetryRef.current?.recordAnswer(current.id, {
+      selectedOption: opt,
+      isCorrect: right,
+      correctOption: current.answer,
+      part: 5,
+      questionIndex: idx + 1,
+    });
     if (right) {
       const nextCombo = combo + 1;
       const mult = nextCombo >= 5 ? 3 : nextCombo >= 3 ? 2 : 1;
@@ -237,6 +272,15 @@ export default function PracticeArenaRunner({
     if ((mode === "survival" && hearts <= 0) || idx + 1 >= deck.length) {
       setFinished(true);
       questSfx.playComplete();
+      if (telemetryRef.current) {
+        setTelemetrySummary(telemetryRef.current.getSummary());
+        telemetryRef.current
+          .flush()
+          .then((res) => {
+            if (res?.summary) setTelemetrySummary(res.summary);
+          })
+          .catch(() => {});
+      }
 
       // Update Personal Best in localStorage
       try {
@@ -382,6 +426,11 @@ export default function PracticeArenaRunner({
           <p style={{ margin: 0, fontSize: "0.9rem", color: T.textSecondary }}>
             Điểm ván này: <strong style={{ color: T.accent }}>{score} điểm</strong> (Kỷ lục: <strong>{personalBest.bestScore}đ</strong> • Max Combo: <strong>x{Math.max(1, maxRunCombo)}</strong>) • Đã cộng <strong style={{ color: T.success }}>+{Math.max(10, Math.min(60, Math.round(score / 3)))} XP</strong>!
           </p>
+          {telemetrySummary && (
+            <div style={{ width: "100%", textAlign: "left" }}>
+              <DsStaminaDecayCard summary={telemetrySummary} isLight={isLight} />
+            </div>
+          )}
           <div style={{ display: "flex", gap: "0.6rem", flexWrap: "wrap", justifyContent: "center" }}>
             <button
               type="button"
@@ -396,6 +445,9 @@ export default function PracticeArenaRunner({
                 setTimeLeft(12);
                 setFinished(false);
                 setIsNewRecord(false);
+                setTelemetrySummary(null);
+                if (telemetryRef.current) telemetryRef.current.destroy();
+                telemetryRef.current = createItemTelemetryTracker({ sourceMode: "practice_arena" });
               }}
               className="ds-focusable"
               style={{

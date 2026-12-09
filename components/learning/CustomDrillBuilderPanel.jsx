@@ -4,6 +4,8 @@ import KitIcon from "../ui-2026/KitIcon";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
 import { questSfx } from "../../lib/audio/quest-sfx";
 import { resolveToeicToGrammarQuest } from "../../lib/toeic/toeic-grammar-bridge";
+import { createItemTelemetryTracker } from "../../lib/ds/telemetry-tracker";
+import DsStaminaDecayCard from "../ds/DsStaminaDecayCard";
 
 const TOPIC_OPTIONS = [
   { id: "all", label: "✨ Trộn toàn bộ chuyên đề (Khuyên dùng)" },
@@ -44,6 +46,24 @@ export default function CustomDrillBuilderPanel({
   const qStartTimeRef = useRef(Date.now());
   const timerRef = useRef(null);
   const [timeLeft, setTimeLeft] = useState(15);
+  const telemetryRef = useRef(null);
+  const [telemetrySummary, setTelemetrySummary] = useState(null);
+
+  useEffect(() => {
+    return () => {
+      if (telemetryRef.current) telemetryRef.current.destroy();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (sessionState !== "runner") return;
+    const activeQ = questions[curIdx];
+    if (!activeQ?.id) return;
+    if (!telemetryRef.current) {
+      telemetryRef.current = createItemTelemetryTracker({ sourceMode: "custom_drill" });
+    }
+    telemetryRef.current.enterQuestion(activeQ.id, { part: 5, questionIndex: curIdx + 1 });
+  }, [sessionState, curIdx, questions]);
 
   // Timed 15s countdown per question
   useEffect(() => {
@@ -77,6 +97,13 @@ export default function CustomDrillBuilderPanel({
     const timeMs = Date.now() - qStartTimeRef.current;
     setPickedKey("TIMEOUT");
     questSfx.playWrong();
+    telemetryRef.current?.recordAnswer(curQ.id, {
+      selectedOption: "TIMEOUT",
+      isCorrect: false,
+      correctOption: curQ.correctAnswer,
+      part: 5,
+      questionIndex: curIdx + 1,
+    });
     if (typeof onRecordMistake === "function") {
       onRecordMistake({
         id: curQ.id,
@@ -104,6 +131,9 @@ export default function CustomDrillBuilderPanel({
         setCurIdx(0);
         setPickedKey("");
         setAnswersLog([]);
+        setTelemetrySummary(null);
+        if (telemetryRef.current) telemetryRef.current.destroy();
+        telemetryRef.current = createItemTelemetryTracker({ sourceMode: "custom_drill" });
         setSessionState("runner");
       }
     } catch {
@@ -122,6 +152,13 @@ export default function CustomDrillBuilderPanel({
     setPickedKey(optKey);
 
     const isCorrect = optKey === curQ.correctAnswer;
+    telemetryRef.current?.recordAnswer(curQ.id, {
+      selectedOption: optKey,
+      isCorrect,
+      correctOption: curQ.correctAnswer,
+      part: 5,
+      questionIndex: curIdx + 1,
+    });
     if (isCorrect) {
       questSfx.playCorrect(answersLog.filter((x) => x.isCorrect).length + 1);
     } else {
@@ -148,6 +185,15 @@ export default function CustomDrillBuilderPanel({
     if (curIdx + 1 >= questions.length) {
       setSessionState("summary");
       questSfx.playComplete();
+      if (telemetryRef.current) {
+        setTelemetrySummary(telemetryRef.current.getSummary());
+        telemetryRef.current
+          .flush()
+          .then((res) => {
+            if (res?.summary) setTelemetrySummary(res.summary);
+          })
+          .catch(() => {});
+      }
       const correctCount = answersLog.filter((x) => x.isCorrect).length;
       const xpEarned = Math.min(60, correctCount * 6 + 10);
       if (typeof onAwardXp === "function") {
@@ -380,6 +426,13 @@ export default function CustomDrillBuilderPanel({
             <li>⚠️ <strong>Cần vá (Lỗi sai):</strong> {incorrectItems.length} câu. Đã được tự động đưa vào Sổ tay câu sai.</li>
           </ul>
         </div>
+
+        {/* Phase DS-2: Behavioral Telemetry & Stamina Decay Card */}
+        {telemetrySummary && (
+          <div style={{ textAlign: "left" }}>
+            <DsStaminaDecayCard summary={telemetrySummary} isLight={isLight} />
+          </div>
+        )}
 
         <div style={{ display: "flex", gap: "0.65rem", justifyContent: "center", flexWrap: "wrap" }}>
           <button

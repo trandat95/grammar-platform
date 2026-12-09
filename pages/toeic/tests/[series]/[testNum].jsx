@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useRef } from 'react';
 import { useRouter } from 'next/router';
 import Head from 'next/head';
 import AppShell2026 from '../../../../components/ui-2026/AppShell2026';
@@ -14,6 +14,8 @@ import useToeicEntitlement from '../../../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../../../components/toeic/premium/ToeicSmartPaywallModal';
 import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-store';
 import { getSeriesMeta, toPublicSeriesSlug } from '../../../../lib/toeic/series-slugs';
+import { createItemTelemetryTracker } from '../../../../lib/ds/telemetry-tracker';
+import DsStaminaDecayCard from '../../../../components/ds/DsStaminaDecayCard';
 
 export default function TestSimulationPage() {
   const router = useRouter();
@@ -57,6 +59,14 @@ export default function TestSimulationPage() {
   const [serverDsResult, setServerDsResult] = useState(null);
   const [isSubmittingExam, setIsSubmittingExam] = useState(false);
   const [confirmModalState, setConfirmModalState] = useState(null);
+  const telemetryRef = useRef(null);
+  const [telemetrySummary, setTelemetrySummary] = useState(null);
+
+  useEffect(() => {
+    return () => {
+      if (telemetryRef.current) telemetryRef.current.destroy();
+    };
+  }, []);
 
   const normalizedMode = String(mode || 'full').toLowerCase();
   const examDurationMinutes =
@@ -174,7 +184,11 @@ export default function TestSimulationPage() {
   const handleStartMode = (selectedMode) => {
     setExamSessionMode(selectedMode);
     setShowQuestionGrid(selectedMode === 'exam' && typeof window !== 'undefined' && window.innerWidth >= 768);
-    setClientAttemptId(generateClientUuid());
+    const nextAttemptId = generateClientUuid();
+    setClientAttemptId(nextAttemptId);
+    if (telemetryRef.current) telemetryRef.current.destroy();
+    telemetryRef.current = createItemTelemetryTracker({ sessionId: nextAttemptId, sourceMode: 'toeic_exam' });
+    setTelemetrySummary(null);
     setUserAnswers({});
     setQuestionTimings({});
     setServerDsResult(null);
@@ -195,6 +209,24 @@ export default function TestSimulationPage() {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
     setIsSubmittingExam(true);
+    // Phase DS-2: Non-blocking behavioral telemetry flush + instant Stamina Decay summary
+    if (telemetryRef.current) {
+      const gradingMap = {};
+      const correctOptionMap = {};
+      for (const q of readingQuestions) {
+        if (!q?.id) continue;
+        const ans = userAnswers[q.id];
+        if (q.correct_answer) correctOptionMap[q.id] = q.correct_answer;
+        if (ans) gradingMap[q.id] = ans === q.correct_answer;
+      }
+      setTelemetrySummary(telemetryRef.current.getSummary(gradingMap, correctOptionMap));
+      telemetryRef.current
+        .flush({ authToken: globalAuth.activeAuthToken, gradingMap, correctOptionMap })
+        .then((res) => {
+          if (res?.summary) setTelemetrySummary(res.summary);
+        })
+        .catch(() => {});
+    }
     try {
       const headers = { 'Content-Type': 'application/json' };
       if (globalAuth.activeAuthToken) {
@@ -393,7 +425,30 @@ export default function TestSimulationPage() {
     return passages.filter(p => p.part === 7 || (p.questions && p.questions.some(n => qNums.has(n))));
   }, [passages, part7Questions]);
 
+  useEffect(() => {
+    if (!examSessionMode || examSubmitted || !activeQuestionId) return;
+    if (!telemetryRef.current) {
+      telemetryRef.current = createItemTelemetryTracker({ sourceMode: 'toeic_exam' });
+    }
+    const q = readingQuestions.find((item) => item.id === activeQuestionId);
+    telemetryRef.current.enterQuestion(activeQuestionId, {
+      part: q?.part ?? activePart,
+      questionIndex: q?.number ?? null,
+    });
+  }, [activeQuestionId, examSessionMode, examSubmitted, readingQuestions, activePart]);
+
   const handleSelectOption = (qId, optKey) => {
+    if (!telemetryRef.current) {
+      telemetryRef.current = createItemTelemetryTracker({ sourceMode: 'toeic_exam' });
+    }
+    const q = readingQuestions.find((item) => item.id === qId);
+    telemetryRef.current.recordAnswer(qId, {
+      selectedOption: optKey,
+      isCorrect: q?.correct_answer ? optKey === q.correct_answer : false,
+      correctOption: q?.correct_answer || null,
+      part: q?.part ?? activePart,
+      questionIndex: q?.number ?? null,
+    });
     setUserAnswers(prev => ({
       ...prev,
       [qId]: optKey
@@ -673,6 +728,13 @@ export default function TestSimulationPage() {
                     </button>
                   ))}
                 </div>
+
+                {/* Phase DS-2: Behavioral Telemetry & Stamina Decay Card */}
+                {telemetrySummary && (
+                  <div style={{ marginBottom: '1.25rem' }}>
+                    <DsStaminaDecayCard summary={telemetrySummary} isLight={isLight} />
+                  </div>
+                )}
 
                 {/* 2. AI WEAKNESS DIAGNOSIS & PERSONALIZED REMEDIATION ROADMAP (TEASER FOR FREE, FULL FOR VIP) */}
                 {examSummary.weakTopics.length > 0 && (
