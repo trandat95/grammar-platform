@@ -140,7 +140,7 @@ export default function BlogArticlePage({ post, related = [] }) {
           <h2 style={h2Style}>Áp dụng ngay &amp; Luyện tập thực tế trên GrammarPro</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
             {clusterHub?.conversionCta && (
-              <Link href={clusterHub.conversionCta.href} className="ds-focusable" style={primaryCtaStyle}>
+              <Link href={clusterHub.trackedConversionHref || clusterHub.conversionCta.href} className="ds-focusable" style={primaryCtaStyle}>
                 {clusterHub.conversionCta.label}
               </Link>
             )}

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getAllMockExams } from "../../lib/seo/exam-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
@@ -101,6 +102,11 @@ export default function DeThiToeicHubPage({ exams }) {
             </div>
           </section>
         ))}
+
+        <ClusterSpokesStrip
+          cluster="exam_hub"
+          heading="Lộ trình & Kinh nghiệm luyện Đề thi TOEIC chuyên sâu"
+        />
       </div>
     </PublicSeoLayout>
   );

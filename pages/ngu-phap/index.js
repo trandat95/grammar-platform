@@ -2,6 +2,7 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getGrammarHubData } from "../../lib/seo/grammar-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
@@ -155,6 +156,11 @@ export default function NguPhapHubPage({ hub }) {
             </section>
           ))
         )}
+
+        <ClusterSpokesStrip
+          cluster="grammar_hub"
+          heading="Cẩm nang & Bài hướng dẫn Ngữ pháp chuyên sâu"
+        />
       </div>
     </PublicSeoLayout>
   );

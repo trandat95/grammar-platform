@@ -1,4 +1,6 @@
 import { supabaseServer } from "../../../lib/supabase/server";
+import { getAllBlogPosts } from "../../../lib/seo/blog-loader";
+import { resolveTopicCluster } from "../../../lib/seo/topic-clusters";
 
 const FALLBACK_LINKS = [
   { href: "/phan-biet/affect-va-effect", label: "Phân biệt Affect và Effect (Bảng 3 giây)", tag: "Phân biệt từ" },
@@ -12,23 +14,59 @@ export default async function handler(req, res) {
     return res.status(405).json({ error: "Method Not Allowed" });
   }
 
-  let dynamicLinks = [];
+  const clusterFilter = String(req.query?.cluster || "").trim();
+  let dynamicPosts = [];
   try {
     const { data } = await supabaseServer
       .from("seo_published_pillars")
-      .select("slug, title, category")
+      .select("slug, title, category, target_keyword")
       .eq("status", "published")
       .order("published_at", { ascending: false })
-      .limit(3);
+      .limit(20);
+    if (Array.isArray(data)) dynamicPosts = data;
+  } catch {}
 
-    if (Array.isArray(data) && data.length > 0) {
-      dynamicLinks = data.map((p) => ({
+  const staticPosts = getAllBlogPosts().map((p) => ({
+    slug: p.slug,
+    title: p.title,
+    category: p.category,
+    target_keyword: p.title,
+  }));
+
+  const seen = new Set();
+  const merged = [...dynamicPosts, ...staticPosts].filter((p) => {
+    if (!p?.slug || seen.has(p.slug)) return false;
+    seen.add(p.slug);
+    return true;
+  });
+
+  if (clusterFilter) {
+    const matched = merged
+      .filter((p) => {
+        const hub = resolveTopicCluster({
+          slug: p.slug,
+          title: p.title,
+          category: p.category,
+          targetKeyword: p.target_keyword,
+        });
+        return hub.id === clusterFilter || (clusterFilter === "exam_hub" && hub.id === "bofu_conversion_hub");
+      })
+      .slice(0, 4)
+      .map((p) => ({
         href: `/bai-viet/${p.slug}`,
         label: p.title,
-        tag: p.category || "Bài viết mới",
+        tag: p.category || "Cẩm nang chuyên sâu",
       }));
-    }
-  } catch {}
+
+    res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");
+    return res.status(200).json({ ok: true, cluster: clusterFilter, links: matched });
+  }
+
+  const dynamicLinks = dynamicPosts.slice(0, 3).map((p) => ({
+    href: `/bai-viet/${p.slug}`,
+    label: p.title,
+    tag: p.category || "Bài viết mới",
+  }));
 
   const links = [...dynamicLinks, ...FALLBACK_LINKS].slice(0, 4);
   res.setHeader("Cache-Control", "public, s-maxage=3600, stale-while-revalidate=86400");

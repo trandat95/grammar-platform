@@ -1,6 +1,7 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getVocabHubSummary } from "../../lib/seo/vocab-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
@@ -129,6 +130,11 @@ export default function TuVungToeicHubPage({ hub }) {
             </div>
           ))}
         </section>
+
+        <ClusterSpokesStrip
+          cluster="vocab_hub"
+          heading="Cẩm nang học Từ vựng TOEIC & FSRS-4.5 chuyên sâu"
+        />
       </div>
     </PublicSeoLayout>
   );
