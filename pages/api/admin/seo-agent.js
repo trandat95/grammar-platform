@@ -641,7 +641,10 @@ export default async function handler(req, res) {
         const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
         const queuedPaths = new Set((existingQueue || []).map((q) => q.target_path));
         const nextItem = (backlog.items || []).find(
-          (i) => i.status === "planned" && !queuedPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
+          (i) =>
+            i.status === "planned" &&
+            (!i.type || i.type === "pillar_article") &&
+            !queuedPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
         );
         if (!nextItem) {
           return res.status(200).json({ ok: true, message: "Toàn bộ mục trong CONTENT_BACKLOG đã được xử lý hoặc đang chờ duyệt." });

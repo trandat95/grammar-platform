@@ -271,88 +271,22 @@ async function runDailyCycleOnPc() {
       return { ok: true, circuitBreakerTriggered: true, reasons: cb.reasons };
     }
 
-    const backlogPath = path.join(process.cwd(), "seo-agent", "CONTENT_BACKLOG.json");
-    const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
-    const existingTargets = new Set(recentQueue.map((q) => q.target_path));
-    const nextItem = (backlog.items || []).find(
-      (i) => i.status === "planned" && !existingTargets.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
-    );
-
-    let queuedItem = null;
-    if (nextItem) {
-      const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
-      const pub7d = recentQueue.filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
-      const draft = {
-        taskType: "NEW_PILLAR",
-        targetPath: nextItem.target_path || `/bai-viet/${nextItem.id.toLowerCase()}`,
-        title: nextItem.title,
-        targetKeyword: nextItem.target_keyword || nextItem.title,
-        wordCount: 950,
-        realToeicQuestionsCount: 2,
-        hasWordFamilyOrTable: true,
-        hasVietnamMistakeInsight: true,
-        hasInteractiveCtaOrQuiz: true,
-        answerFirstSummary: `Hướng dẫn chi tiết ${nextItem.title} dành cho người học tiếng Anh tại Việt Nam, gồm công thức cốt lõi, dấu hiệu nhận diện nhanh và bài tập áp dụng ngay.`,
-        authorReviewer: "Đội ngũ Học thuật GrammarPro",
-        faqCount: 3,
-        internalLinksCount: 6,
-        inboundLinksCount: 2,
-        brokenInternalLinksCount: 0,
-        estimatedHtmlKB: 105,
-        bodyText: `${nextItem.title} ${nextItem.notes || ""} ${nextItem.target_keyword || ""}`,
-      };
-
-      const gateEval = evaluateAllTwelveGuardrails({
-        draft,
-        config: cfg,
-        publishedLast7Days: {
-          pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
-          vocab: pub7d.filter((q) => q.task_type === "ENRICH_VOCAB_BATCH").length,
-        },
-        circuitBreakerState: cb,
-      });
-
-      const batchId = `pc_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
-      const nextStatus = !gateEval.allPassed ? "blocked_by_gate" : cfg.mode === "FULL_AUTO" ? "approved" : "pending_approval";
-
-      const inserted = await sbRest("seo_content_queue", {
-        method: "POST",
-        prefer: "return=representation",
-        body: {
-          batch_id: batchId,
-          task_type: "NEW_PILLAR",
-          target_path: draft.targetPath,
-          title: draft.title,
-          target_keyword: draft.targetKeyword,
-          payload_json: { runner: "PC_PRIMARY", backlogId: nextItem.id, season: getCurrentVnSeasonalityPlaybook().season },
-          quality_report_json: gateEval,
-          quality_score: gateEval.qualityScore,
-          all_gates_passed: gateEval.allPassed,
-          status: nextStatus,
-          scheduled_for: gateEval.gates.G6.scheduledFor,
-        },
-      });
-      queuedItem = inserted?.[0] || null;
-    }
-
     await sbRest("seo_agent_runs", {
       method: "POST",
       prefer: "return=minimal",
       body: {
         run_type: "daily_cycle",
         mode_at_run: `${cfg.mode} [PC_PRIMARY]`,
-        status: queuedItem?.all_gates_passed === false ? "blocked" : "completed",
-        summary_vi: queuedItem
-          ? `[PC Primary] Health 100% · Đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ · ${queuedItem.status})`
-          : `[PC Primary] Health 100% · Toàn bộ backlog đã nằm trong hàng đợi.`,
-        actions_taken_json: queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : [],
-        gates_checked_json: queuedItem?.quality_report_json || {},
+        status: "completed",
+        summary_vi: `[PC Primary] Health 100% · Circuit Breaker xanh · Organic 14d: ${tursoOrg.organicLast14d} (trước: ${tursoOrg.organicPrev14d}).`,
+        actions_taken_json: [{ organic14d: tursoOrg.organicLast14d }],
+        gates_checked_json: { G10: cb },
         duration_ms: Date.now() - t0,
       },
     });
-    state.lastDailyRunDate = new Date().toISOString().slice(0, 10);
+    state.lastDailyRunDate = new Date(Date.now() + 7 * 3600000).toISOString().slice(0, 10);
     addLog(`Daily Cycle hoàn tất (${Date.now() - t0}ms).`);
-    return { ok: true, queuedItem };
+    return { ok: true, circuitBreakerTriggered: false, organic14d: tursoOrg.organicLast14d };
   } catch (err) {
     addLog(`Daily Cycle lỗi: ${err.message}`, "ERROR");
     return { ok: false, error: err.message };
@@ -639,7 +573,10 @@ const server = http.createServer(async (req, res) => {
       const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
       const existingPaths = new Set((recentQueue || []).map((q) => q.target_path));
       const nextItem = (backlog.items || []).find(
-        (i) => i.status === "planned" && !existingPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
+        (i) =>
+          i.status === "planned" &&
+          (!i.type || i.type === "pillar_article") &&
+          !existingPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
       );
       if (!nextItem) return sendJson(200, { ok: true, message: "Hết mục backlog mới." });
 
@@ -677,6 +614,7 @@ const server = http.createServer(async (req, res) => {
         },
       });
       if (isAuto) {
+        const nowIso = new Date().toISOString();
         await sbRest("seo_published_pillars?on_conflict=slug", {
           method: "POST",
           prefer: "resolution=merge-duplicates,return=minimal",
@@ -694,11 +632,46 @@ const server = http.createServer(async (req, res) => {
             quality_score: gen.gateEval.qualityScore,
             content_sha256: gen.gateEval.gates.G5.contentSha256,
             status: "published",
-            published_at: new Date().toISOString(),
-            updated_at: new Date().toISOString(),
+            published_at: nowIso,
+            updated_at: nowIso,
           },
         }).catch(() => {});
+        await sbRest("seo_url_registry?on_conflict=path", {
+          method: "POST",
+          prefer: "resolution=merge-duplicates,return=minimal",
+          body: {
+            path: gen.article.targetPath,
+            cluster: "blog",
+            status: "published",
+            quality_score: gen.gateEval.qualityScore,
+            content_sha256: gen.gateEval.gates.G5.contentSha256,
+            honest_lastmod: nowIso,
+            published_at: nowIso,
+          },
+        }).catch(() => {});
+        await fetch("https://api.indexnow.org/indexnow", {
+          method: "POST",
+          headers: { "Content-Type": "application/json; charset=utf-8" },
+          body: JSON.stringify({
+            host: "grammarpro.io.vn",
+            key: "indexnow-grammarpro-2026",
+            keyLocation: `${SITE_URL}/indexnow-grammarpro-2026.txt`,
+            urlList: [`${SITE_URL}${gen.article.targetPath}`],
+          }),
+        }).catch(() => {});
       }
+      await sbRest("seo_agent_runs", {
+        method: "POST",
+        prefer: "return=minimal",
+        body: {
+          run_type: "ai_pillar_writer",
+          mode_at_run: `${cfg.mode || "APPROVAL"} [PC_PRIMARY]`,
+          status: gen.gateEval.allPassed ? "completed" : "blocked",
+          summary_vi: `[PC Primary] AI Pillar (${gen.model}): "${gen.article.title}" (${gen.wordCount} từ · ${gen.gateEval.qualityScore}/100đ · ${nextStatus})`,
+          actions_taken_json: [{ slug: gen.article.slug, status: nextStatus, wordCount: gen.wordCount }],
+          gates_checked_json: gen.gateEval,
+        },
+      }).catch(() => {});
       addLog(`AI Pillar xong: "${gen.article.title}" (${gen.wordCount} từ · ${gen.gateEval.qualityScore}/100đ · ${nextStatus})`);
       return sendJson(200, { ok: true, title: gen.article.title, wordCount: gen.wordCount, status: nextStatus });
     } catch (e) {
