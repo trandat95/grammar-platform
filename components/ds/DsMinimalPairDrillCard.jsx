@@ -1,44 +1,22 @@
 import React, { useState, useEffect } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import KitIcon from "../ui-2026/KitIcon";
-
-const pairCache = new Map();
+import { useMinimalPair } from "../../lib/ds/ds-client-hooks";
 
 /**
  * Phase DS-4: Interactive Counterfactual Minimal-Pair Drill Card
  * When a learner misses (or reviews) a Part 5 question, challenges them with a 1-cue
  * syntactic flip where the correct answer strictly inverts — verifying true grammar mastery
  * instead of rote memorization.
- * 100% Design Tokens, 0 OS Emoji, zero client bundle JSON bloat.
+ * 100% Design Tokens, 0 OS Emoji, zero client bundle JSON bloat & zero N+1 API calls (CDN singleton).
  */
 export default function DsMinimalPairDrillCard({ questionId, isLight = false }) {
   const T = getThemeTokens(isLight);
-  const [pair, setPair] = useState(() => (questionId ? pairCache.get(questionId) || null : null));
+  const pair = useMinimalPair(questionId);
   const [picked, setPicked] = useState(null);
 
   useEffect(() => {
     setPicked(null);
-    if (!questionId) {
-      setPair(null);
-      return;
-    }
-    if (pairCache.has(questionId)) {
-      setPair(pairCache.get(questionId));
-      return;
-    }
-    let active = true;
-    fetch(`/api/ds/minimal-pairs?questionId=${encodeURIComponent(questionId)}`)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((d) => {
-        if (!active) return;
-        const p = d?.pair || null;
-        pairCache.set(questionId, p);
-        setPair(p);
-      })
-      .catch(() => {});
-    return () => {
-      active = false;
-    };
   }, [questionId]);
 
   if (!pair) return null;

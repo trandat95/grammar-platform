@@ -1,13 +1,15 @@
 /**
- * Phase DS-2 (Enhanced): Batched Behavioral Telemetry & Response Time Ingestion API
+ * Phase DS-2 (Enhanced + Turso Offload): Batched Behavioral Telemetry & Response Time Ingestion API
  * - Protected by `checkApiRateLimit` (20 req/min)
  * - Idempotent upsert on `(session_id, question_id)` to prevent duplicate rows on retries
- * - Persists into `public.ds_user_item_telemetry` for DS-3 Empirical IRT 3PL & NRM calibration
+ * - Primary storage: Turso 5 GB Free (`ds_user_item_telemetry`) to keep Supabase 500 MB free & fast
+ * - Automatic fail-over to Supabase `public.ds_user_item_telemetry` if Turso is not configured/unavailable
  */
 
 import { createClient } from "@supabase/supabase-js";
 import { checkApiRateLimit, attachCorrelationId } from "../../../lib/api/security-guard";
 import { computeStaminaSummary } from "../../../lib/ds/telemetry-tracker";
+import { isTursoConfigured, upsertDsTelemetryRowsToTurso } from "../../../lib/db/turso-client";
 
 const MAX_BATCH_ITEMS = 250;
 const ALLOWED_MODES = new Set([
@@ -40,7 +42,14 @@ export default async function handler(req, res) {
   });
   if (!rate.allowed) return;
 
-  const body = req.body || {};
+  let body = req.body || {};
+  if (typeof body === "string") {
+    try {
+      body = JSON.parse(body);
+    } catch {
+      body = {};
+    }
+  }
   const sessionId = String(body.session_id || "").trim().slice(0, 80);
   const rawMode = String(body.source_mode || "toeic_exam").trim();
   const sourceMode = ALLOWED_MODES.has(rawMode) ? rawMode : "toeic_exam";
@@ -83,13 +92,9 @@ export default async function handler(req, res) {
   const summary = computeStaminaSummary(sanitized);
 
   const admin = getSupabaseAdmin();
-  if (!admin) {
-    return res.status(200).json({ ok: true, persisted: false, reason: "NO_DB_CLIENT", summary, correlationId });
-  }
-
   let userId = null;
   const authHeader = String(req.headers.authorization || "");
-  if (authHeader.startsWith("Bearer ")) {
+  if (admin && authHeader.startsWith("Bearer ")) {
     const token = authHeader.slice(7).trim();
     if (token) {
       try {
@@ -105,6 +110,30 @@ export default async function handler(req, res) {
     session_accuracy_pct: summary.sessionAccuracyPct,
   }));
 
+  // 1. Primary: Offload high-volume behavioral telemetry to Turso (5 GB Free)
+  if (isTursoConfigured()) {
+    try {
+      const tursoRes = await upsertDsTelemetryRowsToTurso(rows);
+      if (tursoRes.ok) {
+        return res.status(200).json({
+          ok: true,
+          persisted: true,
+          storage: "turso",
+          inserted: tursoRes.inserted,
+          summary,
+          correlationId,
+        });
+      }
+    } catch {
+      // Fail-open to Supabase fallback below
+    }
+  }
+
+  // 2. Fallback: Persist to Supabase Postgres if Turso is unconfigured or unavailable
+  if (!admin) {
+    return res.status(200).json({ ok: true, persisted: false, reason: "NO_DB_CLIENT", summary, correlationId });
+  }
+
   try {
     const { error } = await admin
       .from("ds_user_item_telemetry")
@@ -114,6 +143,7 @@ export default async function handler(req, res) {
       return res.status(200).json({
         ok: true,
         persisted: false,
+        storage: "supabase",
         reason: error.code || "UPSERT_SKIPPED",
         inserted: 0,
         summary,
@@ -123,11 +153,12 @@ export default async function handler(req, res) {
     return res.status(200).json({
       ok: true,
       persisted: true,
+      storage: "supabase",
       inserted: rows.length,
       summary,
       correlationId,
     });
   } catch {
-    return res.status(200).json({ ok: true, persisted: false, inserted: 0, summary, correlationId });
+    return res.status(200).json({ ok: true, persisted: false, storage: "supabase", inserted: 0, summary, correlationId });
   }
 }
