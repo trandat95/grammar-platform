@@ -3,6 +3,7 @@ import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import { getAllBlogSlugs, getBlogPostBySlugWithDynamic } from "../../lib/seo/blog-loader";
+import { resolveTopicCluster } from "../../lib/seo/topic-clusters";
 import {
   SITE_NAME,
   SITE_URL,
@@ -30,6 +31,9 @@ export async function getStaticProps({ params }) {
 
 export default function BlogArticlePage({ post, related = [] }) {
   const pagePath = `/bai-viet/${post.slug}`;
+  const clusterHub = resolveTopicCluster(post);
+  const actionLinks =
+    (post.ctaLinks && post.ctaLinks.length > 0 ? post.ctaLinks : post.relatedLinks) || [];
   const breadcrumbs = [
     { name: "Bài viết", path: "/bai-viet" },
     { name: post.title, path: pagePath },
@@ -82,40 +86,79 @@ export default function BlogArticlePage({ post, related = [] }) {
         </header>
 
         {(post.sections || []).map((sec, idx) => (
-          <section key={idx} style={cardStyle}>
-            <h2 style={h2Style}>{sec.heading}</h2>
-            {(sec.paragraphs || []).map((p, pIdx) => (
-              <p key={pIdx} style={{ margin: "0 0 0.8rem", fontSize: "0.96rem", lineHeight: 1.75, color: "var(--ds-text)" }}>
-                {p}
-              </p>
-            ))}
-            {sec.bullets && sec.bullets.length > 0 && (
-              <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-                {sec.bullets.map((b, bIdx) => (
-                  <li key={bIdx}>{b}</li>
-                ))}
-              </ul>
+          <div key={idx} style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
+            <section style={cardStyle}>
+              <h2 style={h2Style}>{sec.heading}</h2>
+              {(sec.paragraphs || []).map((p, pIdx) => (
+                <p key={pIdx} style={{ margin: "0 0 0.8rem", fontSize: "0.96rem", lineHeight: 1.75, color: "var(--ds-text)" }}>
+                  {p}
+                </p>
+              ))}
+              {sec.bullets && sec.bullets.length > 0 && (
+                <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+                  {sec.bullets.map((b, bIdx) => (
+                    <li key={bIdx}>{b}</li>
+                  ))}
+                </ul>
+              )}
+            </section>
+
+            {/* Topic Cluster Reverse Silo Box (Mid-Article Contextual Push -> Short-Tail Money Hub) */}
+            {idx === 1 && clusterHub && (
+              <aside
+                aria-label="Liên kết chuyên đề chính"
+                style={{
+                  ...cardStyle,
+                  borderColor: "var(--ds-accent)",
+                  backgroundColor: "var(--ds-accent-bg)",
+                  padding: "1.35rem 1.5rem",
+                }}
+              >
+                <div style={{ fontSize: "0.74rem", fontWeight: 800, color: "var(--ds-accent)", letterSpacing: "0.04em", marginBottom: "0.35rem" }}>
+                  {clusterHub.badge} · CHUYÊN ĐỀ TRỌNG TÂM
+                </div>
+                <p style={{ margin: "0 0 0.85rem", fontSize: "0.94rem", lineHeight: 1.6, color: "var(--ds-text-heading)" }}>
+                  {clusterHub.hubPitchVi}
+                </p>
+                <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem" }}>
+                  <Link href={clusterHub.hubPath} className="ds-focusable" style={primaryCtaStyle}>
+                    {clusterHub.hubAnchor} →
+                  </Link>
+                  {(clusterHub.supportingLinks || []).slice(0, 2).map((sl) => (
+                    <Link key={sl.href} href={sl.href} className="ds-focusable" style={secondaryCtaStyle}>
+                      {sl.label}
+                    </Link>
+                  ))}
+                </div>
+              </aside>
             )}
-          </section>
+          </div>
         ))}
 
-        {post.ctaLinks && post.ctaLinks.length > 0 && (
-          <section style={cardStyle}>
-            <h2 style={h2Style}>Áp dụng ngay trên GrammarPro</h2>
-            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-              {post.ctaLinks.map((cta, idx) => (
-                <Link
-                  key={cta.href}
-                  href={cta.href}
-                  className="ds-focusable"
-                  style={idx === 0 ? primaryCtaStyle : secondaryCtaStyle}
-                >
+        {/* Bottom Money Hub & Conversion CTA Section */}
+        <section style={cardStyle}>
+          <h2 style={h2Style}>Áp dụng ngay &amp; Luyện tập thực tế trên GrammarPro</h2>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
+            {clusterHub?.conversionCta && (
+              <Link href={clusterHub.conversionCta.href} className="ds-focusable" style={primaryCtaStyle}>
+                {clusterHub.conversionCta.label}
+              </Link>
+            )}
+            {clusterHub && clusterHub.hubPath !== clusterHub.conversionCta?.href && (
+              <Link href={clusterHub.hubPath} className="ds-focusable" style={secondaryCtaStyle}>
+                {clusterHub.hubAnchor}
+              </Link>
+            )}
+            {actionLinks
+              .filter((a) => a?.href && a.href !== clusterHub?.hubPath && a.href !== clusterHub?.conversionCta?.href)
+              .slice(0, 3)
+              .map((cta) => (
+                <Link key={cta.href} href={cta.href} className="ds-focusable" style={secondaryCtaStyle}>
                   {cta.label}
                 </Link>
               ))}
-            </div>
-          </section>
-        )}
+          </div>
+        </section>
 
         {post.faqs && post.faqs.length > 0 && (
           <section style={cardStyle}>
