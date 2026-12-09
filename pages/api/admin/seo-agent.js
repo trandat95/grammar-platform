@@ -669,7 +669,7 @@ export default async function handler(req, res) {
         }
 
         const batchId = `ai_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
-        const isAutoPublish = gen.gateEval.allPassed && cfg?.mode === "FULL_AUTO";
+        const isAutoPublish = gen.gateEval.allPassed && gen.editorialPassed !== false && cfg?.mode === "FULL_AUTO";
         const nextStatus = !gen.gateEval.allPassed
           ? "blocked_by_gate"
           : isAutoPublish
@@ -684,7 +684,15 @@ export default async function handler(req, res) {
             target_path: gen.article.targetPath,
             title: gen.article.title,
             target_keyword: gen.article.targetKeyword,
-            payload_json: { backlogId: nextItem.id, model: gen.model, wordCount: gen.wordCount, article: gen.article },
+            payload_json: {
+              backlogId: nextItem.id,
+              model: gen.model,
+              wordCount: gen.wordCount,
+              editorialScore: gen.editorialScore,
+              editorialIssuesFixed: gen.editorialIssuesFixed,
+              groundedQuestionsCount: gen.groundedQuestionsCount,
+              article: gen.article,
+            },
             quality_report_json: gen.gateEval,
             quality_score: gen.gateEval.qualityScore,
             all_gates_passed: gen.gateEval.allPassed,
