@@ -2,6 +2,7 @@ import React from "react";
 import { KitIcon } from "../ui-2026/KitIcon";
 import { ToeicBadge } from "./ui";
 import { resolveToeicToGrammarQuest } from "../../lib/toeic/toeic-grammar-bridge";
+import { rerouteWeakTopicsByRootCause } from "../../lib/ds/knowledge-dependency-graph";
 
 /**
  * Phase 13 (Milestone C.2): Automated Remedial Bridge Card
@@ -11,23 +12,31 @@ import { resolveToeicToGrammarQuest } from "../../lib/toeic/toeic-grammar-bridge
 export default function ToeicGrammarBridgeCard({
   weakTopics = [],
   errorPatterns = [],
+  masteryMap = {},
   title = "Cầu Nối Vá Lỗ Hổng Ngữ Pháp Bằng Quest 3 Phút",
   subtitle = "Hệ thống tự động liên kết các câu sai TOEIC sang đúng bài Quest tương tác 3 phút để sửa dứt điểm tận gốc.",
 }) {
   const bridgeItems = [];
   const seenLessons = new Set();
+  const routedWeakTopics = rerouteWeakTopicsByRootCause(weakTopics, masteryMap);
 
-  for (const wt of weakTopics || []) {
+  for (const wt of routedWeakTopics) {
     const resolved = resolveToeicToGrammarQuest({
       topicId: wt.topicId || wt.grammar_topic_id,
-      topicNameVi: wt.topicName || wt.topic_name_vi,
+      topicNameVi: wt.isRootCauseRerouted ? "" : (wt.topicName || wt.topic_name_vi),
     });
     if (!seenLessons.has(resolved.lessonCode)) {
       seenLessons.add(resolved.lessonCode);
       bridgeItems.push({
         key: `wt_${resolved.lessonCode}`,
-        badge: wt.wrongOrSkipped ? `Sai ${wt.wrongOrSkipped} câu` : "Ưu tiên vá ngay",
+        badge: wt.isRootCauseRerouted
+          ? "Ưu tiên vá gốc rễ trước"
+          : wt.wrongOrSkipped
+          ? `Sai ${wt.wrongOrSkipped} câu`
+          : "Ưu tiên vá ngay",
         sourceLabel: wt.topicName || wt.topic_name_vi || resolved.grammarTitleVi,
+        isRootCauseRerouted: Boolean(wt.isRootCauseRerouted),
+        rootCauseReasonVi: wt.rootCauseReasonVi || "",
         ...resolved,
       });
     }
@@ -119,6 +128,24 @@ export default function ToeicGrammarBridgeCard({
               <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)", marginTop: "0.3rem", lineHeight: 1.45 }}>
                 <strong>Quy tắc cốt lõi:</strong> {item.quickRuleVi}
               </div>
+
+              {item.isRootCauseRerouted && item.rootCauseReasonVi && (
+                <div
+                  style={{
+                    marginTop: "0.45rem",
+                    padding: "0.4rem 0.55rem",
+                    borderRadius: "8px",
+                    backgroundColor: "var(--ds-warning-bg, var(--ds-bg-elevated))",
+                    border: "1px solid var(--ds-warning-border, var(--ds-border))",
+                    fontSize: "0.73rem",
+                    fontWeight: 700,
+                    color: "var(--ds-warning)",
+                    lineHeight: 1.4,
+                  }}
+                >
+                  Ưu tiên vá gốc rễ trước: {item.rootCauseReasonVi}
+                </div>
+              )}
             </div>
 
             <a

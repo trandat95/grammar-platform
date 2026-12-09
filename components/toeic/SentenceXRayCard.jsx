@@ -2,6 +2,7 @@ import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
 import DsQuestionComplexityBadge from '../ds/DsQuestionComplexityBadge';
+import DsMinimalPairDrillCard from '../ds/DsMinimalPairDrillCard';
 import { recordToeicWeakGap, resolveToeicToGrammarQuest } from '../../lib/toeic/toeic-grammar-bridge';
 
 /**
@@ -385,6 +386,7 @@ function findAnchorTokenIndices(tokenObjs, anchorPhrase, blankIndex, direction) 
 }
 
 export default function SentenceXRayCard({
+  isLight = true,
   question,
   examMode = 'practice', // 'practice' | 'exam'
   initialSelectedOption = null,
@@ -915,6 +917,7 @@ export default function SentenceXRayCard({
             )}
           </div>
         </div>
+        <DsMinimalPairDrillCard questionId={question?.id} isLight={isLight} />
       </>
     );
   };
