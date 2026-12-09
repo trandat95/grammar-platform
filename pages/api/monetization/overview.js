@@ -55,7 +55,7 @@ export default async function handler(req, res) {
     }
 
     const [entitlement, { data: profileRow }] = await Promise.all([
-      resolveUserEntitlement(serverClient, requestedUserId),
+      resolveUserEntitlement({ serverClient, userId: requestedUserId }),
       serverClient
         .from("profiles")
         .select("id, username, role, is_vip, vip_expires_at, status")
@@ -68,8 +68,16 @@ export default async function handler(req, res) {
       Boolean(profileRow?.is_vip) &&
       (!profileRow?.vip_expires_at || new Date(profileRow.vip_expires_at).getTime() > nowMs);
     const isAdmin = String(profileRow?.role || "").toUpperCase() === "ADMIN";
-    const hasVipAccess = Boolean(entitlement?.hasVipAccess || profileVipActive || isAdmin);
-    const effectiveRole = isAdmin ? "ADMIN" : hasVipAccess ? "VIP" : "FREE";
+    const hasPaidVip = Boolean(entitlement?.hasPaidVipAccess || profileVipActive || isAdmin);
+    const isTrialVip = !hasPaidVip && Boolean(entitlement?.isTrialVip);
+    const hasVipAccess = Boolean(hasPaidVip || isTrialVip);
+    const effectiveRole = isAdmin
+      ? "ADMIN"
+      : hasPaidVip
+      ? "VIP"
+      : isTrialVip
+      ? entitlement?.effectiveRole || "TRIAL_200M"
+      : "FREE";
 
     return res.status(200).json({
       success: true,
@@ -78,6 +86,8 @@ export default async function handler(req, res) {
         ...entitlement,
         effectiveRole,
         hasVipAccess,
+        hasPaidVipAccess: hasPaidVip,
+        isTrialVip,
         vipExpiresAt: profileRow?.vip_expires_at || entitlement?.subscription?.current_period_end || null,
       },
       plans: [],
