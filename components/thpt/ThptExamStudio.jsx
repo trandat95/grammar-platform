@@ -24,6 +24,46 @@ import {
 
 const READING_PREFS_KEY = 'gp_thpt_reading_prefs_v1';
 
+const SUBTYPE_VI_MAP = {
+  VOCAB_IN_CONTEXT: 'Từ vựng ngữ cảnh',
+  COLLOCATION: 'Cụm từ cố định',
+  PHRASAL_VERB: 'Cụm động từ',
+  WORD_FORM: 'Từ loại',
+  WORD_ORDER: 'Trật tự từ',
+  PREPOSITION: 'Giới từ',
+  REDUCED_RELATIVE: 'Rút gọn MĐQH',
+  RELATIVE_CLAUSE: 'Mệnh đề quan hệ',
+  VERB_FORM: 'Dạng động từ',
+  TENSE: 'Thì động từ',
+  CONJUNCTION: 'Liên từ',
+  QUANTIFIER: 'Lượng từ',
+  ARTICLE: 'Mạo từ',
+  ARRANGEMENT_DIALOGUE: 'Sắp xếp hội thoại',
+  ARRANGEMENT_LETTER: 'Sắp xếp thư',
+  ARRANGEMENT_PARAGRAPH: 'Sắp xếp đoạn văn',
+  CLAUSE_INSERTION: 'Điền mệnh đề',
+  SENTENCE_INSERTION: 'Chèn câu [I–IV]',
+  PARAPHRASE: 'Diễn đạt tương đương',
+  INFERENCE: 'Suy luận',
+  MAIN_IDEA: 'Ý chính bài đọc',
+  DETAIL: 'Thông tin chi tiết',
+  NOT_TRUE: 'Tìm ý KHÔNG đúng',
+  TRUE_INFO: 'Tìm ý ĐÚNG',
+  REFERENCE: 'Từ quy chiếu',
+  SYNONYM: 'Từ đồng nghĩa',
+  ANTONYM: 'Từ trái nghĩa',
+  PARAGRAPH_SUMMARY: 'Tóm tắt đoạn văn',
+  TONE_ATTITUDE: 'Thái độ tác giả',
+};
+
+function formatSubtypeVi(raw) {
+  if (!raw) return null;
+  const key = String(raw).trim().toUpperCase();
+  if (SUBTYPE_VI_MAP[key]) return SUBTYPE_VI_MAP[key];
+  if (/^[A-Z0-9_]+$/.test(key)) return null; // hide any unmapped raw code
+  return String(raw);
+}
+
 /**
  * Renders inline tokens inside a paragraph/bullet/stem:
  * - <u>...</u> underlined paraphrase targets
@@ -782,7 +822,7 @@ export default function ThptExamStudio({
               overflowY: 'auto',
               backgroundColor: 'var(--ds-bg)',
               color: 'var(--ds-text)',
-              padding: '0.75rem 1rem 3rem',
+              padding: '0.4rem 0.75rem 3rem',
               boxSizing: 'border-box',
             }
           : {
@@ -801,33 +841,35 @@ export default function ThptExamStudio({
           boxSizing: 'border-box',
         }}
       >
-      {/* 2A. STICKY STUDIO TOP CONTROL BAR */}
+      {/* 2A. STICKY STUDIO TOP CONTROL BAR (Single-row solid bar on mobile) */}
       <div
         className="toeic-card thpt-studio-topbar"
         style={{
           position: 'sticky',
-          top: isFocusMode ? '0.45rem' : '62px',
-          zIndex: 30,
+          top: isFocusMode ? '0' : '56px',
+          zIndex: 40,
           padding: '0.6rem 1rem',
-          marginBottom: '0.8rem',
-          borderRadius: '0.95rem',
+          marginBottom: '0.65rem',
+          borderRadius: '0.85rem',
+          backgroundColor: 'var(--ds-card)',
           display: 'flex',
           flexWrap: 'wrap',
           alignItems: 'center',
           justifyContent: 'space-between',
-          gap: '0.65rem',
+          gap: '0.6rem',
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', minWidth: 0 }}>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', minWidth: 0 }}>
           <Link
             href="/thpt"
             className="ds-focusable"
+            aria-label="Thoát phòng thi"
             style={{
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
-              minHeight: '36px',
-              padding: '5px 10px',
+              minHeight: '34px',
+              padding: '4px 10px',
               borderRadius: '8px',
               border: '1px solid var(--ds-border)',
               backgroundColor: 'var(--ds-bg-elevated)',
@@ -838,7 +880,8 @@ export default function ThptExamStudio({
               flexShrink: 0,
             }}
           >
-            &larr; Thoát
+            <span>&larr;</span>
+            <span className="thpt-mobile-hide-label" style={{ marginLeft: '4px' }}>Thoát</span>
           </Link>
           <div className="thpt-studio-topbar-title" style={{ minWidth: 0 }}>
             <div
@@ -909,11 +952,14 @@ export default function ThptExamStudio({
               type="button"
               onClick={() => setIsFocusMode((v) => !v)}
               className="ds-focusable"
+              title={isFocusMode ? 'Thu gọn màn hình' : 'Toàn màn hình'}
+              aria-label={isFocusMode ? 'Thu gọn màn hình' : 'Toàn màn hình'}
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '5px',
-                padding: '5px 10px',
+                minHeight: '34px',
+                padding: '4px 9px',
                 borderRadius: '8px',
                 fontSize: '0.76rem',
                 fontWeight: 700,
@@ -924,13 +970,14 @@ export default function ThptExamStudio({
               }}
             >
               <KitIcon name="target" size={14} />
-              <span>{isFocusMode ? 'Thu gọn màn hình' : 'Toàn màn hình'}</span>
+              <span className="thpt-mobile-hide-label">{isFocusMode ? 'Thu gọn màn hình' : 'Toàn màn hình'}</span>
             </button>
           )}
 
           {!submitted ? (
             <ToeicButton variant="primary" size="sm" onClick={() => setShowConfirmSubmit(true)}>
-              Nộp bài chấm điểm
+              <span>Nộp bài</span>
+              <span className="thpt-mobile-hide-label">&nbsp;chấm điểm</span>
             </ToeicButton>
           ) : (
             <ToeicButton variant="primary" size="sm" onClick={() => setShowResultModal((v) => !v)}>
@@ -1211,22 +1258,23 @@ export default function ThptExamStudio({
                 borderTop: `3.5px solid ${passageSkin?.accent || 'var(--ds-accent)'}`,
               }}
             >
-              {/* Passage Toolbar: Skin Badge + Font A-/A+ + Serif/Sans + Bilingual Toggle */}
+              {/* Passage Toolbar: Compact 1-row on mobile */}
               <div
+                className="thpt-passage-toolbar"
                 style={{
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   gap: '0.5rem',
                   flexWrap: 'wrap',
-                  paddingBottom: '0.75rem',
-                  marginBottom: '0.9rem',
+                  paddingBottom: '0.7rem',
+                  marginBottom: '0.85rem',
                   borderBottom: '1px solid var(--ds-border)',
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap', minWidth: 0 }}>
                   <ToeicBadge variant="primary">{passageSkin?.badge || 'Bài đọc'}</ToeicBadge>
-                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
+                  <span className="thpt-mobile-hide-label" style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
                     Câu {activePassage.questions?.[0]}–{activePassage.questions?.[activePassage.questions.length - 1]}
                     {activePassage.word_count ? ` · ${activePassage.word_count} từ` : ''}
                   </span>
@@ -1310,7 +1358,8 @@ export default function ThptExamStudio({
                       fontFamily: fontStyle === 'serif' ? "'Merriweather', Georgia, serif" : "'Google Sans Text', sans-serif",
                     }}
                   >
-                    {fontStyle === 'serif' ? 'Chữ Sách In' : 'Chữ Hiện Đại'}
+                    <span className="thpt-mobile-hide-label">{fontStyle === 'serif' ? 'Chữ Sách In' : 'Chữ Hiện Đại'}</span>
+                    <span className="toeic-mobile-only-inline">{fontStyle === 'serif' ? 'Aa' : 'Aa'}</span>
                   </button>
 
                   {passageHasBilingual && (sessionMode === 'practice' || submitted) && (
@@ -1616,7 +1665,7 @@ export default function ThptExamStudio({
           {/* CENTER/RIGHT PANE: QUESTION CARD WITH NATIVE ToeicChoiceCard */}
           {activeQuestion && (
             <div
-              className={`toeic-card ${activePassage && mobileTab === 'passage' ? 'toeic-pane-hidden-mobile' : ''}`}
+              className={`toeic-card thpt-question-card ${activePassage && mobileTab === 'passage' ? 'toeic-pane-hidden-mobile' : ''}`}
               style={{ padding: '1.25rem 1.35rem' }}
             >
               {/* Question Header */}
@@ -1625,19 +1674,19 @@ export default function ThptExamStudio({
                   display: 'flex',
                   alignItems: 'center',
                   justifyContent: 'space-between',
-                  gap: '0.5rem',
-                  marginBottom: '0.9rem',
+                  gap: '0.4rem',
+                  marginBottom: '0.75rem',
                   flexWrap: 'wrap',
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap' }}>
                   <span
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
-                      padding: '4px 11px',
+                      padding: '3px 10px',
                       borderRadius: '999px',
-                      fontSize: '0.82rem',
+                      fontSize: '0.8rem',
                       fontWeight: 800,
                       backgroundColor: 'var(--ds-accent-bg)',
                       color: 'var(--ds-accent)',
@@ -1646,8 +1695,8 @@ export default function ThptExamStudio({
                   >
                     Câu {activeQuestion.number} / {questions.length}
                   </span>
-                  {activeQuestion.question_subtype && (
-                    <ToeicBadge variant="neutral">{activeQuestion.question_subtype}</ToeicBadge>
+                  {formatSubtypeVi(activeQuestion.question_subtype) && (
+                    <ToeicBadge variant="neutral">{formatSubtypeVi(activeQuestion.question_subtype)}</ToeicBadge>
                   )}
                   {difficultyLabel && (
                     <ToeicBadge variant="warning">{difficultyLabel}</ToeicBadge>
@@ -1658,13 +1707,15 @@ export default function ThptExamStudio({
                   type="button"
                   onClick={() => toggleFlag(activeQuestion.number)}
                   className="ds-focusable"
+                  title="Đánh dấu câu hỏi"
                   style={{
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '4px',
-                    padding: '4px 10px',
+                    minHeight: '32px',
+                    padding: '3px 9px',
                     borderRadius: '8px',
-                    fontSize: '0.75rem',
+                    fontSize: '0.74rem',
                     fontWeight: 700,
                     cursor: 'pointer',
                     border: `1px solid ${isFlagged ? 'var(--ds-warning-border)' : 'var(--ds-border)'}`,
@@ -1673,7 +1724,7 @@ export default function ThptExamStudio({
                   }}
                 >
                   <KitIcon name="star" size={13} />
-                  <span>{isFlagged ? 'Đã cắm cờ' : 'Đánh dấu (F)'}</span>
+                  <span>{isFlagged ? 'Đã cờ' : 'Cờ'}</span>
                 </button>
               </div>
 
@@ -1784,8 +1835,9 @@ export default function ThptExamStudio({
                 })}
               </div>
 
-              {/* Prev / Next Navigation Bar */}
+              {/* Prev / Next Navigation Bar (Desktop only — mobile uses fixed bottom thumb bar) */}
               <div
+                className="ge-hide-tablet"
                 style={{
                   display: 'flex',
                   alignItems: 'center',
