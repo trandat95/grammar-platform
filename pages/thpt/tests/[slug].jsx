@@ -17,7 +17,6 @@ export default function ThptExamDetailPage() {
   const [examData, setExamData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [errorMsg, setErrorMsg] = useState('');
-  const [focusHideChrome, setFocusHideChrome] = useState(false);
 
   const meta = examsIndex.find((e) => e.slug === slug) || null;
 
@@ -57,32 +56,6 @@ export default function ThptExamDetailPage() {
     ? `${meta.title} | Thi THPT Quốc Gia — GrammarPro.io.vn`
     : 'Phòng Thi Thử THPT Quốc Gia | GrammarPro.io.vn';
 
-  const content = loading ? (
-    <div className="toeic-container" style={{ maxWidth: '820px', padding: '3rem 1rem', textAlign: 'center' }}>
-      <div className="toeic-card" style={{ padding: '2rem' }}>
-        <p style={{ margin: 0, fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
-          Đang tải đề thi chuẩn GDPT 2018 (40 câu · 5 bài đọc)...
-        </p>
-      </div>
-    </div>
-  ) : errorMsg || !examData ? (
-    <div className="toeic-container" style={{ maxWidth: '720px', padding: '3rem 1rem', textAlign: 'center' }}>
-      <div className="toeic-card" style={{ padding: '2rem' }}>
-        <h2 style={{ margin: '0 0 0.5rem', color: 'var(--ds-danger)' }}>Không tải được đề thi</h2>
-        <p style={{ margin: '0 0 1rem', color: 'var(--ds-text-secondary)' }}>{errorMsg}</p>
-        <Link href="/thpt" style={{ color: 'var(--ds-accent)', fontWeight: 800 }}>
-          &larr; Quay lại Kho 81 Đề Thi THPT
-        </Link>
-      </div>
-    </div>
-  ) : (
-    <ThptExamStudio
-      examData={examData}
-      userId={globalAuth.currentUser?.id || 'guest'}
-      onFocusChange={setFocusHideChrome}
-    />
-  );
-
   return (
     <>
       <Head>
@@ -93,26 +66,41 @@ export default function ThptExamDetailPage() {
         />
       </Head>
 
-      {focusHideChrome ? (
-        <div
-          className={`ge-app-root ${isLight ? 'theme-light' : 'theme-dark'}`}
-          data-theme={isLight ? 'light' : 'dark'}
-          style={{ minHeight: '100vh', backgroundColor: 'var(--ds-bg)', color: 'var(--ds-text)' }}
-        >
-          {content}
+      <AppShell2026
+        activeView="thpt"
+        thptSubView="tests"
+        onSelectView={handleSelectView}
+        isLight={isLight}
+        onToggleTheme={toggleTheme}
+        currentChapterTitle="Phòng Thi THPT Quốc Gia"
+      >
+        <div className="toeic-page-wrap">
+          {loading ? (
+            <div className="toeic-container" style={{ maxWidth: '820px', padding: '3rem 1rem', textAlign: 'center' }}>
+              <div className="toeic-card" style={{ padding: '2rem' }}>
+                <p style={{ margin: 0, fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
+                  Đang tải đề thi chuẩn GDPT 2018 (40 câu · 5 bài đọc)...
+                </p>
+              </div>
+            </div>
+          ) : errorMsg || !examData ? (
+            <div className="toeic-container" style={{ maxWidth: '720px', padding: '3rem 1rem', textAlign: 'center' }}>
+              <div className="toeic-card" style={{ padding: '2rem' }}>
+                <h2 style={{ margin: '0 0 0.5rem', color: 'var(--ds-danger)' }}>Không tải được đề thi</h2>
+                <p style={{ margin: '0 0 1rem', color: 'var(--ds-text-secondary)' }}>{errorMsg}</p>
+                <Link href="/thpt" style={{ color: 'var(--ds-accent)', fontWeight: 800 }}>
+                  &larr; Quay lại Kho 81 Đề Thi THPT
+                </Link>
+              </div>
+            </div>
+          ) : (
+            <ThptExamStudio
+              examData={examData}
+              userId={globalAuth.currentUser?.id || 'guest'}
+            />
+          )}
         </div>
-      ) : (
-        <AppShell2026
-          activeView="thpt"
-          thptSubView="tests"
-          onSelectView={handleSelectView}
-          isLight={isLight}
-          onToggleTheme={toggleTheme}
-          currentChapterTitle="Phòng Thi THPT Quốc Gia"
-        >
-          <div className="toeic-page-wrap">{content}</div>
-        </AppShell2026>
-      )}
+      </AppShell2026>
     </>
   );
 }

@@ -3,8 +3,8 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import AppShell2026 from '../../../components/ui-2026/AppShell2026';
-import { StatusDot } from '../../../components/ui-2026/KitIcon';
 import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../../../components/toeic/ui';
+import ThptStructuredExplanation from '../../../components/thpt/ThptStructuredExplanation';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import drillsIndex from '../../../data/thpt/drills_index.json';
 
@@ -281,62 +281,9 @@ export default function ThptMicroDrillPage() {
 
                 {/* Scannable 5-Field Explanation */}
                 {isRevealed && (
-                  <div
-                    style={{
-                      padding: '1rem',
-                      borderRadius: '11px',
-                      backgroundColor: 'var(--ds-bg-elevated)',
-                      border: `1.5px solid ${isRight ? 'var(--ds-success-border)' : 'var(--ds-accent-border)'}`,
-                      marginBottom: '1rem',
-                      fontSize: '0.86rem',
-                      lineHeight: 1.65,
-                    }}
-                  >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 800, color: isRight ? 'var(--ds-success)' : 'var(--ds-danger)', marginBottom: '0.65rem' }}>
-                      <StatusDot tone={isRight ? 'success' : 'danger'} size={8} />
-                      <span>
-                        {isRight
-                          ? `Chính xác! Đáp án ${currentQ.correct_answer}`
-                          : `Đáp án đúng là ${currentQ.correct_answer} (bạn chọn ${selected})`}
-                      </span>
-                    </div>
-                    {currentQ.structured_explanation ? (
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
-                        {currentQ.structured_explanation.signal && (
-                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-accent)' }}>
-                            <strong style={{ color: 'var(--ds-accent)' }}>Dấu hiệu: </strong>
-                            {currentQ.structured_explanation.signal}
-                          </div>
-                        )}
-                        {currentQ.structured_explanation.rule && (
-                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-success)' }}>
-                            <strong style={{ color: 'var(--ds-success)' }}>Quy tắc: </strong>
-                            {currentQ.structured_explanation.rule}
-                          </div>
-                        )}
-                        {currentQ.structured_explanation.translation && (
-                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-border-strong)' }}>
-                            <strong>Dịch nghĩa: </strong>
-                            {currentQ.structured_explanation.translation}
-                          </div>
-                        )}
-                        {currentQ.structured_explanation.common_mistakes && (
-                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
-                            <strong style={{ color: 'var(--ds-warning)' }}>Bẫy thường gặp: </strong>
-                            {currentQ.structured_explanation.common_mistakes}
-                          </div>
-                        )}
-                        {currentQ.structured_explanation.exam_tips && (
-                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-accent-bg)', border: '1px solid var(--ds-accent-border)' }}>
-                            <strong style={{ color: 'var(--ds-accent)' }}>Mẹo thi: </strong>
-                            {currentQ.structured_explanation.exam_tips}
-                          </div>
-                        )}
-                      </div>
-                    ) : (
-                      <div>{currentQ.explanation_vi}</div>
-                    )}
-                    <div style={{ marginTop: '0.6rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                  <div style={{ marginBottom: '1rem' }}>
+                    <ThptStructuredExplanation question={currentQ} selectedOption={selected} />
+                    <div style={{ marginTop: '0.5rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
                       Nguồn: {currentQ.exam_title} · Câu {currentQ.number}
                     </div>
                   </div>

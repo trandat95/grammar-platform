@@ -2,6 +2,7 @@ import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import Link from 'next/link';
 import { KitIcon, StatusDot } from '../ui-2026/KitIcon';
 import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../toeic/ui';
+import ThptStructuredExplanation from './ThptStructuredExplanation';
 import {
   saveThptAttempt,
   THPT_RADAR_META,
@@ -540,21 +541,51 @@ export default function ThptExamStudio({
   const isCorrect = selectedOpt && selectedOpt === activeQuestion?.correct_answer;
   const isFlagged = flaggedNums.includes(qNum);
 
-  const structuredExp = activeQuestion?.structured_explanation || null;
   const aiAnalysis = activeQuestion?.ai_analysis || null;
   const evidenceSentence = isRevealed ? aiAnalysis?.evidence_sentence_en || null : null;
   const isLowTime = sessionMode === 'exam' && !submitted && timeLeftSec <= 300;
+  const difficultyLabel =
+    activeQuestion?.difficulty_level === 1
+      ? 'Nhận biết'
+      : activeQuestion?.difficulty_level === 2
+      ? 'Thông hiểu'
+      : activeQuestion?.difficulty_level === 3
+      ? 'Vận dụng'
+      : activeQuestion?.difficulty_level === 4
+      ? 'Vận dụng cao'
+      : activeQuestion?.difficulty_level
+      ? String(activeQuestion.difficulty_level)
+      : null;
 
   return (
     <div
-      style={{
-        maxWidth: isFocusMode ? '1460px' : '1380px',
-        margin: '0 auto',
-        padding: isFocusMode ? '0.65rem 1rem 2rem' : '0.8rem 1rem 3rem',
-        width: '100%',
-        boxSizing: 'border-box',
-      }}
+      style={
+        isFocusMode
+          ? {
+              position: 'fixed',
+              inset: 0,
+              zIndex: 1200,
+              overflowY: 'auto',
+              backgroundColor: 'var(--ds-bg)',
+              color: 'var(--ds-text)',
+              padding: '0.75rem 1rem 3rem',
+              boxSizing: 'border-box',
+            }
+          : {
+              width: '100%',
+              boxSizing: 'border-box',
+            }
+      }
     >
+      <div
+        style={{
+          maxWidth: isFocusMode ? '1460px' : '1380px',
+          margin: '0 auto',
+          padding: isFocusMode ? '0' : '0.8rem 1rem 3rem',
+          width: '100%',
+          boxSizing: 'border-box',
+        }}
+      >
       {/* 2A. STICKY STUDIO TOP CONTROL BAR */}
       <div
         className="toeic-card"
@@ -1369,8 +1400,8 @@ export default function ThptExamStudio({
                   {activeQuestion.question_subtype && (
                     <ToeicBadge variant="neutral">{activeQuestion.question_subtype}</ToeicBadge>
                   )}
-                  {activeQuestion.difficulty_level && (
-                    <ToeicBadge variant="warning">{activeQuestion.difficulty_level}</ToeicBadge>
+                  {difficultyLabel && (
+                    <ToeicBadge variant="warning">{difficultyLabel}</ToeicBadge>
                   )}
                 </div>
 
@@ -1540,112 +1571,10 @@ export default function ThptExamStudio({
 
               {/* SCANNABLE 5-FIELD STRUCTURED EXPLANATION CARD */}
               {isRevealed && (
-                <div
-                  style={{
-                    marginTop: '1.2rem',
-                    padding: '1.1rem',
-                    borderRadius: '12px',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    border: `1.5px solid ${isCorrect ? 'var(--ds-success-border)' : 'var(--ds-accent-border)'}`,
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.85rem' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 800, fontSize: '0.9rem', color: isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)' }}>
-                      <StatusDot tone={isCorrect ? 'success' : 'danger'} size={8} />
-                      <span>
-                        {isCorrect
-                          ? `Chính xác! Đáp án đúng là ${activeQuestion.correct_answer}`
-                          : `Đáp án đúng là ${activeQuestion.correct_answer}${selectedOpt ? ` (bạn chọn ${selectedOpt})` : ' (chưa chọn)'}`}
-                      </span>
-                    </div>
-                    {activeQuestion.linked_lesson_id && (
-                      <Link
-                        href={`/?lesson=${encodeURIComponent(activeQuestion.linked_lesson_id)}`}
-                        style={{
-                          fontSize: '0.76rem',
-                          fontWeight: 700,
-                          color: 'var(--ds-accent)',
-                          textDecoration: 'none',
-                        }}
-                      >
-                        Ôn bài ngữ pháp gốc &rarr;
-                      </Link>
-                    )}
-                  </div>
-
-                  {structuredExp ? (
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', fontSize: '0.86rem', lineHeight: 1.65, color: 'var(--ds-text)' }}>
-                      {structuredExp.signal && (
-                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-accent)' }}>
-                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase', marginBottom: '2px' }}>
-                            1. Dấu hiệu nhận biết
-                          </div>
-                          <div>{structuredExp.signal}</div>
-                        </div>
-                      )}
-                      {structuredExp.rule && (
-                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-success)' }}>
-                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-success)', textTransform: 'uppercase', marginBottom: '2px' }}>
-                            2. Quy tắc &amp; Phân tích
-                          </div>
-                          <div>{structuredExp.rule}</div>
-                        </div>
-                      )}
-                      {structuredExp.translation && (
-                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-border-strong)' }}>
-                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)', textTransform: 'uppercase', marginBottom: '2px' }}>
-                            3. Dịch nghĩa chuẩn
-                          </div>
-                          <div>{structuredExp.translation}</div>
-                        </div>
-                      )}
-                      {structuredExp.common_mistakes && (
-                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
-                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-warning)', textTransform: 'uppercase', marginBottom: '2px' }}>
-                            4. Bẫy thường gặp
-                          </div>
-                          <div>{structuredExp.common_mistakes}</div>
-                        </div>
-                      )}
-                      {structuredExp.exam_tips && (
-                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-accent-bg)', border: '1px solid var(--ds-accent-border)' }}>
-                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase', marginBottom: '2px' }}>
-                            5. Mẹo phòng thi
-                          </div>
-                          <div>{structuredExp.exam_tips}</div>
-                        </div>
-                      )}
-                    </div>
-                  ) : (
-                    activeQuestion.explanation_vi && (
-                      <div style={{ fontSize: '0.86rem', lineHeight: 1.68, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
-                        {activeQuestion.explanation_vi}
-                      </div>
-                    )
-                  )}
-
-                  {aiAnalysis?.word_family && aiAnalysis.word_family.length > 0 && (
-                    <div style={{ marginTop: '0.75rem', paddingTop: '0.65rem', borderTop: '1px solid var(--ds-border-subtle)', display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
-                      <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>Word Family:</span>
-                      {aiAnalysis.word_family.map((wf, i) => (
-                        <span
-                          key={i}
-                          style={{
-                            fontSize: '0.74rem',
-                            fontWeight: 700,
-                            padding: '2px 9px',
-                            borderRadius: '999px',
-                            backgroundColor: 'var(--ds-card)',
-                            border: '1px solid var(--ds-border)',
-                            color: 'var(--ds-text-secondary)',
-                          }}
-                        >
-                          {wf}
-                        </span>
-                      ))}
-                    </div>
-                  )}
-                </div>
+                <ThptStructuredExplanation
+                  question={activeQuestion}
+                  selectedOption={selectedOpt}
+                />
               )}
             </div>
           )}
@@ -1934,6 +1863,7 @@ export default function ThptExamStudio({
           </div>
         </div>
       )}
+      </div>
     </div>
   );
 }
