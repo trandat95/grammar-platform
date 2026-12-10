@@ -14,6 +14,9 @@ import {
   getThptTargetScore,
   saveThptTargetScore,
   getThptUserSummary,
+  getThptLatestDiagnostic,
+  getThptMistakes,
+  getThptDailyGoal,
 } from '../../lib/thpt/thpt-client-store';
 
 export default function ThptHubPage() {
@@ -32,6 +35,10 @@ export default function ThptHubPage() {
     recentAttempts: [],
   });
 
+  const [latestDiag, setLatestDiag] = useState(null);
+  const [pendingMistakes, setPendingMistakes] = useState(0);
+  const [dailyGoal, setDailyGoal] = useState({ solvedToday: 0, dailyTarget: 20, streak: 0 });
+
   // Catalog filter state
   const [hubTab, setHubTab] = useState('exams'); // 'exams' | 'drills' | 'history'
   const [sourceFilter, setSourceFilter] = useState('all'); // 'all' | 'exclusive' | '2026' | '2025'
@@ -41,6 +48,9 @@ export default function ThptHubPage() {
   useEffect(() => {
     setTargetScore(getThptTargetScore(userId));
     setSummary(getThptUserSummary(userId));
+    setLatestDiag(getThptLatestDiagnostic(userId));
+    setPendingMistakes(getThptMistakes(userId).filter((m) => !m.resolved).length);
+    setDailyGoal(getThptDailyGoal(userId));
   }, [userId]);
 
   const handleTargetSelect = (val) => {
@@ -85,9 +95,19 @@ export default function ThptHubPage() {
 
   const featureCards = [
     {
+      id: 'diagnostic',
+      title: 'Đo Trình Độ THPT Trong 15 Phút',
+      desc: 'Làm nhanh 20 câu phủ đủ 6 dạng bài mới nhất, biết ngay điểm dự kiến thang 10.0 và nhận lộ trình ôn tập cá nhân hóa.',
+      badge: latestDiag ? `Gần nhất: ${Number(latestDiag.score10 || 0).toFixed(2)}đ` : 'Miễn phí · 20 Câu · 15p',
+      badgeVariant: 'primary',
+      cta: latestDiag ? 'Xem Lộ Trình / Đo Lại' : 'Đo Trình Độ Ngay',
+      href: '/thpt/diagnostic',
+      icon: 'target',
+    },
+    {
       id: 'exclusive',
       title: '20 Đề Độc Quyền 2027 (Song Ngữ)',
-      desc: 'Biên soạn mới 100% chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút), tích hợp dịch song ngữ 100/100 bài đọc và kiểm định 4 tầng.',
+      desc: 'Biên soạn mới 100% chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút), tích hợp dịch song ngữ 100/100 bài đọc và lời giải chi tiết 5 bước.',
       badge: `${exclusiveCount} Đề · 800 Câu · Song ngữ`,
       badgeVariant: 'primary',
       cta: 'Thi Đề Độc Quyền',
@@ -101,39 +121,25 @@ export default function ThptHubPage() {
       icon: 'sparkles',
     },
     {
-      id: 'corpus',
-      title: '61 Đề Sở GD&ĐT & Trường Chuyên',
-      desc: 'Tuyển chọn đề thi thử mới nhất 2025–2026 từ Hà Nội, Nghệ An, Hải Phòng, Thanh Hóa, Bắc Ninh… đầy đủ 40/40 đáp án.',
-      badge: `${corpusCount} Đề · 2.440 Câu`,
-      badgeVariant: 'warning',
-      cta: 'Xem Đề Sở/Trường',
-      onClick: () => {
-        setHubTab('exams');
-        setSourceFilter('2026');
-        if (typeof document !== 'undefined') {
-          document.getElementById('kho-de')?.scrollIntoView({ behavior: 'smooth' });
-        }
-      },
-      icon: 'books',
-    },
-    {
       id: 'drills',
       title: 'Luyện 6 Dạng Bài GDPT 2018',
-      desc: 'Tập trung đánh trúng điểm yếu: Sắp xếp hội thoại/đoạn văn, Chèn câu [I–IV], Đọc điền ngữ pháp, Collocation, Điền mệnh đề & Paraphrase.',
+      desc: 'Đánh trúng từng phần hay mất điểm: Sắp xếp hội thoại/đoạn văn, Chèn câu [I–IV], Đọc điền ngữ pháp, Cụm từ, Điền mệnh đề & Đọc hiểu.',
       badge: '6 Gói · 739 Câu Chọn Lọc',
       badgeVariant: 'success',
       cta: 'Vào Luyện Dạng Bài',
       href: '/thpt/practice/arrangement',
-      icon: 'target',
+      icon: 'bolt',
     },
     {
-      id: 'flashcards',
-      title: '703 Từ Vựng Hay Thi (Nhắc Ôn Sắp Quên)',
-      desc: 'Trích xuất trực tiếp từ kho đề thật, chia 10 chủ đề SGK mới (Môi trường, AI, Di sản, Đô thị…) giúp học thuộc nhanh và nhớ lâu tới ngày thi.',
-      badge: `${flashcardsMeta.total_words || 703} Từ · 10 Chủ Đề`,
-      badgeVariant: 'primary',
-      cta: 'Học Từ Vựng Nhớ Lâu',
-      href: '/thpt/flashcards',
+      id: 'mistakes',
+      title: 'Sổ Tay Câu Sai & 703 Từ Hay Thi',
+      desc: pendingMistakes > 0
+        ? `Đang có ${pendingMistakes} câu từng làm sai chờ bạn ôn lại. Tự động lưu câu sai khi làm đề & kết hợp 703 từ vựng nhắc ôn đúng lúc sắp quên.`
+        : 'Tự động gom toàn bộ câu bạn từng làm sai để ôn lại cho tới khi thành thạo, kết hợp 703 từ vựng hay thi chia 10 chủ đề SGK.',
+      badge: pendingMistakes > 0 ? `${pendingMistakes} Câu Cần Ôn` : `${flashcardsMeta.total_words || 703} Từ Hay Thi`,
+      badgeVariant: pendingMistakes > 0 ? 'warning' : 'success',
+      cta: pendingMistakes > 0 ? 'Ôn Câu Sai Ngay' : 'Học Từ Vựng Nhớ Lâu',
+      href: pendingMistakes > 0 ? '/thpt/mistakes' : '/thpt/flashcards',
       icon: 'refresh',
     },
   ];
@@ -296,6 +302,57 @@ export default function ThptHubPage() {
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+
+            {/* DAILY GOAL & QUICK DIAGNOSTIC / MISTAKES STRIP */}
+            <div
+              className="toeic-card"
+              style={{
+                padding: '0.9rem 1.2rem',
+                marginBottom: '1.1rem',
+                display: 'flex',
+                flexWrap: 'wrap',
+                alignItems: 'center',
+                justifyContent: 'space-between',
+                gap: '0.85rem',
+              }}
+            >
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap', flex: 1, minWidth: '240px' }}>
+                <div>
+                  <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginBottom: '4px' }}>
+                    Mục tiêu hôm nay: {dailyGoal.solvedToday}/{dailyGoal.dailyTarget} câu
+                    {dailyGoal.streak > 0 ? ` · Chuỗi ${dailyGoal.streak} ngày` : ''}
+                  </div>
+                  <div style={{ width: '210px', maxWidth: '100%', height: '7px', borderRadius: '999px', backgroundColor: 'var(--ds-border-subtle)', overflow: 'hidden' }}>
+                    <div
+                      style={{
+                        width: `${Math.min(100, Math.round((dailyGoal.solvedToday / Math.max(1, dailyGoal.dailyTarget)) * 100))}%`,
+                        height: '100%',
+                        borderRadius: '999px',
+                        backgroundColor: dailyGoal.solvedToday >= dailyGoal.dailyTarget ? 'var(--ds-success)' : 'var(--ds-accent)',
+                      }}
+                    />
+                  </div>
+                </div>
+              </div>
+
+              <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <Link href="/thpt/diagnostic">
+                  <ToeicButton variant="primary" size="sm">
+                    {latestDiag ? `Trình độ: ${Number(latestDiag.score10 || 0).toFixed(2)}đ · Đo lại` : 'Đo Trình Độ 15p'}
+                  </ToeicButton>
+                </Link>
+                <Link href="/thpt/mistakes">
+                  <ToeicButton variant="secondary" size="sm">
+                    Sổ Câu Sai ({pendingMistakes})
+                  </ToeicButton>
+                </Link>
+                <Link href="/thpt/flashcards">
+                  <ToeicButton variant="secondary" size="sm">
+                    703 Từ Hay Thi
+                  </ToeicButton>
+                </Link>
               </div>
             </div>
 

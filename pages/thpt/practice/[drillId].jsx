@@ -5,7 +5,9 @@ import { useRouter } from 'next/router';
 import AppShell2026 from '../../../components/ui-2026/AppShell2026';
 import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../../../components/toeic/ui';
 import ThptStructuredExplanation from '../../../components/thpt/ThptStructuredExplanation';
+import useGlobalAuth from '../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
+import { recordThptMistakes, recordThptDailyActivity } from '../../../lib/thpt/thpt-client-store';
 import drillsIndex from '../../../data/thpt/drills_index.json';
 
 const SPRINT_SIZE = 10;
@@ -14,6 +16,8 @@ export default function ThptMicroDrillPage() {
   const router = useRouter();
   const { drillId } = router.query;
   const { isLight, toggleTheme } = usePersistentTheme(true);
+  const globalAuth = useGlobalAuth();
+  const userId = globalAuth.currentUser?.id || 'guest';
 
   const [pack, setPack] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -272,7 +276,16 @@ export default function ThptMicroDrillPage() {
                         wrong={isRevealed && isSel && !isAns}
                         disabled={isRevealed}
                         onSelect={(k) => {
-                          if (!isRevealed) setAnswers((prev) => ({ ...prev, [currentQ.id]: k }));
+                          if (!isRevealed) {
+                            setAnswers((prev) => ({ ...prev, [currentQ.id]: k }));
+                            recordThptDailyActivity(1, userId);
+                            if (k !== currentQ.correct_answer) {
+                              recordThptMistakes(
+                                [{ ...currentQ, sourceTitle: pack?.title_vi || 'Luyện dạng bài THPT', userChoice: k }],
+                                userId
+                              );
+                            }
+                          }
                         }}
                       />
                     );

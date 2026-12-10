@@ -5,6 +5,8 @@ import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../toeic/ui';
 import ThptStructuredExplanation from './ThptStructuredExplanation';
 import {
   saveThptAttempt,
+  recordThptMistakes,
+  recordThptDailyActivity,
   THPT_RADAR_META,
   THPT_SECTION_GROUPS,
 } from '../../lib/thpt/thpt-client-store';
@@ -322,6 +324,24 @@ export default function ThptExamStudio({
         },
         userId
       );
+
+      // Auto-collect wrong answers into Sổ Tay Câu Sai
+      const wrongList = [];
+      for (const q of questions) {
+        const ans = userAnswers[q.number];
+        if (!ans || ans !== q.correct_answer) {
+          const p = passages.find((item) => item.id === q.passage_id);
+          wrongList.push({
+            ...q,
+            sourceTitle: examData.title,
+            userChoice: ans || '',
+            passage_excerpt: p?.text ? String(p.text).slice(0, 750) : '',
+          });
+        }
+      }
+      if (wrongList.length > 0) {
+        recordThptMistakes(wrongList, userId);
+      }
     }
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -355,8 +375,26 @@ export default function ThptExamStudio({
       if (submitted) return;
       if (sessionMode === 'practice' && userAnswers[qNum]) return;
       setUserAnswers((prev) => ({ ...prev, [qNum]: letter }));
+      if (sessionMode === 'practice') {
+        recordThptDailyActivity(1, userId);
+        const qObj = questions.find((item) => item.number === qNum);
+        if (qObj && letter !== qObj.correct_answer) {
+          const p = passages.find((item) => item.id === qObj.passage_id);
+          recordThptMistakes(
+            [
+              {
+                ...qObj,
+                sourceTitle: examData?.title || 'Luyện tập THPT',
+                userChoice: letter,
+                passage_excerpt: p?.text ? String(p.text).slice(0, 750) : '',
+              },
+            ],
+            userId
+          );
+        }
+      }
     },
-    [submitted, sessionMode, userAnswers]
+    [submitted, sessionMode, userAnswers, questions, passages, examData, userId]
   );
 
   const toggleFlag = useCallback((qNum) => {

@@ -139,8 +139,10 @@ export default function AppShell2026({
     "hub"
   );
   const activeThptSub = thptSubView || (
+    currentPath.startsWith("/thpt/diagnostic") ? "diagnostic" :
     currentPath.startsWith("/thpt/tests") ? "tests" :
     currentPath.startsWith("/thpt/practice") ? "practice" :
+    currentPath.startsWith("/thpt/mistakes") ? "mistakes" :
     currentPath.startsWith("/thpt/flashcards") ? "flashcards" :
     "hub"
   );
@@ -629,6 +631,16 @@ export default function AppShell2026({
             <button
               type="button"
               role="tab"
+              aria-selected={activeThptSub === "diagnostic"}
+              onClick={() => handleToeicNav("/thpt/diagnostic")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "diagnostic" ? "is-active" : ""}`}
+            >
+              <KitIcon name="target" size={15} />
+              <span>Đo Trình Độ 15p</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
               aria-selected={activeThptSub === "tests"}
               onClick={() => handleToeicNav("/thpt#kho-de")}
               className={`ge-subnav-btn ds-focusable ${activeThptSub === "tests" ? "is-active" : ""}`}
@@ -643,8 +655,18 @@ export default function AppShell2026({
               onClick={() => handleToeicNav("/thpt/practice/arrangement")}
               className={`ge-subnav-btn ds-focusable ${activeThptSub === "practice" ? "is-active" : ""}`}
             >
-              <KitIcon name="target" size={15} />
-              <span>6 Dạng Bài GDPT 2018</span>
+              <KitIcon name="bolt" size={15} />
+              <span>6 Dạng Bài</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeThptSub === "mistakes"}
+              onClick={() => handleToeicNav("/thpt/mistakes")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "mistakes" ? "is-active" : ""}`}
+            >
+              <KitIcon name="book" size={15} />
+              <span>Sổ Câu Sai</span>
             </button>
             <button
               type="button"
