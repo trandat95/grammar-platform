@@ -97,6 +97,9 @@ export default function ThptExamDetailPage() {
             <ThptExamStudio
               examData={examData}
               userId={globalAuth.currentUser?.id || 'guest'}
+              authToken={globalAuth.activeAuthToken || null}
+              userName={globalAuth.currentUser?.name || 'Thí sinh'}
+              challengeParam={router.query.challenge ? String(router.query.challenge) : null}
             />
           )}
         </div>

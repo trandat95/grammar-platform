@@ -13,6 +13,8 @@ import {
   saveThptDiagnosticResult,
   classifyThptLevel,
   recordThptMistakes,
+  getThptUserProvince,
+  syncThptWithCloud,
   THPT_RADAR_META,
 } from '../../lib/thpt/thpt-client-store';
 
@@ -131,6 +133,16 @@ export default function ThptDiagnosticPage() {
     const saved = saveThptDiagnosticResult(finalResult, userId);
     if (wrongItems.length > 0) {
       recordThptMistakes(wrongItems, userId);
+    }
+
+    if (globalAuth.activeAuthToken && userId && userId !== 'guest') {
+      syncThptWithCloud({
+        authToken: globalAuth.activeAuthToken,
+        userId,
+        displayName: globalAuth.currentUser?.name || 'Thí sinh',
+        province: getThptUserProvince(userId),
+        awardXpDelta: 30,
+      });
     }
 
     setResultObj(saved);

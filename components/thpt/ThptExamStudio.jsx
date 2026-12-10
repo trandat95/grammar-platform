@@ -7,9 +7,15 @@ import {
   saveThptAttempt,
   recordThptMistakes,
   recordThptDailyActivity,
+  getThptDraft,
+  saveThptDraft,
+  clearThptDraft,
+  getThptUserProvince,
+  syncThptWithCloud,
   THPT_RADAR_META,
   THPT_SECTION_GROUPS,
 } from '../../lib/thpt/thpt-client-store';
+import { downloadThptScoreCardPng } from '../../lib/thpt/share-card-generator';
 import {
   detectThptPassageSkin,
   parseThptPassageBlocks,
@@ -121,6 +127,9 @@ function formatClock(totalSec) {
 export default function ThptExamStudio({
   examData,
   userId = 'guest',
+  authToken = null,
+  userName = 'Thí sinh',
+  challengeParam = null,
   initialFocus = false,
   onFocusChange,
 }) {
@@ -148,6 +157,24 @@ export default function ThptExamStudio({
   const [fontStyle, setFontStyle] = useState('serif'); // 'serif' (Merriweather) | 'sans' (Google Sans Text)
   const [mobileTab, setMobileTab] = useState('split'); // 'passage' | 'questions' | 'split'
   const [dictLookup, setDictLookup] = useState(null); // { word, loading, data, error }
+  const [savedDraft, setSavedDraft] = useState(null);
+  const [percentileInfo, setPercentileInfo] = useState(null);
+  const [challengeCopied, setChallengeCopied] = useState(false);
+
+  // Parse optional friend challenge query (?challenge=8.50-38m)
+  const challengeInfo = useMemo(() => {
+    if (!challengeParam) return null;
+    const m = String(challengeParam).match(/^(\d+(?:\.\d+)?)-(\d+)m$/);
+    if (!m) return null;
+    return { targetScore: Number(m[1]), targetMin: Number(m[2]) };
+  }, [challengeParam]);
+
+  // Load any unfinished draft for this exam
+  useEffect(() => {
+    if (examData?.slug) {
+      setSavedDraft(getThptDraft(examData.slug, userId));
+    }
+  }, [examData?.slug, userId]);
 
   // Load persisted reading font prefs
   useEffect(() => {
@@ -260,7 +287,30 @@ export default function ThptExamStudio({
     setShowConfirmSubmit(false);
     setShowBilingual(false);
     setDictLookup(null);
+    setPercentileInfo(null);
+    setChallengeCopied(false);
   }, [examData?.slug, examData?.time_limit_sec]);
+
+  // Auto-save draft whenever answers change while in session
+  useEffect(() => {
+    if (!sessionMode || submitted || !examData?.slug) return;
+    const answeredCount = Object.keys(userAnswers).length;
+    if (answeredCount === 0) return;
+    saveThptDraft(
+      examData.slug,
+      {
+        title: examData.title,
+        sessionMode,
+        userAnswers,
+        flaggedNums,
+        timeLeftSec,
+        elapsedSec,
+        activeIndex,
+        answeredCount,
+      },
+      userId
+    );
+  }, [sessionMode, submitted, examData?.slug, examData?.title, userAnswers, flaggedNums, activeIndex, userId]);
 
   // Compute live score & 6-axis radar breakdown
   const scoreSummary = useMemo(() => {
@@ -342,11 +392,40 @@ export default function ThptExamStudio({
       if (wrongList.length > 0) {
         recordThptMistakes(wrongList, userId);
       }
+
+      // Clear draft after submit
+      clearThptDraft(examData.slug, userId);
+      setSavedDraft(null);
+
+      // Non-blocking Cloud Sync (+50 XP) + Fetch live Exam Percentile
+      const province = getThptUserProvince(userId);
+      const syncPromise = authToken
+        ? syncThptWithCloud({
+            authToken,
+            userId,
+            displayName: userName || 'Thí sinh',
+            province,
+            awardXpDelta: 50,
+          })
+        : Promise.resolve();
+
+      syncPromise.finally(() => {
+        fetch(
+          `/api/thpt/leaderboard?slug=${encodeURIComponent(examData.slug)}&score=${encodeURIComponent(
+            scoreSummary.score10
+          )}&limit=5`
+        )
+          .then((r) => r.json())
+          .then((d) => {
+            if (d?.percentile) setPercentileInfo(d.percentile);
+          })
+          .catch(() => {});
+      });
     }
     if (typeof window !== 'undefined') {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
-  }, [examData, sessionMode, scoreSummary, elapsedSec, userId]);
+  }, [examData, sessionMode, scoreSummary, elapsedSec, userId, authToken, userName, questions, passages, userAnswers]);
 
   // Countdown timer in Exam Mode
   useEffect(() => {
@@ -445,6 +524,31 @@ export default function ThptExamStudio({
     setShowResultModal(false);
     setShowBilingual(false);
     setDictLookup(null);
+    setPercentileInfo(null);
+  };
+
+  const handleResumeDraft = () => {
+    if (!savedDraft) return;
+    setSessionMode(savedDraft.sessionMode || 'exam');
+    setIsFocusMode(savedDraft.sessionMode === 'exam');
+    setUserAnswers(savedDraft.userAnswers || {});
+    setFlaggedNums(savedDraft.flaggedNums || []);
+    setTimeLeftSec(Number(savedDraft.timeLeftSec || timeLimitSec));
+    setElapsedSec(Number(savedDraft.elapsedSec || 0));
+    setActiveIndex(Number(savedDraft.activeIndex || 0));
+    setSubmitted(false);
+    setShowResultModal(false);
+  };
+
+  const handleCopyChallenge = () => {
+    if (typeof window === 'undefined' || !examData?.slug) return;
+    const mins = Math.max(1, Math.round(elapsedSec / 60));
+    const url = `${window.location.origin}/thpt/tests/${examData.slug}?challenge=${scoreSummary.score10.toFixed(2)}-${mins}m`;
+    if (navigator.clipboard?.writeText) {
+      navigator.clipboard.writeText(url).catch(() => {});
+    }
+    setChallengeCopied(true);
+    setTimeout(() => setChallengeCopied(false), 3000);
   };
 
   const readingFontFamily =
@@ -495,6 +599,78 @@ export default function ThptExamStudio({
             Giao diện đọc chuẩn sách in dễ nhìn (tùy chỉnh cỡ chữ A-/A+, đánh số đoạn văn, nhấn đúp tra từ tức thì) theo đúng cấu trúc 6 phần Bộ GD&amp;ĐT.
           </p>
         </div>
+
+        {/* Friend Challenge Banner */}
+        {challengeInfo && (
+          <div
+            className="toeic-card"
+            style={{
+              padding: '1rem 1.25rem',
+              marginBottom: '1rem',
+              border: '1.5px solid var(--ds-warning-border)',
+              backgroundColor: 'var(--ds-warning-bg)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '0.75rem',
+            }}
+          >
+            <div>
+              <strong style={{ fontSize: '0.94rem', color: 'var(--ds-warning)' }}>
+                Lời Thách Đấu Từ Bạn Cùng Lớp!
+              </strong>
+              <p style={{ margin: '2px 0 0', fontSize: '0.84rem', color: 'var(--ds-text)' }}>
+                Bạn của bạn vừa đạt <strong>{challengeInfo.targetScore.toFixed(2)} điểm</strong> đề này trong <strong>{challengeInfo.targetMin} phút</strong>. Bạn vượt được mốc này không?
+              </p>
+            </div>
+            <ToeicButton variant="primary" size="sm" onClick={() => handleStart('exam', true)}>
+              Nhận lời thách đấu &rarr;
+            </ToeicButton>
+          </div>
+        )}
+
+        {/* Auto-Saved Resume Draft Banner */}
+        {savedDraft && savedDraft.answeredCount > 0 && (
+          <div
+            className="toeic-card"
+            style={{
+              padding: '1rem 1.25rem',
+              marginBottom: '1rem',
+              border: '1.5px solid var(--ds-success-border)',
+              backgroundColor: 'var(--ds-success-bg)',
+              display: 'flex',
+              flexWrap: 'wrap',
+              alignItems: 'center',
+              justifyContent: 'space-between',
+              gap: '0.75rem',
+            }}
+          >
+            <div>
+              <strong style={{ fontSize: '0.92rem', color: 'var(--ds-success)' }}>
+                Bạn đang có bài làm dở ({savedDraft.answeredCount}/40 câu)
+              </strong>
+              <div style={{ fontSize: '0.8rem', color: 'var(--ds-text-secondary)', marginTop: '2px' }}>
+                Thời gian còn lại: <strong>{formatClock(savedDraft.timeLeftSec)}</strong> · Tự động lưu khi bạn thoát trang.
+              </div>
+            </div>
+            <div style={{ display: 'flex', gap: '0.5rem' }}>
+              <ToeicButton variant="primary" size="sm" onClick={handleResumeDraft}>
+                Tiếp tục làm ngay &rarr;
+              </ToeicButton>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={() => {
+                  clearThptDraft(examData.slug, userId);
+                  setSavedDraft(null);
+                }}
+              >
+                Làm lại từ đầu
+              </ToeicButton>
+            </div>
+          </div>
+        )}
 
         <div className="toeic-grid-2" style={{ gap: '1rem' }}>
           <div
@@ -880,9 +1056,47 @@ export default function ThptExamStudio({
               <div style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', marginTop: '0.25rem' }}>
                 Đúng <strong>{scoreSummary.correct}/{scoreSummary.total}</strong> câu ({scoreSummary.accuracyPct}%) · Sai <strong>{scoreSummary.wrong}</strong> · Bỏ trống <strong>{scoreSummary.unanswered}</strong> · Thời gian: <strong>{formatClock(elapsedSec)}</strong>
               </div>
+              {percentileInfo && percentileInfo.totalAttempts > 0 && (
+                <div style={{ marginTop: '0.45rem', display: 'inline-flex', alignItems: 'center', gap: '6px', padding: '4px 10px', borderRadius: '999px', backgroundColor: 'var(--ds-success-bg)', border: '1px solid var(--ds-success-border)', fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-success)' }}>
+                  <StatusDot tone="success" size={7} />
+                  <span>Cao hơn {percentileInfo.higherThanPct}% thí sinh làm đề này ({percentileInfo.totalAttempts} lượt thi)</span>
+                </div>
+              )}
+              {challengeInfo && (
+                <div style={{ marginTop: '0.45rem', fontSize: '0.82rem', fontWeight: 800, color: scoreSummary.score10 >= challengeInfo.targetScore ? 'var(--ds-success)' : 'var(--ds-warning)' }}>
+                  {scoreSummary.score10 >= challengeInfo.targetScore
+                    ? `Chúc mừng! Bạn đã vượt mốc thách đấu ${challengeInfo.targetScore.toFixed(2)}đ (+${(scoreSummary.score10 - challengeInfo.targetScore).toFixed(2)}đ)!`
+                    : `Còn thiếu ${(challengeInfo.targetScore - scoreSummary.score10).toFixed(2)}đ để vượt mốc thách đấu ${challengeInfo.targetScore.toFixed(2)}đ.`}
+                </div>
+              )}
             </div>
 
-            <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap' }}>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={handleCopyChallenge}
+              >
+                {challengeCopied ? 'Đã copy link thách đấu!' : 'Thách bạn cùng lớp'}
+              </ToeicButton>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={() =>
+                  downloadThptScoreCardPng({
+                    title: examData?.title,
+                    score10: scoreSummary.score10,
+                    correct: scoreSummary.correct,
+                    total: scoreSummary.total,
+                    elapsedSec,
+                    percentilePct: percentileInfo?.higherThanPct || null,
+                    radar: scoreSummary.radar,
+                    userName,
+                  })
+                }
+              >
+                Tải ảnh khoe điểm
+              </ToeicButton>
               <ToeicButton
                 variant="secondary"
                 size="sm"
@@ -895,14 +1109,14 @@ export default function ThptExamStudio({
                   if (firstWrongIdx >= 0) setActiveIndex(firstWrongIdx);
                 }}
               >
-                Lọc câu sai để ôn ({scoreSummary.total - scoreSummary.correct})
+                Ôn câu sai ({scoreSummary.total - scoreSummary.correct})
               </ToeicButton>
               <ToeicButton
                 variant="primary"
                 size="sm"
                 onClick={() => handleStart(sessionMode, sessionMode === 'exam')}
               >
-                Làm lại đề này
+                Làm lại đề
               </ToeicButton>
             </div>
           </div>

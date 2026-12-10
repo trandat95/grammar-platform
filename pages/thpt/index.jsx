@@ -17,7 +17,17 @@ import {
   getThptLatestDiagnostic,
   getThptMistakes,
   getThptDailyGoal,
+  getLatestThptDraft,
+  getWeeklyFeaturedThptExam,
+  getThptCountdownInfo,
+  getThptUserProvince,
+  saveThptUserProvince,
+  VN_PROVINCES_TOP,
+  computeThptWeeklyPlan,
+  computeThptMilestones,
+  syncThptWithCloud,
 } from '../../lib/thpt/thpt-client-store';
+import { downloadThptParentReportPng } from '../../lib/thpt/share-card-generator';
 
 export default function ThptHubPage() {
   const router = useRouter();
@@ -36,8 +46,13 @@ export default function ThptHubPage() {
   });
 
   const [latestDiag, setLatestDiag] = useState(null);
-  const [pendingMistakes, setPendingMistakes] = useState(0);
+  const [allMistakes, setAllMistakes] = useState([]);
   const [dailyGoal, setDailyGoal] = useState({ solvedToday: 0, dailyTarget: 20, streak: 0 });
+  const [latestDraft, setLatestDraft] = useState(null);
+  const [userProvince, setUserProvince] = useState('Toàn quốc');
+  const [lbProvince, setLbProvince] = useState('ALL');
+  const [weeklyLb, setWeeklyLb] = useState([]);
+  const [cloudNotice, setCloudNotice] = useState('');
 
   // Catalog filter state
   const [hubTab, setHubTab] = useState('exams'); // 'exams' | 'drills' | 'history'
@@ -45,13 +60,87 @@ export default function ThptHubPage() {
   const [provinceFilter, setProvinceFilter] = useState('ALL');
   const [searchQuery, setSearchQuery] = useState('');
 
-  useEffect(() => {
+  const weeklyExam = useMemo(() => getWeeklyFeaturedThptExam(examsIndex), []);
+  const countdown = useMemo(() => getThptCountdownInfo(), []);
+
+  const refreshLocalState = () => {
     setTargetScore(getThptTargetScore(userId));
     setSummary(getThptUserSummary(userId));
     setLatestDiag(getThptLatestDiagnostic(userId));
-    setPendingMistakes(getThptMistakes(userId).filter((m) => !m.resolved).length);
+    setAllMistakes(getThptMistakes(userId));
     setDailyGoal(getThptDailyGoal(userId));
+    setLatestDraft(getLatestThptDraft(userId));
+    setUserProvince(getThptUserProvince(userId));
+  };
+
+  useEffect(() => {
+    refreshLocalState();
   }, [userId]);
+
+  // Seamless Guest -> Cloud Auto-Merge when user signs in
+  useEffect(() => {
+    if (!globalAuth.activeAuthToken || !userId || userId === 'guest') return;
+    let active = true;
+    syncThptWithCloud({
+      authToken: globalAuth.activeAuthToken,
+      userId,
+      displayName: globalAuth.currentUser?.name || 'Thí sinh',
+      province: getThptUserProvince(userId),
+    }).then((res) => {
+      if (!active || !res?.synced) return;
+      refreshLocalState();
+      if (res.mergedGuestCount > 0) {
+        setCloudNotice(`Đã đồng bộ an toàn ${res.mergedGuestCount} dữ liệu làm thử vào tài khoản của bạn!`);
+        setTimeout(() => setCloudNotice(''), 5000);
+      }
+    });
+    return () => {
+      active = false;
+    };
+  }, [globalAuth.activeAuthToken, userId]);
+
+  // Fetch Weekly National Mock Leaderboard
+  useEffect(() => {
+    if (!weeklyExam?.weekKey) return;
+    let active = true;
+    const params = new URLSearchParams({
+      week: weeklyExam.weekKey,
+      province: lbProvince,
+      limit: '8',
+    });
+    fetch(`/api/thpt/leaderboard?${params.toString()}`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (active && Array.isArray(d?.leaderboard)) setWeeklyLb(d.leaderboard);
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [weeklyExam?.weekKey, lbProvince]);
+
+  const pendingMistakes = useMemo(
+    () => allMistakes.filter((m) => !m.resolved).length,
+    [allMistakes]
+  );
+
+  const weeklyPlan = useMemo(
+    () =>
+      computeThptWeeklyPlan({
+        targetScore,
+        summary,
+        latestDiag,
+        pendingMistakes,
+        latestDraft,
+        weeklyExam,
+      }),
+    [targetScore, summary, latestDiag, pendingMistakes, latestDraft, weeklyExam]
+  );
+
+  const milestones = useMemo(
+    () => computeThptMilestones({ summary, mistakes: allMistakes, latestDiag, dailyGoal }),
+    [summary, allMistakes, latestDiag, dailyGoal]
+  );
 
   const handleTargetSelect = (val) => {
     setTargetScore(val);
@@ -305,56 +394,221 @@ export default function ThptHubPage() {
               </div>
             </div>
 
-            {/* DAILY GOAL & QUICK DIAGNOSTIC / MISTAKES STRIP */}
+            {/* CLOUD MERGE NOTICE */}
+            {cloudNotice && (
+              <div
+                className="toeic-card"
+                style={{
+                  padding: '0.7rem 1rem',
+                  marginBottom: '0.85rem',
+                  border: '1.5px solid var(--ds-success-border)',
+                  backgroundColor: 'var(--ds-success-bg)',
+                  color: 'var(--ds-success)',
+                  fontSize: '0.82rem',
+                  fontWeight: 800,
+                }}
+              >
+                {cloudNotice}
+              </div>
+            )}
+
+            {/* EXAM COUNTDOWN + DYNAMIC WEEKLY PLAN + NEXT BEST ACTION */}
             <div
               className="toeic-card"
               style={{
-                padding: '0.9rem 1.2rem',
+                padding: '1rem 1.2rem',
                 marginBottom: '1.1rem',
-                display: 'flex',
-                flexWrap: 'wrap',
+                border: '1.5px solid var(--ds-accent-border)',
+                display: 'grid',
+                gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
+                gap: '1rem',
                 alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: '0.85rem',
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '0.85rem', flexWrap: 'wrap', flex: 1, minWidth: '240px' }}>
-                <div>
-                  <div style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginBottom: '4px' }}>
-                    Mục tiêu hôm nay: {dailyGoal.solvedToday}/{dailyGoal.dailyTarget} câu
-                    {dailyGoal.streak > 0 ? ` · Chuỗi ${dailyGoal.streak} ngày` : ''}
-                  </div>
-                  <div style={{ width: '210px', maxWidth: '100%', height: '7px', borderRadius: '999px', backgroundColor: 'var(--ds-border-subtle)', overflow: 'hidden' }}>
-                    <div
-                      style={{
-                        width: `${Math.min(100, Math.round((dailyGoal.solvedToday / Math.max(1, dailyGoal.dailyTarget)) * 100))}%`,
-                        height: '100%',
-                        borderRadius: '999px',
-                        backgroundColor: dailyGoal.solvedToday >= dailyGoal.dailyTarget ? 'var(--ds-success)' : 'var(--ds-accent)',
-                      }}
-                    />
-                  </div>
+              <div>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.35rem' }}>
+                  <ToeicBadge variant="warning">Còn {countdown.daysLeft} ngày tới Kỳ thi THPT {countdown.targetYear}</ToeicBadge>
+                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
+                    ({countdown.weeksLeft} tuần · dự kiến {countdown.examDateLabel})
+                  </span>
+                </div>
+                <div style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginBottom: '4px' }}>
+                  Kế hoạch tuần: {weeklyPlan.weeklyDone}/{weeklyPlan.weeklyExamTarget} đề 50p · Hôm nay: {dailyGoal.solvedToday}/{dailyGoal.dailyTarget} câu
+                  {dailyGoal.streak > 0 ? ` · Chuỗi ${dailyGoal.streak} ngày` : ''}
+                </div>
+                <div style={{ width: '100%', maxWidth: '300px', height: '7px', borderRadius: '999px', backgroundColor: 'var(--ds-border-subtle)', overflow: 'hidden' }}>
+                  <div
+                    style={{
+                      width: `${Math.min(100, Math.round((dailyGoal.solvedToday / Math.max(1, dailyGoal.dailyTarget)) * 100))}%`,
+                      height: '100%',
+                      borderRadius: '999px',
+                      backgroundColor: dailyGoal.solvedToday >= dailyGoal.dailyTarget ? 'var(--ds-success)' : 'var(--ds-accent)',
+                    }}
+                  />
                 </div>
               </div>
 
-              <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
-                <Link href="/thpt/diagnostic">
-                  <ToeicButton variant="primary" size="sm">
-                    {latestDiag ? `Trình độ: ${Number(latestDiag.score10 || 0).toFixed(2)}đ · Đo lại` : 'Đo Trình Độ 15p'}
-                  </ToeicButton>
-                </Link>
-                <Link href="/thpt/mistakes">
-                  <ToeicButton variant="secondary" size="sm">
-                    Sổ Câu Sai ({pendingMistakes})
-                  </ToeicButton>
-                </Link>
-                <Link href="/thpt/flashcards">
-                  <ToeicButton variant="secondary" size="sm">
-                    703 Từ Hay Thi
-                  </ToeicButton>
-                </Link>
-              </div>
+              {weeklyPlan.nextAction && (
+                <div
+                  style={{
+                    padding: '0.75rem 0.95rem',
+                    borderRadius: '11px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1px solid var(--ds-border)',
+                    display: 'flex',
+                    flexWrap: 'wrap',
+                    alignItems: 'center',
+                    justifyContent: 'space-between',
+                    gap: '0.65rem',
+                  }}
+                >
+                  <div style={{ flex: 1, minWidth: '180px' }}>
+                    <div style={{ fontSize: '0.7rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
+                      Việc cần làm ngay · {weeklyPlan.nextAction.tag}
+                    </div>
+                    <div style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginTop: '2px' }}>
+                      {weeklyPlan.nextAction.title}
+                    </div>
+                  </div>
+                  <Link href={weeklyPlan.nextAction.href}>
+                    <ToeicButton variant="primary" size="sm">
+                      {weeklyPlan.nextAction.cta}
+                    </ToeicButton>
+                  </Link>
+                </div>
+              )}
             </div>
+
+            {/* WEEKLY NATIONAL MOCK EVENT + LIVE WEEKLY LEADERBOARD */}
+            {weeklyExam && (
+              <div
+                className="toeic-card"
+                style={{
+                  padding: '1.15rem 1.25rem',
+                  marginBottom: '1.25rem',
+                  display: 'grid',
+                  gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
+                  gap: '1.1rem',
+                  alignItems: 'start',
+                }}
+              >
+                <div>
+                  <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
+                    <ToeicBadge variant="primary">Đề Thi Thử Toàn Quốc Tuần Này ({weeklyExam.weekKey})</ToeicBadge>
+                    <ToeicBadge variant="success">Song ngữ Anh–Việt</ToeicBadge>
+                  </div>
+                  <h2 style={{ fontSize: '1.08rem', fontWeight: 900, margin: '0 0 0.35rem', color: 'var(--ds-text-heading)' }}>
+                    {weeklyExam.title}
+                  </h2>
+                  <p style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)', margin: '0 0 0.85rem', lineHeight: 1.55 }}>
+                    Toàn bộ học sinh cùng thi chung 1 đề mỗi tuần (làm mới mỗi thứ Hai) để xếp hạng thực tế toàn quốc &amp; theo Tỉnh/Thành phố.
+                  </p>
+                  <div style={{ display: 'flex', gap: '0.55rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <Link href={`/thpt/tests/${weeklyExam.slug}`}>
+                      <ToeicButton variant="primary" size="sm">
+                        Vào Thi Đề Tuần Này (50p) &rarr;
+                      </ToeicButton>
+                    </Link>
+                    <select
+                      value={userProvince}
+                      onChange={(e) => {
+                        setUserProvince(e.target.value);
+                        saveThptUserProvince(e.target.value, userId);
+                      }}
+                      aria-label="Chọn Tỉnh hoặc Thành phố của bạn"
+                      style={{
+                        height: '34px',
+                        padding: '0 9px',
+                        borderRadius: '8px',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        color: 'var(--ds-text)',
+                        fontSize: '0.76rem',
+                        fontWeight: 700,
+                      }}
+                    >
+                      {VN_PROVINCES_TOP.map((p) => (
+                        <option key={p} value={p}>
+                          Tỉnh của bạn: {p}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
+                <div
+                  style={{
+                    padding: '0.85rem 1rem',
+                    borderRadius: '11px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1px solid var(--ds-border-subtle)',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '0.6rem', flexWrap: 'wrap' }}>
+                    <strong style={{ fontSize: '0.82rem', color: 'var(--ds-text-heading)' }}>
+                      Bảng Xếp Hạng Tuần Này
+                    </strong>
+                    <select
+                      value={lbProvince}
+                      onChange={(e) => setLbProvince(e.target.value)}
+                      aria-label="Lọc bảng xếp hạng theo tỉnh"
+                      style={{
+                        height: '28px',
+                        padding: '0 8px',
+                        borderRadius: '7px',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-text-secondary)',
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                      }}
+                    >
+                      <option value="ALL">Toàn quốc</option>
+                      {VN_PROVINCES_TOP.filter((p) => p !== 'Toàn quốc').map((p) => (
+                        <option key={p} value={p}>{p}</option>
+                      ))}
+                    </select>
+                  </div>
+
+                  {weeklyLb.length === 0 ? (
+                    <div style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', padding: '0.5rem 0' }}>
+                      Chưa có điểm ghi nhận tuần này. Hãy là người đầu tiên lên Top 1!
+                    </div>
+                  ) : (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
+                      {weeklyLb.slice(0, 5).map((row) => (
+                        <div
+                          key={`${row.rank}_${row.displayName}`}
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'space-between',
+                            fontSize: '0.78rem',
+                            padding: '0.35rem 0.55rem',
+                            borderRadius: '7px',
+                            backgroundColor: 'var(--ds-card)',
+                            border: '1px solid var(--ds-border-subtle)',
+                          }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0 }}>
+                            <strong style={{ color: row.rank <= 3 ? 'var(--ds-warning)' : 'var(--ds-text-muted)', minWidth: '22px' }}>
+                              #{row.rank}
+                            </strong>
+                            <span style={{ fontWeight: 700, color: 'var(--ds-text)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                              {row.displayName}
+                            </span>
+                            <span style={{ fontSize: '0.7rem', color: 'var(--ds-text-muted)' }}>({row.province})</span>
+                          </div>
+                          <strong style={{ color: 'var(--ds-accent)', flexShrink: 0 }}>
+                            {Number(row.score10).toFixed(2)}đ
+                          </strong>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </div>
+            )}
 
             {/* 4 CORE MODULE CARDS (Mirroring TOEIC 2x2 Grid) */}
             <div className="toeic-grid-2" style={{ gap: '0.9rem', marginBottom: '1.35rem' }}>
@@ -686,65 +940,176 @@ export default function ThptHubPage() {
               </div>
             )}
 
-            {/* TAB 3: RECENT EXAM HISTORY */}
+            {/* TAB 3: PROGRESS TRAJECTORY, MILESTONES, PARENT REPORT & RECENT HISTORY */}
             {hubTab === 'history' && (
-              <div className="toeic-card" style={{ padding: '1.25rem' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem' }}>
-                  <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
-                    Lịch Sử Làm Bài Gần Đây
-                  </h3>
-                  <Link href="/thpt/flashcards" style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}>
-                    Ôn 703 Từ Vựng Hay Thi &rarr;
-                  </Link>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                {/* Score Trajectory SVG + Parent Report Export */}
+                <div className="toeic-card" style={{ padding: '1.25rem' }}>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.65rem', marginBottom: '0.9rem' }}>
+                    <div>
+                      <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                        Biểu Đồ Tiến Bộ Điểm Số (Thang 10.0)
+                      </h3>
+                      <span style={{ fontSize: '0.76rem', color: 'var(--ds-text-muted)' }}>
+                        So sánh điểm các đề gần nhất với mục tiêu {targetScore.toFixed(1)}đ của bạn
+                      </span>
+                    </div>
+                    <ToeicButton
+                      variant="primary"
+                      size="sm"
+                      onClick={() =>
+                        downloadThptParentReportPng({
+                          userName: globalAuth.currentUser?.name || 'Học sinh GrammarPro',
+                          completedExams: summary.completedExams,
+                          bestScore: summary.bestScore,
+                          avgScore: summary.avgScore,
+                          targetScore,
+                          streak: dailyGoal.streak || 0,
+                          weeklyDone: weeklyPlan.weeklyDone,
+                          weeklyTarget: weeklyPlan.weeklyExamTarget,
+                          pendingMistakes,
+                          daysLeft: countdown.daysLeft,
+                        })
+                      }
+                    >
+                      Tải ảnh Báo Cáo Tuần gửi Phụ Huynh
+                    </ToeicButton>
+                  </div>
+
+                  {summary.recentAttempts.length >= 2 ? (
+                    (() => {
+                      const pts = [...summary.recentAttempts].reverse().slice(-10);
+                      const W = 680;
+                      const H = 170;
+                      const padX = 36;
+                      const padY = 20;
+                      const usableW = W - padX * 2;
+                      const usableH = H - padY * 2;
+                      const targetY = padY + usableH * (1 - targetScore / 10);
+                      const coords = pts.map((p, i) => ({
+                        x: padX + (usableW * i) / Math.max(1, pts.length - 1),
+                        y: padY + usableH * (1 - Math.min(10, Math.max(0, Number(p.score10 || 0))) / 10),
+                        score: Number(p.score10 || 0),
+                      }));
+                      const poly = coords.map((c) => `${c.x},${c.y}`).join(' ');
+                      return (
+                        <div style={{ overflowX: 'auto' }}>
+                          <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', maxHeight: '190px', display: 'block' }}>
+                            {/* Target dashed line */}
+                            <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="var(--ds-success)" strokeDasharray="5 5" strokeWidth="1.5" />
+                            <text x={W - padX - 4} y={targetY - 6} textAnchor="end" fill="var(--ds-success)" fontSize="11" fontWeight="700">
+                              Mục tiêu {targetScore.toFixed(1)}đ
+                            </text>
+                            <polyline fill="none" stroke="var(--ds-accent)" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" points={poly} />
+                            {coords.map((c, idx) => (
+                              <g key={idx}>
+                                <circle cx={c.x} cy={c.y} r="5" fill="var(--ds-accent)" stroke="var(--ds-card)" strokeWidth="2" />
+                                <text x={c.x} y={c.y - 9} textAnchor="middle" fill="var(--ds-text-heading)" fontSize="11" fontWeight="800">
+                                  {c.score.toFixed(1)}
+                                </text>
+                              </g>
+                            ))}
+                          </svg>
+                        </div>
+                      );
+                    })()
+                  ) : (
+                    <div style={{ fontSize: '0.82rem', color: 'var(--ds-text-muted)', padding: '0.75rem 0' }}>
+                      Hoàn thành từ 2 đề thi thử trở lên để mở khóa đường biểu đồ tăng trưởng điểm số!
+                    </div>
+                  )}
                 </div>
 
-                {summary.recentAttempts.length === 0 ? (
-                  <div style={{ padding: '1.5rem 0', textAlign: 'center', color: 'var(--ds-text-muted)', fontSize: '0.86rem' }}>
-                    Bạn chưa hoàn thành đề thi THPT nào. Hãy chọn một đề Độc Quyền 2027 để bắt đầu!
-                  </div>
-                ) : (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
-                    {summary.recentAttempts.map((att, idx) => (
+                {/* 6 Exam Season Milestones */}
+                <div className="toeic-card" style={{ padding: '1.25rem' }}>
+                  <h3 style={{ margin: '0 0 0.85rem', fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                    Cột Mốc Chinh Phục Mùa Thi 2026 ({milestones.filter((m) => m.unlocked).length}/{milestones.length})
+                  </h3>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))', gap: '0.65rem' }}>
+                    {milestones.map((m) => (
                       <div
-                        key={idx}
+                        key={m.id}
                         style={{
-                          padding: '0.8rem 1rem',
+                          padding: '0.75rem 0.9rem',
                           borderRadius: '10px',
-                          backgroundColor: 'var(--ds-bg-elevated)',
-                          border: '1px solid var(--ds-border-subtle)',
-                          display: 'flex',
-                          flexWrap: 'wrap',
-                          alignItems: 'center',
-                          justifyContent: 'space-between',
-                          gap: '0.5rem',
+                          backgroundColor: m.unlocked ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                          border: `1.5px solid ${m.unlocked ? 'var(--ds-success-border)' : 'var(--ds-border-subtle)'}`,
+                          opacity: m.unlocked ? 1 : 0.72,
                         }}
                       >
-                        <div>
-                          <div style={{ fontWeight: 800, fontSize: '0.88rem', color: 'var(--ds-text-heading)' }}>
-                            {att.title}
-                          </div>
-                          <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                            <StatusDot tone={att.score10 >= 8 ? 'success' : att.score10 >= 6 ? 'warning' : 'danger'} size={7} />
-                            <span>
-                              Đúng {att.correct}/{att.total} ({att.accuracyPct}%) · {att.mode === 'exam' ? 'Phòng Thi Focus' : 'Luyện Tập'}
-                            </span>
-                          </div>
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '3px' }}>
+                          <strong style={{ fontSize: '0.84rem', color: m.unlocked ? 'var(--ds-success)' : 'var(--ds-text-heading)' }}>
+                            {m.title}
+                          </strong>
+                          <StatusDot tone={m.unlocked ? 'success' : 'muted'} size={8} />
                         </div>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                          <span style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
-                            {Number(att.score10).toFixed(2)}đ
-                          </span>
-                          <Link
-                            href={`/thpt/tests/${att.slug}`}
-                            style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}
-                          >
-                            Thi lại &rarr;
-                          </Link>
+                        <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-secondary)', lineHeight: 1.45 }}>
+                          {m.desc}
                         </div>
                       </div>
                     ))}
                   </div>
-                )}
+                </div>
+
+                {/* Recent Attempts List */}
+                <div className="toeic-card" style={{ padding: '1.25rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem' }}>
+                    <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                      Lịch Sử Làm Bài Gần Đây
+                    </h3>
+                    <Link href="/thpt/flashcards" style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}>
+                      Ôn 703 Từ Vựng Hay Thi &rarr;
+                    </Link>
+                  </div>
+
+                  {summary.recentAttempts.length === 0 ? (
+                    <div style={{ padding: '1.5rem 0', textAlign: 'center', color: 'var(--ds-text-muted)', fontSize: '0.86rem' }}>
+                      Bạn chưa hoàn thành đề thi THPT nào. Hãy chọn một đề Độc Quyền 2027 để bắt đầu!
+                    </div>
+                  ) : (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+                      {summary.recentAttempts.map((att, idx) => (
+                        <div
+                          key={idx}
+                          style={{
+                            padding: '0.8rem 1rem',
+                            borderRadius: '10px',
+                            backgroundColor: 'var(--ds-bg-elevated)',
+                            border: '1px solid var(--ds-border-subtle)',
+                            display: 'flex',
+                            flexWrap: 'wrap',
+                            alignItems: 'center',
+                            justifyContent: 'space-between',
+                            gap: '0.5rem',
+                          }}
+                        >
+                          <div>
+                            <div style={{ fontWeight: 800, fontSize: '0.88rem', color: 'var(--ds-text-heading)' }}>
+                              {att.title}
+                            </div>
+                            <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '6px' }}>
+                              <StatusDot tone={att.score10 >= 8 ? 'success' : att.score10 >= 6 ? 'warning' : 'danger'} size={7} />
+                              <span>
+                                Đúng {att.correct}/{att.total} ({att.accuracyPct}%) · {att.mode === 'exam' ? 'Phòng Thi Tập Trung' : 'Luyện Tập'}
+                              </span>
+                            </div>
+                          </div>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
+                            <span style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                              {Number(att.score10).toFixed(2)}đ
+                            </span>
+                            <Link
+                              href={`/thpt/tests/${att.slug}`}
+                              style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}
+                            >
+                              Thi lại &rarr;
+                            </Link>
+                          </div>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
               </div>
             )}
           </div>
