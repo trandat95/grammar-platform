@@ -1,0 +1,1419 @@
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
+import Link from 'next/link';
+import { KitIcon, StatusDot } from '../ui-2026/KitIcon';
+import { ToeicBadge, ToeicButton } from '../toeic/ui';
+import {
+  saveThptAttempt,
+  THPT_RADAR_META,
+  THPT_SECTION_GROUPS,
+} from '../../lib/thpt/thpt-client-store';
+
+/**
+ * Safely renders inline HTML markup limited strictly to <u>...</u> and <strong>...</strong>
+ * plus highlights active blank markers (e.g. "(1) ________") and [I]..[IV] insertion slots.
+ */
+function renderRichText(rawText, activeBlankNum = null, evidenceSentence = null) {
+  if (!rawText) return null;
+  let text = String(rawText);
+
+  // Split by paragraphs
+  const paragraphs = text.split(/\n\n+/).filter((p) => p.trim().length > 0);
+
+  return paragraphs.map((para, pIdx) => {
+    // Check if evidenceSentence matches inside this paragraph
+    const cleanEvidence =
+      evidenceSentence && evidenceSentence.length > 18 ? evidenceSentence.trim() : null;
+    const hasEvidence =
+      cleanEvidence && para.toLowerCase().includes(cleanEvidence.slice(0, 40).toLowerCase());
+
+    // Tokenize <u>...</u>, **...**, (N) ________, and [I]-[IV]
+    const tokenRegex = /(<u>[\s\S]*?<\/u>|\*\*[^*]+\*\*|\(\d{1,2}\)\s*_{2,}|\[(?:I|II|III|IV)\])/g;
+    const parts = para.split(tokenRegex);
+
+    return (
+      <p
+        key={pIdx}
+        style={{
+          margin: '0 0 0.85rem 0',
+          lineHeight: 1.72,
+          fontSize: '0.94rem',
+          color: 'var(--ds-text)',
+          padding: hasEvidence ? '0.5rem 0.7rem' : 0,
+          borderRadius: hasEvidence ? '10px' : 0,
+          backgroundColor: hasEvidence ? 'var(--ds-warning-bg)' : 'transparent',
+          borderLeft: hasEvidence ? '3px solid var(--ds-warning)' : 'none',
+        }}
+      >
+        {parts.map((part, idx) => {
+          if (!part) return null;
+          if (part.startsWith('<u>') && part.endsWith('</u>')) {
+            const inner = part.slice(3, -4);
+            return (
+              <span
+                key={idx}
+                style={{
+                  textDecoration: 'underline',
+                  textDecorationThickness: '2px',
+                  textUnderlineOffset: '3px',
+                  textDecorationColor: 'var(--ds-accent)',
+                  fontWeight: 700,
+                  backgroundColor: 'var(--ds-accent-bg)',
+                  padding: '0 3px',
+                  borderRadius: '4px',
+                }}
+              >
+                {inner}
+              </span>
+            );
+          }
+          if (part.startsWith('**') && part.endsWith('**')) {
+            return (
+              <strong key={idx} style={{ fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                {part.slice(2, -2)}
+              </strong>
+            );
+          }
+          const blankMatch = part.match(/^\((\d{1,2})\)\s*_{2,}$/);
+          if (blankMatch) {
+            const num = Number(blankMatch[1]);
+            const isActive = activeBlankNum === num;
+            return (
+              <span
+                key={idx}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  padding: '0 7px',
+                  margin: '0 2px',
+                  borderRadius: '6px',
+                  fontWeight: 800,
+                  fontSize: '0.84rem',
+                  backgroundColor: isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-bg)',
+                  color: isActive ? 'var(--ds-text-on-accent)' : 'var(--ds-accent)',
+                  border: `1px solid ${isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-border)'}`,
+                }}
+              >
+                ({num}) ____
+              </span>
+            );
+          }
+          if (/^\[(?:I|II|III|IV)\]$/.test(part)) {
+            return (
+              <span
+                key={idx}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  padding: '0 6px',
+                  margin: '0 2px',
+                  borderRadius: '6px',
+                  fontWeight: 800,
+                  fontSize: '0.8rem',
+                  backgroundColor: 'var(--ds-warning-bg)',
+                  color: 'var(--ds-warning)',
+                  border: '1px solid var(--ds-warning-border)',
+                }}
+              >
+                {part}
+              </span>
+            );
+          }
+          return <React.Fragment key={idx}>{part}</React.Fragment>;
+        })}
+      </p>
+    );
+  });
+}
+
+function formatClock(totalSec) {
+  const s = Math.max(0, Number(totalSec) || 0);
+  const m = Math.floor(s / 60);
+  const rem = s % 60;
+  return `${String(m).padStart(2, '0')}:${String(rem).padStart(2, '0')}`;
+}
+
+export default function ThptExamStudio({
+  examData,
+  userId = 'guest',
+  initialFocus = false,
+  onFocusChange,
+}) {
+  const questions = examData?.questions || [];
+  const passages = examData?.passages || [];
+  const timeLimitSec = Number(examData?.time_limit_sec || 3000); // 50 minutes
+
+  // Mode: null (choose mode) | 'exam' (50m timed focus room) | 'practice' (instant explanation)
+  const [sessionMode, setSessionMode] = useState(null);
+  const [isFocusMode, setIsFocusMode] = useState(Boolean(initialFocus));
+  const [activeIndex, setActiveIndex] = useState(0);
+  const [userAnswers, setUserAnswers] = useState({});
+  const [flaggedNums, setFlaggedNums] = useState([]);
+  const [timeLeftSec, setTimeLeftSec] = useState(timeLimitSec);
+  const [elapsedSec, setElapsedSec] = useState(0);
+  const [submitted, setSubmitted] = useState(false);
+  const [showResultModal, setShowResultModal] = useState(false);
+  const [showConfirmSubmit, setShowConfirmSubmit] = useState(false);
+  const [showBilingual, setShowBilingual] = useState(false);
+  const [paletteFilter, setPaletteFilter] = useState('all'); // 'all' | 'unanswered' | 'flagged' | 'wrong'
+  const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
+
+  const activeQuestion = questions[activeIndex] || null;
+  const activePassage = useMemo(() => {
+    if (!activeQuestion?.passage_id) return null;
+    return passages.find((p) => p.id === activeQuestion.passage_id) || null;
+  }, [activeQuestion, passages]);
+
+  const passageHasBilingual = Boolean(
+    activePassage?.translation_vi && String(activePassage.translation_vi).trim().length > 30
+  );
+
+  // Notify parent page when Focus Mode toggles so AppShell chrome can hide cleanly
+  useEffect(() => {
+    if (onFocusChange) onFocusChange(isFocusMode && sessionMode !== null);
+    return () => {
+      if (onFocusChange) onFocusChange(false);
+    };
+  }, [isFocusMode, sessionMode, onFocusChange]);
+
+  // Reset when exam changes
+  useEffect(() => {
+    setSessionMode(null);
+    setActiveIndex(0);
+    setUserAnswers({});
+    setFlaggedNums([]);
+    setTimeLeftSec(Number(examData?.time_limit_sec || 3000));
+    setElapsedSec(0);
+    setSubmitted(false);
+    setShowResultModal(false);
+    setShowConfirmSubmit(false);
+    setShowBilingual(false);
+  }, [examData?.slug, examData?.time_limit_sec]);
+
+  // Compute live score & 6-axis radar breakdown
+  const scoreSummary = useMemo(() => {
+    let correct = 0;
+    let answered = 0;
+    const radarMap = {};
+    for (const r of THPT_RADAR_META) {
+      radarMap[r.key] = { ...r, total: 0, correct: 0 };
+    }
+
+    for (const q of questions) {
+      const ans = userAnswers[q.number];
+      const isRight = ans && ans === q.correct_answer;
+      if (ans) answered += 1;
+      if (isRight) correct += 1;
+      const rk = q.radar_group || 'T1_CLOZE_GRAMMAR';
+      if (radarMap[rk]) {
+        radarMap[rk].total += 1;
+        if (isRight) radarMap[rk].correct += 1;
+      }
+    }
+
+    const total = questions.length || 40;
+    const score10 = Number(((correct / total) * 10).toFixed(2));
+    const accuracyPct = total > 0 ? Math.round((correct / total) * 100) : 0;
+
+    return {
+      total,
+      answered,
+      correct,
+      wrong: answered - correct,
+      unanswered: total - answered,
+      score10,
+      accuracyPct,
+      radar: Object.values(radarMap),
+    };
+  }, [questions, userAnswers]);
+
+  const handleFinalizeSubmit = useCallback(() => {
+    setSubmitted(true);
+    setShowConfirmSubmit(false);
+    setShowResultModal(true);
+    setIsFocusMode(false);
+
+    if (examData?.slug) {
+      saveThptAttempt(
+        {
+          slug: examData.slug,
+          title: examData.title,
+          mode: sessionMode || 'exam',
+          score10: scoreSummary.score10,
+          correct: scoreSummary.correct,
+          total: scoreSummary.total,
+          accuracyPct: scoreSummary.accuracyPct,
+          elapsedSec,
+          radar: scoreSummary.radar.map((r) => ({
+            key: r.key,
+            correct: r.correct,
+            total: r.total,
+          })),
+        },
+        userId
+      );
+    }
+    if (typeof window !== 'undefined') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  }, [examData, sessionMode, scoreSummary, elapsedSec, userId]);
+
+  // Countdown timer in Exam Mode
+  useEffect(() => {
+    if (sessionMode !== 'exam' || submitted) return;
+    const timer = setInterval(() => {
+      setElapsedSec((prev) => prev + 1);
+      setTimeLeftSec((prev) => {
+        if (prev <= 1) {
+          clearInterval(timer);
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+    return () => clearInterval(timer);
+  }, [sessionMode, submitted]);
+
+  useEffect(() => {
+    if (sessionMode === 'exam' && timeLeftSec === 0 && !submitted) {
+      handleFinalizeSubmit();
+    }
+  }, [sessionMode, timeLeftSec, submitted, handleFinalizeSubmit]);
+
+  const handleSelectAnswer = useCallback(
+    (qNum, letter) => {
+      if (submitted) return;
+      // In practice mode, once answered, lock that question to keep honesty
+      if (sessionMode === 'practice' && userAnswers[qNum]) return;
+      setUserAnswers((prev) => ({ ...prev, [qNum]: letter }));
+    },
+    [submitted, sessionMode, userAnswers]
+  );
+
+  const toggleFlag = useCallback((qNum) => {
+    setFlaggedNums((prev) =>
+      prev.includes(qNum) ? prev.filter((n) => n !== qNum) : [...prev, qNum]
+    );
+  }, []);
+
+  // Keyboard shortcuts: A/B/C/D, Left/Right arrows, F to flag
+  useEffect(() => {
+    if (!sessionMode || !activeQuestion || showConfirmSubmit) return;
+    const onKeyDown = (e) => {
+      if (e.target && ['INPUT', 'TEXTAREA', 'SELECT'].includes(e.target.tagName)) return;
+      const key = e.key.toUpperCase();
+      if (['A', 'B', 'C', 'D'].includes(key)) {
+        handleSelectAnswer(activeQuestion.number, key);
+      } else if (e.key === 'ArrowRight') {
+        setActiveIndex((i) => Math.min(questions.length - 1, i + 1));
+      } else if (e.key === 'ArrowLeft') {
+        setActiveIndex((i) => Math.max(0, i - 1));
+      } else if (key === 'F') {
+        toggleFlag(activeQuestion.number);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [sessionMode, activeQuestion, questions.length, showConfirmSubmit, handleSelectAnswer, toggleFlag]);
+
+  const handleStart = (mode, enableFocus = false) => {
+    setSessionMode(mode);
+    setIsFocusMode(enableFocus);
+    setActiveIndex(0);
+    setUserAnswers({});
+    setFlaggedNums([]);
+    setTimeLeftSec(timeLimitSec);
+    setElapsedSec(0);
+    setSubmitted(false);
+    setShowResultModal(false);
+    setShowBilingual(false);
+  };
+
+  // =========================================================================
+  // 1. PRE-START MODE SELECTOR (Mirroring TOEIC Studio 2026)
+  // =========================================================================
+  if (!sessionMode) {
+    return (
+      <div className="toeic-container" style={{ maxWidth: '920px', padding: '1.5rem 1rem 3rem' }}>
+        <div style={{ marginBottom: '1rem' }}>
+          <Link
+            href="/thpt"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '6px',
+              fontSize: '0.84rem',
+              fontWeight: 700,
+              color: 'var(--ds-accent)',
+              textDecoration: 'none',
+            }}
+          >
+            &larr; Quay lại Trung tâm Thi THPT
+          </Link>
+        </div>
+
+        <div className="toeic-card" style={{ padding: '1.5rem', marginBottom: '1.25rem' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
+            <ToeicBadge variant={examData?.source_type === 'ORIGINAL_GENERATED' ? 'primary' : 'warning'}>
+              {examData?.source_type === 'ORIGINAL_GENERATED'
+                ? 'Đề Độc Quyền 2027 • Chuẩn GDPT 2018'
+                : `Đề Sở / Trường ${examData?.year || 2025}`}
+            </ToeicBadge>
+            <ToeicBadge variant="success">40 Câu · 50 Phút · Thang 10.0</ToeicBadge>
+            {passages.some((p) => p.translation_vi) && (
+              <ToeicBadge variant="primary">Có Dịch Song Ngữ Anh–Việt</ToeicBadge>
+            )}
+          </div>
+
+          <h1 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--ds-text-heading)' }}>
+            {examData?.title}
+          </h1>
+          <p style={{ fontSize: '0.9rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.55 }}>
+            Cấu trúc 6 phần chuẩn Bộ GD&amp;ĐT (Đọc điền tờ rơi, Thông báo, Sắp xếp hội thoại/thư/đoạn văn, Điền mệnh đề, Đọc hiểu 8 câu &amp; 10 câu). Chọn chế độ phù hợp bên dưới để bắt đầu.
+          </p>
+        </div>
+
+        <div className="toeic-grid-2" style={{ gap: '1rem' }}>
+          {/* Mode A: Exam Focus Room */}
+          <div
+            className="toeic-card toeic-card-interactive"
+            style={{
+              padding: '1.4rem',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              gap: '1rem',
+              border: '1.5px solid var(--ds-accent-border)',
+            }}
+          >
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+                <span style={{ display: 'inline-flex', padding: '8px', borderRadius: '10px', backgroundColor: 'var(--ds-accent-bg)', color: 'var(--ds-accent)' }}>
+                  <KitIcon name="target" size={20} />
+                </span>
+                <ToeicBadge variant="primary">Khuyên dùng · Focus Room</ToeicBadge>
+              </div>
+              <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.4rem 0', color: 'var(--ds-text-heading)' }}>
+                Phòng Thi Thật (Focus 50 Phút)
+              </h2>
+              <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0 0 0.75rem 0' }}>
+                Đồng hồ đếm ngược 50 phút chuẩn phòng thi, ẩn thanh điều hướng để tập trung tối đa 100%, tự động chấm thang điểm 10.0 và vẽ biểu đồ 6 kỹ năng GDPT 2018 sau khi nộp bài.
+              </p>
+              <ul style={{ margin: 0, paddingLeft: '1.1rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)', lineHeight: 1.65 }}>
+                <li>Màn hình chia đôi bài đọc + phiếu tô đáp án 40 câu</li>
+                <li>Phím tắt siêu tốc: A–D chọn đáp án, ← / → chuyển câu, F cắm cờ</li>
+                <li>Xem lời giải 5 tầng &amp; dịch song ngữ ngay sau khi nộp bài</li>
+              </ul>
+            </div>
+            <ToeicButton variant="primary" onClick={() => handleStart('exam', true)} style={{ width: '100%' }}>
+              Bắt đầu Thi Thật (Focus 50 Phút) &rarr;
+            </ToeicButton>
+          </div>
+
+          {/* Mode B: Deep Practice Mode */}
+          <div
+            className="toeic-card toeic-card-interactive"
+            style={{
+              padding: '1.4rem',
+              display: 'flex',
+              flexDirection: 'column',
+              justifyContent: 'space-between',
+              gap: '1rem',
+            }}
+          >
+            <div>
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.75rem' }}>
+                <span style={{ display: 'inline-flex', padding: '8px', borderRadius: '10px', backgroundColor: 'var(--ds-success-bg)', color: 'var(--ds-success)' }}>
+                  <KitIcon name="bolt" size={20} />
+                </span>
+                <ToeicBadge variant="success">Chấm tức thì · Không áp lực giờ</ToeicBadge>
+              </div>
+              <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.4rem 0', color: 'var(--ds-text-heading)' }}>
+                Chế Độ Luyện Tập Chuyên Sâu
+              </h2>
+              <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0 0 0.75rem 0' }}>
+                Chọn đáp án là hiện ngay đúng/sai, bung lời giải 5 tầng (Dấu hiệu nhận biết, Công thức, Dịch nghĩa, Bẫy thường gặp, Mẹo thi) và bật dịch song ngữ Anh–Việt từng đoạn văn.
+              </p>
+              <ul style={{ margin: 0, paddingLeft: '1.1rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)', lineHeight: 1.65 }}>
+                <li>Bôi vàng câu dẫn chứng trực tiếp trong bài đọc</li>
+                <li>Cảnh báo bẫy nhiễu (Top Trap Distractor) &amp; Word Family</li>
+                <li>Liên kết 1 chạm tới 53 bài học Ngữ pháp nền tảng</li>
+              </ul>
+            </div>
+            <ToeicButton variant="secondary" onClick={() => handleStart('practice', false)} style={{ width: '100%' }}>
+              Vào Luyện Tập Chi Tiết &rarr;
+            </ToeicButton>
+          </div>
+        </div>
+      </div>
+    );
+  }
+
+  // =========================================================================
+  // 2. ACTIVE EXAM / PRACTICE STUDIO
+  // =========================================================================
+  const qNum = activeQuestion?.number;
+  const selectedOpt = userAnswers[qNum];
+  const isRevealed = submitted || (sessionMode === 'practice' && Boolean(selectedOpt));
+  const isCorrect = selectedOpt && selectedOpt === activeQuestion?.correct_answer;
+  const isFlagged = flaggedNums.includes(qNum);
+
+  const structuredExp = activeQuestion?.structured_explanation || null;
+  const aiAnalysis = activeQuestion?.ai_analysis || null;
+  const evidenceSentence = isRevealed ? aiAnalysis?.evidence_sentence_en || null : null;
+
+  const isLowTime = sessionMode === 'exam' && !submitted && timeLeftSec <= 300;
+
+  return (
+    <div
+      style={{
+        maxWidth: isFocusMode ? '1440px' : '1360px',
+        margin: '0 auto',
+        padding: isFocusMode ? '0.75rem 1rem 2rem' : '0.85rem 1rem 3rem',
+        width: '100%',
+        boxSizing: 'border-box',
+      }}
+    >
+      {/* STICKY STUDIO TOP CONTROL BAR */}
+      <div
+        className="toeic-card"
+        style={{
+          position: 'sticky',
+          top: isFocusMode ? '0.5rem' : '62px',
+          zIndex: 30,
+          padding: '0.65rem 1rem',
+          marginBottom: '1rem',
+          display: 'flex',
+          flexWrap: 'wrap',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '0.65rem',
+        }}
+      >
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', minWidth: 0 }}>
+          <Link
+            href="/thpt"
+            className="ds-focusable"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              padding: '5px 10px',
+              borderRadius: '8px',
+              border: '1px solid var(--ds-border)',
+              backgroundColor: 'var(--ds-bg-elevated)',
+              color: 'var(--ds-text-secondary)',
+              fontSize: '0.76rem',
+              fontWeight: 700,
+              textDecoration: 'none',
+              flexShrink: 0,
+            }}
+          >
+            &larr; Thoát
+          </Link>
+          <div style={{ minWidth: 0 }}>
+            <div
+              style={{
+                fontSize: '0.86rem',
+                fontWeight: 800,
+                color: 'var(--ds-text-heading)',
+                overflow: 'hidden',
+                textOverflow: 'ellipsis',
+                whiteSpace: 'nowrap',
+                maxWidth: '340px',
+              }}
+            >
+              {examData?.title}
+            </div>
+            <div style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '6px' }}>
+              <StatusDot tone={sessionMode === 'exam' ? 'accent' : 'success'} size={7} />
+              <span>
+                {submitted
+                  ? `Đã nộp · ${scoreSummary.score10.toFixed(2)}/10 (${scoreSummary.correct}/${scoreSummary.total})`
+                  : sessionMode === 'exam'
+                  ? 'Phòng Thi Thật (50 phút)'
+                  : 'Chế độ Luyện Tập'}
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+          {/* Progress Pill */}
+          <span
+            style={{
+              padding: '4px 10px',
+              borderRadius: '999px',
+              fontSize: '0.76rem',
+              fontWeight: 800,
+              backgroundColor: 'var(--ds-bg-elevated)',
+              border: '1px solid var(--ds-border)',
+              color: 'var(--ds-text)',
+            }}
+          >
+            Đã làm: {scoreSummary.answered}/{scoreSummary.total}
+          </span>
+
+          {/* Countdown Timer (Exam Mode) */}
+          {sessionMode === 'exam' && !submitted && (
+            <span
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '5px',
+                padding: '4px 11px',
+                borderRadius: '999px',
+                fontSize: '0.82rem',
+                fontWeight: 800,
+                fontVariantNumeric: 'tabular-nums',
+                backgroundColor: isLowTime ? 'var(--ds-danger-bg)' : 'var(--ds-accent-bg)',
+                color: isLowTime ? 'var(--ds-danger)' : 'var(--ds-accent)',
+                border: `1px solid ${isLowTime ? 'var(--ds-danger-border)' : 'var(--ds-accent-border)'}`,
+              }}
+            >
+              <KitIcon name="clock" size={14} />
+              <span>{formatClock(timeLeftSec)}</span>
+            </span>
+          )}
+
+          {/* Focus Mode Toggle */}
+          {!submitted && (
+            <button
+              type="button"
+              onClick={() => setIsFocusMode((v) => !v)}
+              className="ds-focusable"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '5px',
+                padding: '5px 10px',
+                borderRadius: '8px',
+                fontSize: '0.76rem',
+                fontWeight: 700,
+                cursor: 'pointer',
+                border: `1px solid ${isFocusMode ? 'var(--ds-accent-border)' : 'var(--ds-border)'}`,
+                backgroundColor: isFocusMode ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                color: isFocusMode ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+              }}
+            >
+              <KitIcon name="target" size={14} />
+              <span>{isFocusMode ? 'Thoát Focus' : 'Chế độ Focus'}</span>
+            </button>
+          )}
+
+          {/* Submit or View Score Button */}
+          {!submitted ? (
+            <ToeicButton
+              variant="primary"
+              size="sm"
+              onClick={() => setShowConfirmSubmit(true)}
+            >
+              Nộp bài chấm điểm
+            </ToeicButton>
+          ) : (
+            <ToeicButton
+              variant="primary"
+              size="sm"
+              onClick={() => setShowResultModal((v) => !v)}
+            >
+              {showResultModal ? 'Ẩn bảng điểm' : `Xem bảng điểm (${scoreSummary.score10.toFixed(2)}đ)`}
+            </ToeicButton>
+          )}
+        </div>
+      </div>
+
+      {/* POST-SUBMISSION SCORE & 6-AXIS GDPT 2018 RADAR SUMMARY */}
+      {submitted && showResultModal && (
+        <div
+          className="toeic-card"
+          style={{
+            padding: '1.35rem',
+            marginBottom: '1.15rem',
+            border: '1.5px solid var(--ds-accent-border)',
+          }}
+        >
+          <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '1rem', marginBottom: '1.15rem' }}>
+            <div>
+              <ToeicBadge variant="primary">Kết Quả Bài Thi THPT Quốc Gia</ToeicBadge>
+              <div style={{ display: 'flex', alignItems: 'baseline', gap: '0.6rem', marginTop: '0.4rem' }}>
+                <span style={{ fontSize: '2.4rem', fontWeight: 900, color: 'var(--ds-accent)', lineHeight: 1 }}>
+                  {scoreSummary.score10.toFixed(2)}
+                </span>
+                <span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>/ 10.00 điểm</span>
+              </div>
+              <div style={{ fontSize: '0.84rem', color: 'var(--ds-text-secondary)', marginTop: '0.25rem' }}>
+                Đúng <strong>{scoreSummary.correct}/{scoreSummary.total}</strong> câu ({scoreSummary.accuracyPct}%) · Sai <strong>{scoreSummary.wrong}</strong> · Bỏ trống <strong>{scoreSummary.unanswered}</strong> · Thời gian: <strong>{formatClock(elapsedSec)}</strong>
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={() => {
+                  setPaletteFilter('wrong');
+                  setShowResultModal(false);
+                  const firstWrongIdx = questions.findIndex(
+                    (q) => userAnswers[q.number] !== q.correct_answer
+                  );
+                  if (firstWrongIdx >= 0) setActiveIndex(firstWrongIdx);
+                }}
+              >
+                Lọc câu sai để ôn ({scoreSummary.total - scoreSummary.correct})
+              </ToeicButton>
+              <ToeicButton
+                variant="primary"
+                size="sm"
+                onClick={() => handleStart(sessionMode, sessionMode === 'exam')}
+              >
+                Làm lại đề này
+              </ToeicButton>
+            </div>
+          </div>
+
+          {/* 6-Axis GDPT 2018 Breakdown Bars */}
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
+            {scoreSummary.radar.map((axis) => {
+              const pct = axis.total > 0 ? Math.round((axis.correct / axis.total) * 100) : 0;
+              return (
+                <div
+                  key={axis.key}
+                  style={{
+                    padding: '0.75rem',
+                    borderRadius: '10px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1px solid var(--ds-border-subtle)',
+                  }}
+                >
+                  <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', fontWeight: 800, marginBottom: '4px', color: 'var(--ds-text-heading)' }}>
+                    <span>{axis.short}</span>
+                    <span style={{ color: pct >= 75 ? 'var(--ds-success)' : pct >= 50 ? 'var(--ds-warning)' : 'var(--ds-danger)' }}>
+                      {axis.correct}/{axis.total} ({pct}%)
+                    </span>
+                  </div>
+                  <div style={{ height: '7px', borderRadius: '999px', backgroundColor: 'var(--ds-border-subtle)', overflow: 'hidden' }}>
+                    <div
+                      style={{
+                        width: `${pct}%`,
+                        height: '100%',
+                        borderRadius: '999px',
+                        backgroundColor: pct >= 75 ? 'var(--ds-success)' : pct >= 50 ? 'var(--ds-warning)' : 'var(--ds-danger)',
+                      }}
+                    />
+                  </div>
+                  <div style={{ fontSize: '0.7rem', color: 'var(--ds-text-muted)', marginTop: '4px' }}>
+                    {axis.label}
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* MAIN WORKSPACE: SPLIT PASSAGE/QUESTION + STICKY RIGHT PALETTE */}
+      <div className="gp-toeic-exam-workspace">
+        {/* LEFT + CENTER AREA */}
+        <div className={activePassage ? 'gp-toeic-split-reader-grid' : ''}>
+          {/* PASSAGE PANE (if active question belongs to a passage) */}
+          {activePassage && (
+            <div className="toeic-card" style={{ padding: '1.15rem' }}>
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: '0.5rem',
+                  flexWrap: 'wrap',
+                  paddingBottom: '0.7rem',
+                  marginBottom: '0.85rem',
+                  borderBottom: '1px solid var(--ds-border-subtle)',
+                }}
+              >
+                <div>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
+                    Bài đọc phần {activePassage.section_number} · Câu {activePassage.questions?.[0]}–{activePassage.questions?.[activePassage.questions.length - 1]}
+                  </span>
+                  {activePassage.title && (
+                    <h3 style={{ fontSize: '0.96rem', fontWeight: 800, margin: '2px 0 0', color: 'var(--ds-text-heading)' }}>
+                      {activePassage.title}
+                    </h3>
+                  )}
+                </div>
+
+                {/* Bilingual Toggle (only shown in Practice/Review or when available) */}
+                {passageHasBilingual && (sessionMode === 'practice' || submitted) && (
+                  <button
+                    type="button"
+                    onClick={() => setShowBilingual((v) => !v)}
+                    className="ds-focusable"
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '5px',
+                      padding: '4px 10px',
+                      borderRadius: '999px',
+                      fontSize: '0.74rem',
+                      fontWeight: 800,
+                      cursor: 'pointer',
+                      border: `1px solid ${showBilingual ? 'var(--ds-success-border)' : 'var(--ds-border)'}`,
+                      backgroundColor: showBilingual ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                      color: showBilingual ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                    }}
+                  >
+                    <KitIcon name="book" size={13} />
+                    <span>{showBilingual ? 'Đang bật Song ngữ' : 'Dịch Song ngữ'}</span>
+                  </button>
+                )}
+              </div>
+
+              <div className="gp-passage-scroll-container">
+                {showBilingual && passageHasBilingual ? (
+                  (() => {
+                    const enParas = String(activePassage.text || '').split(/\n\n+/).filter((p) => p.trim());
+                    const viParas = String(activePassage.translation_vi || '').split(/\n\n+/).filter((p) => p.trim());
+                    return enParas.map((ep, i) => (
+                      <div
+                        key={i}
+                        style={{
+                          marginBottom: '1rem',
+                          paddingBottom: '0.85rem',
+                          borderBottom: i < enParas.length - 1 ? '1px dashed var(--ds-border-subtle)' : 'none',
+                        }}
+                      >
+                        {renderRichText(ep, activeQuestion?.number, evidenceSentence)}
+                        {viParas[i] && (
+                          <p
+                            style={{
+                              margin: '0.35rem 0 0',
+                              padding: '0.55rem 0.75rem',
+                              borderRadius: '8px',
+                              backgroundColor: 'var(--ds-bg-elevated)',
+                              fontSize: '0.85rem',
+                              lineHeight: 1.62,
+                              color: 'var(--ds-text-secondary)',
+                              fontStyle: 'italic',
+                            }}
+                          >
+                            {viParas[i]}
+                          </p>
+                        )}
+                      </div>
+                    ));
+                  })()
+                ) : (
+                  renderRichText(activePassage.text, activeQuestion?.number, evidenceSentence)
+                )}
+              </div>
+            </div>
+          )}
+
+          {/* QUESTION CARD PANE */}
+          {activeQuestion && (
+            <div className="toeic-card" style={{ padding: '1.25rem' }}>
+              {/* Question Header */}
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: '0.5rem',
+                  marginBottom: '0.85rem',
+                  flexWrap: 'wrap',
+                }}
+              >
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                  <span
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      padding: '3px 10px',
+                      borderRadius: '999px',
+                      fontSize: '0.8rem',
+                      fontWeight: 800,
+                      backgroundColor: 'var(--ds-accent-bg)',
+                      color: 'var(--ds-accent)',
+                      border: '1px solid var(--ds-accent-border)',
+                    }}
+                  >
+                    Câu {activeQuestion.number} / {questions.length}
+                  </span>
+                  {activeQuestion.question_subtype && (
+                    <ToeicBadge variant="neutral">{activeQuestion.question_subtype}</ToeicBadge>
+                  )}
+                  {activeQuestion.difficulty_level && (
+                    <ToeicBadge variant="warning">{activeQuestion.difficulty_level}</ToeicBadge>
+                  )}
+                </div>
+
+                <button
+                  type="button"
+                  onClick={() => toggleFlag(activeQuestion.number)}
+                  className="ds-focusable"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px',
+                    padding: '4px 10px',
+                    borderRadius: '8px',
+                    fontSize: '0.75rem',
+                    fontWeight: 700,
+                    cursor: 'pointer',
+                    border: `1px solid ${isFlagged ? 'var(--ds-warning-border)' : 'var(--ds-border)'}`,
+                    backgroundColor: isFlagged ? 'var(--ds-warning-bg)' : 'var(--ds-bg-elevated)',
+                    color: isFlagged ? 'var(--ds-warning)' : 'var(--ds-text-muted)',
+                  }}
+                >
+                  <KitIcon name="star" size={13} />
+                  <span>{isFlagged ? 'Đã cắm cờ' : 'Đánh dấu (F)'}</span>
+                </button>
+              </div>
+
+              {/* Arrangement Utterances (Q13–Q17) */}
+              {Array.isArray(activeQuestion.utterances) && activeQuestion.utterances.length > 0 && (
+                <div
+                  style={{
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.5rem',
+                    marginBottom: '1rem',
+                    padding: '0.85rem',
+                    borderRadius: '10px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1px solid var(--ds-border-subtle)',
+                  }}
+                >
+                  {activeQuestion.utterances.map((u, idx) => (
+                    <div key={idx} style={{ display: 'flex', gap: '0.55rem', fontSize: '0.88rem', lineHeight: 1.55, color: 'var(--ds-text)' }}>
+                      <span
+                        style={{
+                          fontWeight: 800,
+                          color: 'var(--ds-accent)',
+                          minWidth: '22px',
+                          flexShrink: 0,
+                        }}
+                      >
+                        {u.label}.
+                      </span>
+                      <div>
+                        {u.speaker && <strong style={{ color: 'var(--ds-text-heading)' }}>{u.speaker}: </strong>}
+                        <span>{u.text}</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              )}
+
+              {/* Question Stem */}
+              {activeQuestion.stem && (
+                <div style={{ marginBottom: '1rem', fontWeight: 700, fontSize: '0.96rem', color: 'var(--ds-text-heading)' }}>
+                  {renderRichText(activeQuestion.stem)}
+                </div>
+              )}
+
+              {/* 4 Choice Buttons (A, B, C, D) */}
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1.15rem' }}>
+                {['A', 'B', 'C', 'D'].map((letter) => {
+                  const optText = activeQuestion.options?.[letter];
+                  if (!optText) return null;
+                  const isSelected = selectedOpt === letter;
+                  const isCorrectOpt = letter === activeQuestion.correct_answer;
+
+                  let borderColor = 'var(--ds-border)';
+                  let bgColor = 'var(--ds-card)';
+                  let badgeBg = 'var(--ds-bg-elevated)';
+                  let badgeColor = 'var(--ds-text-secondary)';
+
+                  if (isRevealed) {
+                    if (isCorrectOpt) {
+                      borderColor = 'var(--ds-success)';
+                      bgColor = 'var(--ds-success-bg)';
+                      badgeBg = 'var(--ds-success)';
+                      badgeColor = 'var(--ds-text-on-accent)';
+                    } else if (isSelected && !isCorrectOpt) {
+                      borderColor = 'var(--ds-danger)';
+                      bgColor = 'var(--ds-danger-bg)';
+                      badgeBg = 'var(--ds-danger)';
+                      badgeColor = 'var(--ds-text-on-accent)';
+                    }
+                  } else if (isSelected) {
+                    borderColor = 'var(--ds-accent)';
+                    bgColor = 'var(--ds-accent-bg)';
+                    badgeBg = 'var(--ds-btn-primary)';
+                    badgeColor = 'var(--ds-text-on-accent)';
+                  }
+
+                  return (
+                    <button
+                      key={letter}
+                      type="button"
+                      onClick={() => handleSelectAnswer(activeQuestion.number, letter)}
+                      className="ds-focusable gp-keycap-btn"
+                      style={{
+                        display: 'flex',
+                        alignItems: 'flex-start',
+                        gap: '0.75rem',
+                        width: '100%',
+                        textAlign: 'left',
+                        padding: '0.75rem 0.9rem',
+                        borderRadius: '11px',
+                        border: `1.5px solid ${borderColor}`,
+                        backgroundColor: bgColor,
+                        color: 'var(--ds-text)',
+                        cursor: isRevealed ? 'default' : 'pointer',
+                      }}
+                    >
+                      <span
+                        style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          width: '26px',
+                          height: '26px',
+                          borderRadius: '7px',
+                          fontWeight: 800,
+                          fontSize: '0.8rem',
+                          backgroundColor: badgeBg,
+                          color: badgeColor,
+                          flexShrink: 0,
+                          marginTop: '1px',
+                        }}
+                      >
+                        {letter}
+                      </span>
+                      <span style={{ fontSize: '0.9rem', lineHeight: 1.5, fontWeight: isSelected || (isRevealed && isCorrectOpt) ? 700 : 500 }}>
+                        {optText}
+                      </span>
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* Prev / Next Navigation Bar */}
+              <div
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: '0.5rem',
+                  paddingTop: '0.85rem',
+                  borderTop: '1px solid var(--ds-border-subtle)',
+                }}
+              >
+                <ToeicButton
+                  variant="secondary"
+                  size="sm"
+                  disabled={activeIndex === 0}
+                  onClick={() => setActiveIndex((i) => Math.max(0, i - 1))}
+                >
+                  &larr; Câu trước
+                </ToeicButton>
+
+                <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                  Phím tắt: A–D · ← / →
+                </span>
+
+                <ToeicButton
+                  variant="primary"
+                  size="sm"
+                  disabled={activeIndex >= questions.length - 1}
+                  onClick={() => setActiveIndex((i) => Math.min(questions.length - 1, i + 1))}
+                >
+                  Câu tiếp &rarr;
+                </ToeicButton>
+              </div>
+
+              {/* 5-FIELD STRUCTURED EXPLANATION + AI X-RAY (Shown in Practice after answer, or after Submit) */}
+              {isRevealed && (
+                <div
+                  style={{
+                    marginTop: '1.15rem',
+                    padding: '1rem',
+                    borderRadius: '12px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: `1.5px solid ${isCorrect ? 'var(--ds-success-border)' : 'var(--ds-accent-border)'}`,
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 800, fontSize: '0.88rem', color: isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)' }}>
+                      <StatusDot tone={isCorrect ? 'success' : 'danger'} size={8} />
+                      <span>
+                        {isCorrect
+                          ? `Chính xác! Đáp án đúng là ${activeQuestion.correct_answer}`
+                          : `Đáp án đúng là ${activeQuestion.correct_answer}${selectedOpt ? ` (bạn chọn ${selectedOpt})` : ' (chưa chọn)'}`}
+                      </span>
+                    </div>
+                    {activeQuestion.linked_lesson_id && (
+                      <Link
+                        href={`/?lesson=${encodeURIComponent(activeQuestion.linked_lesson_id)}`}
+                        style={{
+                          fontSize: '0.74rem',
+                          fontWeight: 700,
+                          color: 'var(--ds-accent)',
+                          textDecoration: 'none',
+                        }}
+                      >
+                        Ôn lại bài ngữ pháp liên quan &rarr;
+                      </Link>
+                    )}
+                  </div>
+
+                  {/* 5-Field Pedagogical Breakdown */}
+                  {structuredExp ? (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', fontSize: '0.84rem', lineHeight: 1.55, color: 'var(--ds-text)' }}>
+                      {structuredExp.signal && (
+                        <div>
+                          <strong style={{ color: 'var(--ds-accent)' }}>Dấu hiệu nhận biết: </strong>
+                          <span>{structuredExp.signal}</span>
+                        </div>
+                      )}
+                      {structuredExp.rule && (
+                        <div>
+                          <strong style={{ color: 'var(--ds-success)' }}>Quy tắc / Phân tích: </strong>
+                          <span>{structuredExp.rule}</span>
+                        </div>
+                      )}
+                      {structuredExp.translation && (
+                        <div>
+                          <strong style={{ color: 'var(--ds-text-heading)' }}>Dịch nghĩa: </strong>
+                          <span>{structuredExp.translation}</span>
+                        </div>
+                      )}
+                      {structuredExp.common_mistakes && (
+                        <div style={{ padding: '0.5rem 0.65rem', borderRadius: '8px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
+                          <strong style={{ color: 'var(--ds-warning)' }}>Bẫy thường gặp: </strong>
+                          <span>{structuredExp.common_mistakes}</span>
+                        </div>
+                      )}
+                      {structuredExp.exam_tips && (
+                        <div>
+                          <strong style={{ color: 'var(--ds-accent)' }}>Mẹo phòng thi: </strong>
+                          <span>{structuredExp.exam_tips}</span>
+                        </div>
+                      )}
+                    </div>
+                  ) : (
+                    activeQuestion.explanation_vi && (
+                      <div style={{ fontSize: '0.84rem', lineHeight: 1.6, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
+                        {activeQuestion.explanation_vi}
+                      </div>
+                    )
+                  )}
+
+                  {/* Word Family / Evidence Hint */}
+                  {aiAnalysis?.word_family && aiAnalysis.word_family.length > 0 && (
+                    <div style={{ marginTop: '0.75rem', paddingTop: '0.65rem', borderTop: '1px solid var(--ds-border-subtle)', display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
+                      <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>Word Family:</span>
+                      {aiAnalysis.word_family.map((wf, i) => (
+                        <span
+                          key={i}
+                          style={{
+                            fontSize: '0.72rem',
+                            fontWeight: 700,
+                            padding: '2px 8px',
+                            borderRadius: '999px',
+                            backgroundColor: 'var(--ds-card)',
+                            border: '1px solid var(--ds-border)',
+                            color: 'var(--ds-text-secondary)',
+                          }}
+                        >
+                          {wf}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+          )}
+        </div>
+
+        {/* RIGHT STICKY 40-QUESTION PALETTE SIDEBAR (Desktop >= 1024px) */}
+        <aside className="gp-toeic-right-sidebar" style={{ position: 'sticky', top: isFocusMode ? '4.8rem' : '125px' }}>
+          <div className="toeic-card" style={{ padding: '1rem' }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.65rem' }}>
+              <span style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                Phiếu Câu Hỏi (40 Câu)
+              </span>
+              <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-accent)' }}>
+                {scoreSummary.answered}/40
+              </span>
+            </div>
+
+            {/* Filter Pills */}
+            <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
+              {[
+                { id: 'all', label: 'Tất cả' },
+                { id: 'unanswered', label: 'Chưa làm' },
+                { id: 'flagged', label: `Cờ (${flaggedNums.length})` },
+                ...(submitted ? [{ id: 'wrong', label: 'Sai' }] : []),
+              ].map((f) => (
+                <button
+                  key={f.id}
+                  type="button"
+                  onClick={() => setPaletteFilter(f.id)}
+                  style={{
+                    padding: '3px 8px',
+                    borderRadius: '999px',
+                    fontSize: '0.7rem',
+                    fontWeight: 700,
+                    cursor: 'pointer',
+                    border: `1px solid ${paletteFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                    backgroundColor: paletteFilter === f.id ? 'var(--ds-accent-bg)' : 'transparent',
+                    color: paletteFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-text-muted)',
+                  }}
+                >
+                  {f.label}
+                </button>
+              ))}
+            </div>
+
+            {/* 6 GDPT 2018 Section Groups */}
+            <div className="gp-right-palette-scroll" style={{ maxHeight: 'calc(100vh - 280px)', overflowY: 'auto', paddingRight: '2px' }}>
+              {THPT_SECTION_GROUPS.map((grp) => {
+                const grpQs = questions.filter(
+                  (q) => q.number >= grp.range[0] && q.number <= grp.range[1]
+                );
+                const visibleQs = grpQs.filter((q) => {
+                  if (paletteFilter === 'unanswered') return !userAnswers[q.number];
+                  if (paletteFilter === 'flagged') return flaggedNums.includes(q.number);
+                  if (paletteFilter === 'wrong') return userAnswers[q.number] !== q.correct_answer;
+                  return true;
+                });
+                if (visibleQs.length === 0) return null;
+
+                return (
+                  <div key={grp.id} style={{ marginBottom: '0.75rem' }}>
+                    <div style={{ fontSize: '0.68rem', fontWeight: 800, color: 'var(--ds-text-muted)', marginBottom: '0.35rem' }}>
+                      {grp.title}
+                    </div>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: '5px' }}>
+                      {visibleQs.map((q) => {
+                        const qIdx = questions.findIndex((item) => item.number === q.number);
+                        const ans = userAnswers[q.number];
+                        const isCur = qIdx === activeIndex;
+                        const flag = flaggedNums.includes(q.number);
+                        const revealed = submitted || (sessionMode === 'practice' && Boolean(ans));
+                        const right = ans && ans === q.correct_answer;
+
+                        let bg = 'var(--ds-bg-elevated)';
+                        let color = 'var(--ds-text-secondary)';
+                        let border = 'var(--ds-border)';
+
+                        if (revealed) {
+                          if (right) {
+                            bg = 'var(--ds-success-bg)';
+                            color = 'var(--ds-success)';
+                            border = 'var(--ds-success-border)';
+                          } else if (ans) {
+                            bg = 'var(--ds-danger-bg)';
+                            color = 'var(--ds-danger)';
+                            border = 'var(--ds-danger-border)';
+                          }
+                        } else if (ans) {
+                          bg = 'var(--ds-accent-bg)';
+                          color = 'var(--ds-accent)';
+                          border = 'var(--ds-accent-border)';
+                        }
+
+                        if (isCur) {
+                          border = 'var(--ds-btn-primary)';
+                        }
+
+                        return (
+                          <button
+                            key={q.number}
+                            type="button"
+                            onClick={() => setActiveIndex(qIdx)}
+                            style={{
+                              position: 'relative',
+                              height: '32px',
+                              borderRadius: '7px',
+                              fontSize: '0.76rem',
+                              fontWeight: 800,
+                              cursor: 'pointer',
+                              backgroundColor: bg,
+                              color,
+                              border: `${isCur ? '2px' : '1px'} solid ${border}`,
+                            }}
+                          >
+                            {q.number}
+                            {flag && (
+                              <span
+                                style={{
+                                  position: 'absolute',
+                                  top: '2px',
+                                  right: '2px',
+                                  width: '6px',
+                                  height: '6px',
+                                  borderRadius: '999px',
+                                  backgroundColor: 'var(--ds-warning)',
+                                }}
+                              />
+                            )}
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      {/* MOBILE BOTTOM THUMB BAR (< 1024px) */}
+      <div
+        className="gp-toeic-mobile-thumb-bar"
+        style={{
+          display: 'none',
+          position: 'fixed',
+          bottom: 0,
+          left: 0,
+          right: 0,
+          zIndex: 45,
+          padding: '0.6rem 0.85rem',
+          backgroundColor: 'var(--ds-card)',
+          borderTop: '1px solid var(--ds-border)',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '0.5rem',
+        }}
+      >
+        <ToeicButton
+          variant="secondary"
+          size="sm"
+          disabled={activeIndex === 0}
+          onClick={() => setActiveIndex((i) => Math.max(0, i - 1))}
+        >
+          &larr; Trước
+        </ToeicButton>
+        <button
+          type="button"
+          onClick={() => setMobilePaletteOpen((v) => !v)}
+          style={{
+            padding: '6px 12px',
+            borderRadius: '8px',
+            border: '1px solid var(--ds-accent-border)',
+            backgroundColor: 'var(--ds-accent-bg)',
+            color: 'var(--ds-accent)',
+            fontSize: '0.78rem',
+            fontWeight: 800,
+            cursor: 'pointer',
+          }}
+        >
+          Câu {activeQuestion?.number}/40 ({scoreSummary.answered} đã chọn)
+        </button>
+        <ToeicButton
+          variant="primary"
+          size="sm"
+          disabled={activeIndex >= questions.length - 1}
+          onClick={() => setActiveIndex((i) => Math.min(questions.length - 1, i + 1))}
+        >
+          Tiếp &rarr;
+        </ToeicButton>
+      </div>
+
+      {/* MOBILE PALETTE DRAWER */}
+      {mobilePaletteOpen && (
+        <div
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 60,
+            backgroundColor: 'rgba(0,0,0,0.55)',
+            display: 'flex',
+            alignItems: 'flex-end',
+          }}
+          onClick={() => setMobilePaletteOpen(false)}
+        >
+          <div
+            className="toeic-card"
+            style={{
+              width: '100%',
+              maxHeight: '72vh',
+              overflowY: 'auto',
+              borderRadius: '16px 16px 0 0',
+              padding: '1rem',
+            }}
+            onClick={(e) => e.stopPropagation()}
+          >
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
+              <strong style={{ fontSize: '0.9rem' }}>Chọn nhanh câu hỏi (40 câu)</strong>
+              <button
+                type="button"
+                onClick={() => setMobilePaletteOpen(false)}
+                style={{ border: 'none', background: 'transparent', color: 'var(--ds-text-muted)', fontWeight: 800, cursor: 'pointer' }}
+              >
+                Đóng ✕
+              </button>
+            </div>
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(8, minmax(0, 1fr))', gap: '6px' }}>
+              {questions.map((q, idx) => {
+                const ans = userAnswers[q.number];
+                const isCur = idx === activeIndex;
+                return (
+                  <button
+                    key={q.number}
+                    type="button"
+                    onClick={() => {
+                      setActiveIndex(idx);
+                      setMobilePaletteOpen(false);
+                    }}
+                    style={{
+                      height: '34px',
+                      borderRadius: '7px',
+                      fontSize: '0.78rem',
+                      fontWeight: 800,
+                      border: `1.5px solid ${isCur ? 'var(--ds-btn-primary)' : ans ? 'var(--ds-accent-border)' : 'var(--ds-border)'}`,
+                      backgroundColor: ans ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                      color: ans ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                    }}
+                  >
+                    {q.number}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* CONFIRM SUBMIT MODAL */}
+      {showConfirmSubmit && (
+        <div
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 70,
+            backgroundColor: 'rgba(0,0,0,0.55)',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: '1rem',
+          }}
+        >
+          <div className="toeic-card" style={{ maxWidth: '420px', width: '100%', padding: '1.35rem' }}>
+            <h3 style={{ margin: '0 0 0.5rem 0', fontSize: '1.05rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+              Xác nhận nộp bài thi THPT?
+            </h3>
+            <p style={{ margin: '0 0 1rem 0', fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55 }}>
+              Bạn đã trả lời <strong>{scoreSummary.answered}/{scoreSummary.total}</strong> câu.
+              {scoreSummary.unanswered > 0
+                ? ` Còn ${scoreSummary.unanswered} câu chưa chọn đáp án.`
+                : ' Bạn đã hoàn thành toàn bộ 40 câu!'}
+            </p>
+            <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
+              <ToeicButton variant="secondary" size="sm" onClick={() => setShowConfirmSubmit(false)}>
+                Làm tiếp
+              </ToeicButton>
+              <ToeicButton variant="primary" size="sm" onClick={handleFinalizeSubmit}>
+                Nộp bài &amp; Chấm điểm
+              </ToeicButton>
+            </div>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+}

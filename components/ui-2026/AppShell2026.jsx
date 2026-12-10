@@ -31,11 +31,17 @@ export const HUB_ITEMS = [
     icon: "hub-practice",
     subViews: ["quiz", "mistakes"],
   },
-    {
+  {
     id: "toeic",
     label: "TOEIC AI",
     mobileLabel: "TOEIC",
     icon: "tool-diag",
+  },
+  {
+    id: "thpt",
+    label: "Thi THPT",
+    mobileLabel: "THPT",
+    icon: "hub-thpt",
   },
   {
     id: "game",
@@ -52,6 +58,7 @@ export default function AppShell2026({
   activeView,
   onSelectView,
   toeicSubView,
+  thptSubView,
   currentUser,
   userTracker,
   savedMistakesCount = 0,
@@ -101,6 +108,12 @@ export default function AppShell2026({
       }
       return;
     }
+    if (hubId === "thpt") {
+      if (router.pathname !== "/thpt") {
+        router.push("/thpt");
+      }
+      return;
+    }
     if (hubId === "quiz" && onStartQuizIfEmpty) {
       onStartQuizIfEmpty();
     }
@@ -110,11 +123,12 @@ export default function AppShell2026({
   };
 
   const isAdmin = !effectiveUser?.isGuest && effectiveUser?.role === "ADMIN";
-  const inStudyOrDiagnostic = (activeView === "study" || activeView === "diagnostic") && activeView !== "toeic";
-  const inQuizOrMistakes = (activeView === "quiz" || activeView === "mistakes") && activeView !== "toeic";
+  const inStudyOrDiagnostic = (activeView === "study" || activeView === "diagnostic") && activeView !== "toeic" && activeView !== "thpt";
+  const inQuizOrMistakes = (activeView === "quiz" || activeView === "mistakes") && activeView !== "toeic" && activeView !== "thpt";
   const inToeic = activeView === "toeic";
+  const inThpt = activeView === "thpt";
 
-  // Determine current active TOEIC sub-view
+  // Determine current active TOEIC & THPT sub-view
   const currentPath = router.pathname || (typeof window !== "undefined" ? window.location.pathname : "");
   const activeToeicSub = toeicSubView || (
     currentPath.startsWith("/toeic/diagnostic") ? "diagnostic" :
@@ -122,6 +136,12 @@ export default function AppShell2026({
     currentPath.startsWith("/toeic/tests") ? "tests" :
     currentPath.startsWith("/toeic/dictation") ? "dictation" :
     (currentPath.startsWith("/toeic/mistakes") || currentPath.startsWith("/toeic/flashcards")) ? "srs" :
+    "hub"
+  );
+  const activeThptSub = thptSubView || (
+    currentPath.startsWith("/thpt/tests") ? "tests" :
+    currentPath.startsWith("/thpt/practice") ? "practice" :
+    currentPath.startsWith("/thpt/flashcards") ? "flashcards" :
     "hub"
   );
 
@@ -593,6 +613,53 @@ export default function AppShell2026({
         </div>
       )}
 
+      {inThpt && (
+        <div className="ge-subnav-bar" data-no-dict="true">
+          <div className="ge-subnav-pills" role="tablist" aria-label="Phân khu Thi THPT Quốc Gia">
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeThptSub === "hub"}
+              onClick={() => handleToeicNav("/thpt")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "hub" ? "is-active" : ""}`}
+            >
+              <KitIcon name="home" size={15} />
+              <span>Trung tâm THPT</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeThptSub === "tests"}
+              onClick={() => handleToeicNav("/thpt#kho-de")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "tests" ? "is-active" : ""}`}
+            >
+              <KitIcon name="books" size={15} />
+              <span>81 Đề Thi Thử</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeThptSub === "practice"}
+              onClick={() => handleToeicNav("/thpt/practice/arrangement")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "practice" ? "is-active" : ""}`}
+            >
+              <KitIcon name="target" size={15} />
+              <span>6 Dạng Bài GDPT 2018</span>
+            </button>
+            <button
+              type="button"
+              role="tab"
+              aria-selected={activeThptSub === "flashcards"}
+              onClick={() => handleToeicNav("/thpt/flashcards")}
+              className={`ge-subnav-btn ds-focusable ${activeThptSub === "flashcards" ? "is-active" : ""}`}
+            >
+              <KitIcon name="refresh" size={15} />
+              <span>Từ Vựng THPT FSRS</span>
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* 3. Mobile/Tablet Sticky Chapter Bar (only in Study Mode < 1024px) */}
       {activeView === "study" && (
         <div className="ge-mobile-chapter-bar" data-no-dict="true">
@@ -683,6 +750,12 @@ export default function AppShell2026({
               <button type="button" onClick={() => handleToeicNav("/toeic/new-2027")} className="ge-brand-footer-link">
                 New TOEIC 2027
               </button>
+              <button type="button" onClick={() => handleToeicNav("/thpt")} className="ge-brand-footer-link">
+                Thi THPT Quốc Gia
+              </button>
+              <button type="button" onClick={() => handleToeicNav("/thpt/flashcards")} className="ge-brand-footer-link">
+                Từ Vựng THPT FSRS
+              </button>
               <button type="button" onClick={() => handleSelectHub("vip")} className="ge-brand-footer-link" style={{ color: "var(--ds-warning)", display: "inline-flex", alignItems: "center", gap: "4px" }}>
                 <KitIcon name="crown" size={13} />
                 <span>Mở khóa VIP</span>
@@ -701,7 +774,7 @@ export default function AppShell2026({
               </a>
             </div>
             <div style={{ fontSize: "0.72rem", color: "var(--ds-text-muted)", display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
-              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 40 Đề TOEIC 2026 &amp; New TOEIC 2027</span>
+              <span className="ge-mobile-hide">12 Chuyên đề • 2.939 câu Ngữ pháp • 40 Đề TOEIC • 81 Đề Thi THPT Quốc Gia</span>
               <span className="ge-mobile-hide">•</span>
               <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
                 Zalo Admin

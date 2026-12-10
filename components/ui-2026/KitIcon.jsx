@@ -115,6 +115,15 @@ export function KitIcon({ name, size = 18, color, className = "", style = {} }) 
           <path d="m9 12 2 2 4-4" stroke="var(--ds-danger)" strokeWidth="2" />
         </svg>
       );
+    case "hub-thpt":
+    case "graduation":
+      return (
+        <svg {...common}>
+          <path d="M22 10 12 5 2 10l10 5 10-5Z" fill="var(--ds-accent-bg)" stroke="var(--ds-accent)" />
+          <path d="M6 12v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5" stroke="var(--ds-accent)" />
+          <path d="M22 10v6" stroke="var(--ds-success)" strokeWidth="2" />
+        </svg>
+      );
 
     /* ============================
      * 2. CORE TOOLS

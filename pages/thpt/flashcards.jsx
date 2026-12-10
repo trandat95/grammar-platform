@@ -1,0 +1,304 @@
+import React, { useState, useEffect, useMemo } from 'react';
+import Head from 'next/head';
+import { useRouter } from 'next/router';
+import AppShell2026 from '../../components/ui-2026/AppShell2026';
+import { KitIcon } from '../../components/ui-2026/KitIcon';
+import { ToeicBadge, ToeicButton } from '../../components/toeic/ui';
+import useGlobalAuth from '../../hooks/useGlobalAuth';
+import usePersistentTheme from '../../hooks/usePersistentTheme';
+import {
+  getThptFlashcardProgress,
+  reviewThptFlashcard,
+} from '../../lib/thpt/thpt-client-store';
+
+export default function ThptFlashcardsPage() {
+  const router = useRouter();
+  const { isLight, toggleTheme } = usePersistentTheme(true);
+  const globalAuth = useGlobalAuth();
+  const userId = globalAuth.currentUser?.id || 'guest';
+
+  const [data, setData] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [selectedModule, setSelectedModule] = useState('ALL');
+  const [cardIndex, setCardIndex] = useState(0);
+  const [flipped, setFlipped] = useState(false);
+  const [progressMap, setProgressMap] = useState({});
+
+  useEffect(() => {
+    setProgressMap(getThptFlashcardProgress(userId));
+  }, [userId]);
+
+  useEffect(() => {
+    let active = true;
+    fetch('/data/thpt/thpt_flashcards_lite.json')
+      .then((res) => res.json())
+      .then((json) => {
+        if (active) setData(json);
+      })
+      .catch(() => {})
+      .finally(() => {
+        if (active) setLoading(false);
+      });
+    return () => {
+      active = false;
+    };
+  }, []);
+
+  const cards = useMemo(() => {
+    const all = data?.items || [];
+    if (selectedModule === 'ALL') return all;
+    return all.filter((c) => c.module_id === selectedModule);
+  }, [data, selectedModule]);
+
+  const currentCard = cards[cardIndex] || null;
+  const masteredCount = useMemo(
+    () => Object.values(progressMap).filter((p) => p?.mastered).length,
+    [progressMap]
+  );
+
+  const handleRate = (rating) => {
+    if (!currentCard) return;
+    const next = reviewThptFlashcard(currentCard.code, rating, userId);
+    setProgressMap({ ...next });
+    setFlipped(false);
+    setCardIndex((prev) => (prev + 1 >= cards.length ? 0 : prev + 1));
+  };
+
+  const handleSelectView = (view) => {
+    if (view === 'thpt') return router.push('/thpt');
+    if (view === 'toeic') return router.push('/toeic');
+    router.push(`/?view=${view}`);
+  };
+
+  return (
+    <>
+      <Head>
+        <title>703 Từ Vựng THPT Quốc Gia FSRS-4.5 | GrammarPro.io.vn</title>
+        <meta
+          name="description"
+          content="Học 703 từ vựng tiếng Anh THPT Quốc Gia tần suất cao chia theo 10 chủ đề SGK mới bằng thẻ đục lỗ thông minh FSRS-4.5."
+        />
+      </Head>
+
+      <AppShell2026
+        activeView="thpt"
+        thptSubView="flashcards"
+        onSelectView={handleSelectView}
+        isLight={isLight}
+        onToggleTheme={toggleTheme}
+        currentChapterTitle="Từ Vựng THPT FSRS-4.5"
+      >
+        <div className="toeic-page-wrap">
+          <div className="toeic-container" style={{ maxWidth: '880px' }}>
+            <div className="toeic-card" style={{ padding: '1.25rem', marginBottom: '1rem' }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.85rem' }}>
+                <div>
+                  <ToeicBadge variant="primary">Thuật toán FSRS-4.5 · Thẻ Đục Lỗ Ngữ Cảnh</ToeicBadge>
+                  <h1 style={{ fontSize: '1.28rem', fontWeight: 900, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
+                    Từ Vựng Trọng Tâm Thi THPT Quốc Gia
+                  </h1>
+                </div>
+                <div style={{ display: 'flex', gap: '0.5rem' }}>
+                  <ToeicBadge variant="success">Đã thuộc: {masteredCount}</ToeicBadge>
+                  <ToeicBadge variant="neutral">Tổng: {data?.total_words || 703} từ</ToeicBadge>
+                </div>
+              </div>
+
+              {/* 10 Thematic Module Chips */}
+              <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setSelectedModule('ALL');
+                    setCardIndex(0);
+                    setFlipped(false);
+                  }}
+                  style={{
+                    padding: '4px 10px',
+                    borderRadius: '999px',
+                    fontSize: '0.74rem',
+                    fontWeight: 800,
+                    cursor: 'pointer',
+                    border: `1px solid ${selectedModule === 'ALL' ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                    backgroundColor: selectedModule === 'ALL' ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                    color: selectedModule === 'ALL' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                  }}
+                >
+                  Tất cả ({data?.total_words || 703})
+                </button>
+                {(data?.modules || []).map((m) => (
+                  <button
+                    key={m.module_id}
+                    type="button"
+                    onClick={() => {
+                      setSelectedModule(m.module_id);
+                      setCardIndex(0);
+                      setFlipped(false);
+                    }}
+                    style={{
+                      padding: '4px 10px',
+                      borderRadius: '999px',
+                      fontSize: '0.74rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                      border: `1px solid ${selectedModule === m.module_id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: selectedModule === m.module_id ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                      color: selectedModule === m.module_id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                    }}
+                  >
+                    {m.name_vi} ({m.word_count})
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            {loading ? (
+              <div className="toeic-card" style={{ padding: '2.5rem', textAlign: 'center', color: 'var(--ds-text-muted)' }}>
+                Đang tải bộ 703 thẻ từ vựng THPT...
+              </div>
+            ) : !currentCard ? (
+              <div className="toeic-card" style={{ padding: '2rem', textAlign: 'center', color: 'var(--ds-text-muted)' }}>
+                Không có thẻ nào trong chủ đề này.
+              </div>
+            ) : (
+              <div className="toeic-card" style={{ padding: '1.65rem', textAlign: 'center' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  <ToeicBadge variant="neutral">
+                    Thẻ {cardIndex + 1} / {cards.length} · {currentCard.module_name_vi}
+                  </ToeicBadge>
+                  <div style={{ display: 'flex', gap: '0.4rem' }}>
+                    {currentCard.cefr_level && <ToeicBadge variant="primary">CEFR {currentCard.cefr_level}</ToeicBadge>}
+                    {currentCard.thpt_score_band && <ToeicBadge variant="warning">Band {currentCard.thpt_score_band}</ToeicBadge>}
+                  </div>
+                </div>
+
+                {/* Front: Cloze Sentence + Hint */}
+                <div
+                  onClick={() => setFlipped((v) => !v)}
+                  style={{
+                    cursor: 'pointer',
+                    padding: '1.75rem 1.25rem',
+                    borderRadius: '14px',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    border: '1.5px solid var(--ds-border)',
+                    marginBottom: '1.25rem',
+                    minHeight: '210px',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    gap: '0.75rem',
+                  }}
+                >
+                  {!flipped ? (
+                    <>
+                      <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
+                        Điền từ vào ngữ cảnh ({currentCard.part_of_speech || 'vocab'})
+                      </span>
+                      <p style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: 0, maxWidth: '640px' }}>
+                        {currentCard.cloze_sentence_en || currentCard.word}
+                      </p>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                        <KitIcon name="refresh" size={14} />
+                        <span>Chạm vào thẻ để lật xem từ vựng &amp; nghĩa</span>
+                      </span>
+                    </>
+                  ) : (
+                    <>
+                      <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                        {currentCard.word}
+                      </div>
+                      <div style={{ fontSize: '0.88rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                        ({currentCard.part_of_speech}) {currentCard.ipa_us}
+                      </div>
+                      <div style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--ds-success)' }}>
+                        {currentCard.meaning_vi}
+                      </div>
+                      <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0.35rem 0 0', maxWidth: '640px' }}>
+                        {currentCard.example_en}
+                      </p>
+                    </>
+                  )}
+                </div>
+
+                {/* Controls */}
+                {!flipped ? (
+                  <ToeicButton variant="primary" onClick={() => setFlipped(true)}>
+                    Lật thẻ xem đáp án
+                  </ToeicButton>
+                ) : (
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: '0.5rem' }}>
+                    <button
+                      type="button"
+                      onClick={() => handleRate(1)}
+                      style={{
+                        padding: '0.65rem 0.4rem',
+                        borderRadius: '10px',
+                        border: '1.5px solid var(--ds-danger-border)',
+                        backgroundColor: 'var(--ds-danger-bg)',
+                        color: 'var(--ds-danger)',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Quên (15p)
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleRate(2)}
+                      style={{
+                        padding: '0.65rem 0.4rem',
+                        borderRadius: '10px',
+                        border: '1.5px solid var(--ds-warning-border)',
+                        backgroundColor: 'var(--ds-warning-bg)',
+                        color: 'var(--ds-warning)',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Khó (1 ngày)
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleRate(3)}
+                      style={{
+                        padding: '0.65rem 0.4rem',
+                        borderRadius: '10px',
+                        border: '1.5px solid var(--ds-accent-border)',
+                        backgroundColor: 'var(--ds-accent-bg)',
+                        color: 'var(--ds-accent)',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Tốt (3 ngày)
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => handleRate(4)}
+                      style={{
+                        padding: '0.65rem 0.4rem',
+                        borderRadius: '10px',
+                        border: '1.5px solid var(--ds-success-border)',
+                        backgroundColor: 'var(--ds-success-bg)',
+                        color: 'var(--ds-success)',
+                        fontWeight: 800,
+                        fontSize: '0.8rem',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Dễ (4+ ngày)
+                    </button>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        </div>
+      </AppShell2026>
+    </>
+  );
+}

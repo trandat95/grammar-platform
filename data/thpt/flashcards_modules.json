@@ -1,0 +1,85 @@
+{
+  "total_words": 703,
+  "modules": [
+    {
+      "module_id": "M01_ENVIRONMENT",
+      "slug": "moi-truong-song-xanh",
+      "name_vi": "Môi trường & Sống xanh",
+      "name_en": "Environment & Green Living",
+      "word_count": 12,
+      "color_hex": "#10b981"
+    },
+    {
+      "module_id": "M02_TECH_AI",
+      "slug": "cong-nghe-ai-chuyen-doi-so",
+      "name_vi": "Công nghệ, AI & Chuyển đổi số",
+      "name_en": "Technology, AI & Digital World",
+      "word_count": 53,
+      "color_hex": "#6366f1"
+    },
+    {
+      "module_id": "M03_EDUCATION_CAREER",
+      "slug": "giao-duc-ky-nang-nghe-nghiep",
+      "name_vi": "Giáo dục, Kỹ năng & Nghề nghiệp",
+      "name_en": "Education, Skills & Careers",
+      "word_count": 3,
+      "color_hex": "#3b82f6"
+    },
+    {
+      "module_id": "M04_URBAN_SOCIETY",
+      "slug": "do-thi-hoa-xa-hoi-hien-dai",
+      "name_vi": "Đô thị hóa & Xã hội Hiện đại",
+      "name_en": "Urbanization & Modern Society",
+      "word_count": 3,
+      "color_hex": "#f59e0b"
+    },
+    {
+      "module_id": "M05_HEALTH_WELLBEING",
+      "slug": "suc-khoe-tam-ly-loi-song",
+      "name_vi": "Sức khỏe, Tâm lý & Lối sống",
+      "name_en": "Health, Mental Wellbeing & Lifestyle",
+      "word_count": 7,
+      "color_hex": "#ec4899"
+    },
+    {
+      "module_id": "M06_CULTURE_HERITAGE",
+      "slug": "van-hoa-di-san-toan-cau-hoa",
+      "name_vi": "Văn hóa, Di sản & Toàn cầu hóa",
+      "name_en": "Culture, Heritage & Globalization",
+      "word_count": 9,
+      "color_hex": "#8b5cf6"
+    },
+    {
+      "module_id": "M07_MEDIA_COMM",
+      "slug": "truyen-thong-bao-chi-giao-tiep",
+      "name_vi": "Truyền thông, Báo chí & Giao tiếp",
+      "name_en": "Media, Journalism & Communication",
+      "word_count": 2,
+      "color_hex": "#06b6d4"
+    },
+    {
+      "module_id": "M08_ECONOMY_WORK",
+      "slug": "kinh-te-tai-chinh-tuong-lai-viec-lam",
+      "name_vi": "Kinh tế, Tài chính & Tương lai Việc làm",
+      "name_en": "Economy, Finance & Future of Work",
+      "word_count": 3,
+      "color_hex": "#14b8a6"
+    },
+    {
+      "module_id": "M09_SCIENCE_INNOVATION",
+      "slug": "khoa-hoc-vu-tru-doi-moi-sang-tao",
+      "name_vi": "Khoa học, Vũ trụ & Đổi mới Sáng tạo",
+      "name_en": "Science, Space & Innovation",
+      "word_count": 5,
+      "color_hex": "#0ea5e9"
+    },
+    {
+      "module_id": "M10_CORE_ACADEMIC",
+      "slug": "tu-vung-hoc-thuat-phrasal-verbs-loi-thpt",
+      "name_vi": "Từ vựng Học thuật & Phrasal Verbs Lõi THPT",
+      "name_en": "Core Academic Vocab & Phrasal Verbs",
+      "word_count": 606,
+      "color_hex": "#4f46e5"
+    }
+  ]
+}

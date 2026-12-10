@@ -3090,6 +3090,18 @@ lib/toeic/data-science/
 
 ---
 
+## 🎓 11.7. PHASE 11: PHÂN KHU THI THPT QUỐC GIA TIẾNG ANH GDPT 2018 (`THPT-2026-ENGINE-V1`)
+
+> **Mục tiêu cốt lõi:** Mở rộng GrammarPro thêm phân khu **Thi THPT Quốc Gia** ngang hàng với **TOEIC AI** để phục vụ học sinh lớp 10–12 ôn thi tốt nghiệp THPT theo cấu trúc **GDPT 2018 mới (40 câu · 50 phút · thang 10.0)** — vận hành bằng kiến trúc Lazy-Load JSON chuẩn Phase 7 Bundle Diet (`First Load JS <= 220 kB`).
+
+| Milestone | Phạm vi & Hạng mục kỹ thuật | Tiêu chuẩn nghiệm thu (Acceptance Criteria) | Trạng thái |
+| :--- | :--- | :--- | :---: |
+| **`T11.1`** | **Chuẩn hóa Kho 81 Đề Thi THPT Chuẩn GDPT 2018 + 20 Đề Độc Quyền 2027 Song Ngữ:** Số hóa & chuẩn hóa 61 đề Sở/Trường 2025–2026 (40/40 đáp án) + biên soạn mới 20 đề độc quyền `gp-thpt-2027-01..20` đạt kiểm định 4 tầng (0 lỗi chính tả, 100% blind-solve đồng thuận, 100% evidence grounding, 0 đạo văn) kèm dịch song ngữ `translation_vi` cho toàn bộ 100/100 bài đọc. | 81 file JSON lazy-load tại `public/data/thpt/exams/` + `data/thpt/exams_index.json`; 20/20 đề độc quyền có đủ 5/5 đoạn dịch song ngữ khớp đoạn văn gốc. | `[x]` |
+| **`T11.2`** | **6 Gói Luyện Dạng Bài GDPT 2018 (739 Câu) & 703 Flashcards FSRS-4.5:** Tách 6 Micro-Drill Packs (`arrangement`, `sentence-insertion`, `grammar-cloze`, `collocation-phrasal`, `clause-insertion`, `paraphrase-inference`) và 703 từ vựng trọng tâm chia 10 chủ đề SGK mới (thẻ đục lỗ FSRS-4.5). | 6 gói tại `public/data/thpt/drills/` + `public/data/thpt/thpt_flashcards_lite.json`; hoạt động mượt trên `/thpt/practice/[drillId]` và `/thpt/flashcards`. | `[x]` |
+| **`T11.3`** | **Điều hướng `Thi THPT` ngang hàng `TOEIC AI` & Phòng Thi Focus 50 Phút (`ThptExamStudio`):** Gắn tab `Thi THPT` vào `AppShell2026` (Header, Mobile Bottom Nav, THPT Sub-Nav Bar, Footer) & `PublicSeoLayout`; xây dựng `/thpt` (Hub + Bộ lọc 81 đề), `/thpt/tests/[slug]` (Chế độ Phòng Thi Focus 50 phút thang 10.0 + Chế độ Luyện tập giải thích 5 tầng + Dịch song ngữ + Bôi vàng dẫn chứng + Bảng 40 câu 6 nhóm kỹ năng + Phím tắt A–D/←/→/F). | `next build` xanh 0 lỗi (`302/302` trang); `/thpt` `216 kB` & `/thpt/tests/[slug]` `220 kB` First Load JS; đồng bộ Light/Dark theme & Vercel Production `READY`. | `[x]` |
+
+---
+
 ## 📋 12. NGUYÊN TẮC VẬN HÀNH DÀNH CHO AGENT / DEVELOPER (OPERATIONAL PROTOCOL)
 
 1. **Đọc tài liệu này đầu tiên:** Trong mọi lượt tương tác phát triển mới, agent phải đọc `ROADMAP_AND_ARCHITECTURE.md` để nắm đúng bối cảnh, kiến trúc và mục tiêu kế tiếp.

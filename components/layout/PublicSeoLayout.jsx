@@ -9,6 +9,7 @@ const SEO_NAV_LINKS = [
   { href: "/tu-vung-toeic", label: "Từ vựng" },
   { href: "/phan-biet", label: "Phân biệt từ" },
   { href: "/de-thi-toeic", label: "Đề TOEIC" },
+  { href: "/thpt", label: "Thi THPT" },
   { href: "/cong-cu/phan-tich-cau", label: "Bóc tách câu" },
   { href: "/bai-viet", label: "Bài viết" },
 ];

@@ -1,0 +1,56 @@
+[
+  {
+    "id": "arrangement",
+    "title_vi": "Luyện Sắp xếp Hội thoại, Thư & Đoạn văn",
+    "subtitle_vi": "5 câu/đề chuẩn GDPT 2018 · Hội thoại 3–5 lượt, Thư & Đoạn nghị luận",
+    "radar_group": "T3_DISCOURSE_ARR",
+    "target_time_min": 8,
+    "total_questions": 120,
+    "json_path": "/data/thpt/drills/arrangement.json"
+  },
+  {
+    "id": "sentence-insertion",
+    "title_vi": "Luyện Chèn câu [I][II][III][IV] (Săn 9+)",
+    "subtitle_vi": "Dạng phân hóa điểm cao nhất trong bài đọc hiểu 10 câu",
+    "radar_group": "T6_READING_INFER",
+    "target_time_min": 10,
+    "total_questions": 79,
+    "json_path": "/data/thpt/drills/sentence-insertion.json"
+  },
+  {
+    "id": "grammar-cloze",
+    "title_vi": "Luyện Ngữ pháp Cloze 6 Dạng Lõi",
+    "subtitle_vi": "Word Form, Word Order, Rút gọn MĐQH, Giới từ, Lượng từ, Liên từ",
+    "radar_group": "T1_GRAMMAR_STRUCT",
+    "target_time_min": 8,
+    "total_questions": 150,
+    "json_path": "/data/thpt/drills/grammar-cloze.json"
+  },
+  {
+    "id": "collocation-phrasal",
+    "title_vi": "Luyện Phrasal Verbs & Collocations THPT",
+    "subtitle_vi": "Cụm động từ, cụm cố định & từ vựng ngữ cảnh hay ra nhất",
+    "radar_group": "T2_VOCAB_COLLOC",
+    "target_time_min": 8,
+    "total_questions": 150,
+    "json_path": "/data/thpt/drills/collocation-phrasal.json"
+  },
+  {
+    "id": "clause-insertion",
+    "title_vi": "Luyện Điền Mệnh đề vào Đoạn văn (5 Câu)",
+    "subtitle_vi": "Câu bị động, MĐQH, Phân từ đồng chủ ngữ & Cấu trúc song song",
+    "radar_group": "T4_CLOZE_LOGIC",
+    "target_time_min": 10,
+    "total_questions": 120,
+    "json_path": "/data/thpt/drills/clause-insertion.json"
+  },
+  {
+    "id": "paraphrase-inference",
+    "title_vi": "Luyện Paraphrase & Suy luận Đọc hiểu (8.5–10)",
+    "subtitle_vi": "Diễn đạt lại câu gạch chân, Tóm tắt & Suy luận học thuật",
+    "radar_group": "T5_READING_FACT",
+    "target_time_min": 12,
+    "total_questions": 120,
+    "json_path": "/data/thpt/drills/paraphrase-inference.json"
+  }
+]
