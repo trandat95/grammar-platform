@@ -95,7 +95,7 @@ export default function ThptMicroDrillPage() {
   return (
     <>
       <Head>
-        <title>{activeMeta?.title_vi || 'Luyện 6 Dạng Bài GDPT 2018'} | Thi THPT — GrammarPro.io.vn</title>
+        <title>{activeMeta?.title_vi || 'Luyện 6 Dạng Bài Chuẩn 2026'} | Thi THPT — GrammarPro.io.vn</title>
         <meta
           name="description"
           content={`Luyện tập chuyên sâu ${activeMeta?.title_vi || 'dạng bài THPT Quốc Gia'} theo từng chặng 10 câu, chấm điểm tức thì và lời giải chi tiết 5 tầng.`}
@@ -108,7 +108,7 @@ export default function ThptMicroDrillPage() {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="Luyện 6 Dạng Bài GDPT 2018"
+        currentChapterTitle="Luyện 6 Dạng Bài Chuẩn 2026"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: '980px' }}>

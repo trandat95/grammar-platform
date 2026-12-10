@@ -107,7 +107,7 @@ export default function ThptHubPage() {
     {
       id: 'exclusive',
       title: '20 Đề Độc Quyền 2027 (Song Ngữ)',
-      desc: 'Biên soạn mới 100% chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút), tích hợp dịch song ngữ 100/100 bài đọc và lời giải chi tiết 5 bước.',
+      desc: 'Biên soạn mới 100% chuẩn cấu trúc mới 2026 (40 câu · 50 phút), tích hợp dịch song ngữ 100/100 bài đọc và lời giải chi tiết 5 bước.',
       badge: `${exclusiveCount} Đề · 800 Câu · Song ngữ`,
       badgeVariant: 'primary',
       cta: 'Thi Đề Độc Quyền',
@@ -122,7 +122,7 @@ export default function ThptHubPage() {
     },
     {
       id: 'drills',
-      title: 'Luyện 6 Dạng Bài GDPT 2018',
+      title: 'Luyện 6 Dạng Bài Chuẩn 2026',
       desc: 'Đánh trúng từng phần hay mất điểm: Sắp xếp hội thoại/đoạn văn, Chèn câu [I–IV], Đọc điền ngữ pháp, Cụm từ, Điền mệnh đề & Đọc hiểu.',
       badge: '6 Gói · 739 Câu Chọn Lọc',
       badgeVariant: 'success',
@@ -147,10 +147,10 @@ export default function ThptHubPage() {
   return (
     <>
       <Head>
-        <title>Thi THPT Quốc Gia Tiếng Anh 2027 — 81 Đề Chuẩn GDPT 2018 | GrammarPro.io.vn</title>
+        <title>Thi THPT Quốc Gia Tiếng Anh 2026–2027 — 81 Đề Chuẩn Mới 2026 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi nhắc ôn đúng lúc sắp quên."
+          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi nhắc ôn đúng lúc sắp quên."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt" />
       </Head>
@@ -187,7 +187,7 @@ export default function ThptHubPage() {
               >
                 <div style={{ maxWidth: '640px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
-                    <ToeicBadge variant="primary">Chuẩn Cấu Trúc GDPT 2018 · 40 Câu / 50 Phút</ToeicBadge>
+                    <ToeicBadge variant="primary">Chuẩn Cấu Trúc Mới 2026 · 40 Câu / 50 Phút</ToeicBadge>
                     <ToeicBadge variant="success">81 Đề Sẵn Sàng · 3.240 Câu Hỏi</ToeicBadge>
                   </div>
                   <h1
@@ -435,7 +435,7 @@ export default function ThptHubPage() {
                 className={`toeic-hub-tab-btn ${hubTab === 'drills' ? 'is-active' : ''}`}
               >
                 <KitIcon name="target" size={14} />
-                <span>6 Dạng Bài GDPT 2018</span>
+                <span>6 Dạng Bài Chuẩn 2026</span>
               </button>
               <button
                 type="button"
@@ -638,7 +638,7 @@ export default function ThptHubPage() {
               </div>
             )}
 
-            {/* TAB 2: 6 MICRO-DRILL PACKS (GDPT 2018) */}
+            {/* TAB 2: 6 MICRO-DRILL PACKS (2026) */}
             {hubTab === 'drills' && (
               <div className="toeic-grid-2" style={{ gap: '0.9rem' }}>
                 {drillsIndex.map((drill) => (

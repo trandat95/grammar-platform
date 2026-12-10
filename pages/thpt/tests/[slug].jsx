@@ -62,7 +62,7 @@ export default function ThptExamDetailPage() {
         <title>{pageTitle}</title>
         <meta
           name="description"
-          content={`Làm bài ${meta?.title || 'Đề thi thử THPT Quốc Gia tiếng Anh'} chuẩn cấu trúc GDPT 2018 (40 câu, 50 phút), chấm điểm thang 10.0 và xem giải thích chi tiết 5 tầng.`}
+          content={`Làm bài ${meta?.title || 'Đề thi thử THPT Quốc Gia tiếng Anh'} chuẩn cấu trúc mới 2026 (40 câu, 50 phút), chấm điểm thang 10.0 và xem giải thích chi tiết 5 tầng.`}
         />
       </Head>
 
@@ -79,7 +79,7 @@ export default function ThptExamDetailPage() {
             <div className="toeic-container" style={{ maxWidth: '820px', padding: '3rem 1rem', textAlign: 'center' }}>
               <div className="toeic-card" style={{ padding: '2rem' }}>
                 <p style={{ margin: 0, fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
-                  Đang tải đề thi chuẩn GDPT 2018 (40 câu · 5 bài đọc)...
+                  Đang tải đề thi chuẩn mới 2026 (40 câu · 5 bài đọc)...
                 </p>
               </div>
             </div>

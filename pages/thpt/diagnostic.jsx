@@ -185,7 +185,7 @@ export default function ThptDiagnosticPage() {
         <title>Đo Trình Độ Tiếng Anh THPT 15 Phút — Chấm Điểm Thang 10 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Làm bài kiểm tra nhanh 20 câu trong 15 phút phủ đủ 6 dạng bài thi THPT Quốc Gia chuẩn GDPT 2018. Nhận ngay điểm dự kiến thang 10.0 và lộ trình ôn thi cá nhân hóa."
+          content="Làm bài kiểm tra nhanh 20 câu trong 15 phút phủ đủ 6 dạng bài thi THPT Quốc Gia chuẩn 2026. Nhận ngay điểm dự kiến thang 10.0 và lộ trình ôn thi cá nhân hóa."
         />
       </Head>
 
@@ -537,7 +537,7 @@ export default function ThptDiagnosticPage() {
                       </div>
                     </div>
 
-                    {/* 6-Axis GDPT 2018 Breakdown */}
+                    {/* 6-Axis 2026 Breakdown */}
                     <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
                       {(resultObj.radar || []).map((axis) => (
                         <div
