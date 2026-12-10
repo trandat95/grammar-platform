@@ -71,7 +71,7 @@ function formatSubtypeVi(raw) {
  * - (N) ________ active/inactive cloze blanks
  * - [I] [II] [III] [IV] sentence insertion markers
  */
-function renderInlineTokens(text, activeBlankNum = null) {
+function renderInlineTokens(text, activeBlankNum = null, filledBlanksMap = null) {
   if (!text) return null;
   const tokenRegex = /(<u>[\s\S]*?<\/u>|\*\*[^*]+\*\*|\(\d{1,2}\)\s*_{2,}|\[(?:I|II|III|IV)\])/g;
   const parts = String(text).split(tokenRegex);
@@ -108,6 +108,33 @@ function renderInlineTokens(text, activeBlankNum = null) {
     if (blankMatch) {
       const num = Number(blankMatch[1]);
       const isActive = activeBlankNum === num;
+      const filled = filledBlanksMap && filledBlanksMap[num];
+
+      if (filled && filled.answerText) {
+        return (
+          <span
+            key={idx}
+            title={`Đáp án câu ${num}: ${filled.answerText}`}
+            style={{
+              display: 'inline',
+              padding: '1px 7px',
+              margin: '0 3px',
+              borderRadius: '6px',
+              fontWeight: 800,
+              backgroundColor: 'var(--ds-success-bg)',
+              color: 'var(--ds-success)',
+              border: `1.5px solid ${isActive ? 'var(--ds-success)' : 'var(--ds-success-border)'}`,
+              boxShadow: isActive ? '0 0 0 3px color-mix(in srgb, var(--ds-success) 20%, transparent)' : 'none',
+            }}
+          >
+            <span style={{ fontFamily: "'Google Sans Text', system-ui, sans-serif", fontSize: '0.78em', opacity: 0.85, marginRight: '3px' }}>
+              ({num})
+            </span>
+            {filled.answerText}
+          </span>
+        );
+      }
+
       return (
         <span
           key={idx}
@@ -273,8 +300,33 @@ export default function ThptExamStudio({
   const passageBlocks = useMemo(() => {
     if (!activePassage?.text) return [];
     const isFlyerOrNotice = passageSkin?.id === 'flyer' || passageSkin?.id === 'notice';
-    return parseThptPassageBlocks(activePassage.text, { isFlyerOrNotice });
+    const blocks = parseThptPassageBlocks(activePassage.text, { isFlyerOrNotice });
+    if (
+      blocks.length > 0 &&
+      blocks[0].kind === 'heading' &&
+      activePassage.title &&
+      blocks[0].text.trim().toLowerCase() === String(activePassage.title).trim().toLowerCase()
+    ) {
+      return blocks.slice(1);
+    }
+    return blocks;
   }, [activePassage, passageSkin]);
+
+  // Build map of revealed answers to fill directly into passage blanks (1)..(22)
+  const filledBlanksMap = useMemo(() => {
+    const map = {};
+    for (const q of questions) {
+      const ans = userAnswers[q.number];
+      const revealed = submitted || (sessionMode === 'practice' && Boolean(ans));
+      if (revealed && q.correct_answer && q.options?.[q.correct_answer]) {
+        map[q.number] = {
+          answerText: q.options[q.correct_answer],
+          isCorrect: ans === q.correct_answer,
+        };
+      }
+    }
+    return map;
+  }, [questions, userAnswers, submitted, sessionMode]);
 
   const translationParas = useMemo(
     () => splitTranslationParagraphs(activePassage?.translation_vi),
@@ -1516,7 +1568,7 @@ export default function ThptExamStudio({
                               display: 'inline-block',
                             }}
                           >
-                            {renderInlineTokens(blk.text, activeQuestion?.number)}
+                            {renderInlineTokens(blk.text, activeQuestion?.number, filledBlanksMap)}
                           </div>
                           {viMatch && (
                             <p
@@ -1561,7 +1613,7 @@ export default function ThptExamStudio({
                                     {item.label}
                                   </strong>
                                 )}
-                                {renderInlineTokens(item.text, activeQuestion?.number)}
+                                {renderInlineTokens(item.text, activeQuestion?.number, filledBlanksMap)}
                               </li>
                             ))}
                           </ul>
@@ -1628,7 +1680,7 @@ export default function ThptExamStudio({
                               {blk.label}
                             </strong>
                           )}
-                          {renderInlineTokens(blk.text, activeQuestion?.number)}
+                          {renderInlineTokens(blk.text, activeQuestion?.number, filledBlanksMap)}
                         </p>
 
                         {viMatch && (

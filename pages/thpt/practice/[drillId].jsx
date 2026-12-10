@@ -184,7 +184,7 @@ export default function ThptMicroDrillPage() {
                   </div>
                 </div>
 
-                {/* Passage Excerpt — Editorial Merriweather Paper Frame */}
+                {/* Passage Excerpt — Editorial Merriweather Paper Frame (Auto-fills answer on reveal) */}
                 {currentQ.passage_excerpt && (
                   <div
                     style={{
@@ -201,7 +201,38 @@ export default function ThptMicroDrillPage() {
                       whiteSpace: 'pre-line',
                     }}
                   >
-                    {currentQ.passage_excerpt}
+                    {(() => {
+                      const raw = String(currentQ.passage_excerpt);
+                      const ansText = currentQ.options?.[currentQ.correct_answer];
+                      if (!isRevealed || !ansText) return raw;
+                      const numPattern = new RegExp(`(\\(${currentQ.number}\\)\\s*_{2,}|_{3,})`, 'g');
+                      const chunks = raw.split(numPattern);
+                      if (chunks.length === 1) return raw;
+                      let filledOnce = false;
+                      return chunks.map((ch, idx) => {
+                        if (idx % 2 === 1 && !filledOnce) {
+                          filledOnce = true;
+                          return (
+                            <span
+                              key={idx}
+                              style={{
+                                display: 'inline',
+                                padding: '1px 7px',
+                                margin: '0 2px',
+                                borderRadius: '6px',
+                                fontWeight: 800,
+                                backgroundColor: 'var(--ds-success-bg)',
+                                color: 'var(--ds-success)',
+                                border: '1.5px solid var(--ds-success)',
+                              }}
+                            >
+                              ({currentQ.number}) {ansText}
+                            </span>
+                          );
+                        }
+                        return <React.Fragment key={idx}>{ch}</React.Fragment>;
+                      });
+                    })()}
                   </div>
                 )}
 

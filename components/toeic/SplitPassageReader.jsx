@@ -331,6 +331,39 @@ export default function SplitPassageReader({
         const isFocusedBlank = matchedQ && (matchedQ.id === activeQuestionId || matchedQ.id === activeQuestion?.id);
 
         if (matchedQ) {
+          const isBlankRevealed = isReviewMode || (examMode === 'practice' && Boolean(userAns));
+          const correctText = matchedQ.correct_answer ? matchedQ.options?.[matchedQ.correct_answer] : null;
+
+          if (isBlankRevealed && correctText) {
+            return (
+              <button
+                key={`${keyPrefix}-b-${i}`}
+                type="button"
+                onClick={() => onQuestionClick && onQuestionClick(matchedQ.id)}
+                title={`Đáp án câu #${qNum}: (${matchedQ.correct_answer}) ${correctText}`}
+                style={{
+                  display: 'inline',
+                  padding: '0.06rem 0.48rem',
+                  margin: '0 0.18rem',
+                  borderRadius: '6px',
+                  border: `1.5px solid ${isFocusedBlank ? 'var(--ds-success)' : 'var(--ds-success-border)'}`,
+                  backgroundColor: 'var(--ds-success-bg)',
+                  color: 'var(--ds-success)',
+                  fontSize: '0.94em',
+                  fontWeight: 800,
+                  cursor: 'pointer',
+                  lineHeight: 1.45,
+                  textAlign: 'left',
+                }}
+              >
+                <span style={{ fontFamily: 'var(--ds-font-sans, system-ui, sans-serif)', fontSize: '0.78em', opacity: 0.85, marginRight: '4px' }}>
+                  ({qNum})
+                </span>
+                <span>{correctText}</span>
+              </button>
+            );
+          }
+
           return (
             <button
               key={`${keyPrefix}-b-${i}`}
