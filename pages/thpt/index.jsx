@@ -8,6 +8,8 @@ import { SectionCardWatermark } from '../../components/ui-2026/EditorialArtwork'
 import { ToeicBadge, ToeicButton } from '../../components/toeic/ui';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../hooks/usePersistentTheme';
+import useToeicEntitlement from '../../hooks/useToeicEntitlement';
+import { isThptExamFree } from '../../lib/thpt/thpt-access-policy';
 import examsIndex from '../../data/thpt/exams_index.json';
 import drillsIndex from '../../data/thpt/drills_index.json';
 import flashcardsMeta from '../../data/thpt/flashcards_modules.json';
@@ -35,6 +37,7 @@ export default function ThptHubPage() {
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const globalAuth = useGlobalAuth();
   const userId = globalAuth.currentUser?.id || 'guest';
+  const { isVip } = useToeicEntitlement();
 
   const [targetScore, setTargetScore] = useState(8.0);
   const [summary, setSummary] = useState({
@@ -634,6 +637,7 @@ export default function ThptHubPage() {
                     {filteredExams.slice(0, visibleCount).map((exam) => {
                       const bestAttempt = summary.bySlug[exam.slug];
                       const cv = getExamCardView(exam);
+                      const isLockedVip = !isVip && !isThptExamFree(exam, examsIndex);
                       return (
                         <Link
                           key={exam.slug}
@@ -671,7 +675,10 @@ export default function ThptHubPage() {
                                 >
                                   {cv.chip}
                                 </span>
-                                <ToeicBadge variant={cv.bandVariant}>{cv.shortBand}</ToeicBadge>
+                                <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                                  {isLockedVip && <ToeicBadge variant="warning">VIP</ToeicBadge>}
+                                  <ToeicBadge variant={cv.bandVariant}>{cv.shortBand}</ToeicBadge>
+                                </div>
                               </div>
 
                               <h3

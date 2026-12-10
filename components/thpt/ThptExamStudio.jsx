@@ -17,6 +17,8 @@ import {
 } from '../../lib/thpt/thpt-client-store';
 import { downloadThptScoreCardPng } from '../../lib/thpt/share-card-generator';
 import { speakEnglish } from '../../lib/thpt/speech-audio';
+import { printThptExamPdf } from '../../lib/thpt/thpt-pdf-printer';
+import ThptVipUnlockModal from './ThptVipUnlockModal';
 import {
   detectThptPassageSkin,
   parseThptPassageBlocks,
@@ -198,6 +200,7 @@ export default function ThptExamStudio({
   authToken = null,
   userName = 'Thí sinh',
   challengeParam = null,
+  isVip = false,
   initialFocus = false,
   onFocusChange,
 }) {
@@ -229,6 +232,20 @@ export default function ThptExamStudio({
   const [percentileInfo, setPercentileInfo] = useState(null);
   const [challengeCopied, setChallengeCopied] = useState(false);
   const [questionTimings, setQuestionTimings] = useState({}); // { [qNum]: seconds }
+  const [vipModalState, setVipModalState] = useState({ open: false, title: '' });
+
+  const handlePrintPdf = (includeAnswers = false) => {
+    if (!isVip) {
+      setVipModalState({
+        open: true,
+        title: includeAnswers
+          ? 'Xuất PDF Đề Thi & Đáp Án Chi Tiết (Khổ A4)'
+          : 'In / Tải PDF Đề Thi Chuẩn Khổ A4',
+      });
+      return;
+    }
+    printThptExamPdf(examData, { includeAnswers });
+  };
 
   // Parse optional friend challenge query (?challenge=8.50-38m)
   const challengeInfo = useMemo(() => {
@@ -726,10 +743,20 @@ export default function ThptExamStudio({
           <h1 style={{ fontSize: '1.42rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--ds-text-heading)', lineHeight: 1.3 }}>
             {examData?.title}
           </h1>
-          <p style={{ fontSize: '0.92rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.6 }}>
+          <p style={{ fontSize: '0.92rem', color: 'var(--ds-text-secondary)', margin: '0 0 0.9rem 0', lineHeight: 1.6 }}>
             Giao diện đọc chuẩn sách in dễ nhìn (tùy chỉnh cỡ chữ A-/A+, đánh số đoạn văn, nhấn đúp tra từ tức thì) theo đúng cấu trúc 6 phần Bộ GD&amp;ĐT.
           </p>
+          <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap' }}>
+            <ToeicButton variant="secondary" size="sm" onClick={() => handlePrintPdf(false)}>
+              In / Tải PDF Đề Thi (A4) {!isVip ? '· VIP' : ''}
+            </ToeicButton>
+          </div>
         </div>
+        <ThptVipUnlockModal
+          isOpen={vipModalState.open}
+          onClose={() => setVipModalState({ open: false, title: '' })}
+          title={vipModalState.title || undefined}
+        />
 
         {/* Friend Challenge Banner */}
         {challengeInfo && (
@@ -788,6 +815,13 @@ export default function ThptExamStudio({
             <div style={{ display: 'flex', gap: '0.5rem' }}>
               <ToeicButton variant="primary" size="sm" onClick={handleResumeDraft}>
                 Tiếp tục làm ngay &rarr;
+              </ToeicButton>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={() => handlePrintPdf(true)}
+              >
+                Tải PDF Đề + Đáp Án {!isVip ? '· VIP' : ''}
               </ToeicButton>
               <ToeicButton
                 variant="secondary"
@@ -1228,6 +1262,13 @@ export default function ThptExamStudio({
                 }
               >
                 Tải ảnh khoe điểm
+              </ToeicButton>
+              <ToeicButton
+                variant="secondary"
+                size="sm"
+                onClick={() => handlePrintPdf(true)}
+              >
+                Tải PDF Đề + Đáp Án {!isVip ? '· VIP' : ''}
               </ToeicButton>
               <ToeicButton
                 variant="secondary"
@@ -2353,6 +2394,11 @@ export default function ThptExamStudio({
           </div>
         </div>
       )}
+      <ThptVipUnlockModal
+        isOpen={vipModalState.open}
+        onClose={() => setVipModalState({ open: false, title: '' })}
+        title={vipModalState.title || undefined}
+      />
       </div>
     </div>
   );

@@ -6,6 +6,9 @@ import AppShell2026 from '../../../components/ui-2026/AppShell2026';
 import ThptExamStudio from '../../../components/thpt/ThptExamStudio';
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
+import useToeicEntitlement from '../../../hooks/useToeicEntitlement';
+import { canAccessThptExam } from '../../../lib/thpt/thpt-access-policy';
+import { ToeicBadge, ToeicButton } from '../../../components/toeic/ui';
 import examsIndex from '../../../data/thpt/exams_index.json';
 
 export default function ThptExamDetailPage() {
@@ -13,6 +16,7 @@ export default function ThptExamDetailPage() {
   const { slug } = router.query;
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const globalAuth = useGlobalAuth();
+  const { isVip, isLoading: entLoading } = useToeicEntitlement();
 
   const [examData, setExamData] = useState(null);
   const [loading, setLoading] = useState(true);
@@ -83,6 +87,28 @@ export default function ThptExamDetailPage() {
                 </p>
               </div>
             </div>
+          ) : !entLoading && meta && !canAccessThptExam(meta, examsIndex, isVip) ? (
+            <div className="toeic-container" style={{ maxWidth: '640px', padding: '2.5rem 1rem' }}>
+              <div className="toeic-card" style={{ padding: '1.75rem', textAlign: 'center', border: '1.5px solid var(--ds-warning-border)' }}>
+                <div style={{ marginBottom: '0.6rem' }}>
+                  <ToeicBadge variant="warning">ĐỀ THI DÀNH CHO TÀI KHOẢN VIP</ToeicBadge>
+                </div>
+                <h1 style={{ fontSize: '1.3rem', fontWeight: 900, margin: '0 0 0.5rem', color: 'var(--ds-text-heading)' }}>
+                  {meta.title}
+                </h1>
+                <p style={{ fontSize: '0.88rem', color: 'var(--ds-text-secondary)', margin: '0 0 1.25rem', lineHeight: 1.6 }}>
+                  Đề thi này thuộc bộ đặc quyền VIP. Đăng ký tài khoản mới để nhận ngay <strong>200 phút dùng thử VIP miễn phí</strong>, hoặc kích hoạt mã VIP để mở khóa toàn bộ 81 đề THPT, 40 đề TOEIC &amp; xuất PDF khổ A4.
+                </p>
+                <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                  <Link href="/?view=vip&source=thpt_exam">
+                    <ToeicButton variant="primary">Mở khóa VIP / Dùng thử 200p &rarr;</ToeicButton>
+                  </Link>
+                  <Link href="/thpt">
+                    <ToeicButton variant="secondary">&larr; Chọn đề miễn phí khác</ToeicButton>
+                  </Link>
+                </div>
+              </div>
+            </div>
           ) : errorMsg || !examData ? (
             <div className="toeic-container" style={{ maxWidth: '720px', padding: '3rem 1rem', textAlign: 'center' }}>
               <div className="toeic-card" style={{ padding: '2rem' }}>
@@ -100,6 +126,7 @@ export default function ThptExamDetailPage() {
               authToken={globalAuth.activeAuthToken || null}
               userName={globalAuth.currentUser?.name || 'Thí sinh'}
               challengeParam={router.query.challenge ? String(router.query.challenge) : null}
+              isVip={isVip}
             />
           )}
         </div>
