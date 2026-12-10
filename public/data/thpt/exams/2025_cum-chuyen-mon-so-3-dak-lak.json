@@ -1582,8 +1582,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "A SECRET JOB IN THE RETAIL TRADE",
-          "left_context": "A SECRET JOB IN THE RETAIL TRADE",
+          "evidence_sentence_en": "I am in a supermarket, doing my best to look like any other shopper browsing the shelves.",
+          "left_context": "I am in a supermarket, doing my best to look like any other shopper browsing the shelves.",
           "blank_slot": "D",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
@@ -2022,10 +2022,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "them",
-          "evidence_sentence_en": "(@ My job involves visiti to ten different stores a day and scoring them on, among other",
-          "left_context": "(@ My job involves visiti to ten different stores a day and scoring",
+          "evidence_sentence_en": "offer consumers a quality shopping experience and keep them from turning to the internet.",
+          "left_context": "offer consumers a quality shopping experience and keep",
           "blank_slot": "them",
-          "right_context": "on, among other",
+          "right_context": "from turning to the internet.",
           "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -2262,18 +2262,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "I’m hoping to pass off the handwritten notes I’m carrying as a shopping list, because no one must know why I am here.",
           "left_context": "I’m hoping to pass off the handwritten notes I’m carrying as a shopping list, because no one must know why I am here.",
           "blank_slot": "The number of stores has been declining.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"The number of stores has been declining.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"The number of stores has been declining.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2483,8 +2483,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
           "target_phrase": null,
-          "evidence_sentence_en": "I have to keep my identity secret because I am a mystery shopper.",
-          "left_context": "I have to keep my identity secret because I am a mystery shopper.",
+          "evidence_sentence_en": "things, their appearance and cle; .",
+          "left_context": "things, their appearance and cle; .",
           "blank_slot": "The writer explains why mystery shopping has become more competitive and how they keep their job a secret.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
@@ -2945,18 +2945,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Adding the value of my purchase to the €225 I make in a typical day of eight hours of visits and two hours filing reports, I earn more than enough to live on.",
           "left_context": "Adding the value of my purchase to the €225 I make in a typical day of eight hours of visits and two hours filing reports, I earn more than enough to live on.",
           "blank_slot": "The writer spends €225 on purchases every day.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"The writer spends €225 on purchases every day.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"The writer spends €225 on purchases every day.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3163,18 +3163,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
           "evidence_sentence_en": "offer consumers a quality shopping experience and keep them from turning to the internet.",
           "left_context": "offer consumers a quality shopping experience and keep them from turning to the internet.",
           "blank_slot": "Retailers must uphold high standards to keep customers satisfied and prevent them from shopping",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "left_anchor_words": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"Retailers must uphold high standards to keep customers satisfied and prevent them from …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Retailers must uphold high standards to keep customers satisfied and prevent them from …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3381,18 +3381,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 7",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "However, to date, there are more than half a million mystery shoppers registered in the UK, making",
           "left_context": "However, to date, there are more than half a million mystery shoppers registered in the UK, making",
           "blank_slot": "The growing competition among mystery shoppers is making it harder to find high-paying assignments.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (C) \"The growing competition among mystery shoppers is making it harder to find high-paying …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"The growing competition among mystery shoppers is making it harder to find high-paying …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3599,18 +3599,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "I have to keep my identity secret because I am a mystery shopper.",
           "left_context": "I have to keep my identity secret because I am a mystery shopper.",
           "blank_slot": "The writer discusses their experience working as a mystery shopper and the challenges of keeping",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"The writer discusses their experience working as a mystery shopper and the challenges o…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"The writer discusses their experience working as a mystery shopper and the challenges o…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3816,16 +3816,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 6",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "In certain African cultures, when a child is born plays a large part in determining the child’s name.",
+          "left_context": "In certain African cultures, when a child is born plays a large part in determining the child’s name.",
           "blank_slot": "Parents in all cultures choose their child’s name.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Parents in all cultures choose their child’s name..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Parents in all cultures choose their child’s name."
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"Parents in all cultures choose their child’s name.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4057,16 +4060,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "endanger",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": "protect",
+          "evidence_sentence_en": "This tradition is seen as a means to protect the child from the Angel of Death.",
+          "left_context": "This tradition is seen as a means to",
+          "blank_slot": "protect",
+          "right_context": "the child from the Angel of Death.",
+          "left_anchor_words": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): endanger.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: endanger"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 1 (điểm chốt: \"protect\") ➔ Đối chiếu cho thấy đáp án (C) \"endanger\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4325,16 +4331,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "valued",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "treasured",
+          "evidence_sentence_en": "For that reason, all names should be treasured and respected.",
+          "left_context": "For that reason, all names should be",
+          "blank_slot": "treasured",
+          "right_context": "and respected.",
+          "left_anchor_words": "Đoạn 4 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): valued.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: valued"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 4 (điểm chốt: \"treasured\") ➔ Đối chiếu cho thấy đáp án (C) \"valued\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4568,16 +4577,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "the child’s name",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "it",
+          "evidence_sentence_en": "Whether it is chosen according to preference or dictated by tradition, the name reflects something about a child’s",
+          "left_context": "Whether",
+          "blank_slot": "it",
+          "right_context": "is chosen according to preference or dictated by tradition, the name reflects something about a child’s",
+          "left_anchor_words": "Đoạn 4 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): the child’s name.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: the child’s name"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 4 (điểm chốt: \"it\") ➔ Đối chiếu cho thấy đáp án (B) \"the child’s name\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4783,23 +4795,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 8",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "<u>No matter where the name comes from.</u> a child’s name is the first gift in life.",
+          "left_context": "<u>No matter where the name comes from.</u> a child’s name is the first gift in life.",
+          "blank_slot": "Regardless of its origin, a child’s name is an important gift.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 8 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (B) \"Regardless of its origin, a child’s name is an important gift.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 8 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5005,16 +5013,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "In many European cultures, names are typically chosen by parents.",
+          "left_context": "In many European cultures, names are typically chosen by parents.",
           "blank_slot": "In some Asian cultures, names may influence character traits.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): In some Asian cultures, names may influence character traits..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: In some Asian cultures, names may influence character traits."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"In some Asian cultures, names may influence character traits.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5222,16 +5233,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "For example, in Italy, children are traditionally named after their grandparents.",
+          "left_context": "For example, in Italy, children are traditionally named after their grandparents.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Paragraph 1.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 1"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5464,16 +5478,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Traditionally in some Asian countries, a child’s grandfather or a fortune-teller chooses the child’s name.",
+          "left_context": "Traditionally in some Asian countries, a child’s grandfather or a fortune-teller chooses the child’s name.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Paragraph 2.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 2"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6793,19 +6810,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Will they share the same",
           "blank_slot": "enthusiasm",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "for adventure, or will they prefer a more relaxing trip?\" If you often wonder (30) your travel",
+          "left_anchor_words": "share the same",
+          "right_anchor_words": "for adventure, or",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"enthusiasm\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"share the same\" (chốt ngữ cảnh trước) kết hợp chốt sau \"for adventure, or\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"enthusiasm\".",
+          "xray_pattern_display": "share the same ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): enthusiasm] ➔ for adventure, or"
         },
         "option_deep_analysis": {
           "A": {
@@ -7046,19 +7061,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Will they share the same (29) for adventure, or will they prefer a more relaxing trip?\" If you often wonder",
           "blank_slot": "about",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "your travel",
+          "left_anchor_words": "you often wonder",
+          "right_anchor_words": "your travel",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"about\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"you often wonder\" (chốt ngữ cảnh trước) kết hợp chốt sau \"your travel\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"about\".",
+          "xray_pattern_display": "you often wonder ➔ [Giới từ & Cụm giới từ (Prepositions): about] ➔ your travel"
         },
         "option_deep_analysis": {
           "A": {
@@ -7266,19 +7279,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "TravelMate, a",
           "blank_slot": "new travel platform",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "TravelMate, a",
+          "right_anchor_words": "",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"new travel platform\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"TravelMate, a\" (mạo từ / hạn định) đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (A) \"new travel platform\".",
+          "xray_pattern_display": "TravelMate, a ➔ [Trật tự từ & Cụm danh từ (Word Order): new travel platform] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7486,19 +7497,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "All you need to do is share your travel preferences with the platform, and you'll be matched with others",
           "blank_slot": "having",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "similar tastes.",
+          "left_anchor_words": "matched with others",
+          "right_anchor_words": "similar tastes",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"having\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"matched with others\" (chốt ngữ cảnh trước) kết hợp chốt sau \"similar tastes\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"having\".",
+          "xray_pattern_display": "matched with others ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: having] ➔ similar tastes"
         },
         "option_deep_analysis": {
           "A": {
@@ -7706,19 +7715,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether you're looking to make new friends or reconnect with previous ones, TravelMate",
           "blank_slot": "makes",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "tt easy.",
+          "left_anchor_words": "previous ones, TravelMate",
+          "right_anchor_words": "tt easy",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"makes\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"previous ones, TravelMate\" (chốt ngữ cảnh trước) kết hợp chốt sau \"tt easy\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"makes\".",
+          "xray_pattern_display": "previous ones, TravelMate ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): makes] ➔ tt easy"
         },
         "option_deep_analysis": {
           "A": {
@@ -7926,19 +7933,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
-          "left_context": "DISCOVER NEW TRAVEL BUDDIES WITH TRAVELMATE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "If you're seeking adventure or simply want",
           "blank_slot": "to have",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "a relaxing getaway, there's a perfect match waiting for you!",
+          "left_anchor_words": "or simply want",
+          "right_anchor_words": "a relaxing getaway",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"to have\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"or simply want\" (chốt ngữ cảnh trước) kết hợp chốt sau \"a relaxing getaway\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"to have\".",
+          "xray_pattern_display": "or simply want ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to have] ➔ a relaxing getaway"
         },
         "option_deep_analysis": {
           "A": {
@@ -8146,19 +8151,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "into the lives of others.",
-          "left_context": "into the lives of others.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "understanding different cultures, we enrich our perspectives and build connections with",
           "blank_slot": "others",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "left_anchor_words": "build connections with",
+          "right_anchor_words": "",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"build connections with\" (giới từ chốt) đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"others\".",
+          "xray_pattern_display": "build connections with ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -8379,19 +8382,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXPLORE CULTURAL DIVERSITY",
-          "left_context": "EXPLORE CULTURAL DIVERSITY",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether through art, language, or celebrations, culture",
           "blank_slot": "shapes",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "our identities and offers a window",
+          "left_anchor_words": "or celebrations, culture",
+          "right_anchor_words": "our identities and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"shapes\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"or celebrations, culture\" (chốt ngữ cảnh trước) kết hợp chốt sau \"our identities and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"shapes\".",
+          "xray_pattern_display": "or celebrations, culture ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): shapes] ➔ our identities and"
         },
         "option_deep_analysis": {
           "A": {
@@ -8613,19 +8614,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXPLORE CULTURAL DIVERSITY",
-          "left_context": "EXPLORE CULTURAL DIVERSITY",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "By means of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "experiencing these, we gain a deeper appreciation of our global community.",
+          "left_anchor_words": "",
+          "right_anchor_words": "experiencing these, we",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"By means of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "kết hợp chốt sau \"experiencing these, we\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"By means of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): By means of] ➔ experiencing these, we"
         },
         "option_deep_analysis": {
           "A": {
@@ -8852,19 +8851,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXPLORE CULTURAL DIVERSITY",
-          "left_context": "EXPLORE CULTURAL DIVERSITY",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Language as a Key: Learning even a few words in another language can open",
           "blank_slot": "doors",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "to",
+          "left_anchor_words": "language can open",
+          "right_anchor_words": "to",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"doors\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"language can open\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"doors\".",
+          "xray_pattern_display": "language can open ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): doors] ➔ to"
         },
         "option_deep_analysis": {
           "A": {
@@ -9117,19 +9114,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXPLORE CULTURAL DIVERSITY",
-          "left_context": "EXPLORE CULTURAL DIVERSITY",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Art & Music: Cultural",
           "blank_slot": "expressions",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "in music, paintings, and performances are windows into a community's history and values.",
+          "left_anchor_words": "& Music: Cultural",
+          "right_anchor_words": "in music, paintings",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Mạo từ (a / an / the / Ø)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"expressions\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"& Music: Cultural\" (chốt ngữ cảnh trước) kết hợp chốt sau \"in music, paintings\" đòi hỏi Mạo từ (a / an / the / Ø) (a/an + N đếm được số ít (chưa xác định) | the + N xác định / so sánh nhất | Ø + N số nhiều/KĐĐ nói chung) ➔ Chọn (A) \"expressions\".",
+          "xray_pattern_display": "& Music: Cultural ➔ [Mạo từ (a / an / the / Ø): expressions] ➔ in music, paintings"
         },
         "option_deep_analysis": {
           "A": {
@@ -9363,19 +9358,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXPLORE CULTURAL DIVERSITY",
-          "left_context": "EXPLORE CULTURAL DIVERSITY",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Engage with",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "art and films from different countries.",
+          "left_anchor_words": "",
+          "right_anchor_words": "art and films",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Engage with\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "kết hợp chốt sau \"art and films\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (C) \"Engage with\".",
+          "xray_pattern_display": "Đầu câu ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): Engage with] ➔ art and films"
         },
         "option_deep_analysis": {
           "A": {

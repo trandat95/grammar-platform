@@ -2736,18 +2736,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "Also, if a country has nuclear power, it doesn't need to buy as much",
-          "left_context": "Also, if a country has nuclear power, it doesn't need to buy as much",
+          "evidence_sentence_en": "Thirty-one countries use nuclear power.",
+          "left_context": "Thirty-one countries use nuclear power.",
           "blank_slot": "some countries are in no need to buy as much as oil from other countries.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"some countries are in no need to buy as much as oil from other countries.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"some countries are in no need to buy as much as oil from other countries.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5999,19 +5999,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "also",
           "blank_slot": "offer",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "you with refreshments and snacks to keep you energized!",
+          "left_anchor_words": "also",
+          "right_anchor_words": "you with refreshments",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"offer\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"also\" (chốt ngữ cảnh trước) kết hợp chốt sau \"you with refreshments\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"offer\".",
+          "xray_pattern_display": "also ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): offer] ➔ you with refreshments"
         },
         "option_deep_analysis": {
           "A": {
@@ -6225,19 +6223,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Gain",
           "blank_slot": "valuable",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "experience in community service.",
+          "left_anchor_words": "e Gain",
+          "right_anchor_words": "experience in community",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"valuable\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"e Gain\" (chốt ngữ cảnh trước) kết hợp chốt sau \"experience in community\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"valuable\".",
+          "xray_pattern_display": "e Gain ➔ [Cấu tạo từ & Từ loại (Word Form): valuable] ➔ experience in community"
         },
         "option_deep_analysis": {
           "A": {
@@ -6502,19 +6498,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Remember to wear",
           "blank_slot": "casual",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "clothing and comfortable shoes suitable for outdoor activities.",
+          "left_anchor_words": "Remember to wear",
+          "right_anchor_words": "clothing and comfortable",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"casual\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"Remember to wear\" (chốt ngữ cảnh trước) kết hợp chốt sau \"clothing and comfortable\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"casual\".",
+          "xray_pattern_display": "Remember to wear ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): casual] ➔ clothing and comfortable"
         },
         "option_deep_analysis": {
           "A": {
@@ -6772,19 +6766,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Don't forget to bring your",
           "blank_slot": "water",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "bottle to stay hydrated throughout the day.",
+          "left_anchor_words": "to bring your",
+          "right_anchor_words": "bottle to stay",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"water\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"to bring your\" (mạo từ / hạn định) kết hợp chốt sau \"bottle to stay\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"water\".",
+          "xray_pattern_display": "to bring your ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): water] ➔ bottle to stay"
         },
         "option_deep_analysis": {
           "A": {
@@ -7042,19 +7034,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "At the end of the event, we'll have a small",
           "blank_slot": "party",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "to celebrate everyone's hard work and",
+          "left_anchor_words": "have a small",
+          "right_anchor_words": "to celebrate everyone's",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"party\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"have a small\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to celebrate everyone's\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"party\".",
+          "xray_pattern_display": "have a small ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): party] ➔ to celebrate everyone's"
         },
         "option_deep_analysis": {
           "A": {
@@ -7288,19 +7278,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
-          "left_context": "EXCITING VOLUNTEER OPPORTUNITY: JOIN US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This is your chance to share stories, enjoy light refreshments, and",
           "blank_slot": "form",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "new friendships!",
+          "left_anchor_words": "light refreshments, and",
+          "right_anchor_words": "new friendships",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"form\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"light refreshments, and\" (liên từ / đại từ qh) kết hợp chốt sau \"new friendships\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"form\".",
+          "xray_pattern_display": "light refreshments, and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): form] ➔ new friendships"
         },
         "option_deep_analysis": {
           "A": {

@@ -644,9 +644,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"of modern careers,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which leaves master artisans with few local successors to train\".",
-          "xray_pattern_display": "of modern careers, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which leaves master artisans with few local successors to train] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"of modern careers,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which leaves master artisans with few local successors to train\".",
+          "xray_pattern_display": "of modern careers, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which leaves master artisans with few local successors to train] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -923,9 +923,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"of the past,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as a dynamic source of creative inspiration for the future\".",
-          "xray_pattern_display": "of the past, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a dynamic source of creative inspiration for the future] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"of the past,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as a dynamic source of creative inspiration for the future\".",
+          "xray_pattern_display": "of the past, ➔ [Cấu trúc song song (not as ... but as ...): but as a dynamic source of creative inspiration for the future] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -5296,9 +5296,9 @@
           "right_anchor_words": ", inject dissolved",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ với trạng từ quan hệ (`where`)",
-          "causal_bridge_vi": "Chốt trước \"plants in Iceland,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", inject dissolved\" đòi hỏi Mệnh đề quan hệ với trạng từ quan hệ (`where`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"where abundant geothermal energy powers the entire facility\".",
-          "xray_pattern_display": "plants in Iceland, ➔ [Mệnh đề quan hệ với trạng từ quan hệ (`where`): where abundant geothermal energy powers the entire facility] ➔ , inject dissolved"
+          "required_grammatical_role": "Mệnh đề quan hệ với trạng từ quan hệ (where)",
+          "causal_bridge_vi": "Chốt trước \"plants in Iceland,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", inject dissolved\" đòi hỏi Mệnh đề quan hệ với trạng từ quan hệ (where) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"where abundant geothermal energy powers the entire facility\".",
+          "xray_pattern_display": "plants in Iceland, ➔ [Mệnh đề quan hệ với trạng từ quan hệ (where): where abundant geothermal energy powers the entire facility] ➔ , inject dissolved"
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -5761,9 +5761,9 @@
           "right_anchor_words": ", must rethink",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "ĐỘNG TỪ CHÍNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (`whose + N`)",
-          "causal_bridge_vi": "Chốt trước \"on these prototypes,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", must rethink\" đòi hỏi Mệnh đề quan hệ sở hữu (`whose + N`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"whose designs prioritize both aerodynamic lift and safe fuel storage\".",
-          "xray_pattern_display": "on these prototypes, ➔ [Mệnh đề quan hệ sở hữu (`whose + N`): whose designs prioritize both aerodynamic lift and safe fuel storage] ➔ , must rethink"
+          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (whose + N)",
+          "causal_bridge_vi": "Chốt trước \"on these prototypes,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", must rethink\" đòi hỏi Mệnh đề quan hệ sở hữu (whose + N) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"whose designs prioritize both aerodynamic lift and safe fuel storage\".",
+          "xray_pattern_display": "on these prototypes, ➔ [Mệnh đề quan hệ sở hữu (whose + N): whose designs prioritize both aerodynamic lift and safe fuel storage] ➔ , must rethink"
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -6226,9 +6226,9 @@
           "right_anchor_words": ", report lower",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (`whose + N`)",
-          "causal_bridge_vi": "Chốt trước \"these printed neighborhoods,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", report lower\" đòi hỏi Mệnh đề quan hệ sở hữu (`whose + N`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"whose homes withstand earthquakes and extreme heat\".",
-          "xray_pattern_display": "these printed neighborhoods, ➔ [Mệnh đề quan hệ sở hữu (`whose + N`): whose homes withstand earthquakes and extreme heat] ➔ , report lower"
+          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (whose + N)",
+          "causal_bridge_vi": "Chốt trước \"these printed neighborhoods,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", report lower\" đòi hỏi Mệnh đề quan hệ sở hữu (whose + N) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"whose homes withstand earthquakes and extreme heat\".",
+          "xray_pattern_display": "these printed neighborhoods, ➔ [Mệnh đề quan hệ sở hữu (whose + N): whose homes withstand earthquakes and extreme heat] ➔ , report lower"
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -6691,9 +6691,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"sparing healthy tissue,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which markedly reduces the debilitating side effects associated with conventional chemotherapy\".",
-          "xray_pattern_display": "sparing healthy tissue, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which markedly reduces the debilitating side effects associated with conventional chemotherapy] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"sparing healthy tissue,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which markedly reduces the debilitating side effects associated with conventional chemotherapy\".",
+          "xray_pattern_display": "sparing healthy tissue, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which markedly reduces the debilitating side effects associated with conventional chemotherapy] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -6972,9 +6972,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not ... but ...`)",
-          "causal_bridge_vi": "Chốt trước \"for wealthy clinics,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not ... but ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but a foundational standard of care accessible to communities worldwide\".",
-          "xray_pattern_display": "for wealthy clinics, ➔ [Cấu trúc song song (`not ... but ...`): but a foundational standard of care accessible to communities worldwide] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not ... but ...)",
+          "causal_bridge_vi": "Chốt trước \"for wealthy clinics,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not ... but ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but a foundational standard of care accessible to communities worldwide\".",
+          "xray_pattern_display": "for wealthy clinics, ➔ [Cấu trúc song song (not ... but ...): but a foundational standard of care accessible to communities worldwide] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7158,9 +7158,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"calculations within microseconds,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"which forces engineers to house processors inside near-absolute-zero dilution refrigerators\".",
-          "xray_pattern_display": "calculations within microseconds, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which forces engineers to house processors inside near-absolute-zero dilution refrigerators] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"calculations within microseconds,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"which forces engineers to house processors inside near-absolute-zero dilution refrigerators\".",
+          "xray_pattern_display": "calculations within microseconds, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which forces engineers to house processors inside near-absolute-zero dilution refrigerators] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7346,9 +7346,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`)",
-          "causal_bridge_vi": "Chốt trước \"underlying quantum state,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits\".",
-          "xray_pattern_display": "underlying quantum state, ➔ [Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`): research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits] ➔ ."
+          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+          "causal_bridge_vi": "Chốt trước \"underlying quantum state,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits\".",
+          "xray_pattern_display": "underlying quantum state, ➔ [Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V): research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7439,9 +7439,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not through ... but through ...`)",
-          "causal_bridge_vi": "Chốt trước \"sudden singular breakthrough,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not through ... but through ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but through steady, incremental gains in qubit stability and architectural scale\".",
-          "xray_pattern_display": "sudden singular breakthrough, ➔ [Cấu trúc song song (`not through ... but through ...`): but through steady, incremental gains in qubit stability and architectural scale] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not through ... but through ...)",
+          "causal_bridge_vi": "Chốt trước \"sudden singular breakthrough,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not through ... but through ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but through steady, incremental gains in qubit stability and architectural scale\".",
+          "xray_pattern_display": "sudden singular breakthrough, ➔ [Cấu trúc song song (not through ... but through ...): but through steady, incremental gains in qubit stability and architectural scale] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7625,9 +7625,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"and water footprint,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which eliminates the need for antibiotics and vast grazing pastures\".",
-          "xray_pattern_display": "and water footprint, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which eliminates the need for antibiotics and vast grazing pastures] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"and water footprint,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which eliminates the need for antibiotics and vast grazing pastures\".",
+          "xray_pattern_display": "and water footprint, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which eliminates the need for antibiotics and vast grazing pastures] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7813,9 +7813,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`)",
-          "causal_bridge_vi": "Chốt trước \"renewable power grids,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"emerging producers are steadily narrowing the price gap with animal-derived ingredients\".",
-          "xray_pattern_display": "renewable power grids, ➔ [Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`): emerging producers are steadily narrowing the price gap with animal-derived ingredients] ➔ ."
+          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+          "causal_bridge_vi": "Chốt trước \"renewable power grids,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"emerging producers are steadily narrowing the price gap with animal-derived ingredients\".",
+          "xray_pattern_display": "renewable power grids, ➔ [Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V): emerging producers are steadily narrowing the price gap with animal-derived ingredients] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -7906,9 +7906,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"for culinary tradition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"but as a resilient complementary pillar within a diversified global food system\".",
-          "xray_pattern_display": "for culinary tradition, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a resilient complementary pillar within a diversified global food system] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"for culinary tradition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"but as a resilient complementary pillar within a diversified global food system\".",
+          "xray_pattern_display": "for culinary tradition, ➔ [Cấu trúc song song (not as ... but as ...): but as a resilient complementary pillar within a diversified global food system] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -8092,9 +8092,9 @@
           "right_anchor_words": ".",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"reset once compromised,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which renders unauthorized inference of mental states uniquely irreversible\".",
-          "xray_pattern_display": "reset once compromised, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which renders unauthorized inference of mental states uniquely irreversible] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"reset once compromised,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which renders unauthorized inference of mental states uniquely irreversible\".",
+          "xray_pattern_display": "reset once compromised, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which renders unauthorized inference of mental states uniquely irreversible] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -8373,9 +8373,9 @@
           "right_anchor_words": ", can neurotechnology",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "ĐỘNG TỪ CHÍNH SAU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"tradable commercial commodity,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", can neurotechnology\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as an inviolable extension of personal dignity\".",
-          "xray_pattern_display": "tradable commercial commodity, ➔ [Cấu trúc song song (`not as ... but as ...`): but as an inviolable extension of personal dignity] ➔ , can neurotechnology"
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"tradable commercial commodity,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", can neurotechnology\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as an inviolable extension of personal dignity\".",
+          "xray_pattern_display": "tradable commercial commodity, ➔ [Cấu trúc song song (not as ... but as ...): but as an inviolable extension of personal dignity] ➔ , can neurotechnology"
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -8559,9 +8559,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"into coastal shallows,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which depletes dissolved oxygen and threatens benthic marine life\".",
-          "xray_pattern_display": "into coastal shallows, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which depletes dissolved oxygen and threatens benthic marine life] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"into coastal shallows,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which depletes dissolved oxygen and threatens benthic marine life\".",
+          "xray_pattern_display": "into coastal shallows, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which depletes dissolved oxygen and threatens benthic marine life] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -8649,7 +8649,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Beyond these direct environmental burdens",
-          "right_context": ", water ethicists warn that treating desalination as a limitless tap can encourage wasteful luxury consumption—such as ornamental golf courses and unshaded lawns—while deflecting political will away from repairing leaking municipal pipes or reforming water-intensive agriculture.",
+          "right_context": ", water ethicists warn that treating desalination as a limitless tap can encourage wasteful luxury consumption—such as ornamental golf courses and unshaded lawns—while deflecting political will away from repairing…",
           "left_anchor_words": "",
           "right_anchor_words": ", water ethicists",
           "left_badge": "MỞ ĐẦU CÂU",
@@ -8840,9 +8840,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"endlessly manufacturable luxury,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but as a finite ecological commons demanding shared stewardship\".",
-          "xray_pattern_display": "endlessly manufacturable luxury, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a finite ecological commons demanding shared stewardship] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"endlessly manufacturable luxury,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but as a finite ecological commons demanding shared stewardship\".",
+          "xray_pattern_display": "endlessly manufacturable luxury, ➔ [Cấu trúc song song (not as ... but as ...): but as a finite ecological commons demanding shared stewardship] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -9026,9 +9026,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"demands exotic materials,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"which drives construction costs and maintenance complexity to extraordinary levels\".",
-          "xray_pattern_display": "demands exotic materials, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which drives construction costs and maintenance complexity to extraordinary levels] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"demands exotic materials,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"which drives construction costs and maintenance complexity to extraordinary levels\".",
+          "xray_pattern_display": "demands exotic materials, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which drives construction costs and maintenance complexity to extraordinary levels] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {
@@ -9307,9 +9307,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"today's clean-energy transition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but as a transformative mid-century complement to an already accelerating green grid\".",
-          "xray_pattern_display": "today's clean-energy transition, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a transformative mid-century complement to an already accelerating green grid] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"today's clean-energy transition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but as a transformative mid-century complement to an already accelerating green grid\".",
+          "xray_pattern_display": "today's clean-energy transition, ➔ [Cấu trúc song song (not as ... but as ...): but as a transformative mid-century complement to an already accelerating green grid] ➔ ."
         },
         "word_family_matrix": [],
         "top_trap_distractor": {

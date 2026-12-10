@@ -4624,7 +4624,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "They were inspired by the belief that the great tragic plays of ancient Greece had been sung rather than simply acted/ Another motivation may have been the desire of the composers to find an alternative to the production of music for the Church,",
+          "left_context": "…belief that the great tragic plays of ancient Greece had been sung rather than simply acted/ Another motivation may have been the desire of the composers to find an alternative to the production of music for the Church,",
           "blank_slot": "which they found rigid, conventional, and oppressive",
           "right_context": "- This 1s supported by the selection of material for the opera.",
           "left_anchor_words": "for the Church,",
@@ -4840,16 +4840,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "From the very beginning, the sobriety of the Church had little place in opera.",
           "blank_slot": "Opera was an almost immediate success in Italy",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Composers quickly embraced the new art form for the opportunities and creative freedom it offered.",
+          "left_anchor_words": "place in opera.",
+          "right_anchor_words": ". Composers quickly",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Opera was an almost immediate success in Italy\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Opera was an almost immediate success in Italy] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"place in opera.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Composers quickly\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Opera was an almost immediate success in Italy\".",
+          "xray_pattern_display": "place in opera. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Opera was an almost immediate success in Italy] ➔ . Composers quickly"
         },
         "option_deep_analysis": {
           "A": {
@@ -7297,10 +7297,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[III] These statistics have sent shockwaves through the conservation community, challenging long-held assumptions about wildlife corridor effectiveness.",
-          "left_context": "[III] These statistics have sent shockwaves through the conservation community, challenging long-held assumptions about wildlife corridor effectiveness.",
+          "evidence_sentence_en": "[IV] The idea of wildlife corridors has long captivated conservationists. By creating protected pathways between fragmented habitats, these artificial lifelines were meant to ensure species survival. However, underlyin",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "The idea of wildlife corridors has long captivated conservationists. By creating protected pathways between fragmented habitats, these artificial lifelines were meant to ensure species survival. However, underlyin",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",

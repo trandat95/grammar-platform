@@ -3537,16 +3537,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Here are simple ways to start: 💥Travel wisely: Walk, cycle, or use public transport,",
           "blank_slot": "which",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "reduces air pollution. 💧Save water: (16) ________ the tap while brushing your teeth or washing dishes. ❌Avoid (17) ________ plastic: Replace plastic bags and bottles with (18) ________ ones to save money. 💡Use less…",
+          "left_anchor_words": "use public transport,",
+          "right_anchor_words": "reduces air pollution",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): which.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: which"
+          "causal_bridge_vi": "Chốt trước \"use public transport,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"reduces air pollution\" đòi hỏi Mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"which\".",
+          "xray_pattern_display": "use public transport, ➔ [Mệnh đề quan hệ: which] ➔ reduces air pollution"
         },
         "option_deep_analysis": {
           "A": {
@@ -3754,16 +3755,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Here are simple ways to start: 💥Travel wisely: Walk, cycle, or use public transport, (15) ________ reduces air pollution. 💧Save water:",
           "blank_slot": "Turn off",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "the tap while brushing your teeth or washing dishes. ❌Avoid (17) ________ plastic: Replace plastic bags and bottles with (18) ________ ones to save money. 💡Use less electricity: Switch off lights (19) ________ not…",
+          "left_anchor_words": "💧Save water:",
+          "right_anchor_words": "the tap while",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Cụm động từ",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Turn off.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Turn off"
+          "causal_bridge_vi": "Chốt trước \"💧Save water:\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the tap while\" đòi hỏi Cụm động từ (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (D) \"Turn off\".",
+          "xray_pattern_display": "💧Save water: ➔ [Cụm động từ: Turn off] ➔ the tap while"
         },
         "option_deep_analysis": {
           "A": {
@@ -3995,16 +3997,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Here are simple ways to start: 💥Travel wisely: Walk, cycle, or use public transport, (15) ________ reduces air pollution. 💧Save water: (16) ________ the tap while brushing your teeth or washing dishes. ❌Avoid",
           "blank_slot": "single-use",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "plastic: Replace plastic bags and bottles with (18) ________ ones to save money. 💡Use less electricity: Switch off lights (19) ________ not needed and unplug chargers. 🌳Plant trees and grow herbs: Plants clean the air and give shade.",
+          "left_anchor_words": "❌Avoid",
+          "right_anchor_words": "plastic: Replace plastic",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): single-use.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: single-use"
+          "causal_bridge_vi": "Chốt trước \"❌Avoid\" (chốt ngữ cảnh trước) kết hợp chốt sau \"plastic: Replace plastic\" đòi hỏi Từ vựng theo ngữ cảnh (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"single-use\".",
+          "xray_pattern_display": "❌Avoid ➔ [Từ vựng theo ngữ cảnh: single-use] ➔ plastic: Replace plastic"
         },
         "option_deep_analysis": {
           "A": {
@@ -4256,16 +4259,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "…cycle, or use public transport, (15) ________ reduces air pollution. 💧Save water: (16) ________ the tap while brushing your teeth or washing dishes. ❌Avoid (17) ________ plastic: Replace plastic bags and bottles with",
           "blank_slot": "reusable",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "ones to save money. 💡Use less electricity: Switch off lights (19) ________ not needed and unplug chargers. 🌳Plant trees and grow herbs: Plants clean the air and give shade.",
+          "left_anchor_words": "and bottles with",
+          "right_anchor_words": "ones to save",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ loại",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): reusable.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: reusable"
+          "causal_bridge_vi": "Chốt trước \"and bottles with\" (giới từ chốt) kết hợp chốt sau \"ones to save\" đòi hỏi Từ loại (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"reusable\".",
+          "xray_pattern_display": "and bottles with ➔ [Từ loại: reusable] ➔ ones to save"
         },
         "option_deep_analysis": {
           "A": {
@@ -4518,16 +4522,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "…water: (16) ________ the tap while brushing your teeth or washing dishes. ❌Avoid (17) ________ plastic: Replace plastic bags and bottles with (18) ________ ones to save money. 💡Use less electricity: Switch off lights",
           "blank_slot": "when",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "not needed and unplug chargers. 🌳Plant trees and grow herbs: Plants clean the air and give shade.",
+          "left_anchor_words": "Switch off lights",
+          "right_anchor_words": "not needed and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ và trạng từ liên kết",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): when.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: when"
+          "causal_bridge_vi": "Chốt trước \"Switch off lights\" (chốt ngữ cảnh trước) kết hợp chốt sau \"not needed and\" đòi hỏi Liên từ và trạng từ liên kết (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"when\".",
+          "xray_pattern_display": "Switch off lights ➔ [Liên từ và trạng từ liên kết: when] ➔ not needed and"
         },
         "option_deep_analysis": {
           "A": {
@@ -4760,16 +4765,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This keeps cities cooler. ✨Remember: One small action may seem tiny, but together they",
           "blank_slot": "make",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "a big difference.",
+          "left_anchor_words": "but together they",
+          "right_anchor_words": "a big difference",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Cụm từ cố định (Collocations)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): make.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: make"
+          "causal_bridge_vi": "Chốt trước \"but together they\" (chốt ngữ cảnh trước) kết hợp chốt sau \"a big difference\" đòi hỏi Cụm từ cố định (Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"make\".",
+          "xray_pattern_display": "but together they ➔ [Cụm từ cố định (Collocations): make] ➔ a big difference"
         },
         "option_deep_analysis": {
           "A": {
@@ -7176,19 +7182,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
-          "left_context": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "For instance, while Westerners value directness, many Asian cultures prefer indirect expressions,",
           "blank_slot": "which may confuse people from other cultures",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "prefer indirect expressions,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"which may confuse people from other cultures\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"prefer indirect expressions,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"which may confuse people from other cultures\".",
+          "xray_pattern_display": "prefer indirect expressions, ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: which may confuse people from other cultures] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7394,19 +7398,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Nonverbal cues such as gestures, eye contact, and personal space vary greatly across societies.",
-          "left_context": "Nonverbal cues such as gestures, eye contact, and personal space vary greatly across societies.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "For example,",
           "blank_slot": "maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ".",
+          "left_anchor_words": "For example,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"maintaining eye contact shows confidence in some countries, while/whereas it may seem d…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"For example,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others\".",
+          "xray_pattern_display": "For example, ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7612,19 +7614,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
-          "left_context": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Schools that offer multicultural programs encourage students to learn about traditions and values from other nations",
           "blank_slot": "so that they can interact successfully with people from other cultures",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "from other nations",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"so that they can interact successfully with people from other cultures\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"from other nations\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"so that they can interact successfully with people from other cultures\".",
+          "xray_pattern_display": "from other nations ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: so that they can interact successfully with people from other cultures] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7830,19 +7830,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
-          "left_context": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In workplaces, international companies often train employees to adjust their communication styles",
           "blank_slot": "so as to prevent conflicts and build cooperation.",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "their communication styles",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"so as to prevent conflicts and build cooperation.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"their communication styles\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"so as to prevent conflicts and build cooperation.\".",
+          "xray_pattern_display": "their communication styles ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: so as to prevent conflicts and build cooperation.] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8048,19 +8046,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
-          "left_context": "In today's interconnected world, communication between people from different cultural backgrounds has become more frequent than ever.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Ultimately, embracing diversity helps create a world",
           "blank_slot": "where people live and work together with mutual respect",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "despite their differences.",
+          "left_anchor_words": "create a world",
+          "right_anchor_words": "despite their differences",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"where people live and work together with mutual respect\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"create a world\" (chốt ngữ cảnh trước) kết hợp chốt sau \"despite their differences\" đòi hỏi Mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"where people live and work together with mutual respect\".",
+          "xray_pattern_display": "create a world ➔ [Mệnh đề quan hệ: where people live and work together with mutual respect] ➔ despite their differences"
         },
         "option_deep_analysis": {
           "A": {

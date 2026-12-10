@@ -5683,18 +5683,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "For coastal communities, healthy reefs also act as natural wave barriers, absorbing storm energy and protecting beaches and fishing villages from severe erosion.",
           "left_context": "For coastal communities, healthy reefs also act as natural wave barriers, absorbing storm energy and protecting beaches and fishing villages from severe erosion.",
           "blank_slot": "Healthy coral reefs help shield coastal villages from storm waves and erosion.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Healthy coral reefs help shield coastal villages from storm waves and erosion.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Healthy coral reefs help shield coastal villages from storm waves and erosion.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5875,18 +5875,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rising ocean temperatures caused by climate change trigger a stress response known as coral bleaching, in which corals expel the colorful algae that provide them with essential nutrients.",
           "left_context": "Rising ocean temperatures caused by climate change trigger a stress response known as coral bleaching, in which corals expel the colorful algae that provide them with essential nutrients.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6092,18 +6092,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In underwater \"coral nurseries,\" scientists grow small fragments of heat-tolerant coral on suspended ropes until they are strong enough to be transplanted back onto damaged reefs.",
           "left_context": "In underwater \"coral nurseries,\" scientists grow small fragments of heat-tolerant coral on suspended ropes until they are strong enough to be transplanted back onto damaged reefs.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6318,7 +6318,7 @@
           "right_context": "Neuroscientists have long been fascinated by why music unlocks vivid memories far more reliably than ordinary spoken words.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (A)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (A) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (A)"
         },
@@ -7457,18 +7457,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "However, researchers caution that loud songs with catchy vocals often compete with the brain's language centers, lowering reading comprehension.",
           "left_context": "However, researchers caution that loud songs with catchy vocals often compete with the brain's language centers, lowering reading comprehension.",
           "blank_slot": "Songs with catchy lyrics can interfere with language processing during reading tasks.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (A) \"Songs with catchy lyrics can interfere with language processing during reading tasks.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Songs with catchy lyrics can interfere with language processing during reading tasks.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7837,18 +7837,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Remarkably, clinical studies show that musical memory often remains intact even in older adults experiencing memory loss or dementia.",
           "left_context": "Remarkably, clinical studies show that musical memory often remains intact even in older adults experiencing memory loss or dementia.",
           "blank_slot": "Familiar music can serve as a meaningful, non-medical tool to comfort older adults with memory decline.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Familiar music can serve as a meaningful, non-medical tool to comfort older adults with…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Familiar music can serve as a meaningful, non-medical tool to comfort older adults with…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8030,8 +8030,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
-          "evidence_sentence_en": "HOW MUSIC SHAPES HUMAN MEMORY",
-          "left_context": "HOW MUSIC SHAPES HUMAN MEMORY",
+          "evidence_sentence_en": "[III] Unlike a single fact stored in one region of the mind, a piece of music activates multiple brain networks at once—including areas responsible for hearing, movement, emotion, and long-term recall.",
+          "left_context": "[III] Unlike a single fact stored in one region of the mind, a piece of music activates multiple brain networks at once—including areas responsible for hearing, movement, emotion, and long-term recall.",
           "blank_slot": "Music powerfully strengthens human memory through multi-network brain activation, rhythmic chunking, and emotional ties, offering benefits from elder care to mindful studying.",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",

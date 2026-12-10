@@ -1653,18 +1653,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "which help them create personalized lessons and track students’ progress effectively.",
           "left_context": "which help them create personalized lessons and track students’ progress effectively.",
           "blank_slot": "Personalized lessons enabled by technology cater to students’ individual needs.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Personalized lessons enabled by technology cater to students’ individual needs.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Personalized lessons enabled by technology cater to students’ individual needs.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -1873,18 +1873,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
           "target_phrase": "[II]",
           "evidence_sentence_en": "[II] Online learning platforms, digital tools, and virtual classrooms have reshaped how students access and engage with knowledge.",
           "left_context": "",
           "blank_slot": "[II]",
           "right_context": "Online learning platforms, digital tools, and virtual classrooms have reshaped how students access and engage with knowledge.",
-          "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [II]",
+          "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 3 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2093,18 +2093,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "Teachers also benefit from these tools,",
-          "left_context": "Teachers also benefit from these tools,",
+          "evidence_sentence_en": "best answer to each of the following questions.",
+          "left_context": "best answer to each of the following questions.",
           "blank_slot": "teachers",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"teachers\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"teachers\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2311,18 +2311,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "(Ð The 21st century has witnessed remarkable advancements in technology, significantly transforming education worldwide.",
           "left_context": "(Ð The 21st century has witnessed remarkable advancements in technology, significantly transforming education worldwide.",
           "blank_slot": "The integration of technology into education offers accessibility and engagement benefits but",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"The integration of technology into education offers accessibility and engagement benefi…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"The integration of technology into education offers accessibility and engagement benefi…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2532,8 +2532,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "For instance, online learning platforms enable students to access quality education regardless of geographical constraints.",
-          "left_context": "For instance, online learning platforms enable students to access quality education regardless of geographical constraints.",
+          "evidence_sentence_en": "Additionally, digital tools such as interactive apps and e-books make learning more engaging, catering to different learning styles.",
+          "left_context": "Additionally, digital tools such as interactive apps and e-books make learning more engaging, catering to different learning styles.",
           "blank_slot": "Accessibility, teacher preparation, and cybersecurity are crucial for effective use of technology in",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -2752,8 +2752,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE IMPACT OF TECHNOLOGICAL ADVANCEMENTS ON EDUCATION",
-          "left_context": "THE IMPACT OF TECHNOLOGICAL ADVANCEMENTS ON EDUCATION",
+          "evidence_sentence_en": "(Ð The 21st century has witnessed remarkable advancements in technology, significantly transforming education worldwide.",
+          "left_context": "(Ð The 21st century has witnessed remarkable advancements in technology, significantly transforming education worldwide.",
           "blank_slot": "Increasing social interactions",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
@@ -3187,18 +3187,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "implementing robust data security measures are essential steps toward equitable and effective technology integration.",
           "left_context": "implementing robust data security measures are essential steps toward equitable and effective technology integration.",
           "blank_slot": "Effective technology integration requires collaboration between governments and schools.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (B) \"Effective technology integration requires collaboration between governments and schools.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (B) \"Effective technology integration requires collaboration between governments and schools.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3678,8 +3678,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
           "target_phrase": null,
-          "evidence_sentence_en": "[III] As technology becomes more integrated into education, it introduces both opportunities and challenges for educators and learners.",
-          "left_context": "[III] As technology becomes more integrated into education, it introduces both opportunities and challenges for educators and learners.",
+          "evidence_sentence_en": "Technological advancements offer numerous benefits for modern education.",
+          "left_context": "Technological advancements offer numerous benefits for modern education.",
           "blank_slot": "Technology integration in education presents challenges such as educational inequality, reduced",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
@@ -3894,16 +3894,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "To address this issue, city planners and governments are working to create more accessible green spaces for all urban residents.",
+          "left_context": "To address this issue, city planners and governments are working to create more accessible green spaces for all urban residents.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Paragraph 3.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 3"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4136,16 +4139,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "people",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "those",
+          "evidence_sentence_en": "Research shows that people who live near green spaces are generally healthier than those who do not.",
+          "left_context": "Research shows that people who live near green spaces are generally healthier than",
+          "blank_slot": "those",
+          "right_context": "who do not.",
+          "left_anchor_words": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): people.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: people"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 1 (điểm chốt: \"those\") ➔ Đối chiếu cho thấy đáp án (D) \"people\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4353,16 +4359,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "that areas with more green spaces experience lower levels of urban heat island effects - a phenomenon where urban areas are significantly warmer than their rural surroundings.",
+          "left_context": "that areas with more green spaces experience lower levels of urban heat island effects - a phenomenon where urban areas are significantly warmer than their rural surroundings.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Paragraph 4.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 4"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4613,16 +4622,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "necessary",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "vital",
+          "evidence_sentence_en": "Urban green spaces, such as parks, gardens, and forests, are vital to the health of cities and their residents.",
+          "left_context": "Urban green spaces, such as parks, gardens, and forests, are",
+          "blank_slot": "vital",
+          "right_context": "to the health of cities and their residents.",
+          "left_anchor_words": "Đoạn 1 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): necessary.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: necessary"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 1 (điểm chốt: \"vital\") ➔ Đối chiếu cho thấy đáp án (D) \"necessary\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4848,23 +4860,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Urban green spaces, such as parks, gardens, and forests, are vital to the health of cities and their residents.",
+          "left_context": "Urban green spaces, such as parks, gardens, and forests, are vital to the health of cities and their residents.",
+          "blank_slot": "Rooftop gardens are becoming a common solution for urban greenery.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Rooftop gardens are becoming a common solution for urban greenery.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5072,16 +5080,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "that areas with more green spaces experience lower levels of urban heat island effects - a phenomenon where urban areas are significantly warmer than their rural surroundings.",
+          "left_context": "that areas with more green spaces experience lower levels of urban heat island effects - a phenomenon where urban areas are significantly warmer than their rural surroundings.",
           "blank_slot": "Reducing urban noise",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Reducing urban noise.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Reducing urban noise"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Reducing urban noise\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5313,16 +5324,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "well-known",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "iconic",
+          "evidence_sentence_en": "This iconic park offers an escape from the city's fast pace and provides various activities for people of all ages.",
+          "left_context": "This",
+          "blank_slot": "iconic",
+          "right_context": "park offers an escape from the city's fast pace and provides various activities for people of all ages.",
+          "left_anchor_words": "Đoạn 2 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): well-known.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: well-known"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 2 (điểm chốt: \"iconic\") ➔ Đối chiếu cho thấy đáp án (B) \"well-known\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5554,16 +5568,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "One example of a successful urban green space is Central Park in New York City.",
+          "left_context": "One example of a successful urban green space is Central Park in New York City.",
           "blank_slot": "Urban areas with more green spaces tend to be cooler than those with fewer green spaces.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Urban areas with more green spaces tend to be cooler than those with fewer green spaces..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Urban areas with more green spaces tend to be cooler than those with fewer green spaces."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Urban areas with more green spaces tend to be cooler than those with fewer green spaces.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8513,19 +8530,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "THE JOURNEY TO MARS",
-          "left_context": "THE JOURNEY TO MARS",
+          "xray_mode": "cloze_syntax",
+          "left_context": "s. With advancements in technology, this dream is closer than ever to become a reality. In 2020, the Perseverance rover, launched by NASA,",
           "blank_slot": "was successfully deployed on Mars",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". Since landing, it has been collecting valuable data about the Martian surface, including evidence of ancient microbial life. The Perseve",
+          "left_anchor_words": "launched by NASA,",
+          "right_anchor_words": ". Since landing",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"was successfully deployed on Mars\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"launched by NASA,\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Since landing\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"was successfully deployed on Mars\".",
+          "xray_pattern_display": "launched by NASA, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): was successfully deployed on Mars] ➔ . Since landing"
         },
         "option_deep_analysis": {
           "A": {
@@ -8731,19 +8746,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The ultimate goal is to prepare for future human exploration of Mars, which is likely to happen as early as the 2030s.",
-          "left_context": "The ultimate goal is to prepare for future human exploration of Mars, which is likely to happen as early as the 2030s.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The Perseverance rover is part of a larger mission",
           "blank_slot": "whose purpose is to investigate the planet for potential human habitation",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "a larger mission",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"whose purpose is to investigate the planet for potential human habitation\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"a larger mission\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"whose purpose is to investigate the planet for potential human habitation\".",
+          "xray_pattern_display": "a larger mission ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): whose purpose is to investigate the planet for potential human habitation] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8949,19 +8962,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In 2020, the Perseverance rover, launched by NASA,",
-          "left_context": "In 2020, the Perseverance rover, launched by NASA,",
+          "xray_mode": "cloze_syntax",
+          "left_context": "arger mission (37) . The ultimate goal is to prepare for future human exploration of Mars, which is likely to happen as early as the 2030s.",
           "blank_slot": "By studying the planet's surface, the rover helps uncover its history and potential",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ". This includes studying its atmosphere, soil composition, and weather patterns to determine if humans can survive on the planet. Persevera",
+          "left_anchor_words": "as the 2030s.",
+          "right_anchor_words": ". This includes",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"By studying the planet's surface, the rover helps uncover its history and potential\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"as the 2030s.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This includes\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"By studying the planet's surface, the rover helps uncover its history and potential\".",
+          "xray_pattern_display": "as the 2030s. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): By studying the planet's surface, the rover helps uncover its history and potential] ➔ . This includes"
         },
         "option_deep_analysis": {
           "A": {
@@ -9167,19 +9178,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Perseverance is equipped with state-of-the-art instruments, such as high-resolution cameras and a",
-          "left_context": "Perseverance is equipped with state-of-the-art instruments, such as high-resolution cameras and a",
+          "xray_mode": "cloze_syntax",
+          "left_context": "anet. Perseverance is equipped with state-of-the-art instruments, such as high-resolution cameras and a helicopter drone named Ingenuity.",
           "blank_slot": "Its cameras and microphones serve as its eyes and ears, enabling it to sense its surroundings",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ". The data collected will not only enhance our understanding of Mars but also help design technologies for future missions. As scientists c",
+          "left_anchor_words": "drone named Ingenuity.",
+          "right_anchor_words": ". The data",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Its cameras and microphones serve as its eyes and ears, enabling it to sense its surrou…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"drone named Ingenuity.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". The data\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Its cameras and microphones serve as its eyes and ears, enabling it to sense its surroundings\".",
+          "xray_pattern_display": "drone named Ingenuity. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Its cameras and microphones serve as its eyes and ears, enabling it to sense its surroundings] ➔ . The data"
         },
         "option_deep_analysis": {
           "A": {
@@ -9385,19 +9394,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The ultimate goal is to prepare for future human exploration of Mars, which is likely to happen as early as the 2030s.",
-          "left_context": "The ultimate goal is to prepare for future human exploration of Mars, which is likely to happen as early as the 2030s.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "cientists continue to make groundbreaking discoveries, Perseverance stands as a symbol of humanity's determination to explore the unknown.",
           "blank_slot": "The rover's findings could pave the way for human missions to Mars",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "left_anchor_words": "explore the unknown.",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"The rover's findings could pave the way for human missions to Mars\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"explore the unknown.\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"The rover's findings could pave the way for human missions to Mars\".",
+          "xray_pattern_display": "explore the unknown. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): The rover's findings could pave the way for human missions to Mars] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

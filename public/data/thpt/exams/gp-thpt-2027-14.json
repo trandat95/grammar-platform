@@ -4006,9 +4006,9 @@
           "right_anchor_words": ", report lower",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (`whose + N`)",
-          "causal_bridge_vi": "Chốt trước \"these printed neighborhoods,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", report lower\" đòi hỏi Mệnh đề quan hệ sở hữu (`whose + N`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"whose homes withstand earthquakes and extreme heat\".",
-          "xray_pattern_display": "these printed neighborhoods, ➔ [Mệnh đề quan hệ sở hữu (`whose + N`): whose homes withstand earthquakes and extreme heat] ➔ , report lower"
+          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (whose + N)",
+          "causal_bridge_vi": "Chốt trước \"these printed neighborhoods,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", report lower\" đòi hỏi Mệnh đề quan hệ sở hữu (whose + N) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"whose homes withstand earthquakes and extreme heat\".",
+          "xray_pattern_display": "these printed neighborhoods, ➔ [Mệnh đề quan hệ sở hữu (whose + N): whose homes withstand earthquakes and extreme heat] ➔ , report lower"
         },
         "option_deep_analysis": {
           "A": {
@@ -5709,18 +5709,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Practical architectural adjustments, such as installing downward-shielded streetlamps, fitting exterior glass with subtle ceramic dot patterns that birds can detect, and switching to warmer amber-toned LEDs, dramatically reduce fatal strikes.",
           "left_context": "Practical architectural adjustments, such as installing downward-shielded streetlamps, fitting exterior glass with subtle ceramic dot patterns that birds can detect, and switching to warmer amber-toned LEDs, dramatically reduce fatal strikes.",
           "blank_slot": "Fitting exterior windows with subtle ceramic dot patterns helps birds notice glass surfaces and avoid collisions.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Fitting exterior windows with subtle ceramic dot patterns helps birds notice glass surf…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Fitting exterior windows with subtle ceramic dot patterns helps birds notice glass surf…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5901,18 +5901,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Drawn toward artificial radiance—especially during foggy or overcast nights when stars are obscured—exhausted birds circle illuminated towers repeatedly until they collapse from fatigue or strike reflective windowpanes.",
           "left_context": "Drawn toward artificial radiance—especially during foggy or overcast nights when stars are obscured—exhausted birds circle illuminated towers repeatedly until they collapse from fatigue or strike reflective windowpanes.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6118,18 +6118,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Beyond saving wildlife, curbing unnecessary night light yields immediate benefits for urban residents.",
           "left_context": "Beyond saving wildlife, curbing unnecessary night light yields immediate benefits for urban residents.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6344,7 +6344,7 @@
           "right_context": "Today, however, generative artificial intelligence can synthesize convincing video footage and clone a human voice from just a few seconds of recorded speech.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [I]",
           "right_anchor_words": "Đáp án (A)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [I] tại Đoạn 1 (điểm chốt: \"[I]\") ➔ Đối chiếu cho thấy đáp án (A) \"[I]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [I]] ➔ (A)"
         },
@@ -7483,18 +7483,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Because generation tools constantly evolve to outsmart detectors, a coalition of newsrooms, camera manufacturers, and software firms is also championing \"content credentials\": tamper-evident digital signatures embedded at the moment a genuine photograph or video is captured, allowing audiences to trace a file's origin and editing history.",
           "left_context": "Because generation tools constantly evolve to outsmart detectors, a coalition of newsrooms, camera manufacturers, and software firms is also championing \"content credentials\": tamper-evident digital signatures embedded at the moment a genuine photograph or video is captured, allowing audiences to trace a file's origin and editing history.",
           "blank_slot": "Content credentials embed tamper-evident digital signatures at capture to help viewers trace a file's origin and edits.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Content credentials embed tamper-evident digital signatures at capture to help viewers …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Content credentials embed tamper-evident digital signatures at capture to help viewers …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7863,18 +7863,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "[III] As synthetic media becomes virtually indistinguishable from authentic recordings to the naked eye, societies face an unprecedented test of shared truth.",
           "left_context": "[III] As synthetic media becomes virtually indistinguishable from authentic recordings to the naked eye, societies face an unprecedented test of shared truth.",
           "blank_slot": "Proving that authentic media is genuine is becoming just as important as trying to detect fake media.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Proving that authentic media is genuine is becoming just as important as trying to dete…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Proving that authentic media is genuine is becoming just as important as trying to dete…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8053,18 +8053,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Yet media scholars warn of a second, subtler hazard known as the \"liar's dividend.\" When citizens realize that any video or audio recording could theoretically be faked, dishonest public figures can easily dismiss genuine, incriminating evidence as an AI fabrication.",
           "left_context": "Yet media scholars warn of a second, subtler hazard known as the \"liar's dividend.\" When citizens realize that any video or audio recording could theoretically be faked, dishonest public figures can easily dismiss genuine, incriminating evidence as an AI fabrication.",
           "blank_slot": "As accessible deepfakes threaten public trust through both direct deception and the \"liar's dividend,\" safeguarding truth requires combining provenance technology with active lateral reading.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"As accessible deepfakes threaten public trust through both direct deception and the \"li…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"As accessible deepfakes threaten public trust through both direct deception and the \"li…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

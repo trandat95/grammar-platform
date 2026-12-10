@@ -5453,18 +5453,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "BEING A RESPONSIBLE DIGITAL CITIZEN",
-          "left_context": "BEING A RESPONSIBLE DIGITAL CITIZEN",
+          "evidence_sentence_en": "A responsible digital citizen is someone who uses technology in a sensible way and encourages others to do the same.",
+          "left_context": "A responsible digital citizen is someone who uses technology in a sensible way and encourages others to do the same.",
           "blank_slot": "They avoid using social m dpe. © protect themselves.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 5 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"They avoid using social m dpe. © protect themselves.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"They avoid using social m dpe. © protect themselves.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6213,18 +6213,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "When a digital citizen encounters one of these online scams, they should report it to the cyber police to stop this behavior from happening.",
           "left_context": "When a digital citizen encounters one of these online scams, they should report it to the cyber police to stop this behavior from happening.",
           "blank_slot": "Responsible digital citizens should report online scams to the cyber police.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"Responsible digital citizens should report online scams to the cyber police.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Responsible digital citizens should report online scams to the cyber police.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6871,18 +6871,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "They are careful about their online behavior and always try to be as polite as possible, which helps others to avoid having negative experiences online.",
           "left_context": "They are careful about their online behavior and always try to be as polite as possible, which helps others to avoid having negative experiences online.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7116,18 +7116,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In this way, digital citizens help others to feel safer and more comfortable in the digital world.",
           "left_context": "In this way, digital citizens help others to feel safer and more comfortable in the digital world.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7361,18 +7361,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
           "target_phrase": "[II]",
-          "evidence_sentence_en": "type of equipment isn't somethjig",
-          "left_context": "type of equipment isn't somethjig",
+          "evidence_sentence_en": "[II] Since this",
+          "left_context": "",
           "blank_slot": "[II]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Điền câu vào vị trí [II]",
+          "right_context": "Since this",
+          "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 5 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7605,18 +7605,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "target_phrase": null,
           "evidence_sentence_en": "Jumping up and down on a trampoline can leave you feeling exhausted after just a few minutes.",
           "left_context": "Jumping up and down on a trampoline can leave you feeling exhausted after just a few minutes.",
           "blank_slot": "exhausted",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "left_anchor_words": "Đoạn 4 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"exhausted\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"exhausted\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7854,8 +7854,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": null,
-          "evidence_sentence_en": "type of equipment isn't somethjig",
-          "left_context": "type of equipment isn't somethjig",
+          "evidence_sentence_en": "<u>stairs for a few days afterward.</u> [IV] This workout pushes your body to its limits, providing a more challenging experience than standard Pilates, and many find it an effective way to build both strength and flexibility.",
+          "left_context": "<u>stairs for a few days afterward.</u> [IV] This workout pushes your body to its limits, providing a more challenging experience than standard Pilates, and many find it an effective way to build both strength and flexibility.",
           "blank_slot": "Dynamic Running Therapy sessions",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Quy chiếu đại từ về danh từ phía trước",
@@ -8074,8 +8074,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "you would typically have at home, you'll need to visit a",
-          "left_context": "you would typically have at home, you'll need to visit a",
+          "evidence_sentence_en": "specialized Pilates center to try it.",
+          "left_context": "specialized Pilates center to try it.",
           "blank_slot": "building muscle strength",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
@@ -8292,8 +8292,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
           "target_phrase": null,
-          "evidence_sentence_en": "type of equipment isn't somethjig",
-          "left_context": "type of equipment isn't somethjig",
+          "evidence_sentence_en": "<u>stairs for a few days afterward.</u> [IV] This workout pushes your body to its limits, providing a more challenging experience than standard Pilates, and many find it an effective way to build both strength and flexibility.",
+          "left_context": "<u>stairs for a few days afterward.</u> [IV] This workout pushes your body to its limits, providing a more challenging experience than standard Pilates, and many find it an effective way to build both strength and flexibility.",
           "blank_slot": "Dynamic Running Therapy combines exercise with talk therapy in a comfortable setting.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
@@ -8512,8 +8512,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": null,
-          "evidence_sentence_en": "you would typically have at home, you'll need to visit a",
-          "left_context": "you would typically have at home, you'll need to visit a",
+          "evidence_sentence_en": "(IID) While it might look easy at first, don't be fooled—by the end of the session, your thighs will be burning, and you might struggle to walk up or down",
+          "left_context": "(IID) While it might look easy at first, don't be fooled—by the end of the session, your thighs will be burning, and you might struggle to walk up or down",
           "blank_slot": "closing down",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
@@ -8727,18 +8727,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Jumping up and down on a trampoline can leave you feeling exhausted after just a few minutes.",
           "left_context": "Jumping up and down on a trampoline can leave you feeling exhausted after just a few minutes.",
           "blank_slot": "Engaging in trampolining can lead to significant fatigue after only a few minutes of activity.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (C) \"Engaging in trampolining can lead to significant fatigue after only a few minutes of ac…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Engaging in trampolining can lead to significant fatigue after only a few minutes of ac…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8948,8 +8948,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "(@ Reformer Pilates is an advaeed-ari",
-          "left_context": "(@ Reformer Pilates is an advaeed-ari",
+          "evidence_sentence_en": "d more intense variation of traditional Pilates.",
+          "left_context": "d more intense variation of traditional Pilates.",
           "blank_slot": "Although it appears simple at first, be cautious—by the end of the session, your thighs will",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -9163,18 +9163,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Trampolining is gaining widespread popularity, with new centers popping up that feature as many as 150 trampolines.",
           "left_context": "Trampolining is gaining widespread popularity, with new centers popping up that feature as many as 150 trampolines.",
           "blank_slot": "The popularity of trampol ng ï",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (B) \"The popularity of trampol ng ï\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"The popularity of trampol ng ï\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9381,18 +9381,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "FITNESS TRENDS",
-          "left_context": "FITNESS TRENDS",
+          "evidence_sentence_en": "people are discovering that trampolining combines fun and fitness in a way that makes staying active much more enjoyable.",
+          "left_context": "people are discovering that trampolining combines fun and fitness in a way that makes staying active much more enjoyable.",
           "blank_slot": "Modern fitness trends cater to diverse needs by integrating fun, therapy, and structured",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Modern fitness trends cater to diverse needs by integrating fun, therapy, and structured\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Modern fitness trends cater to diverse needs by integrating fun, therapy, and structured\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

@@ -4463,23 +4463,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
+          "blank_slot": "While we wait for a cold cure to be developed",
+          "right_context": "most people simply end up taking some form of over-the-counter medication.",
+          "left_anchor_words": "",
+          "right_anchor_words": "most people simply",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "kết hợp chốt sau \"most people simply\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"While we wait for a cold cure to be developed\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): While we wait for a cold cure to be developed] ➔ most people simply"
         },
         "option_deep_analysis": {
           "A": {
@@ -4685,16 +4679,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "For example, aspirin appears to be the perfect drug to take to fight headaches and throat inflammation, but the truth is",
           "blank_slot": "that it can actually have adverse effects on us",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "7",
+          "left_anchor_words": "the truth is",
+          "right_anchor_words": "7",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): that it can actually have adverse effects on us.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: that it can actually have adverse effects on us"
+          "causal_bridge_vi": "Chốt trước \"the truth is\" (trợ động từ / be) kết hợp chốt sau \"7\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"that it can actually have adverse effects on us\".",
+          "xray_pattern_display": "the truth is ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that it can actually have adverse effects on us] ➔ 7"
         },
         "option_deep_analysis": {
           "A": {
@@ -4900,23 +4895,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "That means you could potentially",
+          "blank_slot": "infect a lot more people who are exposed to you with the virus",
+          "right_context": ".",
+          "left_anchor_words": "you could potentially",
+          "right_anchor_words": ".",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"you could potentially\" (trạng từ) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"infect a lot more people who are exposed to you with the virus\".",
+          "xray_pattern_display": "you could potentially ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): infect a lot more people who are exposed to you with the virus] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5122,16 +5111,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This condition is rare but serious,",
           "blank_slot": "occurring in children between the ages of three and twelve",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "rare but serious,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): occurring in children between the ages of three and twelve.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: occurring in children between the ages of three and twelve"
+          "causal_bridge_vi": "Chốt trước \"rare but serious,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"occurring in children between the ages of three and twelve\".",
+          "xray_pattern_display": "rare but serious, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): occurring in children between the ages of three and twelve] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5337,16 +5327,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It often affects the brain or liver, causing major organ damage and in very severe cases, death.",
           "blank_slot": "Therefore. doctors recommend that aspirin not be given to children younger than nineteen suffering from viral illnesses.",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ". Colds themselves may not harm us permanently, but the way we treat cold symptoms could.",
+          "left_anchor_words": "severe cases, death.",
+          "right_anchor_words": ". Colds themselves",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Therefore. doctors recommend that aspirin not be given to children younger than nineteen suffering from viral illnesses..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Therefore. doctors recommend that aspirin not be given to children younger than nineteen suffering from viral illnesses."
+          "causal_bridge_vi": "Chốt trước \"severe cases, death.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Colds themselves\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Therefore. doctors recommend that aspirin not be given to children younger than nineteen suffering from viral illnesses.\".",
+          "xray_pattern_display": "severe cases, death. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Therefore. doctors recommend that aspirin not be given to children younger than nineteen suffering from viral illnesses.] ➔ . Colds themselves"
         },
         "option_deep_analysis": {
           "A": {

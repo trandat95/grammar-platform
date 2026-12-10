@@ -2806,18 +2806,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Hydropower, which provides more than a quarter of national electricity, is becoming increasingly vulnerable to drought, and coal-fired power remains a major source of emissions.",
           "left_context": "Hydropower, which provides more than a quarter of national electricity, is becoming increasingly vulnerable to drought, and coal-fired power remains a major source of emissions.",
           "blank_slot": "Hydropower production is becoming less reliable due to climate factors.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "TRUE/ NOT TRUE/ NOT MENTIONED",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Hydropower production is becoming less reliable due to climate factors.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Hydropower production is becoming less reliable due to climate factors.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3026,18 +3026,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "However, the sector is quickly expanding due to multi-billion-dollar investments from global technology companies as well as local firms such as Viettel, in response to rising demand from a tech-savvy population.",
           "left_context": "However, the sector is quickly expanding due to multi-billion-dollar investments from global technology companies as well as local firms such as Viettel, in response to rising demand from a tech-savvy population.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3271,18 +3271,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Reserving AI for high-impact tasks, reducing unnecessary content generation, and using energy-intensive features sparingly can help limit its environmental footprint.",
           "left_context": "Reserving AI for high-impact tasks, reducing unnecessary content generation, and using energy-intensive features sparingly can help limit its environmental footprint.",
           "blank_slot": "Paragraph 5",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 5\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 5\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3513,23 +3513,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
+          "left_context": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
+          "blank_slot": "Rising labor costs encourage firms to invest in technological solutions as a means of improving workforce productivity.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Paraphrasing",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Rising labor costs encourage firms to invest in technological solutions as a means of i…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3735,16 +3731,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
+          "left_context": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
           "blank_slot": "Productivity gains may counterbalance workforce shrinkage.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "TRUE/ NOT TRUE/ NOT MENTIONED",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Productivity gains may counterbalance workforce shrinkage..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Productivity gains may counterbalance workforce shrinkage."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Productivity gains may counterbalance workforce shrinkage.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3950,23 +3949,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
+          "target_phrase": null,
+          "evidence_sentence_en": "OECD and Global Coalition on Ageing recommend addressing age-related prejudices, supporting technological solutions, adjusting financing models for the silver economy, and creating flexible career models and pensions.",
+          "left_context": "OECD and Global Coalition on Ageing recommend addressing age-related prejudices, supporting technological solutions, adjusting financing models for the silver economy, and creating flexible career models and pensions.",
+          "blank_slot": "Demographic ageing may encourage firms to adopt technological solutions as a response to labor shortages and rising wage pressures.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Suy luận",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Demographic ageing may encourage firms to adopt technological solutions as a response t…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4172,16 +4167,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tóm tắt ý chính toàn bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
+          "left_context": "As the population ages, the shrinking workforce will lead to high demand for workforce and therefore higher wages. <u>Higher wages incentivize firms to invest in technology to make labor more productive.</u> This productivity boost will offset the reduction in economic growth.",
           "blank_slot": "Although the ageing population increases demand in several sectors, the shrinking labor force is likely to undermine economic growth.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tóm tắt bài đọc",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Although the ageing population increases demand in several sectors, the shrinking labor force is likely to undermine economic growth..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Although the ageing population increases demand in several sectors, the shrinking labor force is likely to undermine economic growth."
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Although the ageing population increases demand in several sectors, the shrinking labor…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4389,16 +4387,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "[II] Communication, home and transport sectors will receive the biggest silver boost, while sectors such as e-autonomy, nutrition, health and security will also reap the opportunities offered by the silver economy.",
+          "left_context": "[II] Communication, home and transport sectors will receive the biggest silver boost, while sectors such as e-autonomy, nutrition, health and security will also reap the opportunities offered by the silver economy.",
           "blank_slot": "Education",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tìm thông tin không có trong đoạn",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Education.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Education"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Education\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4604,16 +4605,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "the global spending power of the silver generation",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "which",
+          "evidence_sentence_en": "[I] Euromonitor International reported that the global spending power of the silver generation reached over $12 trillion in 2020, which significantly exceeded the GDP of Latin America.",
+          "left_context": "[I] Euromonitor International reported that the global spending power of the silver generation reached over $12 trillion in 2020,",
+          "blank_slot": "which",
+          "right_context": "significantly exceeded the GDP of Latin America.",
+          "left_anchor_words": "Đoạn 3 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Từ quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): the global spending power of the silver generation.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: the global spending power of the silver generation"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 3 (điểm chốt: \"which\") ➔ Đối chiếu cho thấy đáp án (A) \"the global spending power of the silver generation\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4819,16 +4823,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "In France, people aged 50 and above hold nearly half of the country's purchasing power, while seniors are expected to account for 45% of total demand.",
+          "left_context": "In France, people aged 50 and above hold nearly half of the country's purchasing power, while seniors are expected to account for 45% of total demand.",
           "blank_slot": "Older consumers represent growing purchasing power worldwide.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt nội dung đoạn trong bài đọc",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Older consumers represent growing purchasing power worldwide..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Older consumers represent growing purchasing power worldwide."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Older consumers represent growing purchasing power worldwide.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5036,16 +5043,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "[III] Critics of these predictions may argue that the shrinking labor supply may lead to a decrease in potential output, and the decreasing workforce will drag on per capita income.",
+          "left_context": "[III] Critics of these predictions may argue that the shrinking labor supply may lead to a decrease in potential output, and the decreasing workforce will drag on per capita income.",
           "blank_slot": "shrinking labor supply",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu thông tin chi tiết",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): shrinking labor supply.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: shrinking labor supply"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"shrinking labor supply\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5253,16 +5263,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "benefit from the chances",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "reap the opportunities",
+          "evidence_sentence_en": "[II] Communication, home and transport sectors will receive the biggest silver boost, while sectors such as e-autonomy, nutrition, health and security will also reap the opportunities offered by the silver economy.",
+          "left_context": "[II] Communication, home and transport sectors will receive the biggest silver boost, while sectors such as e-autonomy, nutrition, health and security will also",
+          "blank_slot": "reap the opportunities",
+          "right_context": "offered by the silver economy.",
+          "left_anchor_words": "Đoạn 3 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): benefit from the chances.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: benefit from the chances"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"reap the opportunities\") ➔ Đối chiếu cho thấy đáp án (C) \"benefit from the chances\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5470,16 +5483,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Điền câu vào vị trí [III]",
+          "target_phrase": "[III]",
+          "evidence_sentence_en": "[III] Critics of these predictions may argue that the shrinking labor supply may lead to a decrease in potential output, and the decreasing workforce will drag on per capita income.",
           "left_context": "",
           "blank_slot": "[III]",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "Critics of these predictions may argue that the shrinking labor supply may lead to a decrease in potential output, and the decreasing workforce will drag on per capita income.",
+          "left_anchor_words": "Đoạn 4 · Điền câu vào vị trí [III]",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Chèn câu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): [III].",
-          "xray_pattern_display": "Mạch liên kết chuẩn: [III]"
+          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 4 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (D) \"[III]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Điền câu vào vị trí [III]] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7171,19 +7187,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
-          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks",
           "blank_slot": "but",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "also about building connections and showing who you are.",
+          "left_anchor_words": "about completing tasks",
+          "right_anchor_words": "also about building",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ và trạng từ liên kết",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"but\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"about completing tasks\" (chốt ngữ cảnh trước) kết hợp chốt sau \"also about building\" đòi hỏi Liên từ và trạng từ liên kết (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"but\".",
+          "xray_pattern_display": "about completing tasks ➔ [Liên từ và trạng từ liên kết: but] ➔ also about building"
         },
         "option_deep_analysis": {
           "A": {
@@ -7416,19 +7430,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
-          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "If you want to feel confident and noticed at work, here are some simple tips to help you become more visible: Introduce yourself",
           "blank_slot": "to",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "your team and take the initiative to talk to your colleagues.",
+          "left_anchor_words": "visible: Introduce yourself",
+          "right_anchor_words": "your team and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"to\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"visible: Introduce yourself\" (chốt ngữ cảnh trước) kết hợp chốt sau \"your team and\" đòi hỏi Giới từ (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"to\".",
+          "xray_pattern_display": "visible: Introduce yourself ➔ [Giới từ: to] ➔ your team and"
         },
         "option_deep_analysis": {
           "A": {
@@ -7636,19 +7648,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Complete your work profiles by adding an email signature and updating your personal information.",
-          "left_context": "Complete your work profiles by adding an email signature and updating your personal information.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Make sure your profile includes a clear photo and accurate details such as your",
           "blank_slot": "personal work profile",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "such as your",
+          "right_anchor_words": ".",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Trật tự từ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"personal work profile\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"such as your\" (mạo từ / hạn định) kết hợp chốt sau \".\" đòi hỏi Trật tự từ (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (B) \"personal work profile\".",
+          "xray_pattern_display": "such as your ➔ [Trật tự từ: personal work profile] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7856,19 +7866,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
-          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Try to connect with",
           "blank_slot": "other",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "teams once you feel more comfortable in your role.",
+          "left_anchor_words": "to connect with",
+          "right_anchor_words": "teams once you",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"other\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"to connect with\" (giới từ chốt) kết hợp chốt sau \"teams once you\" đòi hỏi Lượng từ (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"other\".",
+          "xray_pattern_display": "to connect with ➔ [Lượng từ: other] ➔ teams once you"
         },
         "option_deep_analysis": {
           "A": {
@@ -8088,19 +8096,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
-          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Joining employee groups is a good way to meet new colleagues and feel more",
           "blank_slot": "involved",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "at work.",
+          "left_anchor_words": "and feel more",
+          "right_anchor_words": "at work",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"involved\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"and feel more\" (chốt ngữ cảnh trước) kết hợp chốt sau \"at work\" đòi hỏi Từ vựng theo ngữ cảnh (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"involved\".",
+          "xray_pattern_display": "and feel more ➔ [Từ vựng theo ngữ cảnh: involved] ➔ at work"
         },
         "option_deep_analysis": {
           "A": {
@@ -8322,19 +8328,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
-          "left_context": "How to Be More Visible When You Start a New Job Starting a new job is not only about completing tasks (30) ________ also about building connections and showing who you are.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "These small steps can help you feel more confident and help your career get",
           "blank_slot": "on track",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "your career get",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Thành ngữ (Idioms)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"on track\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"your career get\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Thành ngữ (Idioms) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"on track\".",
+          "xray_pattern_display": "your career get ➔ [Thành ngữ (Idioms): on track] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8540,19 +8544,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Plastic-free shops encourage customers to bring reusable containers, while online grocers connect consumers directly with local farmers, eliminating the risk of huge food surplus while offering farmers the lion’s share of the retail price.",
-          "left_context": "Plastic-free shops encourage customers to bring reusable containers, while online grocers connect consumers directly with local farmers, eliminating the risk of huge food surplus while offering farmers the lion’s share of the retail price.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In response to public pressure, several large retailers have committed to reducing plastic waste by reusing, recycling or composting packaging,",
           "blank_slot": "while also setting deadlines for long-term environmental targets",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "or composting packaging,",
+          "right_anchor_words": ".",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Rút gọn 2 mệnh đề có cùng chủ ngữ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"while also setting deadlines for long-term environmental targets\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"or composting packaging,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Rút gọn 2 mệnh đề có cùng chủ ngữ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"while also setting deadlines for long-term environmental targets\".",
+          "xray_pattern_display": "or composting packaging, ➔ [Rút gọn 2 mệnh đề có cùng chủ ngữ: while also setting deadlines for long-term environmental targets] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8758,19 +8760,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Over the past decade, many major supermarket chains have faced criticism for unethical practices, including wasting food, underpaying suppliers, and overusing plastic packaging, all of which have contributed to environmental damage.",
-          "left_context": "Over the past decade, many major supermarket chains have faced criticism for unethical practices, including wasting food, underpaying suppliers, and overusing plastic packaging, all of which have contributed to environmental damage.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Although some supermarkets donate surplus food, charities report that only a small proportion is redistributed.",
           "blank_slot": "This suggests that current measures are insufficient",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ". Without greater openness, it is difficult to design effective strategies to reduce waste and manage surplus.",
+          "left_anchor_words": "proportion is redistributed.",
+          "right_anchor_words": ". Without greater",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"This suggests that current measures are insufficient\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"proportion is redistributed.\" (động từ / phân từ) kết hợp chốt sau \". Without greater\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"This suggests that current measures are insufficient\".",
+          "xray_pattern_display": "proportion is redistributed. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: This suggests that current measures are insufficient] ➔ . Without greater"
         },
         "option_deep_analysis": {
           "A": {
@@ -8976,19 +8976,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "These issues have led to growing consumer dissatisfaction, prompting supermarkets to reconsider their role in promoting sustainability.",
-          "left_context": "These issues have led to growing consumer dissatisfaction, prompting supermarkets to reconsider their role in promoting sustainability.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Plastic-free shops encourage customers to bring reusable containers, while online grocers connect consumers directly with local farmers, eliminating the risk of huge food surplus while offering farmers the lion’s share of the retail price.",
           "blank_slot": "These businesses demonstrate that sustainability can also be profitable",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ". There is no doubt that progress towards sustainability is slow.",
+          "left_anchor_words": "the retail price.",
+          "right_anchor_words": ". There is",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"These businesses demonstrate that sustainability can also be profitable\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"the retail price.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". There is\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"These businesses demonstrate that sustainability can also be profitable\".",
+          "xray_pattern_display": "the retail price. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: These businesses demonstrate that sustainability can also be profitable] ➔ . There is"
         },
         "option_deep_analysis": {
           "A": {
@@ -9194,19 +9192,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Plastic-free shops encourage customers to bring reusable containers, while online grocers connect consumers directly with local farmers, eliminating the risk of huge food surplus while offering farmers the lion’s share of the retail price.",
-          "left_context": "Plastic-free shops encourage customers to bring reusable containers, while online grocers connect consumers directly with local farmers, eliminating the risk of huge food surplus while offering farmers the lion’s share of the retail price.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "While large supermarkets are slow to change their long-established practices",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", these smaller initiatives may influence them to rethink their practices.",
+          "left_anchor_words": "",
+          "right_anchor_words": ", these smaller",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"While large supermarkets are slow to change their long-established practices\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \", these smaller\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"While large supermarkets are slow to change their long-established practices\".",
+          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: While large supermarkets are slow to change their long-established practices] ➔ , these smaller"
         },
         "option_deep_analysis": {
           "A": {
@@ -9412,19 +9408,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "These issues have led to growing consumer dissatisfaction, prompting supermarkets to reconsider their role in promoting sustainability.",
-          "left_context": "These issues have led to growing consumer dissatisfaction, prompting supermarkets to reconsider their role in promoting sustainability.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Ultimately, meaningful change will depend not only on corporate commitments",
           "blank_slot": "but also on changes in consumer behavior",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ".",
+          "left_anchor_words": "on corporate commitments",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Phép song hành",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"but also on changes in consumer behavior\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"on corporate commitments\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Phép song hành (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but also on changes in consumer behavior\".",
+          "xray_pattern_display": "on corporate commitments ➔ [Phép song hành: but also on changes in consumer behavior] ➔ ."
         },
         "option_deep_analysis": {
           "A": {

@@ -1026,9 +1026,9 @@
           "right_anchor_words": "signed first editions",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Động từ theo sau bởi `to V` (Verb Pattern)",
-          "causal_bridge_vi": "Chốt trước \"Readers hoping\" (động từ / phân từ) kết hợp chốt sau \"signed first editions\" đòi hỏi Động từ theo sau bởi `to V` (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to collect\".",
-          "xray_pattern_display": "Readers hoping ➔ [Động từ theo sau bởi `to V` (Verb Pattern): to collect] ➔ signed first editions"
+          "required_grammatical_role": "Động từ theo sau bởi to V (Verb Pattern)",
+          "causal_bridge_vi": "Chốt trước \"Readers hoping\" (động từ / phân từ) kết hợp chốt sau \"signed first editions\" đòi hỏi Động từ theo sau bởi to V (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to collect\".",
+          "xray_pattern_display": "Readers hoping ➔ [Động từ theo sau bởi to V (Verb Pattern): to collect] ➔ signed first editions"
         },
         "option_deep_analysis": {
           "A": {
@@ -4010,9 +4010,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"sparing healthy tissue,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which markedly reduces the debilitating side effects associated with conventional chemotherapy\".",
-          "xray_pattern_display": "sparing healthy tissue, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which markedly reduces the debilitating side effects associated with conventional chemotherapy] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"sparing healthy tissue,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which markedly reduces the debilitating side effects associated with conventional chemotherapy\".",
+          "xray_pattern_display": "sparing healthy tissue, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which markedly reduces the debilitating side effects associated with conventional chemotherapy] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4576,9 +4576,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not ... but ...`)",
-          "causal_bridge_vi": "Chốt trước \"for wealthy clinics,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not ... but ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but a foundational standard of care accessible to communities worldwide\".",
-          "xray_pattern_display": "for wealthy clinics, ➔ [Cấu trúc song song (`not ... but ...`): but a foundational standard of care accessible to communities worldwide] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not ... but ...)",
+          "causal_bridge_vi": "Chốt trước \"for wealthy clinics,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not ... but ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but a foundational standard of care accessible to communities worldwide\".",
+          "xray_pattern_display": "for wealthy clinics, ➔ [Cấu trúc song song (not ... but ...): but a foundational standard of care accessible to communities worldwide] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5715,18 +5715,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Beneath the platforms, textured concrete hulls act as artificial reefs, providing sheltered crevices where oysters, kelp, and juvenile fish can colonize and filter surrounding water.",
           "left_context": "Beneath the platforms, textured concrete hulls act as artificial reefs, providing sheltered crevices where oysters, kelp, and juvenile fish can colonize and filter surrounding water.",
           "blank_slot": "Textured concrete hulls underneath floating platforms can serve as artificial reefs that support marine life.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Textured concrete hulls underneath floating platforms can serve as artificial reefs tha…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Textured concrete hulls underneath floating platforms can serve as artificial reefs tha…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5907,18 +5907,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Yet transitioning from architectural pilot projects to full-scale floating districts poses intricate technical and legal hurdles.",
           "left_context": "Yet transitioning from architectural pilot projects to full-scale floating districts poses intricate technical and legal hurdles.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6124,18 +6124,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "As global sea levels continue to rise and coastal populations swell, urban planners are confronting a stark geographical reality: land along crowded shorelines is running out.",
           "left_context": "As global sea levels continue to rise and coastal populations swell, urban planners are confronting a stark geographical reality: land along crowded shorelines is running out.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6350,7 +6350,7 @@
           "right_context": "Travelling at speeds exceeding 27,000 kilometers per hour, even a paint fleck or a lost bolt carries enough kinetic energy to shatter solar panels or cripple a multimillion-dollar spacecraft.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (B)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (B) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (B)"
         },
@@ -7489,18 +7489,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Satellite operators already spend substantial sums on ground-based tracking radar and fuel-burning avoidance maneuvers, which shorten a satellite's profitable lifespan.",
           "left_context": "Satellite operators already spend substantial sums on ground-based tracking radar and fuel-burning avoidance maneuvers, which shorten a satellite's profitable lifespan.",
           "blank_slot": "Performing fuel-burning avoidance maneuvers reduces the profitable operating lifespan of a satellite.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Performing fuel-burning avoidance maneuvers reduces the profitable operating lifespan o…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Performing fuel-burning avoidance maneuvers reduces the profitable operating lifespan o…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7869,18 +7869,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "[I] High above Earth's atmosphere, low-Earth orbit has transformed from an empty frontier into a bustling commercial highway.",
           "left_context": "[I] High above Earth's atmosphere, low-Earth orbit has transformed from an empty frontier into a bustling commercial highway.",
           "blank_slot": "A severe Kessler cascade in low-Earth orbit would disrupt essential everyday services on Earth, such as banking and communications.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"A severe Kessler cascade in low-Earth orbit would disrupt essential everyday services o…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"A severe Kessler cascade in low-Earth orbit would disrupt essential everyday services o…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8059,18 +8059,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Economists increasingly describe orbital congestion as a classic \"tragedy of the commons.\" Because orbital space belongs to no single nation, private operators and state agencies have historically treated it as a free dumping ground, leaving defunct satellites and spent rocket stages to drift for decades.",
           "left_context": "Economists increasingly describe orbital congestion as a classic \"tragedy of the commons.\" Because orbital space belongs to no single nation, private operators and state agencies have historically treated it as a free dumping ground, leaving defunct satellites and spent rocket stages to drift for decades.",
           "blank_slot": "Growing orbital debris threatens vital satellite infrastructure as a shared-resource problem, requiring economic incentives, tighter rules, removal tech, and global cooperation.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Growing orbital debris threatens vital satellite infrastructure as a shared-resource pr…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Growing orbital debris threatens vital satellite infrastructure as a shared-resource pr…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

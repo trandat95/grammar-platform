@@ -905,16 +905,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Vera's exterior design is inspired by both modern automotive engineering and futuristic concepts.",
           "blank_slot": "Vera uses sensors and cameras as its eyes and ears, enabling it to navigate without human intervention",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". The most striking feature of Vera is its advanced sensor system, which allows it to detect obstacles, navigate complex road networks, and ensure passenger safety without human input.",
+          "left_anchor_words": "and futuristic concepts.",
+          "right_anchor_words": ". The most",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Vera uses sensors and cameras as its eyes and ears, enabling it to navigate without human intervention\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Vera uses sensors and cameras as its eyes and ears, enabling it to navigate without human intervention] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and futuristic concepts.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". The most\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Vera uses sensors and cameras as its eyes and ears, enabling it to navigate without human intervention\".",
+          "xray_pattern_display": "and futuristic concepts. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Vera uses sensors and cameras as its eyes and ears, enabling it to navigate without human intervention] ➔ . The most"
         },
         "option_deep_analysis": {
           "A": {
@@ -3179,18 +3179,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 13",
+          "paragraph_ref": "Đoạn 12",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Not only will the overall effects be difficult to predict, the real problem comes in predicting the effects on regions and specific localities.",
           "left_context": "Not only will the overall effects be difficult to predict, the real problem comes in predicting the effects on regions and specific localities.",
           "blank_slot": "Individuals can take steps to reduce their carbon footprint and mitigate the effects of climatechange.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 13 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 12 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 13 ➔ Đối chiếu cho thấy đáp án (C) \"Individuals can take steps to reduce their carbon footprint and mitigate the effects of…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 13 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 12 ➔ Đối chiếu cho thấy đáp án (C) \"Individuals can take steps to reduce their carbon footprint and mitigate the effects of…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 12 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6850,19 +6850,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 11",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "plan to visit.",
-          "left_context": "plan to visit.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Every year, millions of tourists",
           "blank_slot": "visit",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 11 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "beautiful destinations around the world, but not all travel is sustainable.",
+          "left_anchor_words": "millions of tourists",
+          "right_anchor_words": "beautiful destinations around",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 11 ➔ Đối chiếu cho thấy đáp án (C) \"visit\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 11 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"millions of tourists\" (chốt ngữ cảnh trước) kết hợp chốt sau \"beautiful destinations around\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"visit\".",
+          "xray_pattern_display": "millions of tourists ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): visit] ➔ beautiful destinations around"
         },
         "option_deep_analysis": {
           "A": {
@@ -7096,19 +7094,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Explore the Beauty of Eco-Tourism",
-          "left_context": "Explore the Beauty of Eco-Tourism",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "With",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "eco-tourism, you can travel responsibly and make a positive impact.",
+          "left_anchor_words": "",
+          "right_anchor_words": "eco-tourism, you can",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"With\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "kết hợp chốt sau \"eco-tourism, you can\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (C) \"With\".",
+          "xray_pattern_display": "Đầu câu ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): With] ➔ eco-tourism, you can"
         },
         "option_deep_analysis": {
           "A": {
@@ -7335,19 +7331,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "These places often have policies in place to conserve water and reduce single-use plastics.",
-          "left_context": "These places often have policies in place to conserve water and reduce single-use plastics.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Look for hotels or lodges that use renewable energy and",
           "blank_slot": "reduce",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "waste.",
+          "left_anchor_words": "renewable energy and",
+          "right_anchor_words": "waste",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"reduce\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"renewable energy and\" (liên từ / đại từ qh) kết hợp chốt sau \"waste\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"reduce\".",
+          "xray_pattern_display": "renewable energy and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): reduce] ➔ waste"
         },
         "option_deep_analysis": {
           "A": {
@@ -7599,19 +7593,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Explore the Beauty of Eco-Tourism",
-          "left_context": "Explore the Beauty of Eco-Tourism",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This means taking your trash with you, respecting wildlife, and staying on marked paths to",
           "blank_slot": "minimize",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "damage to the environment.",
+          "left_anchor_words": "marked paths to",
+          "right_anchor_words": "damage to the",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"minimize\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"marked paths to\" (sau \"to\") kết hợp chốt sau \"damage to the\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"minimize\".",
+          "xray_pattern_display": "marked paths to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): minimize] ➔ damage to the"
         },
         "option_deep_analysis": {
           "A": {
@@ -7845,19 +7837,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Explore the Beauty of Eco-Tourism",
-          "left_context": "Explore the Beauty of Eco-Tourism",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Before traveling,",
           "blank_slot": "carry out",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "some research on the environmental practices of the places you",
+          "left_anchor_words": "e Before traveling,",
+          "right_anchor_words": "some research on",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"carry out\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"e Before traveling,\" (động từ / phân từ) kết hợp chốt sau \"some research on\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (C) \"carry out\".",
+          "xray_pattern_display": "e Before traveling, ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): carry out] ➔ some research on"
         },
         "option_deep_analysis": {
           "A": {
@@ -8065,19 +8055,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Explore the Beauty of Eco-Tourism",
-          "left_context": "Explore the Beauty of Eco-Tourism",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Remember, your choices inspire",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "to protect the environment too!",
+          "left_anchor_words": "your choices inspire",
+          "right_anchor_words": "to protect the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"your choices inspire\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to protect the\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"others\".",
+          "xray_pattern_display": "your choices inspire ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ to protect the"
         },
         "option_deep_analysis": {
           "A": {
@@ -8303,19 +8291,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Discover the Future of Tech with SmartGadgets",
-          "left_context": "Discover the Future of Tech with SmartGadgets",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Experience",
           "blank_slot": "innovation",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "like never before with our smartphones that redefine connectivity.",
+          "left_anchor_words": "e Experience",
+          "right_anchor_words": "like never before",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"innovation\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"e Experience\" (chốt ngữ cảnh trước) kết hợp chốt sau \"like never before\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"innovation\".",
+          "xray_pattern_display": "e Experience ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): innovation] ➔ like never before"
         },
         "option_deep_analysis": {
           "A": {
@@ -8568,19 +8554,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "© Start (40) the benefits of advanced technology today, or wait for the future to catch up!",
-          "left_context": "© Start (40) the benefits of advanced technology today, or wait for the future to catch up!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "© Our",
           "blank_slot": "innovative technology solutions",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "will enhance your daily life and keep you ahead of the curve.",
+          "left_anchor_words": "© Our",
+          "right_anchor_words": "will enhance your",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (B) \"innovative technology solutions\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"© Our\" (mạo từ / hạn định) kết hợp chốt sau \"will enhance your\" đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (B) \"innovative technology solutions\".",
+          "xray_pattern_display": "© Our ➔ [Trật tự từ & Cụm danh từ (Word Order): innovative technology solutions] ➔ will enhance your"
         },
         "option_deep_analysis": {
           "A": {
@@ -8788,19 +8772,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Discover the Future of Tech with SmartGadgets",
-          "left_context": "Discover the Future of Tech with SmartGadgets",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Join thousands of customers",
           "blank_slot": "satisfied",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "—swith ther purchases and enjoy unparalleled performance.",
+          "left_anchor_words": "thousands of customers",
+          "right_anchor_words": "—swith ther purchases",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"satisfied\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"thousands of customers\" (chốt ngữ cảnh trước) kết hợp chốt sau \"—swith ther purchases\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"satisfied\".",
+          "xray_pattern_display": "thousands of customers ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: satisfied] ➔ —swith ther purchases"
         },
         "option_deep_analysis": {
           "A": {
@@ -9008,19 +8990,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Discover the Future of Tech with SmartGadgets",
-          "left_context": "Discover the Future of Tech with SmartGadgets",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e@ Show the features",
           "blank_slot": "to",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "your customers that truly set you apart from the competition.",
+          "left_anchor_words": "Show the features",
+          "right_anchor_words": "your customers that",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"to\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"Show the features\" (chốt ngữ cảnh trước) kết hợp chốt sau \"your customers that\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (C) \"to\".",
+          "xray_pattern_display": "Show the features ➔ [Giới từ & Cụm giới từ (Prepositions): to] ➔ your customers that"
         },
         "option_deep_analysis": {
           "A": {
@@ -9228,19 +9208,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Discover the Future of Tech with SmartGadgets",
-          "left_context": "Discover the Future of Tech with SmartGadgets",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Don't",
           "blank_slot": "miss",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "out on this once-in-a-lifetime opportunity to upgrade your tech.",
+          "left_anchor_words": "e Don't",
+          "right_anchor_words": "out on this",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"miss\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"e Don't\" (chốt ngữ cảnh trước) kết hợp chốt sau \"out on this\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"miss\".",
+          "xray_pattern_display": "e Don't ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): miss] ➔ out on this"
         },
         "option_deep_analysis": {
           "A": {
@@ -9448,19 +9426,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Discover the Future of Tech with SmartGadgets",
-          "left_context": "Discover the Future of Tech with SmartGadgets",
+          "xray_mode": "cloze_syntax",
+          "left_context": "© Start",
           "blank_slot": "enjoying",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "the benefits of advanced technology today, or wait for the future to catch up!",
+          "left_anchor_words": "© Start",
+          "right_anchor_words": "the benefits of",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"enjoying\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"© Start\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the benefits of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"enjoying\".",
+          "xray_pattern_display": "© Start ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): enjoying] ➔ the benefits of"
         },
         "option_deep_analysis": {
           "A": {

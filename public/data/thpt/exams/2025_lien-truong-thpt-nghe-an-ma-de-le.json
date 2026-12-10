@@ -3535,16 +3535,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Lifelong learning is essential for both personal and professional",
           "blank_slot": "growth",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "personal and professional",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): growth.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: growth"
+          "causal_bridge_vi": "Chốt trước \"personal and professional\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"growth\".",
+          "xray_pattern_display": "personal and professional ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): growth] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -3778,16 +3779,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Our programs are designed for",
           "blank_slot": "all",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "ages, with flexible schedules and",
+          "left_anchor_words": "are designed for",
+          "right_anchor_words": "ages, with flexible",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): all.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: all"
+          "causal_bridge_vi": "Chốt trước \"are designed for\" (giới từ chốt) kết hợp chốt sau \"ages, with flexible\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"all\".",
+          "xray_pattern_display": "are designed for ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): all] ➔ ages, with flexible"
         },
         "option_deep_analysis": {
           "A": {
@@ -3995,16 +3997,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Bring along curiosity and",
           "blank_slot": "take part in",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "our community.",
+          "left_anchor_words": "along curiosity and",
+          "right_anchor_words": "our community",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): take part in.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: take part in"
+          "causal_bridge_vi": "Chốt trước \"along curiosity and\" (liên từ / đại từ qh) kết hợp chốt sau \"our community\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"take part in\".",
+          "xray_pattern_display": "along curiosity and ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): take part in] ➔ our community"
         },
         "option_deep_analysis": {
           "A": {
@@ -4212,16 +4215,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "are available in libraries, schools, and online, making it easier for everyone to learn",
           "blank_slot": "in their own time",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "everyone to learn",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): in their own time.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: in their own time"
+          "causal_bridge_vi": "Chốt trước \"everyone to learn\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"in their own time\".",
+          "xray_pattern_display": "everyone to learn ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): in their own time] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -4454,16 +4458,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Our courses also help you develop skills that can be used in various",
           "blank_slot": "stages",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "of life.",
+          "left_anchor_words": "used in various",
+          "right_anchor_words": "of life",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): stages.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: stages"
+          "causal_bridge_vi": "Chốt trước \"used in various\" (mạo từ / hạn định) kết hợp chốt sau \"of life\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"stages\".",
+          "xray_pattern_display": "used in various ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): stages] ➔ of life"
         },
         "option_deep_analysis": {
           "A": {
@@ -4716,16 +4721,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Join us and make learning a lifelong journey to enrich your",
           "blank_slot": "knowledge",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "!",
+          "left_anchor_words": "to enrich your",
+          "right_anchor_words": "!",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): knowledge.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: knowledge"
+          "causal_bridge_vi": "Chốt trước \"to enrich your\" (mạo từ / hạn định) kết hợp chốt sau \"!\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"knowledge\".",
+          "xray_pattern_display": "to enrich your ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): knowledge] ➔ !"
         },
         "option_deep_analysis": {
           "A": {
@@ -5384,16 +5390,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "They integrate sensors, artificial intelligence, and cloud computing to ensure safe and efficient travel.",
           "blank_slot": "These vehicles are programmed to learn from their surroundings",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". By optimizing driving patterns, these vehicles are designed to minimize fuel consumption and reduce",
+          "left_anchor_words": "and efficient travel.",
+          "right_anchor_words": ". By optimizing",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"These vehicles are programmed to learn from their surroundings\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): These vehicles are programmed to learn from their surroundings] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and efficient travel.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". By optimizing\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"These vehicles are programmed to learn from their surroundings\".",
+          "xray_pattern_display": "and efficient travel. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): These vehicles are programmed to learn from their surroundings] ➔ . By optimizing"
         },
         "option_deep_analysis": {
           "A": {
@@ -6058,19 +6064,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly",
           "blank_slot": "hosts",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "the World Pickleball Championship in January 2025!",
+          "left_anchor_words": "as it proudly",
+          "right_anchor_words": "the World Pickleball",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"hosts\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"as it proudly\" (trạng từ) kết hợp chốt sau \"the World Pickleball\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"hosts\".",
+          "xray_pattern_display": "as it proudly ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): hosts] ➔ the World Pickleball"
         },
         "option_deep_analysis": {
           "A": {
@@ -6304,19 +6308,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Experience the thrill of competition at the new premium court of the Hoiana Resort & Golf,",
           "blank_slot": "featuring",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "eight state-of-the-art indoor and outdoor competition areas.",
+          "left_anchor_words": "Resort & Golf,",
+          "right_anchor_words": "eight state-of-the-art indoor",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"featuring\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Resort & Golf,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"eight state-of-the-art indoor\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"featuring\".",
+          "xray_pattern_display": "Resort & Golf, ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: featuring] ➔ eight state-of-the-art indoor"
         },
         "option_deep_analysis": {
           "A": {
@@ -6524,19 +6526,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Jan David, founder of Pickleball Global, emphasizes that with",
           "blank_slot": "international standard facilities",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "equipped to welcome players and fans from around the world.",
+          "left_anchor_words": "emphasizes that with",
+          "right_anchor_words": "equipped to welcome",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"international standard facilities\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"emphasizes that with\" (giới từ chốt) kết hợp chốt sau \"equipped to welcome\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"international standard facilities\".",
+          "xray_pattern_display": "emphasizes that with ➔ [Cấu tạo từ & Từ loại (Word Form): international standard facilities] ➔ equipped to welcome"
         },
         "option_deep_analysis": {
           "A": {
@@ -6768,19 +6768,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Tao Viet Hai, Deputy Director of the Department of Culture, Sports and Tourism of Quang Nam Province, highlights the",
           "blank_slot": "significant",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "potential of pickleball to enhance the province's economic and social development.",
+          "left_anchor_words": "Province, highlights the",
+          "right_anchor_words": "potential of pickleball",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"significant\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Province, highlights the\" (mạo từ / hạn định) kết hợp chốt sau \"potential of pickleball\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"significant\".",
+          "xray_pattern_display": "Province, highlights the ➔ [Cấu tạo từ & Từ loại (Word Form): significant] ➔ potential of pickleball"
         },
         "option_deep_analysis": {
           "A": {
@@ -7014,19 +7012,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "to become",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "distinctive attractions, drawing more tourists to Quang Nam.",
+          "left_anchor_words": "",
+          "right_anchor_words": "distinctive attractions, drawing",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"to become\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \"distinctive attractions, drawing\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"to become\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to become] ➔ distinctive attractions, drawing"
         },
         "option_deep_analysis": {
           "A": {
@@ -7234,19 +7230,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
-          "left_context": "Home of the World Pickleball Championship Join us in the enchanting ancient town of Hoi An as it proudly (25) the World Pickleball Championship in January 2025!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Mark your calendars for January 2025 and join us",
           "blank_slot": "in",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "Hoi An for a",
+          "left_anchor_words": "and join us",
+          "right_anchor_words": "Hoi An for",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"in\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"and join us\" (chốt ngữ cảnh trước) kết hợp chốt sau \"Hoi An for\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"in\".",
+          "xray_pattern_display": "and join us ➔ [Giới từ & Cụm giới từ (Prepositions): in] ➔ Hoi An for"
         },
         "option_deep_analysis": {
           "A": {
@@ -7458,8 +7452,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": null,
-          "evidence_sentence_en": "often takes the form of an image, video, or piece of text that conveys a humorous or satirical message.",
-          "left_context": "often takes the form of an image, video, or piece of text that conveys a humorous or satirical message.",
+          "evidence_sentence_en": "A meme is a cultural element that spreads rapidly among people, primarily through the internet.",
+          "left_context": "A meme is a cultural element that spreads rapidly among people, primarily through the internet.",
           "blank_slot": "serious",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
@@ -8769,18 +8763,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "Memes play a significant role in digital communication. <u>They serve as a means of social commentary, often providing a quick and_relatable_way to express opinions or highlight irrationalities.</u> Memes can be created by anyone, and their viral nature means they can reach a wide audience in a short amount of time.",
           "left_context": "Memes play a significant role in digital communication. <u>They serve as a means of social commentary, often providing a quick and_relatable_way to express opinions or highlight irrationalities.</u> Memes can be created by anyone, and their viral nature means they can reach a wide audience in a short amount of time.",
           "blank_slot": "Memes are mostly created by professional artists.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 4 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Memes are mostly created by professional artists.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Memes are mostly created by professional artists.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8987,18 +8981,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "single meme can continuously ey reflecting changing trends and cultural references.",
           "left_context": "single meme can continuously ey reflecting changing trends and cultural references.",
           "blank_slot": "Memes can evolve quickly ing changing trends and cultural references.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Memes can evolve quickly ing changing trends and cultural references.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Memes can evolve quickly ing changing trends and cultural references.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

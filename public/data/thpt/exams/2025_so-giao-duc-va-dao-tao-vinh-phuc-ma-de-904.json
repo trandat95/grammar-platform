@@ -2967,16 +2967,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
+          "left_context": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
           "blank_slot": "Globalization",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Globalization.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Globalization"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Globalization\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3208,16 +3211,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
+          "left_context": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
           "blank_slot": "development",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): development.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: development"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"development\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3451,16 +3457,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": null,
+          "evidence_sentence_en": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
+          "left_context": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
           "blank_slot": "individuals",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): individuals.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: individuals"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"individuals\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3697,16 +3706,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Unlike in the past, when long-term employment in one organization was common, today’s workforce must be prepared to continually upskill and reskill to increase their adaptability.",
+          "left_context": "Unlike in the past, when long-term employment in one organization was common, today’s workforce must be prepared to continually upskill and reskill to increase their adaptability.",
           "blank_slot": "temporary",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): temporary.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: temporary"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"temporary\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3943,23 +3955,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "advancements in artificial intelligence and automation.",
+          "left_context": "advancements in artificial intelligence and automation.",
+          "blank_slot": "Younger generations prefer jobs that match their principles and have a positive impact on society",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Younger generations prefer jobs that match their principles and have a positive impact …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4165,16 +4173,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
+          "left_context": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
           "blank_slot": "Lifelong learning is becoming essential due to rapid technological advancements.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Lifelong learning is becoming essential due to rapid technological advancements..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Lifelong learning is becoming essential due to rapid technological advancements."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Lifelong learning is becoming essential due to rapid technological advancements.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4380,16 +4391,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
+          "left_context": "In a world increasingly shaped by technological advancement, the concept of a \"career path\" has evolved dramatically.",
           "blank_slot": "Paragraph 3 Tác giả thao luận về mối quan hệ giữa mục đích nghé nghiệp và giá tri thé hệ ở đoạn văn nào?",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Paragraph 3 Tác giả thao luận về mối quan hệ giữa mục đích nghé nghiệp và giá tri thé hệ ở đoạn văn nào?.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 3 Tác giả thao luận về mối quan hệ giữa mục đích nghé nghiệp và giá tri thé hệ ở đoạn văn nào?"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 3 Tác giả thao luận về mối quan hệ giữa mục đích nghé nghiệp và giá tri thé h…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4597,16 +4611,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
+          "left_context": "One of the key challenges of navigating modern career paths is dealing with uncertainty.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Paragraph 2.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 2"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8560,19 +8577,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
-          "left_context": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Diwali, for instance,",
           "blank_slot": "is celebrated by Hindus worldwide to honor the triumph of good over evil",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "Diwali, for instance,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"is celebrated by Hindus worldwide to honor the triumph of good over evil\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Diwali, for instance,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"is celebrated by Hindus worldwide to honor the triumph of good over evil\".",
+          "xray_pattern_display": "Diwali, for instance, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): is celebrated by Hindus worldwide to honor the triumph of good over evil] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8778,19 +8793,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "showcases Brazil's rich heritage of music and dance.",
-          "left_context": "showcases Brazil's rich heritage of music and dance.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Another example is the Rio Carnival in Brazil,",
           "blank_slot": "which combines colorful costumes, lively music, and traditional dances into a grand celebration",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "Carnival in Brazil,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"which combines colorful costumes, lively music, and traditional dances into a grand cel…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"Carnival in Brazil,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"which combines colorful costumes, lively music, and traditional dances into a grand celebration\".",
+          "xray_pattern_display": "Carnival in Brazil, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which combines colorful costumes, lively music, and traditional dances into a grand celebration] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8996,19 +9009,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
-          "left_context": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "ival in Brazil, (37) . This vibrant event attracts millions of visitors each year and showcases Brazil's rich heritage of music and dance.",
           "blank_slot": "These events play a crucial role in preserving traditions and fostering a sense of belonging",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "One remarkable aspect of cultural festivals is how they bring people together, regardless of background. Traditional attire, food, and perf",
+          "left_anchor_words": "music and dance.",
+          "right_anchor_words": "One remarkable aspect",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"These events play a crucial role in preserving traditions and fostering a sense of belo…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"music and dance.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"One remarkable aspect\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"These events play a crucial role in preserving traditions and fostering a sense of belonging\".",
+          "xray_pattern_display": "music and dance. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): These events play a crucial role in preserving traditions and fostering a sense of belonging] ➔ One remarkable aspect"
         },
         "option_deep_analysis": {
           "A": {
@@ -9214,19 +9225,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
-          "left_context": "Cultural festivals, celebrated in various parts of the world, reflect the traditions and values of communities.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "s how they bring people together, regardless of background. Traditional attire, food, and performances are integral to these celebrations.",
           "blank_slot": "Participants often dress in traditional clothing that reflects their cultural heritage",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ". In some regions, unique rituals and practices form a central part of the festivities, such as the intricate designs of Rangoli during Diwa",
+          "left_anchor_words": "to these celebrations.",
+          "right_anchor_words": ". In some",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Participants often dress in traditional clothing that reflects their cultural heritage\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"to these celebrations.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". In some\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Participants often dress in traditional clothing that reflects their cultural heritage\".",
+          "xray_pattern_display": "to these celebrations. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Participants often dress in traditional clothing that reflects their cultural heritage] ➔ . In some"
         },
         "option_deep_analysis": {
           "A": {
@@ -9432,19 +9441,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "corners of the world to experience and appreciate the beauty of diverse cultures.",
-          "left_context": "corners of the world to experience and appreciate the beauty of diverse cultures.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With the help of social media and live-streaming platforms,",
           "blank_slot": "viewers across the globe can experience the joy and vibrancy of these events",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "and live-streaming platforms,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"viewers across the globe can experience the joy and vibrancy of these events\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"and live-streaming platforms,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"viewers across the globe can experience the joy and vibrancy of these events\".",
+          "xray_pattern_display": "and live-streaming platforms, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): viewers across the globe can experience the joy and vibrancy of these events] ➔ ."
         },
         "option_deep_analysis": {
           "A": {

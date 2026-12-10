@@ -5065,16 +5065,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "These anecdotes underscore the transformative power of education and the lasting legacy of committed teachers.",
           "blank_slot": "It is clear that academic success is only one measure of a teacher's true influence on a student's life path.",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Their ability to inspire, challenge, and nurture individual strengths is fundamental to both personal achievement and societal progress.",
+          "left_anchor_words": "of committed teachers.",
+          "right_anchor_words": ". Their ability",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"It is clear that academic success is only one measure of a teacher's true influence on a student's life path.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: It is clear that academic success is only one measure of a teacher's true influence on a student's life path.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"of committed teachers.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Their ability\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"It is clear that academic success is only one measure of a teacher's true influence on a student's life path.\".",
+          "xray_pattern_display": "of committed teachers. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: It is clear that academic success is only one measure of a teacher's true influence on a student's life path.] ➔ . Their ability"
         },
         "option_deep_analysis": {
           "A": {
@@ -5281,16 +5281,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Their ability to inspire, challenge, and nurture individual strengths is fundamental to both personal achievement and societal progress.",
           "blank_slot": "Therefore, continuous investment in high-quality teacher training and support systems is absolutely essential.",
           "right_context": ".",
-          "left_anchor_words": "",
+          "left_anchor_words": "and societal progress.",
           "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Therefore, continuous investment in high-quality teacher training and support systems is absolutely essential.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Therefore, continuous investment in high-quality teacher training and support systems is absolutely essential.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and societal progress.\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Therefore, continuous investment in high-quality teacher training and support systems is absolutely essential.\".",
+          "xray_pattern_display": "and societal progress. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Therefore, continuous investment in high-quality teacher training and support systems is absolutely essential.] ➔ ."
         },
         "option_deep_analysis": {
           "A": {

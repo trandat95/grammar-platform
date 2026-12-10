@@ -1026,9 +1026,9 @@
           "right_anchor_words": "empirical case studies",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Động từ theo sau bởi `to V` (Verb Pattern)",
-          "causal_bridge_vi": "Chốt trước \"Policy fellows intending\" (động từ / phân từ) kết hợp chốt sau \"empirical case studies\" đòi hỏi Động từ theo sau bởi `to V` (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (A) \"to present\".",
-          "xray_pattern_display": "Policy fellows intending ➔ [Động từ theo sau bởi `to V` (Verb Pattern): to present] ➔ empirical case studies"
+          "required_grammatical_role": "Động từ theo sau bởi to V (Verb Pattern)",
+          "causal_bridge_vi": "Chốt trước \"Policy fellows intending\" (động từ / phân từ) kết hợp chốt sau \"empirical case studies\" đòi hỏi Động từ theo sau bởi to V (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (A) \"to present\".",
+          "xray_pattern_display": "Policy fellows intending ➔ [Động từ theo sau bởi to V (Verb Pattern): to present] ➔ empirical case studies"
         },
         "option_deep_analysis": {
           "A": {
@@ -4007,9 +4007,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"calculations within microseconds,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"which forces engineers to house processors inside near-absolute-zero dilution refrigerators\".",
-          "xray_pattern_display": "calculations within microseconds, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which forces engineers to house processors inside near-absolute-zero dilution refrigerators] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"calculations within microseconds,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"which forces engineers to house processors inside near-absolute-zero dilution refrigerators\".",
+          "xray_pattern_display": "calculations within microseconds, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which forces engineers to house processors inside near-absolute-zero dilution refrigerators] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4385,9 +4385,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`)",
-          "causal_bridge_vi": "Chốt trước \"underlying quantum state,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits\".",
-          "xray_pattern_display": "underlying quantum state, ➔ [Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`): research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits] ➔ ."
+          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+          "causal_bridge_vi": "Chốt trước \"underlying quantum state,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits\".",
+          "xray_pattern_display": "underlying quantum state, ➔ [Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V): research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4573,9 +4573,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not through ... but through ...`)",
-          "causal_bridge_vi": "Chốt trước \"sudden singular breakthrough,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not through ... but through ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but through steady, incremental gains in qubit stability and architectural scale\".",
-          "xray_pattern_display": "sudden singular breakthrough, ➔ [Cấu trúc song song (`not through ... but through ...`): but through steady, incremental gains in qubit stability and architectural scale] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not through ... but through ...)",
+          "causal_bridge_vi": "Chốt trước \"sudden singular breakthrough,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not through ... but through ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but through steady, incremental gains in qubit stability and architectural scale\".",
+          "xray_pattern_display": "sudden singular breakthrough, ➔ [Cấu trúc song song (not through ... but through ...): but through steady, incremental gains in qubit stability and architectural scale] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5712,18 +5712,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "That low price tag raises the specter of unilateral deployment by a single wealthy nation or even a rogue billionaire acting without global consent, leaving vulnerable states bearing unintended hydrological fallout.",
           "left_context": "That low price tag raises the specter of unilateral deployment by a single wealthy nation or even a rogue billionaire acting without global consent, leaving vulnerable states bearing unintended hydrological fallout.",
           "blank_slot": "The relatively modest annual cost of SAI increases the risk that a single actor could deploy it without international approval.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"The relatively modest annual cost of SAI increases the risk that a single actor could d…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"The relatively modest annual cost of SAI increases the risk that a single actor could d…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5907,8 +5907,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "GEOENGINEERING DILEMMAS: COOLING A WARMING PLANET",
-          "left_context": "GEOENGINEERING DILEMMAS: COOLING A WARMING PLANET",
+          "evidence_sentence_en": "As global greenhouse-gas emissions continue to outstrip international reduction pledges, a once-taboo concept has crept into mainstream climate discourse: solar geoengineering.",
+          "left_context": "As global greenhouse-gas emissions continue to outstrip international reduction pledges, a once-taboo concept has crept into mainstream climate discourse: solar geoengineering.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -6121,18 +6121,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Unlike deep emissions cuts, which demand coordinated sacrifice from major economies, stratospheric spraying is strikingly inexpensive—estimated at a few billion dollars annually.",
           "left_context": "Unlike deep emissions cuts, which demand coordinated sacrifice from major economies, stratospheric spraying is strikingly inexpensive—estimated at a few billion dollars annually.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6341,13 +6341,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] Human beings have always extended their biological minds through external artifacts.",
-          "left_context": "[I] Human beings have always extended their biological minds through external artifacts.",
+          "evidence_sentence_en": "[IV] Generative artificial intelligence fundamentally alters that division of cognitive labor. Because large language models can summarize dense legal briefs, debug intricate code, and compose polished essays within sec",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Generative artificial intelligence fundamentally alters that division of cognitive labor. Because large language models can summarize dense legal briefs, debug intricate code, and compose polished essays within sec",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
@@ -7486,18 +7486,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Empirical studies in educational psychology suggest a troubling paradox: while AI assistance dramatically boosts immediate task performance, learners who lean reflexively on generated drafts often retain fewer conceptual links and exhibit weaker diagnostic judgment when the tool is subsequently withdrawn.",
           "left_context": "Empirical studies in educational psychology suggest a troubling paradox: while AI assistance dramatically boosts immediate task performance, learners who lean reflexively on generated drafts often retain fewer conceptual links and exhibit weaker diagnostic judgment when the tool is subsequently withdrawn.",
           "blank_slot": "Learners who rely automatically on AI-generated drafts may perform better immediately yet show weaker judgment once the tool is removed.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Learners who rely automatically on AI-generated drafts may perform better immediately y…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Learners who rely automatically on AI-generated drafts may perform better immediately y…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7866,18 +7866,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Over time, habitual delegation risks producing an \"illusion of competence,\" in which fluent AI-assisted outputs mask an underlying hollowing of independent expertise, particularly among novices who have not yet built foundational mental models to audit an algorithm's plausible-sounding hallucinations.",
           "left_context": "Over time, habitual delegation risks producing an \"illusion of competence,\" in which fluent AI-assisted outputs mask an underlying hollowing of independent expertise, particularly among novices who have not yet built foundational mental models to audit an algorithm's plausible-sounding hallucinations.",
           "blank_slot": "Novices are uniquely disadvantaged by heavy AI reliance because they lack the internalized knowledge needed to detect plausible-sounding AI errors.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Novices are uniquely disadvantaged by heavy AI reliance because they lack the internali…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Novices are uniquely disadvantaged by heavy AI reliance because they lack the internali…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8056,18 +8056,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Because large language models can summarize dense legal briefs, debug intricate code, and compose polished essays within seconds, users are increasingly offloading not merely factual recall, but active reasoning and synthesis.",
           "left_context": "Because large language models can summarize dense legal briefs, debug intricate code, and compose polished essays within seconds, users are increasingly offloading not merely factual recall, but active reasoning and synthesis.",
           "blank_slot": "Unlike earlier passive tools, generative AI allows users to offload active reasoning—risking skill erosion if used substitutively—so sustaining human expertise requires workflows that preserve productive struggle alongside complementary AI support.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Unlike earlier passive tools, generative AI allows users to offload active reasoning—ri…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Unlike earlier passive tools, generative AI allows users to offload active reasoning—ri…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

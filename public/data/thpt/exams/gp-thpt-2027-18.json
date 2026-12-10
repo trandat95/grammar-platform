@@ -4005,9 +4005,9 @@
           "right_anchor_words": ".",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"reset once compromised,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which renders unauthorized inference of mental states uniquely irreversible\".",
-          "xray_pattern_display": "reset once compromised, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which renders unauthorized inference of mental states uniquely irreversible] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"reset once compromised,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which renders unauthorized inference of mental states uniquely irreversible\".",
+          "xray_pattern_display": "reset once compromised, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which renders unauthorized inference of mental states uniquely irreversible] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4571,9 +4571,9 @@
           "right_anchor_words": ", can neurotechnology",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "ĐỘNG TỪ CHÍNH SAU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"tradable commercial commodity,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", can neurotechnology\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as an inviolable extension of personal dignity\".",
-          "xray_pattern_display": "tradable commercial commodity, ➔ [Cấu trúc song song (`not as ... but as ...`): but as an inviolable extension of personal dignity] ➔ , can neurotechnology"
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"tradable commercial commodity,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", can neurotechnology\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"but as an inviolable extension of personal dignity\".",
+          "xray_pattern_display": "tradable commercial commodity, ➔ [Cấu trúc song song (not as ... but as ...): but as an inviolable extension of personal dignity] ➔ , can neurotechnology"
         },
         "option_deep_analysis": {
           "A": {
@@ -5710,18 +5710,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Verification protocols increasingly pair acoustic monitoring, environmental DNA sampling, and satellite imagery with local Indigenous stewardship, ensuring that ecological gains are both scientifically robust and socially equitable.",
           "left_context": "Verification protocols increasingly pair acoustic monitoring, environmental DNA sampling, and satellite imagery with local Indigenous stewardship, ensuring that ecological gains are both scientifically robust and socially equitable.",
           "blank_slot": "Modern verification frameworks combine scientific monitoring tools with Indigenous local stewardship.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Modern verification frameworks combine scientific monitoring tools with Indigenous loca…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Modern verification frameworks combine scientific monitoring tools with Indigenous loca…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5905,8 +5905,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "BIODIVERSITY CREDIT MARKETS: PROMISE AND PERIL",
-          "left_context": "BIODIVERSITY CREDIT MARKETS: PROMISE AND PERIL",
+          "evidence_sentence_en": "In response, economists and environmental organizations have begun piloting biodiversity credit markets—financial mechanisms that allow corporations, philanthropists, and governments to purchase verified units representing measurable ecological gains, such as restored wetland habitats, recovered pollinator populations, or re-established coral reefs.",
+          "left_context": "In response, economists and environmental organizations have begun piloting biodiversity credit markets—financial mechanisms that allow corporations, philanthropists, and governments to purchase verified units representing measurable ecological gains, such as restored wetland habitats, recovered pollinator populations, or re-established coral reefs.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -6119,18 +6119,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In response, economists and environmental organizations have begun piloting biodiversity credit markets—financial mechanisms that allow corporations, philanthropists, and governments to purchase verified units representing measurable ecological gains, such as restored wetland habitats, recovered pollinator populations, or re-established coral reefs.",
           "left_context": "In response, economists and environmental organizations have begun piloting biodiversity credit markets—financial mechanisms that allow corporations, philanthropists, and governments to purchase verified units representing measurable ecological gains, such as restored wetland habitats, recovered pollinator populations, or re-established coral reefs.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6345,7 +6345,7 @@
           "right_context": "Because these systems acquire statistical representations of meaning directly from massive text corpora, the linguistic distribution of their training data quietly determines which conceptual frameworks they treat as universal defaults.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (C)"
         },
@@ -7484,18 +7484,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Moreover, because English tokens are encoded far more efficiently by standard tokenizers than scripts from low-resource languages, speakers of underrepresented tongues often pay higher computational costs and experience slower inference speeds for equivalent queries.",
           "left_context": "Moreover, because English tokens are encoded far more efficiently by standard tokenizers than scripts from low-resource languages, speakers of underrepresented tongues often pay higher computational costs and experience slower inference speeds for equivalent queries.",
           "blank_slot": "Speakers of underrepresented languages can face higher computational costs and slower inference because standard tokenizers encode English more efficiently.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Speakers of underrepresented languages can face higher computational costs and slower i…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Speakers of underrepresented languages can face higher computational costs and slower i…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7864,18 +7864,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Initiatives focused on sovereign multilingual corpora, equitable tokenizer architectures, and community-led evaluation benchmarks aim to ensure that non-English languages are modeled natively rather than treated as secondary translations of English thought.",
           "left_context": "Initiatives focused on sovereign multilingual corpora, equitable tokenizer architectures, and community-led evaluation benchmarks aim to ensure that non-English languages are modeled natively rather than treated as secondary translations of English thought.",
           "blank_slot": "Evaluating multilingual AI systems solely on English-translated benchmarks is likely to overlook culturally specific errors and epistemic losses.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Evaluating multilingual AI systems solely on English-translated benchmarks is likely to…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Evaluating multilingual AI systems solely on English-translated benchmarks is likely to…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8054,18 +8054,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[III] Because these systems acquire statistical representations of meaning directly from massive text corpora, the linguistic distribution of their training data quietly determines which conceptual frameworks they treat as universal defaults.",
           "left_context": "[III] Because these systems acquire statistical representations of meaning directly from massive text corpora, the linguistic distribution of their training data quietly determines which conceptual frameworks they treat as universal defaults.",
           "blank_slot": "English-dominated training data embeds Anglophone conceptual defaults and computational inequities into large language models, making multilingual corpora and native evaluation essential to preserving human cognitive diversity.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"English-dominated training data embeds Anglophone conceptual defaults and computational…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"English-dominated training data embeds Anglophone conceptual defaults and computational…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

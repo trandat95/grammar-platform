@@ -5710,18 +5710,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Similar forest strips in Southeast Asia help Asian elephants move between feeding grounds without wandering into rural villages, reducing conflict with local farmers.",
           "left_context": "Similar forest strips in Southeast Asia help Asian elephants move between feeding grounds without wandering into rural villages, reducing conflict with local farmers.",
           "blank_slot": "Forest corridors in Southeast Asia help reduce conflict between Asian elephants and local farmers.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Forest corridors in Southeast Asia help reduce conflict between Asian elephants and loc…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Forest corridors in Southeast Asia help reduce conflict between Asian elephants and loc…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5902,18 +5902,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In Banff National Park in Canada, wildlife overpasses and underpasses have cut animal-vehicle collisions by more than 80 percent while recording hundreds of thousands of safe crossings.",
           "left_context": "In Banff National Park in Canada, wildlife overpasses and underpasses have cut animal-vehicle collisions by more than 80 percent while recording hundreds of thousands of safe crossings.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6119,18 +6119,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Over generations, small isolated groups lose genetic diversity, leaving endangered species far more vulnerable to disease and sudden climate shifts.",
           "left_context": "Over generations, small isolated groups lose genetic diversity, leaving endangered species far more vulnerable to disease and sudden climate shifts.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6345,7 +6345,7 @@
           "right_context": "In response, millions of students and working adults are turning to \"micro-credentials\"—short, focused learning programs that certify mastery of a specific practical skill.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (B)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (B) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (B)"
         },
@@ -7484,18 +7484,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In fact, several technology and healthcare organizations now fund micro-credential courses for their own employees, allowing workers to move into higher-paying roles without leaving the company.",
           "left_context": "In fact, several technology and healthcare organizations now fund micro-credential courses for their own employees, allowing workers to move into higher-paying roles without leaving the company.",
           "blank_slot": "Some companies pay for micro-credential courses so current employees can advance into better-paid positions.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Some companies pay for micro-credential courses so current employees can advance into b…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Some companies pay for micro-credential courses so current employees can advance into b…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7864,18 +7864,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Moreover, with thousands of providers competing online, the quality of certificates varies widely, meaning learners must check whether a program is genuinely respected by employers.",
           "left_context": "Moreover, with thousands of providers competing online, the quality of certificates varies widely, meaning learners must check whether a program is genuinely respected by employers.",
           "blank_slot": "Learners should research a micro-credential provider's reputation with employers before enrolling.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Learners should research a micro-credential provider's reputation with employers before…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Learners should research a micro-credential provider's reputation with employers before…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8054,18 +8054,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[III] In response, millions of students and working adults are turning to \"micro-credentials\"—short, focused learning programs that certify mastery of a specific practical skill.",
           "left_context": "[III] In response, millions of students and working adults are turning to \"micro-credentials\"—short, focused learning programs that certify mastery of a specific practical skill.",
           "blank_slot": "Micro-credentials offer flexible, verifiable ways to build practical skills for a fast-changing job market, working best alongside—rather than replacing—strong foundational education.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Micro-credentials offer flexible, verifiable ways to build practical skills for a fast-…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Micro-credentials offer flexible, verifiable ways to build practical skills for a fast-…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

@@ -4595,16 +4595,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Counter-urbanisation can bring positive effects on a country.",
           "blank_slot": "Moving away from major cities can help to alleviate issues such as overcrowding, traffic congestion, and pollution in those urban areas",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". What's more, it can even create opportunities for rural development as an increase in the rural population can encourage significant investment in businesses and infrastructure in the countryside.",
+          "left_anchor_words": "on a country.",
+          "right_anchor_words": ". What's more",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Moving away from major cities can help to alleviate issues such as overcrowding, traffic congestion, and pollution in those urban areas\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Moving away from major cities can help to alleviate issues such as overcrowding, traffic congestion, and pollution in those urban areas] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"on a country.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". What's more\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Moving away from major cities can help to alleviate issues such as overcrowding, traffic congestion, and pollution in those urban areas\".",
+          "xray_pattern_display": "on a country. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Moving away from major cities can help to alleviate issues such as overcrowding, traffic congestion, and pollution in those urban areas] ➔ . What's more"
         },
         "option_deep_analysis": {
           "A": {
@@ -4811,16 +4811,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "However, counter-urbanisation has also brought challenges to rural areas in some cases.",
           "blank_slot": "Many rural areas lack basic amenities such as medical facilities, schools and public transportation, making it difficult for newcomers to settle in",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". This puts a strain on rural infrastructure and services.",
+          "left_anchor_words": "in some cases.",
+          "right_anchor_words": ". This puts",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Many rural areas lack basic amenities such as medical facilities, schools and public transportation, making it difficult for newcomers to settle in\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Many rural areas lack basic amenities such as medical facilities, schools and public transportation, making it difficult for newcomers to settle in] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"in some cases.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This puts\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Many rural areas lack basic amenities such as medical facilities, schools and public transportation, making it difficult for newcomers to settle in\".",
+          "xray_pattern_display": "in some cases. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Many rural areas lack basic amenities such as medical facilities, schools and public transportation, making it difficult for newcomers to settle in] ➔ . This puts"
         },
         "option_deep_analysis": {
           "A": {
@@ -6021,18 +6021,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for its massive expectations but acceptance of ourselves is the most beautiful type of beauty.",
           "left_context": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for its massive expectations but acceptance of ourselves is the most beautiful type of beauty.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6266,18 +6266,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Whether it's the hourglass figure in Western cultures or the fair and flawless skin in some Asian cultures, these standards often reflect the values, traditions, and ideals of a particular society.",
           "left_context": "Whether it's the hourglass figure in Western cultures or the fair and flawless skin in some Asian cultures, these standards often reflect the values, traditions, and ideals of a particular society.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6511,18 +6511,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for its massive expectations but acceptance of ourselves is the most beautiful type of beauty.",
           "left_context": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for its massive expectations but acceptance of ourselves is the most beautiful type of beauty.",
           "blank_slot": "morals",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 5 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tìm thông tin không có trong đoạn",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"morals\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"morals\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6729,18 +6729,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Korea, in particular, has the most diverse beauty standards, as well as the ideal slender form observed throughout Eastern Asia.",
           "left_context": "Korea, in particular, has the most diverse beauty standards, as well as the ideal slender form observed throughout Eastern Asia.",
           "blank_slot": "Beauty standards in Korea include a preference for a slender figure and pale skin.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "TRUE/ NOT TRUE/ NOT MENTIONED",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Beauty standards in Korea include a preference for a slender figure and pale skin.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Beauty standards in Korea include a preference for a slender figure and pale skin.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

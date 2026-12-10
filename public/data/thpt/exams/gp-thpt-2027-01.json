@@ -5737,18 +5737,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "At the core of most vertical farms are hydroponic or aeroponic systems, which deliver nutrient-rich water directly to plant roots without soil.",
           "left_context": "At the core of most vertical farms are hydroponic or aeroponic systems, which deliver nutrient-rich water directly to plant roots without soil.",
           "blank_slot": "Closed-loop water systems allow vertical farms to save up to 90 percent of water compared to traditional farming.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Closed-loop water systems allow vertical farms to save up to 90 percent of water compar…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Closed-loop water systems allow vertical farms to save up to 90 percent of water compar…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5929,18 +5929,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Even so, proponents believe vertical farming will play a vital complementary role in future food systems.",
           "left_context": "Even so, proponents believe vertical farming will play a vital complementary role in future food systems.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6146,18 +6146,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rather than replacing traditional rural farms, urban vertical farms are expected to strengthen local food security and make metropolitan supply chains far more resilient against climate shocks.",
           "left_context": "Rather than replacing traditional rural farms, urban vertical farms are expected to strengthen local food security and make metropolitan supply chains far more resilient against climate shocks.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6366,13 +6366,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] Within less than a decade, short-form video platforms have transformed how billions of people consume information and entertainment.",
-          "left_context": "[I] Within less than a decade, short-form video platforms have transformed how billions of people consume information and entertainment.",
+          "evidence_sentence_en": "[IV] Cognitive neuroscientists explain this magnetic pull through the concept of variable rewards. Because users never know whether the next clip will be hilarious, informative, or dull, the brain releases small pulses",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Cognitive neuroscientists explain this magnetic pull through the concept of variable rewards. Because users never know whether the next clip will be hilarious, informative, or dull, the brain releases small pulses",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
@@ -7511,18 +7511,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Simple behavioral boundaries, such as keeping short-video apps off the home screen, scheduling dedicated deep-reading sessions, and allowing moments of quiet boredom without reaching for a phone, can gradually rebuild cognitive endurance.",
           "left_context": "Simple behavioral boundaries, such as keeping short-video apps off the home screen, scheduling dedicated deep-reading sessions, and allowing moments of quiet boredom without reaching for a phone, can gradually rebuild cognitive endurance.",
           "blank_slot": "Allowing brief periods of boredom without using a phone can help rebuild cognitive endurance.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Allowing brief periods of boredom without using a phone can help rebuild cognitive endu…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Allowing brief periods of boredom without using a phone can help rebuild cognitive endu…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7891,18 +7891,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Short educational videos have democratized access to bite-sized tutorials on everything from physics experiments to culinary skills, sparking initial interest among learners who might otherwise feel intimidated by formal textbooks.",
           "left_context": "Short educational videos have democratized access to bite-sized tutorials on everything from physics experiments to culinary skills, sparking initial interest among learners who might otherwise feel intimidated by formal textbooks.",
           "blank_slot": "Short educational clips work best as a gateway or supplement rather than a complete replacement for deep study.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Short educational clips work best as a gateway or supplement rather than a complete rep…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Short educational clips work best as a gateway or supplement rather than a complete rep…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8081,18 +8081,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Short educational videos have democratized access to bite-sized tutorials on everything from physics experiments to culinary skills, sparking initial interest among learners who might otherwise feel intimidated by formal textbooks.",
           "left_context": "Short educational videos have democratized access to bite-sized tutorials on everything from physics experiments to culinary skills, sparking initial interest among learners who might otherwise feel intimidated by formal textbooks.",
           "blank_slot": "While short-form videos offer accessible bite-sized learning, their variable-reward design fragments deep focus, making intentional attentional habits essential today.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"While short-form videos offer accessible bite-sized learning, their variable-reward des…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"While short-form videos offer accessible bite-sized learning, their variable-reward des…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

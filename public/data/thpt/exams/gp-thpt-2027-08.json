@@ -5708,18 +5708,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "To bridge this gap, agricultural cooperatives and local startups are introducing \"drone-as-a-service\" models, allowing smallholders to rent aerial scanning and spraying by the hectare rather than buying expensive hardware outright.",
           "left_context": "To bridge this gap, agricultural cooperatives and local startups are introducing \"drone-as-a-service\" models, allowing smallholders to rent aerial scanning and spraying by the hectare rather than buying expensive hardware outright.",
           "blank_slot": "\"Drone-as-a-service\" models let small farmers pay per hectare instead of purchasing costly equipment themselves.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"\"Drone-as-a-service\" models let small farmers pay per hectare instead of purchasing cos…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"\"Drone-as-a-service\" models let small farmers pay per hectare instead of purchasing cos…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5900,18 +5900,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "This targeted approach prevents excessive chemical runoff from polluting nearby rivers while lowering input expenses for growers.",
           "left_context": "This targeted approach prevents excessive chemical runoff from polluting nearby rivers while lowering input expenses for growers.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6117,18 +6117,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Despite these clear operational gains, adopting drone technology poses substantial barriers for small-scale farmers.",
           "left_context": "Despite these clear operational gains, adopting drone technology poses substantial barriers for small-scale farmers.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6337,13 +6337,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] Automated decision-making systems now quietly shape countless daily experiences, from recommending news articles and filtering job applications to assessing bank loan eligibility.",
-          "left_context": "[I] Automated decision-making systems now quietly shape countless daily experiences, from recommending news articles and filtering job applications to assessing bank loan eligibility.",
+          "evidence_sentence_en": "[IV] Consider how recruitment algorithms are built. To train software to identify \"strong\" candidates, developers typically feed it thousands of past resumes and hiring records from a company's history. If that organiza",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Consider how recruitment algorithms are built. To train software to identify \"strong\" candidates, developers typically feed it thousands of past resumes and hiring records from a company's history. If that organiza",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (A)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (A) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (A)"
         },
@@ -7482,18 +7482,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Instead, computer scientists, ethicists, and lawmakers are pushing for \"algorithmic accountability.\" Key safeguards include auditing training datasets for demographic balance, testing models across diverse groups before public release, and requiring transparent explanations whenever automated systems influence high-stakes decisions in hiring, lending, or medicine.",
           "left_context": "Instead, computer scientists, ethicists, and lawmakers are pushing for \"algorithmic accountability.\" Key safeguards include auditing training datasets for demographic balance, testing models across diverse groups before public release, and requiring transparent explanations whenever automated systems influence high-stakes decisions in hiring, lending, or medicine.",
           "blank_slot": "Auditing training datasets and testing models across diverse groups are proposed safeguards for algorithmic accountability.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Auditing training datasets and testing models across diverse groups are proposed safegu…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Auditing training datasets and testing models across diverse groups are proposed safegu…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7862,18 +7862,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Instead, computer scientists, ethicists, and lawmakers are pushing for \"algorithmic accountability.\" Key safeguards include auditing training datasets for demographic balance, testing models across diverse groups before public release, and requiring transparent explanations whenever automated systems influence high-stakes decisions in hiring, lending, or medicine.",
           "left_context": "Instead, computer scientists, ethicists, and lawmakers are pushing for \"algorithmic accountability.\" Key safeguards include auditing training datasets for demographic balance, testing models across diverse groups before public release, and requiring transparent explanations whenever automated systems influence high-stakes decisions in hiring, lending, or medicine.",
           "blank_slot": "Greater transparency in high-stakes automated systems would help affected individuals identify and challenge unfair decisions.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Greater transparency in high-stakes automated systems would help affected individuals i…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Greater transparency in high-stakes automated systems would help affected individuals i…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8052,18 +8052,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[III] In reality, however, machine-learning models frequently inherit—and sometimes amplify—the historical prejudices embedded in the data used to train them.",
           "left_context": "[III] In reality, however, machine-learning models frequently inherit—and sometimes amplify—the historical prejudices embedded in the data used to train them.",
           "blank_slot": "Although often assumed to be neutral, AI systems can inherit and scale up historical biases from flawed data, making dataset audits, transparency, and human accountability essential.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Although often assumed to be neutral, AI systems can inherit and scale up historical bi…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Although often assumed to be neutral, AI systems can inherit and scale up historical bi…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

@@ -5018,16 +5018,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Equipped with advanced speech recognition technology.",
           "blank_slot": "Apollo understands context and nuance in human conversations",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". This allows him to engage in meaningful conversations and adapt his responses based on the emotional tone of discussion.",
+          "left_anchor_words": "speech recognition technology.",
+          "right_anchor_words": ". This allows",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Apollo understands context and nuance in human conversations\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Apollo understands context and nuance in human conversations] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"speech recognition technology.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This allows\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Apollo understands context and nuance in human conversations\".",
+          "xray_pattern_display": "speech recognition technology. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Apollo understands context and nuance in human conversations] ➔ . This allows"
         },
         "option_deep_analysis": {
           "A": {
@@ -7363,8 +7363,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
           "target_phrase": "[III]",
-          "evidence_sentence_en": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
-          "left_context": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
+          "evidence_sentence_en": "[I] Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
+          "left_context": "[I] Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "blank_slot": "[III]",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
@@ -7580,18 +7580,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "target_phrase": "the necessity for action",
           "evidence_sentence_en": "The necessity for action like this highlights a major problem in today’s society: our inability to disconnect from technology.",
           "left_context": "",
           "blank_slot": "The necessity for action",
           "right_context": "like this highlights a major problem in today’s society: our inability to disconnect from technology.",
-          "left_anchor_words": "Đoạn 3 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "left_anchor_words": "Đoạn 2 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"the necessity for action\") ➔ Đối chiếu cho thấy đáp án (A) \"the requirement for change\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 2 (điểm chốt: \"the necessity for action\") ➔ Đối chiếu cho thấy đáp án (A) \"the requirement for change\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7827,10 +7827,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "it",
-          "evidence_sentence_en": "And so, it is said, the game of “phone stacking” was born.",
-          "left_context": "And so,",
+          "evidence_sentence_en": "The fact that the phone cannot be heard — it is on silent — not seen the flashing lights are hidden by the box — means that they are no longer tempte— to use it",
+          "left_context": "The fact that the phone cannot be heard —",
           "blank_slot": "it",
-          "right_context": "is said, the game of “phone stacking” was born.",
+          "right_context": "is on silent — not seen the flashing lights are hidden by the box — means that they are no longer tempte— to use it",
           "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -8071,8 +8071,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
-          "left_context": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
+          "evidence_sentence_en": "[I] Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
+          "left_context": "[I] Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "blank_slot": "people were glued to their phones",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -8289,8 +8289,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
           "target_phrase": null,
-          "evidence_sentence_en": "The necessity for action like this highlights a major problem in today’s society: our inability to disconnect from technology.",
-          "left_context": "The necessity for action like this highlights a major problem in today’s society: our inability to disconnect from technology.",
+          "evidence_sentence_en": "A less drastic s—lution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
+          "left_context": "A less drastic s—lution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
           "blank_slot": "Banning electronic devices during family meals helps improve communication and connection.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
@@ -8774,18 +8774,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Some people drop their smartphones into a box the moment they arrive home, which gives them the chance to interact with the people they live with.",
           "left_context": "Some people drop their smartphones into a box the moment they arrive home, which gives them the chance to interact with the people they live with.",
           "blank_slot": "People choose not to use their phones at home so that they can talk to other members.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"People choose not to use their phones at home so that they can talk to other members.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"People choose not to use their phones at home so that they can talk to other members.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9262,18 +9262,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
           "evidence_sentence_en": "With technology out of the room, a line has been drawn between daytime and sleep time, which enables us to switch off ourselves and drift off to sleep.",
           "left_context": "With technology out of the room, a line has been drawn between daytime and sleep time, which enables us to switch off ourselves and drift off to sleep.",
           "blank_slot": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "left_anchor_words": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Removing devices from the bedroom helps distinguish between waking hours and rest.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Removing devices from the bedroom helps distinguish between waking hours and rest.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9480,18 +9480,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Evenings without technology are usually nice and peaceful and make a more agreeable end to the day.",
           "left_context": "Evenings without technology are usually nice and peaceful and make a more agreeable end to the day.",
           "blank_slot": "Taking breaks from technology promotes family interaction, peaceful evenings. and better sleep through simple measures.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 6 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Taking breaks from technology promotes family interaction, peaceful evenings. and bette…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Taking breaks from technology promotes family interaction, peaceful evenings. and bette…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

@@ -5034,16 +5034,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Possessing remarkable athleticism and a keen sense of strategy.",
           "blank_slot": "Ronaldo consistently demonstrates why he is considered one of the best players of all time",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". includes intense workouts and a strict diet, ensures that he remains at peak performance.",
+          "left_anchor_words": "sense of strategy.",
+          "right_anchor_words": ". includes intense",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Ronaldo consistently demonstrates why he is considered one of the best players of all time\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Ronaldo consistently demonstrates why he is considered one of the best players of all time] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"sense of strategy.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". includes intense\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Ronaldo consistently demonstrates why he is considered one of the best players of all time\".",
+          "xray_pattern_display": "sense of strategy. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Ronaldo consistently demonstrates why he is considered one of the best players of all time] ➔ . includes intense"
         },
         "option_deep_analysis": {
           "A": {
@@ -5250,16 +5250,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Beyond his football career, Ronaldo is a philanthropist who uses his platform to give back to the community.",
           "blank_slot": "He has donated millions of dollars to various charities, supporting causes such as children's hospitals and disaster relief efforts",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". His influence extends far beyond the pitch, making him a global icon and a role model for aspiring athletes.",
+          "left_anchor_words": "to the community.",
+          "right_anchor_words": ". His influence",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"He has donated millions of dollars to various charities, supporting causes such as children's hospitals and disaster relief efforts\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): He has donated millions of dollars to various charities, supporting causes such as children's hospitals and disaster relief efforts] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"to the community.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". His influence\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"He has donated millions of dollars to various charities, supporting causes such as children's hospitals and disaster relief efforts\".",
+          "xray_pattern_display": "to the community. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): He has donated millions of dollars to various charities, supporting causes such as children's hospitals and disaster relief efforts] ➔ . His influence"
         },
         "option_deep_analysis": {
           "A": {

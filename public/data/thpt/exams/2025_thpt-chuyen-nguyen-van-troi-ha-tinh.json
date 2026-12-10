@@ -3601,16 +3601,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Taking care of our mental health is just as important as our physical health, which helps us",
           "blank_slot": "cope with",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "stress, build resilience, and lead fulfilling lives.",
+          "left_anchor_words": "which helps us",
+          "right_anchor_words": "stress, build resilience",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): cope with.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: cope with"
+          "causal_bridge_vi": "Chốt trước \"which helps us\" (chốt ngữ cảnh trước) kết hợp chốt sau \"stress, build resilience\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"cope with\".",
+          "xray_pattern_display": "which helps us ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): cope with] ➔ stress, build resilience"
         },
         "option_deep_analysis": {
           "A": {
@@ -3843,16 +3844,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Nature's Impact: Studies show that spending time outdoors can significantly reduce stress",
           "blank_slot": "levels",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "significantly reduce stress",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): levels.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: levels"
+          "causal_bridge_vi": "Chốt trước \"significantly reduce stress\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"levels\".",
+          "xray_pattern_display": "significantly reduce stress ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): levels] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4086,16 +4088,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Instead of",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "spending too much time on the phone screen, why don't we go outside and get some fresh air?",
+          "left_anchor_words": "",
+          "right_anchor_words": "spending too much",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Instead of.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Instead of"
+          "causal_bridge_vi": "kết hợp chốt sau \"spending too much\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (A) \"Instead of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): Instead of] ➔ spending too much"
         },
         "option_deep_analysis": {
           "A": {
@@ -4328,16 +4331,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Make time for meaningful",
           "blank_slot": "conversations",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "with family and friends.",
+          "left_anchor_words": "time for meaningful",
+          "right_anchor_words": "with family and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): conversations.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: conversations"
+          "causal_bridge_vi": "Chốt trước \"time for meaningful\" (chốt ngữ cảnh trước) kết hợp chốt sau \"with family and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"conversations\".",
+          "xray_pattern_display": "time for meaningful ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): conversations] ➔ with family and"
         },
         "option_deep_analysis": {
           "A": {
@@ -4571,16 +4575,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Connect with",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "regularly help (20) ________ your support network and combats feelings of isolation.",
+          "left_anchor_words": "Connect with",
+          "right_anchor_words": "regularly help your",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): others.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: others"
+          "causal_bridge_vi": "Chốt trước \"Connect with\" (giới từ chốt) kết hợp chốt sau \"regularly help your\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"others\".",
+          "xray_pattern_display": "Connect with ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ regularly help your"
         },
         "option_deep_analysis": {
           "A": {
@@ -4812,16 +4817,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Connect with (19) ________ regularly help",
           "blank_slot": "strengthen",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "your support network and combats feelings of isolation.",
+          "left_anchor_words": "with regularly help",
+          "right_anchor_words": "your support network",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): strengthen.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: strengthen"
+          "causal_bridge_vi": "Chốt trước \"with regularly help\" (chốt ngữ cảnh trước) kết hợp chốt sau \"your support network\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"strengthen\".",
+          "xray_pattern_display": "with regularly help ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): strengthen] ➔ your support network"
         },
         "option_deep_analysis": {
           "A": {
@@ -8627,19 +8633,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
-          "left_context": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "When we read, we learn new words and understand how they are used in context,",
           "blank_slot": "contributing to expanding our vocabulary",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "used in context,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"contributing to expanding our vocabulary\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"used in context,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"contributing to expanding our vocabulary\".",
+          "xray_pattern_display": "used in context, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): contributing to expanding our vocabulary] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8847,19 +8851,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "When we read, we learn new words and understand how they are used in context, (36) .",
-          "left_context": "When we read, we learn new words and understand how they are used in context, (36) .",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "When we read interesting stories",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", it takes us to different worlds and situations we might not experience in real life.",
+          "left_anchor_words": "",
+          "right_anchor_words": ", it takes",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"When we read interesting stories\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \", it takes\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"When we read interesting stories\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): When we read interesting stories] ➔ , it takes"
         },
         "option_deep_analysis": {
           "A": {
@@ -9065,19 +9067,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
-          "left_context": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Thirdly, regular reading enhances our concentration and focus,",
           "blank_slot": "which requires us to pay attention to details and follow complex narratives",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ".",
+          "left_anchor_words": "concentration and focus,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"which requires us to pay attention to details and follow complex narratives\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"concentration and focus,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"which requires us to pay attention to details and follow complex narratives\".",
+          "xray_pattern_display": "concentration and focus, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which requires us to pay attention to details and follow complex narratives] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -9283,19 +9283,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
-          "left_context": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It allows us to gain insights into",
           "blank_slot": "the lives and experiences of people from diverse backgrounds",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "gain insights into",
+          "right_anchor_words": "",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"the lives and experiences of people from diverse backgrounds\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"gain insights into\" (giới từ chốt) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"the lives and experiences of people from diverse backgrounds\".",
+          "xray_pattern_display": "gain insights into ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): the lives and experiences of people from diverse backgrounds] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -9503,19 +9501,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
-          "left_context": "sheet to indicate the option that best-fits each of the numbered blanks from 36 to 40.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It plays a significant role in our cognitive development, helping us to",
           "blank_slot": "improve mentally and emot DẠN",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "helping us to",
+          "right_anchor_words": ".",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"improve mentally and emot DẠN\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"helping us to\" (sau \"to\") kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"improve mentally and emot DẠN\".",
+          "xray_pattern_display": "helping us to ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): improve mentally and emot DẠN] ➔ ."
         },
         "option_deep_analysis": {
           "A": {

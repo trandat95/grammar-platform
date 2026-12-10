@@ -4590,16 +4590,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "This approach accelerates entry into the workforce, enabling graduates to quickly secure jobs with in-demand skills.",
           "blank_slot": "One of the best things about vocational schools is that they are more affordable than four-year degrees",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". This means students can avoid large amounts of debt and start earning money sooner.",
+          "left_anchor_words": "with in-demand skills.",
+          "right_anchor_words": ". This means",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"One of the best things about vocational schools is that they are more affordable than four-year degrees\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): One of the best things about vocational schools is that they are more affordable than four-year degrees] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"with in-demand skills.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This means\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"One of the best things about vocational schools is that they are more affordable than four-year degrees\".",
+          "xray_pattern_display": "with in-demand skills. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): One of the best things about vocational schools is that they are more affordable than four-year degrees] ➔ . This means"
         },
         "option_deep_analysis": {
           "A": {

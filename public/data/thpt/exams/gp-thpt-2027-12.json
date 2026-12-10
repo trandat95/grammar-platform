@@ -4020,9 +4020,9 @@
           "right_anchor_words": ", inject dissolved",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ với trạng từ quan hệ (`where`)",
-          "causal_bridge_vi": "Chốt trước \"plants in Iceland,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", inject dissolved\" đòi hỏi Mệnh đề quan hệ với trạng từ quan hệ (`where`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"where abundant geothermal energy powers the entire facility\".",
-          "xray_pattern_display": "plants in Iceland, ➔ [Mệnh đề quan hệ với trạng từ quan hệ (`where`): where abundant geothermal energy powers the entire facility] ➔ , inject dissolved"
+          "required_grammatical_role": "Mệnh đề quan hệ với trạng từ quan hệ (where)",
+          "causal_bridge_vi": "Chốt trước \"plants in Iceland,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", inject dissolved\" đòi hỏi Mệnh đề quan hệ với trạng từ quan hệ (where) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"where abundant geothermal energy powers the entire facility\".",
+          "xray_pattern_display": "plants in Iceland, ➔ [Mệnh đề quan hệ với trạng từ quan hệ (where): where abundant geothermal energy powers the entire facility] ➔ , inject dissolved"
         },
         "option_deep_analysis": {
           "A": {
@@ -5721,18 +5721,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In several regions, immersion preschools—often called \"language nests\"—pair young children with elderly native speakers so that daily conversation naturally restores fluency.",
           "left_context": "In several regions, immersion preschools—often called \"language nests\"—pair young children with elderly native speakers so that daily conversation naturally restores fluency.",
           "blank_slot": "Immersion preschools known as \"language nests\" connect young children with elderly fluent speakers.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Immersion preschools known as \"language nests\" connect young children with elderly flue…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Immersion preschools known as \"language nests\" connect young children with elderly flue…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5913,18 +5913,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "As rural families migrate to megacities in search of economic opportunity, younger generations increasingly adopt dominant national or international languages for schooling, business, and social media.",
           "left_context": "As rural families migrate to megacities in search of economic opportunity, younger generations increasingly adopt dominant national or international languages for schooling, business, and social media.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6130,18 +6130,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Meanwhile, digital initiatives are building open-source voice archives, smartphone keyboards for rare scripts, and interactive storytelling apps that make heritage languages relevant to teenagers.",
           "left_context": "Meanwhile, digital initiatives are building open-source voice archives, smartphone keyboards for rare scripts, and interactive storytelling apps that make heritage languages relevant to teenagers.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6356,7 +6356,7 @@
           "right_context": "From vocabulary apps that reward daily streaks to history simulations where learners negotiate diplomatic treaties, gamification applies game-design elements to non-game educational contexts.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
@@ -7495,18 +7495,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Educational psychologists emphasize that while extrinsic rewards spark initial participation, only intrinsic engagement sustains long-term academic growth once the novelty of collecting virtual trophies wears off.",
           "left_context": "Educational psychologists emphasize that while extrinsic rewards spark initial participation, only intrinsic engagement sustains long-term academic growth once the novelty of collecting virtual trophies wears off.",
           "blank_slot": "Intrinsic engagement is more reliable than virtual trophies for sustaining long-term academic growth.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Intrinsic engagement is more reliable than virtual trophies for sustaining long-term ac…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Intrinsic engagement is more reliable than virtual trophies for sustaining long-term ac…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7875,18 +7875,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Ultimately, gamification succeeds not when learning feels like a mindless arcade game, but when thoughtful play deepens intellectual curiosity and empowers students to take ownership of their growth.",
           "left_context": "Ultimately, gamification succeeds not when learning feels like a mindless arcade game, but when thoughtful play deepens intellectual curiosity and empowers students to take ownership of their growth.",
           "blank_slot": "Simply adding game rewards to poorly designed lessons is unlikely to improve meaningful learning.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Simply adding game rewards to poorly designed lessons is unlikely to improve meaningful…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Simply adding game rewards to poorly designed lessons is unlikely to improve meaningful…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8065,18 +8065,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Ultimately, gamification succeeds not when learning feels like a mindless arcade game, but when thoughtful play deepens intellectual curiosity and empowers students to take ownership of their growth.",
           "left_context": "Ultimately, gamification succeeds not when learning feels like a mindless arcade game, but when thoughtful play deepens intellectual curiosity and empowers students to take ownership of their growth.",
           "blank_slot": "While superficial point-based gamification can hinder learning, thoughtfully designed cooperative game models guided by teachers can foster deep curiosity and ownership.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"While superficial point-based gamification can hinder learning, thoughtfully designed c…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"While superficial point-based gamification can hinder learning, thoughtfully designed c…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

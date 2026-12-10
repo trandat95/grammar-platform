@@ -5156,16 +5156,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Despite severe financial hardship and demanding working conditions, they continued their research and eventually succeeded in isolating radium in its pure form after four years of strenuous effort.",
           "blank_slot": "Besides, they also identified many of the element's unique properties during this period",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". In recognition of their groundbreaking work, Marie and Pierre Curie, together with Becquerel, were awarded the Nobel Prize in Physics in 1903.",
+          "left_anchor_words": "of strenuous effort.",
+          "right_anchor_words": ". In recognition",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Liên từ và trạng từ liên kết",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Liên từ và trạng từ liên kết (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Besides, they also identified many of the element's unique properties during this period\".",
-          "xray_pattern_display": "Đầu câu ➔ [Liên từ và trạng từ liên kết: Besides, they also identified many of the element's unique properties during this period] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"of strenuous effort.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". In recognition\" đòi hỏi Liên từ và trạng từ liên kết (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Besides, they also identified many of the element's unique properties during this period\".",
+          "xray_pattern_display": "of strenuous effort. ➔ [Liên từ và trạng từ liên kết: Besides, they also identified many of the element's unique properties during this period] ➔ . In recognition"
         },
         "option_deep_analysis": {
           "A": {

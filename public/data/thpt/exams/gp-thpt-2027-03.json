@@ -5708,18 +5708,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Beyond physical fitness, spending twenty minutes surrounded by trees and birdsong has been linked to lower stress hormones and improved concentration.",
           "left_context": "Beyond physical fitness, spending twenty minutes surrounded by trees and birdsong has been linked to lower stress hormones and improved concentration.",
           "blank_slot": "Spending twenty minutes in a natural setting can help reduce stress hormones and sharpen focus.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Spending twenty minutes in a natural setting can help reduce stress hormones and sharpe…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Spending twenty minutes in a natural setting can help reduce stress hormones and sharpe…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5900,18 +5900,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "From an environmental perspective, urban greenery acts as a natural air filter and cooling system.",
           "left_context": "From an environmental perspective, urban greenery acts as a natural air filter and cooling system.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6117,18 +6117,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Unfortunately, access to green space is not always equal across a city.",
           "left_context": "Unfortunately, access to green space is not always equal across a city.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6343,7 +6343,7 @@
           "right_context": "As a result, learning is no longer a single chapter confined to early adulthood; it has become a continuous, lifelong habit.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (B)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (B) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (B)"
         },
@@ -7482,18 +7482,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "To thrive as lifelong learners, individuals need curiosity paired with practical study strategies.",
           "left_context": "To thrive as lifelong learners, individuals need curiosity paired with practical study strategies.",
           "blank_slot": "Joining a study group can help lifelong learners stay motivated through peer feedback.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Joining a study group can help lifelong learners stay motivated through peer feedback.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Joining a study group can help lifelong learners stay motivated through peer feedback.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7862,18 +7862,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Now, open online courses, interactive mobile apps, and educational podcasts allow people to study at their own pace from almost anywhere.",
           "left_context": "Now, open online courses, interactive mobile apps, and educational podcasts allow people to study at their own pace from almost anywhere.",
           "blank_slot": "Having consistent study habits and external support is just as important as having access to digital courses.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Having consistent study habits and external support is just as important as having acce…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Having consistent study habits and external support is just as important as having acce…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8052,18 +8052,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
-          "evidence_sentence_en": "LIFELONG LEARNING IN THE DIGITAL AGE",
-          "left_context": "LIFELONG LEARNING IN THE DIGITAL AGE",
+          "evidence_sentence_en": "When people view every new challenge as an opportunity to grow, lifelong learning ceases to feel like a burden and instead becomes a source of lasting confidence and adaptability.",
+          "left_context": "When people view every new challenge as an opportunity to grow, lifelong learning ceases to feel like a burden and instead becomes a source of lasting confidence and adaptability.",
           "blank_slot": "Rapid workplace change has made lifelong learning essential, and while digital tools make it more accessible, lasting success depends on clear goals, discipline, and supportive environments.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Rapid workplace change has made lifelong learning essential, and while digital tools ma…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Rapid workplace change has made lifelong learning essential, and while digital tools ma…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

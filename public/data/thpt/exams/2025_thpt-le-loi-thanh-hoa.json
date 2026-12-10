@@ -3574,16 +3574,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "The country's commitment to preserving its natural environment and reducing its carbon footprint has become an integral part of its national identity.",
+          "left_context": "The country's commitment to preserving its natural environment and reducing its carbon footprint has become an integral part of its national identity.",
           "blank_slot": "cutting down on",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): cutting down on.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: cutting down on"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"cutting down on\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3799,16 +3802,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "environmentally friendly products and services.",
+          "left_context": "environmentally friendly products and services.",
           "blank_slot": "(IID)",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): (IID).",
-          "xray_pattern_display": "Mạch liên kết chuẩn: (IID)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"(IID)\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4016,16 +4022,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": null,
+          "evidence_sentence_en": "environmentally friendly products and services.",
+          "left_context": "environmentally friendly products and services.",
           "blank_slot": "Sweden",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Sweden.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Sweden"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Sweden\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4231,16 +4240,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "(IID) In addition to renewables, nuclear energy provides a low-carbon alternative to fossil fuels, while energy efficiency measures such as advanced building standards and smart grids help lower overall energy demand.",
+          "left_context": "(IID) In addition to renewables, nuclear energy provides a low-carbon alternative to fossil fuels, while energy efficiency measures such as advanced building standards and smart grids help lower overall energy demand.",
           "blank_slot": "Sweden relies mainly on fossil fuels for its energy needs.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Sweden relies mainly on fossil fuels for its energy needs..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Sweden relies mainly on fossil fuels for its energy needs."
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Sweden relies mainly on fossil fuels for its energy needs.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4446,16 +4458,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
+          "target_phrase": null,
+          "evidence_sentence_en": "A key element of Sweden's envi tal strategy is its reliance on renewable energy.",
+          "left_context": "A key element of Sweden's envi tal strategy is its reliance on renewable energy.",
           "blank_slot": "Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics."
+          "causal_bridge_vi": "Tóm tắt ý chính Đoạn 3 tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Sweden recycles nearly all its waste and uses the rest for energy, while banning single…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính Đoạn 3] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4661,16 +4676,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "The concept of \"green living\" in Sweden is seen as a comprehensive approach that encompasses energy efficiency, renewable energy, waste reduction, and the promotion of",
+          "left_context": "The concept of \"green living\" in Sweden is seen as a comprehensive approach that encompasses energy efficiency, renewable energy, waste reduction, and the promotion of",
           "blank_slot": "Sweden has implemented policies promoting sustainable transportation, energy efficiency, and",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Sweden has implemented policies promoting sustainable transportation, energy efficiency, and.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Sweden has implemented policies promoting sustainable transportation, energy efficiency, and"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Sweden has implemented policies promoting sustainable transportation, energy efficiency…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4876,16 +4894,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "(ID Almost half of Sweden's energy consumption is derived from renewable sources, and the country aims to achieve carbon neutrality by 2045.",
+          "left_context": "(ID Almost half of Sweden's energy consumption is derived from renewable sources, and the country aims to achieve carbon neutrality by 2045.",
           "blank_slot": "Another key part of Sweden's green initiatives is the focus on sustainable transportation.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Another key part of Sweden's green initiatives is the focus on sustainable transportation..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Another key part of Sweden's green initiatives is the focus on sustainable transportation."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Another key part of Sweden's green initiatives is the focus on sustainable transportation.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5111,16 +5132,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": null,
+          "evidence_sentence_en": "(ID Almost half of Sweden's energy consumption is derived from renewable sources, and the country aims to achieve carbon neutrality by 2045.",
+          "left_context": "(ID Almost half of Sweden's energy consumption is derived from renewable sources, and the country aims to achieve carbon neutrality by 2045.",
           "blank_slot": "incomplete",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): incomplete.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: incomplete"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"incomplete\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5346,16 +5370,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
+          "target_phrase": null,
+          "evidence_sentence_en": "The country's commitment to preserving its natural environment and reducing its carbon footprint has become an integral part of its national identity.",
+          "left_context": "The country's commitment to preserving its natural environment and reducing its carbon footprint has become an integral part of its national identity.",
           "blank_slot": "Swedish people are encouraged to cycle to help reduce the carbon emissons.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Swedish people are encouraged to cycle to help reduce the carbon emissons..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Swedish people are encouraged to cycle to help reduce the carbon emissons."
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Swedish people are encouraged to cycle to help reduce the carbon emissons.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5561,16 +5588,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 11",
+          "reading_focus_vi": "Tóm tắt ý chính toàn bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "In summary, Sweden's commitment to green living through renewable energy, waste management, and sustainable transportation exemplifies its dedication to environmental sustainability.",
+          "left_context": "In summary, Sweden's commitment to green living through renewable energy, waste management, and sustainable transportation exemplifies its dedication to environmental sustainability.",
           "blank_slot": "Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 11 · Tóm tắt ý chính toàn bài",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability."
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 11 ➔ Đối chiếu cho thấy đáp án (A) \"Sweden has taken substantial measures in renewable energy, waste management, and sustai…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 11 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7114,19 +7144,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 11",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "His success is attributed to his ability to adapt to global trends while maintaining a deep understanding of the local market, making Vuong one of the wealthiest individuals in Vietnam.",
-          "left_context": "His success is attributed to his ability to adapt to global trends while maintaining a deep understanding of the local market, making Vuong one of the wealthiest individuals in Vietnam.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "grn 41968 in Hai Phong. he",
           "blank_slot": "has been known for his determination and strategic vision on his journey to success",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 11 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ".",
+          "left_anchor_words": "he",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 11 ➔ Đối chiếu cho thấy đáp án (D) \"has been known for his determination and strategic vision on his journey to success\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 11 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"he\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"has been known for his determination and strategic vision on his journey to success\".",
+          "xray_pattern_display": "he ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): has been known for his determination and strategic vision on his journey to success] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7334,19 +7362,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Vuong, (32) , has guided the company to become",
-          "left_context": "Vuong, (32) , has guided the company to become",
+          "xray_mode": "cloze_syntax",
+          "left_context": "entrepreneurial skills were recognized early,",
           "blank_slot": "and his company soon expanded",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "were recognized early,",
+          "right_anchor_words": "",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"and his company soon expanded\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"were recognized early,\" (trạng từ) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"and his company soon expanded\".",
+          "xray_pattern_display": "were recognized early, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): and his company soon expanded] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7552,19 +7578,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best fits each of the numbered blanks from 30 to 34.",
-          "left_context": "sheet to indicate the option that best fits each of the numbered blanks from 30 to 34.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Vuong,",
           "blank_slot": "whose leadership style is often described as visionary",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ", has guided the company to become",
+          "left_anchor_words": "Vuong,",
+          "right_anchor_words": ", has guided",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"whose leadership style is often described as visionary\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"Vuong,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", has guided\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"whose leadership style is often described as visionary\".",
+          "xray_pattern_display": "Vuong, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): whose leadership style is often described as visionary] ➔ , has guided"
         },
         "option_deep_analysis": {
           "A": {
@@ -7770,19 +7794,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "sheet to indicate the option that best fits each of the numbered blanks from 30 to 34.",
-          "left_context": "sheet to indicate the option that best fits each of the numbered blanks from 30 to 34.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Notably,",
           "blank_slot": "Vingroup's venture into the automotive sector has captured international attention",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "- VinFast, the company's electric car brand, was launched with the aim of revolutionizing the global auto market.",
+          "left_anchor_words": "Notably,",
+          "right_anchor_words": "- VinFast, the",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Vingroup's venture into the automotive sector has captured international attention\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Notably,\" (trạng từ) kết hợp chốt sau \"- VinFast, the\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Vingroup's venture into the automotive sector has captured international attention\".",
+          "xray_pattern_display": "Notably, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Vingroup's venture into the automotive sector has captured international attention] ➔ - VinFast, the"
         },
         "option_deep_analysis": {
           "A": {
@@ -7988,19 +8010,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 11",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Notably, (33) - VinFast, the company's electric car brand, was launched with the aim of revolutionizing the global auto market.",
-          "left_context": "Notably, (33) - VinFast, the company's electric car brand, was launched with the aim of revolutionizing the global auto market.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "By focusing on cutting-edge technology and sustainability,",
           "blank_slot": "VinFast quickly became the first Vietnamese car manufacturer to reach the international stage",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 11 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "technology and sustainability,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 11 ➔ Đối chiếu cho thấy đáp án (A) \"VinFast quickly became the first Vietnamese car manufacturer to reach the international…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 11 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"technology and sustainability,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"VinFast quickly became the first Vietnamese car manufacturer to reach the international stage\".",
+          "xray_pattern_display": "technology and sustainability, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): VinFast quickly became the first Vietnamese car manufacturer to reach the international stage] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8208,19 +8228,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Are you ready to",
           "blank_slot": "take up",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "the challenge of living healthier?",
+          "left_anchor_words": "you ready to",
+          "right_anchor_words": "the challenge of",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"take up\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"you ready to\" (sau \"to\") kết hợp chốt sau \"the challenge of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"take up\".",
+          "xray_pattern_display": "you ready to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): take up] ➔ the challenge of"
         },
         "option_deep_analysis": {
           "A": {
@@ -8428,19 +8446,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Because of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "— our innovative fitness solutions, achieving your goals is easier than ever.",
+          "left_anchor_words": "",
+          "right_anchor_words": "— our innovative",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Because of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "kết hợp chốt sau \"— our innovative\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"Because of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Giới từ & Cụm giới từ (Prepositions): Because of] ➔ — our innovative"
         },
         "option_deep_analysis": {
           "A": {
@@ -8648,19 +8664,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether you're looking to build strength, improve endurance, or simply",
           "blank_slot": "stay",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "active, we have the perfect plan for you.",
+          "left_anchor_words": "endurance, or simply",
+          "right_anchor_words": "active, we have",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"stay\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"endurance, or simply\" (trạng từ) kết hợp chốt sau \"active, we have\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"stay\".",
+          "xray_pattern_display": "endurance, or simply ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): stay] ➔ active, we have"
         },
         "option_deep_analysis": {
           "A": {
@@ -8893,19 +8907,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Our gym memberships include access to state-of-the-art equipment, personalized training sessions, and wellness workshops-all at affordable",
           "blank_slot": "costs",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "workshops-all at affordable",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"costs\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"workshops-all at affordable\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"costs\".",
+          "xray_pattern_display": "workshops-all at affordable ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): costs] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -9139,19 +9151,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Some members focus on strength training, while",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "enjoy yoga and relaxation classes.",
+          "left_anchor_words": "strength training, while",
+          "right_anchor_words": "enjoy yoga and",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"strength training, while\" (liên từ / đại từ qh) kết hợp chốt sau \"enjoy yoga and\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"others\".",
+          "xray_pattern_display": "strength training, while ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ enjoy yoga and"
         },
         "option_deep_analysis": {
           "A": {
@@ -9384,19 +9394,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Your Gateway to a Healthier Lifestyle!",
-          "left_context": "Your Gateway to a Healthier Lifestyle!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Don't let",
           "blank_slot": "excuses",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "hold you back!",
+          "left_anchor_words": "Don't let",
+          "right_anchor_words": "hold you back",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"excuses\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"Don't let\" (chốt ngữ cảnh trước) kết hợp chốt sau \"hold you back\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"excuses\".",
+          "xray_pattern_display": "Don't let ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): excuses] ➔ hold you back"
         },
         "option_deep_analysis": {
           "A": {

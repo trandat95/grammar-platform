@@ -4357,16 +4357,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Essential Travel Skills for Modern Travelers Traveling can be both exciting and challenging, and to make the most of your journey, certain essential skills are needed.",
           "blank_slot": "One of the most important skills is communication.",
-          "right_context": "..",
-          "left_anchor_words": "",
-          "right_anchor_words": "..",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ".. In many countries, where people speak different (19) ________ ..",
+          "left_anchor_words": "skills are needed.",
+          "right_anchor_words": ".. In many",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \"..\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"One of the most important skills is communication.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): One of the most important skills is communication.] ➔ .."
+          "causal_bridge_vi": "Chốt trước \"skills are needed.\" (động từ / phân từ) kết hợp chốt sau \".. In many\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"One of the most important skills is communication.\".",
+          "xray_pattern_display": "skills are needed. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): One of the most important skills is communication.] ➔ .. In many"
         },
         "option_deep_analysis": {
           "A": {
@@ -4789,16 +4789,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "speak their language.",
           "blank_slot": "Another important skill is time management.",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". major inconvenience.",
+          "left_anchor_words": "speak their language.",
+          "right_anchor_words": ". major inconvenience.",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Another important skill is time management.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Another important skill is time management.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"speak their language.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". major inconvenience.\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Another important skill is time management.\".",
+          "xray_pattern_display": "speak their language. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Another important skill is time management.] ➔ . major inconvenience."
         },
         "option_deep_analysis": {
           "A": {
@@ -6417,18 +6417,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "Air and water pollution are amongst the",
-          "left_context": "Air and water pollution are amongst the",
+          "evidence_sentence_en": "major issues we have to tackle.",
+          "left_context": "major issues we have to tackle.",
           "blank_slot": "One of our main challenges is dealing with air and water pollution.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"One of our main challenges is dealing with air and water pollution.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"One of our main challenges is dealing with air and water pollution.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7100,18 +7100,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 7",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "Air and water pollution are amongst the",
-          "left_context": "Air and water pollution are amongst the",
+          "evidence_sentence_en": "Firstly, a simple solution would be joining community efforts to address problems affecting your city.",
+          "left_context": "Firstly, a simple solution would be joining community efforts to address problems affecting your city.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

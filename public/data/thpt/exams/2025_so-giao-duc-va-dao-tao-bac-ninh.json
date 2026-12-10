@@ -3909,7 +3909,7 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(a) I believe I am perfectly suited for this role. I have a bachelor’s degree in IT from the University of",
           "blank_slot": "a → e → b → c → d",
-          "right_context": "(d) Câu (d)",
+          "right_context": "(d) I am available for an interview at any time. I have attached a copy of my CV to this letter for your",
           "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
           "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
@@ -3930,7 +3930,7 @@
               "label": "b",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (b)"
+              "preview": "I am very adaptable, reliable and excellent at multitasking, and I have strong communication skills"
             },
             {
               "label": "c",
@@ -3942,7 +3942,7 @@
               "label": "d",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (d)"
+              "preview": "I am available for an interview at any time. I have attached a copy of my CV to this letter for your"
             }
           ],
           "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): a → e → b → c → d.",
@@ -6115,8 +6115,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "<u>Since then Airbnb has gone from strength to strength.</u> The company now has over 1.5",
-          "left_context": "<u>Since then Airbnb has gone from strength to strength.</u> The company now has over 1.5",
+          "evidence_sentence_en": "million listings in 34,000 cities in 190 countries, and is rumoured to be worth around $20 billion.",
+          "left_context": "million listings in 34,000 cities in 190 countries, and is rumoured to be worth around $20 billion.",
           "blank_slot": "Airbnb has become more and more successful ever since.",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -6329,19 +6329,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
-          "left_context": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We are now becoming more attached to technological devices and",
           "blank_slot": "less connected to the people around us or even our loved ones",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "left_anchor_words": "technological devices and",
+          "right_anchor_words": "",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"less connected to the people around us or even our loved ones\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"technological devices and\" (liên từ / đại từ qh) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"less connected to the people around us or even our loved ones\".",
+          "xray_pattern_display": "technological devices and ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): less connected to the people around us or even our loved ones] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -6547,19 +6545,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
-          "left_context": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
+          "xray_mode": "cloze_syntax",
+          "left_context": "ours on computers, meet fewer friends, text more often, and watch more videos than have a true conversation with friends or family members.",
           "blank_slot": "Technology enhances relationships at home and at work",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". Social media link us all together, but we mistake them for a perfect replacement for relationships. It is time we realised that the power",
+          "left_anchor_words": "or family members.",
+          "right_anchor_words": ". Social media",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Technology enhances relationships at home and at work\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"or family members.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Social media\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Technology enhances relationships at home and at work\".",
+          "xray_pattern_display": "or family members. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Technology enhances relationships at home and at work] ➔ . Social media"
         },
         "option_deep_analysis": {
           "A": {
@@ -6765,19 +6761,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
-          "left_context": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Whether we choose to stay technologically or socially connected",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", we have to spend a considerable",
+          "left_anchor_words": "",
+          "right_anchor_words": ", we have",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Whether we choose to stay technologically or socially connected\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \", we have\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Whether we choose to stay technologically or socially connected\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Whether we choose to stay technologically or socially connected] ➔ , we have"
         },
         "option_deep_analysis": {
           "A": {
@@ -6983,19 +6977,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
-          "left_context": "Technology can exert its power on almost every aspect of our lives, and personal relationships",
+          "xray_mode": "cloze_syntax",
+          "left_context": "from isolation and loneliness. It is not difficult to balance between connections through technology and those through real interactions.",
           "blank_slot": "We can start by nurturing the relationships within our family",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". We sho in touch with them on social me iA. ey nd more time visiting our parents and siblings, besides keeping ould learn to cherish the",
+          "left_anchor_words": "through real interactions.",
+          "right_anchor_words": ". We sho",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"We can start by nurturing the relationships within our family\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"through real interactions.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". We sho\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"We can start by nurturing the relationships within our family\".",
+          "xray_pattern_display": "through real interactions. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): We can start by nurturing the relationships within our family] ➔ . We sho"
         },
         "option_deep_analysis": {
           "A": {
@@ -7201,19 +7193,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "It is time we realised that",
-          "left_context": "It is time we realised that",
+          "xray_mode": "cloze_syntax",
+          "left_context": "And above all, remember that time commitment counts in relationships,",
           "blank_slot": "so running short of time for connections is impossible",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "left_anchor_words": "counts in relationships,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"so running short of time for connections is impossible\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"counts in relationships,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"so running short of time for connections is impossible\".",
+          "xray_pattern_display": "counts in relationships, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): so running short of time for connections is impossible] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -9272,18 +9262,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "To achieve this, the world is shifting towards green energy, and two particular types of energy at the centre of this movement are solar power and wind power.",
           "left_context": "To achieve this, the world is shifting towards green energy, and two particular types of energy at the centre of this movement are solar power and wind power.",
           "blank_slot": "Green energy will enhance green living.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Green energy will enhance green living.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Green energy will enhance green living.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9490,18 +9480,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "To achieve this, the world is shifting towards green energy, and two particular types of energy at the centre of this movement are solar power and wind power.",
           "left_context": "To achieve this, the world is shifting towards green energy, and two particular types of energy at the centre of this movement are solar power and wind power.",
           "blank_slot": "In the context of climate change, the energy transition with two particular types of energy at the centre of this movement, namely solar power and wind power, will definitely address the need for a better and more sustainable future.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"In the context of climate change, the energy transition with two particular types of en…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"In the context of climate change, the energy transition with two particular types of en…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

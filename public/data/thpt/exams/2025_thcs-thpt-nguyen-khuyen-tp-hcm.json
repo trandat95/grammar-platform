@@ -3005,16 +3005,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "researchers and music fans",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "They",
+          "evidence_sentence_en": "Thev fear that traditional and older types of music are slowly disappearing, partly because they are less likely to be written down or recorded, or because the format in which they arve recorded is no longer in use.",
+          "left_context": "Thev fear that traditional and older types of music are slowly disappearing, partly because",
+          "blank_slot": "they",
+          "right_context": "are less likely to be written down or recorded, or because the format in which they arve recorded is no longer in use.",
+          "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): researchers and music fans.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: researchers and music fans"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 2 (điểm chốt: \"They\") ➔ Đối chiếu cho thấy đáp án (B) \"researchers and music fans\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3220,23 +3223,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "these songs from their elders through practice and repetition.",
+          "left_context": "these songs from their elders through practice and repetition.",
+          "blank_slot": "When older generations are gone, their music may disappear due to a lack of interest among younger listeners.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"When older generations are gone, their music may disappear due to a lack of interest am…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3444,16 +3443,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "being forgotten",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "falling by the wayside",
+          "evidence_sentence_en": "had been sung for many generafi ut were in danger of falling by the wayside.",
+          "left_context": "had been sung for many generafi ut were in danger of",
+          "blank_slot": "falling by the wayside",
+          "right_context": ".",
+          "left_anchor_words": "Đoạn 3 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): being forgotten.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: being forgotten"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"falling by the wayside\") ➔ Đối chiếu cho thấy đáp án (B) \"being forgotten\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3659,16 +3661,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
+          "target_phrase": null,
+          "evidence_sentence_en": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
+          "left_context": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
           "blank_slot": "Researchers are making efforts#e preserve music by recording live performances and transcribing",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Researchers are making efforts#e preserve music by recording live performances and transcribing.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Researchers are making efforts#e preserve music by recording live performances and transcribing"
+          "causal_bridge_vi": "Tóm tắt ý chính Đoạn 3 tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Researchers are making efforts#e preserve music by recording live performances and tran…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính Đoạn 3] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3876,16 +3881,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "younger generations may not find such music very appealing, so once older generations pass",
+          "left_context": "younger generations may not find such music very appealing, so once older generations pass",
           "blank_slot": "dil)",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): dil).",
-          "xray_pattern_display": "Mạch liên kết chuẩn: dil)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"dil)\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4111,16 +4119,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "separate",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": "similar",
+          "evidence_sentence_en": "Smartphones can be used to record music, while the Internet lets us share these recordings and find people with similar interests.",
+          "left_context": "Smartphones can be used to record music, while the Internet lets us share these recordings and find people with",
+          "blank_slot": "similar",
+          "right_context": "interests.",
+          "left_anchor_words": "Đoạn 5 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): separate.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: separate"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 5 (điểm chốt: \"similar\") ➔ Đối chiếu cho thấy đáp án (B) \"separate\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4346,16 +4357,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
+          "left_context": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
           "blank_slot": "Bring music into the teaching program",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Bring music into the teaching program.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Bring music into the teaching program"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Bring music into the teaching program\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4561,16 +4575,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 10",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "(@ Collecting music is another form of music preservation.",
+          "left_context": "(@ Collecting music is another form of music preservation.",
           "blank_slot": "The preservation of music primarily relies on written transcription rather than live recordings",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 10 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): The preservation of music primarily relies on written transcription rather than live recordings.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: The preservation of music primarily relies on written transcription rather than live recordings"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (B) \"The preservation of music primarily relies on written transcription rather than live re…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 10 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4776,23 +4793,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
+          "target_phrase": null,
+          "evidence_sentence_en": "Thev fear that traditional and older types of music are slowly disappearing, partly because they are less likely to be written down or recorded, or because the format in which they arve recorded is no longer in use.",
+          "left_context": "Thev fear that traditional and older types of music are slowly disappearing, partly because they are less likely to be written down or recorded, or because the format in which they arve recorded is no longer in use.",
+          "blank_slot": "Music preservation efforts have grown because people increasingly value traditional music as a",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (D): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Music preservation efforts have grown because people increasingly value traditional mus…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4998,16 +5011,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tóm tắt ý chính toàn bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
+          "left_context": "Since music can tell us a lot about different cultures through its lyrics, melodies, and the instruments used, researchers and music fans see it as an essential part of history.",
           "blank_slot": "Music is an important part of history, and efforts are being made to preserve traditional and older",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Music is an important part of history, and efforts are being made to preserve traditional and older.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Music is an important part of history, and efforts are being made to preserve traditional and older"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Music is an important part of history, and efforts are being made to preserve tradition…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6290,19 +6306,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Are you curious",
           "blank_slot": "about",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "the unique cultures of the world and how they shape global connections?",
+          "left_anchor_words": "Are you curious",
+          "right_anchor_words": "the unique cultures",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"about\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Are you curious\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the unique cultures\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"about\".",
+          "xray_pattern_display": "Are you curious ➔ [Giới từ & Cụm giới từ (Prepositions): about] ➔ the unique cultures"
         },
         "option_deep_analysis": {
           "A": {
@@ -6510,19 +6524,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In this workshop, you'll immerse in the rich traditions, stories, and lifestyles of various countries through interactive activities,",
           "blank_slot": "including",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "— cultural quizzes, traditional costume displays, and tasting sessions of iconic global dishes.",
+          "left_anchor_words": "through interactive activities,",
+          "right_anchor_words": "— cultural quizzes",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"including\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"through interactive activities,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"— cultural quizzes\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"including\".",
+          "xray_pattern_display": "through interactive activities, ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: including] ➔ — cultural quizzes"
         },
         "option_deep_analysis": {
           "A": {
@@ -6730,19 +6742,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Learn how people from different parts of the world celebrate life, overcome challenges, and",
           "blank_slot": "build",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "connections.",
+          "left_anchor_words": "overcome challenges, and",
+          "right_anchor_words": "connections",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"build\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"overcome challenges, and\" (liên từ / đại từ qh) kết hợp chốt sau \"connections\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"build\".",
+          "xray_pattern_display": "overcome challenges, and ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): build] ➔ connections"
         },
         "option_deep_analysis": {
           "A": {
@@ -6974,19 +6984,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Beyond exploring diversity, you'll also develop essential skills like cross-cultural communication, empathy, and",
           "blank_slot": "adaptability",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "- all crucial for",
+          "left_anchor_words": "communication, empathy, and",
+          "right_anchor_words": "- all crucial",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"adaptability\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"communication, empathy, and\" (liên từ / đại từ qh) kết hợp chốt sau \"- all crucial\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"adaptability\".",
+          "xray_pattern_display": "communication, empathy, and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): adaptability] ➔ - all crucial"
         },
         "option_deep_analysis": {
           "A": {
@@ -7264,19 +7272,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "provide expert advice on",
           "blank_slot": "overseas study programs",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "helping you map out your academic and career goals.",
+          "left_anchor_words": "expert advice on",
+          "right_anchor_words": "helping you map",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"overseas study programs\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"expert advice on\" (giới từ chốt) kết hợp chốt sau \"helping you map\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"overseas study programs\".",
+          "xray_pattern_display": "expert advice on ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): overseas study programs] ➔ helping you map"
         },
         "option_deep_analysis": {
           "A": {
@@ -7504,19 +7510,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
-          "left_context": "WORKSHOP: DISCOVER GLOBAL CULTURES - YOUR FIRST STEP",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether you desire",
           "blank_slot": "to study",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "abroad, this workshop is your gateway to the global stage!",
+          "left_anchor_words": "Whether you desire",
+          "right_anchor_words": "abroad, this workshop",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"to study\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Whether you desire\" (chốt ngữ cảnh trước) kết hợp chốt sau \"abroad, this workshop\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"to study\".",
+          "xray_pattern_display": "Whether you desire ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to study] ➔ abroad, this workshop"
         },
         "option_deep_analysis": {
           "A": {

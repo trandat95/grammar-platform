@@ -3634,7 +3634,7 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
+          "left_context": "(c) I am writing to express my disappointment with our recent stay at your youth hostel from 20 to 22",
           "blank_slot": "c → a → d → e → b",
           "right_context": "(b) I feel we deserve a partial re ook forward to hearing from you.",
           "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
@@ -3645,7 +3645,7 @@
               "label": "c",
               "role": "Mở đầu",
               "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "preview": "I am writing to express my disappointment with our recent stay at your youth hostel from 20 to 22"
             },
             {
               "label": "a",
@@ -4422,16 +4422,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "In Viet Nam, June 28th is a day for the whole family.",
           "blank_slot": "Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Its aim is to honour and spread traditional family values, and provide an opportunity for family members to get together, and also connect with their cultural roots.",
+          "left_anchor_words": "the whole family.",
+          "right_anchor_words": ". Its aim",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"the whole family.\" (trạng từ) kết hợp chốt sau \". Its aim\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country\".",
+          "xray_pattern_display": "the whole family. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Although Family Day is not an official national holiday, it is very popular and widely celebrated throughout the country] ➔ . Its aim"
         },
         "option_deep_analysis": {
           "A": {
@@ -8520,18 +8520,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 10",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "Unfortunately, the \"ecotourism\" label is sometimes misused for profit.",
-          "left_context": "Unfortunately, the \"ecotourism\" label is sometimes misused for profit.",
+          "evidence_sentence_en": "[IV] <u>It is easy to be critical of the ecotourism industry.</u> Nevertheless, recognizing the impossibility of zero impact and the inherent human desire to explore, we must focus on intensifying protection efforts to",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Điền câu vào vị trí [IV]",
+          "right_context": "<u>It is easy to be critical of the ecotourism industry.</u> Nevertheless, recognizing the impossibility of zero impact and the inherent human desire to explore, we must focus on intensifying protection efforts to",
+          "left_anchor_words": "Đoạn 10 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 5 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 10 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 10 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

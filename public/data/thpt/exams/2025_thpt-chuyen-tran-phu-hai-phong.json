@@ -3527,16 +3527,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "worry of exclusion",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "fear of missing out",
+          "evidence_sentence_en": "Additionally, the constant notifications and messages contribute to a \"fear of missing out.\" or FOMO, which keeps individuals in a cycle of",
+          "left_context": "Additionally, the constant notifications and messages contribute to a \"",
+          "blank_slot": "fear of missing out",
+          "right_context": ".\" or FOMO, which keeps individuals in a cycle of",
+          "left_anchor_words": "Đoạn 2 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): worry of exclusion.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: worry of exclusion"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 2 (điểm chốt: \"fear of missing out\") ➔ Đối chiếu cho thấy đáp án (D) \"worry of exclusion\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3742,23 +3745,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "compare themselves to others.",
+          "left_context": "compare themselves to others.",
+          "blank_slot": "A balanced approach is required to mitigate the harmful impacts of social media.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (D): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"A balanced approach is required to mitigate the harmful impacts of social media.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3966,16 +3965,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "users",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "their",
+          "evidence_sentence_en": "(ID While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).",
+          "left_context": "(ID While these platforms offer many advantages, experts have noted rising concerns about",
+          "blank_slot": "their",
+          "right_context": "effects on mental health, particularly among young people (Smith & Anderson, 2018).",
+          "left_anchor_words": "Đoạn 3 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): users.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: users"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 3 (điểm chốt: \"their\") ➔ Đối chiếu cho thấy đáp án (C) \"users\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4181,16 +4183,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
+          "left_context": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
           "blank_slot": "Offline activities can help improve mental health by limiting social media use.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Offline activities can help improve mental health by limiting social media use..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Offline activities can help improve mental health by limiting social media use."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Offline activities can help improve mental health by limiting social media use.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4396,16 +4401,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
+          "target_phrase": null,
+          "evidence_sentence_en": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
+          "left_context": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
           "blank_slot": "Balanced social media usage, along with offline activities, can reduce stress.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Balanced social media usage, along with offline activities, can reduce stress..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Balanced social media usage, along with offline activities, can reduce stress."
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Balanced social media usage, along with offline activities, can reduce stress.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4611,16 +4619,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
+          "left_context": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
           "blank_slot": "lòng tự trọng được cải thiện",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): lòng tự trọng được cải thiện.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: lòng tự trọng được cải thiện"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"lòng tự trọng được cải thiện\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4828,16 +4839,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Điền câu vào vị trí [II]",
+          "target_phrase": "[II]",
+          "evidence_sentence_en": "(ID While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).",
+          "left_context": "(ID While these platforms offer many advantages, experts have noted rising concerns about their effects on mental health, particularly among young people (Smith & Anderson, 2018).",
           "blank_slot": "[II]",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [II]",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): [II].",
-          "xray_pattern_display": "Mạch liên kết chuẩn: [II]"
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (D) \"[II]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [II]] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5043,16 +5057,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
+          "target_phrase": null,
+          "evidence_sentence_en": "A primary reason for these mental health concerns is the tendency for social media users to",
+          "left_context": "A primary reason for these mental health concerns is the tendency for social media users to",
           "blank_slot": "Frequent notifications on social media can decrease users' attention spans and productivity.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Frequent notifications on social media can decrease users' attention spans and productivity..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Frequent notifications on social media can decrease users' attention spans and productivity."
+          "causal_bridge_vi": "Tóm tắt ý chính Đoạn 3 tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Frequent notifications on social media can decrease users' attention spans and producti…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính Đoạn 3] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5258,16 +5275,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tóm tắt ý chính toàn bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
+          "left_context": "(IID Studies reveal that excessive social media use can contribute to feelings of anxiety, depression, and loneliness, despite its intention to promote connection and social interaction (Twenge & Campbell, 2019).",
           "blank_slot": "Social media, despite its benefits, presents mental health risks like anxiety and distraction,",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Social media, despite its benefits, presents mental health risks like anxiety and distraction,.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Social media, despite its benefits, presents mental health risks like anxiety and distraction,"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Social media, despite its benefits, presents mental health risks like anxiety and distr…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5493,16 +5513,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "diminish",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": "enhance",
+          "evidence_sentence_en": "compare themselves to others.",
+          "left_context": "compare themselves to others.",
+          "blank_slot": "enhance",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): diminish.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: diminish"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 4 (điểm chốt: \"enhance\") ➔ Đối chiếu cho thấy đáp án (A) \"diminish\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7111,19 +7134,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Home office statistics estimate a 1.7 billion loss over the past 12 months, which, in cash terms, is far ahead of mugging.",
-          "left_context": "Home office statistics estimate a 1.7 billion loss over the past 12 months, which, in cash terms, is far ahead of mugging.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In the US, where the crime is even more rampant,",
           "blank_slot": "figures point to a staggering 28 billion a year",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "even more rampant,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"figures point to a staggering 28 billion a year\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"even more rampant,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"figures point to a staggering 28 billion a year\".",
+          "xray_pattern_display": "even more rampant, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): figures point to a staggering 28 billion a year] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7329,19 +7350,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Identity theft - cases where thieves steal your personal data to rip through your bank or credit card accounts is a fast-growing crime.",
-          "left_context": "Identity theft - cases where thieves steal your personal data to rip through your bank or credit card accounts is a fast-growing crime.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Others put the figure significantly higher,",
           "blank_slot": "as some people may not even know their accounts have been raided",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ": identity thieves often stop short of clearing out an account to keep their crime profile low.",
+          "left_anchor_words": "figure significantly higher,",
+          "right_anchor_words": ": identity thieves",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"as some people may not even know their accounts have been raided\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"figure significantly higher,\" (chốt ngữ cảnh trước) kết hợp chốt sau \": identity thieves\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"as some people may not even know their accounts have been raided\".",
+          "xray_pattern_display": "figure significantly higher, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): as some people may not even know their accounts have been raided] ➔ : identity thieves"
         },
         "option_deep_analysis": {
           "A": {
@@ -7547,19 +7566,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Identity theft - cases where thieves steal your personal data to rip through your bank or credit card accounts is a fast-growing crime.",
-          "left_context": "Identity theft - cases where thieves steal your personal data to rip through your bank or credit card accounts is a fast-growing crime.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "It certainly helps to be computer literate",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "; but it's far from essential.",
+          "left_anchor_words": "",
+          "right_anchor_words": "; but it's",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"It certainly helps to be computer literate\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "kết hợp chốt sau \"; but it's\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"It certainly helps to be computer literate\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): It certainly helps to be computer literate] ➔ ; but it's"
         },
         "option_deep_analysis": {
           "A": {
@@ -7765,19 +7782,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Others put the figure significantly higher, (31) : identity thieves often stop short of clearing out an account to keep their crime profile low.",
-          "left_context": "Others put the figure significantly higher, (31) : identity thieves often stop short of clearing out an account to keep their crime profile low.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Hastings' modus operandi, or method of committing identify thefts, was to discover individuals with excellent credit records,",
           "blank_slot": "for whom banks often show appreciation",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "excellent credit records,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"for whom banks often show appreciation\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"excellent credit records,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (C) \"for whom banks often show appreciation\".",
+          "xray_pattern_display": "excellent credit records, ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: for whom banks often show appreciation] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7983,19 +7998,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Once criminals get hold of data such as your bank account number and address, they can go on a spending spree.",
-          "left_context": "Once criminals get hold of data such as your bank account number and address, they can go on a spending spree.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In the US, one identity victim had her details",
           "blank_slot": "so closely associated with a $50,000 criminal spending spree",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "that a warrant was put out in her name.",
+          "left_anchor_words": "had her details",
+          "right_anchor_words": "that a warrant",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"so closely associated with a $50,000 criminal spending spree\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"had her details\" (chốt ngữ cảnh trước) kết hợp chốt sau \"that a warrant\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"so closely associated with a $50,000 criminal spending spree\".",
+          "xray_pattern_display": "had her details ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): so closely associated with a $50,000 criminal spending spree] ➔ that a warrant"
         },
         "option_deep_analysis": {
           "A": {
@@ -8203,19 +8216,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
-          "left_context": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Engaging in part-time employment can",
           "blank_slot": "bring forth",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "a lot of benefits for teenagers.",
+          "left_anchor_words": "part-time employment can",
+          "right_anchor_words": "a lot of",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"bring forth\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"part-time employment can\" (trợ động từ / be) kết hợp chốt sau \"a lot of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"bring forth\".",
+          "xray_pattern_display": "part-time employment can ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): bring forth] ➔ a lot of"
         },
         "option_deep_analysis": {
           "A": {
@@ -8436,19 +8447,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Furthermore, teenagers who work part-time often learn the importance of financial (38) and develop budgeting skills as they handle their earnings.",
-          "left_context": "Furthermore, teenagers who work part-time often learn the importance of financial (38) and develop budgeting skills as they handle their earnings.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "of accountability and",
           "blank_slot": "strong work ethics",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "among teenagers.",
+          "left_anchor_words": "of accountability and",
+          "right_anchor_words": "among teenagers",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"strong work ethics\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"of accountability and\" (liên từ / đại từ qh) kết hợp chốt sau \"among teenagers\" đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (C) \"strong work ethics\".",
+          "xray_pattern_display": "of accountability and ➔ [Trật tự từ & Cụm danh từ (Word Order): strong work ethics] ➔ among teenagers"
         },
         "option_deep_analysis": {
           "A": {
@@ -8670,19 +8679,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
-          "left_context": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Part-time jobs also provide opportunities for them to explore their interests and passions, allowing them to make",
           "blank_slot": "decisions",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "about their future career paths.",
+          "left_anchor_words": "them to make",
+          "right_anchor_words": "about their future",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"decisions\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"them to make\" (chốt ngữ cảnh trước) kết hợp chốt sau \"about their future\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"decisions\".",
+          "xray_pattern_display": "them to make ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): decisions] ➔ about their future"
         },
         "option_deep_analysis": {
           "A": {
@@ -8908,19 +8915,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
-          "left_context": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Furthermore, teenagers who work part-time often learn the importance of financial",
           "blank_slot": "literacy",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "and develop budgeting skills as they handle their earnings.",
+          "left_anchor_words": "importance of financial",
+          "right_anchor_words": "and develop budgeting",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"literacy\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"importance of financial\" (chốt ngữ cảnh trước) kết hợp chốt sau \"and develop budgeting\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"literacy\".",
+          "xray_pattern_display": "importance of financial ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): literacy] ➔ and develop budgeting"
         },
         "option_deep_analysis": {
           "A": {
@@ -9148,19 +9153,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
-          "left_context": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Another",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "benefit is that part-time employment can boost their self-esteem as they navigate real-world scenarios and interact with diverse",
+          "left_anchor_words": "",
+          "right_anchor_words": "benefit is that",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Another\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "kết hợp chốt sau \"benefit is that\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (B) \"Another\".",
+          "xray_pattern_display": "Đầu câu ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): Another] ➔ benefit is that"
         },
         "option_deep_analysis": {
           "A": {
@@ -9387,19 +9390,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
-          "left_context": "Engaging in part-time employment can (35) a lot of benefits for teenagers.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Regardless",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "; itis crucial that teenagers balance their work commitments with their academic responsibilities and personal well-being.",
+          "left_anchor_words": "",
+          "right_anchor_words": "; itis crucial",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Regardless\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "kết hợp chốt sau \"; itis crucial\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"Regardless\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): Regardless] ➔ ; itis crucial"
         },
         "option_deep_analysis": {
           "A": {

@@ -3910,16 +3910,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": null,
+          "evidence_sentence_en": "The phrase fast fashion describes the trendiest clothes available at the lowest prices.",
+          "left_context": "The phrase fast fashion describes the trendiest clothes available at the lowest prices.",
           "blank_slot": "out-of-date",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): out-of-date.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: out-of-date"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"out-of-date\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4125,16 +4128,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
+          "left_context": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
           "blank_slot": "Clothing is made to last long",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 5 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Clothing is made to last long.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Clothing is made to last long"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Clothing is made to last long\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4354,16 +4360,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "For example, in a fast fashion store, you are more likely to find a sweater made of acrylic. a synthetic material, than wool.",
+          "left_context": "For example, in a fast fashion store, you are more likely to find a sweater made of acrylic. a synthetic material, than wool.",
           "blank_slot": "artificial",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): artificial.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: artificial"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"artificial\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4583,16 +4592,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "Some people think fast fashion is good because it means they can buy stylish clothes at low prices.",
+          "left_context": "Some people think fast fashion is good because it means they can buy stylish clothes at low prices.",
           "blank_slot": "People argue that fast fashion has increased the amount of clothing waste.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): People argue that fast fashion has increased the amount of clothing waste..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: People argue that fast fashion has increased the amount of clothing waste."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"People argue that fast fashion has increased the amount of clothing waste.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4800,16 +4812,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": null,
+          "evidence_sentence_en": "Others disagree.",
+          "left_context": "Others disagree.",
           "blank_slot": "materials",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 5 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): materials.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: materials"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"materials\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5015,16 +5030,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
+          "left_context": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
           "blank_slot": "Acrylic sweaters are common in fast fashion stores.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Acrylic sweaters are common in fast fashion stores..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Acrylic sweaters are common in fast fashion stores."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Acrylic sweaters are common in fast fashion stores.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5232,16 +5250,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 7",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Finally, clothing manufacturing can be bad for the environment.",
+          "left_context": "Finally, clothing manufacturing can be bad for the environment.",
           "blank_slot": "Paragraph 5",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Paragraph 5.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 5"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 5\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5474,16 +5495,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
+          "left_context": "They think that fast fashion creates a lot of waste Since the early 2000s, when the fast fashion trend started, the production of clothes has doubled.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Paragraph 4.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 4"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6798,19 +6822,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "HOME a film by Yann Arthus-Bertrand",
-          "left_context": "HOME a film by Yann Arthus-Bertrand",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Aiming",
           "blank_slot": "to raise",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", people's awareness of the alarming environmental destruction, this French movie shows human huge impacts on the Earth and the consequences of climate change.",
+          "left_anchor_words": "Aiming",
+          "right_anchor_words": ", people's awareness",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"to raise\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Aiming\" (động từ / phân từ) kết hợp chốt sau \", people's awareness\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"to raise\".",
+          "xray_pattern_display": "Aiming ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to raise] ➔ , people's awareness"
         },
         "option_deep_analysis": {
           "A": {
@@ -7018,19 +7040,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "HOME a film by Yann Arthus-Bertrand",
-          "left_context": "HOME a film by Yann Arthus-Bertrand",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Viewers",
           "blank_slot": "of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "the documentary particularly enjoy the footage of human origins, the Earth's water cycle, population growth, the melted Arctic ice cap and the coral reef.",
+          "left_anchor_words": "Viewers",
+          "right_anchor_words": "the documentary particularly",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Viewers\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the documentary particularly\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"of\".",
+          "xray_pattern_display": "Viewers ➔ [Giới từ & Cụm giới từ (Prepositions): of] ➔ the documentary particularly"
         },
         "option_deep_analysis": {
           "A": {
@@ -7256,19 +7276,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "It is made up of aerial shots of various places across the globe.",
-          "left_context": "It is made up of aerial shots of various places across the globe.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The film was completed in eighteen months and the film crew did their filming of 488-hour raw footage by flying in a helicopter over",
           "blank_slot": "various",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "regions in more than fifty countries.",
+          "left_anchor_words": "a helicopter over",
+          "right_anchor_words": "regions in more",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"various\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"a helicopter over\" (giới từ chốt) kết hợp chốt sau \"regions in more\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"various\".",
+          "xray_pattern_display": "a helicopter over ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): various] ➔ regions in more"
         },
         "option_deep_analysis": {
           "A": {
@@ -7521,19 +7539,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "HOME a film by Yann Arthus-Bertrand",
-          "left_context": "HOME a film by Yann Arthus-Bertrand",
+          "xray_mode": "cloze_syntax",
+          "left_context": "At a press conference in Parison March 9, 2009, its director, Yann Arthus-Bertrand,",
           "blank_slot": "announced",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "that its released versions would include theatre, television, DVD and the internet.",
+          "left_anchor_words": "director, Yann Arthus-Bertrand,",
+          "right_anchor_words": "that its released",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"announced\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"director, Yann Arthus-Bertrand,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"that its released\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"announced\".",
+          "xray_pattern_display": "director, Yann Arthus-Bertrand, ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): announced] ➔ that its released"
         },
         "option_deep_analysis": {
           "A": {
@@ -7765,19 +7781,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "HOME a film by Yann Arthus-Bertrand",
-          "left_context": "HOME a film by Yann Arthus-Bertrand",
+          "xray_mode": "cloze_syntax",
+          "left_context": "About two months later, the film's worldwide",
           "blank_slot": "release",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "date was confirmed to be June 5, 2009.",
+          "left_anchor_words": "the film's worldwide",
+          "right_anchor_words": "date was confirmed",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"release\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"the film's worldwide\" (chốt ngữ cảnh trước) kết hợp chốt sau \"date was confirmed\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"release\".",
+          "xray_pattern_display": "the film's worldwide ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): release] ➔ date was confirmed"
         },
         "option_deep_analysis": {
           "A": {
@@ -8011,19 +8025,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The film was completed in eighteen months and the film crew did their filming of 488-hour raw footage by flying in a helicopter over (32) regions in more than fifty countries.",
-          "left_context": "The film was completed in eighteen months and the film crew did their filming of 488-hour raw footage by flying in a helicopter over (32) regions in more than fifty countries.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "festival premiere at the Dawn Breakers",
           "blank_slot": "International Film Festival",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "in 2012.",
+          "left_anchor_words": "the Dawn Breakers",
+          "right_anchor_words": "in 2012",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"International Film Festival\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"the Dawn Breakers\" (chốt ngữ cảnh trước) kết hợp chốt sau \"in 2012\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"International Film Festival\".",
+          "xray_pattern_display": "the Dawn Breakers ➔ [Cấu tạo từ & Từ loại (Word Form): International Film Festival] ➔ in 2012"
         },
         "option_deep_analysis": {
           "A": {

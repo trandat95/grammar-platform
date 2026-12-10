@@ -5749,18 +5749,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Initially, faster melting can swell mountain rivers and trigger sudden glacial lake outburst floods.",
           "left_context": "Initially, faster melting can swell mountain rivers and trigger sudden glacial lake outburst floods.",
           "blank_slot": "Faster glacier melting can initially increase mountain river volumes before eventually reducing dry-season water supplies.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Faster glacier melting can initially increase mountain river volumes before eventually …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Faster glacier melting can initially increase mountain river volumes before eventually …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5941,18 +5941,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Unlike floating sea ice—which already displaces ocean water when it forms—land-based glaciers add directly to global sea levels whenever their meltwater flows into the sea.",
           "left_context": "Unlike floating sea ice—which already displaces ocean water when it forms—land-based glaciers add directly to global sea levels whenever their meltwater flows into the sea.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6158,18 +6158,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Low-lying island nations, river deltas such as the Mekong and Ganges-Brahmaputra, and major coastal ports face more frequent high-tide flooding and saltwater intrusion into fertile farmland and freshwater aquifers.",
           "left_context": "Low-lying island nations, river deltas such as the Mekong and Ganges-Brahmaputra, and major coastal ports face more frequent high-tide flooding and saltwater intrusion into fertile farmland and freshwater aquifers.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6378,13 +6378,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] In the twenty-four-hour digital news cycle, speed has become the dominant currency of online media.",
-          "left_context": "[I] In the twenty-four-hour digital news cycle, speed has become the dominant currency of online media.",
+          "evidence_sentence_en": "[IV] The hidden cost of this race to be first is a steady erosion of public trust. When rushed reports require repeated corrections—or turn out to be misleading—readers grow cynical and exhausted, a state researchers ca",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "The hidden cost of this race to be first is a steady erosion of public trust. When rushed reports require repeated corrections—or turn out to be misleading—readers grow cynical and exhausted, a state researchers ca",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (A)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (A) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (A)"
         },
@@ -7523,18 +7523,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rather than chasing viral spikes, these publications typically rely on reader subscriptions and philanthropic grants, freeing journalists from the tyranny of clickbait metrics.",
           "left_context": "Rather than chasing viral spikes, these publications typically rely on reader subscriptions and philanthropic grants, freeing journalists from the tyranny of clickbait metrics.",
           "blank_slot": "Reader subscriptions and philanthropic grants help slow-news outlets avoid relying on clickbait traffic.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Reader subscriptions and philanthropic grants help slow-news outlets avoid relying on c…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Reader subscriptions and philanthropic grants help slow-news outlets avoid relying on c…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7903,18 +7903,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
-          "evidence_sentence_en": "SLOW JOURNALISM IN THE AGE OF VIRAL NEWS",
-          "left_context": "SLOW JOURNALISM IN THE AGE OF VIRAL NEWS",
+          "evidence_sentence_en": "In response to this breathless pace, a growing movement known as \"slow journalism\" has emerged over the past decade.",
+          "left_context": "In response to this breathless pace, a growing movement known as \"slow journalism\" has emerged over the past decade.",
           "blank_slot": "How a news organization is funded can strongly influence the depth and pace of the journalism it produces.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"How a news organization is funded can strongly influence the depth and pace of the jour…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"How a news organization is funded can strongly influence the depth and pace of the jour…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8093,18 +8093,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Modeled in part on the slow food movement, slow journalism prioritizes accuracy, depth, and narrative clarity over instant publication.",
           "left_context": "Modeled in part on the slow food movement, slow journalism prioritizes accuracy, depth, and narrative clarity over instant publication.",
           "blank_slot": "While fast viral news often sacrifices accuracy and context for clicks, slow journalism complements essential breaking alerts by restoring depth, trust, and meaningful comprehension.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"While fast viral news often sacrifices accuracy and context for clicks, slow journalism…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"While fast viral news often sacrifices accuracy and context for clicks, slow journalism…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

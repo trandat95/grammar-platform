@@ -2746,16 +2746,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "However, urbanization also creates challenges such as housing shortages, traffic congestion, and environmental pollution.",
+          "left_context": "However, urbanization also creates challenges such as housing shortages, traffic congestion, and environmental pollution.",
           "blank_slot": "better housing",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): better housing.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: better housing"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"better housing\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2987,16 +2990,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": null,
+          "evidence_sentence_en": "This shift from rural to urban living is driven by the promise of better opportunities, including access to",
+          "left_context": "This shift from rural to urban living is driven by the promise of better opportunities, including access to",
           "blank_slot": "expensive",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): expensive.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: expensive"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"expensive\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3230,16 +3236,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": null,
+          "evidence_sentence_en": "One of the key issues associated with urbanization is the development of slums.",
+          "left_context": "One of the key issues associated with urbanization is the development of slums.",
           "blank_slot": "applied",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): applied.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: applied"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"applied\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3447,16 +3456,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": null,
+          "evidence_sentence_en": "This shift from rural to urban living is driven by the promise of better opportunities, including access to",
+          "left_context": "This shift from rural to urban living is driven by the promise of better opportunities, including access to",
           "blank_slot": "residents",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): residents.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: residents"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"residents\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3662,16 +3674,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "In rapidly growing cities, the demand for affordable housing often exceeds supply, forcing many low-income residents to live in substandard conditions.",
+          "left_context": "In rapidly growing cities, the demand for affordable housing often exceeds supply, forcing many low-income residents to live in substandard conditions.",
           "blank_slot": "To achieve more sustainable urbanization, many cities are developing innovative approaches.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): To achieve more sustainable urbanization, many cities are developing innovative approaches..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: To achieve more sustainable urbanization, many cities are developing innovative approaches."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"To achieve more sustainable urbanization, many cities are developing innovative approac…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3877,23 +3892,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Over half of the world's population now lives in urban areas, and that figure is expected to rise to nearly 70% by 2050.",
+          "left_context": "Over half of the world's population now lives in urban areas, and that figure is expected to rise to nearly 70% by 2050.",
+          "blank_slot": "Slums are a common feature in cities with rapid urban growth.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (D): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Slums are a common feature in cities with rapid urban growth.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4101,16 +4112,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Urbanization is one of the most significant social and economic changes in the modern era.",
+          "left_context": "Urbanization is one of the most significant social and economic changes in the modern era.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Paragraph 2.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 2"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4343,16 +4357,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Urbanization is one of the most significant social and economic changes in the modern era.",
+          "left_context": "Urbanization is one of the most significant social and economic changes in the modern era.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Paragraph 4.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 4"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5947,19 +5964,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Will my small actions be really",
           "blank_slot": "helpful",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "to the planet or are they useless?\" Are these the questions that you often ask yourself before making lifestyle changes?",
+          "left_anchor_words": "actions be really",
+          "right_anchor_words": "to the planet",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"helpful\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"actions be really\" (trạng từ) kết hợp chốt sau \"to the planet\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"helpful\".",
+          "xray_pattern_display": "actions be really ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): helpful] ➔ to the planet"
         },
         "option_deep_analysis": {
           "A": {
@@ -6218,19 +6233,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "A new platform has introduced a system",
           "blank_slot": "called",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "‘Green Steps.’ Here, you can share your sustainable actions (27) other eco-conscious people.",
+          "left_anchor_words": "introduced a system",
+          "right_anchor_words": "‘Green Steps",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"called\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"introduced a system\" (chốt ngữ cảnh trước) kết hợp chốt sau \"‘Green Steps\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"called\".",
+          "xray_pattern_display": "introduced a system ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): called] ➔ ‘Green Steps"
         },
         "option_deep_analysis": {
           "A": {
@@ -6438,19 +6451,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "A new platform has introduced a system (26) ‘Green Steps.’ Here, you can share your sustainable actions",
           "blank_slot": "with",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "other eco-conscious people.",
+          "left_anchor_words": "your sustainable actions",
+          "right_anchor_words": "other eco-conscious people",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"with\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"your sustainable actions\" (chốt ngữ cảnh trước) kết hợp chốt sau \"other eco-conscious people\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"with\".",
+          "xray_pattern_display": "your sustainable actions ➔ [Giới từ & Cụm giới từ (Prepositions): with] ➔ other eco-conscious people"
         },
         "option_deep_analysis": {
           "A": {
@@ -6658,19 +6669,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "You will also see others’ profiles and their",
           "blank_slot": "useful green tips",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "If you want to help (29) awareness about reducing waste, check out people's recycling and upcycling ideas.",
+          "left_anchor_words": "profiles and their",
+          "right_anchor_words": "If you want",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"useful green tips\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"profiles and their\" (mạo từ / hạn định) kết hợp chốt sau \"If you want\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"useful green tips\".",
+          "xray_pattern_display": "profiles and their ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): useful green tips] ➔ If you want"
         },
         "option_deep_analysis": {
           "A": {
@@ -6878,19 +6887,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "You will also see others’ profiles and their (28) If you want to help",
           "blank_slot": "raise",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "awareness about reducing waste, check out people's recycling and upcycling ideas.",
+          "left_anchor_words": "want to help",
+          "right_anchor_words": "awareness about reducing",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"raise\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"want to help\" (chốt ngữ cảnh trước) kết hợp chốt sau \"awareness about reducing\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"raise\".",
+          "xray_pattern_display": "want to help ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): raise] ➔ awareness about reducing"
         },
         "option_deep_analysis": {
           "A": {
@@ -7098,19 +7105,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "LIVING GREEN FOR A BETTER FUTURE",
-          "left_context": "LIVING GREEN FOR A BETTER FUTURE",
+          "xray_mode": "cloze_syntax",
+          "left_context": "And if you are interested in saving energy, look at tips for",
           "blank_slot": "green useful tips",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ", your carbon footprint!",
+          "left_anchor_words": "at tips for",
+          "right_anchor_words": ", your carbon",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"green useful tips\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"at tips for\" (giới từ chốt) kết hợp chốt sau \", your carbon\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"green useful tips\".",
+          "xray_pattern_display": "at tips for ➔ [Giới từ & Cụm giới từ (Prepositions): green useful tips] ➔ , your carbon"
         },
         "option_deep_analysis": {
           "A": {

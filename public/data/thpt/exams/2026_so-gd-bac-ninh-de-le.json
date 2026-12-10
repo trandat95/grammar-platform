@@ -915,7 +915,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "How to Use Light Therapy Effectively: ✔ Select the Right Device: Choose a lamp specifically designed for SAD that produces 10,000 lux. ✔ Timing: Use the light shortly after waking up in the morning",
           "blank_slot": "because",
-          "right_context": "this is when the body is most responsive. ✔ Positioning: Sit at the manufacturer’s recommended distance, allowing light (5) ________ your eyes indirectly without staring directly into the lamp. ✔ Consistency: Maintain a daily routine of 30-minute sessions throughout the winter months.",
+          "right_context": "this is when the body is most responsive. ✔ Positioning: Sit at the manufacturer’s recommended distance, allowing light (5) ________ your eyes indirectly without staring directly into the lamp. ✔ Consistency: Maintain a…",
           "left_anchor_words": "in the morning",
           "right_anchor_words": "this is when",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
@@ -1131,7 +1131,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "How to Use Light Therapy Effectively: ✔ Select the Right Device: Choose a lamp specifically designed for SAD that produces 10,000 lux. ✔ Timing: Use the light shortly after waking up in the morning (4) ________ this is when the body is most responsive. ✔ Positioning: Sit at the manufacturer’s recommended distance, allowing light",
+          "left_context": "…produces 10,000 lux. ✔ Timing: Use the light shortly after waking up in the morning (4) ________ this is when the body is most responsive. ✔ Positioning: Sit at the manufacturer’s recommended distance, allowing light",
           "blank_slot": "to reach",
           "right_context": "your eyes indirectly without staring directly into the lamp. ✔ Consistency: Maintain a daily routine of 30-minute sessions throughout the winter months.",
           "left_anchor_words": "distance, allowing light",
@@ -4926,16 +4926,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Dweck emphasizes that traditional praise for talent or intelligence can instill a fear of failure.",
           "blank_slot": "Consequently, students often concentrate on grades rather than actual learning",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". She argues that recognition should instead highlight effort, strategies, persistence, and incremental improvement.",
+          "left_anchor_words": "fear of failure.",
+          "right_anchor_words": ". She argues",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Consequently, students often concentrate on grades rather than actual learning\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Consequently, students often concentrate on grades rather than actual learning] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"fear of failure.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". She argues\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Consequently, students often concentrate on grades rather than actual learning\".",
+          "xray_pattern_display": "fear of failure. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Consequently, students often concentrate on grades rather than actual learning] ➔ . She argues"
         },
         "option_deep_analysis": {
           "A": {
@@ -8862,18 +8862,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "The future of cancel culture will depend on how societies adapt—whether they foster media literacy, encourage critical thinking, and design fairer systems of accountability.",
           "left_context": "The future of cancel culture will depend on how societies adapt—whether they foster media literacy, encourage critical thinking, and design fairer systems of accountability.",
           "blank_slot": "Deficient critical reasoning and flawed frameworks of fair accountability.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Suy luận",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Deficient critical reasoning and flawed frameworks of fair accountability.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Deficient critical reasoning and flawed frameworks of fair accountability.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9080,18 +9080,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "[I] This immediacy has made cancel culture a powerful tool of accountability, but also a source of controversy regarding fairness, freedom of expression, and the potential for harm.",
           "left_context": "[I] This immediacy has made cancel culture a powerful tool of accountability, but also a source of controversy regarding fairness, freedom of expression, and the potential for harm.",
           "blank_slot": "The absence of procedural safeguards in online accountability increases the risk of unjust outcomes.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Suy luận",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"The absence of procedural safeguards in online accountability increases the risk of unj…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"The absence of procedural safeguards in online accountability increases the risk of unj…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9518,18 +9518,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[IV] Ultimately, cancel culture reflects both the power and the risks of digital communities.",
           "left_context": "[IV] Ultimately, cancel culture reflects both the power and the risks of digital communities.",
           "blank_slot": "Cancel culture shows the power and risks of digital accountability, requiring fairness and adaptation as technology evolves.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt bài đọc",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Cancel culture shows the power and risks of digital accountability, requiring fairness …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Cancel culture shows the power and risks of digital accountability, requiring fairness …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

@@ -4005,9 +4005,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"into coastal shallows,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which depletes dissolved oxygen and threatens benthic marine life\".",
-          "xray_pattern_display": "into coastal shallows, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which depletes dissolved oxygen and threatens benthic marine life] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"into coastal shallows,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which depletes dissolved oxygen and threatens benthic marine life\".",
+          "xray_pattern_display": "into coastal shallows, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which depletes dissolved oxygen and threatens benthic marine life] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4190,7 +4190,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Beyond these direct environmental burdens",
-          "right_context": ", water ethicists warn that treating desalination as a limitless tap can encourage wasteful luxury consumption—such as ornamental golf courses and unshaded lawns—while deflecting political will away from repairing leaking municipal pipes or reforming water-intensive agriculture.",
+          "right_context": ", water ethicists warn that treating desalination as a limitless tap can encourage wasteful luxury consumption—such as ornamental golf courses and unshaded lawns—while deflecting political will away from repairing…",
           "left_anchor_words": "",
           "right_anchor_words": ", water ethicists",
           "left_badge": "MỞ ĐẦU CÂU",
@@ -4571,9 +4571,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"endlessly manufacturable luxury,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but as a finite ecological commons demanding shared stewardship\".",
-          "xray_pattern_display": "endlessly manufacturable luxury, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a finite ecological commons demanding shared stewardship] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"endlessly manufacturable luxury,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"but as a finite ecological commons demanding shared stewardship\".",
+          "xray_pattern_display": "endlessly manufacturable luxury, ➔ [Cấu trúc song song (not as ... but as ...): but as a finite ecological commons demanding shared stewardship] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5708,18 +5708,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "By targeting marginal, low-yield soils rather than prime cropland, funding predator-proof fencing, and generating eco-tourism revenue for neighboring villages, restoration programs can reconcile ecological autonomy with rural livelihoods.",
           "left_context": "By targeting marginal, low-yield soils rather than prime cropland, funding predator-proof fencing, and generating eco-tourism revenue for neighboring villages, restoration programs can reconcile ecological autonomy with rural livelihoods.",
           "blank_slot": "Pragmatic rewilding strategies often focus on marginal, low-yield land rather than prime agricultural soils.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Pragmatic rewilding strategies often focus on marginal, low-yield land rather than prim…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Pragmatic rewilding strategies often focus on marginal, low-yield land rather than prim…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5900,18 +5900,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Over the past two decades, however, an alternative paradigm known as rewilding has reshaped ecological restoration.",
           "left_context": "Over the past two decades, however, an alternative paradigm known as rewilding has reshaped ecological restoration.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6117,18 +6117,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "By targeting marginal, low-yield soils rather than prime cropland, funding predator-proof fencing, and generating eco-tourism revenue for neighboring villages, restoration programs can reconcile ecological autonomy with rural livelihoods.",
           "left_context": "By targeting marginal, low-yield soils rather than prime cropland, funding predator-proof fencing, and generating eco-tourism revenue for neighboring villages, restoration programs can reconcile ecological autonomy with rural livelihoods.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6343,7 +6343,7 @@
           "right_context": "In theory, replacing patronage and hereditary privilege with open competition promised not only greater economic efficiency, but also a fairer, more mobile society in which talent from any background could flourish.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
@@ -7482,18 +7482,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "When socioeconomic mobility stagnates across generations, the credential system functions less as an elevator for upward mobility than as a drawbridge protecting established elites.",
           "left_context": "When socioeconomic mobility stagnates across generations, the credential system functions less as an elevator for upward mobility than as a drawbridge protecting established elites.",
           "blank_slot": "Over time, meritocratic credentialing can reinforce existing hierarchies rather than consistently promoting upward mobility.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Over time, meritocratic credentialing can reinforce existing hierarchies rather than co…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Over time, meritocratic credentialing can reinforce existing hierarchies rather than co…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7862,18 +7862,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Political theorist Michael Sandel terms this dynamic \"credentialist prejudice,\" arguing that the erosion of social esteem for non-degree occupations has fueled deep civic resentment across post-industrial democracies.",
           "left_context": "Political theorist Michael Sandel terms this dynamic \"credentialist prejudice,\" arguing that the erosion of social esteem for non-degree occupations has fueled deep civic resentment across post-industrial democracies.",
           "blank_slot": "Elevating the prestige and compensation of skilled vocational careers could help heal civic polarization in post-industrial nations.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Elevating the prestige and compensation of skilled vocational careers could help heal c…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Elevating the prestige and compensation of skilled vocational careers could help heal c…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8055,8 +8055,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
-          "evidence_sentence_en": "THE LIMITS OF MERITOCRACY IN MODERN SOCIETIES",
-          "left_context": "THE LIMITS OF MERITOCRACY IN MODERN SOCIETIES",
+          "evidence_sentence_en": "[I] Few political ideals command broader cross-cultural admiration than meritocracy—the principle that educational credentials, career advancement, and social rewards should be distributed according to individual ability and effort rather than inherited status.",
+          "left_context": "[I] Few political ideals command broader cross-cultural admiration than meritocracy—the principle that educational credentials, career advancement, and social rewards should be distributed according to individual ability and effort rather than inherited status.",
           "blank_slot": "Although meritocracy values competence, unequal access to resources and credentialist hubris reveal its structural and moral limits, calling for broader dignity and diverse pathways beyond elite degrees.",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",

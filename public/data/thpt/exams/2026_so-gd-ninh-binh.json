@@ -261,7 +261,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "“The Logo Design Contest for Ninh Binh Province” The contest seeks to highlight the province’s rich historical identity and",
           "blank_slot": "unique cultural character",
-          "right_context": "while encouraging greater public involvement in promoting its image. ✦ Participation Criteria: All Vietnamese citizens, both within the country and abroad, are (2) ________ to participate, except members of the Organizing Committee and the Jury. ✦ Contest Themes: Designs may reflect historical-cultural traditions, natural scenery, or (3) ________ defining features of Ninh Binh.",
+          "right_context": "while encouraging greater public involvement in promoting its image. ✦ Participation Criteria: All Vietnamese citizens, both within the country and abroad, are (2) ________ to participate, except members of the…",
           "left_anchor_words": "historical identity and",
           "right_anchor_words": "while encouraging greater",
           "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
@@ -501,7 +501,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "“The Logo Design Contest for Ninh Binh Province” The contest seeks to highlight the province’s rich historical identity and (1) ________ while encouraging greater public involvement in promoting its image. ✦ Participation Criteria: All Vietnamese citizens, both within the country and abroad, are",
+          "left_context": "…the province’s rich historical identity and (1) ________ while encouraging greater public involvement in promoting its image. ✦ Participation Criteria: All Vietnamese citizens, both within the country and abroad, are",
           "blank_slot": "eligible",
           "right_context": "to participate, except members of the Organizing Committee and the Jury. ✦ Contest Themes: Designs may reflect historical-cultural traditions, natural scenery, or (3) ________ defining features of Ninh Binh.",
           "left_anchor_words": "and abroad, are",
@@ -745,7 +745,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "“The Logo Design Contest for Ninh Binh Province” The contest seeks to highlight the province’s rich historical identity and (1) ________ while encouraging greater public involvement in promoting its image. ✦ Participation Criteria: All Vietnamese citizens, both within the country and abroad, are (2) ________ to participate, except members of the Organizing Committee and the Jury. ✦ Contest Themes: Designs may reflect historical-cultural traditions, natural scenery, or",
+          "left_context": "…both within the country and abroad, are (2) ________ to participate, except members of the Organizing Committee and the Jury. ✦ Contest Themes: Designs may reflect historical-cultural traditions, natural scenery, or",
           "blank_slot": "other",
           "right_context": "defining features of Ninh Binh.",
           "left_anchor_words": "natural scenery, or",
@@ -1183,7 +1183,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "In addition",
-          "right_context": ", please note that all entries must remain authentic and easily recognizable to the public. ✦ Purpose of the Contest: The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh Binh’s cultural legacy, (6) ________ to future communication and identity-building efforts.",
+          "right_context": ", please note that all entries must remain authentic and easily recognizable to the public. ✦ Purpose of the Contest: The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh…",
           "left_anchor_words": "",
           "right_anchor_words": ", please note",
           "left_badge": "MỞ ĐẦU CÂU",
@@ -1424,7 +1424,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "(5) ________ , please note that all entries must remain authentic and easily recognizable to the public. ✦ Purpose of the Contest: The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh Binh’s cultural legacy,",
+          "left_context": "…all entries must remain authentic and easily recognizable to the public. ✦ Purpose of the Contest: The contest aims to foster creativity, strengthen community engagement, and build pride in Ninh Binh’s cultural legacy,",
           "blank_slot": "contributing",
           "right_context": "to future communication and identity-building efforts.",
           "left_anchor_words": "Binh’s cultural legacy,",
@@ -2346,7 +2346,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "It encourages many students, teachers, and numerous (9) ________ learners to explore the eight dimensions of human intelligence through interactive stations. ✦ What You Will Experience Participants will engage in short tests and hands-on activities to",
+          "left_context": "…and numerous (9) ________ learners to explore the eight dimensions of human intelligence through interactive stations. ✦ What You Will Experience Participants will engage in short tests and hands-on activities to",
           "blank_slot": "find out",
           "right_context": "their dominant intelligences.",
           "left_anchor_words": "hands-on activities to",
@@ -4403,16 +4403,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Cycling is an eco-friendly activity that helps protect the environment, and many countries in Europe, including the UK, are encouraging it as they face problems like air pollution and heavy traffic.",
           "blank_slot": "In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Over the past year, however, the number of people cycling in London has risen by an impressive 45 percent.",
+          "left_anchor_words": "and heavy traffic.",
+          "right_anchor_words": ". Over the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and heavy traffic.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Over the\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use\".",
+          "xray_pattern_display": "and heavy traffic. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use] ➔ . Over the"
         },
         "option_deep_analysis": {
           "A": {
@@ -4619,16 +4619,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "This sharp increase mainly comes from the expansion of dedicated bike lanes, rising environmental awareness, and the city’s ongoing efforts to reduce congestion and improve air quality.",
           "blank_slot": "As a result, the capital has become a cleaner city compared with others in Europe",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". What has driven this change?",
+          "left_anchor_words": "improve air quality.",
+          "right_anchor_words": ". What has",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"As a result, the capital has become a cleaner city compared with others in Europe\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: As a result, the capital has become a cleaner city compared with others in Europe] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"improve air quality.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". What has\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"As a result, the capital has become a cleaner city compared with others in Europe\".",
+          "xray_pattern_display": "improve air quality. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: As a result, the capital has become a cleaner city compared with others in Europe] ➔ . What has"
         },
         "option_deep_analysis": {
           "A": {
@@ -7414,10 +7414,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] In today’s quickly changing job market, where long-term employment is now a luxury, the idea of career cushioning has become increasingly important.",
-          "left_context": "[I] In today’s quickly changing job market, where long-term employment is now a luxury, the idea of career cushioning has become increasingly important.",
+          "evidence_sentence_en": "[IV] <u>An essential component of career cushioning is broadening one’s work experience across diverse professional settings.</u> Many individuals apply for apprenticeships, join short training courses, or take on casua",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "<u>An essential component of career cushioning is broadening one’s work experience across diverse professional settings.</u> Many individuals apply for apprenticeships, join short training courses, or take on casua",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Chèn câu",

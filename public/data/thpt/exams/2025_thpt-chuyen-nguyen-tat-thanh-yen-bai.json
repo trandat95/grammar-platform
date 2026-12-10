@@ -4461,16 +4461,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "time measurement.",
           "blank_slot": "It was the most serious in a series of accidents at sea, and a stunned British government decided to act.",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". In such difficult circumstances, they believed that the best response to the disaster was a competition: the Longitude Prize.",
+          "left_anchor_words": "time measurement.",
+          "right_anchor_words": ". In such",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"It was the most serious in a series of accidents at sea, and a stunned British government decided to act.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): It was the most serious in a series of accidents at sea, and a stunned British government decided to act.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"time measurement.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". In such\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"It was the most serious in a series of accidents at sea, and a stunned British government decided to act.\".",
+          "xray_pattern_display": "time measurement. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): It was the most serious in a series of accidents at sea, and a stunned British government decided to act.] ➔ . In such"
         },
         "option_deep_analysis": {
           "A": {
@@ -4677,16 +4677,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "The Longitude Prize was no ordinary competition.",
           "blank_slot": "To win it, someone had to find a way of calculating how far a ship had travelled east or west from its point of departure",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". had failed to find a solution, so to ensure the interest of Britain's greatest scientific minds, the government offered a prize of 20.000 - the equivalent of 2.6 million in today's money.",
+          "left_anchor_words": "no ordinary competition.",
+          "right_anchor_words": ". had failed",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"To win it, someone had to find a way of calculating how far a ship had travelled east or west from its point of departure\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): To win it, someone had to find a way of calculating how far a ship had travelled east or west from its point of departure] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"no ordinary competition.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". had failed\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"To win it, someone had to find a way of calculating how far a ship had travelled east or west from its point of departure\".",
+          "xray_pattern_display": "no ordinary competition. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): To win it, someone had to find a way of calculating how far a ship had travelled east or west from its point of departure] ➔ . had failed"
         },
         "option_deep_analysis": {
           "A": {
@@ -8846,18 +8846,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Education plays a vital role in this transformation, as empowering girls through education can lead to improved economic outcomes and healthier communities.",
           "left_context": "Education plays a vital role in this transformation, as empowering girls through education can lead to improved economic outcomes and healthier communities.",
           "blank_slot": "Education plays a key role in promoting gender equality.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (A) \"Education plays a key role in promoting gender equality.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Education plays a key role in promoting gender equality.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9282,18 +9282,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Additionally. cultural and societal norms often perpetuate stereotypes that limit women's roles and opportunities.",
           "left_context": "Additionally. cultural and societal norms often perpetuate stereotypes that limit women's roles and opportunities.",
           "blank_slot": "Cultural norms still play a role in limiting women’s opportunities.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Cultural norms still play a role in limiting women’s opportunities.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Cultural norms still play a role in limiting women’s opportunities.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9500,18 +9500,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "I Despite significant progress in recent years, gender inequality remains a pressing issue across the globe.",
           "left_context": "I Despite significant progress in recent years, gender inequality remains a pressing issue across the globe.",
           "blank_slot": "Progress has been made, but gender inequality still requires attention and action.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Progress has been made, but gender inequality still requires attention and action.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Progress has been made, but gender inequality still requires attention and action.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

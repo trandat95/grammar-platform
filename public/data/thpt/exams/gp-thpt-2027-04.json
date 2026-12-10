@@ -5708,18 +5708,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Social media and e-commerce platforms also allow small workshops to share behind-the-scenes videos of their craftsmanship and sell directly to overseas buyers without middlemen.",
           "left_context": "Social media and e-commerce platforms also allow small workshops to share behind-the-scenes videos of their craftsmanship and sell directly to overseas buyers without middlemen.",
           "blank_slot": "E-commerce and social media help small craft workshops reach international customers directly.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"E-commerce and social media help small craft workshops reach international customers di…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"E-commerce and social media help small craft workshops reach international customers di…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5900,18 +5900,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Fortunately, a wave of creative renewal is helping traditional crafts find new relevance in modern markets.",
           "left_context": "Fortunately, a wave of creative renewal is helping traditional crafts find new relevance in modern markets.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6117,18 +6117,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In recent decades, however, many craft communities have faced serious pressure from mass-produced factory goods.",
           "left_context": "In recent decades, however, many craft communities have faced serious pressure from mass-produced factory goods.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6337,13 +6337,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] Traffic congestion costs major cities billions of hours in lost productivity and fills urban air with harmful exhaust fumes every year.",
-          "left_context": "[I] Traffic congestion costs major cities billions of hours in lost productivity and fills urban air with harmful exhaust fumes every year.",
+          "evidence_sentence_en": "[IV] In response, forward-thinking cities are redesigning public transit to be cleaner, faster, and far more convenient. Electric buses with zero tailpipe emissions are rapidly replacing noisy diesel fleets across Europ",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "In response, forward-thinking cities are redesigning public transit to be cleaner, faster, and far more convenient. Electric buses with zero tailpipe emissions are rapidly replacing noisy diesel fleets across Europ",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (C)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (C) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (C)"
         },
@@ -7482,18 +7482,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Dedicated bus rapid transit (BRT) lanes prevent buses from getting trapped behind private vehicles during rush hour, making arrival times remarkably predictable.",
           "left_context": "Dedicated bus rapid transit (BRT) lanes prevent buses from getting trapped behind private vehicles during rush hour, making arrival times remarkably predictable.",
           "blank_slot": "Dedicated bus lanes help buses avoid getting stuck behind private cars during busy hours.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Dedicated bus lanes help buses avoid getting stuck behind private cars during busy hours.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Dedicated bus lanes help buses avoid getting stuck behind private cars during busy hours.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7862,18 +7862,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "In response, forward-thinking cities are redesigning public transit to be cleaner, faster, and far more convenient.",
           "left_context": "In response, forward-thinking cities are redesigning public transit to be cleaner, faster, and far more convenient.",
           "blank_slot": "Convincing drivers to switch to public transit requires both smart technology and fair, inclusive physical infrastructure.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Convincing drivers to switch to public transit requires both smart technology and fair,…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Convincing drivers to switch to public transit requires both smart technology and fair,…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8052,18 +8052,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[I] Traffic congestion costs major cities billions of hours in lost productivity and fills urban air with harmful exhaust fumes every year.",
           "left_context": "[I] Traffic congestion costs major cities billions of hours in lost productivity and fills urban air with harmful exhaust fumes every year.",
           "blank_slot": "Because extra roads fail to cure congestion, cities are turning to clean, tech-connected, and inclusive public transit systems to build healthier, people-friendly urban areas.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Because extra roads fail to cure congestion, cities are turning to clean, tech-connecte…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Because extra roads fail to cure congestion, cities are turning to clean, tech-connecte…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

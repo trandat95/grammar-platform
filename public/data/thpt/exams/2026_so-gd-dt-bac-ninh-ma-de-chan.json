@@ -4599,16 +4599,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "If stress becomes persistent and low-level, however, the brain, heart, lungs, vessels and muscles become chronically over or under-activated.",
           "blank_slot": "This may produce physical or psychological damage over time",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Acute stress can also be harmful in certain situations.",
+          "left_anchor_words": "over or under-activated.",
+          "right_anchor_words": ". Acute stress",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"This may produce physical or psychological damage over time\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: This may produce physical or psychological damage over time] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"over or under-activated.\" (động từ / phân từ) kết hợp chốt sau \". Acute stress\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"This may produce physical or psychological damage over time\".",
+          "xray_pattern_display": "over or under-activated. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: This may produce physical or psychological damage over time] ➔ . Acute stress"
         },
         "option_deep_analysis": {
           "A": {
@@ -5247,16 +5247,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "In fact, evidence suggests that stress hormones can increase during sleep in anticipation of a specific waking time.",
           "blank_slot": "However, there is some hope for sufferers in this area",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Relaxation therapy has been found to reduce stress levels and consequently improve the quality of sleep.",
+          "left_anchor_words": "specific waking time.",
+          "right_anchor_words": ". Relaxation therapy",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"However, there is some hope for sufferers in this area\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: However, there is some hope for sufferers in this area] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"specific waking time.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Relaxation therapy\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"However, there is some hope for sufferers in this area\".",
+          "xray_pattern_display": "specific waking time. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: However, there is some hope for sufferers in this area] ➔ . Relaxation therapy"
         },
         "option_deep_analysis": {
           "A": {
@@ -7374,10 +7374,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "they",
-          "evidence_sentence_en": "[II] Research indicates that when individuals fall into a cycle of monotony, they experience higher levels of stress, dissatisfaction, and burnout.",
-          "left_context": "[II] Research indicates that when individuals fall into a cycle of monotony,",
+          "evidence_sentence_en": "In fact, studies in the Journal of Positive Psychology reveal that when people reconnect with the reasons they initially set their goals, they experience a significant increase in motivation and fulfillment.",
+          "left_context": "In fact, studies in the Journal of Positive Psychology reveal that when people reconnect with the reasons",
           "blank_slot": "they",
-          "right_context": "experience higher levels of stress, dissatisfaction, and burnout.",
+          "right_context": "initially set their goals, they experience a significant increase in motivation and fulfillment.",
           "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Từ quy chiếu",
@@ -7589,18 +7589,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Purpose doesn't need to come from a monumental task – it can arise from everyday actions like nurturing relationships, taking care of personal health, or contributing to the community.",
           "left_context": "Purpose doesn't need to come from a monumental task – it can arise from everyday actions like nurturing relationships, taking care of personal health, or contributing to the community.",
           "blank_slot": "People should consciously choose actions that reflect their personal values.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Suy luận",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"People should consciously choose actions that reflect their personal values.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"People should consciously choose actions that reflect their personal values.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8077,18 +8077,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Living with purpose doesn't have to involve grand achievements.",
           "left_context": "Living with purpose doesn't have to involve grand achievements.",
           "blank_slot": "Purpose doesn't always have to come from big achievements.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "TRUE/NOT TRUE/NOT MENTIONED",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Purpose doesn't always have to come from big achievements.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Purpose doesn't always have to come from big achievements.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8297,18 +8297,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
           "target_phrase": "[II]",
           "evidence_sentence_en": "[II] Research indicates that when individuals fall into a cycle of monotony, they experience higher levels of stress, dissatisfaction, and burnout.",
           "left_context": "",
           "blank_slot": "[II]",
           "right_context": "Research indicates that when individuals fall into a cycle of monotony, they experience higher levels of stress, dissatisfaction, and burnout.",
-          "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [II]",
+          "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Chèn câu",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (A) \"[II]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [II]] ➔ (A)"
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (A) \"[II]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8518,8 +8518,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "In fact, studies in the Journal of Positive Psychology reveal that when people reconnect with the reasons they initially set their goals, they experience a significant increase in motivation and fulfillment.",
-          "left_context": "In fact, studies in the Journal of Positive Psychology reveal that when people reconnect with the reasons they initially set their goals, they experience a significant increase in motivation and fulfillment.",
+          "evidence_sentence_en": "To shift from mere survival to meaningful living, it's essential to create and pursue goals with intention.",
+          "left_context": "To shift from mere survival to meaningful living, it's essential to create and pursue goals with intention.",
           "blank_slot": "By setting achievable goals, people can escape the feeling of merely existing.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -8733,18 +8733,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Instead of following the same unthinking routine, we have the power to make conscious choices that reflect what matters most to us. <u>By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully.</u> As Viktor Frankl wisely said, \"Life is never made unbearable by circumstances, but only by lack of meaning and purpose.\" A life of purpose is not just about surviving – it's about truly living.",
           "left_context": "Instead of following the same unthinking routine, we have the power to make conscious choices that reflect what matters most to us. <u>By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully.</u> As Viktor Frankl wisely said, \"Life is never made unbearable by circumstances, but only by lack of meaning and purpose.\" A life of purpose is not just about surviving – it's about truly living.",
           "blank_slot": "A life of purpose can be achieved through intentional actions, whether small or large, fostering personal growth, better health, and a deeper sense of fulfillment, in contrast to mere survival.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tóm tắt bài đọc",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"A life of purpose can be achieved through intentional actions, whether small or large, …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"A life of purpose can be achieved through intentional actions, whether small or large, …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8953,18 +8953,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "To shift from mere survival to meaningful living, it's essential to create and pursue goals with intention.",
           "left_context": "To shift from mere survival to meaningful living, it's essential to create and pursue goals with intention.",
           "blank_slot": "accomplishing planned feats",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tìm thông tin không có trong đoạn",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"accomplishing planned feats\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"accomplishing planned feats\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9394,8 +9394,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 2",
           "target_phrase": null,
-          "evidence_sentence_en": "[I] The routine is unchanging, and the excitement of life seems to have slipped through your fingers.",
-          "left_context": "[I] The routine is unchanging, and the excitement of life seems to have slipped through your fingers.",
+          "evidence_sentence_en": "A lack of reflection on one's purpose can lead to a life that feels passive, as if decisions are made out of habit rather than intention.",
+          "left_context": "A lack of reflection on one's purpose can lead to a life that feels passive, as if decisions are made out of habit rather than intention.",
           "blank_slot": "A passive life can stem from forgetting one's initial reasons for setting goals, causing decisions to be made without intention.",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",

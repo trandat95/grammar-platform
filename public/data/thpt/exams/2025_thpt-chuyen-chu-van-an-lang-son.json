@@ -2734,16 +2734,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while",
           "blank_slot": "the others",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "struggle with self-doubt.",
+          "left_anchor_words": "their abilities, while",
+          "right_anchor_words": "struggle with self-doubt",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): the others.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: the others"
+          "causal_bridge_vi": "Chốt trước \"their abilities, while\" (liên từ / đại từ qh) kết hợp chốt sau \"struggle with self-doubt\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (D) \"the others\".",
+          "xray_pattern_display": "their abilities, while ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): the others] ➔ struggle with self-doubt"
         },
         "option_deep_analysis": {
           "A": {
@@ -2975,16 +2976,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Start small and",
           "blank_slot": "reward",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "yourself when you reach milestones.",
+          "left_anchor_words": "Start small and",
+          "right_anchor_words": "yourself when you",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): reward.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: reward"
+          "causal_bridge_vi": "Chốt trước \"Start small and\" (liên từ / đại từ qh) kết hợp chốt sau \"yourself when you\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"reward\".",
+          "xray_pattern_display": "Start small and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): reward] ➔ yourself when you"
         },
         "option_deep_analysis": {
           "A": {
@@ -3218,16 +3220,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Seek out",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "supportive friends and colleagues to boost your",
+          "left_anchor_words": "",
+          "right_anchor_words": "supportive friends and",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Seek out.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Seek out"
+          "causal_bridge_vi": "kết hợp chốt sau \"supportive friends and\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"Seek out\".",
+          "xray_pattern_display": "Đầu câu ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): Seek out] ➔ supportive friends and"
         },
         "option_deep_analysis": {
           "A": {
@@ -3435,16 +3438,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Instead of",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "dwelling on mistakes, concentrate on what you do well.",
+          "left_anchor_words": "",
+          "right_anchor_words": "dwelling on mistakes",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Instead of.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Instead of"
+          "causal_bridge_vi": "kết hợp chốt sau \"dwelling on mistakes\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (B) \"Instead of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): Instead of] ➔ dwelling on mistakes"
         },
         "option_deep_analysis": {
           "A": {
@@ -3676,16 +3680,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Taking time for yourself can",
           "blank_slot": "lift",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "your mood and confidence levels.",
+          "left_anchor_words": "for yourself can",
+          "right_anchor_words": "your mood and",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): lift.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: lift"
+          "causal_bridge_vi": "Chốt trước \"for yourself can\" (trợ động từ / be) kết hợp chốt sau \"your mood and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"lift\".",
+          "xray_pattern_display": "for yourself can ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): lift] ➔ your mood and"
         },
         "option_deep_analysis": {
           "A": {
@@ -3943,16 +3948,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Gaining new skills helps",
           "blank_slot": "create",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "a sense of accomplishment",
+          "left_anchor_words": "new skills helps",
+          "right_anchor_words": "a sense of",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): create.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: create"
+          "causal_bridge_vi": "Chốt trước \"new skills helps\" (chốt ngữ cảnh trước) kết hợp chốt sau \"a sense of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"create\".",
+          "xray_pattern_display": "new skills helps ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): create] ➔ a sense of"
         },
         "option_deep_analysis": {
           "A": {
@@ -6271,18 +6277,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 8",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "There's some evidence that m Ate will lead to improved business performance and higher",
-          "left_context": "There's some evidence that m Ate will lead to improved business performance and higher",
+          "evidence_sentence_en": "answer to each of the following questions from 23 to 30.",
+          "left_context": "answer to each of the following questions from 23 to 30.",
           "blank_slot": "offering higher salaries",
           "right_context": "",
-          "left_anchor_words": "Đoạn 8 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (D) \"offering higher salaries\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 8 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (D)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"offering higher salaries\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

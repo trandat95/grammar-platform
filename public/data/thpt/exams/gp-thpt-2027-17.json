@@ -4032,9 +4032,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"and water footprint,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which eliminates the need for antibiotics and vast grazing pastures\".",
-          "xray_pattern_display": "and water footprint, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which eliminates the need for antibiotics and vast grazing pastures] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"and water footprint,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"which eliminates the need for antibiotics and vast grazing pastures\".",
+          "xray_pattern_display": "and water footprint, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which eliminates the need for antibiotics and vast grazing pastures] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4410,9 +4410,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`)",
-          "causal_bridge_vi": "Chốt trước \"renewable power grids,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"emerging producers are steadily narrowing the price gap with animal-derived ingredients\".",
-          "xray_pattern_display": "renewable power grids, ➔ [Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`): emerging producers are steadily narrowing the price gap with animal-derived ingredients] ➔ ."
+          "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+          "causal_bridge_vi": "Chốt trước \"renewable power grids,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"emerging producers are steadily narrowing the price gap with animal-derived ingredients\".",
+          "xray_pattern_display": "renewable power grids, ➔ [Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V): emerging producers are steadily narrowing the price gap with animal-derived ingredients] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4598,9 +4598,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"for culinary tradition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"but as a resilient complementary pillar within a diversified global food system\".",
-          "xray_pattern_display": "for culinary tradition, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a resilient complementary pillar within a diversified global food system] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"for culinary tradition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"but as a resilient complementary pillar within a diversified global food system\".",
+          "xray_pattern_display": "for culinary tradition, ➔ [Cấu trúc song song (not as ... but as ...): but as a resilient complementary pillar within a diversified global food system] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5735,18 +5735,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "For more than a century, municipal planning across the industrialized world operated under an unspoken orthodoxy: a healthy city was a growing city.",
           "left_context": "For more than a century, municipal planning across the industrialized world operated under an unspoken orthodoxy: a healthy city was a growing city.",
           "blank_slot": "Subsidizing speculative expansion at the edge of a city increases long-term taxpayer burdens for maintaining roads and pipes.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Subsidizing speculative expansion at the edge of a city increases long-term taxpayer bu…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Subsidizing speculative expansion at the edge of a city increases long-term taxpayer bu…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5927,18 +5927,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Yet demographic aging, falling birth rates, and ecological limits are forcing urbanists from Japan to eastern Germany to confront an unfamiliar question: how can cities flourish when their populations plateau or gently contract?",
           "left_context": "Yet demographic aging, falling birth rates, and ecological limits are forcing urbanists from Japan to eastern Germany to confront an unfamiliar question: how can cities flourish when their populations plateau or gently contract?",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6144,18 +6144,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Skeptics caution that unmanaged shrinkage can still deepen spatial inequality if wealthier residents depart while essential clinics and bus routes close in poorer quarters.",
           "left_context": "Skeptics caution that unmanaged shrinkage can still deepen spatial inequality if wealthier residents depart while essential clinics and bus routes close in poorer quarters.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6370,7 +6370,7 @@
           "right_context": "Today's researchers inhabit the opposite extreme—an era of apparent archival abundance in which billions of emails, social-media threads, satellite scans, and digitized newspapers accumulate daily.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (A)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 1 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (A) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [II]] ➔ (A)"
         },
@@ -7507,18 +7507,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "To safeguard historical knowledge, archivists and information theorists advocate \"distributed stewardship.\" Initiatives such as community web-archiving consortia, open-source file standards, and decentralized checksum verification mirror redundant copies across independent universities and public libraries worldwide.",
           "left_context": "To safeguard historical knowledge, archivists and information theorists advocate \"distributed stewardship.\" Initiatives such as community web-archiving consortia, open-source file standards, and decentralized checksum verification mirror redundant copies across independent universities and public libraries worldwide.",
           "blank_slot": "Distributed stewardship relies on replicating open-standard copies across independent libraries and universities.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Distributed stewardship relies on replicating open-standard copies across independent l…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Distributed stewardship relies on replicating open-standard copies across independent l…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7887,18 +7887,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Unlike parchment codices or acid-free microfilms that remain legible to the naked eye for centuries, digital records depend on an intricate stack of proprietary software, hardware interfaces, and cloud subscriptions.",
           "left_context": "Unlike parchment codices or acid-free microfilms that remain legible to the naked eye for centuries, digital records depend on an intricate stack of proprietary software, hardware interfaces, and cloud subscriptions.",
           "blank_slot": "Without sustained institutional investment, a twenty-first-century digital archive could paradoxically leave fewer accessible records than a centuries-old parchment library.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Without sustained institutional investment, a twenty-first-century digital archive coul…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Without sustained institutional investment, a twenty-first-century digital archive coul…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8077,18 +8077,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "No archive is ever neutral—collectors have always decided what merits preservation—yet contemporary digital repositories introduce opaque layers of automated filtering.",
           "left_context": "No archive is ever neutral—collectors have always decided what merits preservation—yet contemporary digital repositories introduce opaque layers of automated filtering.",
           "blank_slot": "Despite unprecedented data volume, digital archives face technical obsolescence and opaque corporate curation, demanding distributed open preservation and critical historical scrutiny.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Despite unprecedented data volume, digital archives face technical obsolescence and opa…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Despite unprecedented data volume, digital archives face technical obsolescence and opa…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

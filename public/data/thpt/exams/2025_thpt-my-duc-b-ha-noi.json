@@ -267,8 +267,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE PROBLEM OF CHILD LABOUR",
-          "left_context": "THE PROBLEM OF CHILD LABOUR",
+          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "affects",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -487,8 +487,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE PROBLEM OF CHILD LABOUR",
-          "left_context": "THE PROBLEM OF CHILD LABOUR",
+          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "physical",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -707,8 +707,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE PROBLEM OF CHILD LABOUR",
-          "left_context": "THE PROBLEM OF CHILD LABOUR",
+          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "In spite of",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -927,8 +927,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE PROBLEM OF CHILD LABOUR",
-          "left_context": "THE PROBLEM OF CHILD LABOUR",
+          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "focusing on",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -1144,18 +1144,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "many",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"many\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"many\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -1367,8 +1367,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "THE PROBLEM OF CHILD LABOUR",
-          "left_context": "THE PROBLEM OF CHILD LABOUR",
+          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
           "blank_slot": "reduce",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -3162,18 +3162,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "(@) In today's globalized world, cultural diversity has become a fundamental aspect of many societies.",
-          "left_context": "(@) In today's globalized world, cultural diversity has become a fundamental aspect of many societies.",
+          "evidence_sentence_en": "[IV] One of the key advantages of cultural diversity is the richness it adds to a society. Different cultures introduce unique perspectives, foods, languages, and traditions, which help people broaden their understand",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
+          "right_context": "One of the key advantages of cultural diversity is the richness it adds to a society. Different cultures introduce unique perspectives, foods, languages, and traditions, which help people broaden their understand",
+          "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (B) \"[IV]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (B)"
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 2 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (B) \"[IV]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [IV]] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4254,18 +4254,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "<u>education, and media representation, communities can create environments where people feel valued regardless of their background.</u> Ultimately, embracing cultural diversity helps to build more",
           "left_context": "<u>education, and media representation, communities can create environments where people feel valued regardless of their background.</u> Ultimately, embracing cultural diversity helps to build more",
           "blank_slot": "Cultural diversity can be both an benefit and a challenge for communities.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (A) \"Cultural diversity can be both an benefit and a challenge for communities.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"Cultural diversity can be both an benefit and a challenge for communities.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5131,16 +5131,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We need some tutors",
           "blank_slot": "having ability to assist",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.",
+          "left_anchor_words": "need some tutors",
+          "right_anchor_words": "students aged 6",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): having ability to assist.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: having ability to assist"
+          "causal_bridge_vi": "Chốt trước \"need some tutors\" (chốt ngữ cảnh trước) kết hợp chốt sau \"students aged 6\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"having ability to assist\".",
+          "xray_pattern_display": "need some tutors ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): having ability to assist] ➔ students aged 6"
         },
         "option_deep_analysis": {
           "A": {
@@ -5348,16 +5349,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e You will work with children full of",
           "blank_slot": "energy",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "-",
+          "left_anchor_words": "children full of",
+          "right_anchor_words": "",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): energy.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: energy"
+          "causal_bridge_vi": "Chốt trước \"children full of\" (giới từ chốt) đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (B) \"energy\".",
+          "xray_pattern_display": "children full of ➔ [Cấu tạo từ & Từ loại (Word Form): energy] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -5590,16 +5592,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Don't worry",
           "blank_slot": "if",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "you haven't tutored before, se (25)",
+          "left_anchor_words": "Don't worry",
+          "right_anchor_words": "you haven't tutored",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): if.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: if"
+          "causal_bridge_vi": "Chốt trước \"Don't worry\" (chốt ngữ cảnh trước) kết hợp chốt sau \"you haven't tutored\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (C) \"if\".",
+          "xray_pattern_display": "Don't worry ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): if] ➔ you haven't tutored"
         },
         "option_deep_analysis": {
           "A": {
@@ -5814,16 +5817,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Don't worry (24) you haven't tutored before, se",
           "blank_slot": "Flexible working hours",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "tutored before, se",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Flexible working hours.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Flexible working hours"
+          "causal_bridge_vi": "Chốt trước \"tutored before, se\" (chốt ngữ cảnh trước) đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (C) \"Flexible working hours\".",
+          "xray_pattern_display": "tutored before, se ➔ [Trật tự từ & Cụm danh từ (Word Order): Flexible working hours] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -6039,16 +6043,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "mer. e You will work with children full of (23) - e@ Good appearance is needed. Don't worry (24) you haven't tutored before, se (25) How",
           "blank_slot": "to apply",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "? Our tutors must provide (27) IDs and criminal records, and they must pass our rigorous application process. If you want to know more abou",
+          "left_anchor_words": "before, se How",
+          "right_anchor_words": "? Our tutors",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Danh động từ & Động từ nguyên mẫu (V-ing / to V)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): to apply.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: to apply"
+          "causal_bridge_vi": "Chốt trước \"before, se How\" (chốt ngữ cảnh trước) kết hợp chốt sau \"? Our tutors\" đòi hỏi Danh động từ & Động từ nguyên mẫu (V-ing / to V) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to apply\".",
+          "xray_pattern_display": "before, se How ➔ [Danh động từ & Động từ nguyên mẫu (V-ing / to V): to apply] ➔ ? Our tutors"
         },
         "option_deep_analysis": {
           "A": {
@@ -6256,16 +6261,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Our tutors must provide",
           "blank_slot": "us with",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "IDs and criminal records, and they must pass",
+          "left_anchor_words": "tutors must provide",
+          "right_anchor_words": "IDs and criminal",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): us with.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: us with"
+          "causal_bridge_vi": "Chốt trước \"tutors must provide\" (chốt ngữ cảnh trước) kết hợp chốt sau \"IDs and criminal\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"us with\".",
+          "xray_pattern_display": "tutors must provide ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): us with] ➔ IDs and criminal"
         },
         "option_deep_analysis": {
           "A": {

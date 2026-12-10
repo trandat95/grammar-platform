@@ -7345,18 +7345,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "This could make remote interactions feel as natural as face-to-face conversations.",
           "left_context": "This could make remote interactions feel as natural as face-to-face conversations.",
           "blank_slot": "Advanced virtual and augmented reality",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (C) \"Advanced virtual and augmented reality\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Advanced virtual and augmented reality\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7810,8 +7810,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": null,
-          "evidence_sentence_en": "s Vegas is always a spectacle of innovation.",
-          "left_context": "s Vegas is always a spectacle of innovation.",
+          "evidence_sentence_en": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
+          "left_context": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
           "blank_slot": "oblivious",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
@@ -8056,8 +8056,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "s Vegas is always a spectacle of innovation.",
-          "left_context": "s Vegas is always a spectacle of innovation.",
+          "evidence_sentence_en": "[III] Imagine homes equipped with smart systems that optimize energy use, reducing waste and promoting a greener lifestyle without sacrificing comfort or",
+          "left_context": "[III] Imagine homes equipped with smart systems that optimize energy use, reducing waste and promoting a greener lifestyle without sacrificing comfort or",
           "blank_slot": "(Il)",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
@@ -8274,8 +8274,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 4",
           "target_phrase": null,
-          "evidence_sentence_en": "into the convention halls and beiné re",
-          "left_context": "into the convention halls and beiné re",
+          "evidence_sentence_en": "monitoring to enhancing our creative endeavors.",
+          "left_context": "monitoring to enhancing our creative endeavors.",
           "blank_slot": "The loT being more intuitive and interconnected may enhance everyday conveniences.",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
@@ -8491,18 +8491,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 13",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "By 2025, CES might showcase advancements in autonomous driving systems becoming mainstream, or even personal air transportation like flying cars or drones.",
           "left_context": "By 2025, CES might showcase advancements in autonomous driving systems becoming mainstream, or even personal air transportation like flying cars or drones.",
           "blank_slot": "confirmed updates about specific products",
           "right_context": "",
-          "left_anchor_words": "Đoạn 13 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 9 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 13 ➔ Đối chiếu cho thấy đáp án (B) \"confirmed updates about specific products\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 13 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (B) \"confirmed updates about specific products\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8709,18 +8709,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 12",
+          "paragraph_ref": "Đoạn 8",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Perhaps we'll see refrigerators that not only keep track of groceries but also suggest recipes to reduce food waste, or closets that recommend outfits based on the weather forecast and your calendar.",
           "left_context": "Perhaps we'll see refrigerators that not only keep track of groceries but also suggest recipes to reduce food waste, or closets that recommend outfits based on the weather forecast and your calendar.",
           "blank_slot": "Suggesting recipes to reduce food waste",
           "right_context": "",
-          "left_anchor_words": "Đoạn 12 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 8 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 12 ➔ Đối chiếu cho thấy đáp án (B) \"Suggesting recipes to reduce food waste\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 12 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (B) \"Suggesting recipes to reduce food waste\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 8 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8930,8 +8930,8 @@
           "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "digital assistants, but as deeply integrated companions that anticipate our needs in ways we've only",
-          "left_context": "digital assistants, but as deeply integrated companions that anticipate our needs in ways we've only",
+          "evidence_sentence_en": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
+          "left_context": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
           "blank_slot": "The fusion of technology) vụ thy ealth may enable us to live better and more knowledgeable",
           "right_context": "",
           "left_anchor_words": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -9145,18 +9145,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 13",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "By 2025, CES might showcase advancements in autonomous driving systems becoming mainstream, or even personal air transportation like flying cars or drones.",
           "left_context": "By 2025, CES might showcase advancements in autonomous driving systems becoming mainstream, or even personal air transportation like flying cars or drones.",
           "blank_slot": "Optimistic and enthusiastic about their potential impact",
           "right_context": "",
-          "left_anchor_words": "Đoạn 13 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 13 ➔ Đối chiếu cho thấy đáp án (C) \"Optimistic and enthusiastic about their potential impact\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 13 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (C) \"Optimistic and enthusiastic about their potential impact\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9363,18 +9363,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
           "left_context": "(ID Tech companies are increasingly conscious of their environmental footprint, and at CES 2025, I wouldn't be surprised to see a plethora of eco-friendly gadgets.",
           "blank_slot": "There are speculated to be transformative technological innovations at CES 2025, impacting",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 6 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (A) \"There are speculated to be transformative technological innovations at CES 2025, impacting\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"There are speculated to be transformative technological innovations at CES 2025, impacting\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

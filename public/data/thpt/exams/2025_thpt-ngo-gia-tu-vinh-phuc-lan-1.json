@@ -262,10 +262,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
           "target_phrase": "[III]",
-          "evidence_sentence_en": "(D The rise of green technology has been remarkable in recent years, primarily driven by the urgent need to combat climate change.",
-          "left_context": "(D The rise of green technology has been remarkable in recent years, primarily driven by the urgent need to combat climate change.",
+          "evidence_sentence_en": "[III] Many factors contribute to this global trend, which brings about both challenges and opportunities. [IV] There are numerous incentives that encourage companies to embrace green technology. For example, many compa",
+          "left_context": "",
           "blank_slot": "[III]",
-          "right_context": "",
+          "right_context": "Many factors contribute to this global trend, which brings about both challenges and opportunities. [IV] There are numerous incentives that encourage companies to embrace green technology. For example, many compa",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
@@ -3786,16 +3786,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Are you looking to",
           "blank_slot": "take up",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "new hobbies and meet people?",
+          "left_anchor_words": "you looking to",
+          "right_anchor_words": "new hobbies and",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): take up.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: take up"
+          "causal_bridge_vi": "Chốt trước \"you looking to\" (sau \"to\") kết hợp chốt sau \"new hobbies and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"take up\".",
+          "xray_pattern_display": "you looking to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): take up] ➔ new hobbies and"
         },
         "option_deep_analysis": {
           "A": {
@@ -4028,16 +4029,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Fitness Classes: We have",
           "blank_slot": "several",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "exercise classes every week, including yoga, Zumba, and weightlifting.",
+          "left_anchor_words": "Classes: We have",
+          "right_anchor_words": "exercise classes every",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): several.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: several"
+          "causal_bridge_vi": "Chốt trước \"Classes: We have\" (trợ động từ / be) kết hợp chốt sau \"exercise classes every\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (B) \"several\".",
+          "xray_pattern_display": "Classes: We have ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): several] ➔ exercise classes every"
         },
         "option_deep_analysis": {
           "A": {
@@ -4245,16 +4247,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Don't forget to",
           "blank_slot": "bring",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "along comfortable clothes and a water bottle.",
+          "left_anchor_words": "Don't forget to",
+          "right_anchor_words": "along comfortable clothes",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): bring.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: bring"
+          "causal_bridge_vi": "Chốt trước \"Don't forget to\" (sau \"to\") kết hợp chốt sau \"along comfortable clothes\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"bring\".",
+          "xray_pattern_display": "Don't forget to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): bring] ➔ along comfortable clothes"
         },
         "option_deep_analysis": {
           "A": {
@@ -4462,16 +4465,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We provide all",
           "blank_slot": "materials",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "so you don't need",
+          "left_anchor_words": "We provide all",
+          "right_anchor_words": "so you don't",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): materials.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: materials"
+          "causal_bridge_vi": "Chốt trước \"We provide all\" (chốt ngữ cảnh trước) kết hợp chốt sau \"so you don't\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"materials\".",
+          "xray_pattern_display": "We provide all ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): materials] ➔ so you don't"
         },
         "option_deep_analysis": {
           "A": {
@@ -4679,16 +4683,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Language Exchange: Practice speaking with native speakers and help",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "improve on their language",
+          "left_anchor_words": "speakers and help",
+          "right_anchor_words": "improve on their",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): others.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: others"
+          "causal_bridge_vi": "Chốt trước \"speakers and help\" (chốt ngữ cảnh trước) kết hợp chốt sau \"improve on their\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"others\".",
+          "xray_pattern_display": "speakers and help ➔ [Cấu tạo từ & Từ loại (Word Form): others] ➔ improve on their"
         },
         "option_deep_analysis": {
           "A": {
@@ -4921,16 +4926,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Around the center",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ". we have a little",
+          "left_anchor_words": "",
+          "right_anchor_words": ". we have",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Around the center.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Around the center"
+          "causal_bridge_vi": "kết hợp chốt sau \". we have\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"Around the center\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): Around the center] ➔ . we have"
         },
         "option_deep_analysis": {
           "A": {
@@ -6545,19 +6551,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "(29) their own time and resources, they often find that they are more capable than they",
-          "left_context": "(29) their own time and resources, they often find that they are more capable than they",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Becoming independent is an important milestone in everyone's life.",
           "blank_slot": "It allows individuals to make their own decisions and learn from their own experiences",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ". This process is essential for maturing into a responsible and self-reliant adult. (29) their own time and resources, they often find that",
+          "left_anchor_words": "in everyone's life.",
+          "right_anchor_words": ". This process",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"It allows individuals to make their own decisions and learn from their own experiences\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"in everyone's life.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This process\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"It allows individuals to make their own decisions and learn from their own experiences\".",
+          "xray_pattern_display": "in everyone's life. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): It allows individuals to make their own decisions and learn from their own experiences] ➔ . This process"
         },
         "option_deep_analysis": {
           "A": {
@@ -6765,19 +6769,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "When young people make choices about their education, career, or personal life, they lay the foundation for their future.",
-          "left_context": "When young people make choices about their education, career, or personal life, they lay the foundation for their future.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "When people start to manage",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "their own time and resources, they often find that they are more capable than they",
+          "left_anchor_words": "",
+          "right_anchor_words": "their own time",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"When people start to manage\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"their own time\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"When people start to manage\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): When people start to manage] ➔ their own time"
         },
         "option_deep_analysis": {
           "A": {
@@ -6983,19 +6985,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Becoming independent is an important milestone in everyone's life.",
-          "left_context": "Becoming independent is an important milestone in everyone's life.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "By paying bills, saving money, and making financial plans for the future, they develop a sense of independence",
           "blank_slot": "which is crucial for long-term stability",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "sense of independence",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"which is crucial for long-term stability\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"sense of independence\" (chốt ngữ cảnh trước) đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"which is crucial for long-term stability\".",
+          "xray_pattern_display": "sense of independence ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: which is crucial for long-term stability] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7203,19 +7203,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Becoming independent is an important milestone in everyone's life.",
-          "left_context": "Becoming independent is an important milestone in everyone's life.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Additionally, independence is not just about living alone or",
           "blank_slot": "relying on others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "living alone or",
+          "right_anchor_words": ".",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"relying on others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"living alone or\" (liên từ / đại từ qh) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"relying on others\".",
+          "xray_pattern_display": "living alone or ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): relying on others] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7423,19 +7421,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Becoming independent is an important milestone in everyone's life.",
-          "left_context": "Becoming independent is an important milestone in everyone's life.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "As individuals grow and progress on this path, their strengths, passions, and the direction they wish to take in life",
           "blank_slot": "to discover",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "take in life",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"to discover\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"take in life\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"to discover\".",
+          "xray_pattern_display": "take in life ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): to discover] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

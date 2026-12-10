@@ -3905,16 +3905,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Each year, millions of tons of plastic waste",
           "blank_slot": "are thoughtlessly thrown into water bodies around the globe",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "of plastic waste",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): are thoughtlessly thrown into water bodies around the globe.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: are thoughtlessly thrown into water bodies around the globe"
+          "causal_bridge_vi": "Chốt trước \"of plastic waste\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"are thoughtlessly thrown into water bodies around the globe\".",
+          "xray_pattern_display": "of plastic waste ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): are thoughtlessly thrown into water bodies around the globe] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4120,16 +4121,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Scientists,",
           "blank_slot": "whose researches conducte iple fields have shown concerning results",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".. are increasingly concerned about the effects of these particles on both wildlife and human health.",
+          "left_anchor_words": "Scientists,",
+          "right_anchor_words": ".. are increasingly",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): whose researches conducte iple fields have shown concerning results.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: whose researches conducte iple fields have shown concerning results"
+          "causal_bridge_vi": "Chốt trước \"Scientists,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".. are increasingly\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"whose researches conducte iple fields have shown concerning results\".",
+          "xray_pattern_display": "Scientists, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): whose researches conducte iple fields have shown concerning results] ➔ .. are increasingly"
         },
         "option_deep_analysis": {
           "A": {
@@ -4335,16 +4337,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "both wildlife and human health. Many marine animals mistake plastic for food, which can lead to severe injury or even death when ingested.",
           "blank_slot": "Plastic in the sea harms not only fish but also other aquatic creatures",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "—_. Not only does plastic harm sea life, but it also enters the food chain and “each’s human consumers. By breaking down into microplastics,",
+          "left_anchor_words": "death when ingested.",
+          "right_anchor_words": "—_. Not only",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Plastic in the sea harms not only fish but also other aquatic creatures.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Plastic in the sea harms not only fish but also other aquatic creatures"
+          "causal_bridge_vi": "Chốt trước \"death when ingested.\" (động từ / phân từ) kết hợp chốt sau \"—_. Not only\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Plastic in the sea harms not only fish but also other aquatic creatures\".",
+          "xray_pattern_display": "death when ingested. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Plastic in the sea harms not only fish but also other aquatic creatures] ➔ —_. Not only"
         },
         "option_deep_analysis": {
           "A": {
@@ -4550,23 +4553,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "By breaking down into microplastics, plastic can become even more widespread and challenging to eliminate.",
+          "blank_slot": "Thus, the persistence of plastics in nature poses a severe problem",
+          "right_context": ". Accumulating in water bodies, affecting the health of aquatic plants and animals, releasing harmful",
+          "left_anchor_words": "challenging to eliminate.",
+          "right_anchor_words": ". Accumulating in",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"challenging to eliminate.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Accumulating in\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Thus, the persistence of plastics in nature poses a severe problem\".",
+          "xray_pattern_display": "challenging to eliminate. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Thus, the persistence of plastics in nature poses a severe problem] ➔ . Accumulating in"
         },
         "option_deep_analysis": {
           "A": {
@@ -4772,29 +4769,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a → a",
-          "right_context": "(a) Câu (a)",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+          "xray_mode": "cloze_syntax",
+          "left_context": "chemicals while decomposing and further contaminating ecosystems,",
+          "blank_slot": "plastic is widely seen as a danger to marine life and ecosystem as a whole",
+          "right_context": "",
+          "left_anchor_words": "further contaminating ecosystems,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            },
-            {
-              "label": "a",
-              "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): a → a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a → a"
+          "causal_bridge_vi": "Chốt trước \"further contaminating ecosystems,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"plastic is widely seen as a danger to marine life and ecosystem as a whole\".",
+          "xray_pattern_display": "further contaminating ecosystems, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): plastic is widely seen as a danger to marine life and ecosystem as a whole] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -9108,9 +9093,9 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(b) I started my journey in project.ma Ragement five years ago, where I quickly developed a passion for",
           "blank_slot": "b → d → c → a → e",
-          "right_context": "(e) Câu (e)",
+          "right_context": "(e) In conclusion, my experience in leading teams and delivering results under tight deadlines has",
           "left_anchor_words": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -9123,7 +9108,7 @@
               "label": "d",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "preview": "I have honed my skills through various leadership training programs and by handling diverse projects across industries."
             },
             {
               "label": "c",
@@ -9140,11 +9125,11 @@
             {
               "label": "e",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (e)"
+              "connector_clue": "Chốt ý kết đoạn (Finally/In conclusion)",
+              "preview": "In conclusion, my experience in leading teams and delivering results under tight deadlines has"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): b → d → c → a → e.",
+          "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Chốt ý kết đoạn (Finally/In conclusion)] ➔ Trật tự đúng (A): b → d → c → a → e.",
           "xray_pattern_display": "Mạch liên kết chuẩn: b → d → c → a → e"
         },
         "option_deep_analysis": {

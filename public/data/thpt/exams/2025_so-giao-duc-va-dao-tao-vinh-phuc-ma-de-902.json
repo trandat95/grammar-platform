@@ -259,18 +259,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "Freelancers can work from virtually anywhere, whether it’s the comfort of their home, a bustling café, or even a serene beach.",
-          "left_context": "Freelancers can work from virtually anywhere, whether it’s the comfort of their home, a bustling café, or even a serene beach.",
+          "evidence_sentence_en": "[IV] The flexibility associated with freelancing is perhaps its most attractive feature. Freelancers can work from virtually anywhere, whether it’s the comfort of their home, a bustling café, or even a serene beach. The",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Điền câu vào vị trí [IV]",
+          "right_context": "The flexibility associated with freelancing is perhaps its most attractive feature. Freelancers can work from virtually anywhere, whether it’s the comfort of their home, a bustling café, or even a serene beach. The",
+          "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 4 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 3 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2530,7 +2530,7 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(a) Online education has grown i ularity due to its flexibility, allowing students to balance their",
           "blank_slot": "a → b → e → c → d",
-          "right_context": "(d) Câu (d)",
+          "right_context": "(d) In short, online education offers students the flexibility and resources they need to succeed, especially in today’s fast — paced wo…",
           "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
           "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
@@ -2563,7 +2563,7 @@
               "label": "d",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (d)"
+              "preview": "In short, online education offers students the flexibility and resources they need to succeed, especially in today’s fast — paced wo…"
             }
           ],
           "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): a → b → e → c → d.",
@@ -3319,9 +3319,9 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(c) Traveling to new countries and experiencing diverse cultures has always been my greatest passion.",
           "blank_slot": "c → a → d → b → e",
-          "right_context": "(e) Câu (e)",
+          "right_context": "(e) In conclusion, being a globetrottetnot only enriches my life but also broadens my perspective,",
           "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -3351,11 +3351,11 @@
             {
               "label": "e",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (e)"
+              "connector_clue": "Chốt ý kết đoạn (Finally/In conclusion)",
+              "preview": "In conclusion, being a globetrottetnot only enriches my life but also broadens my perspective,"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (C): c → a → d → b → e.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Chốt ý kết đoạn (Finally/In conclusion)] ➔ Trật tự đúng (C): c → a → d → b → e.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → a → d → b → e"
         },
         "option_deep_analysis": {
@@ -3832,23 +3832,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The future of electric vehicles (EVs) is promising, as technological advancements and environmental concerns",
+          "blank_slot": "drive the automotive indus yard a sustainable transformation",
+          "right_context": "As governments worldwide implement stricter emissions regulations and offer incentives for EV adoption, manufacturers are investing heavily in research and development.(17) ________ .._ resulting in longer ranges and faster charging times.",
+          "left_anchor_words": "and environmental concerns",
+          "right_anchor_words": "As governments worldwide",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"and environmental concerns\" (chốt ngữ cảnh trước) kết hợp chốt sau \"As governments worldwide\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"drive the automotive indus yard a sustainable transformation\".",
+          "xray_pattern_display": "and environmental concerns ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): drive the automotive indus yard a sustainable transformation] ➔ As governments worldwide"
         },
         "option_deep_analysis": {
           "A": {
@@ -4054,16 +4048,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "…advancements and environmental concerns (16) As governments worldwide implement stricter emissions regulations and offer incentives for EV adoption, manufacturers are investing heavily in research and development.",
           "blank_slot": "This focus has led to significant improvements in battery technology",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".._ resulting in longer ranges and faster charging times.",
+          "left_anchor_words": "research and development.",
+          "right_anchor_words": ".._ resulting in",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): This focus has led to significant improvements in battery technology.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: This focus has led to significant improvements in battery technology"
+          "causal_bridge_vi": "Chốt trước \"research and development.\" (chốt ngữ cảnh trước) kết hợp chốt sau \".._ resulting in\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"This focus has led to significant improvements in battery technology\".",
+          "xray_pattern_display": "research and development. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): This focus has led to significant improvements in battery technology] ➔ .._ resulting in"
         },
         "option_deep_analysis": {
           "A": {
@@ -4269,16 +4264,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "systems",
           "blank_slot": "which not only enhance safety but also pave the way for fully autonomous driving",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "Furthermore, the integration of smart technology allows for seamless",
+          "left_anchor_words": "systems",
+          "right_anchor_words": "Furthermore, the integration",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): which not only enhance safety but also pave the way for fully autonomous driving.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: which not only enhance safety but also pave the way for fully autonomous driving"
+          "causal_bridge_vi": "Chốt trước \"systems\" (chốt ngữ cảnh trước) kết hợp chốt sau \"Furthermore, the integration\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"which not only enhance safety but also pave the way for fully autonomous driving\".",
+          "xray_pattern_display": "systems ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which not only enhance safety but also pave the way for fully autonomous driving] ➔ Furthermore, the integration"
         },
         "option_deep_analysis": {
           "A": {
@@ -4484,16 +4480,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "As charging infrastructure continues to expand",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".. with more public charging stations being installed, the convenience of owning an EV 1s increasing.",
+          "left_anchor_words": "",
+          "right_anchor_words": ".. with more",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): As charging infrastructure continues to expand.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: As charging infrastructure continues to expand"
+          "causal_bridge_vi": "kết hợp chốt sau \".. with more\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"As charging infrastructure continues to expand\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): As charging infrastructure continues to expand] ➔ .. with more"
         },
         "option_deep_analysis": {
           "A": {
@@ -4699,16 +4696,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "the future of electric vehicles holds immense potential for innovation",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "and sustainable transportation.",
+          "left_anchor_words": "",
+          "right_anchor_words": "and sustainable transportation",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): the future of electric vehicles holds immense potential for innovation.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: the future of electric vehicles holds immense potential for innovation"
+          "causal_bridge_vi": "kết hợp chốt sau \"and sustainable transportation\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"the future of electric vehicles holds immense potential for innovation\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): the future of electric vehicles holds immense potential for innovation] ➔ and sustainable transportation"
         },
         "option_deep_analysis": {
           "A": {
@@ -8253,19 +8251,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The flu epidemic is a contagious viral",
           "blank_slot": "infection",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "that affects the respiratory system.",
+          "left_anchor_words": "a contagious viral",
+          "right_anchor_words": "that affects the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"infection\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"a contagious viral\" (chốt ngữ cảnh trước) kết hợp chốt sau \"that affects the\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"infection\".",
+          "xray_pattern_display": "a contagious viral ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): infection] ➔ that affects the"
         },
         "option_deep_analysis": {
           "A": {
@@ -8499,19 +8495,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "If not managed effectively, the flu can",
           "blank_slot": "break out",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "into a widespread epidemic, putting vulnerable populations at risk.",
+          "left_anchor_words": "the flu can",
+          "right_anchor_words": "into a widespread",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"break out\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"the flu can\" (trợ động từ / be) kết hợp chốt sau \"into a widespread\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"break out\".",
+          "xray_pattern_display": "the flu can ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): break out] ➔ into a widespread"
         },
         "option_deep_analysis": {
           "A": {
@@ -8719,19 +8713,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The",
           "blank_slot": "number",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "of flu cases can surge dramatically during peak season, leading to increased hospital visits and strain on healthcare systems.",
+          "left_anchor_words": "The",
+          "right_anchor_words": "of flu cases",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"number\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"The\" (mạo từ / hạn định) kết hợp chốt sau \"of flu cases\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"number\".",
+          "xray_pattern_display": "The ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): number] ➔ of flu cases"
         },
         "option_deep_analysis": {
           "A": {
@@ -8939,19 +8931,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "d take preventative measures. How to prevent the flu e Get vaccinated: The flu vaccine is the most effective way to protect yourself and",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ". It's recommended to get vaccinated annually. e@ Stay home when sick: If you experience flu (39) , Stay home to prevent spreading the vir",
+          "left_anchor_words": "protect yourself and",
+          "right_anchor_words": ". It's recommended",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"protect yourself and\" (liên từ / đại từ qh) kết hợp chốt sau \". It's recommended\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"others\".",
+          "xray_pattern_display": "protect yourself and ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ . It's recommended"
         },
         "option_deep_analysis": {
           "A": {
@@ -9184,19 +9174,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e@ Stay home when sick: If you experience flu",
           "blank_slot": "symptoms",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ", Stay home to prevent spreading",
+          "left_anchor_words": "you experience flu",
+          "right_anchor_words": ", Stay home",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"symptoms\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"you experience flu\" (chốt ngữ cảnh trước) kết hợp chốt sau \", Stay home\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"symptoms\".",
+          "xray_pattern_display": "you experience flu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): symptoms] ➔ , Stay home"
         },
         "option_deep_analysis": {
           "A": {
@@ -9430,19 +9418,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
-          "left_context": "Stay Safe: Preventing the Flu Epidemic What is the flu epidemic?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Follow guidelines:",
           "blank_slot": "Regardless of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "your health status, everyone should follow health",
+          "left_anchor_words": "e Follow guidelines:",
+          "right_anchor_words": "your health status",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Regardless of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"e Follow guidelines:\" (chốt ngữ cảnh trước) kết hợp chốt sau \"your health status\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (C) \"Regardless of\".",
+          "xray_pattern_display": "e Follow guidelines: ➔ [Giới từ & Cụm giới từ (Prepositions): Regardless of] ➔ your health status"
         },
         "option_deep_analysis": {
           "A": {

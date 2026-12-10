@@ -4286,23 +4286,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "International organizations,",
+          "blank_slot": "which play a vital role in global cooperation",
+          "right_context": ", bring countries together to solve shared problems.",
+          "left_anchor_words": "International organizations,",
+          "right_anchor_words": ", bring countries",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"International organizations,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", bring countries\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"which play a vital role in global cooperation\".",
+          "xray_pattern_display": "International organizations, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which play a vital role in global cooperation] ➔ , bring countries"
         },
         "option_deep_analysis": {
           "A": {
@@ -4510,16 +4504,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The United Nations",
           "blank_slot": "was founded in 1945",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "The United Nations",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): was founded in 1945.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: was founded in 1945"
+          "causal_bridge_vi": "Chốt trước \"The United Nations\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"was founded in 1945\".",
+          "xray_pattern_display": "The United Nations ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): was founded in 1945] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4727,16 +4722,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Having worked tirelessly",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ", such organizations",
+          "left_anchor_words": "",
+          "right_anchor_words": ", such organizations",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Having worked tirelessly.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Having worked tirelessly"
+          "causal_bridge_vi": "kết hợp chốt sau \", such organizations\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Having worked tirelessly\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Having worked tirelessly] ➔ , such organizations"
         },
         "option_deep_analysis": {
           "A": {
@@ -4944,16 +4940,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It funds projects in developing countries,",
           "blank_slot": "helping improve infrastructure and education",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "in developing countries,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): helping improve infrastructure and education.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: helping improve infrastructure and education"
+          "causal_bridge_vi": "Chốt trước \"in developing countries,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"helping improve infrastructure and education\".",
+          "xray_pattern_display": "in developing countries, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): helping improve infrastructure and education] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5159,23 +5156,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "often achieve better living standards over time.",
+          "blank_slot": "Although they face criticism, international organizations still continue to work for a more peaceful and prosperous world",
+          "right_context": ". Bringing nations together, they foster dialogue and collaboration.",
+          "left_anchor_words": "standards over time.",
+          "right_anchor_words": ". Bringing nations",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (D): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"standards over time.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Bringing nations\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Although they face criticism, international organizations still continue to work for a more peaceful and prosperous world\".",
+          "xray_pattern_display": "standards over time. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Although they face criticism, international organizations still continue to work for a more peaceful and prosperous world] ➔ . Bringing nations"
         },
         "option_deep_analysis": {
           "A": {
@@ -5387,8 +5378,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "International Organizations",
-          "left_context": "International Organizations",
+          "evidence_sentence_en": "International organizations are groups that work across different countries to address global problems.",
+          "left_context": "International organizations are groups that work across different countries to address global problems.",
           "blank_slot": "Establishing trade agreements between nations",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
@@ -5602,18 +5593,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "It is unique because its member countries work very closely together, even sharing a common currency called the euro.",
           "left_context": "It is unique because its member countries work very closely together, even sharing a common currency called the euro.",
           "blank_slot": "The European Union (EU) shares a common currency called the euro.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"The European Union (EU) shares a common currency called the euro.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"The European Union (EU) shares a common currency called the euro.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5825,8 +5816,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "International Organizations",
-          "left_context": "International Organizations",
+          "evidence_sentence_en": "International organizations are groups that work across different countries to address global problems.",
+          "left_context": "International organizations are groups that work across different countries to address global problems.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -6070,8 +6061,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "International Organizations",
-          "left_context": "International Organizations",
+          "evidence_sentence_en": "International organizations are groups that work across different countries to address global problems.",
+          "left_context": "International organizations are groups that work across different countries to address global problems.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -6845,8 +6836,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "target_phrase": null,
-          "evidence_sentence_en": "rt countries by giving loans and advice on how to improve",
-          "left_context": "rt countries by giving loans and advice on how to improve",
+          "evidence_sentence_en": "Despite their efforts, international organizations face challenges.",
+          "left_context": "Despite their efforts, international organizations face challenges.",
           "blank_slot": "encbuxez",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",

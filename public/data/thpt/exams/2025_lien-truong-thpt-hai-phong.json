@@ -3030,16 +3030,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "The traditional notion of a linear career path is becoming obsolete, replaced by the concept of a career portfolio where individuals may",
+          "left_context": "The traditional notion of a linear career path is becoming obsolete, replaced by the concept of a career portfolio where individuals may",
           "blank_slot": "advanced",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): advanced.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: advanced"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"advanced\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3278,16 +3281,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "As technology rapidly advances and global challenges evolve, the landscape of future careers is undergoing significant transformation.",
+          "left_context": "As technology rapidly advances and global challenges evolve, the landscape of future careers is undergoing significant transformation.",
           "blank_slot": "the guarantee of job security",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): the guarantee of job security.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: the guarantee of job security"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"the guarantee of job security\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3493,23 +3499,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "As technology rapidly advances and global challenges evolve, the landscape of future careers is undergoing significant transformation.",
+          "left_context": "As technology rapidly advances and global challenges evolve, the landscape of future careers is undergoing significant transformation.",
+          "blank_slot": "Success in careers requires a combination of adaptability, tech-savviness, and varied abilities",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Success in careers requires a combination of adaptability, tech-savviness, and varied a…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3746,16 +3748,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "crucial",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 9",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "paramount",
+          "evidence_sentence_en": "Lifelong learning will be paramount in staying relevant in the job market.",
+          "left_context": "Lifelong learning will be",
+          "blank_slot": "paramount",
+          "right_context": "in staying relevant in the job market.",
+          "left_anchor_words": "Đoạn 9 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): crucial.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: crucial"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 9 (điểm chốt: \"paramount\") ➔ Đối chiếu cho thấy đáp án (A) \"crucial\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3992,16 +3997,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "The reshaping of traditional employment models",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 7",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "This shift",
+          "evidence_sentence_en": "The gig economy and remote work are reshaping traditional employment models.",
+          "left_context": "The gig economy and remote work are reshaping traditional employment models.",
+          "blank_slot": "This shift",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 7 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): The reshaping of traditional employment models.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: The reshaping of traditional employment models"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 7 (điểm chốt: \"This shift\") ➔ Đối chiếu cho thấy đáp án (C) \"The reshaping of traditional employment models\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4207,16 +4215,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 9",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Lifelong learning will be paramount in staying relevant in the job market.",
+          "left_context": "Lifelong learning will be paramount in staying relevant in the job market.",
           "blank_slot": "Lifelong learning is essential ig stayfeompetitive in the evolving job market.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Lifelong learning is essential ig stayfeompetitive in the evolving job market..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Lifelong learning is essential ig stayfeompetitive in the evolving job market."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (C) \"Lifelong learning is essential ig stayfeompetitive in the evolving job market.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4424,16 +4435,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Emerging fields such as artificial intelligence, renewable energy, and biotechnology are expected to drive job creation in the coming decades.",
+          "left_context": "Emerging fields such as artificial intelligence, renewable energy, and biotechnology are expected to drive job creation in the coming decades.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Paragraph 2.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 2"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4666,16 +4680,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 7",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "The gig economy and remote work are reshaping traditional employment models.",
+          "left_context": "The gig economy and remote work are reshaping traditional employment models.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Paragraph 3.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 3"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5569,18 +5586,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "This essay will explore the impact of science on our lives,",
-          "left_context": "This essay will explore the impact of science on our lives,",
+          "evidence_sentence_en": "your answer sheet to indicate the best answer to each of the following questions from 20 to 29.",
+          "left_context": "your answer sheet to indicate the best answer to each of the following questions from 20 to 29.",
           "blank_slot": "The invention of the Internet",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"The invention of the Internet\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"The invention of the Internet\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6712,18 +6729,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 14",
+          "paragraph_ref": "Đoạn 11",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
-          "evidence_sentence_en": "Public awareness and education are essential in fostering a",
-          "left_context": "Public awareness and education are essential in fostering a",
+          "evidence_sentence_en": "In addition to exploring the universe, science plays a crucial role in addressing pressing issues on Earth.",
+          "left_context": "In addition to exploring the universe, science plays a crucial role in addressing pressing issues on Earth.",
           "blank_slot": "Public education and awareness are vital for addressing environmental issues",
           "right_context": "",
-          "left_anchor_words": "Đoạn 14 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 11 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 14 ➔ Đối chiếu cho thấy đáp án (B) \"Public education and awareness are vital for addressing environmental issues\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 14 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 11 ➔ Đối chiếu cho thấy đáp án (B) \"Public education and awareness are vital for addressing environmental issues\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 11 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7149,19 +7166,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "If you've tried our workshops, you'll want to sign up for",
           "blank_slot": "another",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "session!",
+          "left_anchor_words": "sign up for",
+          "right_anchor_words": "session",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"another\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"sign up for\" (giới từ chốt) kết hợp chốt sau \"session\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"another\".",
+          "xray_pattern_display": "sign up for ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): another] ➔ session"
         },
         "option_deep_analysis": {
           "A": {
@@ -7369,19 +7384,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In our program, participants",
           "blank_slot": "come together",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "to share tips and techniques for successful gardening.",
+          "left_anchor_words": "our program, participants",
+          "right_anchor_words": "to share tips",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"come together\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"our program, participants\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to share tips\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"come together\".",
+          "xray_pattern_display": "our program, participants ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): come together] ➔ to share tips"
         },
         "option_deep_analysis": {
           "A": {
@@ -7608,19 +7621,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "with the",
           "blank_slot": "knowledge",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "you need for successful harvests.",
+          "left_anchor_words": "with the",
+          "right_anchor_words": "you need for",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"knowledge\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"with the\" (mạo từ / hạn định) kết hợp chốt sau \"you need for\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"knowledge\".",
+          "xray_pattern_display": "with the ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): knowledge] ➔ you need for"
         },
         "option_deep_analysis": {
           "A": {
@@ -7848,19 +7859,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Our experts will guide you",
           "blank_slot": "with respect to",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "the art of sustainable gardening.",
+          "left_anchor_words": "will guide you",
+          "right_anchor_words": "the art of",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"with respect to\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"will guide you\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the art of\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (C) \"with respect to\".",
+          "xray_pattern_display": "will guide you ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): with respect to] ➔ the art of"
         },
         "option_deep_analysis": {
           "A": {
@@ -8087,19 +8096,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "starter kit that includes seeds, soil, and tools, making it easier for you to begin your gardening",
           "blank_slot": "journey",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "begin your gardening",
+          "right_anchor_words": ".",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"journey\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"begin your gardening\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (B) \"journey\".",
+          "xray_pattern_display": "begin your gardening ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): journey] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8334,19 +8341,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "JOIN OUR COMMUNITY GARDENING PROGRAM",
-          "left_context": "JOIN OUR COMMUNITY GARDENING PROGRAM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We believe that a (an)",
           "blank_slot": "number",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "of benefits of gardening include a sense of community and the joy of growing your own food.",
+          "left_anchor_words": "that a (an)",
+          "right_anchor_words": "of benefits of",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"number\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"that a (an)\" (mạo từ / hạn định) kết hợp chốt sau \"of benefits of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"number\".",
+          "xray_pattern_display": "that a (an) ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): number] ➔ of benefits of"
         },
         "option_deep_analysis": {
           "A": {
@@ -8560,19 +8565,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
-          "left_context": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Sustainable travelling,",
           "blank_slot": "which has become a global movement aimed at reducing environmental harm",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
+          "left_anchor_words": "Sustainable travelling,",
+          "right_anchor_words": ", 1s becoming",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"which has become a global movement aimed at reducing environmental harm\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Sustainable travelling,\" (động từ / phân từ) kết hợp chốt sau \", 1s becoming\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"which has become a global movement aimed at reducing environmental harm\".",
+          "xray_pattern_display": "Sustainable travelling, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which has become a global movement aimed at reducing environmental harm] ➔ , 1s becoming"
         },
         "option_deep_analysis": {
           "A": {
@@ -8778,19 +8781,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "(40) , individuals, communities, and governments can together create an environment where sustainable travel becomes the norm rather than the exception.",
-          "left_context": "(40) , individuals, communities, and governments can together create an environment where sustainable travel becomes the norm rather than the exception.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "For instance,",
           "blank_slot": "tourists can minimize their ¿nÔeet on the environment",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "by choosing eco-friendly accommodations, using public transportation, or supporting local businesses that prioritize sustainability.",
+          "left_anchor_words": "For instance,",
+          "right_anchor_words": "by choosing eco-friendly",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"tourists can minimize their ¿nÔeet on the environment\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"For instance,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"by choosing eco-friendly\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"tourists can minimize their ¿nÔeet on the environment\".",
+          "xray_pattern_display": "For instance, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): tourists can minimize their ¿nÔeet on the environment] ➔ by choosing eco-friendly"
         },
         "option_deep_analysis": {
           "A": {
@@ -8996,19 +8997,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Choosing to fly less frequently, for example, can significantly reduce carbon emissions, but it requires travelers to be mindful of alternative options.",
-          "left_context": "Choosing to fly less frequently, for example, can significantly reduce carbon emissions, but it requires travelers to be mindful of alternative options.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "While sustainable travelling is often seen as a positive trend,",
           "blank_slot": "it requires individuals to make conscious efforts and careful planning to fully embrace",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ".",
+          "left_anchor_words": "a positive trend,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"it requires individuals to make conscious efforts and careful planning to fully embrace\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"a positive trend,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"it requires individuals to make conscious efforts and careful planning to fully embrace\".",
+          "xray_pattern_display": "a positive trend, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): it requires individuals to make conscious efforts and careful planning to fully embrace] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -9214,19 +9213,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
-          "left_context": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Furthermore,",
           "blank_slot": "travelers need to be educated about how their actions can impact the communities they visit",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "; ensuring that they contribute positively to the local economy and culture.",
+          "left_anchor_words": "Furthermore,",
+          "right_anchor_words": "; ensuring that",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"travelers need to be educated about how their actions can impact the communities they v…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Furthermore,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"; ensuring that\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"travelers need to be educated about how their actions can impact the communities they visit\".",
+          "xray_pattern_display": "Furthermore, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): travelers need to be educated about how their actions can impact the communities they visit] ➔ ; ensuring that"
         },
         "option_deep_analysis": {
           "A": {
@@ -9432,19 +9429,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
-          "left_context": "Sustainable travelling, (36) , 1s becoming increasingly popular as people become more aware of the environmental impact of traditional travel.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "By recognizing its importance and making conscious efforts to travel responsibly",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ", individuals, communities, and governments can together create an environment where sustainable travel becomes the norm rather than the exception.",
+          "left_anchor_words": "",
+          "right_anchor_words": ", individuals, communities",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"By recognizing its importance and making conscious efforts to travel responsibly\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "kết hợp chốt sau \", individuals, communities\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"By recognizing its importance and making conscious efforts to travel responsibly\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): By recognizing its importance and making conscious efforts to travel responsibly] ➔ , individuals, communities"
         },
         "option_deep_analysis": {
           "A": {

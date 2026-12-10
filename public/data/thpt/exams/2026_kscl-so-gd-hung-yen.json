@@ -4885,16 +4885,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Selfies serve various purposes beyond just capturing images.",
           "blank_slot": "Many people use them to create a visual diary of significant life events such as vacations and celebrations",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Additionally, selfies can be a form of self-expression, as individuals often choose specific angles, filters, and settings to convey their mood or personality.",
+          "left_anchor_words": "just capturing images.",
+          "right_anchor_words": ". Additionally, selfies",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Many people use them to create a visual diary of significant life events such as vacations and celebrations\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Many people use them to create a visual diary of significant life events such as vacations and celebrations] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"just capturing images.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Additionally, selfies\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Many people use them to create a visual diary of significant life events such as vacations and celebrations\".",
+          "xray_pattern_display": "just capturing images. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Many people use them to create a visual diary of significant life events such as vacations and celebrations] ➔ . Additionally, selfies"
         },
         "option_deep_analysis": {
           "A": {
@@ -5317,16 +5317,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Some argue that the obsession with selfies can lead to unrealistic beauty standards and a distorted self-image.",
           "blank_slot": "Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked",
           "right_context": ".",
-          "left_anchor_words": "",
+          "left_anchor_words": "a distorted self-image.",
           "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"a distorted self-image.\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked\".",
+          "xray_pattern_display": "a distorted self-image. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Lastly, excessive focus on the perfect selfie may detract from real-life experiences, causing genuine moments to be overlooked] ➔ ."
         },
         "option_deep_analysis": {
           "A": {

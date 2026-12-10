@@ -10848,9 +10848,9 @@
           "right_anchor_words": "signed first editions",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Động từ theo sau bởi `to V` (Verb Pattern)",
-          "causal_bridge_vi": "Chốt trước \"Readers hoping\" (động từ / phân từ) kết hợp chốt sau \"signed first editions\" đòi hỏi Động từ theo sau bởi `to V` (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to collect\".",
-          "xray_pattern_display": "Readers hoping ➔ [Động từ theo sau bởi `to V` (Verb Pattern): to collect] ➔ signed first editions"
+          "required_grammatical_role": "Động từ theo sau bởi to V (Verb Pattern)",
+          "causal_bridge_vi": "Chốt trước \"Readers hoping\" (động từ / phân từ) kết hợp chốt sau \"signed first editions\" đòi hỏi Động từ theo sau bởi to V (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to collect\".",
+          "xray_pattern_display": "Readers hoping ➔ [Động từ theo sau bởi to V (Verb Pattern): to collect] ➔ signed first editions"
         },
         "word_family_matrix": [
           {
@@ -11563,9 +11563,9 @@
           "right_anchor_words": "empirical case studies",
           "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
-          "required_grammatical_role": "Động từ theo sau bởi `to V` (Verb Pattern)",
-          "causal_bridge_vi": "Chốt trước \"Policy fellows intending\" (động từ / phân từ) kết hợp chốt sau \"empirical case studies\" đòi hỏi Động từ theo sau bởi `to V` (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (A) \"to present\".",
-          "xray_pattern_display": "Policy fellows intending ➔ [Động từ theo sau bởi `to V` (Verb Pattern): to present] ➔ empirical case studies"
+          "required_grammatical_role": "Động từ theo sau bởi to V (Verb Pattern)",
+          "causal_bridge_vi": "Chốt trước \"Policy fellows intending\" (động từ / phân từ) kết hợp chốt sau \"empirical case studies\" đòi hỏi Động từ theo sau bởi to V (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (A) \"to present\".",
+          "xray_pattern_display": "Policy fellows intending ➔ [Động từ theo sau bởi to V (Verb Pattern): to present] ➔ empirical case studies"
         },
         "word_family_matrix": [
           {

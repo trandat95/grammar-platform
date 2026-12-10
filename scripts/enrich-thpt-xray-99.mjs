@@ -77,17 +77,34 @@ function cleanSpaces(s) {
   return String(s || '').replace(/\s+/g, ' ').trim();
 }
 
+function cleanMarkdown(s) {
+  return cleanSpaces(String(s || '').replace(/[`*]/g, ''));
+}
+
+function isHeadingLine(line) {
+  const s = cleanSpaces(line);
+  if (!s) return true;
+  if (s.length < 120 && !/[a-z]/.test(s) && /[A-Z]{3,}/.test(s)) return true;
+  if (s.length < 90 && !/[.!?]$/.test(s) && !/\(\d+\)/.test(s) && !/\[(I|II|III|IV)\]/.test(s)) return true;
+  return false;
+}
+
 function splitSentences(text) {
   const normalized = String(text || '')
     .replace(/\r\n/g, '\n')
     .replace(/\b(Mr|Mrs|Ms|Dr|Prof|St|vs|etc|e\.g|i\.e|U\.S|U\.K)\./gi, '$1<DOT>');
-  const rawParagraphs = normalized.split(/\n+/).map((p) => p.trim()).filter(Boolean);
+  const rawParagraphs = normalized
+    .split(/\n+/)
+    .map((p) => p.trim())
+    .filter((p) => p.length > 0 && !isHeadingLine(p));
   const sentences = [];
   rawParagraphs.forEach((para, pIdx) => {
-    const parts = para.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(\[])/);
+    // Keep standalone trailing [I]-[IV] attached to the preceding sentence
+    const glued = para.replace(/([.!?])\s*(\[(?:I|II|III|IV)\])\s*(?=$|\n)/g, '$1 $2');
+    const parts = glued.split(/(?<=[.!?])\s+(?=[A-Z0-9"“'(\[])/);
     parts.forEach((part) => {
       const s = cleanSpaces(part.replace(/<DOT>/g, '.'));
-      if (s.length >= 8) {
+      if (s.length >= 12 && !isHeadingLine(s)) {
         sentences.push({ text: s, paraIndex: pIdx + 1 });
       }
     });
@@ -96,16 +113,11 @@ function splitSentences(text) {
 }
 
 function getParagraphs(text) {
-  const lines = String(text || '')
+  return String(text || '')
     .replace(/\r\n/g, '\n')
     .split(/\n+/)
     .map((p) => cleanSpaces(p))
-    .filter((p) => p.length > 20);
-  // Filter out leading ALL-CAPS or short title lines without sentence-ending punctuation
-  return lines.filter((p, idx) => {
-    if (idx === 0 && !/[.!?]$/.test(p) && p.length < 120) return false;
-    return true;
-  });
+    .filter((p) => p.length > 25 && !isHeadingLine(p));
 }
 
 function extractAnchorWords(text, side = 'left', maxWords = 3) {
@@ -136,8 +148,8 @@ function resolveGrammaticalRole(q) {
   const topic = exp.rule && typeof exp.rule === 'object' ? exp.rule.topic : '';
   const subtype = String(q.question_subtype || '').toUpperCase();
 
-  if (sig && sig.length >= 4 && sig.length <= 68) return sig.trim();
-  if (topic && topic.length >= 4 && topic.length <= 68) return topic.trim();
+  if (sig && sig.length >= 4 && sig.length <= 72) return cleanMarkdown(sig);
+  if (topic && topic.length >= 4 && topic.length <= 72) return cleanMarkdown(topic);
   if (SUBTYPE_ROLE_MAP[subtype]) return SUBTYPE_ROLE_MAP[subtype];
 
   const sec = Number(q.section_number || 0);
@@ -194,11 +206,20 @@ function buildClozeXRay(q, passageText) {
 
   if (passageText) {
     const sentences = splitSentences(passageText);
-    for (const s of sentences) {
-      const m = s.text.match(blankRegex);
+    for (let i = 0; i < sentences.length; i++) {
+      const m = sentences[i].text.match(blankRegex);
       if (m) {
-        sourceSentence = s.text;
+        sourceSentence = sentences[i].text;
         match = m;
+        // If blank is an entire standalone sentence (common in Part 4 clause insertion), include adjacent sentence for context
+        const beforeLen = cleanSpaces(sourceSentence.slice(0, m.index)).length;
+        const afterLen = cleanSpaces(sourceSentence.slice(m.index + m[0].length)).replace(/^[.!?]+$/, '').length;
+        if (beforeLen < 4 && afterLen < 4) {
+          const prevSent = i > 0 ? sentences[i - 1].text : '';
+          const nextSent = i + 1 < sentences.length ? sentences[i + 1].text : '';
+          sourceSentence = cleanSpaces(`${prevSent} ${sourceSentence} ${nextSent}`);
+          match = sourceSentence.match(blankRegex);
+        }
         break;
       }
     }
@@ -240,18 +261,26 @@ function buildClozeXRay(q, passageText) {
     rightContext = '';
   }
 
+  // Trim overlong cloze contexts (>240 chars per side) cleanly to keep UI crisp
+  if (leftContext.length > 240) {
+    leftContext = '…' + leftContext.slice(-220).replace(/^\S*\s+/, '');
+  }
+  if (rightContext.length > 240) {
+    rightContext = rightContext.slice(0, 220).replace(/\s+\S*$/, '') + '…';
+  }
+
   // Strip other blank markers like (2) ______ from anchor display while keeping context clean
-  const cleanForAnchor = (txt) => cleanSpaces(txt.replace(/\(\d+\)\s*(?:_{2,}|-{2,})?/g, '...'));
+  const cleanForAnchor = (txt) => cleanSpaces(txt.replace(/\(\d+\)\s*(?:_{2,}|-{2,})?/g, ' '));
   const leftAnchor = extractAnchorWords(cleanForAnchor(leftContext), 'left', 3);
   const rightAnchor = extractAnchorWords(cleanForAnchor(rightContext), 'right', 3);
   const leftBadge = classifyAnchorBadgeVi(leftAnchor, 'left');
   const rightBadge = classifyAnchorBadgeVi(rightAnchor, 'right');
 
-  const formula = q.structured_explanation?.rule?.formula || '';
+  const formula = cleanMarkdown(q.structured_explanation?.rule?.formula || '');
   const causalParts = [];
   if (leftAnchor) causalParts.push(`Chốt trước "${leftAnchor}" (${leftBadge.toLowerCase()})`);
   if (rightAnchor) causalParts.push(`kết hợp chốt sau "${rightAnchor}"`);
-  const causalBridge = `${causalParts.length > 0 ? causalParts.join(' ') : 'Cấu trúc vị trí trống'} đòi hỏi ${role}${formula ? ` (${formula})` : ''} ➔ Chọn (${corrKey}) "${corrText}".`;
+  const causalBridge = cleanMarkdown(`${causalParts.length > 0 ? causalParts.join(' ') : 'Cấu trúc vị trí trống'} đòi hỏi ${role}${formula ? ` (${formula})` : ''} ➔ Chọn (${corrKey}) "${corrText}".`);
 
   const displayLeft = leftAnchor || 'Đầu câu';
   const displayRight = rightAnchor || 'Cuối câu';
@@ -273,24 +302,29 @@ function buildClozeXRay(q, passageText) {
 
 function parseUtterances(q) {
   const map = {};
+  // Parse q.utterances first
   if (Array.isArray(q.utterances) && q.utterances.length > 0) {
     q.utterances.forEach((u, idx) => {
       if (typeof u === 'string') {
-        const m = u.trim().match(/^([a-e])\.\s*(.+)$/i);
+        const m = u.trim().match(/^([a-e])[.)]\s*(.+)$/i);
         if (m) map[m[1].toLowerCase()] = cleanSpaces(m[2]);
         else map[String.fromCharCode(97 + idx)] = cleanSpaces(u);
       } else if (u && typeof u === 'object') {
-        const lbl = String(u.label || u.key || String.fromCharCode(97 + idx)).toLowerCase().replace(/\.$/, '');
+        const lbl = String(u.label || u.key || String.fromCharCode(97 + idx)).toLowerCase().replace(/[.)]$/, '');
         const txt = cleanSpaces(u.text || u.content || '');
         const spk = u.speaker ? `${u.speaker}: ` : '';
-        map[lbl] = `${spk}${txt}`.trim();
+        if (txt) map[lbl] = `${spk}${txt}`.trim();
       }
     });
-  } else if (q.stem) {
+  }
+  // Also parse q.stem to capture any utterance lines stored in stem instead of utterances[]
+  if (q.stem) {
     const lines = String(q.stem).split(/\n+/);
     for (const line of lines) {
-      const m = line.trim().match(/^([a-e])\.\s*(.+)$/i);
-      if (m) map[m[1].toLowerCase()] = cleanSpaces(m[2]);
+      const m = line.trim().match(/^([a-e])[.)]\s*(.+)$/i);
+      if (m && !map[m[1].toLowerCase()]) {
+        map[m[1].toLowerCase()] = cleanSpaces(m[2]);
+      }
     }
   }
   return map;
@@ -417,12 +451,26 @@ function buildReadingXRay(q, passageText) {
     const scopedSentences = splitSentences(scopedText);
     const allSentences = splitSentences(allBodyText || passageText);
 
-    // Priority 1: Exact insertion marker [I]..[IV] (search whole passage so marker is always found)
+    // Priority 1: Exact insertion marker [I]..[IV] (extract directly from raw passage if splitSentences detached marker)
     if (insertionMatch) {
       const hit = allSentences.find((s) => s.text.includes(targetPhrase));
       if (hit) {
         evidenceSentence = hit.text;
         foundParaNum = hit.paraIndex;
+      } else {
+        const rawIdx = passageText.indexOf(targetPhrase);
+        if (rawIdx >= 0) {
+          const before = passageText.slice(Math.max(0, rawIdx - 220), rawIdx);
+          const after = passageText.slice(rawIdx, Math.min(passageText.length, rawIdx + 220));
+          const bCut = Math.max(before.lastIndexOf('\n'), before.lastIndexOf('. '));
+          const aCut = after.search(/[.!?](?:\s|$)|\n/);
+          const leftPart = bCut >= 0 ? before.slice(bCut + 1) : before;
+          const rightPart = aCut > targetPhrase.length ? after.slice(0, aCut + 1) : after;
+          evidenceSentence = cleanSpaces(`${leftPart}${rightPart}`);
+          // Compute paragraph index
+          const paraIdx = paragraphs.findIndex((p) => p.includes(targetPhrase));
+          if (paraIdx >= 0) foundParaNum = paraIdx + 1;
+        }
       }
     }
 
@@ -498,15 +546,35 @@ function buildReadingXRay(q, passageText) {
   };
 }
 
+function isArrangementQuestion(q) {
+  const stype = String(q.section_type || '').toUpperCase();
+  if (stype.includes('ARRANGEMENT')) return true;
+  if (Array.isArray(q.utterances) && q.utterances.length >= 2) return true;
+  const corrOpt = cleanSpaces(q.options?.[q.correct_answer] || '');
+  if (/^[a-e](?:\s*[-–—>]\s*[a-e]){2,4}$/i.test(corrOpt)) return true;
+  return false;
+}
+
 function generateXRayForQuestion(q, passageMap) {
-  const sec = Number(q.section_number || 0);
+  const stype = String(q.section_type || '').toUpperCase();
   const p = q.passage_id ? passageMap.get(q.passage_id) : null;
   const passageText = p?.text || p?.content_en || '';
+  const num = Number(q.number || 0);
 
-  if (sec === 3 || q.section_type === 'ARRANGEMENT' || (Array.isArray(q.utterances) && q.utterances.length > 0)) {
+  if (isArrangementQuestion(q)) {
     return buildArrangementXRay(q);
   }
-  if (sec === 5 || sec === 6 || String(q.section_type || '').includes('READING')) {
+  if (stype.includes('CLOZE')) {
+    return buildClozeXRay(q, passageText);
+  }
+  if (stype.includes('READING')) {
+    return buildReadingXRay(q, passageText);
+  }
+  // Structural fallback: check if passage contains (N) blank
+  if (passageText && new RegExp(`\\(${num}\\)`).test(passageText)) {
+    return buildClozeXRay(q, passageText);
+  }
+  if (num >= 23 && num <= 40) {
     return buildReadingXRay(q, passageText);
   }
   return buildClozeXRay(q, passageText);

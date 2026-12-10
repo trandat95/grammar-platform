@@ -259,16 +259,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Urbanization in faraway places presents exciting opportunities for growth.",
           "blank_slot": "Others",
-          "right_context": "",
-          "left_anchor_words": "",
-          "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": "underestimate the potential of these regions, but with strategic (2)",
+          "left_anchor_words": "opportunities for growth.",
+          "right_anchor_words": "underestimate the potential",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (D) \"Others\".",
-          "xray_pattern_display": "Đầu câu ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): Others] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"opportunities for growth.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"underestimate the potential\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (D) \"Others\".",
+          "xray_pattern_display": "opportunities for growth. ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): Others] ➔ underestimate the potential"
         },
         "option_deep_analysis": {
           "A": {
@@ -4479,16 +4479,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Vietnamese culture is rich and diverse, shaped by thousands of years of history.",
           "blank_slot": "Many efforts have been made fos eguard it se:",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". government, along with various organizations, actively promotes traditional customs, music, and festivals to ensure they are passed down to future generations.",
+          "left_anchor_words": "years of history.",
+          "right_anchor_words": ". government, along",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Many efforts have been made fos eguard it se:\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Many efforts have been made fos eguard it se:] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"years of history.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". government, along\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Many efforts have been made fos eguard it se:\".",
+          "xray_pattern_display": "years of history. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Many efforts have been made fos eguard it se:] ➔ . government, along"
         },
         "option_deep_analysis": {
           "A": {
@@ -4911,16 +4911,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Education plays a crucial role in preserving cultural values.",
           "blank_slot": "Educational programs are designed to include cultural studies",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". lessons about Vietnamese history, literature, and art into their curricula, fostering a sense of pride and",
+          "left_anchor_words": "preserving cultural values.",
+          "right_anchor_words": ". lessons about",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Educational programs are designed to include cultural studies\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Educational programs are designed to include cultural studies] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"preserving cultural values.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". lessons about\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Educational programs are designed to include cultural studies\".",
+          "xray_pattern_display": "preserving cultural values. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Educational programs are designed to include cultural studies] ➔ . lessons about"
         },
         "option_deep_analysis": {
           "A": {
@@ -5129,16 +5129,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "However, globalization poses challenges to cultural preservation.",
           "blank_slot": "Cultural homogenization threatens local identities",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". It is essential for individuals and communities to actively engage in cultural activities and advocate for the importance of heritage.",
+          "left_anchor_words": "to cultural preservation.",
+          "right_anchor_words": ". It is",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Cultural homogenization threatens local identities\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Cultural homogenization threatens local identities] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"to cultural preservation.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". It is\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Cultural homogenization threatens local identities\".",
+          "xray_pattern_display": "to cultural preservation. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Cultural homogenization threatens local identities] ➔ . It is"
         },
         "option_deep_analysis": {
           "A": {
@@ -5345,16 +5345,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Local artisans are also vital in this effort.",
           "blank_slot": "Community support helps sustain these crafts",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". By supporting traditional crafts, people can help sustain the livelihoods of artisans while keeping cultural practices alive.",
+          "left_anchor_words": "in this effort.",
+          "right_anchor_words": ". By supporting",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Community support helps sustain these crafts\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Community support helps sustain these crafts] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"in this effort.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". By supporting\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Community support helps sustain these crafts\".",
+          "xray_pattern_display": "in this effort. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Community support helps sustain these crafts] ➔ . By supporting"
         },
         "option_deep_analysis": {
           "A": {

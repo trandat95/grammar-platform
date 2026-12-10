@@ -4253,16 +4253,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Cycling is an eco-friendly activity that helps protect the environment, and many countries in Europe, including the UK, are encouraging it as they face problems like air pollution and heavy traffic.",
           "blank_slot": "In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Over the past year, however, the number of people cycling in London has risen by an impressive 45 percent.",
+          "left_anchor_words": "and heavy traffic.",
+          "right_anchor_words": ". Over the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and heavy traffic.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Over the\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use\".",
+          "xray_pattern_display": "and heavy traffic. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): In the 2010s, the British weren’t keen on cycling, with only 5 out of 20 million bicycles in use] ➔ . Over the"
         },
         "option_deep_analysis": {
           "A": {
@@ -4469,16 +4469,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "This sharp increase mainly comes from the expansion of dedicated bike lanes, rising environmental awareness, and the city’s ongoing efforts to reduce congestion and improve air quality.",
           "blank_slot": "As a result, the capital has become a cleaner city compared with others in Europe",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". What has driven this change?",
+          "left_anchor_words": "improve air quality.",
+          "right_anchor_words": ". What has",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"As a result, the capital has become a cleaner city compared with others in Europe\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): As a result, the capital has become a cleaner city compared with others in Europe] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"improve air quality.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". What has\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"As a result, the capital has become a cleaner city compared with others in Europe\".",
+          "xray_pattern_display": "improve air quality. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): As a result, the capital has become a cleaner city compared with others in Europe] ➔ . What has"
         },
         "option_deep_analysis": {
           "A": {
@@ -7144,10 +7144,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] In today’s quickly changing job market, where long-term employment is now a luxury, the idea of career cushioning has become increasingly important.",
-          "left_context": "[I] In today’s quickly changing job market, where long-term employment is now a luxury, the idea of career cushioning has become increasingly important.",
+          "evidence_sentence_en": "[IV] <u>An essential component of career cushioning is broadening one’s work experience across diverse professional settings.</u> Many individuals apply for apprenticeships, join short training courses, or take on casua",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "<u>An essential component of career cushioning is broadening one’s work experience across diverse professional settings.</u> Many individuals apply for apprenticeships, join short training courses, or take on casua",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",

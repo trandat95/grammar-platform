@@ -2724,18 +2724,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rising ocean temperatures caused by climate change trigger a stress response known as coral bleaching, in which corals expel the colorful algae that provide them with essential nutrients.",
           "left_context": "Rising ocean temperatures caused by climate change trigger a stress response known as coral bleaching, in which corals expel the colorful algae that provide them with essential nutrients.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2905,13 +2905,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] For much of the twentieth century, many educators worried that raising children with two languages might confuse them and delay their academic progress.",
-          "left_context": "[I] For much of the twentieth century, many educators worried that raising children with two languages might confuse them and delay their academic progress.",
+          "evidence_sentence_en": "[IV] Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken. When a Vietnamese-English speaker looks at a cup of tea, the mind automatically activates words from b",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken. When a Vietnamese-English speaker looks at a cup of tea, the mind automatically activates words from b",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (C)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (C) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (C)"
         },
@@ -3359,18 +3359,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "Long-term medical research suggests that speaking two or more languages regularly builds \"cognitive reserve\"—a form of mental resilience that helps the brain adapt as people grow older.",
           "left_context": "Long-term medical research suggests that speaking two or more languages regularly builds \"cognitive reserve\"—a form of mental resilience that helps the brain adapt as people grow older.",
           "blank_slot": "Far from causing confusion, using two languages regularly strengthens executive functions, builds cognitive reserve for later life, and keeps the brain adaptable at any age.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Far from causing confusion, using two languages regularly strengthens executive functio…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Far from causing confusion, using two languages regularly strengthens executive functio…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

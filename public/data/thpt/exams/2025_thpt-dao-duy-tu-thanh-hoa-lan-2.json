@@ -3563,16 +3563,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "prefer traditional careers, while",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "are exploring new paths like freelancing and digital entrepreneurship.",
+          "left_anchor_words": "traditional careers, while",
+          "right_anchor_words": "are exploring new",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): others.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: others"
+          "causal_bridge_vi": "Chốt trước \"traditional careers, while\" (liên từ / đại từ qh) kết hợp chốt sau \"are exploring new\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (A) \"others\".",
+          "xray_pattern_display": "traditional careers, while ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ are exploring new"
         },
         "option_deep_analysis": {
           "A": {
@@ -3780,16 +3781,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "To succeed, you need to",
           "blank_slot": "take advantage of",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "new opportunities whenever possible.",
+          "left_anchor_words": "you need to",
+          "right_anchor_words": "new opportunities whenever",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): take advantage of.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: take advantage of"
+          "causal_bridge_vi": "Chốt trước \"you need to\" (sau \"to\") kết hợp chốt sau \"new opportunities whenever\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"take advantage of\".",
+          "xray_pattern_display": "you need to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): take advantage of] ➔ new opportunities whenever"
         },
         "option_deep_analysis": {
           "A": {
@@ -4022,16 +4024,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "developments",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "in your field, whether it's technology, design, or marketing.",
+          "left_anchor_words": "",
+          "right_anchor_words": "in your field",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): developments.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: developments"
+          "causal_bridge_vi": "kết hợp chốt sau \"in your field\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"developments\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): developments] ➔ in your field"
         },
         "option_deep_analysis": {
           "A": {
@@ -4265,16 +4268,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Instead of",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "relying only on your degree, consider gaining extra certifications to enhance your skills.",
+          "left_anchor_words": "",
+          "right_anchor_words": "relying only on",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Instead of.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Instead of"
+          "causal_bridge_vi": "kết hợp chốt sau \"relying only on\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (D) \"Instead of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): Instead of] ➔ relying only on"
         },
         "option_deep_analysis": {
           "A": {
@@ -4482,16 +4486,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This will increase the",
           "blank_slot": "number",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "of job offers you receive.",
+          "left_anchor_words": "will increase the",
+          "right_anchor_words": "of job offers",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): number.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: number"
+          "causal_bridge_vi": "Chốt trước \"will increase the\" (mạo từ / hạn định) kết hợp chốt sau \"of job offers\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"number\".",
+          "xray_pattern_display": "will increase the ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): number] ➔ of job offers"
         },
         "option_deep_analysis": {
           "A": {
@@ -4724,16 +4729,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "your",
           "blank_slot": "experiences",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "with others.",
+          "left_anchor_words": "your",
+          "right_anchor_words": "with others",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): experiences.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: experiences"
+          "causal_bridge_vi": "Chốt trước \"your\" (mạo từ / hạn định) kết hợp chốt sau \"with others\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"experiences\".",
+          "xray_pattern_display": "your ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): experiences] ➔ with others"
         },
         "option_deep_analysis": {
           "A": {
@@ -7243,19 +7249,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "By developing responsible habits, such as critical thinking about content and avoiding unknown connections, they can enjoy social media while minimising risks.",
-          "left_context": "By developing responsible habits, such as critical thinking about content and avoiding unknown connections, they can enjoy social media while minimising risks.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Social media, whose popularity among young users continues to grow,",
           "blank_slot": "offers both opportunities for connection and risks of exposure to harmful content",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "left_anchor_words": "continues to grow,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"offers both opportunities for connection and risks of exposure to harmful content\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"continues to grow,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"offers both opportunities for connection and risks of exposure to harmful content\".",
+          "xray_pattern_display": "continues to grow, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): offers both opportunities for connection and risks of exposure to harmful content] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7461,19 +7465,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
-          "left_context": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Having become widely accessible,",
           "blank_slot": "these platforms present challenges that teens may not always recognise",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "left_anchor_words": "become widely accessible,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"these platforms present challenges that teens may not always recognise\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"become widely accessible,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"these platforms present challenges that teens may not always recognise\".",
+          "xray_pattern_display": "become widely accessible, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): these platforms present challenges that teens may not always recognise] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7679,19 +7681,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
-          "left_context": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "One key aspect of safety is privacy settings,",
           "blank_slot": "which can limit the visibility of personal information",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "is privacy settings,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"which can limit the visibility of personal information\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"is privacy settings,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"which can limit the visibility of personal information\".",
+          "xray_pattern_display": "is privacy settings, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which can limit the visibility of personal information] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7897,19 +7897,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
-          "left_context": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "and parents, playing vital roles in this process, can teach young users the importance of online boundaries and the risks of oversharing.",
           "blank_slot": "Learning to navigate social media safely helps teens build a positive online presence",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ". By developing responsible habits, such as critical thinking about content and avoiding unknown connections, they can enjoy social media wh",
+          "left_anchor_words": "risks of oversharing.",
+          "right_anchor_words": ". By developing",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Learning to navigate social media safely helps teens build a positive online presence\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"risks of oversharing.\" (động từ / phân từ) kết hợp chốt sau \". By developing\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Learning to navigate social media safely helps teens build a positive online presence\".",
+          "xray_pattern_display": "risks of oversharing. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Learning to navigate social media safely helps teens build a positive online presence] ➔ . By developing"
         },
         "option_deep_analysis": {
           "A": {
@@ -8115,19 +8113,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
-          "left_context": "Safety for teens on social media, a crucial concern in today's digital age, requires awareness and responsibility.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Equipped with knowledge and guidance,",
           "blank_slot": "teens are better prepared to handle the digital world responsibly",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", ensuring their safety and well-being online.",
+          "left_anchor_words": "knowledge and guidance,",
+          "right_anchor_words": ", ensuring their",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"teens are better prepared to handle the digital world responsibly\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"knowledge and guidance,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", ensuring their\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"teens are better prepared to handle the digital world responsibly\".",
+          "xray_pattern_display": "knowledge and guidance, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): teens are better prepared to handle the digital world responsibly] ➔ , ensuring their"
         },
         "option_deep_analysis": {
           "A": {

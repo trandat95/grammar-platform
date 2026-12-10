@@ -4005,9 +4005,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
-          "causal_bridge_vi": "Chốt trước \"demands exotic materials,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"which drives construction costs and maintenance complexity to extraordinary levels\".",
-          "xray_pattern_display": "demands exotic materials, ➔ [Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước): which drives construction costs and maintenance complexity to extraordinary levels] ➔ ."
+          "required_grammatical_role": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)",
+          "causal_bridge_vi": "Chốt trước \"demands exotic materials,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"which drives construction costs and maintenance complexity to extraordinary levels\".",
+          "xray_pattern_display": "demands exotic materials, ➔ [Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước): which drives construction costs and maintenance complexity to extraordinary levels] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4571,9 +4571,9 @@
           "right_anchor_words": ".",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
-          "required_grammatical_role": "Cấu trúc song song (`not as ... but as ...`)",
-          "causal_bridge_vi": "Chốt trước \"today's clean-energy transition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (`not as ... but as ...`) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but as a transformative mid-century complement to an already accelerating green grid\".",
-          "xray_pattern_display": "today's clean-energy transition, ➔ [Cấu trúc song song (`not as ... but as ...`): but as a transformative mid-century complement to an already accelerating green grid] ➔ ."
+          "required_grammatical_role": "Cấu trúc song song (not as ... but as ...)",
+          "causal_bridge_vi": "Chốt trước \"today's clean-energy transition,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Cấu trúc song song (not as ... but as ...) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"but as a transformative mid-century complement to an already accelerating green grid\".",
+          "xray_pattern_display": "today's clean-energy transition, ➔ [Cấu trúc song song (not as ... but as ...): but as a transformative mid-century complement to an already accelerating green grid] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -5710,18 +5710,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Across Southeast Asia and Latin America, independent filmmakers, street-wear designers, and contemporary musicians routinely fuse global digital aesthetics with ancestral folklore, regional dialects, and local craftsmanship, reaching international audiences precisely because of their specificity rather than despite it.",
           "left_context": "Across Southeast Asia and Latin America, independent filmmakers, street-wear designers, and contemporary musicians routinely fuse global digital aesthetics with ancestral folklore, regional dialects, and local craftsmanship, reaching international audiences precisely because of their specificity rather than despite it.",
           "blank_slot": "Independent creators in Southeast Asia and Latin America often blend global digital formats with ancestral folklore and regional dialects.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Independent creators in Southeast Asia and Latin America often blend global digital for…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Independent creators in Southeast Asia and Latin America often blend global digital for…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5902,18 +5902,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "A visual style, song structure, or cafe interior that performs reliably across fifty metropolitan markets attracts disproportionate investment and algorithmic visibility, nudging local creators to imitate proven global templates rather than take risks on vernacular forms that require cultural context to appreciate.",
           "left_context": "A visual style, song structure, or cafe interior that performs reliably across fifty metropolitan markets attracts disproportionate investment and algorithmic visibility, nudging local creators to imitate proven global templates rather than take risks on vernacular forms that require cultural context to appreciate.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6119,18 +6119,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Sociologists refer to this convergence as cultural homogenization—the gradual flattening of distinct regional aesthetics, culinary habits, and linguistic idioms under the gravitational pull of globalized commerce and algorithmic media platforms.",
           "left_context": "Sociologists refer to this convergence as cultural homogenization—the gradual flattening of distinct regional aesthetics, culinary habits, and linguistic idioms under the gravitational pull of globalized commerce and algorithmic media platforms.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6339,13 +6339,13 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[I] Every morning, millions of urban commuters follow turn-by-turn routes selected by navigation algorithms, read news feeds ranked by engagement models, and receive credit, hiring, or medical triage recommendations generated by predictive software.",
-          "left_context": "[I] Every morning, millions of urban commuters follow turn-by-turn routes selected by navigation algorithms, read news feeds ranked by engagement models, and receive credit, hiring, or medical triage recommendations generated by predictive software.",
+          "evidence_sentence_en": ", however, the quiet transfer of everyday decision-making to opaque computational systems raises a foundational philosophical question: what becomes of human agency when societies optimize away the friction of choosing? [IV] Historically, moral philosophers have understood agency not merely as the legal freedom to act without coercion, but as the cultivated capacity to deliberate, weigh competing values, and take responsibility for unc",
+          "left_context": ", however, the quiet transfer of everyday decision-making to opaque computational systems raises a foundational philosophical question: what becomes of human agency when societies optimize away the friction of choosing?",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Historically, moral philosophers have understood agency not merely as the legal freedom to act without coercion, but as the cultivated capacity to deliberate, weigh competing values, and take responsibility for unc",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
@@ -7484,18 +7484,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rather than presenting a single authoritative score, contestable interfaces surface underlying assumptions, display confidence intervals, and provide accessible mechanisms for affected individuals to challenge automated determinations.",
           "left_context": "Rather than presenting a single authoritative score, contestable interfaces surface underlying assumptions, display confidence intervals, and provide accessible mechanisms for affected individuals to challenge automated determinations.",
           "blank_slot": "Contestable AI interfaces reveal underlying assumptions and allow affected individuals to challenge automated outcomes.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (B) \"Contestable AI interfaces reveal underlying assumptions and allow affected individuals …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Contestable AI interfaces reveal underlying assumptions and allow affected individuals …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7864,18 +7864,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Rather than presenting a single authoritative score, contestable interfaces surface underlying assumptions, display confidence intervals, and provide accessible mechanisms for affected individuals to challenge automated determinations.",
           "left_context": "Rather than presenting a single authoritative score, contestable interfaces surface underlying assumptions, display confidence intervals, and provide accessible mechanisms for affected individuals to challenge automated determinations.",
           "blank_slot": "Presenting an automated decision as a single indisputable score without showing uncertainty makes it harder for users to exercise independent judgment.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Presenting an automated decision as a single indisputable score without showing uncerta…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Presenting an automated decision as a single indisputable score without showing uncerta…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8054,18 +8054,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "They are normative value judgments whose legitimacy derives from transparent human deliberation and democratic accountability, not merely from predictive precision.",
           "left_context": "They are normative value judgments whose legitimacy derives from transparent human deliberation and democratic accountability, not merely from predictive precision.",
           "blank_slot": "Although algorithmic delegation offers convenience and predictive precision, over-reliance risks eroding human judgment and democratic legitimacy, making contestable, human-centered system design essential to preserving agency.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Although algorithmic delegation offers convenience and predictive precision, over-relia…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Although algorithmic delegation offers convenience and predictive precision, over-relia…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

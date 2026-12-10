@@ -905,16 +905,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Possessing remarkable athleticism and a keen sense of strategy.",
           "blank_slot": "Ronaldo consistently demonstrates why he is considered one of the best players of all time",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". His training regimen, which includes intense workouts and a strict diet, ensures that he remains at peak performance.",
+          "left_anchor_words": "sense of strategy.",
+          "right_anchor_words": ". His training",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Ronaldo consistently demonstrates why he is considered one of the best players of all time\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Ronaldo consistently demonstrates why he is considered one of the best players of all time] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"sense of strategy.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". His training\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Ronaldo consistently demonstrates why he is considered one of the best players of all time\".",
+          "xray_pattern_display": "sense of strategy. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Ronaldo consistently demonstrates why he is considered one of the best players of all time] ➔ . His training"
         },
         "option_deep_analysis": {
           "A": {
@@ -1121,16 +1121,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Beyond his football career, Ronaldo is a philanthropist who uses his platform to give back to the",
           "blank_slot": "He has donated millions of dollars to various charities, supporting causes such as children’s hospitals and disaster relief efforts",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". model for aspiring athletes.",
+          "left_anchor_words": "back to the",
+          "right_anchor_words": ". model for",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"He has donated millions of dollars to various charities, supporting causes such as children’s hospitals and disaster relief efforts\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): He has donated millions of dollars to various charities, supporting causes such as children’s hospitals and disaster relief efforts] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"back to the\" (mạo từ / hạn định) kết hợp chốt sau \". model for\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"He has donated millions of dollars to various charities, supporting causes such as children’s hospitals and disaster relief efforts\".",
+          "xray_pattern_display": "back to the ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): He has donated millions of dollars to various charities, supporting causes such as children’s hospitals and disaster relief efforts] ➔ . model for"
         },
         "option_deep_analysis": {
           "A": {
@@ -3600,16 +3600,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Imagine living in a",
           "blank_slot": "beautifully",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "decorated home which is designed to meet",
+          "left_anchor_words": "living in a",
+          "right_anchor_words": "decorated home which",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): beautifully.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: beautifully"
+          "causal_bridge_vi": "Chốt trước \"living in a\" (mạo từ / hạn định) kết hợp chốt sau \"decorated home which\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"beautifully\".",
+          "xray_pattern_display": "living in a ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): beautifully] ➔ decorated home which"
         },
         "option_deep_analysis": {
           "A": {
@@ -3887,16 +3888,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With vast parks and lakes, it's the perfect place to create your ideal",
           "blank_slot": "spacious modern lifestyle",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "create your ideal",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): spacious modern lifestyle.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: spacious modern lifestyle"
+          "causal_bridge_vi": "Chốt trước \"create your ideal\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"spacious modern lifestyle\".",
+          "xray_pattern_display": "create your ideal ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): spacious modern lifestyle] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4124,16 +4126,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Magical Park also features a high-speed transportation system",
           "blank_slot": "connecting",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "you to central Ha Noi in no time.",
+          "left_anchor_words": "high-speed transportation system",
+          "right_anchor_words": "you to central",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): connecting.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: connecting"
+          "causal_bridge_vi": "Chốt trước \"high-speed transportation system\" (chốt ngữ cảnh trước) kết hợp chốt sau \"you to central\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"connecting\".",
+          "xray_pattern_display": "high-speed transportation system ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: connecting] ➔ you to central"
         },
         "option_deep_analysis": {
           "A": {
@@ -4341,16 +4344,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The community promotes a green lifestyle, helping you engage",
           "blank_slot": "in",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "healthy habits while enjoying world-class amenities.",
+          "left_anchor_words": "helping you engage",
+          "right_anchor_words": "healthy habits while",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): in.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: in"
+          "causal_bridge_vi": "Chốt trước \"helping you engage\" (chốt ngữ cảnh trước) kết hợp chốt sau \"healthy habits while\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"in\".",
+          "xray_pattern_display": "helping you engage ➔ [Giới từ & Cụm giới từ (Prepositions): in] ➔ healthy habits while"
         },
         "option_deep_analysis": {
           "A": {
@@ -4558,16 +4562,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Residents can",
           "blank_slot": "take",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "full advantage of these conveniences, from public transport to smart living features.",
+          "left_anchor_words": "Residents can",
+          "right_anchor_words": "full advantage of",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): take.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: take"
+          "causal_bridge_vi": "Chốt trước \"Residents can\" (trợ động từ / be) kết hợp chốt sau \"full advantage of\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"take\".",
+          "xray_pattern_display": "Residents can ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): take] ➔ full advantage of"
         },
         "option_deep_analysis": {
           "A": {
@@ -4773,16 +4778,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Life at Magical Park is bound",
           "blank_slot": "to improve",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "as more exciting developments",
+          "left_anchor_words": "Park is bound",
+          "right_anchor_words": "as more exciting",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): to improve.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: to improve"
+          "causal_bridge_vi": "Chốt trước \"Park is bound\" (chốt ngữ cảnh trước) kết hợp chốt sau \"as more exciting\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"to improve\".",
+          "xray_pattern_display": "Park is bound ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): to improve] ➔ as more exciting"
         },
         "option_deep_analysis": {
           "A": {
@@ -4991,18 +4997,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for",
           "left_context": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for",
           "blank_slot": "morals",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 9 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (A) \"morals\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"morals\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5730,18 +5736,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": null,
           "evidence_sentence_en": "Tiny models are more popular in magazines in the United States, but in other countries, the women who appear in American publications are not considered beautiful.",
           "left_context": "Tiny models are more popular in magazines in the United States, but in other countries, the women who appear in American publications are not considered beautiful.",
           "blank_slot": "tiny",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "left_anchor_words": "Đoạn 6 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"tiny\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (A)"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"tiny\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5979,18 +5985,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 8",
+          "paragraph_ref": "Đoạn 7",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Korea, in particular, has the most diverse beauty standards, as well as the ideal slender form observed throughout Eastern Asia.",
           "left_context": "Korea, in particular, has the most diverse beauty standards, as well as the ideal slender form observed throughout Eastern Asia.",
           "blank_slot": "Beauty standards in Korea include a preference for a slender figure and pale skin.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 8 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (B) \"Beauty standards in Korea include a preference for a slender figure and pale skin.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 8 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (B) \"Beauty standards in Korea include a preference for a slender figure and pale skin.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6417,18 +6423,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
+          "paragraph_ref": "Đoạn 9",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for",
           "left_context": "<u>Cultural diversity and globalization have brought about increased exposure to different beauty standards.</u> As a result of societal standards, people will never be good enough for",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6662,18 +6668,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "the hourglass figure in Western cultures or the fair and flawless skin in some Asian cultures, these",
           "left_context": "the hourglass figure in Western cultures or the fair and flawless skin in some Asian cultures, these",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8239,19 +8245,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "PROTECT OUR ENVIRONMENT EVERY DAY!",
-          "left_context": "PROTECT OUR ENVIRONMENT EVERY DAY!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Industrial activities and widespread urban development have destroyed forests and",
           "blank_slot": "other",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "left_anchor_words": "destroyed forests and",
+          "right_anchor_words": "",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"other\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"destroyed forests and\" (liên từ / đại từ qh) đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"other\".",
+          "xray_pattern_display": "destroyed forests and ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): other] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -8459,19 +8463,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "PROTECT OUR ENVIRONMENT EVERY DAY!",
-          "left_context": "PROTECT OUR ENVIRONMENT EVERY DAY!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Additionally, we",
           "blank_slot": "throw away",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "500 million plastic bottles every week, contributing to land and ocean pollution.",
+          "left_anchor_words": "Additionally, we",
+          "right_anchor_words": "500 million plastic",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"throw away\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"Additionally, we\" (chốt ngữ cảnh trước) kết hợp chốt sau \"500 million plastic\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (A) \"throw away\".",
+          "xray_pattern_display": "Additionally, we ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): throw away] ➔ 500 million plastic"
         },
         "option_deep_analysis": {
           "A": {
@@ -8703,19 +8705,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "* Choose eco-friendly products and reduce water consumption at home.",
-          "left_context": "* Choose eco-friendly products and reduce water consumption at home.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "consumption",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "of resources needed for production.",
+          "left_anchor_words": "",
+          "right_anchor_words": "of resources needed",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"consumption\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "kết hợp chốt sau \"of resources needed\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"consumption\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): consumption] ➔ of resources needed"
         },
         "option_deep_analysis": {
           "A": {
@@ -8949,19 +8949,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "PROTECT OUR ENVIRONMENT EVERY DAY!",
-          "left_context": "PROTECT OUR ENVIRONMENT EVERY DAY!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Instead of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "buying single-use plastic water",
+          "left_anchor_words": "",
+          "right_anchor_words": "buying single-use plastic",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Instead of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"buying single-use plastic\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"Instead of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Giới từ & Cụm giới từ (Prepositions): Instead of] ➔ buying single-use plastic"
         },
         "option_deep_analysis": {
           "A": {
@@ -9176,19 +9174,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "PROTECT OUR ENVIRONMENT EVERY DAY!",
-          "left_context": "PROTECT OUR ENVIRONMENT EVERY DAY!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This helps lower the",
           "blank_slot": "volume",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "of waste you generate.",
+          "left_anchor_words": "helps lower the",
+          "right_anchor_words": "of waste you",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"volume\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"helps lower the\" (mạo từ / hạn định) kết hợp chốt sau \"of waste you\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"volume\".",
+          "xray_pattern_display": "helps lower the ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): volume] ➔ of waste you"
         },
         "option_deep_analysis": {
           "A": {
@@ -9422,19 +9418,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "PROTECT OUR ENVIRONMENT EVERY DAY!",
-          "left_context": "PROTECT OUR ENVIRONMENT EVERY DAY!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "* Compost biodegradable waste and",
           "blank_slot": "reuse",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "organic materials whenever possible.",
+          "left_anchor_words": "biodegradable waste and",
+          "right_anchor_words": "organic materials whenever",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"reuse\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"biodegradable waste and\" (liên từ / đại từ qh) kết hợp chốt sau \"organic materials whenever\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"reuse\".",
+          "xray_pattern_display": "biodegradable waste and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): reuse] ➔ organic materials whenever"
         },
         "option_deep_analysis": {
           "A": {

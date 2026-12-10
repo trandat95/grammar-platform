@@ -3944,16 +3944,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This program is excellent",
           "blank_slot": "for",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "linguists who aim to enhance their language proficiency through authentic conversations.",
+          "left_anchor_words": "program is excellent",
+          "right_anchor_words": "linguists who aim",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): for.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: for"
+          "causal_bridge_vi": "Chốt trước \"program is excellent\" (chốt ngữ cảnh trước) kết hợp chốt sau \"linguists who aim\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"for\".",
+          "xray_pattern_display": "program is excellent ➔ [Giới từ & Cụm giới từ (Prepositions): for] ➔ linguists who aim"
         },
         "option_deep_analysis": {
           "A": {
@@ -4174,16 +4175,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "meetings, it's an ideal",
           "blank_slot": "language learning environment",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "to develop skills and forge new friendships.",
+          "left_anchor_words": "it's an ideal",
+          "right_anchor_words": "to develop skills",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): language learning environment.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: language learning environment"
+          "causal_bridge_vi": "Chốt trước \"it's an ideal\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to develop skills\" đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (A) \"language learning environment\".",
+          "xray_pattern_display": "it's an ideal ➔ [Trật tự từ & Cụm danh từ (Word Order): language learning environment] ➔ to develop skills"
         },
         "option_deep_analysis": {
           "A": {
@@ -4405,16 +4407,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Participants will be matched with native speakers",
           "blank_slot": "chosen se:",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "by our experienced team to ensure compatibility in language learning.",
+          "left_anchor_words": "with native speakers",
+          "right_anchor_words": "by our experienced",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): chosen se:.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: chosen se:"
+          "causal_bridge_vi": "Chốt trước \"with native speakers\" (chốt ngữ cảnh trước) kết hợp chốt sau \"by our experienced\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"chosen se:\".",
+          "xray_pattern_display": "with native speakers ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: chosen se:] ➔ by our experienced"
         },
         "option_deep_analysis": {
           "A": {
@@ -4622,16 +4625,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether you wish",
           "blank_slot": "to practice",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "Spanish, French, Japanese, or",
+          "left_anchor_words": "Whether you wish",
+          "right_anchor_words": "Spanish, French, Japanese",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): to practice.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: to practice"
+          "causal_bridge_vi": "Chốt trước \"Whether you wish\" (chốt ngữ cảnh trước) kết hợp chốt sau \"Spanish, French, Japanese\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"to practice\".",
+          "xray_pattern_display": "Whether you wish ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to practice] ➔ Spanish, French, Japanese"
         },
         "option_deep_analysis": {
           "A": {
@@ -4863,16 +4867,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Expand your global network and",
           "blank_slot": "gain",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "confidence in speaking a foreign language.",
+          "left_anchor_words": "global network and",
+          "right_anchor_words": "confidence in speaking",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): gain.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: gain"
+          "causal_bridge_vi": "Chốt trước \"global network and\" (liên từ / đại từ qh) kết hợp chốt sau \"confidence in speaking\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"gain\".",
+          "xray_pattern_display": "global network and ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): gain] ➔ confidence in speaking"
         },
         "option_deep_analysis": {
           "A": {
@@ -5113,16 +5118,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "now and get ready to embark on an",
           "blank_slot": "exciting",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "language journey with us!",
+          "left_anchor_words": "embark on an",
+          "right_anchor_words": "language journey with",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): exciting.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: exciting"
+          "causal_bridge_vi": "Chốt trước \"embark on an\" (mạo từ / hạn định) kết hợp chốt sau \"language journey with\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"exciting\".",
+          "xray_pattern_display": "embark on an ➔ [Cấu tạo từ & Từ loại (Word Form): exciting] ➔ language journey with"
         },
         "option_deep_analysis": {
           "A": {
@@ -7255,19 +7261,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
-          "left_context": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "things",
           "blank_slot": "that can make them look like bad people",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ", and in",
+          "left_anchor_words": "things",
+          "right_anchor_words": ", and in",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (D) \"that can make them look like bad people\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"things\" (chốt ngữ cảnh trước) kết hợp chốt sau \", and in\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"that can make them look like bad people\".",
+          "xray_pattern_display": "things ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that can make them look like bad people] ➔ , and in"
         },
         "option_deep_analysis": {
           "A": {
@@ -7473,19 +7477,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "limit their time on social media and spend more time interacting with friends in person.",
-          "left_context": "limit their time on social media and spend more time interacting with friends in person.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "things they posted years ago, so teens need to be careful what they post now. The second biggest risk for teens is social media addiction.",
           "blank_slot": "Too much time on social media means less time studying, seeing friends, or doing extracurricular activities",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". It can affect their ability to communicate with people, and it also causes their grades to go down. Teenagers should limit their time on",
+          "left_anchor_words": "social media addiction.",
+          "right_anchor_words": ". It can",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (D) \"Too much time on social media means less time studying, seeing friends, or doing extrac…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"social media addiction.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". It can\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Too much time on social media means less time studying, seeing friends, or doing extracurricular activities\".",
+          "xray_pattern_display": "social media addiction. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Too much time on social media means less time studying, seeing friends, or doing extracurricular activities] ➔ . It can"
         },
         "option_deep_analysis": {
           "A": {
@@ -7693,19 +7695,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
-          "left_context": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The last risk I want to talk about",
           "blank_slot": "is malware and viruses",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "to talk about",
+          "right_anchor_words": ".",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (C) \"is malware and viruses\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"to talk about\" (giới từ chốt) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"is malware and viruses\".",
+          "xray_pattern_display": "to talk about ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): is malware and viruses] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7911,19 +7911,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 10",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
-          "left_context": "Teens need to understand that they can get malware by downloading bad software and get viruses by clicking a link or visiting a bad website on social media.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "et viruses by clicking a link or visiting a bad website on social media. These slow down the computer and can even destroy important files.",
           "blank_slot": "Teens should have good antivirus software, and never click on strange links or take files from strangers",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 10 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "In conclusion, we all know that social media is a big part of most teens lives now. It can be interesting and fun, but using it carelessly c",
+          "left_anchor_words": "destroy important files.",
+          "right_anchor_words": "In conclusion, we",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (C) \"Teens should have good antivirus software, and never click on strange links or take fil…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 10 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"destroy important files.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"In conclusion, we\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Teens should have good antivirus software, and never click on strange links or take files from strangers\".",
+          "xray_pattern_display": "destroy important files. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Teens should have good antivirus software, and never click on strange links or take files from strangers] ➔ In conclusion, we"
         },
         "option_deep_analysis": {
           "A": {
@@ -8129,19 +8127,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 8",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The second biggest risk for teens is social media addiction.",
-          "left_context": "The second biggest risk for teens is social media addiction.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "spending less time online, and being careful about possible threats,",
           "blank_slot": "teens can develop healthier online habits and use social media safely",
           "right_context": "",
-          "left_anchor_words": "Đoạn 8 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "left_anchor_words": "about possible threats,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (B) \"teens can develop healthier online habits and use social media safely\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 8 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"about possible threats,\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"teens can develop healthier online habits and use social media safely\".",
+          "xray_pattern_display": "about possible threats, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): teens can develop healthier online habits and use social media safely] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

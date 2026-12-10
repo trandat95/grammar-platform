@@ -2148,16 +2148,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "China boasts the largest mega-region, consisting of megacities like Hong Kong, Shenzhen, and Guangzhou.",
           "blank_slot": "However, mega-regions can span multiple countries",
-          "right_context": "",
-          "left_anchor_words": "",
-          "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": "mega-region.",
+          "left_anchor_words": "Shenzhen, and Guangzhou.",
+          "right_anchor_words": "mega-region",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"However, mega-regions can span multiple countries\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): However, mega-regions can span multiple countries] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"Shenzhen, and Guangzhou.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"mega-region\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"However, mega-regions can span multiple countries\".",
+          "xray_pattern_display": "Shenzhen, and Guangzhou. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): However, mega-regions can span multiple countries] ➔ mega-region"
         },
         "option_deep_analysis": {
           "A": {
@@ -2821,16 +2821,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "relief",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": "distress",
+          "evidence_sentence_en": "This condition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives.",
+          "left_context": "This condition can cause anxiety and",
+          "blank_slot": "distress",
+          "right_context": ", and it highlights the profound impact mobile devices have on our lives.",
+          "left_anchor_words": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): relief.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: relief"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 2 (điểm chốt: \"distress\") ➔ Đối chiếu cho thấy đáp án (A) \"relief\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3064,16 +3067,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.",
+          "left_context": "Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.",
           "blank_slot": "Misplacing one's phone",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Misplacing one's phone.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Misplacing one's phone"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Misplacing one's phone\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3281,16 +3287,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "mobile phones",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "them",
+          "evidence_sentence_en": "It often becomes evident when people experience panic or anxiety when they forget their phones at home or are unable to use them temporarily.",
+          "left_context": "It often becomes evident when people experience panic or anxiety when they forget their phones at home or are unable to use",
+          "blank_slot": "them",
+          "right_context": "temporarily.",
+          "left_anchor_words": "Đoạn 3 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): mobile phones.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: mobile phones"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 3 (điểm chốt: \"them\") ➔ Đối chiếu cho thấy đáp án (B) \"mobile phones\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3496,16 +3505,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "What is nomophobia?",
+          "left_context": "What is nomophobia?",
           "blank_slot": "Nomophobia is an issue that can affect anyone regardless of their background.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Nomophobia is an issue that can affect anyone regardless of their background..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Nomophobia is an issue that can affect anyone regardless of their background."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Nomophobia is an issue that can affect anyone regardless of their background.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3742,16 +3754,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "fundamental",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 4",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "integral",
+          "evidence_sentence_en": "These devices have become integral to our daily lives, serving as not just communication tools but also cameras, entertainment hubs, personal organizers, and more.",
+          "left_context": "These devices have become",
+          "blank_slot": "integral",
+          "right_context": "to our daily lives, serving as not just communication tools but also cameras, entertainment hubs, personal organizers, and more.",
+          "left_anchor_words": "Đoạn 4 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): fundamental.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: fundamental"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 4 (điểm chốt: \"integral\") ➔ Đối chiếu cho thấy đáp án (A) \"fundamental\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3990,16 +4005,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "Nomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's digital age.",
+          "left_context": "Nomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's digital age.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Paragraph 3.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 3"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4230,23 +4248,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "It is the irrational fear of being without one's mobile phone or being unable to use it.",
+          "left_context": "It is the irrational fear of being without one's mobile phone or being unable to use it.",
+          "blank_slot": "Nomophobia is a recent condition caused by mobile phone overuse.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Nomophobia is a recent condition caused by mobile phone overuse.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4454,16 +4468,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "This condition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives.",
+          "left_context": "This condition can cause anxiety and distress, and it highlights the profound impact mobile devices have on our lives.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Paragraph 4.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Paragraph 4"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5357,18 +5374,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO2) into the atmosphere.",
           "left_context": "One of the primary causes of climate change is the burning of fossil fuels, such as coal, oil, and gas, which releases large amounts of carbon dioxide (CO2) into the atmosphere.",
           "blank_slot": "burning fossil fuels",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (A) \"burning fossil fuels\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"burning fossil fuels\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6073,18 +6090,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe.",
           "left_context": "Additionally, extreme weather events like hurricanes, droughts, and heatwaves are becoming more common and severe.",
           "blank_slot": "Extreme weather events are becoming more frequent due to climate change.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"Extreme weather events are becoming more frequent due to climate change.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Extreme weather events are becoming more frequent due to climate change.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6509,18 +6526,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "[III] The consequences of climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide.",
           "left_context": "[III] The consequences of climate change are widespread, impacting weather patterns, agricultural productivity, and health conditions worldwide.",
           "blank_slot": "Without significant reductions in emissions, climate change consequences could become",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Without significant reductions in emissions, climate change consequences could become\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Without significant reductions in emissions, climate change consequences could become\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6727,18 +6744,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.",
           "left_context": "[II] Scientists warn that unless greenhouse gas emissions are significantly reduced, the Earth's climate may experience irreversible damage.",
           "blank_slot": "The increase in greenhouse gases, driven by industrial growth, is causing significant",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"The increase in greenhouse gases, driven by industrial growth, is causing significant\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"The increase in greenhouse gases, driven by industrial growth, is causing significant\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6946,19 +6963,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SOARING HIGH WITH SPACE TOURISM",
-          "left_context": "SOARING HIGH WITH SPACE TOURISM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Have youever dreamed of",
           "blank_slot": "reaching",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "the stars and exploring the mysteries of outer",
+          "left_anchor_words": "youever dreamed of",
+          "right_anchor_words": "the stars and",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "dream of doing something: mơ ước làm việc gi",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"reaching\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"youever dreamed of\" (giới từ chốt) kết hợp chốt sau \"the stars and\" đòi hỏi dream of doing something: mơ ước làm việc gi (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"reaching\".",
+          "xray_pattern_display": "youever dreamed of ➔ [dream of doing something: mơ ước làm việc gi: reaching] ➔ the stars and"
         },
         "option_deep_analysis": {
           "A": {
@@ -7191,19 +7206,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SOARING HIGH WITH SPACE TOURISM",
-          "left_context": "SOARING HIGH WITH SPACE TOURISM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Advanced Spacecrafts:",
           "blank_slot": "Equipped",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "with the latest technology, our spacecrafts ensure safety",
+          "left_anchor_words": "Advanced Spacecrafts:",
+          "right_anchor_words": "with the latest",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Equipped\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Advanced Spacecrafts:\" (chốt ngữ cảnh trước) kết hợp chốt sau \"with the latest\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"Equipped\".",
+          "xray_pattern_display": "Advanced Spacecrafts: ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: Equipped] ➔ with the latest"
         },
         "option_deep_analysis": {
           "A": {
@@ -7411,19 +7424,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SOARING HIGH WITH SPACE TOURISM",
-          "left_context": "SOARING HIGH WITH SPACE TOURISM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "taken",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "significant steps to drastically minimize our substantial carbon footprint with our (33) systems.",
+          "left_anchor_words": "",
+          "right_anchor_words": "significant steps to",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"taken\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \"significant steps to\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"taken\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): taken] ➔ significant steps to"
         },
         "option_deep_analysis": {
           "A": {
@@ -7631,19 +7642,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Our innovative space tourism program offers an unforgettable journey, combining adventure, luxury, and cutting-edge technology.",
-          "left_context": "Our innovative space tourism program offers an unforgettable journey, combining adventure, luxury, and cutting-edge technology.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "(32) significant steps to drastically minimize our substantial carbon footprint with our",
           "blank_slot": "highly innovative propulsion",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "systems.",
+          "left_anchor_words": "footprint with our",
+          "right_anchor_words": "systems",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"highly innovative propulsion\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"footprint with our\" (mạo từ / hạn định) kết hợp chốt sau \"systems\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (A) \"highly innovative propulsion\".",
+          "xray_pattern_display": "footprint with our ➔ [Cấu tạo từ & Từ loại (Word Form): highly innovative propulsion] ➔ systems"
         },
         "option_deep_analysis": {
           "A": {
@@ -7875,19 +7884,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SOARING HIGH WITH SPACE TOURISM",
-          "left_context": "SOARING HIGH WITH SPACE TOURISM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Expert Training: All participants receive",
           "blank_slot": "comprehensive",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "training to prepare for an unforgettable",
+          "left_anchor_words": "All participants receive",
+          "right_anchor_words": "training to prepare",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"comprehensive\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"All participants receive\" (chốt ngữ cảnh trước) kết hợp chốt sau \"training to prepare\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"comprehensive\".",
+          "xray_pattern_display": "All participants receive ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): comprehensive] ➔ training to prepare"
         },
         "option_deep_analysis": {
           "A": {
@@ -8146,19 +8153,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SOARING HIGH WITH SPACE TOURISM",
-          "left_context": "SOARING HIGH WITH SPACE TOURISM",
+          "xray_mode": "cloze_syntax",
+          "left_context": "prepared to take",
           "blank_slot": "on",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "—__—stthe challenges of space exploration.",
+          "left_anchor_words": "prepared to take",
+          "right_anchor_words": "—__—stthe challenges of",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"on\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"prepared to take\" (chốt ngữ cảnh trước) kết hợp chốt sau \"—__—stthe challenges of\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (A) \"on\".",
+          "xray_pattern_display": "prepared to take ➔ [Giới từ & Cụm giới từ (Prepositions): on] ➔ —__—stthe challenges of"
         },
         "option_deep_analysis": {
           "A": {
@@ -8687,8 +8692,8 @@
             {
               "label": "a",
               "role": "Nối tiếp 4",
-              "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (a)"
+              "connector_clue": "Chuyển ý tương phản (However/But)",
+              "preview": "I am also proud to speak a language that has a long history. Although my country used to be invaded by other countries, the language…"
             },
             {
               "label": "e",

@@ -4047,9 +4047,9 @@
           "right_anchor_words": ", must rethink",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "ĐỘNG TỪ CHÍNH SAU",
-          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (`whose + N`)",
-          "causal_bridge_vi": "Chốt trước \"on these prototypes,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", must rethink\" đòi hỏi Mệnh đề quan hệ sở hữu (`whose + N`) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"whose designs prioritize both aerodynamic lift and safe fuel storage\".",
-          "xray_pattern_display": "on these prototypes, ➔ [Mệnh đề quan hệ sở hữu (`whose + N`): whose designs prioritize both aerodynamic lift and safe fuel storage] ➔ , must rethink"
+          "required_grammatical_role": "Mệnh đề quan hệ sở hữu (whose + N)",
+          "causal_bridge_vi": "Chốt trước \"on these prototypes,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", must rethink\" đòi hỏi Mệnh đề quan hệ sở hữu (whose + N) (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"whose designs prioritize both aerodynamic lift and safe fuel storage\".",
+          "xray_pattern_display": "on these prototypes, ➔ [Mệnh đề quan hệ sở hữu (whose + N): whose designs prioritize both aerodynamic lift and safe fuel storage] ➔ , must rethink"
         },
         "option_deep_analysis": {
           "A": {
@@ -5750,18 +5750,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Painting rooftops with high-reflectance white coatings can bounce back up to 80 percent of incoming solar radiation, cutting indoor temperatures by several degrees without consuming electricity.",
           "left_context": "Painting rooftops with high-reflectance white coatings can bounce back up to 80 percent of incoming solar radiation, cutting indoor temperatures by several degrees without consuming electricity.",
           "blank_slot": "High-reflectance white roof coatings can deflect up to 80 percent of solar radiation.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"High-reflectance white roof coatings can deflect up to 80 percent of solar radiation.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"High-reflectance white roof coatings can deflect up to 80 percent of solar radiation.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5942,18 +5942,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Urban climatologists call this phenomenon the \"urban heat island\" effect, in which densely built cities trap far more thermal energy than nearby rural landscapes.",
           "left_context": "Urban climatologists call this phenomenon the \"urban heat island\" effect, in which densely built cities trap far more thermal energy than nearby rural landscapes.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6159,18 +6159,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Meanwhile, soaring afternoon temperatures trigger surges in air-conditioning use, which not only strains electrical grids toward blackouts but also vents additional waste heat directly into city streets, creating a vicious cycle.",
           "left_context": "Meanwhile, soaring afternoon temperatures trigger surges in air-conditioning use, which not only strains electrical grids toward blackouts but also vents additional waste heat directly into city streets, creating a vicious cycle.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Định vị đoạn văn (Paragraph Location)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6385,7 +6385,7 @@
           "right_context": "Before the spread of streetlamps and domestic electricity, many pre-industrial societies routinely practiced \"biphasic\" sleep, dividing the night into two distinct segments separated by an hour of quiet wakefulness.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
-          "required_grammatical_role": "Chèn câu vào đoạn văn (`[I–IV]`)",
+          "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",
           "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (C)"
         },
@@ -7524,18 +7524,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "On the contrary, sleep neuroscientists stress that total restorative sleep—including deep slow-wave and REM cycles—remains indispensable for memory consolidation, emotional regulation, and immune defense.",
           "left_context": "On the contrary, sleep neuroscientists stress that total restorative sleep—including deep slow-wave and REM cycles—remains indispensable for memory consolidation, emotional regulation, and immune defense.",
           "blank_slot": "Deep slow-wave and REM sleep cycles are vital for memory consolidation and immune defense.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết — Thông tin ĐÚNG (TRUE)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Deep slow-wave and REM sleep cycles are vital for memory consolidation and immune defense.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"Deep slow-wave and REM sleep cycles are vital for memory consolidation and immune defense.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7904,18 +7904,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "On the contrary, sleep neuroscientists stress that total restorative sleep—including deep slow-wave and REM cycles—remains indispensable for memory consolidation, emotional regulation, and immune defense.",
           "left_context": "On the contrary, sleep neuroscientists stress that total restorative sleep—including deep slow-wave and REM cycles—remains indispensable for memory consolidation, emotional regulation, and immune defense.",
           "blank_slot": "Worrying excessively about a brief midnight awakening can itself make returning to sleep harder than the awakening alone.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Suy luận (Inference)",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Worrying excessively about a brief midnight awakening can itself make returning to slee…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Worrying excessively about a brief midnight awakening can itself make returning to slee…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8094,18 +8094,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "By dimming artificial screens before bed, respecting natural circadian cues, and releasing panic over occasional midnight awakenings, people can cultivate calmer, healthier nights in an always-on world.",
           "left_context": "By dimming artificial screens before bed, respecting natural circadian cues, and releasing panic over occasional midnight awakenings, people can cultivate calmer, healthier nights in an always-on world.",
           "blank_slot": "Although modern society treats uninterrupted eight-hour sleep as the only norm, historical biphasic sleep shows that human rest is adaptable, and healthier nights come from respecting circadian cues without panicking over brief awakenings.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tóm tắt toàn bài (Passage Summary)",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (A) \"Although modern society treats uninterrupted eight-hour sleep as the only norm, histori…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"Although modern society treats uninterrupted eight-hour sleep as the only norm, histori…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

@@ -2182,7 +2182,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "When you join Home Revolution, you’ll be inspired to share ideas, exchange resources, and uplift",
           "blank_slot": "others",
-          "right_context": "on their journey toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a growing network (12) ________ change makers 🌱 Take the First Step Today Whether you're a homeowner, renter, or student, there’s an amount of change you can make starting right now.",
+          "right_context": "on their journey toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a…",
           "left_anchor_words": "resources, and uplift",
           "right_anchor_words": "on their journey",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
@@ -2450,7 +2450,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "When you join Home Revolution, you’ll be inspired to share ideas, exchange resources, and uplift (9) ________ on their journey toward greener living. 💡 What You’ll Gain Reduce your",
           "blank_slot": "bills",
-          "right_context": "by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a growing network (12) ________ change makers 🌱 Take the First Step Today Whether you're a homeowner, renter, or student, there’s an amount of change you can make starting right now.",
+          "right_context": "by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a growing network (12) ________ change makers 🌱 Take the First Step Today Whether…",
           "left_anchor_words": "Gain Reduce your",
           "right_anchor_words": "by a noticeable",
           "left_badge": "MẠO TỪ / HẠN ĐỊNH",
@@ -2692,9 +2692,9 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "When you join Home Revolution, you’ll be inspired to share ideas, exchange resources, and uplift (9) ________ on their journey toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out",
+          "left_context": "…you’ll be inspired to share ideas, exchange resources, and uplift (9) ________ on their journey toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out",
           "blank_slot": "simple eco-friendly upgrades",
-          "right_context": "Discover practical ways to save time, space, and energy Be part of a growing network (12) ________ change makers 🌱 Take the First Step Today Whether you're a homeowner, renter, or student, there’s an amount of change you can make starting right now.",
+          "right_context": "Discover practical ways to save time, space, and energy Be part of a growing network (12) ________ change makers 🌱 Take the First Step Today Whether you're a homeowner, renter, or student, there’s an amount of change…",
           "left_anchor_words": "to carry out",
           "right_anchor_words": "Discover practical ways",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
@@ -2910,7 +2910,7 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "When you join Home Revolution, you’ll be inspired to share ideas, exchange resources, and uplift (9) ________ on their journey toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a growing network",
+          "left_context": "…toward greener living. 💡 What You’ll Gain Reduce your (10) ________ by a noticeable amount of money Learn to carry out (11) ________ Discover practical ways to save time, space, and energy Be part of a growing network",
           "blank_slot": "of",
           "right_context": "change makers 🌱 Take the First Step Today Whether you're a homeowner, renter, or student, there’s an amount of change you can make starting right now.",
           "left_anchor_words": "a growing network",
@@ -4672,16 +4672,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "In our hyper-connected society, these devices have evolved far beyond simple communication tools; they are our cameras, our navigation systems, our banks, our primary source of news, and our portal to social networks.",
           "blank_slot": "This central role makes being without a phone feel like being cut off from a vital part of one's life and identity",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". The symptoms of this modern anxiety are varied but familiar to many.",
+          "left_anchor_words": "to social networks.",
+          "right_anchor_words": ". The symptoms",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"This central role makes being without a phone feel like being cut off from a vital part of one's life and identity\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: This central role makes being without a phone feel like being cut off from a vital part of one's life and identity] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"to social networks.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". The symptoms\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"This central role makes being without a phone feel like being cut off from a vital part of one's life and identity\".",
+          "xray_pattern_display": "to social networks. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: This central role makes being without a phone feel like being cut off from a vital part of one's life and identity] ➔ . The symptoms"
         },
         "option_deep_analysis": {
           "A": {
@@ -5104,16 +5104,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "A good starting point is to designate phone-free times and zones, such as during family meals or in the bedroom at night.",
           "blank_slot": "Trying to leave the phone at home for short, low-risk trips can help build confidence",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Furthermore, rediscovering offline activities, like reading a physical book, engaging in a sport, or simply having an uninterrupted conversation, can remind us that life and connection exist beyond the screen.",
+          "left_anchor_words": "bedroom at night.",
+          "right_anchor_words": ". Furthermore, rediscovering",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Trying to leave the phone at home for short, low-risk trips can help build confidence\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Trying to leave the phone at home for short, low-risk trips can help build confidence] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"bedroom at night.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Furthermore, rediscovering\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Trying to leave the phone at home for short, low-risk trips can help build confidence\".",
+          "xray_pattern_display": "bedroom at night. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Trying to leave the phone at home for short, low-risk trips can help build confidence] ➔ . Furthermore, rediscovering"
         },
         "option_deep_analysis": {
           "A": {
@@ -6020,18 +6020,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": "significant",
           "evidence_sentence_en": "In her proclamation, she said \"this severe weather could cause significant damage to public and private property and poses a danger to the health and safety of the people of Alabama, including potential disruption of essential utility systems, personal injury and loss of life.\" The proclamation means the state National Guard will be on alert and could be activated.",
           "left_context": "In her proclamation, she said \"this severe weather could cause",
           "blank_slot": "significant",
           "right_context": "damage to public and private property and poses a danger to the health and safety of the people of Alabama, including potential disruption of essential utility systems, personal injury and loss of life.\" The proclamation means the state National Guard will be on alert and could be activated.",
-          "left_anchor_words": "Đoạn 4 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "left_anchor_words": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Từ vựng trái nghĩa theo ngữ cảnh bài đọc",
-          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 4 (điểm chốt: \"significant\") ➔ Đối chiếu cho thấy đáp án (D) \"minor\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (D)"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"significant\") ➔ Đối chiếu cho thấy đáp án (D) \"minor\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6707,18 +6707,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Forecasters expect the thunderstorms to swamp the South and move toward the East Coast on Saturday night into Sunday.",
           "left_context": "Forecasters expect the thunderstorms to swamp the South and move toward the East Coast on Saturday night into Sunday.",
           "blank_slot": "The South is expected to experience thunderstorms before the East Coast.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "TRUE/ NOT TRUE/ NOT MENTIONED",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"The South is expected to experience thunderstorms before the East Coast.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"The South is expected to experience thunderstorms before the East Coast.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6927,18 +6927,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In Alabama, Governor Kay Ivey issued a state of emergency on Friday, extending into Sunday.",
           "left_context": "In Alabama, Governor Kay Ivey issued a state of emergency on Friday, extending into Sunday.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7172,18 +7172,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "The tornado risk was expected to continue into the weekend in a slew of states including Mississippi, Louisiana and Alabama.",
           "left_context": "The tornado risk was expected to continue into the weekend in a slew of states including Mississippi, Louisiana and Alabama.",
           "blank_slot": "Paragraph 1",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tìm đoạn chứa thông tin",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Paragraph 1\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7415,18 +7415,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "[I] Healthcare is fast becoming a do-it-yourself project for patients.",
           "left_context": "[I] Healthcare is fast becoming a do-it-yourself project for patients.",
           "blank_slot": "challenges like a scarcity of doctors and longer appointment waits.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu thông tin chi tiết",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"challenges like a scarcity of doctors and longer appointment waits.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"challenges like a scarcity of doctors and longer appointment waits.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7851,18 +7851,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "[III] In today’s fast-evolving healthcare landscape, AI and other new technologies and services are emerging to help patients find and act on medical information.",
           "left_context": "[III] In today’s fast-evolving healthcare landscape, AI and other new technologies and services are emerging to help patients find and act on medical information.",
           "blank_slot": "Receiving medical prescriptions from AI chatbots.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Tìm thông tin không có trong đoạn",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Receiving medical prescriptions from AI chatbots.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Receiving medical prescriptions from AI chatbots.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8788,18 +8788,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "There are also reliability concerns surrounding some at-home tests, and data privacy risks associated with wearables and chatbots that have access to sensitive medical information.",
           "left_context": "There are also reliability concerns surrounding some at-home tests, and data privacy risks associated with wearables and chatbots that have access to sensitive medical information.",
           "blank_slot": "is a concern due to wearables and chatbots accessing private medical information",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu thông tin chi tiết",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"is a concern due to wearables and chatbots accessing private medical information\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"is a concern due to wearables and chatbots accessing private medical information\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9009,8 +9009,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
-          "evidence_sentence_en": "THE RISE OF DIY HEALTHCARE",
-          "left_context": "THE RISE OF DIY HEALTHCARE",
+          "evidence_sentence_en": "[I] Healthcare is fast becoming a do-it-yourself project for patients.",
+          "left_context": "[I] Healthcare is fast becoming a do-it-yourself project for patients.",
           "blank_slot": "While beneficial, patient-led healthcare also presents potential challenges and risks.",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
@@ -9229,10 +9229,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "THE RISE OF DIY HEALTHCARE",
-          "left_context": "THE RISE OF DIY HEALTHCARE",
+          "evidence_sentence_en": "[IV] Lab testing companies have been expanding the range of tests they offer directly to consumers, making it easier for patients to identify conditions ranging from blood disorders to sexually transmitted diseases at h",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "Lab testing companies have been expanding the range of tests they offer directly to consumers, making it easier for patients to identify conditions ranging from blood disorders to sexually transmitted diseases at h",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Chèn câu",
@@ -9444,18 +9444,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
-          "evidence_sentence_en": "THE RISE OF DIY HEALTHCARE",
-          "left_context": "THE RISE OF DIY HEALTHCARE",
+          "evidence_sentence_en": "The DIY health trend brings risks, such as relying on diagnostic and treatment information that hasn’t been reviewed by a clinician, says Dr. Tom Delbanco, a professor at Harvard Medical School.",
+          "left_context": "The DIY health trend brings risks, such as relying on diagnostic and treatment information that hasn’t been reviewed by a clinician, says Dr. Tom Delbanco, a professor at Harvard Medical School.",
           "blank_slot": "The rise of DIY healthcare, driven by doctor shortages and technology, offers benefits like better outcomes but also presents risks.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Tóm tắt bài đọc",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"The rise of DIY healthcare, driven by doctor shortages and technology, offers benefits …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"The rise of DIY healthcare, driven by doctor shortages and technology, offers benefits …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

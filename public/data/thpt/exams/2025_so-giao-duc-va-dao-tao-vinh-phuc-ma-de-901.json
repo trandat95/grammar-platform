@@ -2721,7 +2721,7 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(a) I hope you're doing well! I just got back from an amazing trip to Viet Nam and had to tell you about it.",
           "blank_slot": "a → e → c → d → b",
-          "right_context": "(b) Câu (b)",
+          "right_context": "(b) If you ever get the chance to visit Viet Nam, you should go! I’d love for us to travel together someday.",
           "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
           "right_anchor_words": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
@@ -2754,7 +2754,7 @@
               "label": "b",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (b)"
+              "preview": "If you ever get the chance to visit Viet Nam, you should go! I’d love for us to travel together someday."
             }
           ],
           "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (C): a → e → c → d → b.",
@@ -3486,16 +3486,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Make a Difference with Conservation Volunteers Australia Conservation Volunteers Australia (CVA) is a leading organization",
           "blank_slot": "dedicated",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "to preserving and restoring the environment through community-driven volunteer projects.",
+          "left_anchor_words": "a leading organization",
+          "right_anchor_words": "to preserving and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): dedicated.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: dedicated"
+          "causal_bridge_vi": "Chốt trước \"a leading organization\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to preserving and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"dedicated\".",
+          "xray_pattern_display": "a leading organization ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): dedicated] ➔ to preserving and"
         },
         "option_deep_analysis": {
           "A": {
@@ -3703,16 +3704,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With a focus",
           "blank_slot": "on",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "practical conservation efforts, CVA offers a variety of opportunities for individuals (16) ________ a positive impact, whether it’s through habitat restoration, tree planting, or wildlife conservation.",
+          "left_anchor_words": "With a focus",
+          "right_anchor_words": "practical conservation efforts",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): on.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: on"
+          "causal_bridge_vi": "Chốt trước \"With a focus\" (chốt ngữ cảnh trước) kết hợp chốt sau \"practical conservation efforts\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"on\".",
+          "xray_pattern_display": "With a focus ➔ [Giới từ & Cụm giới từ (Prepositions): on] ➔ practical conservation efforts"
         },
         "option_deep_analysis": {
           "A": {
@@ -3920,16 +3922,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With a focus (15) ________ practical conservation efforts, CVA offers a variety of opportunities for individuals",
           "blank_slot": "to make",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "a positive impact, whether it’s through habitat restoration, tree planting, or wildlife conservation.",
+          "left_anchor_words": "opportunities for individuals",
+          "right_anchor_words": "a positive impact",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): to make.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: to make"
+          "causal_bridge_vi": "Chốt trước \"opportunities for individuals\" (chốt ngữ cảnh trước) kết hợp chốt sau \"a positive impact\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"to make\".",
+          "xray_pattern_display": "opportunities for individuals ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to make] ➔ a positive impact"
         },
         "option_deep_analysis": {
           "A": {
@@ -4155,16 +4158,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "ial programs in diverse locations, or youth-focused initiatives like the Green Army, which provides young people with hands-on training in",
           "blank_slot": "conservation",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "Getting involved with CVA is simple. By visiting their official website, Conservation Volunteers Australia, you can browse current projects",
+          "left_anchor_words": "hands-on training in",
+          "right_anchor_words": "Getting involved with",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): conservation.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: conservation"
+          "causal_bridge_vi": "Chốt trước \"hands-on training in\" (giới từ chốt) kết hợp chốt sau \"Getting involved with\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"conservation\".",
+          "xray_pattern_display": "hands-on training in ➔ [Cấu tạo từ & Từ loại (Word Form): conservation] ➔ Getting involved with"
         },
         "option_deep_analysis": {
           "A": {
@@ -4435,16 +4439,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Many programs include education or training sessions to",
           "blank_slot": "ensure",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "volunteers are well-prepared.",
+          "left_anchor_words": "training sessions to",
+          "right_anchor_words": "volunteers are well-prepared",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): ensure.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: ensure"
+          "causal_bridge_vi": "Chốt trước \"training sessions to\" (sau \"to\") kết hợp chốt sau \"volunteers are well-prepared\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"ensure\".",
+          "xray_pattern_display": "training sessions to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): ensure] ➔ volunteers are well-prepared"
         },
         "option_deep_analysis": {
           "A": {
@@ -4672,16 +4677,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "unique natural heritage",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "",
+          "right_anchor_words": "",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): unique natural heritage.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: unique natural heritage"
+          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"unique natural heritage\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): unique natural heritage] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7178,19 +7184,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "These advancements have enabled healthcare providers to store, retrieve, and analyze patient information more effectively.",
-          "left_context": "These advancements have enabled healthcare providers to store, retrieve, and analyze patient information more effectively.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Various devices and software systems, such as digital health records and diagnostic tools,",
           "blank_slot": "are used by hospitals to monitor, store, and evaluate extensive medical information",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "and diagnostic tools,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"are used by hospitals to monitor, store, and evaluate extensive medical information\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"and diagnostic tools,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"are used by hospitals to monitor, store, and evaluate extensive medical information\".",
+          "xray_pattern_display": "and diagnostic tools, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): are used by hospitals to monitor, store, and evaluate extensive medical information] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7396,19 +7400,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In recent years, technology has rapidly transformed the healthcare industry.",
-          "left_context": "In recent years, technology has rapidly transformed the healthcare industry.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "For instance, artificial intelligence systems can scan thousands of medical records,",
           "blank_slot": "and identify patterns that help diagnose diseases accurately and swiftly",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "of medical records,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"and identify patterns that help diagnose diseases accurately and swiftly\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"of medical records,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"and identify patterns that help diagnose diseases accurately and swiftly\".",
+          "xray_pattern_display": "of medical records, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): and identify patterns that help diagnose diseases accurately and swiftly] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -7614,19 +7616,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "This technology is particularly useful for people in remote areas, as it saves time and reduces travel costs.",
-          "left_context": "This technology is particularly useful for people in remote areas, as it saves time and reduces travel costs.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "s about data security and patient privacy. Telemedicine is another significant development, allowing patients to consult doctors remotely.",
           "blank_slot": "Virtual consultations give patients access to specialists without travel or waiting time",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". This technology is particularly useful for people in remote areas, as it saves time and reduces travel costs. During the COVID-19 pandemic",
+          "left_anchor_words": "consult doctors remotely.",
+          "right_anchor_words": ". This technology",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Virtual consultations give patients access to specialists without travel or waiting time\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"consult doctors remotely.\" (trạng từ) kết hợp chốt sau \". This technology\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Virtual consultations give patients access to specialists without travel or waiting time\".",
+          "xray_pattern_display": "consult doctors remotely. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Virtual consultations give patients access to specialists without travel or waiting time] ➔ . This technology"
         },
         "option_deep_analysis": {
           "A": {
@@ -7832,19 +7832,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "During the COVID-19 pandemic, telemedicine became essential for healthcare systems globally, helping to reduce patient overcrowding.",
-          "left_context": "During the COVID-19 pandemic, telemedicine became essential for healthcare systems globally, helping to reduce patient overcrowding.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "costs. During the COVID-19 pandemic, telemedicine became essential for healthcare systems globally, helping to reduce patient overcrowding.",
           "blank_slot": "Telemedicine has ensured healthcare access, especially during high-demand time",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". Telemedicine will likely continue to play an important role in healthcare delivery even after the pandemic. While technology can enhance",
+          "left_anchor_words": "reduce patient overcrowding.",
+          "right_anchor_words": ". Telemedicine will",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Telemedicine has ensured healthcare access, especially during high-demand time\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"reduce patient overcrowding.\" (động từ / phân từ) kết hợp chốt sau \". Telemedicine will\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Telemedicine has ensured healthcare access, especially during high-demand time\".",
+          "xray_pattern_display": "reduce patient overcrowding. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Telemedicine has ensured healthcare access, especially during high-demand time] ➔ . Telemedicine will"
         },
         "option_deep_analysis": {
           "A": {
@@ -8050,19 +8048,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In recent years, technology has rapidly transformed the healthcare industry.",
-          "left_context": "In recent years, technology has rapidly transformed the healthcare industry.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "While technology can enhance healthcare quality,",
           "blank_slot": "the role of technology must be carefully balanced with personal patient interactions",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "enhance healthcare quality,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"the role of technology must be carefully balanced with personal patient interactions\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"enhance healthcare quality,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"the role of technology must be carefully balanced with personal patient interactions\".",
+          "xray_pattern_display": "enhance healthcare quality, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): the role of technology must be carefully balanced with personal patient interactions] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8270,19 +8266,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Heritage sites tell a",
           "blank_slot": "number",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "of stories about our ancestors and show how they lived.",
+          "left_anchor_words": "sites tell a",
+          "right_anchor_words": "of stories about",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"number\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"sites tell a\" (mạo từ / hạn định) kết hợp chốt sau \"of stories about\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"number\".",
+          "xray_pattern_display": "sites tell a ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): number] ➔ of stories about"
         },
         "option_deep_analysis": {
           "A": {
@@ -8490,19 +8484,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "In addition",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ", they are symbols of our cultural pride.",
+          "left_anchor_words": "",
+          "right_anchor_words": ", they are",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"In addition\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "kết hợp chốt sau \", they are\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"In addition\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): In addition] ➔ , they are"
         },
         "option_deep_analysis": {
           "A": {
@@ -8735,19 +8727,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "valuable",
           "blank_slot": "lessons",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "for understanding our roots and heritage.",
+          "left_anchor_words": "valuable",
+          "right_anchor_words": "for understanding our",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"lessons\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"valuable\" (chốt ngữ cảnh trước) kết hợp chốt sau \"for understanding our\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"lessons\".",
+          "xray_pattern_display": "valuable ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): lessons] ➔ for understanding our"
         },
         "option_deep_analysis": {
           "A": {
@@ -8981,19 +8971,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Learn and Share:",
           "blank_slot": "Find out",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "+ | about local heritage sites.",
+          "left_anchor_words": "Learn and Share:",
+          "right_anchor_words": "+ | about",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Find out\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"Learn and Share:\" (chốt ngữ cảnh trước) kết hợp chốt sau \"+ | about\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Find out\".",
+          "xray_pattern_display": "Learn and Share: ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Find out] ➔ + | about"
         },
         "option_deep_analysis": {
           "A": {
@@ -9220,19 +9208,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This practice helps minimize damage and ensures the",
           "blank_slot": "preservation",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "and ensures the",
+          "right_anchor_words": "",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"preservation\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"and ensures the\" (mạo từ / hạn định) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"preservation\".",
+          "xray_pattern_display": "and ensures the ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): preservation] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -9460,19 +9446,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Preserve Vietnam's Cultural Heritage",
-          "left_context": "Preserve Vietnam's Cultural Heritage",
+          "xray_mode": "cloze_syntax",
+          "left_context": "awareness and inspires",
           "blank_slot": "others",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "left_anchor_words": "awareness and inspires",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"awareness and inspires\" (chốt ngữ cảnh trước) đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"others\".",
+          "xray_pattern_display": "awareness and inspires ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

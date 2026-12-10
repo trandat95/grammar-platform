@@ -4925,16 +4925,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "This economic pressure prevents many farmers from making the essential transition to organic methods.",
           "blank_slot": "Insufficient funding remains a major barrier to achieving system changes",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". If governments don't give more financial support, the gap between environmental goals and farming reality will continue to widen.",
+          "left_anchor_words": "to organic methods.",
+          "right_anchor_words": ". If governments",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Insufficient funding remains a major barrier to achieving system changes\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Insufficient funding remains a major barrier to achieving system changes] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"to organic methods.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". If governments\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Insufficient funding remains a major barrier to achieving system changes\".",
+          "xray_pattern_display": "to organic methods. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: Insufficient funding remains a major barrier to achieving system changes] ➔ . If governments"
         },
         "option_deep_analysis": {
           "A": {

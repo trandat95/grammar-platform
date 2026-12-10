@@ -1910,18 +1910,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "The primary reason for urbanization is the search for better economic opportunities.",
           "left_context": "The primary reason for urbanization is the search for better economic opportunities.",
           "blank_slot": "Urbanization is driven by economic opportunities and improved services but causes",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (D) \"Urbanization is driven by economic opportunities and improved services but causes\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Urbanization is driven by economic opportunities and improved services but causes\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2130,18 +2130,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "These policies aim to manage urban expansion in a way that minimizes environmental impact and promotes a higher quality of life.",
           "left_context": "These policies aim to manage urban expansion in a way that minimizes environmental impact and promotes a higher quality of life.",
           "blank_slot": "Need for environmental policies",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"Need for environmental policies\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Need for environmental policies\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2837,18 +2837,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "By focusing on sustainable infrastructure, green spaces, and efficient resource management, smart growth policies attempt to address the downsides of urbanization while still supporting economic",
           "left_context": "By focusing on sustainable infrastructure, green spaces, and efficient resource management, smart growth policies attempt to address the downsides of urbanization while still supporting economic",
           "blank_slot": "They focus on green spaces and infrastructure to manage urbanization sustainably.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"They focus on green spaces and infrastructure to manage urbanization sustainably.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"They focus on green spaces and infrastructure to manage urbanization sustainably.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3055,18 +3055,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Balancing urban growth with sustainable practices remains a critical issue for many cities worldwide.",
           "left_context": "Balancing urban growth with sustainable practices remains a critical issue for many cities worldwide.",
           "blank_slot": "Managing urban growth sustainably is a challenge many cities currently face.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"Managing urban growth sustainably is a challenge many cities currently face.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Managing urban growth sustainably is a challenge many cities currently face.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3930,23 +3930,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Mother Teresa, who is remembered as a remarkable humanitarian,",
+          "blank_slot": "began her mission with a focus on serving the needy",
+          "right_context": ".",
+          "left_anchor_words": "a remarkable humanitarian,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (C): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"a remarkable humanitarian,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"began her mission with a focus on serving the needy\".",
+          "xray_pattern_display": "a remarkable humanitarian, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): began her mission with a focus on serving the needy] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -4152,16 +4146,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Missionaries of Charity, a religious congregation",
           "blank_slot": "that was aimed at alleviating poverty through compassionate care",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "a religious congregation",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): that was aimed at alleviating poverty through compassionate care.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: that was aimed at alleviating poverty through compassionate care"
+          "causal_bridge_vi": "Chốt trước \"a religious congregation\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"that was aimed at alleviating poverty through compassionate care\".",
+          "xray_pattern_display": "a religious congregation ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that was aimed at alleviating poverty through compassionate care] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -4367,16 +4362,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Mother Teresa believed that her mission was to care for “the poorest of the poor.”",
           "blank_slot": "Her organization grew to help those in need worldwide.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "of the poor.”",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Her organization grew to help those in need worldwide..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Her organization grew to help those in need worldwide."
+          "causal_bridge_vi": "Chốt trước \"of the poor.”\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Her organization grew to help those in need worldwide.\".",
+          "xray_pattern_display": "of the poor.” ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Her organization grew to help those in need worldwide.] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -4582,23 +4578,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "and dignity for all individuals. She often said that each person she helped was “Jesus in disguise,” reflecting her deep faith and empathy.",
+          "blank_slot": "Her life became a testament to compassion and dedication.",
+          "right_context": "Today, the work she began has spread worldwide, impacting countless lives. It (21) ________ , serving as a source of encouragement for those",
+          "left_anchor_words": "faith and empathy.",
+          "right_anchor_words": "Today, the work",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"faith and empathy.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"Today, the work\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Her life became a testament to compassion and dedication.\".",
+          "xray_pattern_display": "faith and empathy. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Her life became a testament to compassion and dedication.] ➔ Today, the work"
         },
         "option_deep_analysis": {
           "A": {
@@ -4804,16 +4794,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It",
           "blank_slot": "continues to inspire people worldwide with its impact and vision",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ", serving as a source of encouragement for those who seek to make a positive impact and reminding us of the",
+          "left_anchor_words": "It",
+          "right_anchor_words": ", serving as",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): continues to inspire people worldwide with its impact and vision.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: continues to inspire people worldwide with its impact and vision"
+          "causal_bridge_vi": "Chốt trước \"It\" (chốt ngữ cảnh trước) kết hợp chốt sau \", serving as\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"continues to inspire people worldwide with its impact and vision\".",
+          "xray_pattern_display": "It ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): continues to inspire people worldwide with its impact and vision] ➔ , serving as"
         },
         "option_deep_analysis": {
           "A": {
@@ -7334,7 +7325,7 @@
               "label": "e",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "preview": "In recent years, popular destinations have seen a significant increase in visitors, leading to a vibrant atmosphere filled with cult…"
             },
             {
               "label": "b",
@@ -8031,18 +8022,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Moreover, learning a second language can delay the onset of age-related cognitive decline, such as dementia and Alzheimer’s disease.",
           "left_context": "Moreover, learning a second language can delay the onset of age-related cognitive decline, such as dementia and Alzheimer’s disease.",
           "blank_slot": "Speaking more than one language can delay cognitive decline.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"Speaking more than one language can delay cognitive decline.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"Speaking more than one language can delay cognitive decline.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8469,18 +8460,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Bilingualism not only improves memory and concentration but also increases cognitive flexibility, allowing individuals to switch between tasks more efficiently In fact,",
           "left_context": "Bilingualism not only improves memory and concentration but also increases cognitive flexibility, allowing individuals to switch between tasks more efficiently In fact,",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8985,18 +8976,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In addition to cognitive and social benefits, mastering a second language can open up a wealth of professional opportunities.",
           "left_context": "In addition to cognitive and social benefits, mastering a second language can open up a wealth of professional opportunities.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 4\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9448,18 +9439,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "With dedication, patience, and the right learning strategies, anyone can successfully acquire a second language and enjoy the many",
           "left_context": "With dedication, patience, and the right learning strategies, anyone can successfully acquire a second language and enjoy the many",
           "blank_slot": "Helping to acquire new job skills",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (B) \"Helping to acquire new job skills\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (B) \"Helping to acquire new job skills\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {

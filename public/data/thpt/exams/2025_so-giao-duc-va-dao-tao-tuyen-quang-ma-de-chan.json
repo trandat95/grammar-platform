@@ -281,8 +281,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "\"Who will be my partner?",
+          "left_context": "\"Who will be my partner?",
           "blank_slot": "really",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -543,18 +543,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "If you want to (5) ________ strong study habits and do group projects, check out their academic profiles.",
+          "left_context": "If you want to (5) ________ strong study habits and do group projects, check out their academic profiles.",
           "blank_slot": "new study session",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"new study session\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"new study session\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -766,8 +766,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "\"Who will be my partner?",
+          "left_context": "\"Who will be my partner?",
           "blank_slot": "named",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -986,8 +986,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "\"Who will be my partner?",
+          "left_context": "\"Who will be my partner?",
           "blank_slot": "for",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -1206,8 +1206,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "\"Who will be my partner?",
+          "left_context": "\"Who will be my partner?",
           "blank_slot": "build",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -1426,8 +1426,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DISCOVERING NEW FRIENDS IN CLASS",
-          "left_context": "DISCOVERING NEW FRIENDS IN CLASS",
+          "evidence_sentence_en": "\"Who will be my partner?",
+          "left_context": "\"Who will be my partner?",
           "blank_slot": "to share",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -2978,16 +2978,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Mother Teresa, one of the most admired figures of the 20th century,",
           "blank_slot": "was globally respected for her steadfast compassion",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "for her unwavering dedication to the poor and suffering.",
+          "left_anchor_words": "the 20th century,",
+          "right_anchor_words": "for her unwavering",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): was globally respected for her steadfast compassion.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: was globally respected for her steadfast compassion"
+          "causal_bridge_vi": "Chốt trước \"the 20th century,\" (chốt ngữ cảnh trước) kết hợp chốt sau \"for her unwavering\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"was globally respected for her steadfast compassion\".",
+          "xray_pattern_display": "the 20th century, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): was globally respected for her steadfast compassion] ➔ for her unwavering"
         },
         "option_deep_analysis": {
           "A": {
@@ -3193,23 +3194,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The Missionaries of Charity,",
+          "blank_slot": "which was a global symbol of kindness and care",
+          "right_context": ". became known worldwide for their humanitarian efforts.",
+          "left_anchor_words": "Missionaries of Charity,",
+          "right_anchor_words": ". became known",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"Missionaries of Charity,\" (chốt ngữ cảnh trước) kết hợp chốt sau \". became known\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"which was a global symbol of kindness and care\".",
+          "xray_pattern_display": "Missionaries of Charity, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): which was a global symbol of kindness and care] ➔ . became known"
         },
         "option_deep_analysis": {
           "A": {
@@ -3415,16 +3410,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Her work reminded the world",
           "blank_slot": "that charity and love can transform even the bleakest situations",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "reminded the world",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): that charity and love can transform even the bleakest situations.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: that charity and love can transform even the bleakest situations"
+          "causal_bridge_vi": "Chốt trước \"reminded the world\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"that charity and love can transform even the bleakest situations\".",
+          "xray_pattern_display": "reminded the world ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that charity and love can transform even the bleakest situations] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -3630,23 +3626,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Her legacy",
+          "blank_slot": "has continued to inspire generations to make a difference",
+          "right_context": ", Stimulating countless people across the globe.",
+          "left_anchor_words": "Her legacy",
+          "right_anchor_words": ", Stimulating countless",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"Her legacy\" (chốt ngữ cảnh trước) kết hợp chốt sau \", Stimulating countless\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"has continued to inspire generations to make a difference\".",
+          "xray_pattern_display": "Her legacy ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): has continued to inspire generations to make a difference] ➔ , Stimulating countless"
         },
         "option_deep_analysis": {
           "A": {
@@ -3852,16 +3842,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Having dedicated her life to service, her impact is remembered today",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "",
+          "right_anchor_words": "",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Having dedicated her life to service, her impact is remembered today.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Having dedicated her life to service, her impact is remembered today"
+          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Having dedicated her life to service, her impact is remembered today\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Having dedicated her life to service, her impact is remembered today] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -4073,8 +4064,8 @@
           "paragraph_ref": "Đoạn 5",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "ses or glacial periods.",
-          "left_context": "ses or glacial periods.",
+          "evidence_sentence_en": "<u>The major problem is that the planet appears to be warming up.</u> which is causing widespread concern.",
+          "left_context": "<u>The major problem is that the planet appears to be warming up.</u> which is causing widespread concern.",
           "blank_slot": "D",
           "right_context": "",
           "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
@@ -4563,8 +4554,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": null,
-          "evidence_sentence_en": "For example, there have been sev: rhhte se:",
-          "left_context": "For example, there have been sev: rhhte se:",
+          "evidence_sentence_en": "These climatic changes, however, were a far crv from the modem ones in that they occurred gradually and, as far as we know, naturally.",
+          "left_context": "These climatic changes, however, were a far crv from the modem ones in that they occurred gradually and, as far as we know, naturally.",
           "blank_slot": "gases",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Quy chiếu đại từ về danh từ phía trước",
@@ -4780,18 +4771,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Rising global temperatures could give rise to such ecological disasters as extremely high increases in the incidence of floods, droughts and storms.",
           "left_context": "Rising global temperatures could give rise to such ecological disasters as extremely high increases in the incidence of floods, droughts and storms.",
           "blank_slot": "storms",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"storms\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"storms\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5001,8 +4992,8 @@
           "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 6",
           "target_phrase": null,
-          "evidence_sentence_en": "Furthermore, the rate of change is becoming alarmingly rapid.",
-          "left_context": "Furthermore, the rate of change is becoming alarmingly rapid.",
+          "evidence_sentence_en": "It is thought that this unusual warming of the Earth has been caused by so-called greenhouse",
+          "left_context": "It is thought that this unusual warming of the Earth has been caused by so-called greenhouse",
           "blank_slot": "Planting more forests can contribute to fighting against climate change.",
           "right_context": "",
           "left_anchor_words": "Đoạn 6 · Tóm tắt ý chính Đoạn 6",
@@ -5250,8 +5241,8 @@
           "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": null,
-          "evidence_sentence_en": "These climatic changes, however, were a far crv from the modem ones in that they occurred gradually and, as far as we know, naturally.",
-          "left_context": "These climatic changes, however, were a far crv from the modem ones in that they occurred gradually and, as far as we know, naturally.",
+          "evidence_sentence_en": "It is thought that this unusual warming of the Earth has been caused by so-called greenhouse",
+          "left_context": "It is thought that this unusual warming of the Earth has been caused by so-called greenhouse",
           "blank_slot": "modest",
           "right_context": "",
           "left_anchor_words": "Đoạn 6 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
@@ -5496,18 +5487,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years.",
           "left_context": "According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years.",
           "blank_slot": "Agriculture could be indirectly affected by the global temperature rises.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Agriculture could be indirectly affected by the global temperature rises.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Agriculture could be indirectly affected by the global temperature rises.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5932,18 +5923,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years.",
           "left_context": "According to some experts, this warming process, known as global warming, is occurring at a rate unprecedented in the last 10,000 years.",
           "blank_slot": "The most industrialized countries are mainly responsible for global warming.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (D) \"The most industrialized countries are mainly responsible for global warming.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"The most industrialized countries are mainly responsible for global warming.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8277,19 +8268,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Volunteering opens doors to new experiences, helping you connect with",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "while making a real impact.",
+          "left_anchor_words": "you connect with",
+          "right_anchor_words": "while making a",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"others\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"you connect with\" (giới từ chốt) kết hợp chốt sau \"while making a\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (D) \"others\".",
+          "xray_pattern_display": "you connect with ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ while making a"
         },
         "option_deep_analysis": {
           "A": {
@@ -8497,19 +8486,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It's a meaningful way to",
           "blank_slot": "reach out",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "to people who are in need, making a positive difference for yourself and those around you.",
+          "left_anchor_words": "meaningful way to",
+          "right_anchor_words": "to people who",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"reach out\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"meaningful way to\" (sau \"to\") kết hợp chốt sau \"to people who\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"reach out\".",
+          "xray_pattern_display": "meaningful way to ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): reach out] ➔ to people who"
         },
         "option_deep_analysis": {
           "A": {
@@ -8741,19 +8728,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Be part of our",
           "blank_slot": "mission",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "to restore beauty to local parks and streets.",
+          "left_anchor_words": "part of our",
+          "right_anchor_words": "to restore beauty",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"mission\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"part of our\" (mạo từ / hạn định) kết hợp chốt sau \"to restore beauty\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"mission\".",
+          "xray_pattern_display": "part of our ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): mission] ➔ to restore beauty"
         },
         "option_deep_analysis": {
           "A": {
@@ -8987,19 +8972,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "lderly Care Visits yone can enjoy and feel proud of. Spend time with seniors in care facilities, sharing stories and listening to theirs.",
           "blank_slot": "Owing to",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "these small acts of companionship, their days become brighter and more joyful. Your presence can (39) their spirits and bring them comfort",
+          "left_anchor_words": "listening to theirs.",
+          "right_anchor_words": "these small acts",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Owing to\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"listening to theirs.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"these small acts\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"Owing to\".",
+          "xray_pattern_display": "listening to theirs. ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): Owing to] ➔ these small acts"
         },
         "option_deep_analysis": {
           "A": {
@@ -9232,19 +9215,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "elevate",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "their spirits and bring them comfort when they need it most.",
+          "left_anchor_words": "",
+          "right_anchor_words": "their spirits and",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"elevate\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"their spirits and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"elevate\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): elevate] ➔ their spirits and"
         },
         "option_deep_analysis": {
           "A": {
@@ -9502,19 +9483,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
-          "left_context": "MAKE A DIFFERENCE - VOLUNTEER WITH US!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "guidance",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "can be the spark that motivates a young mind to aim higher and achieve more.",
+          "left_anchor_words": "",
+          "right_anchor_words": "can be the",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"guidance\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \"can be the\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"guidance\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): guidance] ➔ can be the"
         },
         "option_deep_analysis": {
           "A": {

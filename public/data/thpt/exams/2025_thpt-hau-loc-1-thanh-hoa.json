@@ -2992,16 +2992,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Harry Potter reboot movie brings a fresh take to the",
           "blank_slot": "iconic",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "— story we all love.",
+          "left_anchor_words": "take to the",
+          "right_anchor_words": "— story we",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): iconic.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: iconic"
+          "causal_bridge_vi": "Chốt trước \"take to the\" (mạo từ / hạn định) kết hợp chốt sau \"— story we\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"iconic\".",
+          "xray_pattern_display": "take to the ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): iconic] ➔ — story we"
         },
         "option_deep_analysis": {
           "A": {
@@ -3254,16 +3255,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With new faces and magical",
           "blank_slot": "scenes",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ", it's a chance to see (14) ________ world of wizards like never before!",
+          "left_anchor_words": "faces and magical",
+          "right_anchor_words": ", it's a",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): scenes.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: scenes"
+          "causal_bridge_vi": "Chốt trước \"faces and magical\" (chốt ngữ cảnh trước) kết hợp chốt sau \", it's a\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"scenes\".",
+          "xray_pattern_display": "faces and magical ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): scenes] ➔ , it's a"
         },
         "option_deep_analysis": {
           "A": {
@@ -3491,16 +3493,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "With new faces and magical (13) ________ , it's a chance to see",
           "blank_slot": "another",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "world of wizards like never before!",
+          "left_anchor_words": "chance to see",
+          "right_anchor_words": "world of wizards",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): another.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: another"
+          "causal_bridge_vi": "Chốt trước \"chance to see\" (chốt ngữ cảnh trước) kết hợp chốt sau \"world of wizards\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"another\".",
+          "xray_pattern_display": "chance to see ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): another] ➔ world of wizards"
         },
         "option_deep_analysis": {
           "A": {
@@ -3708,16 +3711,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Breathtaking New Scenes -",
           "blank_slot": "Dive into",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "newly expanded locations and fresh character",
+          "left_anchor_words": "New Scenes -",
+          "right_anchor_words": "newly expanded locations",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Dive into.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Dive into"
+          "causal_bridge_vi": "Chốt trước \"New Scenes -\" (chốt ngữ cảnh trước) kết hợp chốt sau \"newly expanded locations\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Dive into\".",
+          "xray_pattern_display": "New Scenes - ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Dive into] ➔ newly expanded locations"
         },
         "option_deep_analysis": {
           "A": {
@@ -3925,16 +3929,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e Fresh Talent and Passionate Cast- With a",
           "blank_slot": "blend",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "— of new and familiar faces, our cast brings a powerful energy to each role, from Harry's courage to Hermione's wisdom and Ron's loyalty.",
+          "left_anchor_words": "Cast- With a",
+          "right_anchor_words": "— of new",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): blend.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: blend"
+          "causal_bridge_vi": "Chốt trước \"Cast- With a\" (mạo từ / hạn định) kết hợp chốt sau \"— of new\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"blend\".",
+          "xray_pattern_display": "Cast- With a ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): blend] ➔ — of new"
         },
         "option_deep_analysis": {
           "A": {
@@ -4142,16 +4147,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "e A Movie for All Generations -",
           "blank_slot": "Regardless of",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "whether you grew up with the books or are new to the magic, this movie invites fans of all ages to experience the wonder anew.",
+          "left_anchor_words": "All Generations -",
+          "right_anchor_words": "whether you grew",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Regardless of.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Regardless of"
+          "causal_bridge_vi": "Chốt trước \"All Generations -\" (chốt ngữ cảnh trước) kết hợp chốt sau \"whether you grew\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Regardless of\".",
+          "xray_pattern_display": "All Generations - ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Regardless of] ➔ whether you grew"
         },
         "option_deep_analysis": {
           "A": {
@@ -6222,19 +6228,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Living with your parents as an adult can be a unique and, at times, challenging experience.",
-          "left_context": "Living with your parents as an adult can be a unique and, at times, challenging experience.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "One of the first things",
           "blank_slot": "you realize is that privacy becomes a luxury",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "the first things",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"you realize is that privacy becomes a luxury\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"the first things\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"you realize is that privacy becomes a luxury\".",
+          "xray_pattern_display": "the first things ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): you realize is that privacy becomes a luxury] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -6440,19 +6444,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Whether it's helping with chores or keeping your room tidy, you might feel like a teenager again.",
-          "left_context": "Whether it's helping with chores or keeping your room tidy, you might feel like a teenager again.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "Although the constant check-ins may sometimes feel like a burden",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "; but it's also a sign of their love and concern.",
+          "left_anchor_words": "",
+          "right_anchor_words": "; but it's",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Although the constant check-ins may sometimes feel like a burden\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "kết hợp chốt sau \"; but it's\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Although the constant check-ins may sometimes feel like a burden\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Although the constant check-ins may sometimes feel like a burden] ➔ ; but it's"
         },
         "option_deep_analysis": {
           "A": {
@@ -6658,19 +6660,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "They'll ask where you're going, when you'll be back, or why you need to stay out",
-          "left_context": "They'll ask where you're going, when you'll be back, or why you need to stay out",
+          "xray_mode": "cloze_syntax",
+          "left_context": "While it's convenient to have meals prepared or laundry done without asking,",
           "blank_slot": "you're often expected to follow their house rules",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "done without asking,",
+          "right_anchor_words": ".",
+          "left_badge": "ĐỘNG TỪ / PHÂN TỪ",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"you're often expected to follow their house rules\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"done without asking,\" (động từ / phân từ) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"you're often expected to follow their house rules\".",
+          "xray_pattern_display": "done without asking, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): you're often expected to follow their house rules] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -6876,19 +6876,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Living with your parents as an adult can be a unique and, at times, challenging experience.",
-          "left_context": "Living with your parents as an adult can be a unique and, at times, challenging experience.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "t it also strengthens your bond in unexpected ways. On the bright side, living with your parents can save a significant amount of money.",
           "blank_slot": "Rent-free living allows you to focus on building your career or saving for future goals",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": ". You also enjoy the comfort of home-cooked meals and the emotional support that only family can provide. While it's not always easy, the ex",
+          "left_anchor_words": "amount of money.",
+          "right_anchor_words": ". You also",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"Rent-free living allows you to focus on building your career or saving for future goals\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"amount of money.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". You also\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"Rent-free living allows you to focus on building your career or saving for future goals\".",
+          "xray_pattern_display": "amount of money. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Rent-free living allows you to focus on building your career or saving for future goals] ➔ . You also"
         },
         "option_deep_analysis": {
           "A": {
@@ -7094,19 +7092,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Another reality of living with parents is the lack of complete independence.",
-          "left_context": "Another reality of living with parents is the lack of complete independence.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It's a phase of life that",
           "blank_slot": "teaches you to appreciate family while preparing for independence",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "left_anchor_words": "of life that",
+          "right_anchor_words": "",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"teaches you to appreciate family while preparing for independence\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"of life that\" (mạo từ / hạn định) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"teaches you to appreciate family while preparing for independence\".",
+          "xray_pattern_display": "of life that ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): teaches you to appreciate family while preparing for independence] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7318,10 +7314,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[II] This follows with a deep silent day of self-meditation and spiritual cleansing (IID).",
-          "left_context": "[II] This follows with a deep silent day of self-meditation and spiritual cleansing (IID).",
+          "evidence_sentence_en": "[IV] The preparation for Nyepi starts days in_advance, with the execution of various colored and meaningful rituals. The most interesting include an Ogoh-Ogoh parade where huge and artistic statues, which represent evil",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
+          "right_context": "The preparation for Nyepi starts days in_advance, with the execution of various colored and meaningful rituals. The most interesting include an Ogoh-Ogoh parade where huge and artistic statues, which represent evil",
           "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",

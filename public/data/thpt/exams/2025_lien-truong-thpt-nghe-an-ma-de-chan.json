@@ -3028,16 +3028,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Whether you’re a beginner seeking a new",
           "blank_slot": "challenge",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "or an experienced adventurer!",
+          "left_anchor_words": "seeking a new",
+          "right_anchor_words": "or an experienced",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): challenge.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: challenge"
+          "causal_bridge_vi": "Chốt trước \"seeking a new\" (chốt ngữ cảnh trước) kết hợp chốt sau \"or an experienced\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"challenge\".",
+          "xray_pattern_display": "seeking a new ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): challenge] ➔ or an experienced"
         },
         "option_deep_analysis": {
           "A": {
@@ -3271,16 +3272,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "gravitate toward water sports, while",
           "blank_slot": "others",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "enjoy rock climbing and trekking.",
+          "left_anchor_words": "water sports, while",
+          "right_anchor_words": "enjoy rock climbing",
+          "left_badge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): others.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: others"
+          "causal_bridge_vi": "Chốt trước \"water sports, while\" (liên từ / đại từ qh) kết hợp chốt sau \"enjoy rock climbing\" đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (B) \"others\".",
+          "xray_pattern_display": "water sports, while ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): others] ➔ enjoy rock climbing"
         },
         "option_deep_analysis": {
           "A": {
@@ -3488,16 +3490,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We'll",
           "blank_slot": "set off",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "We'll",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): set off.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: set off"
+          "causal_bridge_vi": "Chốt trước \"We'll\" (chốt ngữ cảnh trước) đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"set off\".",
+          "xray_pattern_display": "We'll ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): set off] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -3729,16 +3732,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "In case of bad weather, we'll organize a(n)",
           "blank_slot": "alternative",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "indoor activity to ensure the fun doesn’t stop.",
+          "left_anchor_words": "we'll organize a(n)",
+          "right_anchor_words": "indoor activity to",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): alternative.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: alternative"
+          "causal_bridge_vi": "Chốt trước \"we'll organize a(n)\" (chốt ngữ cảnh trước) kết hợp chốt sau \"indoor activity to\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"alternative\".",
+          "xray_pattern_display": "we'll organize a(n) ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): alternative] ➔ indoor activity to"
         },
         "option_deep_analysis": {
           "A": {
@@ -3991,16 +3995,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Adventure",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "isn’t not just about the destination; it’s about the memories you create along the way.",
+          "left_anchor_words": "",
+          "right_anchor_words": "isn’t not just",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Adventure.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Adventure"
+          "causal_bridge_vi": "kết hợp chốt sau \"isn’t not just\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"Adventure\".",
+          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): Adventure] ➔ isn’t not just"
         },
         "option_deep_analysis": {
           "A": {
@@ -4228,16 +4233,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "(16) ________ isn’t not just about the destination; it’s about the memories you create along the way.",
           "blank_slot": "Thanks to",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": "proper planning, our events are both safe and enjoyable for everyone.",
+          "left_anchor_words": "along the way.",
+          "right_anchor_words": "proper planning, our",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Thanks to.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Thanks to"
+          "causal_bridge_vi": "Chốt trước \"along the way.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"proper planning, our\" đòi hỏi Liên từ & Từ nối câu (Conjunctions & Linking Words) (Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V) ➔ Chọn (A) \"Thanks to\".",
+          "xray_pattern_display": "along the way. ➔ [Liên từ & Từ nối câu (Conjunctions & Linking Words): Thanks to] ➔ proper planning, our"
         },
         "option_deep_analysis": {
           "A": {
@@ -5094,16 +5100,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "One of the most remarkable features of autonomous vehicles is their ability to communicate with each other and their surroundings.",
           "blank_slot": "They use vehicle-to-vehicle communication systems",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". decisions, enhancing safety and efficiency on the road.",
+          "left_anchor_words": "and their surroundings.",
+          "right_anchor_words": ". decisions, enhancing",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"They use vehicle-to-vehicle communication systems\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): They use vehicle-to-vehicle communication systems] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"and their surroundings.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". decisions, enhancing\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"They use vehicle-to-vehicle communication systems\".",
+          "xray_pattern_display": "and their surroundings. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): They use vehicle-to-vehicle communication systems] ➔ . decisions, enhancing"
         },
         "option_deep_analysis": {
           "A": {
@@ -5775,10 +5781,10 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": "overwhelmed",
-          "evidence_sentence_en": "Others may feel overwhelmed by",
-          "left_context": "Others may feel",
+          "evidence_sentence_en": "A critical element of self-organized learning is curiosity.",
+          "left_context": "A critical element of self-organized learning is curiosity.",
           "blank_slot": "overwhelmed",
-          "right_context": "by",
+          "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -7874,18 +7880,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "sheet to indicate the best answer to each of the following questions from 31 to 40.",
-          "left_context": "sheet to indicate the best answer to each of the following questions from 31 to 40.",
+          "evidence_sentence_en": "[IV] The term \"content creator\" has gained traction in the 21st century, particularly with the creation of platforms like YouTube, TikTok, and Instagram. These platforms provide users with tools to create, edit, and sha",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
+          "right_context": "The term \"content creator\" has gained traction in the 21st century, particularly with the creation of platforms like YouTube, TikTok, and Instagram. These platforms provide users with tools to create, edit, and sha",
+          "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 1 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (A) \"[IV]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [IV]] ➔ (A)"
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 3 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (A) \"[IV]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [IV]] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

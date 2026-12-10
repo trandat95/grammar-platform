@@ -4429,16 +4429,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "One such creation is Apollo, a highly advanced robot designed for social interaction.",
           "blank_slot": "who aims to redefine human-robot relationships",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Apollo made her first public appearance in 2020, showcasing her ability to converse and express emotions.",
+          "left_anchor_words": "for social interaction.",
+          "right_anchor_words": ". Apollo made",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"who aims to redefine human-robot relationships\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): who aims to redefine human-robot relationships] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"for social interaction.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Apollo made\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"who aims to redefine human-robot relationships\".",
+          "xray_pattern_display": "for social interaction. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): who aims to redefine human-robot relationships] ➔ . Apollo made"
         },
         "option_deep_analysis": {
           "A": {
@@ -5293,16 +5293,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "As humanoid robots like Apollo become more integrated into society.",
           "blank_slot": "they may change the landscape of communication in the future",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". They hold the potential to transform the way we interact with technology and each other.",
+          "left_anchor_words": "integrated into society.",
+          "right_anchor_words": ". They hold",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"they may change the landscape of communication in the future\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): they may change the landscape of communication in the future] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"integrated into society.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". They hold\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"they may change the landscape of communication in the future\".",
+          "xray_pattern_display": "integrated into society. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): they may change the landscape of communication in the future] ➔ . They hold"
         },
         "option_deep_analysis": {
           "A": {
@@ -5511,18 +5511,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "It was announced a few days after this gig that he would not be performing live anymore.",
           "left_context": "It was announced a few days after this gig that he would not be performing live anymore.",
           "blank_slot": "Performing live",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Performing live\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Performing live\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6169,18 +6169,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Despite this form of meditation typically being done in 20 minute increments, Avicit would sometimes spend full days meditating in an attempt to reach enlightenment faster.",
           "left_context": "Despite this form of meditation typically being done in 20 minute increments, Avicit would sometimes spend full days meditating in an attempt to reach enlightenment faster.",
           "blank_slot": "wanted to rush his meditation progress.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (D) \"wanted to rush his meditation progress.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"wanted to rush his meditation progress.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6387,18 +6387,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Avicii chose to not perform so that he could focus on bettering his mental health.",
           "left_context": "Avicii chose to not perform so that he could focus on bettering his mental health.",
           "blank_slot": "He was focusing on his mental health.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"He was focusing on his mental health.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"He was focusing on his mental health.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6607,18 +6607,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Avicii chose to not perform so that he could focus on bettering his mental health.",
           "left_context": "Avicii chose to not perform so that he could focus on bettering his mental health.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6850,18 +6850,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "While continuing to suppress the anxiety and depression that he frequently felt, Avicii also started to become disinterested in his music career.",
           "left_context": "While continuing to suppress the anxiety and depression that he frequently felt, Avicii also started to become disinterested in his music career.",
           "blank_slot": "He frequently questioned his perception of reality.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"He frequently questioned his perception of reality.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"He frequently questioned his perception of reality.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7068,18 +7068,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "Despite appearing to have new-found stability, Avici still struggled to deal with his mental health issues.",
           "left_context": "Despite appearing to have new-found stability, Avici still struggled to deal with his mental health issues.",
           "blank_slot": "He still faced challenges despite some improvements.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"He still faced challenges despite some improvements.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"He still faced challenges despite some improvements.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7291,8 +7291,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
           "target_phrase": "[III]",
-          "evidence_sentence_en": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
-          "left_context": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
+          "evidence_sentence_en": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
+          "left_context": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "blank_slot": "[III]",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
@@ -7728,18 +7728,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "[IV] If anyone picked up their phone, that person would have to pay the whole bill.",
           "left_context": "[IV] If anyone picked up their phone, that person would have to pay the whole bill.",
           "blank_slot": "phone",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"phone\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"phone\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7949,8 +7949,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
-          "left_context": "DEPENDENCE ON TECHNOLOGY: TIME FOR CHANGE!",
+          "evidence_sentence_en": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
+          "left_context": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "blank_slot": "people were glued to their phones",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -8167,8 +8167,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính Đoạn 3",
           "target_phrase": null,
-          "evidence_sentence_en": "The necessity for action like this highlights a major problem in today's society: our inability to disconnect from technology.",
-          "left_context": "The necessity for action like this highlights a major problem in today's society: our inability to disconnect from technology.",
+          "evidence_sentence_en": "A less drastic solution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
+          "left_context": "A less drastic solution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
           "blank_slot": "Banning electronic devices during family meals helps improve communication and connection.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
@@ -8652,18 +8652,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Some people drop their smartphones into a box the moment they arrive home, which gives them the chance to interact with the people they live with.",
           "left_context": "Some people drop their smartphones into a box the moment they arrive home, which gives them the chance to interact with the people they live with.",
           "blank_slot": "People choose not to use their phones at home so that they can talk to other members.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"People choose not to use their phones at home so that they can talk to other members.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"People choose not to use their phones at home so that they can talk to other members.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9141,18 +9141,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
           "evidence_sentence_en": "With technology out of the room, a line has been drawn between daytime and sleep time, which enables us to switch off ourselves and drift off to sleep.",
           "left_context": "With technology out of the room, a line has been drawn between daytime and sleep time, which enables us to switch off ourselves and drift off to sleep.",
           "blank_slot": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "left_anchor_words": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (A) \"Removing devices from the bedroom helps distinguish between waking hours and rest.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"Removing devices from the bedroom helps distinguish between waking hours and rest.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9359,18 +9359,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "A less drastic solution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
           "left_context": "A less drastic solution is to ban electronic devices at certain times of day when the whole family is likely to be together, for example at meal times.",
           "blank_slot": "While technology offers benefits. it can disrupt family life, necessitating limits on its use during shared times.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 3 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"While technology offers benefits. it can disrupt family life, necessitating limits on i…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"While technology offers benefits. it can disrupt family life, necessitating limits on i…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tóm tắt ý chính toàn bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {

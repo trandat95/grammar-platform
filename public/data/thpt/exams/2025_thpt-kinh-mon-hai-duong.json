@@ -5252,16 +5252,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Through fundraising and collaboration, students learned how (21)",
           "blank_slot": "Teachers do more than share knowledge",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". entire communities grow and succeed) ation truly opens the door to a better future.",
+          "left_anchor_words": "students learned how",
+          "right_anchor_words": ". entire communities",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Teachers do more than share knowledge\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Teachers do more than share knowledge] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"students learned how\" (chốt ngữ cảnh trước) kết hợp chốt sau \". entire communities\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Teachers do more than share knowledge\".",
+          "xray_pattern_display": "students learned how ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Teachers do more than share knowledge] ➔ . entire communities"
         },
         "option_deep_analysis": {
           "A": {
@@ -5689,8 +5689,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "This reflects the relative ease of accessing iPhones",
-          "left_context": "This reflects the relative ease of accessing iPhones",
+          "evidence_sentence_en": "In Vietnam, an average worker needs to save 53 days’ wages to buy an iPhone 16 Pro, priced at 28.99 million VND, while in Switzerland, the same phone costs just four days' earnings.",
+          "left_context": "In Vietnam, an average worker needs to save 53 days’ wages to buy an iPhone 16 Pro, priced at 28.99 million VND, while in Switzerland, the same phone costs just four days' earnings.",
           "blank_slot": "The level of government support for people buying iPhones.",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
@@ -6179,10 +6179,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "that",
-          "evidence_sentence_en": "Apple has crafted a brand that symbolizes",
-          "left_context": "Apple has crafted a brand",
+          "evidence_sentence_en": "A year ago, the U.S. launch of the iPhone 15 offered a glimpse into consumer habits at an Apple Store",
+          "left_context": "A year ago, the U.S. launch of the iPhone 15 offered a glimpse into consumer habits at an Apple Store",
           "blank_slot": "that",
-          "right_context": "symbolizes",
+          "right_context": "",
           "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -7567,18 +7567,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
           "evidence_sentence_en": "In response, the Vietnamese government has launched a comprehensive recovery plan to aid affected communities and rebuild the economy.",
           "left_context": "In response, the Vietnamese government has launched a comprehensive recovery plan to aid affected communities and rebuild the economy.",
           "blank_slot": "Vietnam's government has chosen not to give financial support.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+          "left_anchor_words": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"Vietnam's government has chosen not to give financial support.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
+          "causal_bridge_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"Vietnam's government has chosen not to give financial support.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Loại trừ 3 chi tiết ĐÚNG có trong bài] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -8931,18 +8931,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
           "target_phrase": null,
           "evidence_sentence_en": "In response, the Vietnamese government has launched a comprehensive recovery plan to aid affected communities and rebuild the economy.",
           "left_context": "In response, the Vietnamese government has launched a comprehensive recovery plan to aid affected communities and rebuild the economy.",
           "blank_slot": "It works to provide both immediate help and future solutions.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+          "left_anchor_words": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"It works to provide both immediate help and future solutions.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (C) \"It works to provide both immediate help and future solutions.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -9367,18 +9367,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
+          "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tóm tắt ý chính toàn bài",
           "target_phrase": null,
           "evidence_sentence_en": "[II] As the strongest storm in the South China Sea in 30 years and the most severe to hit Vietnam in 70 years, itreached super typhoon status with wind gusts of up to level 17.",
           "left_context": "[II] As the strongest storm in the South China Sea in 30 years and the most severe to hit Vietnam in 70 years, itreached super typhoon status with wind gusts of up to level 17.",
           "blank_slot": "Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,",
           "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+          "left_anchor_words": "Đoạn 1 · Tóm tắt ý chính toàn bài",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tóm tắt ý chính toàn bài] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {

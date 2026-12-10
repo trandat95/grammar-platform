@@ -1656,10 +1656,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "These",
-          "evidence_sentence_en": "These include reducing waste,",
-          "left_context": "",
+          "evidence_sentence_en": "to indicate the best answer to each of the following Questions.",
+          "left_context": "to indicate the best answer to each of the following Questions.",
           "blank_slot": "These",
-          "right_context": "include reducing waste,",
+          "right_context": "",
           "left_anchor_words": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -1891,18 +1891,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "target_phrase": "degradation",
           "evidence_sentence_en": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
           "left_context": "In a world grappling with climate change and environmental",
           "blank_slot": "degradation",
           "right_context": ", green living has emerged as a vital approach to ensure sustainability.",
-          "left_anchor_words": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "left_anchor_words": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"degradation\") ➔ Đối chiếu cho thấy đáp án (B) \"improvement\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (B)"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 2 (điểm chốt: \"degradation\") ➔ Đối chiếu cho thấy đáp án (B) \"improvement\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2134,8 +2134,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "GREEN LIVING: A PATH TO A SUSTAINABLE FUTURE",
-          "left_context": "GREEN LIVING: A PATH TO A SUSTAINABLE FUTURE",
+          "evidence_sentence_en": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
+          "left_context": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
           "blank_slot": "Paragraph 4",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
@@ -2377,8 +2377,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
-          "left_context": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
+          "evidence_sentence_en": "minimize harm to the environment while promoting a healthy lifestyle.",
+          "left_context": "minimize harm to the environment while promoting a healthy lifestyle.",
           "blank_slot": "Eating more plants can reduce harm caused by food production.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -2594,18 +2594,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Moreover, individuals can conserve energy by switching to energy-efficient appliances, unplugging devices when not in use, and maximizing natural light in their homes.",
           "left_context": "Moreover, individuals can conserve energy by switching to energy-efficient appliances, unplugging devices when not in use, and maximizing natural light in their homes.",
           "blank_slot": "Paragraph 2",
           "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 2\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"Paragraph 2\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -2837,18 +2837,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 9",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "These alternatives not only reduce greenhouse gas emissions but also lower energy costs",
-          "left_context": "These alternatives not only reduce greenhouse gas emissions but also lower energy costs",
+          "evidence_sentence_en": "conserving energy, and embracing renewable resources.",
+          "left_context": "conserving energy, and embracing renewable resources.",
           "blank_slot": "Renewable energy helps reduce greenhouse gas emissions.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 9 ➔ Đối chiếu cho thấy đáp án (B) \"Renewable energy helps reduce greenhouse gas emissions.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 9 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"Renewable energy helps reduce greenhouse gas emissions.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3060,8 +3060,8 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "GREEN LIVING: A PATH TO A SUSTAINABLE FUTURE",
-          "left_context": "GREEN LIVING: A PATH TO A SUSTAINABLE FUTURE",
+          "evidence_sentence_en": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
+          "left_context": "In a world grappling with climate change and environmental degradation, green living has emerged as a vital approach to ensure sustainability.",
           "blank_slot": "buying luxury cars",
           "right_context": "",
           "left_anchor_words": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
@@ -3305,10 +3305,10 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "target_phrase": "alternatives",
-          "evidence_sentence_en": "These alternatives not only reduce greenhouse gas emissions but also lower energy costs",
-          "left_context": "These",
+          "evidence_sentence_en": "minimize harm to the environment while promoting a healthy lifestyle.",
+          "left_context": "minimize harm to the environment while promoting a healthy lifestyle.",
           "blank_slot": "alternatives",
-          "right_context": "not only reduce greenhouse gas emissions but also lower energy costs",
+          "right_context": "",
           "left_anchor_words": "Đoạn 3 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -3545,16 +3545,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "(ID This diversity enriches societies, fostering creativity, innovation, and global understanding.",
+          "left_context": "(ID This diversity enriches societies, fostering creativity, innovation, and global understanding.",
           "blank_slot": "Diversity can enhance creativity in workplaces.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): Diversity can enhance creativity in workplaces..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Diversity can enhance creativity in workplaces."
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"Diversity can enhance creativity in workplaces.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3760,23 +3763,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Suy luận logic từ dữ kiện bài đọc",
+          "target_phrase": null,
+          "evidence_sentence_en": "[IV] However, living in a multicultural world also presents challenges, such as the need",
+          "left_context": "[IV] However, living in a multicultural world also presents challenges, such as the need",
+          "blank_slot": "Living in a multicultural world requires effort and understanding.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (A): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Suy luận logic từ dữ kiện bài đọc tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"Living in a multicultural world requires effort and understanding.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Suy luận logic từ dữ kiện bài đọc] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -3984,16 +3983,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "to balance cultural preservation with social integration.",
+          "left_context": "to balance cultural preservation with social integration.",
           "blank_slot": "teaching cultural awareness",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): teaching cultural awareness.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: teaching cultural awareness"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"teaching cultural awareness\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4225,16 +4227,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "fairness",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "target_phrase": "prejudice",
+          "evidence_sentence_en": "clashes, and prejudice can arise in multicultural settings.",
+          "left_context": "clashes, and",
+          "blank_slot": "prejudice",
+          "right_context": "can arise in multicultural settings.",
+          "left_anchor_words": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): fairness.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: fairness"
+          "causal_bridge_vi": "Tìm từ TRÁI NGHĨA trong ngữ cảnh tại Đoạn 3 (điểm chốt: \"prejudice\") ➔ Đối chiếu cho thấy đáp án (B) \"fairness\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Tìm từ TRÁI NGHĨA trong ngữ cảnh] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4466,16 +4471,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 2",
+          "reading_focus_vi": "Tóm tắt ý chính Đoạn 2",
+          "target_phrase": null,
+          "evidence_sentence_en": "to balance cultural preservation with social integration.",
+          "left_context": "to balance cultural preservation with social integration.",
           "blank_slot": "The benefits of cultural exchange in diverse societies",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+          "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): The benefits of cultural exchange in diverse societies.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: The benefits of cultural exchange in diverse societies"
+          "causal_bridge_vi": "Tóm tắt ý chính Đoạn 2 tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"The benefits of cultural exchange in diverse societies\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tóm tắt ý chính Đoạn 2] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4683,16 +4691,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "multiculturalism",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 5",
+          "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
+          "target_phrase": "it",
+          "evidence_sentence_en": "(ID It refers to the coexistence of diverse cultural, ethnic, and religious groups within a community.",
+          "left_context": "(ID",
+          "blank_slot": "It",
+          "right_context": "refers to the coexistence of diverse cultural, ethnic, and religious groups within a community.",
+          "left_anchor_words": "Đoạn 5 · Quy chiếu đại từ về danh từ phía trước",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): multiculturalism.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: multiculturalism"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 5 (điểm chốt: \"it\") ➔ Đối chiếu cho thấy đáp án (D) \"multiculturalism\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 5 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4898,16 +4909,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 3",
+          "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "target_phrase": null,
+          "evidence_sentence_en": "One significant advantage of multiculturalism is the opportunity for cultural exchange.",
+          "left_context": "One significant advantage of multiculturalism is the opportunity for cultural exchange.",
           "blank_slot": "Open communication and learning are key to overcoming cultural differences.",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): Open communication and learning are key to overcoming cultural differences..",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Open communication and learning are key to overcoming cultural differences."
+          "causal_bridge_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase) tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"Open communication and learning are key to overcoming cultural differences.\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 3 ➔ [Đối chiếu câu diễn đạt tương đương (Paraphrase)] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5113,16 +5127,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 10",
+          "reading_focus_vi": "Tóm tắt ý chính toàn bài",
+          "target_phrase": null,
+          "evidence_sentence_en": "While challenges exist, the benefits of multiculturalism far outweigh the difficulties, making it a vital component of a thriving modern society.",
+          "left_context": "While challenges exist, the benefits of multiculturalism far outweigh the difficulties, making it a vital component of a thriving modern society.",
           "blank_slot": "Despite the challenges it presents, multiculturalism ultimately enhances society by fostering",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 10 · Tóm tắt ý chính toàn bài",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): Despite the challenges it presents, multiculturalism ultimately enhances society by fostering.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Despite the challenges it presents, multiculturalism ultimately enhances society by fostering"
+          "causal_bridge_vi": "Tóm tắt ý chính toàn bài tại Đoạn 10 ➔ Đối chiếu cho thấy đáp án (B) \"Despite the challenges it presents, multiculturalism ultimately enhances society by fos…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 10 ➔ [Tóm tắt ý chính toàn bài] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5330,16 +5347,19 @@
           "T5_READING_FACT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
+          "target_phrase": null,
+          "evidence_sentence_en": "(@ In today's interconnected society, multiculturalism has become a defining feature of many countries.",
+          "left_context": "(@ In today's interconnected society, multiculturalism has become a defining feature of many countries.",
           "blank_slot": "(D",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+          "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): (D.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: (D"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"(D\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
         },
         "option_deep_analysis": {
           "A": {
@@ -5547,16 +5567,19 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "living together peacefully",
+          "xray_mode": "reading_evidence",
+          "paragraph_ref": "Đoạn 1",
+          "reading_focus_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "target_phrase": "coexistence of diverse cultural groups",
+          "evidence_sentence_en": "(ID It refers to the coexistence of diverse cultural, ethnic, and religious groups within a community.",
+          "left_context": "(ID It refers to the coexistence of diverse cultural, ethnic, and religious groups within a community.",
+          "blank_slot": "coexistence of diverse cultural groups",
           "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_anchor_words": "Đoạn 1 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+          "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): living together peacefully.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: living together peacefully"
+          "causal_bridge_vi": "Tìm từ ĐỒNG NGHĨA trong ngữ cảnh tại Đoạn 1 (điểm chốt: \"coexistence of diverse cultural groups\") ➔ Đối chiếu cho thấy đáp án (D) \"living together peacefully\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 1 ➔ [Tìm từ ĐỒNG NGHĨA trong ngữ cảnh] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6347,7 +6370,7 @@
               "label": "a",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (a)"
+              "preview": "To achieve this, I always set clear goals and create projects to accomplish each one at the beginning"
             },
             {
               "label": "c",
@@ -7116,19 +7139,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SHORT ART COURSES",
-          "left_context": "SHORT ART COURSES",
+          "xray_mode": "cloze_syntax",
+          "left_context": "watch, and instruction in how to draw your favourite characters - but your",
           "blank_slot": "imagination",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "is much more important than your drawing skills here!",
+          "left_anchor_words": "but your",
+          "right_anchor_words": "is much more",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "ĐỘNG TỪ CHÍNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"imagination\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"but your\" (mạo từ / hạn định) kết hợp chốt sau \"is much more\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"imagination\".",
+          "xray_pattern_display": "but your ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): imagination] ➔ is much more"
         },
         "option_deep_analysis": {
           "A": {
@@ -7381,19 +7402,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SHORT ART COURSES",
-          "left_context": "SHORT ART COURSES",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The course includes a visit",
           "blank_slot": "to",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "a cartoon museum.",
+          "left_anchor_words": "includes a visit",
+          "right_anchor_words": "a cartoon museum",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"to\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"includes a visit\" (chốt ngữ cảnh trước) kết hợp chốt sau \"a cartoon museum\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"to\".",
+          "xray_pattern_display": "includes a visit ➔ [Giới từ & Cụm giới từ (Prepositions): to] ➔ a cartoon museum"
         },
         "option_deep_analysis": {
           "A": {
@@ -7601,19 +7620,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SHORT ART COURSES",
-          "left_context": "SHORT ART COURSES",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Art Attack: You'll work on",
           "blank_slot": "developing",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "creative skills, like printing, photography, cartoons",
+          "left_anchor_words": "You'll work on",
+          "right_anchor_words": "creative skills, like",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"developing\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"You'll work on\" (giới từ chốt) kết hợp chốt sau \"creative skills, like\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (B) \"developing\".",
+          "xray_pattern_display": "You'll work on ➔ [Giới từ & Cụm giới từ (Prepositions): developing] ➔ creative skills, like"
         },
         "option_deep_analysis": {
           "A": {
@@ -7821,19 +7838,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SHORT ART COURSES",
-          "left_context": "SHORT ART COURSES",
+          "xray_mode": "cloze_syntax",
+          "left_context": "This course is great for anyone wanting to",
           "blank_slot": "take",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "these subjects at college.",
+          "left_anchor_words": "anyone wanting to",
+          "right_anchor_words": "these subjects at",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"take\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"anyone wanting to\" (sau \"to\") kết hợp chốt sau \"these subjects at\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"take\".",
+          "xray_pattern_display": "anyone wanting to ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): take] ➔ these subjects at"
         },
         "option_deep_analysis": {
           "A": {
@@ -8041,19 +8056,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "SHORT ART COURSES",
-          "left_context": "SHORT ART COURSES",
+          "xray_mode": "cloze_syntax",
+          "left_context": "We'll get you to draw live teenage models",
           "blank_slot": "wearing",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "designer fashions and sportswear so if you like designing fashion and think your future is in this area, then this course is for you!",
+          "left_anchor_words": "live teenage models",
+          "right_anchor_words": "designer fashions and",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"wearing\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"live teenage models\" (chốt ngữ cảnh trước) kết hợp chốt sau \"designer fashions and\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (A) \"wearing\".",
+          "xray_pattern_display": "live teenage models ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: wearing] ➔ designer fashions and"
         },
         "option_deep_analysis": {
           "A": {
@@ -8261,19 +8274,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Using printing inks and paints, we'll show you how to transfer a picture onto your T-shirt and create a special artwork that you can put on",
-          "left_context": "Using printing inks and paints, we'll show you how to transfer a picture onto your T-shirt and create a special artwork that you can put on",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Rainbow: Bring along a",
           "blank_slot": "clean white T-shirt",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "for this fun course!",
+          "left_anchor_words": "Bring along a",
+          "right_anchor_words": "for this fun",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (B) \"clean white T-shirt\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"Bring along a\" (mạo từ / hạn định) kết hợp chốt sau \"for this fun\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (B) \"clean white T-shirt\".",
+          "xray_pattern_display": "Bring along a ➔ [Cấu tạo từ & Từ loại (Word Form): clean white T-shirt] ➔ for this fun"
         },
         "option_deep_analysis": {
           "A": {
@@ -8479,19 +8490,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The bride is first dressed in a golden silk dress.",
-          "left_context": "The bride is first dressed in a golden silk dress.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "The ritual begins in the bride's parents’ home,",
           "blank_slot": "where friends and female relatives help the bride prepare for the ceremony",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": ".",
+          "left_anchor_words": "bride's parents’ home,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (B) \"where friends and female relatives help the bride prepare for the ceremony\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"bride's parents’ home,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"where friends and female relatives help the bride prepare for the ceremony\".",
+          "xray_pattern_display": "bride's parents’ home, ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: where friends and female relatives help the bride prepare for the ceremony] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8697,19 +8706,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The bride is first dressed in a golden silk dress.",
-          "left_context": "The bride is first dressed in a golden silk dress.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "house for the ceremony, her face",
           "blank_slot": "is wrapped in a golden silk veil",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ".",
+          "left_anchor_words": "ceremony, her face",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"is wrapped in a golden silk veil\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"ceremony, her face\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"is wrapped in a golden silk veil\".",
+          "xray_pattern_display": "ceremony, her face ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): is wrapped in a golden silk veil] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -8915,19 +8922,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Cultural rituals are an important part of the UNESCO list.",
-          "left_context": "Cultural rituals are an important part of the UNESCO list.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "oves her veil, ready to be married. The tradition has passed from one generation to the next, and marks the community's cultural identity.",
           "blank_slot": "Some of the cultural items on the list are dying out",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "Arab Emirates. The tradition was once widely practiced by communities of desert Bedouin women, and in need of protection. An example is Al S",
+          "left_anchor_words": "community's cultural identity.",
+          "right_anchor_words": "Arab Emirates",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (A) \"Some of the cultural items on the list are dying out\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"community's cultural identity.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"Arab Emirates\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Some of the cultural items on the list are dying out\".",
+          "xray_pattern_display": "community's cultural identity. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Some of the cultural items on the list are dying out] ➔ Arab Emirates"
         },
         "option_deep_analysis": {
           "A": {
@@ -9133,19 +9138,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "The tradition was once widely practiced by communities of desert Bedouin women, and in need of protection.",
-          "left_context": "The tradition was once widely practiced by communities of desert Bedouin women, and in need of protection.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "is Al Sadu-traditional weaving in the United However, many Bedouin have now moved to cities, and so the practice has begun to disappear.",
           "blank_slot": "Today, AI Sadu is mostly practiced by older women whose numbers are declining.",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "The main goal of UNESCO is to promote peace through respect for the world's varied cultures and common humanity. (40) . Cultural traditions",
+          "left_anchor_words": "begun to disappear.",
+          "right_anchor_words": "The main goal",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 7 ➔ Đối chiếu cho thấy đáp án (C) \"Today, AI Sadu is mostly practiced by older women whose numbers are declining.\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"begun to disappear.\" (chốt ngữ cảnh trước) kết hợp chốt sau \"The main goal\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"Today, AI Sadu is mostly practiced by older women whose numbers are declining.\".",
+          "xray_pattern_display": "begun to disappear. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Today, AI Sadu is mostly practiced by older women whose numbers are declining.] ➔ The main goal"
         },
         "option_deep_analysis": {
           "A": {
@@ -9351,19 +9354,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "UNESCO began to identify cultural traditions in 2008.",
-          "left_context": "UNESCO began to identify cultural traditions in 2008.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "begun to disappear. (39) The main goal of UNESCO is to promote peace through respect for the world's varied cultures and common humanity.",
           "blank_slot": "It hopes that by bringing attention to cultural traditions such as Al Sadu, they will be more likely to survive",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ". Cultural traditions are important to fight for, says Cécile Duvelle of UNESCO. \"The more gloalized the world becomes,\" she says, \"the more",
+          "left_anchor_words": "and common humanity.",
+          "right_anchor_words": ". Cultural traditions",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"It hopes that by bringing attention to cultural traditions such as Al Sadu, they will b…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"and common humanity.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Cultural traditions\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"It hopes that by bringing attention to cultural traditions such as Al Sadu, they will be more likely to survive\".",
+          "xray_pattern_display": "and common humanity. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): It hopes that by bringing attention to cultural traditions such as Al Sadu, they will be more likely to survive] ➔ . Cultural traditions"
         },
         "option_deep_analysis": {
           "A": {

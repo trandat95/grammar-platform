@@ -6274,18 +6274,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "blank_slot": "the alarming trend is largely driven by the accessibility of smartphones and tablets among children.",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (A) \"the alarming trend is largely driven by the accessibility of smartphones and tablets am…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"the alarming trend is largely driven by the accessibility of smartphones and tablets am…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6492,18 +6492,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
+          "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "Moreover, the development of pressures to curate an ideal online presence (28) , as children are finding it challenging to disconnect from their online personas.",
           "left_context": "Moreover, the development of pressures to curate an ideal online presence (28) , as children are finding it challenging to disconnect from their online personas.",
           "blank_slot": "whose engagement online is heavily influenced by likes, shares, and comments",
           "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (D) \"whose engagement online is heavily influenced by likes, shares, and comments\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"whose engagement online is heavily influenced by likes, shares, and comments\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6710,18 +6710,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "blank_slot": "is motivated by the pervasive influence of social media",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"is motivated by the pervasive influence of social media\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"is motivated by the pervasive influence of social media\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -6928,18 +6928,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 8",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "This requires a collective effort from parents, educators, and policymakers, to ensure a balanced approach to technology use.",
           "left_context": "This requires a collective effort from parents, educators, and policymakers, to ensure a balanced approach to technology use.",
           "blank_slot": "families are being educated on healthy technology habits through programs from several organizations",
           "right_context": "",
-          "left_anchor_words": "Đoạn 8 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 8 ➔ Đối chiếu cho thấy đáp án (A) \"families are being educated on healthy technology habits through programs from several …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 8 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"families are being educated on healthy technology habits through programs from several …\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7146,18 +7146,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
+          "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
           "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
           "blank_slot": "reducing excessive social media use can help lower the risks of mental health issues in children",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (C) \"reducing excessive social media use can help lower the risks of mental health issues in…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"reducing excessive social media use can help lower the risks of mental health issues in…\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -7804,18 +7804,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "Rangers, who are responsible for safeguarding these regions, often face immense challenges in monitoring vast landscapes.",
-          "left_context": "Rangers, who are responsible for safeguarding these regions, often face immense challenges in monitoring vast landscapes.",
+          "evidence_sentence_en": "[IV] To effectively combat biodiversity loss. a multifaceted approach is necessary. Expanding the use of Al tools in wildlife protection can enhance monitoring and enforcement capabilities. Governments should also prio",
+          "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [IV]",
+          "right_context": "To effectively combat biodiversity loss. a multifaceted approach is necessary. Expanding the use of Al tools in wildlife protection can enhance monitoring and enforcement capabilities. Governments should also prio",
+          "left_anchor_words": "Đoạn 6 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 3 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 6 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
         "option_deep_analysis": {
           "A": {

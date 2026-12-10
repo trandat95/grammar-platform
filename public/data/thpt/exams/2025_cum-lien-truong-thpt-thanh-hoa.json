@@ -3054,23 +3054,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "(a) Câu (a)",
-          "blank_slot": "a",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (a): Câu mở đầu giới thiệu chủ đề",
+          "xray_mode": "cloze_syntax",
+          "left_context": "ChihiraAico is an advanced humanoid robot designed by Toshiba,",
+          "blank_slot": "developed as a project aimed at healthcare and service industries",
+          "right_context": ".",
+          "left_anchor_words": "designed by Toshiba,",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [
-            {
-              "label": "a",
-              "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (a)"
-            }
-          ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 0 bước trung gian và chốt lại ở (a) [Câu mở đầu giới thiệu chủ đề] ➔ Trật tự đúng (B): a.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: a"
+          "causal_bridge_vi": "Chốt trước \"designed by Toshiba,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"developed as a project aimed at healthcare and service industries\".",
+          "xray_pattern_display": "designed by Toshiba, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): developed as a project aimed at healthcare and service industries] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -3276,16 +3270,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Her design combines cutting-edge robotics and artificial intelligence (AI) technology",
           "blank_slot": "enabling her to communicate and display human-like emotions",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "intelligence (AI) technology",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (B): enabling her to communicate and display human-like emotions.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: enabling her to communicate and display human-like emotions"
+          "causal_bridge_vi": "Chốt trước \"intelligence (AI) technology\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"enabling her to communicate and display human-like emotions\".",
+          "xray_pattern_display": "intelligence (AI) technology ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): enabling her to communicate and display human-like emotions] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -3493,16 +3488,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
+          "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "Beyond simple programmed responses",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ", ChihiraAico",
+          "left_anchor_words": "",
+          "right_anchor_words": ", ChihiraAico",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (A): Beyond simple programmed responses.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: Beyond simple programmed responses"
+          "causal_bridge_vi": "kết hợp chốt sau \", ChihiraAico\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Beyond simple programmed responses\".",
+          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Beyond simple programmed responses] ➔ , ChihiraAico"
         },
         "option_deep_analysis": {
           "A": {
@@ -3708,16 +3704,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "She is equipped with sensors, voice recognition software, and realistic facial expressions",
           "blank_slot": "to enhance user comfort and interaction with artificial systems",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".",
+          "left_anchor_words": "realistic facial expressions",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): to enhance user comfort and interaction with artificial systems.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: to enhance user comfort and interaction with artificial systems"
+          "causal_bridge_vi": "Chốt trước \"realistic facial expressions\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"to enhance user comfort and interaction with artificial systems\".",
+          "xray_pattern_display": "realistic facial expressions ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): to enhance user comfort and interaction with artificial systems] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -3923,16 +3920,17 @@
           "T1_GRAMMAR_STRUCT": 0.25
         },
         "sentence_xray": {
-          "xray_mode": "arrangement_flow",
-          "left_context": "",
+          "xray_mode": "cloze_syntax",
+          "left_context": "As Al technology continues to evolve,",
           "blank_slot": "humanoid robots will be commonplace in daily life activities",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "right_context": ".In the future, humanoid robots may become indispensable helpers in various public and private sectors, bringing unprecedented levels of",
+          "left_anchor_words": "continues to evolve,",
+          "right_anchor_words": ".In the future",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): humanoid robots will be commonplace in daily life activities.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: humanoid robots will be commonplace in daily life activities"
+          "causal_bridge_vi": "Chốt trước \"continues to evolve,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".In the future\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"humanoid robots will be commonplace in daily life activities\".",
+          "xray_pattern_display": "continues to evolve, ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): humanoid robots will be commonplace in daily life activities] ➔ .In the future"
         },
         "option_deep_analysis": {
           "A": {
@@ -6014,8 +6012,8 @@
           "paragraph_ref": "Đoạn 4",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "When encountering such online threats, responsible citizens should report them",
-          "left_context": "When encountering such online threats, responsible citizens should report them",
+          "evidence_sentence_en": "personal information, such as login details or bank account numbers.",
+          "left_context": "personal information, such as login details or bank account numbers.",
           "blank_slot": "By using technology responsibly, we can make sure everyone can enjoy its advantages safely and without putting themselves in danger.",
           "right_context": "",
           "left_anchor_words": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -8372,19 +8370,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Plastic waste has become a",
           "blank_slot": "critical global issue",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ". affecting both the environment and marine life.",
+          "left_anchor_words": "has become a",
+          "right_anchor_words": ". affecting both",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"critical global issue\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"has become a\" (mạo từ / hạn định) kết hợp chốt sau \". affecting both\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (A) \"critical global issue\".",
+          "xray_pattern_display": "has become a ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): critical global issue] ➔ . affecting both"
         },
         "option_deep_analysis": {
           "A": {
@@ -8592,19 +8588,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "While some people are aware",
           "blank_slot": "of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "the problem, others remain unaware of its impact.",
+          "left_anchor_words": "people are aware",
+          "right_anchor_words": "the problem, others",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Giới từ & Cụm giới từ (Prepositions)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"people are aware\" (chốt ngữ cảnh trước) kết hợp chốt sau \"the problem, others\" đòi hỏi Giới từ & Cụm giới từ (Prepositions) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (A) \"of\".",
+          "xray_pattern_display": "people are aware ➔ [Giới từ & Cụm giới từ (Prepositions): of] ➔ the problem, others"
         },
         "option_deep_analysis": {
           "A": {
@@ -8812,19 +8806,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Many communities have begun to implement recycling programs",
           "blank_slot": "aiming",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "to cut down on plastic waste effectively.",
+          "left_anchor_words": "implement recycling programs",
+          "right_anchor_words": "to cut down",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"aiming\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"implement recycling programs\" (chốt ngữ cảnh trước) kết hợp chốt sau \"to cut down\" đòi hỏi Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (D) \"aiming\".",
+          "xray_pattern_display": "implement recycling programs ➔ [Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ: aiming] ➔ to cut down"
         },
         "option_deep_analysis": {
           "A": {
@@ -9032,19 +9024,17 @@
           "T1_GRAMMAR_STRUCT": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "To",
           "blank_slot": "deal",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (B)",
+          "right_context": "with the problem of plastic waste, we should consider alternative materials for packaging.",
+          "left_anchor_words": "To",
+          "right_anchor_words": "with the problem",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CỤM GIỚI TỪ SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (B) \"deal\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (B)"
+          "causal_bridge_vi": "Chốt trước \"To\" (sau \"to\") kết hợp chốt sau \"with the problem\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (B) \"deal\".",
+          "xray_pattern_display": "To ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): deal] ➔ with the problem"
         },
         "option_deep_analysis": {
           "A": {
@@ -9270,19 +9260,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "There is a",
           "blank_slot": "significant",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "amount of plastic waste that needs to be reduced to ensure a healthier planet.",
+          "left_anchor_words": "There is a",
+          "right_anchor_words": "amount of plastic",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cấu tạo từ & Từ loại (Word Form)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"significant\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"There is a\" (mạo từ / hạn định) kết hợp chốt sau \"amount of plastic\" đòi hỏi Cấu tạo từ & Từ loại (Word Form) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"significant\".",
+          "xray_pattern_display": "There is a ➔ [Cấu tạo từ & Từ loại (Word Form): significant] ➔ amount of plastic"
         },
         "option_deep_analysis": {
           "A": {
@@ -9535,19 +9523,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Join the Fight Against Plastic Waste!",
-          "left_context": "Join the Fight Against Plastic Waste!",
+          "xray_mode": "cloze_syntax",
+          "left_context": "However, many individuals still find it difficult",
           "blank_slot": "to change",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "their habits regarding plastic use.",
+          "left_anchor_words": "find it difficult",
+          "right_anchor_words": "their habits regarding",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Danh động từ & Động từ nguyên mẫu (V-ing / to V)",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"to change\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"find it difficult\" (chốt ngữ cảnh trước) kết hợp chốt sau \"their habits regarding\" đòi hỏi Danh động từ & Động từ nguyên mẫu (V-ing / to V) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (C) \"to change\".",
+          "xray_pattern_display": "find it difficult ➔ [Danh động từ & Động từ nguyên mẫu (V-ing / to V): to change] ➔ their habits regarding"
         },
         "option_deep_analysis": {
           "A": {

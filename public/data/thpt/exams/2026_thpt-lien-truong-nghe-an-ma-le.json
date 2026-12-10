@@ -2207,7 +2207,7 @@
           "xray_mode": "cloze_syntax",
           "left_context": "",
           "blank_slot": "For example",
-          "right_context": ", one person might find (10) ________ their job after many years, while (11) ________ finds peace in family during tough times. ⬥ Find strength in tough times: These stories remind us that we can still keep going even when things are difficult.",
+          "right_context": ", one person might find (10) ________ their job after many years, while (11) ________ finds peace in family during tough times. ⬥ Find strength in tough times: These stories remind us that we can still keep going even…",
           "left_anchor_words": "",
           "right_anchor_words": ", one person",
           "left_badge": "MỞ ĐẦU CÂU",
@@ -4887,16 +4887,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Despite this, she remained strong and fearless.",
           "blank_slot": "In her last moments, as she was tied to a pole and blindfolded, she sang revolutionary songs, refusing to show any fear.",
-          "right_context": ".",
-          "left_anchor_words": "",
-          "right_anchor_words": ".",
-          "left_badge": "MỞ ĐẦU CÂU",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_context": ". Her song still echoes in the hearts of those who visit her grave at Con Dao Island, where thousands of people come every year to pay homage to her courage.",
+          "left_anchor_words": "strong and fearless.",
+          "right_anchor_words": ". Her song",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"In her last moments, as she was tied to a pole and blindfolded, she sang revolutionary songs, refusing to show any fear.\".",
-          "xray_pattern_display": "Đầu câu ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: In her last moments, as she was tied to a pole and blindfolded, she sang revolutionary songs, refusing to show any fear.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"strong and fearless.\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Her song\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"In her last moments, as she was tied to a pole and blindfolded, she sang revolutionary songs, refusing to show any fear.\".",
+          "xray_pattern_display": "strong and fearless. ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: In her last moments, as she was tied to a pole and blindfolded, she sang revolutionary songs, refusing to show any fear.] ➔ . Her song"
         },
         "option_deep_analysis": {
           "A": {
