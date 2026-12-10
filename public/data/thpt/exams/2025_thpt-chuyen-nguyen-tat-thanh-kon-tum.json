@@ -3940,7 +3940,12 @@
         {
           "label": "b",
           "speaker": "Hoa",
-          "text": "Then, click on the \"Register’ on and fill in your details."
+          "text": "Then, click on the \"Register\" button and fill in your details."
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "Got it! What should I do next?"
         },
         {
           "label": "d",
@@ -4064,13 +4069,13 @@
               "label": "c",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (c)"
+              "preview": "Lan: Got it! What should I do next?"
             },
             {
               "label": "b",
               "role": "Nối tiếp 4",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Hoa: Then, click on the \"Register’ on and fill in your details."
+              "preview": "Hoa: Then, click on the \"Register\" button and fill in your details."
             },
             {
               "label": "e",

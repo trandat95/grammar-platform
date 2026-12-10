@@ -4039,8 +4039,34 @@
       "section_type": "ARRANGEMENT",
       "question_subtype": "PARAGRAPH_ARRANGEMENT",
       "passage_id": null,
-      "stem": "a. Additionally, local food festivals celebrate culinary diversity, offering a chance to taste various dishes while enjoying music and community.\nb. Culinary culture connects people and reflects the identity of nations. Each dish tells a story about its history and traditions, offering a delicious way to explore different lifestyles.",
-      "utterances": [],
+      "stem": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": null,
+          "text": "Additionally, local food festivals celebrate culinary diversity, offering a chance to taste various dishes while enjoying music and community."
+        },
+        {
+          "label": "b",
+          "speaker": null,
+          "text": "Culinary culture connects people and reflects the identity of nations. Each dish tells a story about its history and traditions, offering a delicious way to explore different lifestyles."
+        },
+        {
+          "label": "c",
+          "speaker": null,
+          "text": "In conclusion, preserving and sharing traditional cuisine helps strengthen cultural bonds and fosters deeper understanding across generations."
+        },
+        {
+          "label": "d",
+          "speaker": null,
+          "text": "Moreover, cooking traditional recipes at home allows families to pass down valuable heritage and create lasting memories together."
+        },
+        {
+          "label": "e",
+          "speaker": null,
+          "text": "Around the world, street food and regional specialties attract travelers who want to experience authentic flavors firsthand."
+        }
+      ],
       "context_sentence": null,
       "options": {
         "A": "e-a-b-d-c",
@@ -4131,9 +4157,9 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(b) Culinary culture connects people and reflects the identity of nations. Each dish tells a story about its history and traditions, off…",
           "blank_slot": "b → e → d → a → c",
-          "right_context": "(c) Câu (c)",
+          "right_context": "(c) In conclusion, preserving and sharing traditional cuisine helps strengthen cultural bonds and fosters deeper understanding across ge…",
           "left_anchor_words": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (c): Chốt ý kết đoạn (Finally/In conclusion)",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -4146,13 +4172,13 @@
               "label": "e",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "preview": "Around the world, street food and regional specialties attract travelers who want to experience authentic flavors firsthand."
             },
             {
               "label": "d",
               "role": "Nối tiếp 3",
-              "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "connector_clue": "Bổ sung ý (Moreover/In addition)",
+              "preview": "Moreover, cooking traditional recipes at home allows families to pass down valuable heritage and create lasting memories together."
             },
             {
               "label": "a",
@@ -4163,11 +4189,11 @@
             {
               "label": "c",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (c)"
+              "connector_clue": "Chốt ý kết đoạn (Finally/In conclusion)",
+              "preview": "In conclusion, preserving and sharing traditional cuisine helps strengthen cultural bonds and fosters deeper understanding across ge…"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (c) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): b → e → d → a → c.",
+          "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (c) [Chốt ý kết đoạn (Finally/In conclusion)] ➔ Trật tự đúng (D): b → e → d → a → c.",
           "xray_pattern_display": "Mạch liên kết chuẩn: b → e → d → a → c"
         },
         "option_deep_analysis": {

@@ -4002,7 +4002,7 @@
       "section_type": "ARRANGEMENT",
       "question_subtype": "PARAGRAPH_ARRANGEMENT",
       "passage_id": null,
-      "stem": "long run.",
+      "stem": "",
       "utterances": [
         {
           "label": "a",
@@ -4020,9 +4020,9 @@
           "text": "As more people adopt eco-friendly transportation, demand for electric vehicle infrastructure, such as charging stations, is growing, which boosts local businesses and job creation."
         },
         {
-          "label": "c",
+          "label": "d",
           "speaker": null,
-          "text": "Moreover, the reduction in air pollution helps improve public health, reducing healthcare costs in the"
+          "text": "Moreover, the reduction in air pollution helps improve public health, reducing healthcare costs in the long run."
         },
         {
           "label": "e",
@@ -4140,14 +4140,14 @@
             {
               "label": "c",
               "role": "Nối tiếp 3",
-              "connector_clue": "Bổ sung ý (Moreover/In addition)",
-              "preview": "Moreover, the reduction in air pollution helps improve public health, reducing healthcare costs in the"
+              "connector_clue": "Đưa ví dụ minh họa",
+              "preview": "As more people adopt eco-friendly transportation, demand for electric vehicle infrastructure, such as charging stations, is growing,…"
             },
             {
               "label": "d",
               "role": "Nối tiếp 4",
-              "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "connector_clue": "Bổ sung ý (Moreover/In addition)",
+              "preview": "Moreover, the reduction in air pollution helps improve public health, reducing healthcare costs in the long run."
             },
             {
               "label": "b",

@@ -3066,19 +3066,29 @@
       "stem": null,
       "utterances": [
         {
-          "label": "e",
-          "speaker": "Sarah",
-          "text": "They teach hands-on skills, and it's fun to cook with others."
-        },
-        {
           "label": "a",
           "speaker": "Tom",
           "text": "Why a cooking class?"
         },
         {
+          "label": "b",
+          "speaker": "Sarah",
+          "text": "I'm going to join a cooking class."
+        },
+        {
+          "label": "c",
+          "speaker": "Tom",
+          "text": "How are you going to improve your cooking skills?"
+        },
+        {
           "label": "d",
           "speaker": "Tom",
           "text": "I think classes can be quite pricey. I might just watch videos instead."
+        },
+        {
+          "label": "e",
+          "speaker": "Sarah",
+          "text": "They teach hands-on skills, and it's fun to cook with others."
         }
       ],
       "context_sentence": null,
@@ -3169,24 +3179,24 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
+          "left_context": "(c) Tom: How are you going to improve your cooking skills?",
           "blank_slot": "c → b → a → e → d",
           "right_context": "(d) Tom: I think classes can be quite pricey. I might just watch videos instead.",
-          "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+          "left_anchor_words": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
           "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
               "label": "c",
               "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "connector_clue": "Câu hỏi / Lời khen mở đầu hội thoại",
+              "preview": "Tom: How are you going to improve your cooking skills?"
             },
             {
               "label": "b",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (b)"
+              "preview": "Sarah: I'm going to join a cooking class."
             },
             {
               "label": "a",
@@ -3207,7 +3217,7 @@
               "preview": "Tom: I think classes can be quite pricey. I might just watch videos instead."
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): c → b → a → e → d.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu hỏi / Lời khen mở đầu hội thoại], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): c → b → a → e → d.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → b → a → e → d"
         },
         "option_deep_analysis": {

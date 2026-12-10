@@ -2588,12 +2588,17 @@
         {
           "label": "c",
           "speaker": null,
-          "text": "The exercises are challenging buteffective."
+          "text": "The exercises are challenging but effective."
+        },
+        {
+          "label": "d",
+          "speaker": null,
+          "text": "Let's work out together sometime soon!"
         },
         {
           "label": "e",
           "speaker": null,
-          "text": "| appreciate your advice on staying consistent."
+          "text": "I appreciate your advice on staying consistent."
         }
       ],
       "context_sentence": null,
@@ -2686,7 +2691,7 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(b) I've been following the workout routine you recommended, and it's been amazing!",
           "blank_slot": "b → a → c → e → d",
-          "right_context": "(d) Câu (d)",
+          "right_context": "(d) Let's work out together sometime soon!",
           "left_anchor_words": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
           "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
@@ -2707,19 +2712,19 @@
               "label": "c",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "The exercises are challenging buteffective."
+              "preview": "The exercises are challenging but effective."
             },
             {
               "label": "e",
               "role": "Nối tiếp 4",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "| appreciate your advice on staying consistent."
+              "preview": "I appreciate your advice on staying consistent."
             },
             {
               "label": "d",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (d)"
+              "preview": "Let's work out together sometime soon!"
             }
           ],
           "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): b → a → c → e → d.",

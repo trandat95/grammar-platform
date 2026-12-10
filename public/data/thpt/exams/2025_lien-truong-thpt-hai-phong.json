@@ -691,17 +691,17 @@
       "section_type": "ARRANGEMENT",
       "question_subtype": "LETTER_ARRANGEMENT",
       "passage_id": null,
-      "stem": "Dear Mark,\ncreating something from scratch. I remember you used to enjoy arts and crafts as well. Maybe you\ncould join me for a class sometime!\nyou been working on any new proj lately?\nTake care!\nBest,\nMary",
+      "stem": "Dear Mark,\nBest,\nMary",
       "utterances": [
         {
           "label": "a",
           "speaker": null,
-          "text": "By the way, I've started taking a pottery class. It's been so much fun getting my hands dirty and"
+          "text": "By the way, I've started taking a pottery class. It's been so much fun getting my hands dirty and creating something from scratch. I remember you used to enjoy arts and crafts as well. Maybe you could join me for a class sometime!"
         },
         {
           "label": "b",
           "speaker": null,
-          "text": "I also took a weekend trip to the mountains last month. The views were breathtaking. and it was a nice escape from the city. We should plan a hiking trip together soon! I miss our adventures."
+          "text": "I also took a weekend trip to the mountains last month. The views were breathtaking, and it was a nice escape from the city. We should plan a hiking trip together soon! I miss our adventures."
         },
         {
           "label": "c",
@@ -711,7 +711,12 @@
         {
           "label": "d",
           "speaker": null,
-          "text": "I wanted to share some exciting news with you! I recently got a promotion at work, and I'm now managing a small team. It's a big step, but I'm really enjoying the challenges that come with it. Have"
+          "text": "I wanted to share some exciting news with you! I recently got a promotion at work, and I'm now managing a small team. It's a big step, but I'm really enjoying the challenges that come with it. Have you been working on any new projects lately?"
+        },
+        {
+          "label": "e",
+          "speaker": null,
+          "text": "Let's catch up soon so I can hear all about what you've been up to. Take care!"
         }
       ],
       "context_sentence": null,
@@ -804,9 +809,9 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(c) I hope this letter finds you well! It feels like ages since we last spoke. How have you been?",
           "blank_slot": "c → d → b → a → e",
-          "right_context": "(e) Câu (e)",
+          "right_context": "(e) Let's catch up soon so I can hear all about what you've been up to. Take care!",
           "left_anchor_words": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
-          "right_anchor_words": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (e): Lời chào kết thư",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -825,22 +830,22 @@
               "label": "b",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "I also took a weekend trip to the mountains last month. The views were breathtaking. and it was a nice escape from the city. We shou…"
+              "preview": "I also took a weekend trip to the mountains last month. The views were breathtaking, and it was a nice escape from the city. We shou…"
             },
             {
               "label": "a",
               "role": "Nối tiếp 4",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "By the way, I've started taking a pottery class. It's been so much fun getting my hands dirty and"
+              "preview": "By the way, I've started taking a pottery class. It's been so much fun getting my hands dirty and creating something from scratch. I…"
             },
             {
               "label": "e",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (e)"
+              "connector_clue": "Lời chào kết thư",
+              "preview": "Let's catch up soon so I can hear all about what you've been up to. Take care!"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu hỏi / Lời khen mở đầu hội thoại], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): c → d → b → a → e.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu hỏi / Lời khen mở đầu hội thoại], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Lời chào kết thư] ➔ Trật tự đúng (D): c → d → b → a → e.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → d → b → a → e"
         },
         "option_deep_analysis": {

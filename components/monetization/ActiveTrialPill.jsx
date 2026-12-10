@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
+import TrialConversionOverlay from "./TrialConversionOverlay";
 
 const GUEST_USED_KEY = "gp_guest_active_minutes_v2";
 const GUEST_DATE_KEY = "gp_guest_active_date_v2";
 const DEVICE_HAD_ACCOUNT_KEY = "gp_device_had_account_v1";
+const WARN_5M_DATE_KEY = "gp_trial_warn5m_date_v1";
+const CAP_MODAL_DATE_KEY = "gp_trial_capmodal_date_v1";
 const GUEST_CAP = 30;
 const TRIAL_TOTAL_CAP = 100;
 const TRIAL_DAILY_CAP = 30;
@@ -51,6 +54,9 @@ export default function ActiveTrialPill() {
   const router = useRouter();
   const [expanded, setExpanded] = useState(false);
   const [dismissed, setDismissed] = useState(false);
+  const [showWarnToast, setShowWarnToast] = useState(false);
+  const [showCapModal, setShowCapModal] = useState(false);
+  const [userIdentity, setUserIdentity] = useState("");
   const [isMobileViewport, setIsMobileViewport] = useState(false);
   const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [hidden, setHidden] = useState(true);
@@ -133,18 +139,42 @@ export default function ActiveTrialPill() {
       const t = data.activeTrial || {};
       const nextCanAccess = Boolean(t.canAccessFullFeatures);
       setMode(deriveTrialMode(t));
-      setStats({
+      const nextStats = {
         remainingMinutes: Number(t.remainingMinutes ?? TRIAL_TOTAL_CAP),
         capMinutes: Number(t.capMinutes ?? TRIAL_TOTAL_CAP),
         dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? TRIAL_DAILY_CAP),
         dailyCapMinutes: Number(t.dailyCapMinutes ?? TRIAL_DAILY_CAP),
         aiRemainingCalls: Number(t.aiRemainingCalls ?? 15),
-      });
+      };
+      setStats(nextStats);
       setHidden(!isAppRoute(pathnameRef.current));
 
-      if (notifyOnLock && prevCanAccessRef.current && !nextCanAccess) {
+      const todayKey = getTodayVnKey();
+      // Trigger 1: Soft 5-minute warning toast (once per day)
+      if (nextStats.remainingMinutes > 0 && nextStats.dailyRemainingMinutes > 0 && nextStats.dailyRemainingMinutes <= 5) {
         try {
+          if (window.localStorage.getItem(WARN_5M_DATE_KEY) !== todayKey) {
+            setShowWarnToast(true);
+          }
+        } catch {}
+      } else {
+        setShowWarnToast(false);
+      }
+
+      // Trigger 2: 0-minute Daily 30m Cap / 100m Trial Exhausted modal
+      if (notifyOnLock && prevCanAccessRef.current && !nextCanAccess) {
+        setShowWarnToast(false);
+        setShowCapModal(true);
+        try {
+          window.localStorage.setItem(CAP_MODAL_DATE_KEY, todayKey);
           window.dispatchEvent(new CustomEvent("gp:entitlement-refresh", { detail: data }));
+        } catch {}
+      } else if (!nextCanAccess && (nextStats.dailyRemainingMinutes <= 0 || nextStats.remainingMinutes <= 0)) {
+        try {
+          if (window.localStorage.getItem(CAP_MODAL_DATE_KEY) !== todayKey) {
+            window.localStorage.setItem(CAP_MODAL_DATE_KEY, todayKey);
+            setShowCapModal(true);
+          }
         } catch {}
       }
       prevCanAccessRef.current = nextCanAccess;
@@ -158,6 +188,11 @@ export default function ActiveTrialPill() {
 
         if (session?.access_token) {
           sessionTokenRef.current = session.access_token;
+          setUserIdentity(
+            session.user?.user_metadata?.username ||
+              session.user?.email ||
+              ""
+          );
           try {
             window.localStorage.setItem(DEVICE_HAD_ACCOUNT_KEY, "1");
           } catch {}
@@ -277,7 +312,25 @@ export default function ActiveTrialPill() {
       router.pathname.startsWith("/thpt/practice/") ||
       router.pathname.startsWith("/thpt/diagnostic"));
 
-  if (hidden || dismissed || isFocusedMobileSession) return null;
+  const handleDismissWarn = () => {
+    setShowWarnToast(false);
+    try {
+      window.localStorage.setItem(WARN_5M_DATE_KEY, getTodayVnKey());
+    } catch {}
+  };
+
+  const overlay = (
+    <TrialConversionOverlay
+      showWarnToast={showWarnToast}
+      showCapModal={showCapModal}
+      onDismissWarn={handleDismissWarn}
+      onCloseCapModal={() => setShowCapModal(false)}
+      stats={stats}
+      userIdentity={userIdentity}
+    />
+  );
+
+  if (hidden || dismissed || isFocusedMobileSession) return overlay;
 
   const pillLabel = isMobileViewport
     ? mode === "trial_200m"
@@ -321,6 +374,8 @@ export default function ActiveTrialPill() {
       };
 
   return (
+    <>
+    {overlay}
     <div style={containerStyle}>
       {expanded && (
         <div
@@ -420,7 +475,13 @@ export default function ActiveTrialPill() {
       <div style={{ display: "inline-flex", alignItems: "center", gap: "0.3rem" }}>
         <button
           type="button"
-          onClick={() => setExpanded((prev) => !prev)}
+          onClick={() => {
+            if (mode === "daily_capped" || mode === "free_tier") {
+              setShowCapModal(true);
+            } else {
+              setExpanded((prev) => !prev);
+            }
+          }}
           className="ds-focusable"
           style={{
             minHeight: isMobileViewport ? "34px" : "42px",
@@ -461,5 +522,6 @@ export default function ActiveTrialPill() {
         )}
       </div>
     </div>
+    </>
   );
 }

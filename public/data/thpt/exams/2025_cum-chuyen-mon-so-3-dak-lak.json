@@ -722,7 +722,7 @@
       "context_sentence": null,
       "options": {
         "A": "d-b-a-e-c",
-        "B": "c-b",
+        "B": "c-b-a-e-d",
         "C": "d-e-a-b-c",
         "D": "c-e-d-b-a"
       },
@@ -808,10 +808,10 @@
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
           "left_context": "(c) Alex: How are you going to improve your English?",
-          "blank_slot": "c → b",
-          "right_context": "(b) Sue: I'm going to try online classes.",
+          "blank_slot": "c → b → a → e → d",
+          "right_context": "(d) Alex: I think online classes are too expensive. I don’t think I’ll try them.",
           "left_anchor_words": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
-          "right_anchor_words": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -822,13 +822,31 @@
             },
             {
               "label": "b",
+              "role": "Nối tiếp 2",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "Sue: I'm going to try online classes."
+            },
+            {
+              "label": "a",
+              "role": "Nối tiếp 3",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "Alex: Why online classes?"
+            },
+            {
+              "label": "e",
+              "role": "Nối tiếp 4",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "Sue: They improve our communication skills, and they have flexible schedules."
+            },
+            {
+              "label": "d",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Sue: I'm going to try online classes."
+              "preview": "Alex: I think online classes are too expensive. I don’t think I’ll try them."
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu hỏi / Lời khen mở đầu hội thoại], nối mạch logic qua 0 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): c → b.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: c → b"
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu hỏi / Lời khen mở đầu hội thoại], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): c → b → a → e → d.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: c → b → a → e → d"
         },
         "option_deep_analysis": {
           "A": {
