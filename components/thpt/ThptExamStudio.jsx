@@ -679,9 +679,6 @@ export default function ThptExamStudio({
                 : `Đề Sở / Trường ${examData?.year || 2025}`}
             </ToeicBadge>
             <ToeicBadge variant="success">40 Câu · 50 Phút · Thang 10.0</ToeicBadge>
-            {passages.some((p) => p.translation_vi) && (
-              <ToeicBadge variant="primary">Có Dịch Song Ngữ Anh–Việt</ToeicBadge>
-            )}
           </div>
 
           <h1 style={{ fontSize: '1.42rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--ds-text-heading)', lineHeight: 1.3 }}>
@@ -792,7 +789,7 @@ export default function ThptExamStudio({
               <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.82rem', color: 'var(--ds-text-muted)', lineHeight: 1.7 }}>
                 <li>Màn hình chia đôi bài đọc chuẩn giấy in + phiếu 40 câu</li>
                 <li>Phím tắt siêu tốc: A–D chọn đáp án, ← / → chuyển câu, F cắm cờ</li>
-                <li>Xem lời giải 5 tầng &amp; dịch song ngữ ngay sau khi nộp bài</li>
+                <li>Xem giải thích chi tiết &amp; bản dịch bài đọc ngay sau khi nộp bài</li>
               </ul>
             </div>
             <ToeicButton variant="primary" onClick={() => handleStart('exam', true)} style={{ width: '100%' }}>
@@ -821,7 +818,7 @@ export default function ThptExamStudio({
                 Chế Độ Luyện Tập Chuyên Sâu
               </h2>
               <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
-                Chọn đáp án là hiện ngay đúng/sai, bung lời giải 5 tầng, nhấn đúp từ bất kỳ để tra từ điển tức thì và bật dịch song ngữ Anh–Việt từng đoạn văn.
+                Chọn đáp án là hiện ngay đúng/sai, điền thẳng đáp án vào đề để nhớ ngay, nhấn đúp tra từ tức thì và bấm xem giải thích chi tiết khi cần.
               </p>
               <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.82rem', color: 'var(--ds-text-muted)', lineHeight: 1.7 }}>
                 <li>Bôi vàng câu dẫn chứng trực tiếp trong bài đọc</li>
@@ -1434,7 +1431,7 @@ export default function ThptExamStudio({
                       }}
                     >
                       <KitIcon name="book" size={12} />
-                      <span>{showBilingual ? 'Song ngữ: BẬT' : 'Song ngữ'}</span>
+                      <span>{showBilingual ? 'Ẩn dịch bài' : 'Dịch bài'}</span>
                     </button>
                   )}
                 </div>

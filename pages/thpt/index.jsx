@@ -193,7 +193,7 @@ export default function ThptHubPage() {
       return {
         chip: `Đề ${numStr}`,
         title: `Đề Độc Quyền #${numStr} · ${levelTag}`,
-        meta: exam.has_bilingual ? 'Song ngữ Anh–Việt · 50p' : '40 câu · 50p',
+        meta: 'Đề độc quyền · 40 câu · 50p',
         shortBand,
         bandVariant,
       };
@@ -283,7 +283,7 @@ export default function ThptHubPage() {
         <title>Thi THPT Quốc Gia Tiếng Anh 2026–2027 — 81 Đề Chuẩn Mới 2026 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi."
+          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt" />
       </Head>
@@ -366,7 +366,7 @@ export default function ThptHubPage() {
                       lineHeight: 1.55,
                     }}
                   >
-                    Phòng thi tập trung 50 phút chuẩn sách in, chấm thang 10.0 tự động, dịch song ngữ từng đoạn văn và lời giải chi tiết 5 bước.
+                    Phòng thi tập trung 50 phút chuẩn sách in, chấm thang 10.0 tự động, điền đáp án trực tiếp vào bài đọc và giải thích chi tiết từng câu.
                   </p>
 
                   {/* 2 Clean Primary CTAs (Smart Next Action + Browse Exams) */}
@@ -544,7 +544,7 @@ export default function ThptHubPage() {
                   <div className="thpt-hscroll-strip" style={{ gap: '0.4rem' }}>
                     {[
                       { id: 'all', label: `Tất cả (${examsIndex.length})` },
-                      { id: 'exclusive', label: `20 Đề Song Ngữ 2027` },
+                      { id: 'exclusive', label: `20 Đề Độc Quyền 2027` },
                       { id: '2026', label: 'Đề Sở 2026' },
                       { id: '2025', label: 'Đề Sở 2025' },
                     ].map((tab) => (
@@ -751,7 +751,7 @@ export default function ThptHubPage() {
                 >
                   <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
                     <ToeicBadge variant="warning">Đề Thi Thử Toàn Quốc Tuần Này ({weeklyExam.weekKey})</ToeicBadge>
-                    <ToeicBadge variant="success">Song ngữ Anh–Việt</ToeicBadge>
+                    <ToeicBadge variant="primary">40 Câu · 50 Phút</ToeicBadge>
                   </div>
                   <h2 style={{ fontSize: '1.22rem', fontWeight: 900, margin: '0 0 0.4rem', color: 'var(--ds-text-heading)' }}>
                     {weeklyExam.title}

@@ -650,7 +650,7 @@ export default function ThptDiagnosticPage() {
                             Thi thử Đề Độc Quyền 2027
                           </h3>
                           <p style={{ fontSize: '0.8rem', color: 'var(--ds-text-secondary)', margin: '0 0 0.65rem', lineHeight: 1.5 }}>
-                            Đề vừa sức với lực học {Number(resultObj.score10 || 0).toFixed(1)}đ, có sẵn dịch song ngữ từng đoạn văn sau khi nộp bài.
+                            Đề vừa sức với lực học {Number(resultObj.score10 || 0).toFixed(1)}đ, có đầy đủ giải thích chi tiết và dịch nghĩa bài đọc sau khi nộp bài.
                           </p>
                           <span style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)' }}>Vào phòng thi &rarr;</span>
                         </div>
