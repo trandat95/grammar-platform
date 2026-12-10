@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import AppShell2026 from '../../components/ui-2026/AppShell2026';
 import { KitIcon, StatusDot } from '../../components/ui-2026/KitIcon';
+import { SectionCardWatermark } from '../../components/ui-2026/EditorialArtwork';
 import { ToeicBadge, ToeicButton } from '../../components/toeic/ui';
 import useGlobalAuth from '../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../hooks/usePersistentTheme';
@@ -40,11 +41,12 @@ export default function ThptHubPage() {
     totalAttempts: 0,
     completedExams: 0,
     bestScore: 0,
+    avgScore: 0,
     avgAccuracy: 0,
+    weeklyExamCount: 0,
     bySlug: {},
     recentAttempts: [],
   });
-
   const [latestDiag, setLatestDiag] = useState(null);
   const [allMistakes, setAllMistakes] = useState([]);
   const [dailyGoal, setDailyGoal] = useState({ solvedToday: 0, dailyTarget: 20, streak: 0 });
@@ -54,8 +56,8 @@ export default function ThptHubPage() {
   const [weeklyLb, setWeeklyLb] = useState([]);
   const [cloudNotice, setCloudNotice] = useState('');
 
-  // Catalog filter state
-  const [hubTab, setHubTab] = useState('exams'); // 'exams' | 'drills' | 'history'
+  // Streamlined 3-Tab Hub: 'exams' (Kho Đề + 4 Lối Tắt) | 'weekly' (Đua Top Tuần) | 'progress' (Tiến Độ & Lịch Sử)
+  const [hubTab, setHubTab] = useState('exams');
   const [sourceFilter, setSourceFilter] = useState('all'); // 'all' | 'exclusive' | '2026' | '2025'
   const [provinceFilter, setProvinceFilter] = useState('ALL');
   const [searchQuery, setSearchQuery] = useState('');
@@ -106,7 +108,7 @@ export default function ThptHubPage() {
     const params = new URLSearchParams({
       week: weeklyExam.weekKey,
       province: lbProvince,
-      limit: '8',
+      limit: '10',
     });
     fetch(`/api/thpt/leaderboard?${params.toString()}`)
       .then((r) => r.json())
@@ -157,7 +159,6 @@ export default function ThptHubPage() {
     () => examsIndex.filter((e) => e.is_exclusive_original).length,
     []
   );
-  const corpusCount = examsIndex.length - exclusiveCount;
 
   const provinces = useMemo(() => {
     const set = new Set();
@@ -182,56 +183,53 @@ export default function ThptHubPage() {
     });
   }, [sourceFilter, provinceFilter, searchQuery]);
 
-  const featureCards = [
+  // 4 Compact Visual Shortcut Cards (matching TOEIC's crisp card aesthetic with SectionCardWatermark)
+  const quickShortcuts = [
     {
       id: 'diagnostic',
-      title: 'Đo Trình Độ THPT Trong 15 Phút',
-      desc: 'Làm nhanh 20 câu phủ đủ 6 dạng bài mới nhất, biết ngay điểm dự kiến thang 10.0 và nhận lộ trình ôn tập cá nhân hóa.',
-      badge: latestDiag ? `Gần nhất: ${Number(latestDiag.score10 || 0).toFixed(2)}đ` : 'Miễn phí · 20 Câu · 15p',
-      badgeVariant: 'primary',
-      cta: latestDiag ? 'Xem Lộ Trình / Đo Lại' : 'Đo Trình Độ Ngay',
+      title: 'Đo Trình Độ 15p',
+      sub: latestDiag ? `Gần nhất: ${Number(latestDiag.score10 || 0).toFixed(1)}đ` : '20 câu · Lộ trình riêng',
       href: '/thpt/diagnostic',
       icon: 'target',
-    },
-    {
-      id: 'exclusive',
-      title: '20 Đề Độc Quyền 2027 (Song Ngữ)',
-      desc: 'Biên soạn mới 100% chuẩn cấu trúc mới 2026 (40 câu · 50 phút), tích hợp dịch song ngữ 100/100 bài đọc và lời giải chi tiết 5 bước.',
-      badge: `${exclusiveCount} Đề · 800 Câu · Song ngữ`,
-      badgeVariant: 'primary',
-      cta: 'Thi Đề Độc Quyền',
-      onClick: () => {
-        setHubTab('exams');
-        setSourceFilter('exclusive');
-        if (typeof document !== 'undefined') {
-          document.getElementById('kho-de')?.scrollIntoView({ behavior: 'smooth' });
-        }
-      },
-      icon: 'sparkles',
+      wm: 'toeic-diag',
+      tone: 'var(--ds-accent)',
     },
     {
       id: 'drills',
-      title: 'Luyện 6 Dạng Bài Chuẩn 2026',
-      desc: 'Đánh trúng từng phần hay mất điểm: Sắp xếp hội thoại/đoạn văn, Chèn câu [I–IV], Đọc điền ngữ pháp, Cụm từ, Điền mệnh đề & Đọc hiểu.',
-      badge: '6 Gói · 739 Câu Chọn Lọc',
-      badgeVariant: 'success',
-      cta: 'Vào Luyện Dạng Bài',
+      title: '6 Dạng Bài 2026',
+      sub: '739 câu chọn lọc',
       href: '/thpt/practice/arrangement',
       icon: 'bolt',
+      wm: 'toeic-xray',
+      tone: 'var(--ds-success)',
     },
     {
       id: 'mistakes',
-      title: 'Sổ Tay Câu Sai & 703 Từ Hay Thi',
-      desc: pendingMistakes > 0
-        ? `Đang có ${pendingMistakes} câu từng làm sai chờ bạn ôn lại. Tự động lưu câu sai khi làm đề & kết hợp 703 từ vựng nhắc ôn đúng lúc sắp quên.`
-        : 'Tự động gom toàn bộ câu bạn từng làm sai để ôn lại cho tới khi thành thạo, kết hợp 703 từ vựng hay thi chia 10 chủ đề SGK.',
-      badge: pendingMistakes > 0 ? `${pendingMistakes} Câu Cần Ôn` : `${flashcardsMeta.total_words || 703} Từ Hay Thi`,
-      badgeVariant: pendingMistakes > 0 ? 'warning' : 'success',
-      cta: pendingMistakes > 0 ? 'Ôn Câu Sai Ngay' : 'Học Từ Vựng Nhớ Lâu',
-      href: pendingMistakes > 0 ? '/thpt/mistakes' : '/thpt/flashcards',
+      title: 'Sổ Tay Câu Sai',
+      sub: pendingMistakes > 0 ? `${pendingMistakes} câu cần ôn lại` : 'Tự gom lỗi khi thi',
+      href: '/thpt/mistakes',
+      icon: 'book',
+      wm: 'toeic-tests',
+      tone: pendingMistakes > 0 ? 'var(--ds-warning)' : 'var(--ds-accent)',
+    },
+    {
+      id: 'flashcards',
+      title: '703 Từ Hay Thi',
+      sub: `${flashcardsMeta.modules?.length || 10} chủ đề SGK mới`,
+      href: '/thpt/flashcards',
       icon: 'refresh',
+      wm: 'toeic-dictation',
+      tone: 'var(--ds-accent)',
     },
   ];
+
+  const heroOverlayBg = isLight
+    ? 'linear-gradient(115deg, rgba(255,255,255,0.96) 0%, rgba(248,250,252,0.92) 55%, rgba(224,242,254,0.72) 100%)'
+    : 'linear-gradient(115deg, rgba(15,23,42,0.96) 0%, rgba(15,23,42,0.9) 55%, rgba(12,74,110,0.72) 100%)';
+
+  const weeklyOverlayBg = isLight
+    ? 'linear-gradient(115deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.9) 60%, rgba(254,243,199,0.72) 100%)'
+    : 'linear-gradient(115deg, rgba(15,23,42,0.96) 0%, rgba(30,41,59,0.9) 60%, rgba(120,53,15,0.62) 100%)';
 
   return (
     <>
@@ -239,7 +237,7 @@ export default function ThptHubPage() {
         <title>Thi THPT Quốc Gia Tiếng Anh 2026–2027 — 81 Đề Chuẩn Mới 2026 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi nhắc ôn đúng lúc sắp quên."
+          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt" />
       </Head>
@@ -254,152 +252,11 @@ export default function ThptHubPage() {
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container">
-            {/* HERO BANNER WITH TARGET SCORE SELECTOR & LIVE STATS */}
-            <div
-              className="toeic-card"
-              style={{
-                padding: '1.35rem 1.5rem',
-                marginBottom: '1.15rem',
-                border: '1.5px solid var(--ds-accent-border)',
-                background:
-                  'linear-gradient(135deg, var(--ds-card) 0%, var(--ds-accent-bg) 100%)',
-              }}
-            >
-              <div
-                style={{
-                  display: 'flex',
-                  flexWrap: 'wrap',
-                  alignItems: 'center',
-                  justifyContent: 'space-between',
-                  gap: '1rem',
-                }}
-              >
-                <div style={{ maxWidth: '640px' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
-                    <ToeicBadge variant="primary">Chuẩn Cấu Trúc Mới 2026 · 40 Câu / 50 Phút</ToeicBadge>
-                    <ToeicBadge variant="success">81 Đề Sẵn Sàng · 3.240 Câu Hỏi</ToeicBadge>
-                  </div>
-                  <h1
-                    style={{
-                      fontSize: '1.55rem',
-                      fontWeight: 900,
-                      margin: '0 0 0.4rem 0',
-                      color: 'var(--ds-text-heading)',
-                      lineHeight: 1.25,
-                    }}
-                  >
-                    Trung Tâm Luyện Thi THPT Quốc Gia Tiếng Anh
-                  </h1>
-                  <p
-                    style={{
-                      fontSize: '0.88rem',
-                      color: 'var(--ds-text-secondary)',
-                      margin: '0 0 0.9rem 0',
-                      lineHeight: 1.55,
-                    }}
-                  >
-                    Trải nghiệm phòng thi Focus 50 phút chuẩn Bộ GD&amp;ĐT, chấm điểm tự động thang 10.0, dịch song ngữ từng đoạn văn và lời giải 5 tầng liên kết trực tiếp 53 bài Ngữ pháp.
-                  </p>
-
-                  {/* Target Band Selector */}
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-                    <span style={{ fontSize: '0.76rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>
-                      Mục tiêu của bạn:
-                    </span>
-                    {[6.5, 8.0, 9.0, 9.5].map((band) => {
-                      const active = targetScore === band;
-                      return (
-                        <button
-                          key={band}
-                          type="button"
-                          onClick={() => handleTargetSelect(band)}
-                          className="ds-focusable"
-                          style={{
-                            padding: '4px 11px',
-                            borderRadius: '999px',
-                            fontSize: '0.76rem',
-                            fontWeight: 800,
-                            cursor: 'pointer',
-                            border: `1.5px solid ${active ? 'var(--ds-btn-primary)' : 'var(--ds-border)'}`,
-                            backgroundColor: active ? 'var(--ds-btn-primary)' : 'var(--ds-card)',
-                            color: active ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
-                          }}
-                        >
-                          {band.toFixed(1)}+ điểm
-                        </button>
-                      );
-                    })}
-                  </div>
-                </div>
-
-                {/* Live Compact Metrics Card */}
-                <div
-                  style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(3, minmax(84px, 1fr))',
-                    gap: '0.6rem',
-                    minWidth: '270px',
-                  }}
-                >
-                  <div
-                    style={{
-                      padding: '0.75rem 0.65rem',
-                      borderRadius: '11px',
-                      backgroundColor: 'var(--ds-card)',
-                      border: '1px solid var(--ds-border)',
-                      textAlign: 'center',
-                    }}
-                  >
-                    <div style={{ fontSize: '1.25rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
-                      {summary.completedExams}
-                      <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>/81</span>
-                    </div>
-                    <div style={{ fontSize: '0.7rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                      Đề đã làm
-                    </div>
-                  </div>
-                  <div
-                    style={{
-                      padding: '0.75rem 0.65rem',
-                      borderRadius: '11px',
-                      backgroundColor: 'var(--ds-card)',
-                      border: '1px solid var(--ds-border)',
-                      textAlign: 'center',
-                    }}
-                  >
-                    <div style={{ fontSize: '1.25rem', fontWeight: 900, color: 'var(--ds-success)' }}>
-                      {summary.bestScore > 0 ? summary.bestScore.toFixed(2) : '—'}
-                    </div>
-                    <div style={{ fontSize: '0.7rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                      Điểm cao nhất
-                    </div>
-                  </div>
-                  <div
-                    style={{
-                      padding: '0.75rem 0.65rem',
-                      borderRadius: '11px',
-                      backgroundColor: 'var(--ds-card)',
-                      border: '1px solid var(--ds-border)',
-                      textAlign: 'center',
-                    }}
-                  >
-                    <div style={{ fontSize: '1.25rem', fontWeight: 900, color: 'var(--ds-warning)' }}>
-                      {summary.avgAccuracy > 0 ? `${summary.avgAccuracy}%` : `${targetScore.toFixed(1)}`}
-                    </div>
-                    <div style={{ fontSize: '0.7rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                      {summary.avgAccuracy > 0 ? 'Độ chính xác' : 'Mục tiêu'}
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            {/* CLOUD MERGE NOTICE */}
             {cloudNotice && (
               <div
                 className="toeic-card"
                 style={{
-                  padding: '0.7rem 1rem',
+                  padding: '0.65rem 1rem',
                   marginBottom: '0.85rem',
                   border: '1.5px solid var(--ds-success-border)',
                   backgroundColor: 'var(--ds-success-bg)',
@@ -412,264 +269,184 @@ export default function ThptHubPage() {
               </div>
             )}
 
-            {/* EXAM COUNTDOWN + DYNAMIC WEEKLY PLAN + NEXT BEST ACTION */}
+            {/* 1. UNIFIED VISUAL HERO BANNER (Blended Editorial .webp Background + Clean Hierarchy) */}
             <div
               className="toeic-card"
               style={{
-                padding: '1rem 1.2rem',
-                marginBottom: '1.1rem',
+                position: 'relative',
+                overflow: 'hidden',
+                padding: '1.45rem 1.5rem',
+                marginBottom: '1.15rem',
                 border: '1.5px solid var(--ds-accent-border)',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-                gap: '1rem',
-                alignItems: 'center',
+                backgroundImage: `${heroOverlayBg}, url('/assets/banners/02-diagnostic-roadmap.webp')`,
+                backgroundSize: 'cover',
+                backgroundPosition: 'right center',
               }}
             >
-              <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.35rem' }}>
-                  <ToeicBadge variant="warning">Còn {countdown.daysLeft} ngày tới Kỳ thi THPT {countdown.targetYear}</ToeicBadge>
-                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                    ({countdown.weeksLeft} tuần · dự kiến {countdown.examDateLabel})
-                  </span>
-                </div>
-                <div style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginBottom: '4px' }}>
-                  Kế hoạch tuần: {weeklyPlan.weeklyDone}/{weeklyPlan.weeklyExamTarget} đề 50p · Hôm nay: {dailyGoal.solvedToday}/{dailyGoal.dailyTarget} câu
-                  {dailyGoal.streak > 0 ? ` · Chuỗi ${dailyGoal.streak} ngày` : ''}
-                </div>
-                <div style={{ width: '100%', maxWidth: '300px', height: '7px', borderRadius: '999px', backgroundColor: 'var(--ds-border-subtle)', overflow: 'hidden' }}>
-                  <div
-                    style={{
-                      width: `${Math.min(100, Math.round((dailyGoal.solvedToday / Math.max(1, dailyGoal.dailyTarget)) * 100))}%`,
-                      height: '100%',
-                      borderRadius: '999px',
-                      backgroundColor: dailyGoal.solvedToday >= dailyGoal.dailyTarget ? 'var(--ds-success)' : 'var(--ds-accent)',
-                    }}
-                  />
-                </div>
-              </div>
-
-              {weeklyPlan.nextAction && (
-                <div
-                  style={{
-                    padding: '0.75rem 0.95rem',
-                    borderRadius: '11px',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    border: '1px solid var(--ds-border)',
-                    display: 'flex',
-                    flexWrap: 'wrap',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    gap: '0.65rem',
-                  }}
-                >
-                  <div style={{ flex: 1, minWidth: '180px' }}>
-                    <div style={{ fontSize: '0.7rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
-                      Việc cần làm ngay · {weeklyPlan.nextAction.tag}
-                    </div>
-                    <div style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginTop: '2px' }}>
-                      {weeklyPlan.nextAction.title}
-                    </div>
-                  </div>
-                  <Link href={weeklyPlan.nextAction.href}>
-                    <ToeicButton variant="primary" size="sm">
-                      {weeklyPlan.nextAction.cta}
-                    </ToeicButton>
-                  </Link>
-                </div>
-              )}
-            </div>
-
-            {/* WEEKLY NATIONAL MOCK EVENT + LIVE WEEKLY LEADERBOARD */}
-            {weeklyExam && (
               <div
-                className="toeic-card"
                 style={{
-                  padding: '1.15rem 1.25rem',
-                  marginBottom: '1.25rem',
-                  display: 'grid',
-                  gridTemplateColumns: 'repeat(auto-fit, minmax(290px, 1fr))',
-                  gap: '1.1rem',
-                  alignItems: 'start',
+                  position: 'relative',
+                  zIndex: 2,
+                  display: 'flex',
+                  flexWrap: 'wrap',
+                  alignItems: 'center',
+                  justifyContent: 'space-between',
+                  gap: '1.15rem',
                 }}
               >
-                <div>
-                  <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
-                    <ToeicBadge variant="primary">Đề Thi Thử Toàn Quốc Tuần Này ({weeklyExam.weekKey})</ToeicBadge>
-                    <ToeicBadge variant="success">Song ngữ Anh–Việt</ToeicBadge>
+                <div style={{ maxWidth: '610px', flex: '1 1 300px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
+                    <ToeicBadge variant="warning">Còn {countdown.daysLeft} ngày tới Kỳ thi THPT {countdown.targetYear}</ToeicBadge>
+                    <ToeicBadge variant="primary">81 Đề Chuẩn 2026 · 40 Câu / 50p</ToeicBadge>
                   </div>
-                  <h2 style={{ fontSize: '1.08rem', fontWeight: 900, margin: '0 0 0.35rem', color: 'var(--ds-text-heading)' }}>
-                    {weeklyExam.title}
-                  </h2>
-                  <p style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)', margin: '0 0 0.85rem', lineHeight: 1.55 }}>
-                    Toàn bộ học sinh cùng thi chung 1 đề mỗi tuần (làm mới mỗi thứ Hai) để xếp hạng thực tế toàn quốc &amp; theo Tỉnh/Thành phố.
+
+                  <h1
+                    style={{
+                      fontSize: 'clamp(1.35rem, 3vw, 1.72rem)',
+                      fontWeight: 900,
+                      margin: '0 0 0.4rem 0',
+                      color: 'var(--ds-text-heading)',
+                      lineHeight: 1.24,
+                    }}
+                  >
+                    Luyện Thi Tiếng Anh THPT Quốc Gia
+                  </h1>
+
+                  <p
+                    style={{
+                      fontSize: '0.88rem',
+                      color: 'var(--ds-text-secondary)',
+                      margin: '0 0 1rem 0',
+                      lineHeight: 1.55,
+                    }}
+                  >
+                    Phòng thi tập trung 50 phút chuẩn sách in, chấm thang 10.0 tự động, dịch song ngữ từng đoạn văn và lời giải chi tiết 5 bước.
                   </p>
-                  <div style={{ display: 'flex', gap: '0.55rem', flexWrap: 'wrap', alignItems: 'center' }}>
-                    <Link href={`/thpt/tests/${weeklyExam.slug}`}>
-                      <ToeicButton variant="primary" size="sm">
-                        Vào Thi Đề Tuần Này (50p) &rarr;
-                      </ToeicButton>
-                    </Link>
-                    <select
-                      value={userProvince}
-                      onChange={(e) => {
-                        setUserProvince(e.target.value);
-                        saveThptUserProvince(e.target.value, userId);
-                      }}
-                      aria-label="Chọn Tỉnh hoặc Thành phố của bạn"
-                      style={{
-                        height: '34px',
-                        padding: '0 9px',
-                        borderRadius: '8px',
-                        border: '1px solid var(--ds-border)',
-                        backgroundColor: 'var(--ds-bg-elevated)',
-                        color: 'var(--ds-text)',
-                        fontSize: '0.76rem',
-                        fontWeight: 700,
+
+                  {/* 2 Clean Primary CTAs (Smart Next Action + Browse Exams) */}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                    {weeklyPlan.nextAction && (
+                      <Link href={weeklyPlan.nextAction.href}>
+                        <ToeicButton variant="primary">
+                          {weeklyPlan.nextAction.cta}
+                        </ToeicButton>
+                      </Link>
+                    )}
+                    <ToeicButton
+                      variant="secondary"
+                      onClick={() => {
+                        setHubTab('exams');
+                        if (typeof document !== 'undefined') {
+                          document.getElementById('kho-de')?.scrollIntoView({ behavior: 'smooth' });
+                        }
                       }}
                     >
-                      {VN_PROVINCES_TOP.map((p) => (
-                        <option key={p} value={p}>
-                          Tỉnh của bạn: {p}
-                        </option>
-                      ))}
-                    </select>
+                      Chọn từ 81 Đề Thi
+                    </ToeicButton>
                   </div>
                 </div>
 
+                {/* Compact Right Summary Panel (Target + 3 Live Stats) */}
                 <div
                   style={{
-                    padding: '0.85rem 1rem',
-                    borderRadius: '11px',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    border: '1px solid var(--ds-border-subtle)',
+                    width: '100%',
+                    maxWidth: '330px',
+                    padding: '0.9rem 1rem',
+                    borderRadius: '14px',
+                    backgroundColor: isLight ? 'rgba(255,255,255,0.88)' : 'rgba(15,23,42,0.78)',
+                    backdropFilter: 'blur(10px)',
+                    border: '1px solid var(--ds-border)',
                   }}
                 >
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.5rem', marginBottom: '0.6rem', flexWrap: 'wrap' }}>
-                    <strong style={{ fontSize: '0.82rem', color: 'var(--ds-text-heading)' }}>
-                      Bảng Xếp Hạng Tuần Này
-                    </strong>
-                    <select
-                      value={lbProvince}
-                      onChange={(e) => setLbProvince(e.target.value)}
-                      aria-label="Lọc bảng xếp hạng theo tỉnh"
-                      style={{
-                        height: '28px',
-                        padding: '0 8px',
-                        borderRadius: '7px',
-                        border: '1px solid var(--ds-border)',
-                        backgroundColor: 'var(--ds-card)',
-                        color: 'var(--ds-text-secondary)',
-                        fontSize: '0.72rem',
-                        fontWeight: 700,
-                      }}
-                    >
-                      <option value="ALL">Toàn quốc</option>
-                      {VN_PROVINCES_TOP.filter((p) => p !== 'Toàn quốc').map((p) => (
-                        <option key={p} value={p}>{p}</option>
-                      ))}
-                    </select>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '0.6rem', gap: '0.4rem' }}>
+                    <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>
+                      Mục tiêu của bạn
+                    </span>
+                    <div style={{ display: 'flex', gap: '4px' }}>
+                      {[6.5, 8.0, 9.0].map((band) => {
+                        const act = targetScore === band;
+                        return (
+                          <button
+                            key={band}
+                            type="button"
+                            onClick={() => handleTargetSelect(band)}
+                            style={{
+                              padding: '2px 8px',
+                              borderRadius: '999px',
+                              fontSize: '0.72rem',
+                              fontWeight: 800,
+                              cursor: 'pointer',
+                              border: `1px solid ${act ? 'var(--ds-btn-primary)' : 'var(--ds-border)'}`,
+                              backgroundColor: act ? 'var(--ds-btn-primary)' : 'transparent',
+                              color: act ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
+                            }}
+                          >
+                            {band.toFixed(1)}+
+                          </button>
+                        );
+                      })}
+                    </div>
                   </div>
 
-                  {weeklyLb.length === 0 ? (
-                    <div style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', padding: '0.5rem 0' }}>
-                      Chưa có điểm ghi nhận tuần này. Hãy là người đầu tiên lên Top 1!
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '0.45rem' }}>
+                    <div style={{ textAlign: 'center', padding: '0.5rem 0.3rem', borderRadius: '9px', backgroundColor: 'var(--ds-bg-elevated)' }}>
+                      <div style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                        {summary.completedExams}<span style={{ fontSize: '0.68rem', color: 'var(--ds-text-muted)' }}>/81</span>
+                      </div>
+                      <div style={{ fontSize: '0.67rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Đề đã làm</div>
                     </div>
-                  ) : (
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                      {weeklyLb.slice(0, 5).map((row) => (
-                        <div
-                          key={`${row.rank}_${row.displayName}`}
-                          style={{
-                            display: 'flex',
-                            alignItems: 'center',
-                            justifyContent: 'space-between',
-                            fontSize: '0.78rem',
-                            padding: '0.35rem 0.55rem',
-                            borderRadius: '7px',
-                            backgroundColor: 'var(--ds-card)',
-                            border: '1px solid var(--ds-border-subtle)',
-                          }}
-                        >
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0 }}>
-                            <strong style={{ color: row.rank <= 3 ? 'var(--ds-warning)' : 'var(--ds-text-muted)', minWidth: '22px' }}>
-                              #{row.rank}
-                            </strong>
-                            <span style={{ fontWeight: 700, color: 'var(--ds-text)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
-                              {row.displayName}
-                            </span>
-                            <span style={{ fontSize: '0.7rem', color: 'var(--ds-text-muted)' }}>({row.province})</span>
-                          </div>
-                          <strong style={{ color: 'var(--ds-accent)', flexShrink: 0 }}>
-                            {Number(row.score10).toFixed(2)}đ
-                          </strong>
-                        </div>
-                      ))}
+                    <div style={{ textAlign: 'center', padding: '0.5rem 0.3rem', borderRadius: '9px', backgroundColor: 'var(--ds-bg-elevated)' }}>
+                      <div style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--ds-success)' }}>
+                        {summary.bestScore > 0 ? summary.bestScore.toFixed(1) : '—'}
+                      </div>
+                      <div style={{ fontSize: '0.67rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Cao nhất</div>
                     </div>
-                  )}
+                    <div style={{ textAlign: 'center', padding: '0.5rem 0.3rem', borderRadius: '9px', backgroundColor: 'var(--ds-bg-elevated)' }}>
+                      <div style={{ fontSize: '1.08rem', fontWeight: 900, color: 'var(--ds-warning)' }}>
+                        {dailyGoal.solvedToday}/{dailyGoal.dailyTarget}
+                      </div>
+                      <div style={{ fontSize: '0.67rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Hôm nay</div>
+                    </div>
+                  </div>
                 </div>
               </div>
-            )}
+            </div>
 
-            {/* 4 CORE MODULE CARDS (Mirroring TOEIC 2x2 Grid) */}
-            <div className="toeic-grid-2" style={{ gap: '0.9rem', marginBottom: '1.35rem' }}>
-              {featureCards.map((fc) => {
-                const cardInner = (
+            {/* 2. SLEEK 4-TOOL SHORTCUT STRIP (With Editorial Watermarks — 4-col Desktop / 2x2 Mobile) */}
+            <div className="toeic-grid-4" style={{ gap: '0.75rem', marginBottom: '1.25rem' }}>
+              {quickShortcuts.map((sc) => (
+                <Link key={sc.id} href={sc.href} style={{ textDecoration: 'none', color: 'inherit' }}>
                   <div
                     className="toeic-card toeic-card-interactive"
                     style={{
+                      position: 'relative',
+                      overflow: 'hidden',
+                      padding: '0.9rem 1rem',
                       height: '100%',
-                      padding: '1.1rem 1.2rem',
                       display: 'flex',
                       flexDirection: 'column',
                       justifyContent: 'space-between',
-                      gap: '0.7rem',
+                      gap: '0.35rem',
                     }}
                   >
-                    <div>
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', marginBottom: '0.55rem' }}>
-                        <span style={{ color: 'var(--ds-accent)' }}>
-                          <KitIcon name={fc.icon} size={20} />
-                        </span>
-                        <ToeicBadge variant={fc.badgeVariant}>{fc.badge}</ToeicBadge>
+                    <SectionCardWatermark kind={sc.wm} />
+                    <div style={{ position: 'relative', zIndex: 2 }}>
+                      <div style={{ color: sc.tone, marginBottom: '0.35rem' }}>
+                        <KitIcon name={sc.icon} size={18} />
                       </div>
-                      <h2 style={{ fontSize: '0.98rem', fontWeight: 800, margin: '0 0 0.3rem 0', color: 'var(--ds-text-heading)' }}>
-                        {fc.title}
-                      </h2>
-                      <p style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)', lineHeight: 1.48, margin: 0 }}>
-                        {fc.desc}
-                      </p>
-                    </div>
-                    <div
-                      style={{
-                        paddingTop: '0.6rem',
-                        borderTop: '1px solid var(--ds-border-subtle)',
-                        display: 'flex',
-                        justifyContent: 'flex-end',
-                      }}
-                    >
-                      <span style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--ds-accent)' }}>
-                        {fc.cta} &rarr;
-                      </span>
+                      <div style={{ fontSize: '0.9rem', fontWeight: 800, color: 'var(--ds-text-heading)', lineHeight: 1.3 }}>
+                        {sc.title}
+                      </div>
+                      <div style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', marginTop: '2px' }}>
+                        {sc.sub}
+                      </div>
                     </div>
                   </div>
-                );
-
-                if (fc.href) {
-                  return (
-                    <Link key={fc.id} href={fc.href} style={{ textDecoration: 'none', color: 'inherit' }}>
-                      {cardInner}
-                    </Link>
-                  );
-                }
-                return (
-                  <div key={fc.id} onClick={fc.onClick} style={{ cursor: 'pointer' }}>
-                    {cardInner}
-                  </div>
-                );
-              })}
+                </Link>
+              ))}
             </div>
 
-            {/* 3-TAB HUB SWITCHER */}
+            {/* 3. CLEAN 3-TAB HUB SWITCHER */}
             <div id="kho-de" className="toeic-hub-tabs" role="tablist" aria-label="Phân khu Thi THPT">
               <button
                 type="button"
@@ -679,52 +456,51 @@ export default function ThptHubPage() {
                 className={`toeic-hub-tab-btn ${hubTab === 'exams' ? 'is-active' : ''}`}
               >
                 <KitIcon name="books" size={14} />
-                <span>Kho 81 Đề Thi Thử</span>
+                <span>Kho 81 Đề Thi</span>
               </button>
               <button
                 type="button"
                 role="tab"
-                aria-selected={hubTab === 'drills'}
-                onClick={() => setHubTab('drills')}
-                className={`toeic-hub-tab-btn ${hubTab === 'drills' ? 'is-active' : ''}`}
+                aria-selected={hubTab === 'weekly'}
+                onClick={() => setHubTab('weekly')}
+                className={`toeic-hub-tab-btn ${hubTab === 'weekly' ? 'is-active' : ''}`}
               >
-                <KitIcon name="target" size={14} />
-                <span>6 Dạng Bài Chuẩn 2026</span>
+                <KitIcon name="trophy" size={14} />
+                <span>Đua Top Tuần</span>
               </button>
               <button
                 type="button"
                 role="tab"
-                aria-selected={hubTab === 'history'}
-                onClick={() => setHubTab('history')}
-                className={`toeic-hub-tab-btn ${hubTab === 'history' ? 'is-active' : ''}`}
+                aria-selected={hubTab === 'progress'}
+                onClick={() => setHubTab('progress')}
+                className={`toeic-hub-tab-btn ${hubTab === 'progress' ? 'is-active' : ''}`}
               >
                 <KitIcon name="clock" size={14} />
-                <span>Lịch Sử Làm Bài ({summary.totalAttempts})</span>
+                <span>Tiến Độ ({summary.totalAttempts})</span>
               </button>
             </div>
 
-            {/* TAB 1: FILTERABLE 81-EXAM CATALOG */}
+            {/* TAB 1: CLEAN 81-EXAM CATALOG */}
             {hubTab === 'exams' && (
               <div>
-                {/* Filter Toolbar */}
                 <div
                   className="toeic-card"
                   style={{
-                    padding: '0.9rem 1rem',
+                    padding: '0.85rem 1rem',
                     marginBottom: '1rem',
                     display: 'flex',
                     flexWrap: 'wrap',
                     alignItems: 'center',
                     justifyContent: 'space-between',
-                    gap: '0.75rem',
+                    gap: '0.7rem',
                   }}
                 >
-                  <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
+                  <div className="thpt-hscroll-strip" style={{ gap: '0.4rem' }}>
                     {[
                       { id: 'all', label: `Tất cả (${examsIndex.length})` },
-                      { id: 'exclusive', label: `Đề Độc Quyền 2027 (${exclusiveCount})` },
-                      { id: '2026', label: 'Đề Sở/Trường 2026' },
-                      { id: '2025', label: 'Đề Sở/Trường 2025' },
+                      { id: 'exclusive', label: `20 Đề Song Ngữ 2027` },
+                      { id: '2026', label: 'Đề Sở 2026' },
+                      { id: '2025', label: 'Đề Sở 2025' },
                     ].map((tab) => (
                       <button
                         key={tab.id}
@@ -732,7 +508,9 @@ export default function ThptHubPage() {
                         onClick={() => setSourceFilter(tab.id)}
                         className="ds-focusable"
                         style={{
-                          padding: '5px 11px',
+                          minHeight: '34px',
+                          whiteSpace: 'nowrap',
+                          padding: '5px 12px',
                           borderRadius: '999px',
                           fontSize: '0.76rem',
                           fontWeight: 800,
@@ -747,13 +525,13 @@ export default function ThptHubPage() {
                     ))}
                   </div>
 
-                  <div style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                  <div className="thpt-filter-controls">
                     <select
                       value={provinceFilter}
                       onChange={(e) => setProvinceFilter(e.target.value)}
                       aria-label="Lọc theo tỉnh hoặc trường"
                       style={{
-                        height: '34px',
+                        height: '36px',
                         padding: '0 10px',
                         borderRadius: '8px',
                         border: '1px solid var(--ds-border)',
@@ -778,10 +556,10 @@ export default function ThptHubPage() {
                       type="text"
                       value={searchQuery}
                       onChange={(e) => setSearchQuery(e.target.value)}
-                      placeholder="Tìm tên đề, tỉnh, chủ đề..."
+                      placeholder="Tìm tên đề, tỉnh..."
                       aria-label="Tìm kiếm đề thi THPT"
                       style={{
-                        height: '34px',
+                        height: '36px',
                         padding: '0 11px',
                         borderRadius: '8px',
                         border: '1px solid var(--ds-border)',
@@ -794,7 +572,6 @@ export default function ThptHubPage() {
                   </div>
                 </div>
 
-                {/* Exam Cards Grid */}
                 {filteredExams.length === 0 ? (
                   <div className="toeic-card" style={{ padding: '2rem', textAlign: 'center', color: 'var(--ds-text-muted)' }}>
                     Không tìm thấy đề thi nào khớp với bộ lọc hiện tại.
@@ -803,7 +580,7 @@ export default function ThptHubPage() {
                   <div
                     style={{
                       display: 'grid',
-                      gridTemplateColumns: 'repeat(auto-fill, minmax(295px, 1fr))',
+                      gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 290px), 1fr))',
                       gap: '0.85rem',
                     }}
                   >
@@ -823,21 +600,19 @@ export default function ThptHubPage() {
                               display: 'flex',
                               flexDirection: 'column',
                               justifyContent: 'space-between',
-                              gap: '0.7rem',
+                              gap: '0.65rem',
                               border: exam.is_exclusive_original
                                 ? '1.5px solid var(--ds-accent-border)'
                                 : undefined,
                             }}
                           >
                             <div>
-                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.5rem' }}>
+                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.45rem' }}>
                                 <ToeicBadge variant={exam.is_exclusive_original ? 'primary' : 'neutral'}>
                                   {exam.is_exclusive_original ? 'Độc Quyền 2027' : `Năm ${exam.year}`}
                                 </ToeicBadge>
                                 <div style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
-                                  {exam.has_bilingual && (
-                                    <ToeicBadge variant="success">Song ngữ</ToeicBadge>
-                                  )}
+                                  {exam.has_bilingual && <ToeicBadge variant="success">Song ngữ</ToeicBadge>}
                                   {bestAttempt && (
                                     <ToeicBadge variant="warning">
                                       {Number(bestAttempt.score10).toFixed(2)}đ
@@ -850,7 +625,7 @@ export default function ThptHubPage() {
                                 style={{
                                   fontSize: '0.92rem',
                                   fontWeight: 800,
-                                  margin: '0 0 0.35rem 0',
+                                  margin: '0 0 0.3rem 0',
                                   color: 'var(--ds-text-heading)',
                                   lineHeight: 1.38,
                                 }}
@@ -858,18 +633,16 @@ export default function ThptHubPage() {
                                 {exam.title}
                               </h3>
 
-                              <div style={{ fontSize: '0.76rem', color: 'var(--ds-text-muted)', display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                                <span>40 câu · 50 phút</span>
+                              <div style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
+                                <span>40 câu · 50p</span>
                                 <span>•</span>
                                 <span>Mục tiêu {exam.target_band}đ</span>
-                                <span>•</span>
-                                <span>{exam.reading_words} từ</span>
                               </div>
                             </div>
 
                             <div
                               style={{
-                                paddingTop: '0.6rem',
+                                paddingTop: '0.55rem',
                                 borderTop: '1px solid var(--ds-border-subtle)',
                                 display: 'flex',
                                 alignItems: 'center',
@@ -892,66 +665,140 @@ export default function ThptHubPage() {
               </div>
             )}
 
-            {/* TAB 2: 6 MICRO-DRILL PACKS (2026) */}
-            {hubTab === 'drills' && (
-              <div className="toeic-grid-2" style={{ gap: '0.9rem' }}>
-                {drillsIndex.map((drill) => (
-                  <Link
-                    key={drill.id}
-                    href={`/thpt/practice/${drill.id}`}
-                    style={{ textDecoration: 'none', color: 'inherit' }}
-                  >
-                    <div
-                      className="toeic-card toeic-card-interactive"
+            {/* TAB 2: WEEKLY NATIONAL MOCK EVENT + LEADERBOARD (With Visual Background) */}
+            {hubTab === 'weekly' && weeklyExam && (
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
+                <div
+                  className="toeic-card"
+                  style={{
+                    padding: '1.35rem 1.45rem',
+                    backgroundImage: `${weeklyOverlayBg}, url('/assets/banners/03-gamification-compete.webp')`,
+                    backgroundSize: 'cover',
+                    backgroundPosition: 'right center',
+                    border: '1.5px solid var(--ds-warning-border)',
+                  }}
+                >
+                  <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
+                    <ToeicBadge variant="warning">Đề Thi Thử Toàn Quốc Tuần Này ({weeklyExam.weekKey})</ToeicBadge>
+                    <ToeicBadge variant="success">Song ngữ Anh–Việt</ToeicBadge>
+                  </div>
+                  <h2 style={{ fontSize: '1.22rem', fontWeight: 900, margin: '0 0 0.4rem', color: 'var(--ds-text-heading)' }}>
+                    {weeklyExam.title}
+                  </h2>
+                  <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', margin: '0 0 1rem', maxWidth: '580px', lineHeight: 1.55 }}>
+                    Toàn bộ học sinh cùng thi chung 1 đề mỗi tuần (làm mới mỗi thứ Hai) để xếp hạng thực tế toàn quốc &amp; theo Tỉnh/Thành phố.
+                  </p>
+                  <div style={{ display: 'flex', gap: '0.6rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <Link href={`/thpt/tests/${weeklyExam.slug}`}>
+                      <ToeicButton variant="primary">
+                        Vào Thi Đề Tuần Này (50 Phút) &rarr;
+                      </ToeicButton>
+                    </Link>
+                    <select
+                      value={userProvince}
+                      onChange={(e) => {
+                        setUserProvince(e.target.value);
+                        saveThptUserProvince(e.target.value, userId);
+                      }}
+                      aria-label="Chọn Tỉnh hoặc Thành phố của bạn"
                       style={{
-                        height: '100%',
-                        padding: '1.15rem 1.25rem',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        justifyContent: 'space-between',
-                        gap: '0.75rem',
+                        height: '40px',
+                        padding: '0 10px',
+                        borderRadius: '10px',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-text)',
+                        fontSize: '0.8rem',
+                        fontWeight: 700,
                       }}
                     >
-                      <div>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.55rem' }}>
-                          <ToeicBadge variant="success">{drill.total_questions} Câu Chọn Lọc</ToeicBadge>
-                          <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                            ~{drill.target_time_min} phút / lượt
-                          </span>
-                        </div>
-                        <h3 style={{ fontSize: '0.98rem', fontWeight: 800, margin: '0 0 0.35rem 0', color: 'var(--ds-text-heading)' }}>
-                          {drill.title_vi}
-                        </h3>
-                        <p style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.5 }}>
-                          {drill.subtitle_vi}
-                        </p>
-                      </div>
-                      <div style={{ paddingTop: '0.6rem', borderTop: '1px solid var(--ds-border-subtle)', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
-                        <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                          Chấm tức thì + Lời giải 5 tầng
-                        </span>
-                        <span style={{ fontSize: '0.82rem', fontWeight: 800, color: 'var(--ds-accent)' }}>
-                          Luyện ngay &rarr;
-                        </span>
-                      </div>
+                      {VN_PROVINCES_TOP.map((p) => (
+                        <option key={p} value={p}>
+                          Tỉnh của bạn: {p}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
+                <div className="toeic-card" style={{ padding: '1.25rem' }}>
+                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.85rem', flexWrap: 'wrap' }}>
+                    <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                      Bảng Xếp Hạng Tuần Này
+                    </h3>
+                    <select
+                      value={lbProvince}
+                      onChange={(e) => setLbProvince(e.target.value)}
+                      aria-label="Lọc bảng xếp hạng theo tỉnh"
+                      style={{
+                        height: '34px',
+                        padding: '0 10px',
+                        borderRadius: '8px',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        color: 'var(--ds-text)',
+                        fontSize: '0.78rem',
+                        fontWeight: 700,
+                      }}
+                    >
+                      <option value="ALL">Toàn quốc</option>
+                      {VN_PROVINCES_TOP.filter((p) => p !== 'Toàn quốc').map((p) => (
+                        <option key={p} value={p}>{p}</option>
+                      ))}
+                    </select>
+                  </div>
+
+                  {weeklyLb.length === 0 ? (
+                    <div style={{ fontSize: '0.84rem', color: 'var(--ds-text-muted)', padding: '1rem 0', textAlign: 'center' }}>
+                      Chưa có điểm ghi nhận tuần này. Hãy là thí sinh đầu tiên ghi danh Top 1!
                     </div>
-                  </Link>
-                ))}
+                  ) : (
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+                      {weeklyLb.map((row) => (
+                        <div
+                          key={`${row.rank}_${row.displayName}`}
+                          style={{
+                            display: 'flex',
+                            alignItems: 'center',
+                            justifyContent: 'space-between',
+                            fontSize: '0.84rem',
+                            padding: '0.6rem 0.85rem',
+                            borderRadius: '10px',
+                            backgroundColor: 'var(--ds-bg-elevated)',
+                            border: '1px solid var(--ds-border-subtle)',
+                          }}
+                        >
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', minWidth: 0 }}>
+                            <strong style={{ color: row.rank <= 3 ? 'var(--ds-warning)' : 'var(--ds-text-muted)', minWidth: '26px' }}>
+                              #{row.rank}
+                            </strong>
+                            <span style={{ fontWeight: 700, color: 'var(--ds-text)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                              {row.displayName}
+                            </span>
+                            <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>({row.province})</span>
+                          </div>
+                          <strong style={{ color: 'var(--ds-accent)', flexShrink: 0 }}>
+                            {Number(row.score10).toFixed(2)}đ
+                          </strong>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
               </div>
             )}
 
-            {/* TAB 3: PROGRESS TRAJECTORY, MILESTONES, PARENT REPORT & RECENT HISTORY */}
-            {hubTab === 'history' && (
+            {/* TAB 3: PROGRESS TRAJECTORY, WEEKLY PLAN, MILESTONES & PARENT REPORT */}
+            {hubTab === 'progress' && (
               <div style={{ display: 'flex', flexDirection: 'column', gap: '1rem' }}>
-                {/* Score Trajectory SVG + Parent Report Export */}
                 <div className="toeic-card" style={{ padding: '1.25rem' }}>
                   <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.65rem', marginBottom: '0.9rem' }}>
                     <div>
                       <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
-                        Biểu Đồ Tiến Bộ Điểm Số (Thang 10.0)
+                        Biểu Đồ Tiến Bộ Điểm Số &amp; Kế Hoạch Tuần
                       </h3>
-                      <span style={{ fontSize: '0.76rem', color: 'var(--ds-text-muted)' }}>
-                        So sánh điểm các đề gần nhất với mục tiêu {targetScore.toFixed(1)}đ của bạn
+                      <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)' }}>
+                        Tuần này: {weeklyPlan.weeklyDone}/{weeklyPlan.weeklyExamTarget} đề 50p · Mục tiêu: {targetScore.toFixed(1)}đ
                       </span>
                     </div>
                     <ToeicButton
@@ -995,7 +842,6 @@ export default function ThptHubPage() {
                       return (
                         <div style={{ overflowX: 'auto' }}>
                           <svg viewBox={`0 0 ${W} ${H}`} style={{ width: '100%', maxHeight: '190px', display: 'block' }}>
-                            {/* Target dashed line */}
                             <line x1={padX} y1={targetY} x2={W - padX} y2={targetY} stroke="var(--ds-success)" strokeDasharray="5 5" strokeWidth="1.5" />
                             <text x={W - padX - 4} y={targetY - 6} textAnchor="end" fill="var(--ds-success)" fontSize="11" fontWeight="700">
                               Mục tiêu {targetScore.toFixed(1)}đ
@@ -1014,7 +860,7 @@ export default function ThptHubPage() {
                       );
                     })()
                   ) : (
-                    <div style={{ fontSize: '0.82rem', color: 'var(--ds-text-muted)', padding: '0.75rem 0' }}>
+                    <div style={{ fontSize: '0.82rem', color: 'var(--ds-text-muted)', padding: '0.5rem 0' }}>
                       Hoàn thành từ 2 đề thi thử trở lên để mở khóa đường biểu đồ tăng trưởng điểm số!
                     </div>
                   )}
@@ -1022,10 +868,10 @@ export default function ThptHubPage() {
 
                 {/* 6 Exam Season Milestones */}
                 <div className="toeic-card" style={{ padding: '1.25rem' }}>
-                  <h3 style={{ margin: '0 0 0.85rem', fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
-                    Cột Mốc Chinh Phục Mùa Thi 2026 ({milestones.filter((m) => m.unlocked).length}/{milestones.length})
+                  <h3 style={{ margin: '0 0 0.8rem', fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                    Cột Mốc Mùa Thi 2026 ({milestones.filter((m) => m.unlocked).length}/{milestones.length})
                   </h3>
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))', gap: '0.65rem' }}>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 210px), 1fr))', gap: '0.65rem' }}>
                     {milestones.map((m) => (
                       <div
                         key={m.id}
@@ -1053,26 +899,20 @@ export default function ThptHubPage() {
 
                 {/* Recent Attempts List */}
                 <div className="toeic-card" style={{ padding: '1.25rem' }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem' }}>
-                    <h3 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
-                      Lịch Sử Làm Bài Gần Đây
-                    </h3>
-                    <Link href="/thpt/flashcards" style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}>
-                      Ôn 703 Từ Vựng Hay Thi &rarr;
-                    </Link>
-                  </div>
-
+                  <h3 style={{ margin: '0 0 0.85rem', fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                    Lịch Sử Làm Bài Gần Đây
+                  </h3>
                   {summary.recentAttempts.length === 0 ? (
-                    <div style={{ padding: '1.5rem 0', textAlign: 'center', color: 'var(--ds-text-muted)', fontSize: '0.86rem' }}>
-                      Bạn chưa hoàn thành đề thi THPT nào. Hãy chọn một đề Độc Quyền 2027 để bắt đầu!
+                    <div style={{ padding: '1rem 0', textAlign: 'center', color: 'var(--ds-text-muted)', fontSize: '0.84rem' }}>
+                      Bạn chưa hoàn thành đề thi THPT nào. Hãy bắt đầu bằng bài Đo Trình Độ 15p hoặc Đề Độc Quyền 2027!
                     </div>
                   ) : (
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
                       {summary.recentAttempts.map((att, idx) => (
                         <div
                           key={idx}
                           style={{
-                            padding: '0.8rem 1rem',
+                            padding: '0.75rem 0.95rem',
                             borderRadius: '10px',
                             backgroundColor: 'var(--ds-bg-elevated)',
                             border: '1px solid var(--ds-border-subtle)',
@@ -1084,20 +924,17 @@ export default function ThptHubPage() {
                           }}
                         >
                           <div>
-                            <div style={{ fontWeight: 800, fontSize: '0.88rem', color: 'var(--ds-text-heading)' }}>
+                            <div style={{ fontWeight: 800, fontSize: '0.86rem', color: 'var(--ds-text-heading)' }}>
                               {att.title}
                             </div>
-                            <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '6px' }}>
-                              <StatusDot tone={att.score10 >= 8 ? 'success' : att.score10 >= 6 ? 'warning' : 'danger'} size={7} />
-                              <span>
-                                Đúng {att.correct}/{att.total} ({att.accuracyPct}%) · {att.mode === 'exam' ? 'Phòng Thi Tập Trung' : 'Luyện Tập'}
-                              </span>
+                            <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                              Đúng {att.correct}/{att.total} ({att.accuracyPct}%) · {att.mode === 'exam' ? 'Phòng Thi Tập Trung' : 'Luyện Tập'}
                             </div>
                           </div>
-                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-                            <span style={{ fontSize: '1.05rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                          <div style={{ display: 'flex', alignItems: 'center', gap: '0.7rem' }}>
+                            <strong style={{ fontSize: '1rem', color: 'var(--ds-accent)' }}>
                               {Number(att.score10).toFixed(2)}đ
-                            </span>
+                            </strong>
                             <Link
                               href={`/thpt/tests/${att.slug}`}
                               style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}

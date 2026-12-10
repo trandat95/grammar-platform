@@ -73,3 +73,109 @@
     transition: none;
   }
 }
+
+/* ==========================================================================
+   THPT 2026 Mobile-First Deep Ergonomics (360px - 1023px)
+   - Zero bottom-nav collision, compact 1-row sticky header, 36vh split reader
+   - WCAG 2.2 AA touch targets (>= 40px), zero horizontal overflow
+   ========================================================================== */
+.thpt-hscroll-strip {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  padding-bottom: 2px;
+  max-width: 100%;
+}
+.thpt-hscroll-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.thpt-fc-rating-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.55rem;
+}
+
+.thpt-filter-controls {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.thpt-mobile-thumb-bar {
+  display: none;
+}
+
+@media (max-width: 1023px) {
+  .thpt-studio-workspace {
+    padding-bottom: 132px !important;
+  }
+  .thpt-studio-workspace.is-focus-mode {
+    padding-bottom: 84px !important;
+  }
+  .thpt-mobile-thumb-bar {
+    display: flex !important;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: calc(60px + env(safe-area-inset-bottom, 0px));
+    z-index: 88;
+    padding: 0.5rem 0.75rem;
+    background-color: var(--ds-card);
+    border-top: 1px solid var(--ds-border);
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.08);
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.45rem;
+    box-sizing: border-box;
+  }
+  .thpt-mobile-thumb-bar.is-focus-mode {
+    bottom: 0;
+    z-index: 1210;
+    padding-bottom: calc(0.55rem + env(safe-area-inset-bottom, 0px));
+  }
+  .thpt-passage-card.is-split-mobile {
+    max-height: 36vh;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    border-bottom: 2px solid var(--ds-accent-border);
+  }
+}
+
+@media (max-width: 640px) {
+  .thpt-studio-topbar {
+    padding: 0.45rem 0.65rem !important;
+    gap: 0.4rem !important;
+  }
+  .thpt-studio-topbar-title {
+    display: none !important;
+  }
+  .thpt-studio-topbar-progress {
+    display: none !important;
+  }
+  .thpt-fc-rating-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+  .thpt-filter-controls {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .thpt-filter-controls select,
+  .thpt-filter-controls input {
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0 !important;
+    min-height: 40px;
+    box-sizing: border-box;
+  }
+  .thpt-touch-btn {
+    min-height: 38px !important;
+    min-width: 38px !important;
+  }
+}

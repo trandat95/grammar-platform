@@ -797,8 +797,9 @@ h1, h2, h3, h4, h5, h6 {
     box-sizing: border-box;
     overflow: hidden;
     z-index: 90;
-    display: grid;
-    grid-template-columns: repeat(6, minmax(0, 1fr));
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
     background: var(--ds-glass);
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
@@ -806,6 +807,7 @@ h1, h2, h3, h4, h5, h6 {
     padding: 4px 2px env(safe-area-inset-bottom, 0px);
   }
   .ge-mobile-nav-item {
+    flex: 1 1 0;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -813,7 +815,7 @@ h1, h2, h3, h4, h5, h6 {
     gap: 2px;
     min-height: 44px;
     min-width: 0 !important;
-    font-size: 0.65rem;
+    font-size: 0.62rem;
     font-weight: 600;
     color: var(--ds-text-muted);
     background: transparent;

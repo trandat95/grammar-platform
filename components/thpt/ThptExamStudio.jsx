@@ -792,6 +792,7 @@ export default function ThptExamStudio({
       }
     >
       <div
+        className={`thpt-studio-workspace ${isFocusMode ? 'is-focus-mode' : ''}`}
         style={{
           maxWidth: isFocusMode ? '1460px' : '1380px',
           margin: '0 auto',
@@ -802,7 +803,7 @@ export default function ThptExamStudio({
       >
       {/* 2A. STICKY STUDIO TOP CONTROL BAR */}
       <div
-        className="toeic-card"
+        className="toeic-card thpt-studio-topbar"
         style={{
           position: 'sticky',
           top: isFocusMode ? '0.45rem' : '62px',
@@ -825,6 +826,7 @@ export default function ThptExamStudio({
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
+              minHeight: '36px',
               padding: '5px 10px',
               borderRadius: '8px',
               border: '1px solid var(--ds-border)',
@@ -838,7 +840,7 @@ export default function ThptExamStudio({
           >
             &larr; Thoát
           </Link>
-          <div style={{ minWidth: 0 }}>
+          <div className="thpt-studio-topbar-title" style={{ minWidth: 0 }}>
             <div
               style={{
                 fontSize: '0.88rem',
@@ -867,6 +869,7 @@ export default function ThptExamStudio({
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
           <span
+            className="thpt-studio-topbar-progress"
             style={{
               padding: '4px 10px',
               borderRadius: '999px',
@@ -948,16 +951,7 @@ export default function ThptExamStudio({
           marginBottom: '0.85rem',
         }}
       >
-        <div
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            gap: '0.35rem',
-            overflowX: 'auto',
-            paddingBottom: '2px',
-            maxWidth: '100%',
-          }}
-        >
+        <div className="thpt-hscroll-strip">
           {THPT_SECTION_GROUPS.map((grp, idx) => {
             const grpQs = questions.filter((q) => q.number >= grp.range[0] && q.number <= grp.range[1]);
             const answeredInGrp = grpQs.filter((q) => Boolean(userAnswers[q.number])).length;
@@ -1211,7 +1205,7 @@ export default function ThptExamStudio({
           {activePassage && (
             <div
               onDoubleClick={handlePassageDoubleClick}
-              className={`toeic-card ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''}`}
+              className={`toeic-card toeic-passage-pane thpt-passage-card ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''} ${mobileTab === 'split' ? 'is-split-mobile' : ''}`}
               style={{
                 padding: '1.15rem 1.3rem',
                 borderTop: `3.5px solid ${passageSkin?.accent || 'var(--ds-accent)'}`,
@@ -1261,6 +1255,7 @@ export default function ThptExamStudio({
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
                   <button
                     type="button"
+                    className="thpt-touch-btn"
                     onClick={() => updateFontSize(-1)}
                     title="Giảm cỡ chữ"
                     style={{
@@ -1281,6 +1276,7 @@ export default function ThptExamStudio({
                   </span>
                   <button
                     type="button"
+                    className="thpt-touch-btn"
                     onClick={() => updateFontSize(1)}
                     title="Tăng cỡ chữ"
                     style={{
@@ -1299,6 +1295,7 @@ export default function ThptExamStudio({
 
                   <button
                     type="button"
+                    className="thpt-touch-btn"
                     onClick={toggleFontStyle}
                     title="Đổi kiểu chữ Sách in / Hiện đại"
                     style={{
@@ -1963,24 +1960,8 @@ export default function ThptExamStudio({
         </aside>
       </div>
 
-      {/* MOBILE BOTTOM THUMB BAR (< 1024px) */}
-      <div
-        className="gp-toeic-mobile-thumb-bar"
-        style={{
-          display: 'none',
-          position: 'fixed',
-          bottom: 0,
-          left: 0,
-          right: 0,
-          zIndex: 45,
-          padding: '0.6rem 0.85rem',
-          backgroundColor: 'var(--ds-card)',
-          borderTop: '1px solid var(--ds-border)',
-          alignItems: 'center',
-          justifyContent: 'space-between',
-          gap: '0.5rem',
-        }}
-      >
+      {/* MOBILE BOTTOM THUMB BAR (< 1024px) — Zero overlap with AppShell bottom nav */}
+      <div className={`thpt-mobile-thumb-bar ${isFocusMode ? 'is-focus-mode' : ''}`}>
         <ToeicButton
           variant="secondary"
           size="sm"
@@ -1993,6 +1974,7 @@ export default function ThptExamStudio({
           type="button"
           onClick={() => setMobilePaletteOpen((v) => !v)}
           style={{
+            minHeight: '38px',
             padding: '6px 12px',
             borderRadius: '8px',
             border: '1px solid var(--ds-accent-border)',
@@ -2003,7 +1985,7 @@ export default function ThptExamStudio({
             cursor: 'pointer',
           }}
         >
-          Câu {activeQuestion?.number}/40 ({scoreSummary.answered} đã chọn)
+          Câu {activeQuestion?.number}/40 ({scoreSummary.answered})
         </button>
         <ToeicButton
           variant="primary"
@@ -2015,13 +1997,13 @@ export default function ThptExamStudio({
         </ToeicButton>
       </div>
 
-      {/* MOBILE PALETTE DRAWER */}
+      {/* MOBILE PALETTE DRAWER (Roomy 5-column 44px touch targets grouped by 6 sections) */}
       {mobilePaletteOpen && (
         <div
           style={{
             position: 'fixed',
             inset: 0,
-            zIndex: 60,
+            zIndex: 1250,
             backgroundColor: 'rgba(0,0,0,0.55)',
             display: 'flex',
             alignItems: 'flex-end',
@@ -2032,50 +2014,68 @@ export default function ThptExamStudio({
             className="toeic-card"
             style={{
               width: '100%',
-              maxHeight: '72vh',
+              maxHeight: '78vh',
               overflowY: 'auto',
-              borderRadius: '16px 16px 0 0',
-              padding: '1rem',
+              borderRadius: '18px 18px 0 0',
+              padding: '1.1rem 1rem calc(1.25rem + env(safe-area-inset-bottom, 0px))',
             }}
             onClick={(e) => e.stopPropagation()}
           >
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem' }}>
-              <strong style={{ fontSize: '0.9rem' }}>Chọn nhanh câu hỏi (40 câu)</strong>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.85rem' }}>
+              <strong style={{ fontSize: '0.94rem', color: 'var(--ds-text-heading)' }}>
+                Phiếu Câu Hỏi ({scoreSummary.answered}/40 đã chọn)
+              </strong>
               <button
                 type="button"
                 onClick={() => setMobilePaletteOpen(false)}
-                style={{ border: 'none', background: 'transparent', color: 'var(--ds-text-muted)', fontWeight: 800, cursor: 'pointer' }}
+                style={{ minHeight: '36px', minWidth: '64px', border: '1px solid var(--ds-border)', borderRadius: '8px', background: 'var(--ds-bg-elevated)', color: 'var(--ds-text)', fontWeight: 800, cursor: 'pointer' }}
               >
                 Đóng ✕
               </button>
             </div>
-            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(8, minmax(0, 1fr))', gap: '6px' }}>
-              {questions.map((q, idx) => {
-                const ans = userAnswers[q.number];
-                const isCur = idx === activeIndex;
-                return (
-                  <button
-                    key={q.number}
-                    type="button"
-                    onClick={() => {
-                      setActiveIndex(idx);
-                      setMobilePaletteOpen(false);
-                    }}
-                    style={{
-                      height: '34px',
-                      borderRadius: '7px',
-                      fontSize: '0.78rem',
-                      fontWeight: 800,
-                      border: `1.5px solid ${isCur ? 'var(--ds-btn-primary)' : ans ? 'var(--ds-accent-border)' : 'var(--ds-border)'}`,
-                      backgroundColor: ans ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
-                      color: ans ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                    }}
-                  >
-                    {q.number}
-                  </button>
-                );
-              })}
-            </div>
+            {THPT_SECTION_GROUPS.map((grp) => {
+              const grpQs = questions.filter((q) => q.number >= grp.range[0] && q.number <= grp.range[1]);
+              return (
+                <div key={grp.id} style={{ marginBottom: '0.85rem' }}>
+                  <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)', marginBottom: '0.4rem' }}>
+                    {grp.title}
+                  </div>
+                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(5, minmax(0, 1fr))', gap: '7px' }}>
+                    {grpQs.map((q) => {
+                      const idx = questions.findIndex((item) => item.number === q.number);
+                      const ans = userAnswers[q.number];
+                      const isCur = idx === activeIndex;
+                      const flag = flaggedNums.includes(q.number);
+                      return (
+                        <button
+                          key={q.number}
+                          type="button"
+                          onClick={() => {
+                            setActiveIndex(idx);
+                            setMobilePaletteOpen(false);
+                          }}
+                          style={{
+                            position: 'relative',
+                            height: '44px',
+                            borderRadius: '9px',
+                            fontSize: '0.84rem',
+                            fontWeight: 800,
+                            border: `${isCur ? '2px' : '1.5px'} solid ${isCur ? 'var(--ds-btn-primary)' : ans ? 'var(--ds-accent-border)' : 'var(--ds-border)'}`,
+                            backgroundColor: ans ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                            color: ans ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                          }}
+                        >
+                          {q.number}
+                          {flag && (
+                            <span style={{ position: 'absolute', top: '4px', right: '4px', width: '6px', height: '6px', borderRadius: '999px', backgroundColor: 'var(--ds-warning)' }} />
+                          )}
+                        </button>
+                      );
+                    })}
+                  </div>
+                </div>
+              );
+            })}
           </div>
         </div>
       )}

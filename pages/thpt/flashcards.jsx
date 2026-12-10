@@ -104,8 +104,8 @@ export default function ThptFlashcardsPage() {
                 </div>
               </div>
 
-              {/* 10 Thematic Module Chips */}
-              <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap' }}>
+              {/* 10 Thematic Module Chips (Horizontal touch scroll on mobile) */}
+              <div className="thpt-hscroll-strip" style={{ gap: '0.4rem' }}>
                 <button
                   type="button"
                   onClick={() => {
@@ -114,9 +114,11 @@ export default function ThptFlashcardsPage() {
                     setFlipped(false);
                   }}
                   style={{
-                    padding: '4px 10px',
+                    minHeight: '34px',
+                    whiteSpace: 'nowrap',
+                    padding: '4px 12px',
                     borderRadius: '999px',
-                    fontSize: '0.74rem',
+                    fontSize: '0.75rem',
                     fontWeight: 800,
                     cursor: 'pointer',
                     border: `1px solid ${selectedModule === 'ALL' ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
@@ -136,9 +138,11 @@ export default function ThptFlashcardsPage() {
                       setFlipped(false);
                     }}
                     style={{
-                      padding: '4px 10px',
+                      minHeight: '34px',
+                      whiteSpace: 'nowrap',
+                      padding: '4px 12px',
                       borderRadius: '999px',
-                      fontSize: '0.74rem',
+                      fontSize: '0.75rem',
                       fontWeight: 700,
                       cursor: 'pointer',
                       border: `1px solid ${selectedModule === m.module_id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
@@ -227,70 +231,90 @@ export default function ThptFlashcardsPage() {
                     Lật thẻ xem đáp án
                   </ToeicButton>
                 ) : (
-                  <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, minmax(0, 1fr))', gap: '0.5rem' }}>
+                  <div className="thpt-fc-rating-grid">
                     <button
                       type="button"
                       onClick={() => handleRate(1)}
                       style={{
-                        padding: '0.65rem 0.4rem',
-                        borderRadius: '10px',
+                        minHeight: '54px',
+                        padding: '0.55rem 0.5rem',
+                        borderRadius: '11px',
                         border: '1.5px solid var(--ds-danger-border)',
                         backgroundColor: 'var(--ds-danger-bg)',
                         color: 'var(--ds-danger)',
-                        fontWeight: 800,
-                        fontSize: '0.8rem',
                         cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '2px',
                       }}
                     >
-                      Quên (15p)
+                      <strong style={{ fontSize: '0.86rem' }}>Quên rồi</strong>
+                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Ôn lại 15 phút</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => handleRate(2)}
                       style={{
-                        padding: '0.65rem 0.4rem',
-                        borderRadius: '10px',
+                        minHeight: '54px',
+                        padding: '0.55rem 0.5rem',
+                        borderRadius: '11px',
                         border: '1.5px solid var(--ds-warning-border)',
                         backgroundColor: 'var(--ds-warning-bg)',
                         color: 'var(--ds-warning)',
-                        fontWeight: 800,
-                        fontSize: '0.8rem',
                         cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '2px',
                       }}
                     >
-                      Khó (1 ngày)
+                      <strong style={{ fontSize: '0.86rem' }}>Hơi khó</strong>
+                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 1 ngày</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => handleRate(3)}
                       style={{
-                        padding: '0.65rem 0.4rem',
-                        borderRadius: '10px',
+                        minHeight: '54px',
+                        padding: '0.55rem 0.5rem',
+                        borderRadius: '11px',
                         border: '1.5px solid var(--ds-accent-border)',
                         backgroundColor: 'var(--ds-accent-bg)',
                         color: 'var(--ds-accent)',
-                        fontWeight: 800,
-                        fontSize: '0.8rem',
                         cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '2px',
                       }}
                     >
-                      Tốt (3 ngày)
+                      <strong style={{ fontSize: '0.86rem' }}>Nhớ tốt</strong>
+                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 3 ngày</span>
                     </button>
                     <button
                       type="button"
                       onClick={() => handleRate(4)}
                       style={{
-                        padding: '0.65rem 0.4rem',
-                        borderRadius: '10px',
+                        minHeight: '54px',
+                        padding: '0.55rem 0.5rem',
+                        borderRadius: '11px',
                         border: '1.5px solid var(--ds-success-border)',
                         backgroundColor: 'var(--ds-success-bg)',
                         color: 'var(--ds-success)',
-                        fontWeight: 800,
-                        fontSize: '0.8rem',
                         cursor: 'pointer',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '2px',
                       }}
                     >
-                      Dễ (4+ ngày)
+                      <strong style={{ fontSize: '0.86rem' }}>Rất dễ</strong>
+                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 4+ ngày</span>
                     </button>
                   </div>
                 )}

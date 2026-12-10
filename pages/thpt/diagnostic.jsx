@@ -43,6 +43,7 @@ export default function ThptDiagnosticPage() {
   const [resultObj, setResultObj] = useState(null);
   const [showReview, setShowReview] = useState(false);
   const [fontSize, setFontSize] = useState(16);
+  const [mobileTab, setMobileTab] = useState('split'); // 'passage' | 'questions' | 'split'
 
   useEffect(() => {
     setLatestSaved(getThptLatestDiagnostic(userId));
@@ -371,8 +372,8 @@ export default function ThptDiagnosticPage() {
                   </div>
                 </div>
 
-                {/* Quick 20-Question Strip */}
-                <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap', marginBottom: '0.9rem' }}>
+                {/* Quick 20-Question Strip (Horizontal momentum scroll + 38px touch targets) */}
+                <div className="thpt-hscroll-strip" style={{ marginBottom: '0.85rem' }}>
                   {questions.map((q, idx) => {
                     const isCur = idx === qIdx;
                     const hasAns = Boolean(answers[q.diag_number]);
@@ -382,10 +383,11 @@ export default function ThptDiagnosticPage() {
                         type="button"
                         onClick={() => setQIdx(idx)}
                         style={{
-                          width: '32px',
-                          height: '30px',
-                          borderRadius: '7px',
-                          fontSize: '0.75rem',
+                          minWidth: '38px',
+                          height: '38px',
+                          flexShrink: 0,
+                          borderRadius: '8px',
+                          fontSize: '0.8rem',
                           fontWeight: 800,
                           cursor: 'pointer',
                           border: `${isCur ? '2px' : '1px'} solid ${isCur ? 'var(--ds-btn-primary)' : hasAns ? 'var(--ds-accent-border)' : 'var(--ds-border)'}`,
@@ -399,10 +401,36 @@ export default function ThptDiagnosticPage() {
                   })}
                 </div>
 
+                {/* Mobile 3-Tab Switcher for Diagnostic Passage Questions */}
+                {currentPassage && (
+                  <div className="toeic-mobile-tabs-bar" style={{ marginBottom: '0.75rem', width: '100%' }}>
+                    <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, minmax(0, 1fr))', gap: '0.35rem', padding: '0.25rem', backgroundColor: 'var(--ds-bg-elevated)', borderRadius: '10px', border: '1px solid var(--ds-border)' }}>
+                      {[
+                        { id: 'passage', label: 'Bài Đọc' },
+                        { id: 'questions', label: `Câu ${currentQ.diag_number}` },
+                        { id: 'split', label: 'Chia Đôi' },
+                      ].map((t) => (
+                        <button
+                          key={t.id}
+                          type="button"
+                          onClick={() => setMobileTab(t.id)}
+                          className={`toeic-target-chip ${mobileTab === t.id ? 'active' : ''}`}
+                          style={{ minHeight: '36px', fontSize: '0.76rem', fontWeight: 800 }}
+                        >
+                          {t.label}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                )}
+
                 {/* Split Passage + Question */}
                 <div className={currentPassage ? 'gp-toeic-split-reader-grid' : ''}>
                   {currentPassage && (
-                    <div className="toeic-card" style={{ padding: '1.2rem 1.3rem', borderTop: '3px solid var(--ds-accent)' }}>
+                    <div
+                      className={`toeic-card toeic-passage-pane thpt-passage-card ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''} ${mobileTab === 'split' ? 'is-split-mobile' : ''}`}
+                      style={{ padding: '1.2rem 1.3rem', borderTop: '3px solid var(--ds-accent)' }}
+                    >
                       {currentPassage.title && (
                         <h3 style={{ margin: '0 0 0.75rem', fontSize: `${fontSize + 2}px`, fontWeight: 800, color: 'var(--ds-text-heading)' }}>
                           {currentPassage.title}
@@ -423,7 +451,10 @@ export default function ThptDiagnosticPage() {
                     </div>
                   )}
 
-                  <div className="toeic-card" style={{ padding: '1.3rem' }}>
+                  <div
+                    className={`toeic-card ${currentPassage && mobileTab === 'passage' ? 'toeic-pane-hidden-mobile' : ''}`}
+                    style={{ padding: '1.3rem' }}
+                  >
                     <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.85rem' }}>
                       <ToeicBadge variant="primary">Câu {currentQ.diag_number} / 20</ToeicBadge>
                       {currentQ.question_subtype && <ToeicBadge variant="neutral">{currentQ.question_subtype}</ToeicBadge>}
