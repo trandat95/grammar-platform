@@ -61,6 +61,11 @@ export default function ThptHubPage() {
   const [sourceFilter, setSourceFilter] = useState('all'); // 'all' | 'exclusive' | '2026' | '2025'
   const [provinceFilter, setProvinceFilter] = useState('ALL');
   const [searchQuery, setSearchQuery] = useState('');
+  const [visibleCount, setVisibleCount] = useState(12);
+
+  useEffect(() => {
+    setVisibleCount(12);
+  }, [sourceFilter, provinceFilter, searchQuery]);
 
   const weeklyExam = useMemo(() => getWeeklyFeaturedThptExam(examsIndex), []);
   const countdown = useMemo(() => getThptCountdownInfo(), []);
@@ -163,10 +168,51 @@ export default function ThptHubPage() {
   const provinces = useMemo(() => {
     const set = new Set();
     for (const e of examsIndex) {
-      if (e.province_or_school) set.add(e.province_or_school);
+      if (e.province_or_school && !e.is_exclusive_original) set.add(e.province_or_school);
     }
     return ['ALL', ...Array.from(set).sort((a, b) => a.localeCompare(b, 'vi'))];
   }, []);
+
+  const getExamCardView = (exam) => {
+    const rawBand = String(exam.target_band || '');
+    const scoreMatch = rawBand.match(/(\d\.\d\s*[–-]\s*\d\.\d\+?)/);
+    const shortBand = scoreMatch ? `${scoreMatch[1].replace(/\s+/g, '')}đ` : '7.5–8.5đ';
+
+    let bandVariant = 'primary';
+    if (shortBand.startsWith('6.')) bandVariant = 'success';
+    else if (shortBand.startsWith('8.')) bandVariant = 'warning';
+
+    if (exam.is_exclusive_original) {
+      const numMatch = String(exam.slug || '').match(/(\d{2})$/);
+      const numStr = numMatch ? numMatch[1] : String(exam.test_num || '01').padStart(2, '0');
+      const levelTag = rawBand.includes('Nền tảng')
+        ? 'Nền tảng'
+        : rawBand.includes('Nâng cao') || rawBand.includes('Vận dụng')
+        ? 'Nâng cao'
+        : 'Chuẩn 2026';
+      return {
+        chip: `Đề ${numStr}`,
+        title: `Đề Độc Quyền #${numStr} · ${levelTag}`,
+        meta: exam.has_bilingual ? 'Song ngữ Anh–Việt · 50p' : '40 câu · 50p',
+        shortBand,
+        bandVariant,
+      };
+    }
+
+    const cleanTitle =
+      exam.province_or_school ||
+      String(exam.title || '')
+        .replace(/^Đề thi thử TN THPT Tiếng Anh\s*\d{4}\s*[–-]\s*/i, '')
+        .trim();
+
+    return {
+      chip: `${exam.year}`,
+      title: cleanTitle,
+      meta: 'Đề Sở/Trường · 40 câu · 50p',
+      shortBand,
+      bandVariant,
+    };
+  };
 
   const filteredExams = useMemo(() => {
     const q = searchQuery.trim().toLowerCase();
@@ -577,15 +623,17 @@ export default function ThptHubPage() {
                     Không tìm thấy đề thi nào khớp với bộ lọc hiện tại.
                   </div>
                 ) : (
+                  <>
                   <div
                     style={{
                       display: 'grid',
-                      gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 290px), 1fr))',
-                      gap: '0.85rem',
+                      gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 268px), 1fr))',
+                      gap: '0.75rem',
                     }}
                   >
-                    {filteredExams.map((exam) => {
+                    {filteredExams.slice(0, visibleCount).map((exam) => {
                       const bestAttempt = summary.bySlug[exam.slug];
+                      const cv = getExamCardView(exam);
                       return (
                         <Link
                           key={exam.slug}
@@ -596,7 +644,7 @@ export default function ThptHubPage() {
                             className="toeic-card toeic-card-interactive"
                             style={{
                               height: '100%',
-                              padding: '1rem 1.1rem',
+                              padding: '0.9rem 1rem',
                               display: 'flex',
                               flexDirection: 'column',
                               justifyContent: 'space-between',
@@ -607,37 +655,40 @@ export default function ThptHubPage() {
                             }}
                           >
                             <div>
-                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem', flexWrap: 'wrap', marginBottom: '0.45rem' }}>
-                                <ToeicBadge variant={exam.is_exclusive_original ? 'primary' : 'neutral'}>
-                                  {exam.is_exclusive_original ? 'Độc Quyền 2027' : `Năm ${exam.year}`}
-                                </ToeicBadge>
-                                <div style={{ display: 'flex', gap: '4px', alignItems: 'center' }}>
-                                  {exam.has_bilingual && <ToeicBadge variant="success">Song ngữ</ToeicBadge>}
-                                  {bestAttempt && (
-                                    <ToeicBadge variant="warning">
-                                      {Number(bestAttempt.score10).toFixed(2)}đ
-                                    </ToeicBadge>
-                                  )}
-                                </div>
+                              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.4rem', marginBottom: '0.5rem' }}>
+                                <span
+                                  style={{
+                                    display: 'inline-flex',
+                                    alignItems: 'center',
+                                    padding: '2px 9px',
+                                    borderRadius: '7px',
+                                    fontSize: '0.74rem',
+                                    fontWeight: 900,
+                                    backgroundColor: exam.is_exclusive_original ? 'var(--ds-btn-primary)' : 'var(--ds-bg-elevated)',
+                                    color: exam.is_exclusive_original ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
+                                    border: exam.is_exclusive_original ? 'none' : '1px solid var(--ds-border)',
+                                  }}
+                                >
+                                  {cv.chip}
+                                </span>
+                                <ToeicBadge variant={cv.bandVariant}>{cv.shortBand}</ToeicBadge>
                               </div>
 
                               <h3
                                 style={{
-                                  fontSize: '0.92rem',
+                                  fontSize: '0.94rem',
                                   fontWeight: 800,
-                                  margin: '0 0 0.3rem 0',
+                                  margin: 0,
                                   color: 'var(--ds-text-heading)',
-                                  lineHeight: 1.38,
+                                  lineHeight: 1.35,
+                                  display: '-webkit-box',
+                                  WebkitLineClamp: 2,
+                                  WebkitBoxOrient: 'vertical',
+                                  overflow: 'hidden',
                                 }}
                               >
-                                {exam.title}
+                                {cv.title}
                               </h3>
-
-                              <div style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
-                                <span>40 câu · 50p</span>
-                                <span>•</span>
-                                <span>Mục tiêu {exam.target_band}đ</span>
-                              </div>
                             </div>
 
                             <div
@@ -647,13 +698,21 @@ export default function ThptHubPage() {
                                 display: 'flex',
                                 alignItems: 'center',
                                 justifyContent: 'space-between',
+                                gap: '0.4rem',
                               }}
                             >
-                              <span style={{ fontSize: '0.74rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>
-                                {exam.province_or_school}
+                              <span style={{ fontSize: '0.73rem', fontWeight: 600, color: 'var(--ds-text-muted)' }}>
+                                {cv.meta}
                               </span>
-                              <span style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)' }}>
-                                {bestAttempt ? 'Thi lại →' : 'Vào thi →'}
+                              <span
+                                style={{
+                                  fontSize: '0.78rem',
+                                  fontWeight: 800,
+                                  color: bestAttempt ? 'var(--ds-success)' : 'var(--ds-accent)',
+                                  whiteSpace: 'nowrap',
+                                }}
+                              >
+                                {bestAttempt ? `${Number(bestAttempt.score10).toFixed(1)}đ · Thi lại →` : 'Vào thi →'}
                               </span>
                             </div>
                           </div>
@@ -661,6 +720,18 @@ export default function ThptHubPage() {
                       );
                     })}
                   </div>
+
+                  {visibleCount < filteredExams.length && (
+                    <div style={{ textAlign: 'center', marginTop: '1.15rem' }}>
+                      <ToeicButton
+                        variant="secondary"
+                        onClick={() => setVisibleCount((c) => c + 12)}
+                      >
+                        Xem thêm đề ({filteredExams.length - visibleCount} đề còn lại)
+                      </ToeicButton>
+                    </div>
+                  )}
+                  </>
                 )}
               </div>
             )}
