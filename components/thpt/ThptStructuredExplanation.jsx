@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { KitIcon, StatusDot } from '../ui-2026/KitIcon';
+import ThptTwinDrillModal from './ThptTwinDrillModal';
 
 function safeText(val) {
   if (val === null || val === undefined) return '';
@@ -18,8 +19,10 @@ export default function ThptStructuredExplanation({
   question,
   selectedOption,
   defaultExpanded = false,
+  allowTwinDrill = true,
 }) {
   const [expanded, setExpanded] = useState(Boolean(defaultExpanded));
+  const [twinModalOpen, setTwinModalOpen] = useState(false);
 
   // Auto-collapse whenever switching to a new question
   useEffect(() => {
@@ -160,6 +163,32 @@ export default function ThptStructuredExplanation({
             >
               <KitIcon name="search" size={13} />
               <span>{expanded ? 'Thu gọn giải thích' : 'Xem giải thích chi tiết'}</span>
+            </button>
+          )}
+
+          {allowTwinDrill && !isCorrect && (
+            <button
+              type="button"
+              onClick={() => setTwinModalOpen(true)}
+              className="ds-focusable"
+              style={{
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '4px',
+                minHeight: '34px',
+                padding: '0.35rem 0.75rem',
+                borderRadius: '8px',
+                fontSize: '0.76rem',
+                fontWeight: 800,
+                cursor: 'pointer',
+                border: '1.5px solid var(--ds-warning-border)',
+                backgroundColor: 'var(--ds-warning-bg)',
+                color: 'var(--ds-warning)',
+                whiteSpace: 'nowrap',
+              }}
+            >
+              <KitIcon name="bolt" size={13} />
+              <span>Luyện 3 câu cùng dạng</span>
             </button>
           )}
 
@@ -376,6 +405,13 @@ export default function ThptStructuredExplanation({
             </div>
           )}
         </div>
+      )}
+      {twinModalOpen && (
+        <ThptTwinDrillModal
+          isOpen={twinModalOpen}
+          onClose={() => setTwinModalOpen(false)}
+          sourceQuestion={question}
+        />
       )}
     </div>
   );

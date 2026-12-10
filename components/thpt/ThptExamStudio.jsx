@@ -16,6 +16,7 @@ import {
   THPT_SECTION_GROUPS,
 } from '../../lib/thpt/thpt-client-store';
 import { downloadThptScoreCardPng } from '../../lib/thpt/share-card-generator';
+import { speakEnglish } from '../../lib/thpt/speech-audio';
 import {
   detectThptPassageSkin,
   parseThptPassageBlocks,
@@ -227,6 +228,7 @@ export default function ThptExamStudio({
   const [savedDraft, setSavedDraft] = useState(null);
   const [percentileInfo, setPercentileInfo] = useState(null);
   const [challengeCopied, setChallengeCopied] = useState(false);
+  const [questionTimings, setQuestionTimings] = useState({}); // { [qNum]: seconds }
 
   // Parse optional friend challenge query (?challenge=8.50-38m)
   const challengeInfo = useMemo(() => {
@@ -381,6 +383,7 @@ export default function ThptExamStudio({
     setDictLookup(null);
     setPercentileInfo(null);
     setChallengeCopied(false);
+    setQuestionTimings({});
   }, [examData?.slug, examData?.time_limit_sec]);
 
   // Auto-save draft whenever answers change while in session
@@ -519,11 +522,18 @@ export default function ThptExamStudio({
     }
   }, [examData, sessionMode, scoreSummary, elapsedSec, userId, authToken, userName, questions, passages, userAnswers]);
 
-  // Countdown timer in Exam Mode
+  // Countdown timer & per-question pacing tracker in Exam Mode (pauses when tab hidden)
   useEffect(() => {
     if (sessionMode !== 'exam' || submitted) return;
     const timer = setInterval(() => {
+      if (typeof document !== 'undefined' && document.hidden) return;
       setElapsedSec((prev) => prev + 1);
+      if (activeQuestion?.number) {
+        setQuestionTimings((prev) => ({
+          ...prev,
+          [activeQuestion.number]: (prev[activeQuestion.number] || 0) + 1,
+        }));
+      }
       setTimeLeftSec((prev) => {
         if (prev <= 1) {
           clearInterval(timer);
@@ -533,7 +543,38 @@ export default function ThptExamStudio({
       });
     }, 1000);
     return () => clearInterval(timer);
-  }, [sessionMode, submitted]);
+  }, [sessionMode, submitted, activeQuestion?.number]);
+
+  // 6-Section Pacing & Top 3 Time-Sink Analysis (Ideal 50-minute THPT allocation)
+  const pacingReport = useMemo(() => {
+    const IDEAL_SEC = { 1: 300, 2: 300, 3: 360, 4: 480, 5: 660, 6: 900 };
+    const sections = THPT_SECTION_GROUPS.map((grp) => {
+      let spentSec = 0;
+      for (let n = grp.range[0]; n <= grp.range[1]; n++) {
+        spentSec += questionTimings[n] || 0;
+      }
+      const idealSec = IDEAL_SEC[grp.id] || 300;
+      const ratio = idealSec > 0 ? spentSec / idealSec : 0;
+      const status =
+        spentSec === 0
+          ? 'Chưa đo'
+          : ratio <= 1.05
+          ? 'Đúng nhịp'
+          : ratio <= 1.3
+          ? 'Hơi chậm'
+          : 'Quá giờ';
+      return { ...grp, spentSec, idealSec, status };
+    });
+
+    const topWrongSlow = questions
+      .filter((q) => (questionTimings[q.number] || 0) >= 20 && userAnswers[q.number] !== q.correct_answer)
+      .map((q) => ({ number: q.number, sec: questionTimings[q.number] || 0, subtype: formatSubtypeVi(q.question_subtype) || `Câu ${q.number}` }))
+      .sort((a, b) => b.sec - a.sec)
+      .slice(0, 3);
+
+    const hasTimingData = Object.keys(questionTimings).length > 0;
+    return { sections, topWrongSlow, hasTimingData };
+  }, [questionTimings, questions, userAnswers]);
 
   useEffect(() => {
     if (sessionMode === 'exam' && timeLeftSec === 0 && !submitted) {
@@ -617,6 +658,7 @@ export default function ThptExamStudio({
     setShowBilingual(false);
     setDictLookup(null);
     setPercentileInfo(null);
+    setQuestionTimings({});
   };
 
   const handleResumeDraft = () => {
@@ -1247,6 +1289,77 @@ export default function ThptExamStudio({
               );
             })}
           </div>
+
+          {/* 6-SECTION PACING & TIME-SINK REPORT (Phase C Pillar #1) */}
+          {pacingReport.hasTimingData && (
+            <div style={{ marginTop: '1.1rem', paddingTop: '1rem', borderTop: '1px solid var(--ds-border)' }}>
+              <div style={{ fontSize: '0.86rem', fontWeight: 800, color: 'var(--ds-text-heading)', marginBottom: '0.65rem' }}>
+                Phân Tích Tốc Độ Phòng Thi 50 Phút (So với nhịp chuẩn)
+              </div>
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 190px), 1fr))', gap: '0.55rem' }}>
+                {pacingReport.sections.map((sec) => {
+                  const tone =
+                    sec.status === 'Quá giờ'
+                      ? 'var(--ds-danger)'
+                      : sec.status === 'Hơi chậm'
+                      ? 'var(--ds-warning)'
+                      : 'var(--ds-success)';
+                  return (
+                    <div
+                      key={sec.id}
+                      style={{
+                        padding: '0.6rem 0.75rem',
+                        borderRadius: '9px',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        border: '1px solid var(--ds-border-subtle)',
+                      }}
+                    >
+                      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                        <span>P{sec.id} (Q{sec.range[0]}–{sec.range[1]})</span>
+                        <span style={{ color: tone }}>{sec.status}</span>
+                      </div>
+                      <div style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', marginTop: '3px' }}>
+                        Thực tế: <strong>{formatClock(sec.spentSec)}</strong> · Chuẩn: {Math.round(sec.idealSec / 60)}p
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+
+              {pacingReport.topWrongSlow.length > 0 && (
+                <div style={{ marginTop: '0.75rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: '0.45rem' }}>
+                  <span style={{ fontSize: '0.76rem', fontWeight: 800, color: 'var(--ds-warning)' }}>
+                    Câu tốn giờ mà vẫn sai:
+                  </span>
+                  {pacingReport.topWrongSlow.map((item) => (
+                    <button
+                      key={item.number}
+                      type="button"
+                      onClick={() => {
+                        const targetIdx = questions.findIndex((q) => q.number === item.number);
+                        if (targetIdx >= 0) {
+                          setActiveIndex(targetIdx);
+                          setShowResultModal(false);
+                        }
+                      }}
+                      style={{
+                        padding: '3px 9px',
+                        borderRadius: '999px',
+                        fontSize: '0.74rem',
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                        border: '1px solid var(--ds-warning-border)',
+                        backgroundColor: 'var(--ds-warning-bg)',
+                        color: 'var(--ds-warning)',
+                      }}
+                    >
+                      Câu {item.number} ({formatClock(item.sec)}) →
+                    </button>
+                  ))}
+                </div>
+              )}
+            </div>
+          )}
         </div>
       )}
 
@@ -1464,6 +1577,30 @@ export default function ThptExamStudio({
                       {dictLookup.data?.partOfSpeech && (
                         <ToeicBadge variant="neutral">{dictLookup.data.partOfSpeech}</ToeicBadge>
                       )}
+                      <button
+                        type="button"
+                        onClick={() => speakEnglish(dictLookup.word, { accent: 'en-US', rate: 0.98 })}
+                        title="Nghe phát âm Mỹ (US)"
+                        style={{ padding: '2px 7px', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)', color: 'var(--ds-accent)', fontSize: '0.72rem', fontWeight: 800, cursor: 'pointer' }}
+                      >
+                        US
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => speakEnglish(dictLookup.word, { accent: 'en-GB', rate: 0.98 })}
+                        title="Nghe phát âm Anh (UK)"
+                        style={{ padding: '2px 7px', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)', color: 'var(--ds-text-secondary)', fontSize: '0.72rem', fontWeight: 800, cursor: 'pointer' }}
+                      >
+                        UK
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => speakEnglish(dictLookup.word, { accent: 'en-US', rate: 0.72 })}
+                        title="Nghe đọc chậm"
+                        style={{ padding: '2px 7px', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)', color: 'var(--ds-text-muted)', fontSize: '0.72rem', fontWeight: 700, cursor: 'pointer' }}
+                      >
+                        0.75x
+                      </button>
                     </div>
                     <button
                       type="button"

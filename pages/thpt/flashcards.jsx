@@ -10,6 +10,7 @@ import {
   getThptFlashcardProgress,
   reviewThptFlashcard,
 } from '../../lib/thpt/thpt-client-store';
+import { speakEnglish } from '../../lib/thpt/speech-audio';
 
 export default function ThptFlashcardsPage() {
   const router = useRouter();
@@ -23,6 +24,9 @@ export default function ThptFlashcardsPage() {
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [progressMap, setProgressMap] = useState({});
+  const [studyMode, setStudyMode] = useState('flip'); // 'flip' | 'listen'
+  const [typedWord, setTypedWord] = useState('');
+  const [listenChecked, setListenChecked] = useState(null); // null | 'correct' | 'wrong'
 
   useEffect(() => {
     setProgressMap(getThptFlashcardProgress(userId));
@@ -61,7 +65,20 @@ export default function ThptFlashcardsPage() {
     const next = reviewThptFlashcard(currentCard.code, rating, userId);
     setProgressMap({ ...next });
     setFlipped(false);
+    setTypedWord('');
+    setListenChecked(null);
     setCardIndex((prev) => (prev + 1 >= cards.length ? 0 : prev + 1));
+  };
+
+  const handleCheckListen = (e) => {
+    if (e) e.preventDefault();
+    if (!currentCard || !typedWord.trim()) return;
+    const normUser = typedWord.trim().toLowerCase();
+    const normTarget = String(currentCard.word || '').trim().toLowerCase();
+    const ok = normUser === normTarget;
+    setListenChecked(ok ? 'correct' : 'wrong');
+    setFlipped(true);
+    speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.95 });
   };
 
   const handleSelectView = (view) => {
@@ -98,9 +115,51 @@ export default function ThptFlashcardsPage() {
                     Từ Vựng Trọng Tâm Thi THPT Quốc Gia
                   </h1>
                 </div>
-                <div style={{ display: 'flex', gap: '0.5rem' }}>
+                <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                  <div style={{ display: 'inline-flex', padding: '3px', borderRadius: '999px', backgroundColor: 'var(--ds-bg-elevated)', border: '1px solid var(--ds-border)' }}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStudyMode('flip');
+                        setFlipped(false);
+                        setListenChecked(null);
+                      }}
+                      style={{
+                        padding: '4px 11px',
+                        borderRadius: '999px',
+                        border: 'none',
+                        fontSize: '0.75rem',
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                        backgroundColor: studyMode === 'flip' ? 'var(--ds-btn-primary)' : 'transparent',
+                        color: studyMode === 'flip' ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
+                      }}
+                    >
+                      Thẻ Lật
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setStudyMode('listen');
+                        setFlipped(false);
+                        setTypedWord('');
+                        setListenChecked(null);
+                      }}
+                      style={{
+                        padding: '4px 11px',
+                        borderRadius: '999px',
+                        border: 'none',
+                        fontSize: '0.75rem',
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                        backgroundColor: studyMode === 'listen' ? 'var(--ds-btn-primary)' : 'transparent',
+                        color: studyMode === 'listen' ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
+                      }}
+                    >
+                      Nghe – Điền Từ
+                    </button>
+                  </div>
                   <ToeicBadge variant="success">Đã thuộc: {masteredCount}</ToeicBadge>
-                  <ToeicBadge variant="neutral">Tổng: {data?.total_words || 703} từ</ToeicBadge>
                 </div>
               </div>
 
@@ -176,39 +235,145 @@ export default function ThptFlashcardsPage() {
                   </div>
                 </div>
 
-                {/* Front: Cloze Sentence + Hint */}
+                {/* Audio Pronunciation Toolbar (US / UK / 0.75x) */}
+                <div style={{ display: 'flex', justifyContent: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.9rem' }}>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.98 })}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '5px',
+                      minHeight: '36px',
+                      padding: '4px 12px',
+                      borderRadius: '999px',
+                      border: '1px solid var(--ds-accent-border)',
+                      backgroundColor: 'var(--ds-accent-bg)',
+                      color: 'var(--ds-accent)',
+                      fontSize: '0.78rem',
+                      fontWeight: 800,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    <KitIcon name="tool-audio" size={14} />
+                    <span>Nghe Mỹ (US)</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(currentCard.word, { accent: 'en-GB', rate: 0.98 })}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '5px',
+                      minHeight: '36px',
+                      padding: '4px 12px',
+                      borderRadius: '999px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    <KitIcon name="tool-audio" size={14} />
+                    <span>Nghe Anh (UK)</span>
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.72 })}
+                    style={{
+                      display: 'inline-flex',
+                      alignItems: 'center',
+                      gap: '4px',
+                      minHeight: '36px',
+                      padding: '4px 11px',
+                      borderRadius: '999px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text-secondary)',
+                      fontSize: '0.76rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    <span>Đọc chậm 0.75x</span>
+                  </button>
+                </div>
+
+                {/* Front / Listen-and-Type Card */}
                 <div
-                  onClick={() => setFlipped((v) => !v)}
+                  onClick={() => {
+                    if (studyMode === 'flip') {
+                      const nextFlip = !flipped;
+                      setFlipped(nextFlip);
+                      if (nextFlip) speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+                    }
+                  }}
                   style={{
-                    cursor: 'pointer',
-                    padding: '1.75rem 1.25rem',
+                    cursor: studyMode === 'flip' ? 'pointer' : 'default',
+                    padding: '1.65rem 1.2rem',
                     borderRadius: '14px',
                     backgroundColor: 'var(--ds-bg-elevated)',
-                    border: '1.5px solid var(--ds-border)',
-                    marginBottom: '1.25rem',
-                    minHeight: '210px',
+                    border: `1.5px solid ${listenChecked === 'correct' ? 'var(--ds-success)' : listenChecked === 'wrong' ? 'var(--ds-danger)' : 'var(--ds-border)'}`,
+                    marginBottom: '1.2rem',
+                    minHeight: '205px',
                     display: 'flex',
                     flexDirection: 'column',
                     alignItems: 'center',
                     justifyContent: 'center',
-                    gap: '0.75rem',
+                    gap: '0.7rem',
                   }}
                 >
                   {!flipped ? (
                     <>
                       <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
-                        Điền từ vào ngữ cảnh ({currentCard.part_of_speech || 'vocab'})
+                        {studyMode === 'listen'
+                          ? `Nghe phát âm & gõ từ cần điền (${currentCard.part_of_speech || 'từ vựng'})`
+                          : `Điền từ vào ngữ cảnh (${currentCard.part_of_speech || 'từ vựng'})`}
                       </span>
-                      <p style={{ fontSize: '1.15rem', fontWeight: 700, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: 0, maxWidth: '640px' }}>
+                      <p style={{ fontSize: '1.12rem', fontWeight: 700, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: 0, maxWidth: '640px' }}>
                         {currentCard.cloze_sentence_en || currentCard.word}
                       </p>
-                      <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
-                        <KitIcon name="refresh" size={14} />
-                        <span>Chạm vào thẻ để lật xem từ vựng &amp; nghĩa</span>
-                      </span>
+                      {studyMode === 'listen' ? (
+                        <form onSubmit={handleCheckListen} style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center', width: '100%', maxWidth: '400px', marginTop: '0.35rem' }}>
+                          <input
+                            type="text"
+                            value={typedWord}
+                            onChange={(e) => setTypedWord(e.target.value)}
+                            placeholder="Gõ từ tiếng Anh..."
+                            autoComplete="off"
+                            style={{
+                              flex: '1 1 200px',
+                              height: '42px',
+                              padding: '0 12px',
+                              borderRadius: '10px',
+                              border: '1.5px solid var(--ds-border)',
+                              backgroundColor: 'var(--ds-card)',
+                              color: 'var(--ds-text)',
+                              fontSize: '0.94rem',
+                              fontWeight: 700,
+                              textAlign: 'center',
+                            }}
+                          />
+                          <ToeicButton variant="primary" size="sm" type="submit">
+                            Kiểm tra
+                          </ToeicButton>
+                        </form>
+                      ) : (
+                        <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
+                          <KitIcon name="refresh" size={14} />
+                          <span>Chạm vào thẻ để lật xem từ vựng &amp; nghe phát âm</span>
+                        </span>
+                      )}
                     </>
                   ) : (
                     <>
+                      {listenChecked && (
+                        <ToeicBadge variant={listenChecked === 'correct' ? 'success' : 'warning'}>
+                          {listenChecked === 'correct' ? 'Chính xác tuyệt đối!' : `Bạn gõ "${typedWord}" · Đáp án đúng:`}
+                        </ToeicBadge>
+                      )}
                       <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
                         {currentCard.word}
                       </div>
@@ -227,7 +392,13 @@ export default function ThptFlashcardsPage() {
 
                 {/* Controls */}
                 {!flipped ? (
-                  <ToeicButton variant="primary" onClick={() => setFlipped(true)}>
+                  <ToeicButton
+                    variant="primary"
+                    onClick={() => {
+                      setFlipped(true);
+                      speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+                    }}
+                  >
                     Lật thẻ xem đáp án
                   </ToeicButton>
                 ) : (
