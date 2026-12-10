@@ -128,11 +128,11 @@ export default function ThptHubPage() {
     },
     {
       id: 'flashcards',
-      title: 'Từ Vựng THPT Quốc Gia (FSRS-4.5)',
-      desc: '703 từ vựng tần suất cao trích xuất từ kho đề thật, chia 10 chủ đề SGK mới (Môi trường, AI, Di sản, Đô thị…) kèm thẻ đục lỗ 3D.',
-      badge: `${flashcardsMeta.total_words || 703} Thẻ · 10 Chủ Đề`,
+      title: '703 Từ Vựng Hay Thi (Nhắc Ôn Sắp Quên)',
+      desc: 'Trích xuất trực tiếp từ kho đề thật, chia 10 chủ đề SGK mới (Môi trường, AI, Di sản, Đô thị…) giúp học thuộc nhanh và nhớ lâu tới ngày thi.',
+      badge: `${flashcardsMeta.total_words || 703} Từ · 10 Chủ Đề`,
       badgeVariant: 'primary',
-      cta: 'Học Flashcard FSRS',
+      cta: 'Học Từ Vựng Nhớ Lâu',
       href: '/thpt/flashcards',
       icon: 'refresh',
     },
@@ -144,7 +144,7 @@ export default function ThptHubPage() {
         <title>Thi THPT Quốc Gia Tiếng Anh 2027 — 81 Đề Chuẩn GDPT 2018 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 Flashcard FSRS."
+          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc GDPT 2018 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền song ngữ 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi nhắc ôn đúng lúc sắp quên."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt" />
       </Head>
@@ -550,7 +550,7 @@ export default function ThptHubPage() {
                               <div style={{ fontSize: '0.76rem', color: 'var(--ds-text-muted)', display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
                                 <span>40 câu · 50 phút</span>
                                 <span>•</span>
-                                <span>Band {exam.target_band}</span>
+                                <span>Mục tiêu {exam.target_band}đ</span>
                                 <span>•</span>
                                 <span>{exam.reading_words} từ</span>
                               </div>
@@ -637,7 +637,7 @@ export default function ThptHubPage() {
                     Lịch Sử Làm Bài Gần Đây
                   </h3>
                   <Link href="/thpt/flashcards" style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'none' }}>
-                    Mở 703 Flashcards FSRS &rarr;
+                    Ôn 703 Từ Vựng Hay Thi &rarr;
                   </Link>
                 </div>
 

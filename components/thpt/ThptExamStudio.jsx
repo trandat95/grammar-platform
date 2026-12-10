@@ -454,7 +454,7 @@ export default function ThptExamStudio({
             {examData?.title}
           </h1>
           <p style={{ fontSize: '0.92rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.6 }}>
-            Giao diện đọc chuẩn sách in (font Merriweather / Sans tùy chỉnh A-/A+, đánh số đoạn văn, tra từ nhanh 2 chạm) theo đúng cấu trúc 6 phần Bộ GD&amp;ĐT.
+            Giao diện đọc chuẩn sách in dễ nhìn (tùy chỉnh cỡ chữ A-/A+, đánh số đoạn văn, nhấn đúp tra từ tức thì) theo đúng cấu trúc 6 phần Bộ GD&amp;ĐT.
           </p>
         </div>
 
@@ -475,10 +475,10 @@ export default function ThptExamStudio({
                 <span style={{ display: 'inline-flex', padding: '8px', borderRadius: '10px', backgroundColor: 'var(--ds-accent-bg)', color: 'var(--ds-accent)' }}>
                   <KitIcon name="target" size={20} />
                 </span>
-                <ToeicBadge variant="primary">Khuyên dùng · Focus Room</ToeicBadge>
+                <ToeicBadge variant="primary">Khuyên dùng · Phòng Thi Tập Trung</ToeicBadge>
               </div>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.4rem 0', color: 'var(--ds-text-heading)' }}>
-                Phòng Thi Thật (Focus 50 Phút)
+                Phòng Thi Thật (Tập Trung 50 Phút)
               </h2>
               <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
                 Đồng hồ đếm ngược 50 phút chuẩn phòng thi, ẩn thanh điều hướng để tập trung tối đa 100%, tự động chấm thang điểm 10.0 và vẽ biểu đồ 6 kỹ năng GDPT 2018 sau khi nộp bài.
@@ -490,7 +490,7 @@ export default function ThptExamStudio({
               </ul>
             </div>
             <ToeicButton variant="primary" onClick={() => handleStart('exam', true)} style={{ width: '100%' }}>
-              Bắt đầu Thi Thật (Focus 50 Phút) &rarr;
+              Bắt đầu Thi Thật (50 Phút) &rarr;
             </ToeicButton>
           </div>
 
@@ -707,7 +707,7 @@ export default function ThptExamStudio({
               }}
             >
               <KitIcon name="target" size={14} />
-              <span>{isFocusMode ? 'Thoát Focus' : 'Chế độ Focus'}</span>
+              <span>{isFocusMode ? 'Thu gọn màn hình' : 'Toàn màn hình'}</span>
             </button>
           )}
 
@@ -1048,7 +1048,7 @@ export default function ThptExamStudio({
                   <button
                     type="button"
                     onClick={toggleFontStyle}
-                    title="Chuyển kiểu chữ Sách in (Serif) / Hiện đại (Sans)"
+                    title="Đổi kiểu chữ Sách in / Hiện đại"
                     style={{
                       padding: '3px 9px',
                       borderRadius: '6px',
@@ -1061,7 +1061,7 @@ export default function ThptExamStudio({
                       fontFamily: fontStyle === 'serif' ? "'Merriweather', Georgia, serif" : "'Google Sans Text', sans-serif",
                     }}
                   >
-                    {fontStyle === 'serif' ? 'Serif' : 'Sans'}
+                    {fontStyle === 'serif' ? 'Chữ Sách In' : 'Chữ Hiện Đại'}
                   </button>
 
                   {passageHasBilingual && (sessionMode === 'practice' || submitted) && (

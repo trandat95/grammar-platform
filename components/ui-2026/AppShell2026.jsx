@@ -654,7 +654,7 @@ export default function AppShell2026({
               className={`ge-subnav-btn ds-focusable ${activeThptSub === "flashcards" ? "is-active" : ""}`}
             >
               <KitIcon name="refresh" size={15} />
-              <span>Từ Vựng THPT FSRS</span>
+              <span>Từ Vựng Hay Thi</span>
             </button>
           </div>
         </div>
@@ -754,7 +754,7 @@ export default function AppShell2026({
                 Thi THPT Quốc Gia
               </button>
               <button type="button" onClick={() => handleToeicNav("/thpt/flashcards")} className="ge-brand-footer-link">
-                Từ Vựng THPT FSRS
+                Từ Vựng THPT Hay Thi
               </button>
               <button type="button" onClick={() => handleSelectHub("vip")} className="ge-brand-footer-link" style={{ color: "var(--ds-warning)", display: "inline-flex", alignItems: "center", gap: "4px" }}>
                 <KitIcon name="crown" size={13} />

@@ -73,10 +73,10 @@ export default function ThptFlashcardsPage() {
   return (
     <>
       <Head>
-        <title>703 Từ Vựng THPT Quốc Gia FSRS-4.5 | GrammarPro.io.vn</title>
+        <title>703 Từ Vựng Hay Thi THPT Quốc Gia — Nhắc Ôn Nhớ Lâu | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Học 703 từ vựng tiếng Anh THPT Quốc Gia tần suất cao chia theo 10 chủ đề SGK mới bằng thẻ đục lỗ thông minh FSRS-4.5."
+          content="Học 703 từ vựng tiếng Anh hay gặp nhất trong đề thi THPT Quốc Gia chia theo 10 chủ đề SGK mới, tự động nhắc ôn đúng lúc sắp quên để nhớ chắc tới ngày thi."
         />
       </Head>
 
@@ -86,14 +86,14 @@ export default function ThptFlashcardsPage() {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="Từ Vựng THPT FSRS-4.5"
+        currentChapterTitle="Từ Vựng Hay Thi THPT"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: '880px' }}>
             <div className="toeic-card" style={{ padding: '1.25rem', marginBottom: '1rem' }}>
               <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.85rem' }}>
                 <div>
-                  <ToeicBadge variant="primary">Thuật toán FSRS-4.5 · Thẻ Đục Lỗ Ngữ Cảnh</ToeicBadge>
+                  <ToeicBadge variant="primary">Nhắc Ôn Đúng Lúc Sắp Quên · Thẻ Lật Nhớ Lâu</ToeicBadge>
                   <h1 style={{ fontSize: '1.28rem', fontWeight: 900, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
                     Từ Vựng Trọng Tâm Thi THPT Quốc Gia
                   </h1>
@@ -167,8 +167,8 @@ export default function ThptFlashcardsPage() {
                     Thẻ {cardIndex + 1} / {cards.length} · {currentCard.module_name_vi}
                   </ToeicBadge>
                   <div style={{ display: 'flex', gap: '0.4rem' }}>
-                    {currentCard.cefr_level && <ToeicBadge variant="primary">CEFR {currentCard.cefr_level}</ToeicBadge>}
-                    {currentCard.thpt_score_band && <ToeicBadge variant="warning">Band {currentCard.thpt_score_band}</ToeicBadge>}
+                    {currentCard.cefr_level && <ToeicBadge variant="primary">Mức {currentCard.cefr_level}</ToeicBadge>}
+                    {currentCard.thpt_score_band && <ToeicBadge variant="warning">Mục tiêu {currentCard.thpt_score_band}đ</ToeicBadge>}
                   </div>
                 </div>
 
