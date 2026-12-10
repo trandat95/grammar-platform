@@ -2,19 +2,42 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/router";
 
-const GUEST_USED_KEY = "gp_guest_active_minutes_v1";
+const GUEST_USED_KEY = "gp_guest_active_minutes_v2";
+const GUEST_DATE_KEY = "gp_guest_active_date_v2";
 const DEVICE_HAD_ACCOUNT_KEY = "gp_device_had_account_v1";
-const GUEST_CAP = 45;
+const GUEST_CAP = 30;
+const TRIAL_TOTAL_CAP = 100;
+const TRIAL_DAILY_CAP = 30;
+
+function getTodayVnKey() {
+  const vnMs = Date.now() + 7 * 60 * 60 * 1000;
+  return new Date(vnMs).toISOString().slice(0, 10);
+}
 
 function isAppRoute(pathname = "") {
-  return pathname === "/" || pathname.startsWith("/toeic");
+  return (
+    pathname === "/" ||
+    pathname.startsWith("/toeic") ||
+    pathname.startsWith("/thpt") ||
+    pathname.startsWith("/grammar")
+  );
 }
 
 function isFreeForeverRoute(pathname = "") {
   return (
     pathname.startsWith("/toeic/flashcards") ||
-    pathname.startsWith("/toeic/mistakes-srs")
+    pathname.startsWith("/toeic/mistakes-srs") ||
+    pathname.startsWith("/thpt/flashcards") ||
+    pathname.startsWith("/thpt/mistakes")
   );
+}
+
+function deriveTrialMode(t = {}) {
+  const rem = Number(t.remainingMinutes ?? 0);
+  const dailyRem = Number(t.dailyRemainingMinutes ?? 0);
+  if (rem <= 0) return "free_tier";
+  if (dailyRem <= 0) return "daily_capped";
+  return "trial_200m";
 }
 
 /**
@@ -31,17 +54,29 @@ export default function ActiveTrialPill() {
   const [isMobileViewport, setIsMobileViewport] = useState(false);
   const [isCompactViewport, setIsCompactViewport] = useState(false);
   const [hidden, setHidden] = useState(true);
-  const [mode, setMode] = useState("guest"); // 'guest' | 'trial_200m' | 'free_tier' | 'guest_locked'
+  const [mode, setMode] = useState("guest"); // 'guest' | 'trial_200m' | 'daily_capped' | 'free_tier' | 'guest_locked'
   const [stats, setStats] = useState({
-    remainingMinutes: 45,
-    capMinutes: 45,
-    dailyRemainingMinutes: 45,
-    dailyCapMinutes: 60,
+    remainingMinutes: GUEST_CAP,
+    capMinutes: GUEST_CAP,
+    dailyRemainingMinutes: GUEST_CAP,
+    dailyCapMinutes: TRIAL_DAILY_CAP,
     aiRemainingCalls: 15,
   });
 
   const lastInteractionRef = useRef(Date.now());
   const sessionTokenRef = useRef(null);
+  const pathnameRef = useRef(router.pathname || "/");
+  const isPaidVipRef = useRef(false);
+  const prevCanAccessRef = useRef(true);
+
+  useEffect(() => {
+    pathnameRef.current = router.pathname || "/";
+    if (!isAppRoute(router.pathname)) {
+      setHidden(true);
+    } else if (!isPaidVipRef.current) {
+      setHidden(false);
+    }
+  }, [router.pathname]);
 
   useEffect(() => {
     if (typeof window === "undefined") return;
@@ -56,20 +91,64 @@ export default function ActiveTrialPill() {
     };
     window.addEventListener("pointerdown", markActive, { passive: true });
     window.addEventListener("keydown", markActive, { passive: true });
+    window.addEventListener("scroll", markActive, { passive: true });
+    window.addEventListener("touchstart", markActive, { passive: true });
+    window.addEventListener("click", markActive, { passive: true });
     return () => {
       window.removeEventListener("resize", updateMob);
       window.removeEventListener("pointerdown", markActive);
       window.removeEventListener("keydown", markActive);
+      window.removeEventListener("scroll", markActive);
+      window.removeEventListener("touchstart", markActive);
+      window.removeEventListener("click", markActive);
     };
   }, []);
 
   useEffect(() => {
-    if (typeof window === "undefined" || !isAppRoute(router.pathname)) {
-      setHidden(true);
-      return;
-    }
+    if (typeof window === "undefined") return;
 
     let cancelled = false;
+
+    const readGuestUsedToday = () => {
+      const todayKey = getTodayVnKey();
+      try {
+        if (window.localStorage.getItem(GUEST_DATE_KEY) !== todayKey) {
+          window.localStorage.setItem(GUEST_DATE_KEY, todayKey);
+          window.localStorage.setItem(GUEST_USED_KEY, "0");
+          return 0;
+        }
+        return Math.max(0, Number(window.localStorage.getItem(GUEST_USED_KEY) || 0));
+      } catch {
+        return 0;
+      }
+    };
+
+    const applyServerTrialData = (data, notifyOnLock = false) => {
+      if (data.hasPaidVipAccess || data.effectiveRole === "ADMIN") {
+        isPaidVipRef.current = true;
+        setHidden(true);
+        return;
+      }
+      isPaidVipRef.current = false;
+      const t = data.activeTrial || {};
+      const nextCanAccess = Boolean(t.canAccessFullFeatures);
+      setMode(deriveTrialMode(t));
+      setStats({
+        remainingMinutes: Number(t.remainingMinutes ?? TRIAL_TOTAL_CAP),
+        capMinutes: Number(t.capMinutes ?? TRIAL_TOTAL_CAP),
+        dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? TRIAL_DAILY_CAP),
+        dailyCapMinutes: Number(t.dailyCapMinutes ?? TRIAL_DAILY_CAP),
+        aiRemainingCalls: Number(t.aiRemainingCalls ?? 15),
+      });
+      setHidden(!isAppRoute(pathnameRef.current));
+
+      if (notifyOnLock && prevCanAccessRef.current && !nextCanAccess) {
+        try {
+          window.dispatchEvent(new CustomEvent("gp:entitlement-refresh", { detail: data }));
+        } catch {}
+      }
+      prevCanAccessRef.current = nextCanAccess;
+    };
 
     async function syncStatus() {
       try {
@@ -88,24 +167,10 @@ export default function ActiveTrialPill() {
           });
           const data = await res.json();
           if (cancelled || !res.ok) return;
-
-          if (data.hasPaidVipAccess || data.effectiveRole === "ADMIN") {
-            setHidden(true);
-            return;
-          }
-
-          const t = data.activeTrial || {};
-          setMode(t.remainingMinutes > 0 ? "trial_200m" : "free_tier");
-          setStats({
-            remainingMinutes: Number(t.remainingMinutes ?? 100),
-            capMinutes: Number(t.capMinutes ?? 100),
-            dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? 60),
-            dailyCapMinutes: Number(t.dailyCapMinutes ?? 60),
-            aiRemainingCalls: Number(t.aiRemainingCalls ?? 15),
-          });
-          setHidden(false);
+          applyServerTrialData(data, false);
         } else {
           sessionTokenRef.current = null;
+          isPaidVipRef.current = false;
           const hadAccount = window.localStorage.getItem(DEVICE_HAD_ACCOUNT_KEY) === "1";
           if (hadAccount) {
             setMode("guest_locked");
@@ -113,14 +178,14 @@ export default function ActiveTrialPill() {
               remainingMinutes: 0,
               capMinutes: GUEST_CAP,
               dailyRemainingMinutes: 0,
-              dailyCapMinutes: 60,
+              dailyCapMinutes: TRIAL_DAILY_CAP,
               aiRemainingCalls: 0,
             });
-            setHidden(false);
+            setHidden(!isAppRoute(pathnameRef.current));
             return;
           }
 
-          const used = Math.max(0, Number(window.localStorage.getItem(GUEST_USED_KEY) || 0));
+          const used = readGuestUsedToday();
           setMode("guest");
           setStats({
             remainingMinutes: Math.max(0, GUEST_CAP - used),
@@ -129,14 +194,14 @@ export default function ActiveTrialPill() {
             dailyCapMinutes: GUEST_CAP,
             aiRemainingCalls: 5,
           });
-          setHidden(false);
+          setHidden(!isAppRoute(pathnameRef.current));
         }
       } catch {}
     }
 
     syncStatus();
 
-    // M9.2: Re-sync immediately on auth state change (signup/login/logout) without needing a page reload
+    // Re-sync immediately on auth state change (signup/login/logout) without needing a page reload
     let authSub = null;
     import("../../lib/supabase/client")
       .then(({ supabase }) => {
@@ -148,11 +213,15 @@ export default function ActiveTrialPill() {
       })
       .catch(() => {});
 
+    // Persistent 60s ticker — never resets when navigating between /, /toeic/*, /thpt/*, /grammar/*
     const interval = window.setInterval(async () => {
       if (cancelled) return;
+      const curPath = pathnameRef.current;
+      if (!isAppRoute(curPath)) return;
+      if (isPaidVipRef.current) return;
       if (document.visibilityState !== "visible") return;
-      if (Date.now() - lastInteractionRef.current > 65 * 1000) return;
-      if (isFreeForeverRoute(router.pathname)) return;
+      if (Date.now() - lastInteractionRef.current > 95 * 1000) return;
+      if (isFreeForeverRoute(curPath)) return;
 
       const token = sessionTokenRef.current;
       if (token) {
@@ -167,25 +236,15 @@ export default function ActiveTrialPill() {
           });
           const data = await res.json();
           if (!cancelled && res.ok && data?.activeTrial) {
-            const t = data.activeTrial;
-            setMode(t.remainingMinutes > 0 ? "trial_200m" : "free_tier");
-            setStats({
-              remainingMinutes: Number(t.remainingMinutes ?? 0),
-              capMinutes: Number(t.capMinutes ?? 100),
-              dailyRemainingMinutes: Number(t.dailyRemainingMinutes ?? 0),
-              dailyCapMinutes: Number(t.dailyCapMinutes ?? 60),
-              aiRemainingCalls: Number(t.aiRemainingCalls ?? 0),
-            });
+            applyServerTrialData(data, true);
           }
         } catch {}
       } else {
         const hadAccount = window.localStorage.getItem(DEVICE_HAD_ACCOUNT_KEY) === "1";
         if (hadAccount) return;
-        const nextUsed = Math.min(
-          GUEST_CAP,
-          Math.max(0, Number(window.localStorage.getItem(GUEST_USED_KEY) || 0)) + 1
-        );
+        const nextUsed = Math.min(GUEST_CAP, readGuestUsedToday() + 1);
         try {
+          window.localStorage.setItem(GUEST_DATE_KEY, getTodayVnKey());
           window.localStorage.setItem(GUEST_USED_KEY, String(nextUsed));
         } catch {}
         setStats((prev) => ({
@@ -203,9 +262,9 @@ export default function ActiveTrialPill() {
         authSub.unsubscribe();
       }
     };
-  }, [router.pathname]);
+  }, []);
 
-  // M9.3: Hide floating pill during focused mobile exam/diagnostic/practice/dictation views so it NEVER blocks questions or sticky bars
+  // Hide floating pill UI during focused mobile exam/diagnostic/practice/dictation views (ticker still runs in background!)
   const isFocusedMobileSession =
     isMobileViewport &&
     (router.asPath.includes("view=diagnostic") ||
@@ -213,25 +272,32 @@ export default function ActiveTrialPill() {
       router.pathname.startsWith("/toeic/tests/") ||
       router.pathname.startsWith("/toeic/practice/") ||
       router.pathname.startsWith("/toeic/diagnostic") ||
-      router.pathname.startsWith("/toeic/dictation"));
+      router.pathname.startsWith("/toeic/dictation") ||
+      router.pathname.startsWith("/thpt/tests/") ||
+      router.pathname.startsWith("/thpt/practice/") ||
+      router.pathname.startsWith("/thpt/diagnostic"));
 
   if (hidden || dismissed || isFocusedMobileSession) return null;
 
   const pillLabel = isMobileViewport
     ? mode === "trial_200m"
-      ? `VIP thử: ${stats.remainingMinutes}p`
+      ? `VIP thử: ${stats.dailyRemainingMinutes}/${stats.dailyCapMinutes}p`
+      : mode === "daily_capped"
+      ? "Hết 30p VIP hôm nay"
       : mode === "guest"
       ? `Học thử: ${stats.remainingMinutes}p`
       : mode === "guest_locked"
       ? "Nhận 100p VIP"
       : `Free: ${stats.dailyRemainingMinutes}p`
     : mode === "trial_200m"
-    ? `Trải nghiệm VIP: Còn ${stats.remainingMinutes}/${stats.capMinutes} phút`
+    ? `VIP thử: Hôm nay ${stats.dailyRemainingMinutes}/${stats.dailyCapMinutes}p • Tổng ${stats.remainingMinutes}/${stats.capMinutes}p`
+    : mode === "daily_capped"
+    ? `Hết 30p VIP hôm nay (Còn ${stats.remainingMinutes}p tổng — Mở lại 00:00)`
     : mode === "guest"
-    ? `Học thử: Còn ${stats.remainingMinutes}/${GUEST_CAP} phút`
+    ? `Học thử: Còn ${stats.remainingMinutes}/${GUEST_CAP} phút hôm nay`
     : mode === "guest_locked"
     ? "Đăng nhập để tiếp tục 100 phút VIP"
-    : `Miễn phí: Còn ${stats.dailyRemainingMinutes}/20 phút hôm nay`;
+    : `Hết 100p VIP thử • Free: ${stats.dailyRemainingMinutes}/20p hôm nay`;
 
   const containerStyle = isCompactViewport
     ? {
@@ -298,7 +364,7 @@ export default function ActiveTrialPill() {
             <li>Tổng quỹ trải nghiệm: <strong style={{ color: "var(--ds-accent)" }}>{stats.remainingMinutes}/{stats.capMinutes} phút</strong></li>
             <li>Hạn mức hôm nay: <strong>{stats.dailyRemainingMinutes}/{stats.dailyCapMinutes} phút</strong> (mở lại lúc 00:00)</li>
             <li>AI Study Coach còn lại: <strong>{stats.aiRemainingCalls} lượt</strong></li>
-            <li><strong>Ôn FSRS-4.5, đọc lý thuyết & tra từ</strong> không bị trừ phút.</li>
+            <li><strong>Ôn từ vựng, Sổ câu sai & tra từ</strong> không bị trừ phút.</li>
             <li>Kích hoạt VIP sớm sẽ <strong>bảo lưu toàn bộ phút dư</strong>.</li>
           </ul>
 

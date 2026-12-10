@@ -88,12 +88,18 @@ export default async function handler(req, res) {
       .maybeSingle();
 
     const prevUsed = Number(existing?.active_trial_minutes_used || 0);
-    const cap = Number(existing?.active_trial_minutes_cap ?? ACTIVE_TRIAL_DEFAULTS.TOTAL_CAP_MINUTES);
+    const cap = Math.min(
+      Number(existing?.active_trial_minutes_cap ?? ACTIVE_TRIAL_DEFAULTS.TOTAL_CAP_MINUTES),
+      ACTIVE_TRIAL_DEFAULTS.TOTAL_CAP_MINUTES
+    );
     const prevDailyUsed =
       existing?.active_trial_daily_date === todayVn
         ? Number(existing?.active_trial_daily_minutes_used || 0)
         : 0;
-    const dailyCap = Number(existing?.active_trial_daily_cap ?? ACTIVE_TRIAL_DEFAULTS.TRIAL_DAILY_CAP_MINUTES);
+    const dailyCap = Math.min(
+      Number(existing?.active_trial_daily_cap ?? ACTIVE_TRIAL_DEFAULTS.TRIAL_DAILY_CAP_MINUTES),
+      ACTIVE_TRIAL_DEFAULTS.TRIAL_DAILY_CAP_MINUTES
+    );
     const prevAiUsed = Number(existing?.active_trial_ai_calls_used || 0);
     const aiCap = Number(existing?.active_trial_ai_calls_cap ?? ACTIVE_TRIAL_DEFAULTS.AI_COACH_TRIAL_CAP_CALLS);
 
@@ -119,8 +125,28 @@ export default async function handler(req, res) {
       }
     }
 
+    // If today's 30m cap or total 100m cap is already reached, do not drain remaining total trial minutes further
+    const alreadyCappedToday = !isAiCoach && (prevDailyUsed >= dailyCap || prevUsed >= cap);
+    if (alreadyCappedToday) {
+      const cappedState = evaluateActiveMinuteTrialState({
+        activeMinutesUsed: prevUsed,
+        activeMinutesCap: cap,
+        dailyMinutesUsed: prevDailyUsed,
+        dailyCap,
+        aiCallsUsed: prevAiUsed,
+        aiCallsCap: aiCap,
+      });
+      return res.status(200).json({
+        ok: true,
+        deducted: false,
+        reason: prevUsed >= cap ? "ACTIVE_TRIAL_EXHAUSTED" : "DAILY_30M_CAP_REACHED",
+        effectiveRole: "FREE",
+        activeTrial: cappedState,
+      });
+    }
+
     const nextUsed = isAiCoach ? prevUsed : Math.min(cap, prevUsed + 1);
-    const nextDailyUsed = isAiCoach ? prevDailyUsed : prevDailyUsed + 1;
+    const nextDailyUsed = isAiCoach ? prevDailyUsed : Math.min(dailyCap, prevDailyUsed + 1);
     const nextAiUsed = isAiCoach ? Math.min(aiCap, prevAiUsed + 1) : prevAiUsed;
 
     const upsertRow = {

@@ -17,7 +17,7 @@ export default function ThptVipUnlockModal({
   isOpen = false,
   onClose,
   title = 'Mở khóa trọn bộ Kho Đề & Xuất PDF THPT VIP',
-  subtitle = 'Tạo tài khoản mới nhận ngay 200 phút dùng thử VIP 0đ hoặc nhập mã kích hoạt VIP để mở khóa toàn bộ hệ sinh thái.',
+  subtitle = 'Tài khoản mới có 100 phút dùng thử VIP (tối đa 30 phút/ngày) để trải nghiệm toàn trang, hoặc nhập mã kích hoạt VIP không giới hạn.',
 }) {
   if (!isOpen) return null;
 

@@ -87,9 +87,19 @@ export function useToeicEntitlement() {
       await syncFromSession(session);
     });
 
+    const handleTrialRefresh = () => {
+      loadRole();
+    };
+    if (typeof window !== 'undefined') {
+      window.addEventListener('gp:entitlement-refresh', handleTrialRefresh);
+    }
+
     return () => {
       isMounted = false;
       authListener?.subscription?.unsubscribe();
+      if (typeof window !== 'undefined') {
+        window.removeEventListener('gp:entitlement-refresh', handleTrialRefresh);
+      }
     };
   }, []);
 

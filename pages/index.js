@@ -2122,6 +2122,21 @@ export default function Home() {
     });
   };
 
+  useEffect(() => {
+    if (typeof window === "undefined") return undefined;
+    const onTrialEntitlementRefresh = (ev) => {
+      const detail = ev?.detail;
+      if (!detail) return;
+      const canAccess = Boolean(detail.hasPaidVipAccess || detail.activeTrial?.canAccessFullFeatures);
+      handleServerEntitlementSync({
+        effectiveRole: detail.effectiveRole || (canAccess ? "TRIAL_200M" : "FREE"),
+        hasVipAccess: canAccess,
+      });
+    };
+    window.addEventListener("gp:entitlement-refresh", onTrialEntitlementRefresh);
+    return () => window.removeEventListener("gp:entitlement-refresh", onTrialEntitlementRefresh);
+  }, []);
+
   const openContextualSmartPaywall = async (triggerKey = "vip_feature_click", preview = null) => {
     if (currentUser?.role === "VIP" || currentUser?.role === "ADMIN") return;
     if (currentUser?.isGuest || !currentUser?.id) {
