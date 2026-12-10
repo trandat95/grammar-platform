@@ -262,10 +262,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
           "target_phrase": "[III]",
-          "evidence_sentence_en": "[III] Many factors contribute to this global trend, which brings about both challenges and opportunities. [IV] There are numerous incentives that encourage companies to embrace green technology. For example, many compa",
+          "evidence_sentence_en": "[III] Many factors contribute to this global trend, which brings about both challenges and opportunities.",
           "left_context": "",
           "blank_slot": "[III]",
-          "right_context": "Many factors contribute to this global trend, which brings about both challenges and opportunities. [IV] There are numerous incentives that encourage companies to embrace green technology. For example, many compa",
+          "right_context": "Many factors contribute to this global trend, which brings about both challenges and opportunities.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
@@ -3020,7 +3020,7 @@
               "label": "e",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "preview": "Life has been quite busy here. I've started a new job at a local tech company. and it's been both challenging and exciting. The team…"
             },
             {
               "label": "d",

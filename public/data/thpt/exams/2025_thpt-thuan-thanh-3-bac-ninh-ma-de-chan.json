@@ -7290,7 +7290,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
-          "target_phrase": "[III]",
+          "target_phrase": null,
           "evidence_sentence_en": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "left_context": "(D Los Angeles dancer, Brian Perez, was eating out with his friends one evening when suddenly everyone went quiet.",
           "blank_slot": "[III]",
@@ -7298,7 +7298,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (C)"
         },
         "option_deep_analysis": {

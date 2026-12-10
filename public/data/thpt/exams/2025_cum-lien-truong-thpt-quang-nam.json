@@ -6273,19 +6273,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
-          "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "To explain this, experts argue",
           "blank_slot": "the alarming trend is largely driven by the accessibility of smartphones and tablets among children.",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ".",
+          "left_anchor_words": "this, experts argue",
+          "right_anchor_words": ".",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (A) \"the alarming trend is largely driven by the accessibility of smartphones and tablets am…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"this, experts argue\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (A) \"the alarming trend is largely driven by the accessibility of smartphones and tablets among children.\".",
+          "xray_pattern_display": "this, experts argue ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: the alarming trend is largely driven by the accessibility of smartphones and tablets among children.] ➔ ."
         },
         "option_deep_analysis": {
           "A": {
@@ -6491,19 +6489,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 4",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Moreover, the development of pressures to curate an ideal online presence (28) , as children are finding it challenging to disconnect from their online personas.",
-          "left_context": "Moreover, the development of pressures to curate an ideal online presence (28) , as children are finding it challenging to disconnect from their online personas.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "conduct among the younger generation,",
           "blank_slot": "whose engagement online is heavily influenced by likes, shares, and comments",
           "right_context": "",
-          "left_anchor_words": "Đoạn 4 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "left_anchor_words": "the younger generation,",
+          "right_anchor_words": "",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 4 ➔ Đối chiếu cho thấy đáp án (D) \"whose engagement online is heavily influenced by likes, shares, and comments\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 4 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"the younger generation,\" (chốt ngữ cảnh trước) đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"whose engagement online is heavily influenced by likes, shares, and comments\".",
+          "xray_pattern_display": "the younger generation, ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: whose engagement online is heavily influenced by likes, shares, and comments] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -6709,19 +6705,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
-          "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Moreover, the development of pressures to curate an ideal online presence",
           "blank_slot": "is motivated by the pervasive influence of social media",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ", as children are finding it challenging to disconnect from their online personas.",
+          "left_anchor_words": "ideal online presence",
+          "right_anchor_words": ", as children",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"is motivated by the pervasive influence of social media\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"ideal online presence\" (chốt ngữ cảnh trước) kết hợp chốt sau \", as children\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"is motivated by the pervasive influence of social media\".",
+          "xray_pattern_display": "ideal online presence ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: is motivated by the pervasive influence of social media] ➔ , as children"
         },
         "option_deep_analysis": {
           "A": {
@@ -6927,19 +6921,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 6",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "This requires a collective effort from parents, educators, and policymakers, to ensure a balanced approach to technology use.",
-          "left_context": "This requires a collective effort from parents, educators, and policymakers, to ensure a balanced approach to technology use.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Addressing this growing concern,",
           "blank_slot": "families are being educated on healthy technology habits through programs from several organizations",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": ", emphasizing the need for parents to monitor and limit their children's social media usage.",
+          "left_anchor_words": "this growing concern,",
+          "right_anchor_words": ", emphasizing the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (A) \"families are being educated on healthy technology habits through programs from several …\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"this growing concern,\" (chốt ngữ cảnh trước) kết hợp chốt sau \", emphasizing the\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (A) \"families are being educated on healthy technology habits through programs from several organizations\".",
+          "xray_pattern_display": "this growing concern, ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: families are being educated on healthy technology habits through programs from several organizations] ➔ , emphasizing the"
         },
         "option_deep_analysis": {
           "A": {
@@ -7145,19 +7137,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 2",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
-          "left_context": "In recent years, the phenomenon of children becoming addicted to social media at a young age has gained significant attention.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Ultimately,",
           "blank_slot": "reducing excessive social media use can help lower the risks of mental health issues in children",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 2 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": ", including anxiety and depression.",
+          "left_anchor_words": "Ultimately,",
+          "right_anchor_words": ", including anxiety",
+          "left_badge": "TRẠNG TỪ",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (C) \"reducing excessive social media use can help lower the risks of mental health issues in…\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 2 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"Ultimately,\" (trạng từ) kết hợp chốt sau \", including anxiety\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"reducing excessive social media use can help lower the risks of mental health issues in children\".",
+          "xray_pattern_display": "Ultimately, ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: reducing excessive social media use can help lower the risks of mental health issues in children] ➔ , including anxiety"
         },
         "option_deep_analysis": {
           "A": {
@@ -7807,10 +7797,10 @@
           "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[IV] To effectively combat biodiversity loss. a multifaceted approach is necessary. Expanding the use of Al tools in wildlife protection can enhance monitoring and enforcement capabilities. Governments should also prio",
+          "evidence_sentence_en": "[IV] To effectively combat biodiversity loss.",
           "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "To effectively combat biodiversity loss. a multifaceted approach is necessary. Expanding the use of Al tools in wildlife protection can enhance monitoring and enforcement capabilities. Governments should also prio",
+          "right_context": "To effectively combat biodiversity loss.",
           "left_anchor_words": "Đoạn 6 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",

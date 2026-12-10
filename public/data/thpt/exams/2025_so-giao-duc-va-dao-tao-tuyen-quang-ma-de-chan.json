@@ -277,19 +277,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "\"Who will be my partner?",
-          "left_context": "\"Who will be my partner?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Will they be supportive or will they be",
           "blank_slot": "really",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "supportive?\" Are these questions that cross your mind before starting a (2) ________ ?",
+          "left_anchor_words": "will they be",
+          "right_anchor_words": "supportive",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"really\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"will they be\" (trợ động từ / be) kết hợp chốt sau \"supportive\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (A) \"really\".",
+          "xray_pattern_display": "will they be ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: really] ➔ supportive"
         },
         "option_deep_analysis": {
           "A": {
@@ -542,19 +540,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 3",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "If you want to (5) ________ strong study habits and do group projects, check out their academic profiles.",
-          "left_context": "If you want to (5) ________ strong study habits and do group projects, check out their academic profiles.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Will they be supportive or will they be (1) ________ supportive?\" Are these questions that cross your mind before starting a",
           "blank_slot": "new study session",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 3 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "?",
+          "left_anchor_words": "before starting a",
+          "right_anchor_words": "?",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"new study session\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 3 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"before starting a\" (mạo từ / hạn định) kết hợp chốt sau \"?\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"new study session\".",
+          "xray_pattern_display": "before starting a ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: new study session] ➔ ?"
         },
         "option_deep_analysis": {
           "A": {
@@ -762,19 +758,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "\"Who will be my partner?",
-          "left_context": "\"Who will be my partner?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Well, that's going to change! app",
           "blank_slot": "named",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "(4) ________ everyone in the class to see.",
+          "left_anchor_words": "app",
+          "right_anchor_words": "everyone in the",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"named\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"app\" (chốt ngữ cảnh trước) kết hợp chốt sau \"everyone in the\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"named\".",
+          "xray_pattern_display": "app ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: named] ➔ everyone in the"
         },
         "option_deep_analysis": {
           "A": {
@@ -982,19 +976,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "\"Who will be my partner?",
-          "left_context": "\"Who will be my partner?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "for",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "everyone in the class to see.",
+          "left_anchor_words": "",
+          "right_anchor_words": "everyone in the",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"for\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"everyone in the\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"for\".",
+          "xray_pattern_display": "Đầu câu ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: for] ➔ everyone in the"
         },
         "option_deep_analysis": {
           "A": {
@@ -1202,19 +1194,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "\"Who will be my partner?",
-          "left_context": "\"Who will be my partner?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "If you want to",
           "blank_slot": "build",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "strong study habits and do group projects, check out their academic profiles.",
+          "left_anchor_words": "you want to",
+          "right_anchor_words": "strong study habits",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"build\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"you want to\" (sau \"to\") kết hợp chốt sau \"strong study habits\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"build\".",
+          "xray_pattern_display": "you want to ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: build] ➔ strong study habits"
         },
         "option_deep_analysis": {
           "A": {
@@ -1422,19 +1412,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "\"Who will be my partner?",
-          "left_context": "\"Who will be my partner?",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "to share",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "discussions rather than hobbies, look at their social media details!",
+          "left_anchor_words": "",
+          "right_anchor_words": "discussions rather than",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "would like + to V: mong muốn hoặc ý định làm một điêu gì đó.",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"to share\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"discussions rather than\" đòi hỏi would like + to V: mong muốn hoặc ý định làm một điêu gì đó. (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"to share\".",
+          "xray_pattern_display": "Đầu câu ➔ [would like + to V: mong muốn hoặc ý định làm một điêu gì đó.: to share] ➔ discussions rather than"
         },
         "option_deep_analysis": {
           "A": {
@@ -3843,16 +3831,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Throughout her life, Mother Teresa was recognized not only for her charity but also for her deep compassion and humility.",
           "blank_slot": "Having dedicated her life to service, her impact is remembered today",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "compassion and humility.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Having dedicated her life to service, her impact is remembered today\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Having dedicated her life to service, her impact is remembered today] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"compassion and humility.\" (chốt ngữ cảnh trước) đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (B) \"Having dedicated her life to service, her impact is remembered today\".",
+          "xray_pattern_display": "compassion and humility. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Having dedicated her life to service, her impact is remembered today] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

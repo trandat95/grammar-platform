@@ -5064,7 +5064,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [I]",
-          "target_phrase": "[I]",
+          "target_phrase": null,
           "evidence_sentence_en": "( The cause of tooth decay is acid, which is produced by bacteria in the mouth.",
           "left_context": "( The cause of tooth decay is acid, which is produced by bacteria in the mouth.",
           "blank_slot": "[I]",
@@ -5072,7 +5072,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [I]",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [I] tại Đoạn 1 (điểm chốt: \"[I]\") ➔ Đối chiếu cho thấy đáp án (A) \"[I]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [I] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"[I]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [I]] ➔ (A)"
         },
         "option_deep_analysis": {
@@ -8407,10 +8407,10 @@
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
           "left_context": "(b) Kevin: Hi, Lucy! How was your weekend trip to the mountains?",
-          "blank_slot": "b → c",
-          "right_context": "(c) Lucy: Hey, Kevin! It was amazing! The scenery was breathtaking.",
+          "blank_slot": "b → c → a",
+          "right_context": "(a) Kevin: That sounds fantastic! Did you do any hiking?",
           "left_anchor_words": "Mở đầu (b): Lời chào mở đầu",
-          "right_anchor_words": "Chốt ý (c): Lời chào mở đầu",
+          "right_anchor_words": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -8421,13 +8421,19 @@
             },
             {
               "label": "c",
-              "role": "Kết thúc",
+              "role": "Nối tiếp 2",
               "connector_clue": "Lời chào mở đầu",
               "preview": "Lucy: Hey, Kevin! It was amazing! The scenery was breathtaking."
+            },
+            {
+              "label": "a",
+              "role": "Kết thúc",
+              "connector_clue": "Phản hồi trực tiếp lượt trước",
+              "preview": "Kevin: That sounds fantastic! Did you do any hiking?"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (b) [Lời chào mở đầu], nối mạch logic qua 0 bước trung gian và chốt lại ở (c) [Lời chào mở đầu] ➔ Trật tự đúng (A): b → c.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: b → c"
+          "causal_bridge_vi": "Bắt đầu bằng (b) [Lời chào mở đầu], nối mạch logic qua 1 bước trung gian và chốt lại ở (a) [Phản hồi trực tiếp lượt trước] ➔ Trật tự đúng (A): b → c → a.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: b → c → a"
         },
         "option_deep_analysis": {
           "A": {

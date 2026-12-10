@@ -3118,15 +3118,34 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "b.ac",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_context": "(b) Thomas: I think we really need|to act",
+          "blank_slot": "b → a → c",
+          "right_context": "(c) Thomas: Exactly! Every small effort counts in protecting the planet.",
+          "left_anchor_words": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+          "right_anchor_words": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (C): b.ac.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: b.ac"
+          "sequence_steps": [
+            {
+              "label": "b",
+              "role": "Mở đầu",
+              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
+              "preview": "Thomas: I think we really need|to act"
+            },
+            {
+              "label": "a",
+              "role": "Nối tiếp 2",
+              "connector_clue": "Phản hồi trực tiếp lượt trước",
+              "preview": "Tom: I agree. We should focus on,"
+            },
+            {
+              "label": "c",
+              "role": "Kết thúc",
+              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
+              "preview": "Thomas: Exactly! Every small effort counts in protecting the planet."
+            }
+          ],
+          "causal_bridge_vi": "Bắt đầu bằng (b) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 1 bước trung gian và chốt lại ở (c) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (C): b → a → c.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: b → a → c"
         },
         "option_deep_analysis": {
           "A": {
@@ -3631,15 +3650,46 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "",
-          "blank_slot": "d.c.a.e.b",
-          "right_context": "",
-          "left_anchor_words": "Mở đầu mạch văn",
-          "right_anchor_words": "Kết thúc mạch văn",
+          "left_context": "(d) I hope you're doing well! In your last letter, you asked me about my favorite club in my school.",
+          "blank_slot": "d → c → a → e → b",
+          "right_context": "(b) I believe you would enjoy joining us and it would be a great opportunity for you to learn more about",
+          "left_anchor_words": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+          "right_anchor_words": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
-          "sequence_steps": [],
-          "causal_bridge_vi": "Sắp xếp theo mạch liên kết ngữ nghĩa và từ nối ➔ Chọn (D): d.c.a.e.b.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: d.c.a.e.b"
+          "sequence_steps": [
+            {
+              "label": "d",
+              "role": "Mở đầu",
+              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
+              "preview": "I hope you're doing well! In your last letter, you asked me about my favorite club in my school."
+            },
+            {
+              "label": "c",
+              "role": "Nối tiếp 2",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "I can't wait to introduce you to the \"Green Club\" at our school, which is focused on raising"
+            },
+            {
+              "label": "a",
+              "role": "Nối tiếp 3",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "In the club, we engage in activities like tree planting, recycling initiatives, and organizing campaigns to educate others about sus…"
+            },
+            {
+              "label": "e",
+              "role": "Nối tiếp 4",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "These activities have greatly impacted students, helping us better understand the importance of"
+            },
+            {
+              "label": "b",
+              "role": "Kết thúc",
+              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
+              "preview": "I believe you would enjoy joining us and it would be a great opportunity for you to learn more about"
+            }
+          ],
+          "causal_bridge_vi": "Bắt đầu bằng (d) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (D): d → c → a → e → b.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: d → c → a → e → b"
         },
         "option_deep_analysis": {
           "A": {
@@ -6179,10 +6229,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "that",
-          "evidence_sentence_en": "A year ago, the U.S. launch of the iPhone 15 offered a glimpse into consumer habits at an Apple Store",
-          "left_context": "A year ago, the U.S. launch of the iPhone 15 offered a glimpse into consumer habits at an Apple Store",
+          "evidence_sentence_en": "he latest model. This is not merely about the phone's advanced features but about the social value it represents. Apple has crafted a brand that symbolizes success, identity, and prestige. Unboxing and showcasing a new iPhone on social media has become blic display of achiev 1 sophis",
+          "left_context": "he latest model. This is not merely about the phone's advanced features but about the social value it represents. Apple has crafted a brand",
           "blank_slot": "that",
-          "right_context": "",
+          "right_context": "symbolizes success, identity, and prestige. Unboxing and showcasing a new iPhone on social media has become blic display of achiev 1 sophis",
           "left_anchor_words": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
@@ -7352,8 +7402,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "(D Typhoon No.",
-          "left_context": "(D Typhoon No.",
+          "evidence_sentence_en": "3 has become a historic event in Vietnam, causing widespread environmental and socio-economic damage.",
+          "left_context": "3 has become a historic event in Vietnam, causing widespread environmental and socio-economic damage.",
           "blank_slot": "q)",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
@@ -7788,8 +7838,8 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Loại trừ 3 chi tiết ĐÚNG có trong bài",
           "target_phrase": null,
-          "evidence_sentence_en": "(D Typhoon No.",
-          "left_context": "(D Typhoon No.",
+          "evidence_sentence_en": "3 has become a historic event in Vietnam, causing widespread environmental and socio-economic damage.",
+          "left_context": "3 has become a historic event in Vietnam, causing widespread environmental and socio-economic damage.",
           "blank_slot": "The financial help given by international organizations.",
           "right_context": "",
           "left_anchor_words": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",

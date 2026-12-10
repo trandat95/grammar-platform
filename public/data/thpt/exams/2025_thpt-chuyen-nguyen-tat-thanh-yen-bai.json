@@ -2636,16 +2636,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Save the Earth, One Step at a Time!",
           "blank_slot": "consider",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "at a Time!",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"consider\".",
-          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): consider] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"at a Time!\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"consider\".",
+          "xray_pattern_display": "at a Time! ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): consider] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -7454,7 +7454,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [I]",
-          "target_phrase": "[I]",
+          "target_phrase": null,
           "evidence_sentence_en": "II Women continue to be underrepresented in leadership positions and face numerous barriers in various sectors, including education, healthcare, and the workforce.",
           "left_context": "II Women continue to be underrepresented in leadership positions and face numerous barriers in various sectors, including education, healthcare, and the workforce.",
           "blank_slot": "[I]",
@@ -7462,7 +7462,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [I]",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Điền câu vào vị trí [I] tại Đoạn 1 (điểm chốt: \"[I]\") ➔ Đối chiếu cho thấy đáp án (A) \"[I]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [I] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"[I]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [I]] ➔ (A)"
         },
         "option_deep_analysis": {

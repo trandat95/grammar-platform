@@ -7399,16 +7399,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "For example,",
+          "left_context": "ncing communication. Nonverbal cues such as gestures, eye contact, and personal space vary greatly across societies. For example,",
           "blank_slot": "maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others",
-          "right_context": ".",
+          "right_context": ". Understanding these subtle differences requires cultural awareness and sensitivity. Education plays a key role in fostering int",
           "left_anchor_words": "For example,",
-          "right_anchor_words": ".",
+          "right_anchor_words": ". Understanding these",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Ngữ cảnh trong bài đọc điền khuyết thông tin",
-          "causal_bridge_vi": "Chốt trước \"For example,\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others\".",
-          "xray_pattern_display": "For example, ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"For example,\" (chốt ngữ cảnh trước) kết hợp chốt sau \". Understanding these\" đòi hỏi Ngữ cảnh trong bài đọc điền khuyết thông tin (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others\".",
+          "xray_pattern_display": "For example, ➔ [Ngữ cảnh trong bài đọc điền khuyết thông tin: maintaining eye contact shows confidence in some countries, while/whereas it may seem disrespectful in others] ➔ . Understanding these"
         },
         "option_deep_analysis": {
           "A": {

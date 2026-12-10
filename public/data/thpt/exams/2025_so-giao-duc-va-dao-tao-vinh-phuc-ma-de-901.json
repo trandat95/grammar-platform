@@ -1664,18 +1664,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 5",
+          "paragraph_ref": "Đoạn 6",
           "reading_focus_vi": "Tìm bằng chứng trực tiếp",
           "target_phrase": null,
-          "evidence_sentence_en": "Sea levels could rise.",
-          "left_context": "Sea levels could rise.",
+          "evidence_sentence_en": "would be in danger of flooding.",
+          "left_context": "would be in danger of flooding.",
           "blank_slot": "Paragraph 3",
           "right_context": "",
-          "left_anchor_words": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+          "left_anchor_words": "Đoạn 6 · Tìm bằng chứng trực tiếp",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 5 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 5 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 6 ➔ Đối chiếu cho thấy đáp án (C) \"Paragraph 3\" chính xác nhất.",
+          "xray_pattern_display": "Đoạn 6 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4678,16 +4678,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Make a Difference with Conservation Volunteers Australia Conservation Volunteers Australia (CVA) is a leading organization (14) ________ to preserving and restoring the environment through community-driven volunteer projects.",
           "blank_slot": "unique natural heritage",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "community-driven volunteer projects.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"unique natural heritage\".",
-          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): unique natural heritage] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"community-driven volunteer projects.\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"unique natural heritage\".",
+          "xray_pattern_display": "community-driven volunteer projects. ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): unique natural heritage] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -4898,7 +4898,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
-          "target_phrase": "[III]",
+          "target_phrase": null,
           "evidence_sentence_en": "correct answer to each of the questions from 20 to 29.",
           "left_context": "correct answer to each of the questions from 20 to 29.",
           "blank_slot": "[III]",
@@ -4906,7 +4906,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (C)"
         },
         "option_deep_analysis": {

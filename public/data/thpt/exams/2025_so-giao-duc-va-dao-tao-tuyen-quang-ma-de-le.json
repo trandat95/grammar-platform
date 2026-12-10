@@ -1561,7 +1561,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
-          "target_phrase": "[II]",
+          "target_phrase": null,
           "evidence_sentence_en": "Education is fundamental to shaping individuals and driving societal progress.",
           "left_context": "Education is fundamental to shaping individuals and driving societal progress.",
           "blank_slot": "[II]",
@@ -1569,7 +1569,7 @@
           "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
         "option_deep_analysis": {
@@ -7201,7 +7201,7 @@
               "label": "d",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "preview": "Lisa: That's great! Are you enjoyi"
             },
             {
               "label": "a",

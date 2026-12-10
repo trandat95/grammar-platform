@@ -2798,16 +2798,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "This can",
+          "left_context": "nds over local(10) ________ —_—. leading toa loss of uniqueness. (11) ________ ideas, weakening their cultural identity. This can",
           "blank_slot": "result in",
-          "right_context": "",
+          "right_context": "favor of more dominant global influences, celebrating differences, media may push people to follow foreign a loss of unique custo",
           "left_anchor_words": "This can",
-          "right_anchor_words": "",
+          "right_anchor_words": "favor of more",
           "left_badge": "TRỢ ĐỘNG TỪ / BE",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
-          "causal_bridge_vi": "Chốt trước \"This can\" (trợ động từ / be) đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (D) \"result in\".",
-          "xray_pattern_display": "This can ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): result in] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"This can\" (trợ động từ / be) kết hợp chốt sau \"favor of more\" đòi hỏi Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations) (Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)) ➔ Chọn (D) \"result in\".",
+          "xray_pattern_display": "This can ➔ [Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations): result in] ➔ favor of more"
         },
         "option_deep_analysis": {
           "A": {

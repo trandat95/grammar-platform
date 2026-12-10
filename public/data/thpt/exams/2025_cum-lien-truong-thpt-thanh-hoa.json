@@ -3489,16 +3489,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "ing multiple languages, engaging with people at exhibitions, and even providing directions at shopping malls and tourist centers.",
           "blank_slot": "Beyond simple programmed responses",
-          "right_context": ", ChihiraAico",
-          "left_anchor_words": "",
-          "right_anchor_words": ", ChihiraAico",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "right_context": ", ChihiraAico ike her are intended to bridge the gap between humans and machines, offering personalized services and enhancing cus",
+          "left_anchor_words": "and tourist centers.",
+          "right_anchor_words": ", ChihiraAico ike",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "kết hợp chốt sau \", ChihiraAico\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Beyond simple programmed responses\".",
-          "xray_pattern_display": "Đầu câu ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Beyond simple programmed responses] ➔ , ChihiraAico"
+          "causal_bridge_vi": "Chốt trước \"and tourist centers.\" (chốt ngữ cảnh trước) kết hợp chốt sau \", ChihiraAico ike\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"Beyond simple programmed responses\".",
+          "xray_pattern_display": "and tourist centers. ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): Beyond simple programmed responses] ➔ , ChihiraAico ike"
         },
         "option_deep_analysis": {
           "A": {

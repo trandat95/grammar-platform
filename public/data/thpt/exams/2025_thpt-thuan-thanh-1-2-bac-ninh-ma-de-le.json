@@ -259,16 +259,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "by",
+          "left_context": "? Join New Horizons Language Academy and start learning languages. Our academy offers both online and in-person classes taught by",
           "blank_slot": "experienced",
-          "right_context": "instructors.",
-          "left_anchor_words": "by",
+          "right_context": "instructors. Each class is only $20, and you'll have access to a(n) (2) ________ learning environment. Enroll today and take adva",
+          "left_anchor_words": "classes taught by",
           "right_anchor_words": "instructors",
           "left_badge": "GIỚI TỪ CHỐT",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Chốt trước \"by\" (giới từ chốt) kết hợp chốt sau \"instructors\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"experienced\".",
-          "xray_pattern_display": "by ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): experienced] ➔ instructors"
+          "causal_bridge_vi": "Chốt trước \"classes taught by\" (giới từ chốt) kết hợp chốt sau \"instructors\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"experienced\".",
+          "xray_pattern_display": "classes taught by ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): experienced] ➔ instructors"
         },
         "option_deep_analysis": {
           "A": {
@@ -5959,16 +5959,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "long-distance",
+          "left_context": ". \" (25) using plastic bags, choose a reusable bag that lasts longer and is eco-friendly. * Buy local products with long-distance",
           "blank_slot": "transport",
-          "right_context": "",
-          "left_anchor_words": "long-distance",
-          "right_anchor_words": "",
+          "right_context": "wers emissions and benefits the environment, al packaging. Supporting local goods reduces the need for = Compost food scraps if po",
+          "left_anchor_words": "products with long-distance",
+          "right_anchor_words": "wers emissions and",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Chốt trước \"long-distance\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"transport\".",
-          "xray_pattern_display": "long-distance ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): transport] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"products with long-distance\" (chốt ngữ cảnh trước) kết hợp chốt sau \"wers emissions and\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"transport\".",
+          "xray_pattern_display": "products with long-distance ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): transport] ➔ wers emissions and"
         },
         "option_deep_analysis": {
           "A": {

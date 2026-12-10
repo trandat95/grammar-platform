@@ -7596,7 +7596,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
-          "target_phrase": "[II]",
+          "target_phrase": null,
           "evidence_sentence_en": "Whereas previously most newspapers were published daily and TV and radio news broadcasts were limited, now we are constantly bombarded with news from all sides, we have 24-hour news channels.",
           "left_context": "Whereas previously most newspapers were published daily and TV and radio news broadcasts were limited, now we are constantly bombarded with news from all sides, we have 24-hour news channels.",
           "blank_slot": "[II]",
@@ -7604,7 +7604,7 @@
           "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 3 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
         "option_deep_analysis": {

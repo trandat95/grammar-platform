@@ -2141,16 +2141,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "WORKPLACE REVOLUTION: FREE SEMINAR THIS THURSDAY Join us this Thursday for an exciting free seminar about the upcoming workplace revolution that will change how we work forever.",
           "blank_slot": "comprehension",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "we work forever.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Từ vựng theo ngữ cảnh (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"comprehension\".",
-          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh: comprehension] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"we work forever.\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (C) \"comprehension\".",
+          "xray_pattern_display": "we work forever. ➔ [Từ vựng theo ngữ cảnh: comprehension] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

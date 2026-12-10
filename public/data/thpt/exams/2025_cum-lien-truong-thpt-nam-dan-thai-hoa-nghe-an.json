@@ -1444,16 +1444,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "Sign up today",
+          "left_context": "energy, there's something for everyone! Don't miss this opportunity to (5) ________ steps towards a greener future. Sign up today",
           "blank_slot": "to learn",
-          "right_context": "",
+          "right_context": "more about how small changes can have a big impact. Let's create a better planet together by starting with the way we live.",
           "left_anchor_words": "Sign up today",
-          "right_anchor_words": "",
+          "right_anchor_words": "more about how",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Chốt trước \"Sign up today\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"to learn\".",
-          "xray_pattern_display": "Sign up today ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to learn] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"Sign up today\" (chốt ngữ cảnh trước) kết hợp chốt sau \"more about how\" đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (D) \"to learn\".",
+          "xray_pattern_display": "Sign up today ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): to learn] ➔ more about how"
         },
         "option_deep_analysis": {
           "A": {
@@ -3323,33 +3323,33 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
+          "left_context": "(c) Alex: Hi! Can I get a medium latte, please?",
           "blank_slot": "c → b → a",
-          "right_context": "(a) Câu (a)",
-          "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+          "right_context": "(a) Alex: Hot, please. And could you add a shot of caramel?",
+          "left_anchor_words": "Mở đầu (c): Lời chào mở đầu",
           "right_anchor_words": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
               "label": "c",
               "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "connector_clue": "Lời chào mở đầu",
+              "preview": "Alex: Hi! Can I get a medium latte, please?"
             },
             {
               "label": "b",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (b)"
+              "preview": "Swe: Sure! Would you like it hot or iced?"
             },
             {
               "label": "a",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (a)"
+              "preview": "Alex: Hot, please. And could you add a shot of caramel?"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 1 bước trung gian và chốt lại ở (a) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): c → b → a.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Lời chào mở đầu], nối mạch logic qua 1 bước trung gian và chốt lại ở (a) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): c → b → a.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → b → a"
         },
         "option_deep_analysis": {
@@ -3557,45 +3557,45 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
+          "left_context": "(c) I am writing to inquire about the services your organization provides.",
           "blank_slot": "c → e → a → b → d",
-          "right_context": "(d) Câu (d)",
+          "right_context": "(d) Thank you for your assistance. I look forward to your reply.",
           "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (d): Lời chào kết thư",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
               "label": "c",
               "role": "Mở đầu",
               "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "preview": "I am writing to inquire about the services your organization provides."
             },
             {
               "label": "e",
               "role": "Nối tiếp 2",
-              "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "connector_clue": "Lời chào kết thư",
+              "preview": "Specifically, I am interested in learning more about your insurance service. f- Additionally, I would appreciate it if you could inc…"
             },
             {
               "label": "a",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (a)"
+              "preview": "Could you please provide detailed formation, including pricing and availability?"
             },
             {
               "label": "b",
               "role": "Nối tiếp 4",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (b)"
+              "preview": "Please let me know if there is a preferred method for contacting you for further inquiries."
             },
             {
               "label": "d",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (d)"
+              "connector_clue": "Lời chào kết thư",
+              "preview": "Thank you for your assistance. I look forward to your reply."
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): c → e → a → b → d.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Lời chào kết thư] ➔ Trật tự đúng (B): c → e → a → b → d.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → e → a → b → d"
         },
         "option_deep_analysis": {
@@ -3803,40 +3803,46 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
-          "blank_slot": "c → d → e → b",
-          "right_context": "(b) Câu (b)",
-          "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+          "left_context": "(c) Tom: Excuse me, could you tell me how to get to the library?",
+          "blank_slot": "c → d → e → a → b",
+          "right_context": "(b) Stranger: No problem! Have a great day!",
+          "left_anchor_words": "Mở đầu (c): Lời chào mở đầu",
           "right_anchor_words": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
               "label": "c",
               "role": "Mở đầu",
-              "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "connector_clue": "Lời chào mở đầu",
+              "preview": "Tom: Excuse me, could you tell me how to get to the library?"
             },
             {
               "label": "d",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "preview": "Stranger: Sure! It's about a 10traffic light. te walk from here. Just go straight and turn left at the second"
             },
             {
               "label": "e",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "preview": "Tom: Okay, and then? f- Stranger: After you turn left, you'll see a park on your right. The library is right across from it."
+            },
+            {
+              "label": "a",
+              "role": "Nối tiếp 4",
+              "connector_clue": "Câu triển khai nối tiếp mạch logic",
+              "preview": "Tom: Got it. Thank you so much!"
             },
             {
               "label": "b",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (b)"
+              "preview": "Stranger: No problem! Have a great day!"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 2 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): c → d → e → b.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: c → d → e → b"
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Lời chào mở đầu], nối mạch logic qua 3 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (B): c → d → e → a → b.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: c → d → e → a → b"
         },
         "option_deep_analysis": {
           "A": {
@@ -4043,45 +4049,45 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(c) Câu (c)",
+          "left_context": "(c) Living in a multicultural world is both exciting and enriching",
           "blank_slot": "c → e → a → d → b",
-          "right_context": "(b) Câu (b)",
+          "right_context": "(b) However, living in a multicultural society also requires tolerance and open-mindedness.",
           "left_anchor_words": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (b): Chuyển ý tương phản (However/But)",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
               "label": "c",
               "role": "Mở đầu",
               "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (c)"
+              "preview": "Living in a multicultural world is both exciting and enriching"
             },
             {
               "label": "e",
               "role": "Nối tiếp 2",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (e)"
+              "preview": "People from different backgrounds bring unique traditions, languages, and cuisines f- By respecting each other's differences, we can…"
             },
             {
               "label": "a",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (a)"
+              "preview": "This diversity allows individuals to learn and appreciate cultures beyond their own"
             },
             {
               "label": "d",
               "role": "Nối tiếp 4",
-              "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (d)"
+              "connector_clue": "Đưa ví dụ minh họa",
+              "preview": "For example, festivals like Diwali, Chinese New Year, and Thanksgiving are celebrated globally, promoting mutual understanding"
             },
             {
               "label": "b",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (b)"
+              "connector_clue": "Chuyển ý tương phản (However/But)",
+              "preview": "However, living in a multicultural society also requires tolerance and open-mindedness."
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (b) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): c → e → a → d → b.",
+          "causal_bridge_vi": "Bắt đầu bằng (c) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (b) [Chuyển ý tương phản (However/But)] ➔ Trật tự đúng (A): c → e → a → d → b.",
           "xray_pattern_display": "Mạch liên kết chuẩn: c → e → a → d → b"
         },
         "option_deep_analysis": {

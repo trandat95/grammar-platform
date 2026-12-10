@@ -263,19 +263,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Child labour is a significant issue that",
           "blank_slot": "affects",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (A)",
+          "right_context": "many children worldwide.",
+          "left_anchor_words": "significant issue that",
+          "right_anchor_words": "many children worldwide",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"affects\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (A)"
+          "causal_bridge_vi": "Chốt trước \"significant issue that\" (mạo từ / hạn định) kết hợp chốt sau \"many children worldwide\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (A) \"affects\".",
+          "xray_pattern_display": "significant issue that ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: affects] ➔ many children worldwide"
         },
         "option_deep_analysis": {
           "A": {
@@ -483,19 +481,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "It often forces them to work long hours in poor conditions, affecting their",
           "blank_slot": "physical",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "and mental health.",
+          "left_anchor_words": "conditions, affecting their",
+          "right_anchor_words": "and mental health",
+          "left_badge": "MẠO TỪ / HẠN ĐỊNH",
+          "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"physical\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"conditions, affecting their\" (mạo từ / hạn định) kết hợp chốt sau \"and mental health\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"physical\".",
+          "xray_pattern_display": "conditions, affecting their ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: physical] ➔ and mental health"
         },
         "option_deep_analysis": {
           "A": {
@@ -703,19 +699,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "",
           "blank_slot": "In spite of",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "these challenges, organizations like UNICEF are (4) ________ to provide better opportunities for children.",
+          "left_anchor_words": "",
+          "right_anchor_words": "these challenges, organizations",
+          "left_badge": "MỞ ĐẦU CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"In spite of\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "kết hợp chốt sau \"these challenges, organizations\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"In spite of\".",
+          "xray_pattern_display": "Đầu câu ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: In spite of] ➔ these challenges, organizations"
         },
         "option_deep_analysis": {
           "A": {
@@ -923,19 +917,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "(3) ________ these challenges, organizations like UNICEF are",
           "blank_slot": "focusing on",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (D)",
+          "right_context": "to provide better opportunities for children.",
+          "left_anchor_words": "like UNICEF are",
+          "right_anchor_words": "to provide better",
+          "left_badge": "TRỢ ĐỘNG TỪ / BE",
+          "right_badge": "THEO SAU \"TO\"",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (D) \"focusing on\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (D)"
+          "causal_bridge_vi": "Chốt trước \"like UNICEF are\" (trợ động từ / be) kết hợp chốt sau \"to provide better\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (D) \"focusing on\".",
+          "xray_pattern_display": "like UNICEF are ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: focusing on] ➔ to provide better"
         },
         "option_deep_analysis": {
           "A": {
@@ -1143,19 +1135,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Although child labour still remains in",
           "blank_slot": "many",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "right_context": "parts of the world, efforts are being made to (6) ________",
+          "left_anchor_words": "still remains in",
+          "right_anchor_words": "parts of the",
+          "left_badge": "GIỚI TỪ CHỐT",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"many\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"still remains in\" (giới từ chốt) kết hợp chốt sau \"parts of the\" đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"many\".",
+          "xray_pattern_display": "still remains in ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: many] ➔ parts of the"
         },
         "option_deep_analysis": {
           "A": {
@@ -1363,19 +1353,17 @@
           "T2_VOCAB_COLLOC": 0.2
         },
         "sentence_xray": {
-          "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 1",
-          "reading_focus_vi": "Tìm bằng chứng trực tiếp",
-          "target_phrase": null,
-          "evidence_sentence_en": "Child labour is a significant issue that (1) ________ many children worldwide.",
-          "left_context": "Child labour is a significant issue that (1) ________ many children worldwide.",
+          "xray_mode": "cloze_syntax",
+          "left_context": "Although child labour still remains in (5) ________ parts of the world, efforts are being made to",
           "blank_slot": "reduce",
           "right_context": "",
-          "left_anchor_words": "Đoạn 1 · Tìm bằng chứng trực tiếp",
-          "right_anchor_words": "Đáp án (C)",
+          "left_anchor_words": "being made to",
+          "right_anchor_words": "",
+          "left_badge": "SAU \"TO\"",
+          "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Tìm bằng chứng trực tiếp tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"reduce\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 1 ➔ [Tìm bằng chứng trực tiếp] ➔ (C)"
+          "causal_bridge_vi": "Chốt trước \"being made to\" (sau \"to\") đòi hỏi Đọc hiểu chi tiết, Từ vựng & Quy chiếu (Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)) ➔ Chọn (C) \"reduce\".",
+          "xray_pattern_display": "being made to ➔ [Đọc hiểu chi tiết, Từ vựng & Quy chiếu: reduce] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -3165,10 +3153,10 @@
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[IV] One of the key advantages of cultural diversity is the richness it adds to a society. Different cultures introduce unique perspectives, foods, languages, and traditions, which help people broaden their understand",
+          "evidence_sentence_en": "[IV] One of the key advantages of cultural diversity is the richness it adds to a society.",
           "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "One of the key advantages of cultural diversity is the richness it adds to a society. Different cultures introduce unique perspectives, foods, languages, and traditions, which help people broaden their understand",
+          "right_context": "One of the key advantages of cultural diversity is the richness it adds to a society.",
           "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",

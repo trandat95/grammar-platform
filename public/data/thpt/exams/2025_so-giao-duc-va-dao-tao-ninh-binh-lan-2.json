@@ -261,7 +261,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 2",
           "reading_focus_vi": "Điền câu vào vị trí [II]",
-          "target_phrase": "[II]",
+          "target_phrase": null,
           "evidence_sentence_en": "(Ð Solar power is all about harnessing the energy of the sun by using solar panels to convert sunlight into usable electricity.",
           "left_context": "(Ð Solar power is all about harnessing the energy of the sun by using solar panels to convert sunlight into usable electricity.",
           "blank_slot": "[II]",
@@ -269,7 +269,7 @@
           "left_anchor_words": "Đoạn 2 · Điền câu vào vị trí [II]",
           "right_anchor_words": "Đáp án (B)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 (điểm chốt: \"[II]\") ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [II] tại Đoạn 2 ➔ Đối chiếu cho thấy đáp án (B) \"[II]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 2 ➔ [Điền câu vào vị trí [II]] ➔ (B)"
         },
         "option_deep_analysis": {
@@ -7262,16 +7262,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "things",
+          "left_context": "of the biggest things teens need to understand is that the things they post are permanent. If they post on social media t things",
           "blank_slot": "that can make them look like bad people",
-          "right_context": ", and in",
-          "left_anchor_words": "things",
+          "right_context": ", and in “>it could affect their life in the future. Teens may post Astute, a company could find these. Many people have lost thei",
+          "left_anchor_words": "media t things",
           "right_anchor_words": ", and in",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "MỆNH ĐỀ NỐI SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Chốt trước \"things\" (chốt ngữ cảnh trước) kết hợp chốt sau \", and in\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"that can make them look like bad people\".",
-          "xray_pattern_display": "things ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that can make them look like bad people] ➔ , and in"
+          "causal_bridge_vi": "Chốt trước \"media t things\" (chốt ngữ cảnh trước) kết hợp chốt sau \", and in\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"that can make them look like bad people\".",
+          "xray_pattern_display": "media t things ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): that can make them look like bad people] ➔ , and in"
         },
         "option_deep_analysis": {
           "A": {

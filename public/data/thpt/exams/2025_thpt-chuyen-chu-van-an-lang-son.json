@@ -2492,16 +2492,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "ommend (10) ________ time to read each day to cultivate a love for books. If you're looking to expand your reading list, consider",
           "blank_slot": "exploring",
           "right_context": "new genres.",
-          "left_anchor_words": "",
+          "left_anchor_words": "reading list, consider",
           "right_anchor_words": "new genres",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Danh động từ & Động từ nguyên mẫu (V-ing / to V)",
-          "causal_bridge_vi": "kết hợp chốt sau \"new genres\" đòi hỏi Danh động từ & Động từ nguyên mẫu (V-ing / to V) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (D) \"exploring\".",
-          "xray_pattern_display": "Đầu câu ➔ [Danh động từ & Động từ nguyên mẫu (V-ing / to V): exploring] ➔ new genres"
+          "causal_bridge_vi": "Chốt trước \"reading list, consider\" (chốt ngữ cảnh trước) kết hợp chốt sau \"new genres\" đòi hỏi Danh động từ & Động từ nguyên mẫu (V-ing / to V) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (D) \"exploring\".",
+          "xray_pattern_display": "reading list, consider ➔ [Danh động từ & Động từ nguyên mẫu (V-ing / to V): exploring] ➔ new genres"
         },
         "option_deep_analysis": {
           "A": {
@@ -7427,7 +7427,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
-          "target_phrase": "[III]",
+          "target_phrase": null,
           "evidence_sentence_en": "sheet to indicate the best answer to each of the following questions from 31 to 40.",
           "left_context": "sheet to indicate the best answer to each of the following questions from 31 to 40.",
           "blank_slot": "[III]",
@@ -7435,7 +7435,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (C) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (C)"
         },
         "option_deep_analysis": {

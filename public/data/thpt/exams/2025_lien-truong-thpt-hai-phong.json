@@ -3998,18 +3998,18 @@
         },
         "sentence_xray": {
           "xray_mode": "reading_evidence",
-          "paragraph_ref": "Đoạn 7",
+          "paragraph_ref": "Bài đọc",
           "reading_focus_vi": "Quy chiếu đại từ về danh từ phía trước",
           "target_phrase": "This shift",
-          "evidence_sentence_en": "The gig economy and remote work are reshaping traditional employment models.",
-          "left_context": "The gig economy and remote work are reshaping traditional employment models.",
+          "evidence_sentence_en": "Many future professionals may find themselves working as independent contractors or freelancers, managing multiple projects simultaneously. This shift necessitates entrepreneurial skills, self-motivation, and the ability to navigate diverse work environments. Lifelong learning will be para",
+          "left_context": "Many future professionals may find themselves working as independent contractors or freelancers, managing multiple projects simultaneously.",
           "blank_slot": "This shift",
-          "right_context": "",
-          "left_anchor_words": "Đoạn 7 · Quy chiếu đại từ về danh từ phía trước",
+          "right_context": "necessitates entrepreneurial skills, self-motivation, and the ability to navigate diverse work environments. Lifelong learning will be para",
+          "left_anchor_words": "Bài đọc · Quy chiếu đại từ về danh từ phía trước",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
-          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Đoạn 7 (điểm chốt: \"This shift\") ➔ Đối chiếu cho thấy đáp án (C) \"The reshaping of traditional employment models\" chính xác nhất.",
-          "xray_pattern_display": "Đoạn 7 ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (C)"
+          "causal_bridge_vi": "Quy chiếu đại từ về danh từ phía trước tại Bài đọc (điểm chốt: \"This shift\") ➔ Đối chiếu cho thấy đáp án (C) \"The reshaping of traditional employment models\" chính xác nhất.",
+          "xray_pattern_display": "Bài đọc ➔ [Quy chiếu đại từ về danh từ phía trước] ➔ (C)"
         },
         "option_deep_analysis": {
           "A": {
@@ -4928,7 +4928,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [III]",
-          "target_phrase": "[III]",
+          "target_phrase": null,
           "evidence_sentence_en": "your answer sheet to indicate the best answer to each of the following questions from 20 to 29.",
           "left_context": "your answer sheet to indicate the best answer to each of the following questions from 20 to 29.",
           "blank_slot": "[III]",
@@ -4936,7 +4936,7 @@
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [III]",
           "right_anchor_words": "Đáp án (A)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 (điểm chốt: \"[III]\") ➔ Đối chiếu cho thấy đáp án (A) \"[III]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [III] tại Đoạn 1 ➔ Đối chiếu cho thấy đáp án (A) \"[III]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 1 ➔ [Điền câu vào vị trí [III]] ➔ (A)"
         },
         "option_deep_analysis": {

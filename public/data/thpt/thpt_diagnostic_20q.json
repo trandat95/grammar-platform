@@ -194,16 +194,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "GREENSTEP ECO-TRAVEL SUMMIT 2027 Are you passionate about exploring the world without harming the planet?",
           "blank_slot": "designed",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "harming the planet?",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Rút gọn mệnh đề quan hệ bị động",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Rút gọn mệnh đề quan hệ bị động (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"designed\".",
-          "xray_pattern_display": "Đầu câu ➔ [Rút gọn mệnh đề quan hệ bị động: designed] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"harming the planet?\" (chốt ngữ cảnh trước) đòi hỏi Rút gọn mệnh đề quan hệ bị động (N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)) ➔ Chọn (B) \"designed\".",
+          "xray_pattern_display": "harming the planet? ➔ [Rút gọn mệnh đề quan hệ bị động: designed] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -345,16 +345,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "GREENSTEP ECO-TRAVEL SUMMIT 2027 Are you passionate about exploring the world without harming the planet?",
           "blank_slot": "on",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "harming the planet?",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Giới từ cố định (Prepositions)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Giới từ cố định (Prepositions) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (C) \"on\".",
-          "xray_pattern_display": "Đầu câu ➔ [Giới từ cố định (Prepositions): on] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"harming the planet?\" (chốt ngữ cảnh trước) đòi hỏi Giới từ cố định (Prepositions) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (C) \"on\".",
+          "xray_pattern_display": "harming the planet? ➔ [Giới từ cố định (Prepositions): on] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -496,16 +496,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "GREENSTEP ECO-TRAVEL SUMMIT 2027 Are you passionate about exploring the world without harming the planet?",
           "blank_slot": "to start",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "harming the planet?",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Động từ nguyên mẫu có \"to\" (Verb Pattern)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Động từ nguyên mẫu có \"to\" (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (D) \"to start\".",
-          "xray_pattern_display": "Đầu câu ➔ [Động từ nguyên mẫu có \"to\" (Verb Pattern): to start] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"harming the planet?\" (chốt ngữ cảnh trước) đòi hỏi Động từ nguyên mẫu có \"to\" (Verb Pattern) (aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing) ➔ Chọn (D) \"to start\".",
+          "xray_pattern_display": "harming the planet? ➔ [Động từ nguyên mẫu có \"to\" (Verb Pattern): to start] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -672,16 +672,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "ZERO-WASTE CAMPUS INITIATIVE: EVERY HABIT COUNTS Each academic year, a typical high school generates tons of avoidable waste from single-use cups, food wrappers, and discarded handouts.",
           "blank_slot": "countless",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "and discarded handouts.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Lượng từ & Từ hạn định (Determiners) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"countless\".",
-          "xray_pattern_display": "Đầu câu ➔ [Lượng từ & Từ hạn định (Determiners): countless] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"and discarded handouts.\" (chốt ngữ cảnh trước) đòi hỏi Lượng từ & Từ hạn định (Determiners) (Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N) ➔ Chọn (C) \"countless\".",
+          "xray_pattern_display": "and discarded handouts. ➔ [Lượng từ & Từ hạn định (Determiners): countless] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -848,16 +848,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "ZERO-WASTE CAMPUS INITIATIVE: EVERY HABIT COUNTS Each academic year, a typical high school generates tons of avoidable waste from single-use cups, food wrappers, and discarded handouts.",
           "blank_slot": "Instead of",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "and discarded handouts.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Giới từ nối (Prepositional Phrases)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Giới từ nối (Prepositional Phrases) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"Instead of\".",
-          "xray_pattern_display": "Đầu câu ➔ [Giới từ nối (Prepositional Phrases): Instead of] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"and discarded handouts.\" (chốt ngữ cảnh trước) đòi hỏi Giới từ nối (Prepositional Phrases) (Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)) ➔ Chọn (D) \"Instead of\".",
+          "xray_pattern_display": "and discarded handouts. ➔ [Giới từ nối (Prepositional Phrases): Instead of] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -1006,16 +1006,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "ZERO-WASTE CAMPUS INITIATIVE: EVERY HABIT COUNTS Each academic year, a typical high school generates tons of avoidable waste from single-use cups, food wrappers, and discarded handouts.",
           "blank_slot": "proportion",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "and discarded handouts.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"proportion\".",
-          "xray_pattern_display": "Đầu câu ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): proportion] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"and discarded handouts.\" (chốt ngữ cảnh trước) đòi hỏi Từ vựng theo ngữ cảnh (Vocabulary in Context) (Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)) ➔ Chọn (B) \"proportion\".",
+          "xray_pattern_display": "and discarded handouts. ➔ [Từ vựng theo ngữ cảnh (Vocabulary in Context): proportion] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -1969,16 +1969,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Equipped with practical maintenance skills and clean electricity, (22) ________.",
           "blank_slot": "the village receives clean and steady electricity throughout the day",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "clean electricity, .",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Cấu trúc mệnh đề chính hoàn chỉnh",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Cấu trúc mệnh đề chính hoàn chỉnh (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"the village receives clean and steady electricity throughout the day\".",
-          "xray_pattern_display": "Đầu câu ➔ [Cấu trúc mệnh đề chính hoàn chỉnh: the village receives clean and steady electricity throughout the day] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"clean electricity, .\" (chốt ngữ cảnh trước) đòi hỏi Cấu trúc mệnh đề chính hoàn chỉnh (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"the village receives clean and steady electricity throughout the day\".",
+          "xray_pattern_display": "clean electricity, . ➔ [Cấu trúc mệnh đề chính hoàn chỉnh: the village receives clean and steady electricity throughout the day] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -2118,16 +2118,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "SOLAR-POWERED VILLAGES IN REMOTE REGIONS For millions of families living in mountainous or island communities, connecting to a national power grid has long been slow and prohibitively expensive.",
           "blank_slot": "In addition to improving rural healthcare services",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "and prohibitively expensive.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Liên kết ý bổ sung giữa các câu",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Liên kết ý bổ sung giữa các câu (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"In addition to improving rural healthcare services\".",
-          "xray_pattern_display": "Đầu câu ➔ [Liên kết ý bổ sung giữa các câu: In addition to improving rural healthcare services] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"and prohibitively expensive.\" (chốt ngữ cảnh trước) đòi hỏi Liên kết ý bổ sung giữa các câu (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (C) \"In addition to improving rural healthcare services\".",
+          "xray_pattern_display": "and prohibitively expensive. ➔ [Liên kết ý bổ sung giữa các câu: In addition to improving rural healthcare services] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -2267,16 +2267,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "SOLAR-POWERED VILLAGES IN REMOTE REGIONS For millions of families living in mountainous or island communities, connecting to a national power grid has long been slow and prohibitively expensive.",
           "blank_slot": "remote communities can build stronger and more self-reliant local economies",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "and prohibitively expensive.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Mệnh đề phân từ đồng chủ ngữ (Dangling Participle)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Mệnh đề phân từ đồng chủ ngữ (Dangling Participle) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"remote communities can build stronger and more self-reliant local economies\".",
-          "xray_pattern_display": "Đầu câu ➔ [Mệnh đề phân từ đồng chủ ngữ (Dangling Participle): remote communities can build stronger and more self-reliant local economies] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"and prohibitively expensive.\" (chốt ngữ cảnh trước) đòi hỏi Mệnh đề phân từ đồng chủ ngữ (Dangling Participle) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (D) \"remote communities can build stronger and more self-reliant local economies\".",
+          "xray_pattern_display": "and prohibitively expensive. ➔ [Mệnh đề phân từ đồng chủ ngữ (Dangling Participle): remote communities can build stronger and more self-reliant local economies] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {
@@ -2905,10 +2905,10 @@
           "paragraph_ref": "Đoạn 1",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
           "target_phrase": "[IV]",
-          "evidence_sentence_en": "[IV] Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken. When a Vietnamese-English speaker looks at a cup of tea, the mind automatically activates words from b",
+          "evidence_sentence_en": "[IV] Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken.",
           "left_context": "",
           "blank_slot": "[IV]",
-          "right_context": "Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken. When a Vietnamese-English speaker looks at a cup of tea, the mind automatically activates words from b",
+          "right_context": "Inside a bilingual person's brain, both languages remain constantly active, even when only one is being spoken.",
           "left_anchor_words": "Đoạn 1 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (C)",
           "required_grammatical_role": "Chèn câu vào đoạn văn ([I–IV])",

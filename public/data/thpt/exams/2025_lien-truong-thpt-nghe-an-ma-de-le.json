@@ -7891,7 +7891,7 @@
           "xray_mode": "reading_evidence",
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Điền câu vào vị trí [IV]",
-          "target_phrase": "[IV]",
+          "target_phrase": null,
           "evidence_sentence_en": "Dawkins described a meme as an idea or behavior that spreads within a society, akin to the way genes propagate.",
           "left_context": "Dawkins described a meme as an idea or behavior that spreads within a society, akin to the way genes propagate.",
           "blank_slot": "[IV]",
@@ -7899,7 +7899,7 @@
           "left_anchor_words": "Đoạn 3 · Điền câu vào vị trí [IV]",
           "right_anchor_words": "Đáp án (D)",
           "required_grammatical_role": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
-          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 3 (điểm chốt: \"[IV]\") ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
+          "causal_bridge_vi": "Điền câu vào vị trí [IV] tại Đoạn 3 ➔ Đối chiếu cho thấy đáp án (D) \"[IV]\" chính xác nhất.",
           "xray_pattern_display": "Đoạn 3 ➔ [Điền câu vào vị trí [IV]] ➔ (D)"
         },
         "option_deep_analysis": {

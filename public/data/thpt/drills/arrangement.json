@@ -15799,9 +15799,9 @@
           "xray_mode": "arrangement_flow",
           "left_context": "(a) Regular consumption of Coke can lead to several severe health concerns, which are linked to obesity and various health issues.",
           "blank_slot": "a → b → d → c → e",
-          "right_context": "(e) Câu (e)",
+          "right_context": "(e) In conclusion, while Coke may be a popular beverage. the dangers associated with its regular consumption can have serious long-term …",
           "left_anchor_words": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
-          "right_anchor_words": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+          "right_anchor_words": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
           "required_grammatical_role": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
           "sequence_steps": [
             {
@@ -15831,11 +15831,11 @@
             {
               "label": "e",
               "role": "Kết thúc",
-              "connector_clue": "Câu kết chốt ý / phản hồi cuối",
-              "preview": "Câu (e)"
+              "connector_clue": "Chốt ý kết đoạn (Finally/In conclusion)",
+              "preview": "In conclusion, while Coke may be a popular beverage. the dangers associated with its regular consumption can have serious long-term …"
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (C): a → b → d → c → e.",
+          "causal_bridge_vi": "Bắt đầu bằng (a) [Câu mở đầu giới thiệu chủ đề], nối mạch logic qua 3 bước trung gian và chốt lại ở (e) [Chốt ý kết đoạn (Finally/In conclusion)] ➔ Trật tự đúng (C): a → b → d → c → e.",
           "xray_pattern_display": "Mạch liên kết chuẩn: a → b → d → c → e"
         },
         "word_family_matrix": [],
@@ -16677,7 +16677,7 @@
               "label": "a",
               "role": "Nối tiếp 3",
               "connector_clue": "Câu triển khai nối tiếp mạch logic",
-              "preview": "Câu (a)"
+              "preview": "My activities are inspired and our effect becomes greater when we collaborate with environmentally conscious people."
             },
             {
               "label": "b",
@@ -17404,7 +17404,7 @@
         "common_trap_warning_vi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(d) Câu (d)",
+          "left_context": "(d) In recent years, the rise of short-form content has become a significant trend, but its negative effects on viewers cannot be overlo…",
           "blank_slot": "d → a → c → e → b",
           "right_context": "(b) In conclusion, while short-form content can be entertaining and engaging, it is essential to be aware of its potential harms and to …",
           "left_anchor_words": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
@@ -17415,7 +17415,7 @@
               "label": "d",
               "role": "Mở đầu",
               "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (d)"
+              "preview": "In recent years, the rise of short-form content has become a significant trend, but its negative effects on viewers cannot be overlo…"
             },
             {
               "label": "a",

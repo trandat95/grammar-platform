@@ -7280,16 +7280,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "TravelMate, a",
+          "left_context": "ng trip?\" If you often wonder (30) your travel companions before your next vacation, we have exciting news for you! TravelMate, a",
           "blank_slot": "new travel platform",
-          "right_context": "",
+          "right_context": "allows you to select your future travel buddies before your trip. This service is designed to give youa more enjoyable and persona",
           "left_anchor_words": "TravelMate, a",
-          "right_anchor_words": "",
+          "right_anchor_words": "allows you to",
           "left_badge": "MẠO TỪ / HẠN ĐỊNH",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CHỐT NGỮ CẢNH SAU",
           "required_grammatical_role": "Trật tự từ & Cụm danh từ (Word Order)",
-          "causal_bridge_vi": "Chốt trước \"TravelMate, a\" (mạo từ / hạn định) đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (A) \"new travel platform\".",
-          "xray_pattern_display": "TravelMate, a ➔ [Trật tự từ & Cụm danh từ (Word Order): new travel platform] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"TravelMate, a\" (mạo từ / hạn định) kết hợp chốt sau \"allows you to\" đòi hỏi Trật tự từ & Cụm danh từ (Word Order) (Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính) ➔ Chọn (A) \"new travel platform\".",
+          "xray_pattern_display": "TravelMate, a ➔ [Trật tự từ & Cụm danh từ (Word Order): new travel platform] ➔ allows you to"
         },
         "option_deep_analysis": {
           "A": {

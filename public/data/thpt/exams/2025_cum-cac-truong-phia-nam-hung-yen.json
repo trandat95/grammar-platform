@@ -8035,7 +8035,7 @@
         },
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
-          "left_context": "(d) Câu (d)",
+          "left_context": "(d) In recent years, the rise of short-form content has become a significant trend, but its negative effects on viewers cannot be overlo…",
           "blank_slot": "d → a → c → e → b",
           "right_context": "(b) In conclusion, while short-form content can be entertaining and engaging, it is essential to be aware of its potential harms and to …",
           "left_anchor_words": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
@@ -8046,7 +8046,7 @@
               "label": "d",
               "role": "Mở đầu",
               "connector_clue": "Câu mở đầu giới thiệu chủ đề",
-              "preview": "Câu (d)"
+              "preview": "In recent years, the rise of short-form content has become a significant trend, but its negative effects on viewers cannot be overlo…"
             },
             {
               "label": "a",

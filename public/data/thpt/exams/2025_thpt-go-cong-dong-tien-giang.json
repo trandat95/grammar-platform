@@ -257,16 +257,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "In 1928. he",
+          "left_context": "Walt Disney was a famous creator who changed the world of entertainment. In 1928. he",
           "blank_slot": "created Mickey Mouse which became a symbol of animation and entertainment.",
-          "right_context": ".",
+          "right_context": ". This was the start of his successful career in animation. His character Mickey Mouse became very popular, and soon he made full",
           "left_anchor_words": "he",
-          "right_anchor_words": ".",
+          "right_anchor_words": ". This was",
           "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
-          "right_badge": "KẾT THÚC CÂU",
+          "right_badge": "CỤM DANH TỪ SAU",
           "required_grammatical_role": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
-          "causal_bridge_vi": "Chốt trước \"he\" (chốt ngữ cảnh trước) kết hợp chốt sau \".\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"created Mickey Mouse which became a symbol of animation and entertainment.\".",
-          "xray_pattern_display": "he ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): created Mickey Mouse which became a symbol of animation and entertainment.] ➔ ."
+          "causal_bridge_vi": "Chốt trước \"he\" (chốt ngữ cảnh trước) kết hợp chốt sau \". This was\" đòi hỏi Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure) (S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì) ➔ Chọn (A) \"created Mickey Mouse which became a symbol of animation and entertainment.\".",
+          "xray_pattern_display": "he ➔ [Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure): created Mickey Mouse which became a symbol of animation and entertainment.] ➔ . This was"
         },
         "option_deep_analysis": {
           "A": {
@@ -2529,16 +2529,16 @@
         },
         "sentence_xray": {
           "xray_mode": "cloze_syntax",
-          "left_context": "",
+          "left_context": "Additionally, we often (7) ________ opportunities to appreciate and learn from other cultures in our communities.",
           "blank_slot": "other",
           "right_context": "",
-          "left_anchor_words": "",
+          "left_anchor_words": "in our communities.",
           "right_anchor_words": "",
-          "left_badge": "MỞ ĐẦU CÂU",
+          "left_badge": "CHỐT NGỮ CẢNH TRƯỚC",
           "right_badge": "KẾT THÚC CÂU",
           "required_grammatical_role": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
-          "causal_bridge_vi": "Cấu trúc vị trí trống đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"other\".",
-          "xray_pattern_display": "Đầu câu ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): other] ➔ Cuối câu"
+          "causal_bridge_vi": "Chốt trước \"in our communities.\" (chốt ngữ cảnh trước) đòi hỏi Lượng từ & Từ hạn định (Determiners & Quantifiers) (another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)) ➔ Chọn (C) \"other\".",
+          "xray_pattern_display": "in our communities. ➔ [Lượng từ & Từ hạn định (Determiners & Quantifiers): other] ➔ Cuối câu"
         },
         "option_deep_analysis": {
           "A": {

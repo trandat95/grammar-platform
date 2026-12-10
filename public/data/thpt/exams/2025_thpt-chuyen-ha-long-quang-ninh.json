@@ -3509,8 +3509,8 @@
           "paragraph_ref": "Đoạn 3",
           "reading_focus_vi": "Đối chiếu câu diễn đạt tương đương (Paraphrase)",
           "target_phrase": null,
-          "evidence_sentence_en": "What is nomophobia?",
-          "left_context": "What is nomophobia?",
+          "evidence_sentence_en": "Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.",
+          "left_context": "Some common situations that trigger nomophobia include misplacing one's phone, running out of battery, or losing network signal.",
           "blank_slot": "Nomophobia is an issue that can affect anyone regardless of their background.",
           "right_context": "",
           "left_anchor_words": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
@@ -8404,7 +8404,7 @@
         "sentence_xray": {
           "xray_mode": "arrangement_flow",
           "left_context": "(e) Jane: Hi, Nga. Is that a coal-burning stove?",
-          "blank_slot": "e → b → c → d",
+          "blank_slot": "e → b → c → a → d",
           "right_context": "(d) Nga: Oh no, I don't know that. Thanks so much.",
           "left_anchor_words": "Mở đầu (e): Lời chào mở đầu",
           "right_anchor_words": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
@@ -8429,14 +8429,20 @@
               "preview": "Jane: Watch out! You're too close and will burn yourself!"
             },
             {
+              "label": "a",
+              "role": "Nối tiếp 4",
+              "connector_clue": "Phản hồi trực tiếp lượt trước",
+              "preview": "Jane: Yes, it feels very warm, but I must warn you that burning coal produces soot."
+            },
+            {
               "label": "d",
               "role": "Kết thúc",
               "connector_clue": "Câu kết chốt ý / phản hồi cuối",
               "preview": "Nga: Oh no, I don't know that. Thanks so much."
             }
           ],
-          "causal_bridge_vi": "Bắt đầu bằng (e) [Lời chào mở đầu], nối mạch logic qua 2 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): e → b → c → d.",
-          "xray_pattern_display": "Mạch liên kết chuẩn: e → b → c → d"
+          "causal_bridge_vi": "Bắt đầu bằng (e) [Lời chào mở đầu], nối mạch logic qua 3 bước trung gian và chốt lại ở (d) [Câu kết chốt ý / phản hồi cuối] ➔ Trật tự đúng (A): e → b → c → a → d.",
+          "xray_pattern_display": "Mạch liên kết chuẩn: e → b → c → a → d"
         },
         "option_deep_analysis": {
           "A": {

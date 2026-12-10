@@ -84,6 +84,7 @@ function cleanMarkdown(s) {
 function isHeadingLine(line) {
   const s = cleanSpaces(line);
   if (!s) return true;
+  if (/^mark the letter a,\s*b,\s*c/i.test(s) || /on your answer sheet to indicate/i.test(s)) return true;
   if (s.length < 120 && !/[a-z]/.test(s) && /[A-Z]{3,}/.test(s)) return true;
   if (s.length < 90 && !/[.!?]$/.test(s) && !/\(\d+\)/.test(s) && !/\[(I|II|III|IV)\]/.test(s)) return true;
   return false;
@@ -261,6 +262,35 @@ function buildClozeXRay(q, passageText) {
     rightContext = '';
   }
 
+  // If extracted cloze context is still too short (<15 chars), pull +-130 char window from passageText around (N) or best-matching sentence
+  if (leftContext.length + rightContext.length < 15 && passageText) {
+    const flatP = cleanSpaces(passageText.replace(/Mark the letter A,[\s\S]*?following questions\.?/gi, ''));
+    const m = flatP.match(blankRegex);
+    if (m && typeof m.index === 'number') {
+      const start = Math.max(0, m.index - 130);
+      const end = Math.min(flatP.length, m.index + m[0].length + 130);
+      const win = flatP.slice(start, end);
+      const wm = win.match(blankRegex);
+      if (wm && typeof wm.index === 'number') {
+        leftContext = cleanSpaces(win.slice(0, wm.index));
+        rightContext = cleanSpaces(win.slice(wm.index + wm[0].length));
+      }
+    } else {
+      // OCR omitted (N) from passage — find best matching sentence in passage using option words
+      const sents = splitSentences(flatP);
+      const optWords = new Set(tokenizeContentWords(corrText));
+      let best = sents[0]?.text || flatP.slice(0, 180);
+      let bestScore = -1;
+      for (const s of sents) {
+        let sc = 0;
+        for (const w of tokenizeContentWords(s.text)) if (optWords.has(w)) sc++;
+        if (sc > bestScore) { bestScore = sc; best = s.text; }
+      }
+      leftContext = cleanSpaces(best);
+      rightContext = '';
+    }
+  }
+
   // Trim overlong cloze contexts (>240 chars per side) cleanly to keep UI crisp
   if (leftContext.length > 240) {
     leftContext = '…' + leftContext.slice(-220).replace(/^\S*\s+/, '');
@@ -302,28 +332,42 @@ function buildClozeXRay(q, passageText) {
 
 function parseUtterances(q) {
   const map = {};
+  const normLbl = (raw) => {
+    const l = String(raw || '').toLowerCase().replace(/[.):\-\s]+$/, '').trim();
+    return l === 'đ' ? 'd' : l;
+  };
   // Parse q.utterances first
   if (Array.isArray(q.utterances) && q.utterances.length > 0) {
     q.utterances.forEach((u, idx) => {
       if (typeof u === 'string') {
-        const m = u.trim().match(/^([a-e])[.)]\s*(.+)$/i);
-        if (m) map[m[1].toLowerCase()] = cleanSpaces(m[2]);
+        const m = u.trim().match(/^([a-eđ1-5])[.):-]\s*(.+)$/i);
+        if (m) map[normLbl(m[1])] = cleanSpaces(m[2]);
         else map[String.fromCharCode(97 + idx)] = cleanSpaces(u);
       } else if (u && typeof u === 'object') {
-        const lbl = String(u.label || u.key || String.fromCharCode(97 + idx)).toLowerCase().replace(/[.)]$/, '');
+        const lbl = normLbl(u.label || u.key || String.fromCharCode(97 + idx));
         const txt = cleanSpaces(u.text || u.content || '');
         const spk = u.speaker ? `${u.speaker}: ` : '';
         if (txt) map[lbl] = `${spk}${txt}`.trim();
       }
     });
   }
-  // Also parse q.stem to capture any utterance lines stored in stem instead of utterances[]
+  // Also parse q.stem (supports "a. ...", "a- ...", "đ. ...", "e In conclusion...", "1. ...", and inline "a- ... b- ... c- ...")
   if (q.stem) {
-    const lines = String(q.stem).split(/\n+/);
+    const stemStr = String(q.stem);
+    // Check inline "a- ... b- ... c- ..."
+    const inlineMatches = [...stemStr.matchAll(/(?:^|\s)([a-eđ1-5])[.\-)]\s+([\s\S]*?)(?=(?:\s+[a-eđ1-5][.\-)]\s+)|$)/gi)];
+    for (const m of inlineMatches) {
+      const lbl = normLbl(m[1]);
+      const txt = cleanSpaces(m[2]);
+      if (txt && !map[lbl]) map[lbl] = txt;
+    }
+    const lines = stemStr.split(/\n+/);
     for (const line of lines) {
-      const m = line.trim().match(/^([a-e])[.)]\s*(.+)$/i);
-      if (m && !map[m[1].toLowerCase()]) {
-        map[m[1].toLowerCase()] = cleanSpaces(m[2]);
+      const t = line.trim();
+      const m = t.match(/^([a-eđ1-5])[.):-]\s*(.+)$/i) || t.match(/^([a-eđ])\s+([A-Z].{8,})$/);
+      if (m) {
+        const lbl = normLbl(m[1]);
+        if (!map[lbl]) map[lbl] = cleanSpaces(m[2]);
       }
     }
   }
@@ -343,11 +387,15 @@ function detectCohesionClue(text, stepIdx, totalSteps) {
 function buildArrangementXRay(q) {
   const corrKey = q.correct_answer || 'A';
   const seqStr = cleanSpaces(q.options?.[corrKey] || '');
-  const order = seqStr
-    .toLowerCase()
-    .split(/[-–—>\s,]+/)
+  const cleanedSeq = seqStr.toLowerCase().replace(/[^a-e1-5\-–—>.\s,]/g, '');
+  let order = cleanedSeq
+    .split(/[\-–—>.\s,]+/)
     .map((s) => s.trim())
-    .filter((s) => /^[a-e]$/.test(s));
+    .filter((s) => /^[a-e1-5]$/.test(s));
+  if (order.length < 3 && /^[a-e1-5.\-\s]+$/.test(cleanedSeq)) {
+    const chars = cleanedSeq.replace(/[^a-e1-5]/g, '').split('');
+    if (chars.length >= 3 && chars.length <= 5) order = chars;
+  }
 
   const uttMap = parseUtterances(q);
   const steps = order.map((lbl, idx) => {
@@ -451,30 +499,33 @@ function buildReadingXRay(q, passageText) {
     const scopedSentences = splitSentences(scopedText);
     const allSentences = splitSentences(allBodyText || passageText);
 
-    // Priority 1: Exact insertion marker [I]..[IV] (extract directly from raw passage if splitSentences detached marker)
+    // Priority 1: Exact insertion marker [I]..[IV] (extract from joined paragraph so soft line-wraps never truncate)
     if (insertionMatch) {
       const hit = allSentences.find((s) => s.text.includes(targetPhrase));
       if (hit) {
         evidenceSentence = hit.text;
         foundParaNum = hit.paraIndex;
       } else {
-        const rawIdx = passageText.indexOf(targetPhrase);
+        const flatPassage = cleanSpaces(passageText);
+        const rawIdx = flatPassage.indexOf(targetPhrase);
         if (rawIdx >= 0) {
-          const before = passageText.slice(Math.max(0, rawIdx - 220), rawIdx);
-          const after = passageText.slice(rawIdx, Math.min(passageText.length, rawIdx + 220));
-          const bCut = Math.max(before.lastIndexOf('\n'), before.lastIndexOf('. '));
-          const aCut = after.search(/[.!?](?:\s|$)|\n/);
-          const leftPart = bCut >= 0 ? before.slice(bCut + 1) : before;
+          const before = flatPassage.slice(Math.max(0, rawIdx - 220), rawIdx);
+          const after = flatPassage.slice(rawIdx, Math.min(flatPassage.length, rawIdx + 220));
+          const bCut = before.lastIndexOf('. ');
+          const aCut = after.search(/[.!?](?:\s|$)/);
+          const leftPart = bCut >= 0 ? before.slice(bCut + 2) : before;
           const rightPart = aCut > targetPhrase.length ? after.slice(0, aCut + 1) : after;
           evidenceSentence = cleanSpaces(`${leftPart}${rightPart}`);
-          // Compute paragraph index
           const paraIdx = paragraphs.findIndex((p) => p.includes(targetPhrase));
           if (paraIdx >= 0) foundParaNum = paraIdx + 1;
+        } else {
+          // Marker was omitted in OCR PDF — clear targetPhrase so UI doesn't expect literal highlight; match inserted quote instead
+          targetPhrase = '';
         }
       }
     }
 
-    // Priority 2: Exact quoted target phrase
+    // Priority 2: Exact quoted target phrase (search sentences, then direct flat passage window)
     if (!evidenceSentence && targetPhrase) {
       const escaped = targetPhrase.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
       const re = new RegExp(`\\b${escaped}\\b`, 'i');
@@ -485,6 +536,17 @@ function buildReadingXRay(q, passageText) {
       if (hit) {
         evidenceSentence = hit.text;
         foundParaNum = targetParaNum || hit.paraIndex;
+      } else {
+        const flatPassage = cleanSpaces(passageText);
+        const idx = flatPassage.toLowerCase().indexOf(targetPhrase.toLowerCase());
+        if (idx >= 0) {
+          const start = Math.max(0, idx - 140);
+          const end = Math.min(flatPassage.length, idx + targetPhrase.length + 140);
+          evidenceSentence = cleanSpaces(flatPassage.slice(start, end));
+        } else {
+          // Quoted phrase is a paraphrase not verbatim in passage
+          targetPhrase = '';
+        }
       }
     }
 
@@ -498,6 +560,7 @@ function buildReadingXRay(q, passageText) {
       let bestScore = -1;
       let bestHit = pool[0];
       for (const s of pool) {
+        if (s.text.length < 28) continue;
         const sWords = tokenizeContentWords(s.text);
         let score = 0;
         for (const w of sWords) {
@@ -510,6 +573,21 @@ function buildReadingXRay(q, passageText) {
       }
       evidenceSentence = bestHit.text;
       foundParaNum = targetParaNum || bestHit.paraIndex;
+    }
+  }
+
+  // Ensure evidence sentence is never too short (<25) or too long (>420)
+  if (evidenceSentence.length > 420) {
+    evidenceSentence = evidenceSentence.slice(0, 405).replace(/\s+\S*$/, '') + '…';
+  }
+  if (evidenceSentence.length < 25 && passageText) {
+    if (targetPhrase && passageText.toLowerCase().includes(targetPhrase.toLowerCase())) {
+      const flatP = cleanSpaces(passageText);
+      const idx = flatP.toLowerCase().indexOf(targetPhrase.toLowerCase());
+      evidenceSentence = cleanSpaces(flatP.slice(Math.max(0, idx - 110), Math.min(flatP.length, idx + targetPhrase.length + 140)));
+    } else {
+      const fallbackSent = splitSentences(passageText).find((s) => s.text.length >= 30);
+      if (fallbackSent) evidenceSentence = fallbackSent.text.slice(0, 400);
     }
   }
 
@@ -551,7 +629,7 @@ function isArrangementQuestion(q) {
   if (stype.includes('ARRANGEMENT')) return true;
   if (Array.isArray(q.utterances) && q.utterances.length >= 2) return true;
   const corrOpt = cleanSpaces(q.options?.[q.correct_answer] || '');
-  if (/^[a-e](?:\s*[-–—>]\s*[a-e]){2,4}$/i.test(corrOpt)) return true;
+  if (/^[a-e1-5](?:\s*[-–—>]\s*[a-e1-5]){2,4}$/i.test(corrOpt)) return true;
   return false;
 }
 
@@ -564,15 +642,15 @@ function generateXRayForQuestion(q, passageMap) {
   if (isArrangementQuestion(q)) {
     return buildArrangementXRay(q);
   }
+  // If passage explicitly contains (N) blank, it is ALWAYS a cloze question even if section_type was mislabeled
+  if (passageText && new RegExp(`\\(${num}\\)`).test(passageText)) {
+    return buildClozeXRay(q, passageText);
+  }
   if (stype.includes('CLOZE')) {
     return buildClozeXRay(q, passageText);
   }
   if (stype.includes('READING')) {
     return buildReadingXRay(q, passageText);
-  }
-  // Structural fallback: check if passage contains (N) blank
-  if (passageText && new RegExp(`\\(${num}\\)`).test(passageText)) {
-    return buildClozeXRay(q, passageText);
   }
   if (num >= 23 && num <= 40) {
     return buildReadingXRay(q, passageText);
