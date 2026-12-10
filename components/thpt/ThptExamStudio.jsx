@@ -1,127 +1,110 @@
 import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import Link from 'next/link';
 import { KitIcon, StatusDot } from '../ui-2026/KitIcon';
-import { ToeicBadge, ToeicButton } from '../toeic/ui';
+import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../toeic/ui';
 import {
   saveThptAttempt,
   THPT_RADAR_META,
   THPT_SECTION_GROUPS,
 } from '../../lib/thpt/thpt-client-store';
+import {
+  detectThptPassageSkin,
+  parseThptPassageBlocks,
+  splitTranslationParagraphs,
+} from '../../lib/thpt/passage-formatter';
+
+const READING_PREFS_KEY = 'gp_thpt_reading_prefs_v1';
 
 /**
- * Safely renders inline HTML markup limited strictly to <u>...</u> and <strong>...</strong>
- * plus highlights active blank markers (e.g. "(1) ________") and [I]..[IV] insertion slots.
+ * Renders inline tokens inside a paragraph/bullet/stem:
+ * - <u>...</u> underlined paraphrase targets
+ * - **...** bold emphasis
+ * - (N) ________ active/inactive cloze blanks
+ * - [I] [II] [III] [IV] sentence insertion markers
  */
-function renderRichText(rawText, activeBlankNum = null, evidenceSentence = null) {
-  if (!rawText) return null;
-  let text = String(rawText);
+function renderInlineTokens(text, activeBlankNum = null) {
+  if (!text) return null;
+  const tokenRegex = /(<u>[\s\S]*?<\/u>|\*\*[^*]+\*\*|\(\d{1,2}\)\s*_{2,}|\[(?:I|II|III|IV)\])/g;
+  const parts = String(text).split(tokenRegex);
 
-  // Split by paragraphs
-  const paragraphs = text.split(/\n\n+/).filter((p) => p.trim().length > 0);
-
-  return paragraphs.map((para, pIdx) => {
-    // Check if evidenceSentence matches inside this paragraph
-    const cleanEvidence =
-      evidenceSentence && evidenceSentence.length > 18 ? evidenceSentence.trim() : null;
-    const hasEvidence =
-      cleanEvidence && para.toLowerCase().includes(cleanEvidence.slice(0, 40).toLowerCase());
-
-    // Tokenize <u>...</u>, **...**, (N) ________, and [I]-[IV]
-    const tokenRegex = /(<u>[\s\S]*?<\/u>|\*\*[^*]+\*\*|\(\d{1,2}\)\s*_{2,}|\[(?:I|II|III|IV)\])/g;
-    const parts = para.split(tokenRegex);
-
-    return (
-      <p
-        key={pIdx}
-        style={{
-          margin: '0 0 0.85rem 0',
-          lineHeight: 1.72,
-          fontSize: '0.94rem',
-          color: 'var(--ds-text)',
-          padding: hasEvidence ? '0.5rem 0.7rem' : 0,
-          borderRadius: hasEvidence ? '10px' : 0,
-          backgroundColor: hasEvidence ? 'var(--ds-warning-bg)' : 'transparent',
-          borderLeft: hasEvidence ? '3px solid var(--ds-warning)' : 'none',
-        }}
-      >
-        {parts.map((part, idx) => {
-          if (!part) return null;
-          if (part.startsWith('<u>') && part.endsWith('</u>')) {
-            const inner = part.slice(3, -4);
-            return (
-              <span
-                key={idx}
-                style={{
-                  textDecoration: 'underline',
-                  textDecorationThickness: '2px',
-                  textUnderlineOffset: '3px',
-                  textDecorationColor: 'var(--ds-accent)',
-                  fontWeight: 700,
-                  backgroundColor: 'var(--ds-accent-bg)',
-                  padding: '0 3px',
-                  borderRadius: '4px',
-                }}
-              >
-                {inner}
-              </span>
-            );
-          }
-          if (part.startsWith('**') && part.endsWith('**')) {
-            return (
-              <strong key={idx} style={{ fontWeight: 800, color: 'var(--ds-text-heading)' }}>
-                {part.slice(2, -2)}
-              </strong>
-            );
-          }
-          const blankMatch = part.match(/^\((\d{1,2})\)\s*_{2,}$/);
-          if (blankMatch) {
-            const num = Number(blankMatch[1]);
-            const isActive = activeBlankNum === num;
-            return (
-              <span
-                key={idx}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  padding: '0 7px',
-                  margin: '0 2px',
-                  borderRadius: '6px',
-                  fontWeight: 800,
-                  fontSize: '0.84rem',
-                  backgroundColor: isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-bg)',
-                  color: isActive ? 'var(--ds-text-on-accent)' : 'var(--ds-accent)',
-                  border: `1px solid ${isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-border)'}`,
-                }}
-              >
-                ({num}) ____
-              </span>
-            );
-          }
-          if (/^\[(?:I|II|III|IV)\]$/.test(part)) {
-            return (
-              <span
-                key={idx}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  padding: '0 6px',
-                  margin: '0 2px',
-                  borderRadius: '6px',
-                  fontWeight: 800,
-                  fontSize: '0.8rem',
-                  backgroundColor: 'var(--ds-warning-bg)',
-                  color: 'var(--ds-warning)',
-                  border: '1px solid var(--ds-warning-border)',
-                }}
-              >
-                {part}
-              </span>
-            );
-          }
-          return <React.Fragment key={idx}>{part}</React.Fragment>;
-        })}
-      </p>
-    );
+  return parts.map((part, idx) => {
+    if (!part) return null;
+    if (part.startsWith('<u>') && part.endsWith('</u>')) {
+      return (
+        <span
+          key={idx}
+          style={{
+            textDecoration: 'underline',
+            textDecorationThickness: '2px',
+            textUnderlineOffset: '4px',
+            textDecorationColor: 'var(--ds-accent)',
+            fontWeight: 700,
+            backgroundColor: 'var(--ds-accent-bg)',
+            padding: '0 4px',
+            borderRadius: '4px',
+          }}
+        >
+          {part.slice(3, -4)}
+        </span>
+      );
+    }
+    if (part.startsWith('**') && part.endsWith('**')) {
+      return (
+        <strong key={idx} style={{ fontWeight: 700, color: 'var(--ds-text-heading)' }}>
+          {part.slice(2, -2)}
+        </strong>
+      );
+    }
+    const blankMatch = part.match(/^\((\d{1,2})\)\s*_{2,}$/);
+    if (blankMatch) {
+      const num = Number(blankMatch[1]);
+      const isActive = activeBlankNum === num;
+      return (
+        <span
+          key={idx}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            fontFamily: "'Google Sans Text', system-ui, sans-serif",
+            padding: '1px 8px',
+            margin: '0 3px',
+            borderRadius: '6px',
+            fontWeight: 800,
+            fontSize: '0.82em',
+            verticalAlign: 'baseline',
+            backgroundColor: isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-bg)',
+            color: isActive ? 'var(--ds-text-on-accent)' : 'var(--ds-accent)',
+            border: `1.5px solid ${isActive ? 'var(--ds-btn-primary)' : 'var(--ds-accent-border)'}`,
+            boxShadow: isActive ? '0 0 0 3px color-mix(in srgb, var(--ds-accent) 22%, transparent)' : 'none',
+          }}
+        >
+          ({num}) ____
+        </span>
+      );
+    }
+    if (/^\[(?:I|II|III|IV)\]$/.test(part)) {
+      return (
+        <span
+          key={idx}
+          style={{
+            display: 'inline-flex',
+            alignItems: 'center',
+            fontFamily: "'Google Sans Text', system-ui, sans-serif",
+            padding: '0 6px',
+            margin: '0 3px',
+            borderRadius: '6px',
+            fontWeight: 800,
+            fontSize: '0.8em',
+            backgroundColor: 'var(--ds-warning-bg)',
+            color: 'var(--ds-warning)',
+            border: '1px solid var(--ds-warning-border)',
+          }}
+        >
+          {part}
+        </span>
+      );
+    }
+    return <React.Fragment key={idx}>{part}</React.Fragment>;
   });
 }
 
@@ -157,15 +140,101 @@ export default function ThptExamStudio({
   const [paletteFilter, setPaletteFilter] = useState('all'); // 'all' | 'unanswered' | 'flagged' | 'wrong'
   const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
 
+  // TOEIC-parity Reading Typography & Mobile View Preferences
+  const [fontSize, setFontSize] = useState(16); // 13..20px (default 16px editorial size)
+  const [fontStyle, setFontStyle] = useState('serif'); // 'serif' (Merriweather) | 'sans' (Google Sans Text)
+  const [mobileTab, setMobileTab] = useState('split'); // 'passage' | 'questions' | 'split'
+  const [dictLookup, setDictLookup] = useState(null); // { word, loading, data, error }
+
+  // Load persisted reading font prefs
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    try {
+      const raw = window.localStorage.getItem(READING_PREFS_KEY);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (parsed.fontSize >= 13 && parsed.fontSize <= 20) setFontSize(parsed.fontSize);
+        if (parsed.fontStyle === 'serif' || parsed.fontStyle === 'sans') setFontStyle(parsed.fontStyle);
+      }
+    } catch {
+      // ignore
+    }
+  }, []);
+
+  const updateFontSize = (delta) => {
+    setFontSize((prev) => {
+      const next = Math.max(13, Math.min(20, prev + delta));
+      try {
+        window.localStorage.setItem(READING_PREFS_KEY, JSON.stringify({ fontSize: next, fontStyle }));
+      } catch {}
+      return next;
+    });
+  };
+
+  const toggleFontStyle = () => {
+    setFontStyle((prev) => {
+      const next = prev === 'serif' ? 'sans' : 'serif';
+      try {
+        window.localStorage.setItem(READING_PREFS_KEY, JSON.stringify({ fontSize, fontStyle: next }));
+      } catch {}
+      return next;
+    });
+  };
+
   const activeQuestion = questions[activeIndex] || null;
   const activePassage = useMemo(() => {
     if (!activeQuestion?.passage_id) return null;
     return passages.find((p) => p.id === activeQuestion.passage_id) || null;
   }, [activeQuestion, passages]);
 
-  const passageHasBilingual = Boolean(
-    activePassage?.translation_vi && String(activePassage.translation_vi).trim().length > 30
+  const activeSectionGroupIdx = useMemo(() => {
+    if (!activeQuestion) return 0;
+    const idx = THPT_SECTION_GROUPS.findIndex(
+      (g) => activeQuestion.number >= g.range[0] && activeQuestion.number <= g.range[1]
+    );
+    return idx >= 0 ? idx : 0;
+  }, [activeQuestion]);
+
+  const passageSkin = useMemo(
+    () => (activePassage ? detectThptPassageSkin(activePassage) : null),
+    [activePassage]
   );
+
+  const passageBlocks = useMemo(() => {
+    if (!activePassage?.text) return [];
+    const isFlyerOrNotice = passageSkin?.id === 'flyer' || passageSkin?.id === 'notice';
+    return parseThptPassageBlocks(activePassage.text, { isFlyerOrNotice });
+  }, [activePassage, passageSkin]);
+
+  const translationParas = useMemo(
+    () => splitTranslationParagraphs(activePassage?.translation_vi),
+    [activePassage]
+  );
+
+  const passageHasBilingual = translationParas.length > 0;
+  const canUseDict = sessionMode === 'practice' || submitted;
+
+  // Double-click dictionary lookup in passage (matching TOEIC SplitPassageReader)
+  const handlePassageDoubleClick = async () => {
+    if (!canUseDict || typeof window === 'undefined') return;
+    const rawSel = window.getSelection ? window.getSelection().toString() : '';
+    const cleanWord = String(rawSel || '')
+      .trim()
+      .replace(/^[^a-zA-Z]+|[^a-zA-Z-]+$/g, '')
+      .toLowerCase();
+    if (!cleanWord || cleanWord.length < 2 || cleanWord.length > 32 || !/^[a-z][a-z-]*$/.test(cleanWord)) {
+      return;
+    }
+    setDictLookup({ word: cleanWord, loading: true, data: null, error: null });
+    try {
+      const res = await fetch(`/api/dictionary?word=${encodeURIComponent(cleanWord)}`);
+      if (!res.ok) throw new Error('not found');
+      const data = await res.json();
+      setDictLookup({ word: cleanWord, loading: false, data, error: null });
+    } catch {
+      setDictLookup({ word: cleanWord, loading: false, data: null, error: 'Chưa tìm thấy nghĩa cho từ này.' });
+    }
+  };
 
   // Notify parent page when Focus Mode toggles so AppShell chrome can hide cleanly
   useEffect(() => {
@@ -187,6 +256,7 @@ export default function ThptExamStudio({
     setShowResultModal(false);
     setShowConfirmSubmit(false);
     setShowBilingual(false);
+    setDictLookup(null);
   }, [examData?.slug, examData?.time_limit_sec]);
 
   // Compute live score & 6-axis radar breakdown
@@ -282,7 +352,6 @@ export default function ThptExamStudio({
   const handleSelectAnswer = useCallback(
     (qNum, letter) => {
       if (submitted) return;
-      // In practice mode, once answered, lock that question to keep honesty
       if (sessionMode === 'practice' && userAnswers[qNum]) return;
       setUserAnswers((prev) => ({ ...prev, [qNum]: letter }));
     },
@@ -294,6 +363,16 @@ export default function ThptExamStudio({
       prev.includes(qNum) ? prev.filter((n) => n !== qNum) : [...prev, qNum]
     );
   }, []);
+
+  const jumpToSection = (sectionIdx) => {
+    const grp = THPT_SECTION_GROUPS[sectionIdx];
+    if (!grp) return;
+    const targetIdx = questions.findIndex((q) => q.number >= grp.range[0] && q.number <= grp.range[1]);
+    if (targetIdx >= 0) {
+      setActiveIndex(targetIdx);
+      setDictLookup(null);
+    }
+  };
 
   // Keyboard shortcuts: A/B/C/D, Left/Right arrows, F to flag
   useEffect(() => {
@@ -326,7 +405,13 @@ export default function ThptExamStudio({
     setSubmitted(false);
     setShowResultModal(false);
     setShowBilingual(false);
+    setDictLookup(null);
   };
+
+  const readingFontFamily =
+    fontStyle === 'serif'
+      ? "'Merriweather', Georgia, 'Times New Roman', serif"
+      : "'Google Sans Text', system-ui, -apple-system, sans-serif";
 
   // =========================================================================
   // 1. PRE-START MODE SELECTOR (Mirroring TOEIC Studio 2026)
@@ -364,16 +449,15 @@ export default function ThptExamStudio({
             )}
           </div>
 
-          <h1 style={{ fontSize: '1.4rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--ds-text-heading)' }}>
+          <h1 style={{ fontSize: '1.42rem', fontWeight: 800, margin: '0 0 0.45rem 0', color: 'var(--ds-text-heading)', lineHeight: 1.3 }}>
             {examData?.title}
           </h1>
-          <p style={{ fontSize: '0.9rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.55 }}>
-            Cấu trúc 6 phần chuẩn Bộ GD&amp;ĐT (Đọc điền tờ rơi, Thông báo, Sắp xếp hội thoại/thư/đoạn văn, Điền mệnh đề, Đọc hiểu 8 câu &amp; 10 câu). Chọn chế độ phù hợp bên dưới để bắt đầu.
+          <p style={{ fontSize: '0.92rem', color: 'var(--ds-text-secondary)', margin: 0, lineHeight: 1.6 }}>
+            Giao diện đọc chuẩn sách in (font Merriweather / Sans tùy chỉnh A-/A+, đánh số đoạn văn, tra từ nhanh 2 chạm) theo đúng cấu trúc 6 phần Bộ GD&amp;ĐT.
           </p>
         </div>
 
         <div className="toeic-grid-2" style={{ gap: '1rem' }}>
-          {/* Mode A: Exam Focus Room */}
           <div
             className="toeic-card toeic-card-interactive"
             style={{
@@ -395,11 +479,11 @@ export default function ThptExamStudio({
               <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.4rem 0', color: 'var(--ds-text-heading)' }}>
                 Phòng Thi Thật (Focus 50 Phút)
               </h2>
-              <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0 0 0.75rem 0' }}>
+              <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
                 Đồng hồ đếm ngược 50 phút chuẩn phòng thi, ẩn thanh điều hướng để tập trung tối đa 100%, tự động chấm thang điểm 10.0 và vẽ biểu đồ 6 kỹ năng GDPT 2018 sau khi nộp bài.
               </p>
-              <ul style={{ margin: 0, paddingLeft: '1.1rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)', lineHeight: 1.65 }}>
-                <li>Màn hình chia đôi bài đọc + phiếu tô đáp án 40 câu</li>
+              <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.82rem', color: 'var(--ds-text-muted)', lineHeight: 1.7 }}>
+                <li>Màn hình chia đôi bài đọc chuẩn giấy in + phiếu 40 câu</li>
                 <li>Phím tắt siêu tốc: A–D chọn đáp án, ← / → chuyển câu, F cắm cờ</li>
                 <li>Xem lời giải 5 tầng &amp; dịch song ngữ ngay sau khi nộp bài</li>
               </ul>
@@ -409,7 +493,6 @@ export default function ThptExamStudio({
             </ToeicButton>
           </div>
 
-          {/* Mode B: Deep Practice Mode */}
           <div
             className="toeic-card toeic-card-interactive"
             style={{
@@ -430,12 +513,12 @@ export default function ThptExamStudio({
               <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: '0 0 0.4rem 0', color: 'var(--ds-text-heading)' }}>
                 Chế Độ Luyện Tập Chuyên Sâu
               </h2>
-              <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0 0 0.75rem 0' }}>
-                Chọn đáp án là hiện ngay đúng/sai, bung lời giải 5 tầng (Dấu hiệu nhận biết, Công thức, Dịch nghĩa, Bẫy thường gặp, Mẹo thi) và bật dịch song ngữ Anh–Việt từng đoạn văn.
+              <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
+                Chọn đáp án là hiện ngay đúng/sai, bung lời giải 5 tầng, nhấn đúp từ bất kỳ để tra từ điển tức thì và bật dịch song ngữ Anh–Việt từng đoạn văn.
               </p>
-              <ul style={{ margin: 0, paddingLeft: '1.1rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)', lineHeight: 1.65 }}>
+              <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.82rem', color: 'var(--ds-text-muted)', lineHeight: 1.7 }}>
                 <li>Bôi vàng câu dẫn chứng trực tiếp trong bài đọc</li>
-                <li>Cảnh báo bẫy nhiễu (Top Trap Distractor) &amp; Word Family</li>
+                <li>Nhấn đúp (double-click) từ tiếng Anh để tra nghĩa + IPA</li>
                 <li>Liên kết 1 chạm tới 53 bài học Ngữ pháp nền tảng</li>
               </ul>
             </div>
@@ -460,28 +543,28 @@ export default function ThptExamStudio({
   const structuredExp = activeQuestion?.structured_explanation || null;
   const aiAnalysis = activeQuestion?.ai_analysis || null;
   const evidenceSentence = isRevealed ? aiAnalysis?.evidence_sentence_en || null : null;
-
   const isLowTime = sessionMode === 'exam' && !submitted && timeLeftSec <= 300;
 
   return (
     <div
       style={{
-        maxWidth: isFocusMode ? '1440px' : '1360px',
+        maxWidth: isFocusMode ? '1460px' : '1380px',
         margin: '0 auto',
-        padding: isFocusMode ? '0.75rem 1rem 2rem' : '0.85rem 1rem 3rem',
+        padding: isFocusMode ? '0.65rem 1rem 2rem' : '0.8rem 1rem 3rem',
         width: '100%',
         boxSizing: 'border-box',
       }}
     >
-      {/* STICKY STUDIO TOP CONTROL BAR */}
+      {/* 2A. STICKY STUDIO TOP CONTROL BAR */}
       <div
         className="toeic-card"
         style={{
           position: 'sticky',
-          top: isFocusMode ? '0.5rem' : '62px',
+          top: isFocusMode ? '0.45rem' : '62px',
           zIndex: 30,
-          padding: '0.65rem 1rem',
-          marginBottom: '1rem',
+          padding: '0.6rem 1rem',
+          marginBottom: '0.8rem',
+          borderRadius: '0.95rem',
           display: 'flex',
           flexWrap: 'wrap',
           alignItems: 'center',
@@ -513,13 +596,13 @@ export default function ThptExamStudio({
           <div style={{ minWidth: 0 }}>
             <div
               style={{
-                fontSize: '0.86rem',
+                fontSize: '0.88rem',
                 fontWeight: 800,
                 color: 'var(--ds-text-heading)',
                 overflow: 'hidden',
                 textOverflow: 'ellipsis',
                 whiteSpace: 'nowrap',
-                maxWidth: '340px',
+                maxWidth: '360px',
               }}
             >
               {examData?.title}
@@ -538,7 +621,6 @@ export default function ThptExamStudio({
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
-          {/* Progress Pill */}
           <span
             style={{
               padding: '4px 10px',
@@ -553,7 +635,6 @@ export default function ThptExamStudio({
             Đã làm: {scoreSummary.answered}/{scoreSummary.total}
           </span>
 
-          {/* Countdown Timer (Exam Mode) */}
           {sessionMode === 'exam' && !submitted && (
             <span
               style={{
@@ -575,7 +656,6 @@ export default function ThptExamStudio({
             </span>
           )}
 
-          {/* Focus Mode Toggle */}
           {!submitted && (
             <button
               type="button"
@@ -600,28 +680,116 @@ export default function ThptExamStudio({
             </button>
           )}
 
-          {/* Submit or View Score Button */}
           {!submitted ? (
-            <ToeicButton
-              variant="primary"
-              size="sm"
-              onClick={() => setShowConfirmSubmit(true)}
-            >
+            <ToeicButton variant="primary" size="sm" onClick={() => setShowConfirmSubmit(true)}>
               Nộp bài chấm điểm
             </ToeicButton>
           ) : (
-            <ToeicButton
-              variant="primary"
-              size="sm"
-              onClick={() => setShowResultModal((v) => !v)}
-            >
+            <ToeicButton variant="primary" size="sm" onClick={() => setShowResultModal((v) => !v)}>
               {showResultModal ? 'Ẩn bảng điểm' : `Xem bảng điểm (${scoreSummary.score10.toFixed(2)}đ)`}
             </ToeicButton>
           )}
         </div>
       </div>
 
-      {/* POST-SUBMISSION SCORE & 6-AXIS GDPT 2018 RADAR SUMMARY */}
+      {/* 2B. TOEIC-STYLE 6-SECTION QUICK STEPPER STRIP */}
+      <div
+        style={{
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'space-between',
+          gap: '0.5rem',
+          flexWrap: 'wrap',
+          marginBottom: '0.85rem',
+        }}
+      >
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: '0.35rem',
+            overflowX: 'auto',
+            paddingBottom: '2px',
+            maxWidth: '100%',
+          }}
+        >
+          {THPT_SECTION_GROUPS.map((grp, idx) => {
+            const grpQs = questions.filter((q) => q.number >= grp.range[0] && q.number <= grp.range[1]);
+            const answeredInGrp = grpQs.filter((q) => Boolean(userAnswers[q.number])).length;
+            const isAllDone = grpQs.length > 0 && answeredInGrp === grpQs.length;
+            const isActive = idx === activeSectionGroupIdx;
+            return (
+              <button
+                key={grp.id}
+                type="button"
+                onClick={() => jumpToSection(idx)}
+                className="ds-focusable"
+                style={{
+                  minHeight: '34px',
+                  padding: '0.3rem 0.7rem',
+                  borderRadius: '999px',
+                  fontSize: '0.75rem',
+                  fontWeight: 800,
+                  whiteSpace: 'nowrap',
+                  cursor: 'pointer',
+                  border: `1.5px solid ${
+                    isActive
+                      ? 'var(--ds-accent)'
+                      : isAllDone
+                      ? 'var(--ds-success-border)'
+                      : 'var(--ds-border)'
+                  }`,
+                  backgroundColor: isActive
+                    ? 'var(--ds-accent-bg)'
+                    : isAllDone
+                    ? 'var(--ds-success-bg)'
+                    : 'var(--ds-card)',
+                  color: isActive
+                    ? 'var(--ds-accent)'
+                    : isAllDone
+                    ? 'var(--ds-success)'
+                    : 'var(--ds-text-secondary)',
+                }}
+              >
+                {isAllDone && !isActive ? '✓ ' : ''}
+                P{grp.id}: Q{grp.range[0]}–{grp.range[1]}
+                {!isAllDone ? ` (${answeredInGrp}/${grpQs.length})` : ''}
+              </button>
+            );
+          })}
+        </div>
+
+        <div className="ge-hide-mobile" style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
+          <button
+            type="button"
+            disabled={activeSectionGroupIdx === 0}
+            onClick={() => jumpToSection(Math.max(0, activeSectionGroupIdx - 1))}
+            className="toeic-btn toeic-btn-secondary"
+            style={{
+              padding: '0.3rem 0.65rem',
+              fontSize: '0.75rem',
+              opacity: activeSectionGroupIdx === 0 ? 0.4 : 1,
+            }}
+          >
+            &larr; Phần trước
+          </button>
+          <button
+            type="button"
+            disabled={activeSectionGroupIdx >= THPT_SECTION_GROUPS.length - 1}
+            onClick={() => jumpToSection(Math.min(THPT_SECTION_GROUPS.length - 1, activeSectionGroupIdx + 1))}
+            className="toeic-btn toeic-btn-secondary"
+            style={{
+              padding: '0.3rem 0.65rem',
+              fontSize: '0.75rem',
+              opacity: activeSectionGroupIdx >= THPT_SECTION_GROUPS.length - 1 ? 0.4 : 1,
+            }}
+          >
+            Phần tiếp &rarr;
+          </button>
+        </div>
+      </div>
+
+      {/* 2C. POST-SUBMISSION SCORE & 6-AXIS GDPT 2018 RADAR SUMMARY */}
       {submitted && showResultModal && (
         <div
           className="toeic-card"
@@ -640,7 +808,7 @@ export default function ThptExamStudio({
                 </span>
                 <span style={{ fontSize: '1rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>/ 10.00 điểm</span>
               </div>
-              <div style={{ fontSize: '0.84rem', color: 'var(--ds-text-secondary)', marginTop: '0.25rem' }}>
+              <div style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', marginTop: '0.25rem' }}>
                 Đúng <strong>{scoreSummary.correct}/{scoreSummary.total}</strong> câu ({scoreSummary.accuracyPct}%) · Sai <strong>{scoreSummary.wrong}</strong> · Bỏ trống <strong>{scoreSummary.unanswered}</strong> · Thời gian: <strong>{formatClock(elapsedSec)}</strong>
               </div>
             </div>
@@ -670,7 +838,6 @@ export default function ThptExamStudio({
             </div>
           </div>
 
-          {/* 6-Axis GDPT 2018 Breakdown Bars */}
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.75rem' }}>
             {scoreSummary.radar.map((axis) => {
               const pct = axis.total > 0 ? Math.round((axis.correct / axis.total) * 100) : 0;
@@ -710,13 +877,64 @@ export default function ThptExamStudio({
         </div>
       )}
 
-      {/* MAIN WORKSPACE: SPLIT PASSAGE/QUESTION + STICKY RIGHT PALETTE */}
+      {/* 2D. MOBILE 3-TAB VIEW SWITCHER (Bài Đọc | Câu Hỏi | Chia Đôi) — Exact TOEIC Pattern */}
+      {activePassage && (
+        <div className="toeic-mobile-tabs-bar" style={{ marginBottom: '0.8rem', width: '100%' }}>
+          <div
+            style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(3, minmax(0, 1fr))',
+              gap: '0.35rem',
+              width: '100%',
+              padding: '0.25rem',
+              backgroundColor: 'var(--ds-bg-elevated)',
+              borderRadius: '10px',
+              border: '1px solid var(--ds-border)',
+            }}
+          >
+            {[
+              { id: 'passage', label: 'Bài Đọc', icon: 'book' },
+              { id: 'questions', label: `Câu ${activeQuestion?.number}`, icon: 'target' },
+              { id: 'split', label: 'Chia Đôi', icon: 'menu' },
+            ].map((tab) => (
+              <button
+                key={tab.id}
+                type="button"
+                onClick={() => setMobileTab(tab.id)}
+                className={`toeic-target-chip ${mobileTab === tab.id ? 'active' : ''}`}
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  gap: '0.3rem',
+                  padding: '0.4rem 0.25rem',
+                  fontSize: '0.76rem',
+                  fontWeight: 700,
+                  whiteSpace: 'nowrap',
+                }}
+              >
+                <KitIcon name={tab.icon} size={13} />
+                <span>{tab.label}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+
+      {/* 2E. MAIN WORKSPACE: SPLIT PASSAGE/QUESTION + STICKY RIGHT PALETTE */}
       <div className="gp-toeic-exam-workspace">
-        {/* LEFT + CENTER AREA */}
         <div className={activePassage ? 'gp-toeic-split-reader-grid' : ''}>
-          {/* PASSAGE PANE (if active question belongs to a passage) */}
+          {/* LEFT PANE: TOEIC-STYLE EDITORIAL PAPER PASSAGE READER */}
           {activePassage && (
-            <div className="toeic-card" style={{ padding: '1.15rem' }}>
+            <div
+              onDoubleClick={handlePassageDoubleClick}
+              className={`toeic-card ${mobileTab === 'questions' ? 'toeic-pane-hidden-mobile' : ''}`}
+              style={{
+                padding: '1.15rem 1.3rem',
+                borderTop: `3.5px solid ${passageSkin?.accent || 'var(--ds-accent)'}`,
+              }}
+            >
+              {/* Passage Toolbar: Skin Badge + Font A-/A+ + Serif/Sans + Bilingual Toggle */}
               <div
                 style={{
                   display: 'flex',
@@ -724,92 +942,403 @@ export default function ThptExamStudio({
                   justifyContent: 'space-between',
                   gap: '0.5rem',
                   flexWrap: 'wrap',
-                  paddingBottom: '0.7rem',
-                  marginBottom: '0.85rem',
-                  borderBottom: '1px solid var(--ds-border-subtle)',
+                  paddingBottom: '0.75rem',
+                  marginBottom: '0.9rem',
+                  borderBottom: '1px solid var(--ds-border)',
                 }}
               >
-                <div>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
-                    Bài đọc phần {activePassage.section_number} · Câu {activePassage.questions?.[0]}–{activePassage.questions?.[activePassage.questions.length - 1]}
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                  <ToeicBadge variant="primary">{passageSkin?.badge || 'Bài đọc'}</ToeicBadge>
+                  <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
+                    Câu {activePassage.questions?.[0]}–{activePassage.questions?.[activePassage.questions.length - 1]}
+                    {activePassage.word_count ? ` · ${activePassage.word_count} từ` : ''}
                   </span>
-                  {activePassage.title && (
-                    <h3 style={{ fontSize: '0.96rem', fontWeight: 800, margin: '2px 0 0', color: 'var(--ds-text-heading)' }}>
-                      {activePassage.title}
-                    </h3>
+                  {evidenceSentence && (
+                    <span
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px',
+                        fontSize: '0.72rem',
+                        fontWeight: 800,
+                        color: 'var(--ds-warning)',
+                        backgroundColor: 'var(--ds-warning-bg)',
+                        border: '1px solid var(--ds-warning-border)',
+                        padding: '2px 8px',
+                        borderRadius: '999px',
+                      }}
+                    >
+                      <StatusDot tone="warning" size={6} />
+                      <span>Đang soi dẫn chứng</span>
+                    </span>
                   )}
                 </div>
 
-                {/* Bilingual Toggle (only shown in Practice/Review or when available) */}
-                {passageHasBilingual && (sessionMode === 'practice' || submitted) && (
+                {/* Reading Typography Controls (Matching TOEIC SplitPassageReader) */}
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
                   <button
                     type="button"
-                    onClick={() => setShowBilingual((v) => !v)}
-                    className="ds-focusable"
+                    onClick={() => updateFontSize(-1)}
+                    title="Giảm cỡ chữ"
                     style={{
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '5px',
-                      padding: '4px 10px',
-                      borderRadius: '999px',
+                      padding: '3px 8px',
+                      borderRadius: '6px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text)',
                       fontSize: '0.74rem',
-                      fontWeight: 800,
+                      fontWeight: 700,
                       cursor: 'pointer',
-                      border: `1px solid ${showBilingual ? 'var(--ds-success-border)' : 'var(--ds-border)'}`,
-                      backgroundColor: showBilingual ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
-                      color: showBilingual ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
                     }}
                   >
-                    <KitIcon name="book" size={13} />
-                    <span>{showBilingual ? 'Đang bật Song ngữ' : 'Dịch Song ngữ'}</span>
+                    A-
                   </button>
-                )}
+                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)', minWidth: '28px', textAlign: 'center' }}>
+                    {fontSize}
+                  </span>
+                  <button
+                    type="button"
+                    onClick={() => updateFontSize(1)}
+                    title="Tăng cỡ chữ"
+                    style={{
+                      padding: '3px 8px',
+                      borderRadius: '6px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text)',
+                      fontSize: '0.74rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    A+
+                  </button>
+
+                  <button
+                    type="button"
+                    onClick={toggleFontStyle}
+                    title="Chuyển kiểu chữ Sách in (Serif) / Hiện đại (Sans)"
+                    style={{
+                      padding: '3px 9px',
+                      borderRadius: '6px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text-secondary)',
+                      fontSize: '0.73rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                      fontFamily: fontStyle === 'serif' ? "'Merriweather', Georgia, serif" : "'Google Sans Text', sans-serif",
+                    }}
+                  >
+                    {fontStyle === 'serif' ? 'Serif' : 'Sans'}
+                  </button>
+
+                  {passageHasBilingual && (sessionMode === 'practice' || submitted) && (
+                    <button
+                      type="button"
+                      onClick={() => setShowBilingual((v) => !v)}
+                      className="ds-focusable"
+                      style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '4px',
+                        padding: '3px 10px',
+                        borderRadius: '999px',
+                        fontSize: '0.73rem',
+                        fontWeight: 800,
+                        cursor: 'pointer',
+                        border: `1px solid ${showBilingual ? 'var(--ds-success-border)' : 'var(--ds-border)'}`,
+                        backgroundColor: showBilingual ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                        color: showBilingual ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                      }}
+                    >
+                      <KitIcon name="book" size={12} />
+                      <span>{showBilingual ? 'Song ngữ: BẬT' : 'Song ngữ'}</span>
+                    </button>
+                  )}
+                </div>
               </div>
 
-              <div className="gp-passage-scroll-container">
-                {showBilingual && passageHasBilingual ? (
-                  (() => {
-                    const enParas = String(activePassage.text || '').split(/\n\n+/).filter((p) => p.trim());
-                    const viParas = String(activePassage.translation_vi || '').split(/\n\n+/).filter((p) => p.trim());
-                    return enParas.map((ep, i) => (
-                      <div
-                        key={i}
-                        style={{
-                          marginBottom: '1rem',
-                          paddingBottom: '0.85rem',
-                          borderBottom: i < enParas.length - 1 ? '1px dashed var(--ds-border-subtle)' : 'none',
-                        }}
-                      >
-                        {renderRichText(ep, activeQuestion?.number, evidenceSentence)}
-                        {viParas[i] && (
-                          <p
+              {/* INSTANT DOUBLE-CLICK DICTIONARY POPOVER (Practice / Review Mode) */}
+              {canUseDict && dictLookup && (
+                <div
+                  role="region"
+                  aria-label="Tra từ nhanh trong bài đọc"
+                  style={{
+                    marginBottom: '0.85rem',
+                    padding: '0.75rem 0.9rem',
+                    borderRadius: '10px',
+                    border: '1.5px solid var(--ds-accent)',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.3rem',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                      <strong style={{ fontSize: '0.96rem', color: 'var(--ds-accent)' }}>{dictLookup.word}</strong>
+                      {dictLookup.data?.phonetic && (
+                        <span style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)', fontFamily: 'ui-monospace, monospace' }}>
+                          {dictLookup.data.phonetic}
+                        </span>
+                      )}
+                      {dictLookup.data?.partOfSpeech && (
+                        <ToeicBadge variant="neutral">{dictLookup.data.partOfSpeech}</ToeicBadge>
+                      )}
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => setDictLookup(null)}
+                      style={{ border: 'none', background: 'transparent', color: 'var(--ds-text-muted)', fontWeight: 800, cursor: 'pointer', fontSize: '0.82rem' }}
+                    >
+                      ✕
+                    </button>
+                  </div>
+                  {dictLookup.loading ? (
+                    <span style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)' }}>Đang tra nghĩa...</span>
+                  ) : dictLookup.error ? (
+                    <span style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)' }}>{dictLookup.error}</span>
+                  ) : (
+                    <div style={{ fontSize: '0.84rem', color: 'var(--ds-text)', lineHeight: 1.5 }}>
+                      <strong>{dictLookup.data?.vietnamese || dictLookup.data?.englishDefinition}</strong>
+                    </div>
+                  )}
+                </div>
+              )}
+
+              {/* EDITORIAL DOCUMENT PAPER FRAME */}
+              <div
+                className="gp-passage-scroll-container"
+                style={{
+                  padding: '0.35rem 0.45rem 0.5rem 0.15rem',
+                }}
+              >
+                {/* Official Title Header */}
+                {activePassage.title && (
+                  <div
+                    style={{
+                      marginBottom: '1rem',
+                      paddingBottom: '0.7rem',
+                      borderBottom:
+                        passageSkin?.id === 'flyer' || passageSkin?.id === 'notice'
+                          ? `2px solid ${passageSkin.border}`
+                          : '1px solid var(--ds-border-subtle)',
+                      textAlign: passageSkin?.id === 'flyer' ? 'center' : 'left',
+                    }}
+                  >
+                    <h3
+                      style={{
+                        margin: 0,
+                        fontSize: `${Math.min(22, fontSize + 3)}px`,
+                        fontWeight: 800,
+                        lineHeight: 1.35,
+                        color: 'var(--ds-text-heading)',
+                        fontFamily:
+                          passageSkin?.id === 'flyer' || passageSkin?.id === 'notice'
+                            ? "'Google Sans', system-ui, sans-serif"
+                            : readingFontFamily,
+                        letterSpacing: passageSkin?.id === 'flyer' ? '0.01em' : 'normal',
+                      }}
+                    >
+                      {activePassage.title}
+                    </h3>
+                  </div>
+                )}
+
+                {/* Semantic Body Blocks */}
+                <div
+                  style={{
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.95rem',
+                    fontFamily: readingFontFamily,
+                    fontSize: `${fontSize}px`,
+                    lineHeight: 1.82,
+                    color: 'var(--ds-text)',
+                  }}
+                >
+                  {passageBlocks.map((blk, bIdx) => {
+                    const cleanEv =
+                      evidenceSentence && evidenceSentence.length > 18 ? evidenceSentence.trim().toLowerCase() : null;
+                    const blockTextRaw =
+                      blk.kind === 'bullets'
+                        ? blk.items.map((it) => `${it.label || ''} ${it.text}`).join(' ')
+                        : blk.text || '';
+                    const hasEvidence =
+                      cleanEv && blockTextRaw.toLowerCase().includes(cleanEv.slice(0, 38));
+
+                    const viMatch =
+                      showBilingual && passageHasBilingual ? translationParas[bIdx] || null : null;
+
+                    if (blk.kind === 'heading') {
+                      return (
+                        <div key={bIdx}>
+                          <div
                             style={{
-                              margin: '0.35rem 0 0',
-                              padding: '0.55rem 0.75rem',
+                              fontFamily: "'Google Sans', system-ui, sans-serif",
+                              fontSize: `${Math.max(14, fontSize)}px`,
+                              fontWeight: 800,
+                              color: passageSkin?.accent || 'var(--ds-accent)',
+                              letterSpacing: '0.02em',
+                              padding: '0.35rem 0.65rem',
                               borderRadius: '8px',
-                              backgroundColor: 'var(--ds-bg-elevated)',
-                              fontSize: '0.85rem',
-                              lineHeight: 1.62,
-                              color: 'var(--ds-text-secondary)',
-                              fontStyle: 'italic',
+                              backgroundColor: passageSkin?.bg || 'var(--ds-accent-bg)',
+                              display: 'inline-block',
                             }}
                           >
-                            {viParas[i]}
+                            {renderInlineTokens(blk.text, activeQuestion?.number)}
+                          </div>
+                          {viMatch && (
+                            <p
+                              style={{
+                                margin: '0.4rem 0 0',
+                                fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                                fontSize: `${Math.max(13, fontSize - 1.5)}px`,
+                                lineHeight: 1.65,
+                                color: 'var(--ds-text-secondary)',
+                                fontStyle: 'italic',
+                              }}
+                            >
+                              {viMatch}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    }
+
+                    if (blk.kind === 'bullets') {
+                      return (
+                        <div
+                          key={bIdx}
+                          style={{
+                            padding: '0.75rem 0.9rem',
+                            borderRadius: '10px',
+                            backgroundColor: hasEvidence ? 'var(--ds-warning-bg)' : 'var(--ds-bg-elevated)',
+                            border: `1px solid ${hasEvidence ? 'var(--ds-warning)' : 'var(--ds-border-subtle)'}`,
+                          }}
+                        >
+                          <ul style={{ margin: 0, paddingLeft: '1.15rem', display: 'flex', flexDirection: 'column', gap: '0.5rem' }}>
+                            {blk.items.map((item, ii) => (
+                              <li key={ii} style={{ lineHeight: 1.72 }}>
+                                {item.label && (
+                                  <strong
+                                    style={{
+                                      fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                                      color: 'var(--ds-text-heading)',
+                                      marginRight: '4px',
+                                    }}
+                                  >
+                                    {item.label}
+                                  </strong>
+                                )}
+                                {renderInlineTokens(item.text, activeQuestion?.number)}
+                              </li>
+                            ))}
+                          </ul>
+                          {viMatch && (
+                            <p
+                              style={{
+                                margin: '0.6rem 0 0',
+                                paddingTop: '0.5rem',
+                                borderTop: '1px dashed var(--ds-border)',
+                                fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                                fontSize: `${Math.max(13, fontSize - 1.5)}px`,
+                                lineHeight: 1.65,
+                                color: 'var(--ds-text-secondary)',
+                                fontStyle: 'italic',
+                              }}
+                            >
+                              {viMatch}
+                            </p>
+                          )}
+                        </div>
+                      );
+                    }
+
+                    return (
+                      <div
+                        key={bIdx}
+                        style={{
+                          padding: hasEvidence ? '0.65rem 0.85rem' : '0',
+                          borderRadius: hasEvidence ? '10px' : '0',
+                          backgroundColor: hasEvidence ? 'var(--ds-warning-bg)' : 'transparent',
+                          borderLeft: hasEvidence ? '3.5px solid var(--ds-warning)' : 'none',
+                        }}
+                      >
+                        <p style={{ margin: 0, textAlign: 'left' }}>
+                          {passageSkin?.numberedParagraphs && (
+                            <span
+                              style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                                fontSize: '0.72em',
+                                fontWeight: 800,
+                                color: 'var(--ds-text-muted)',
+                                backgroundColor: 'var(--ds-bg-elevated)',
+                                border: '1px solid var(--ds-border)',
+                                borderRadius: '5px',
+                                padding: '0 5px',
+                                marginRight: '8px',
+                                verticalAlign: 'middle',
+                              }}
+                            >
+                              Đoạn {blk.index}
+                            </span>
+                          )}
+                          {blk.label && (
+                            <strong
+                              style={{
+                                fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                                color: 'var(--ds-text-heading)',
+                                marginRight: '5px',
+                              }}
+                            >
+                              {blk.label}
+                            </strong>
+                          )}
+                          {renderInlineTokens(blk.text, activeQuestion?.number)}
+                        </p>
+
+                        {viMatch && (
+                          <p
+                            style={{
+                              margin: '0.5rem 0 0',
+                              padding: '0.6rem 0.8rem',
+                              borderRadius: '8px',
+                              backgroundColor: 'var(--ds-bg-elevated)',
+                              borderLeft: '2.5px solid var(--ds-success)',
+                              fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                              fontSize: `${Math.max(13, fontSize - 1.5)}px`,
+                              lineHeight: 1.68,
+                              color: 'var(--ds-text-secondary)',
+                            }}
+                          >
+                            {viMatch}
                           </p>
                         )}
                       </div>
-                    ));
-                  })()
-                ) : (
-                  renderRichText(activePassage.text, activeQuestion?.number, evidenceSentence)
+                    );
+                  })}
+                </div>
+
+                {canUseDict && (
+                  <div style={{ marginTop: '1rem', paddingTop: '0.65rem', borderTop: '1px dashed var(--ds-border-subtle)', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                    Mẹo: Nhấn đúp (double-click) vào bất kỳ từ tiếng Anh nào trong bài đọc để tra nghĩa nhanh.
+                  </div>
                 )}
               </div>
             </div>
           )}
 
-          {/* QUESTION CARD PANE */}
+          {/* CENTER/RIGHT PANE: QUESTION CARD WITH NATIVE ToeicChoiceCard */}
           {activeQuestion && (
-            <div className="toeic-card" style={{ padding: '1.25rem' }}>
+            <div
+              className={`toeic-card ${activePassage && mobileTab === 'passage' ? 'toeic-pane-hidden-mobile' : ''}`}
+              style={{ padding: '1.25rem 1.35rem' }}
+            >
               {/* Question Header */}
               <div
                 style={{
@@ -817,18 +1346,18 @@ export default function ThptExamStudio({
                   alignItems: 'center',
                   justifyContent: 'space-between',
                   gap: '0.5rem',
-                  marginBottom: '0.85rem',
+                  marginBottom: '0.9rem',
                   flexWrap: 'wrap',
                 }}
               >
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
                   <span
                     style={{
                       display: 'inline-flex',
                       alignItems: 'center',
-                      padding: '3px 10px',
+                      padding: '4px 11px',
                       borderRadius: '999px',
-                      fontSize: '0.8rem',
+                      fontSize: '0.82rem',
                       fontWeight: 800,
                       backgroundColor: 'var(--ds-accent-bg)',
                       color: 'var(--ds-accent)',
@@ -868,34 +1397,67 @@ export default function ThptExamStudio({
                 </button>
               </div>
 
-              {/* Arrangement Utterances (Q13–Q17) */}
+              {/* Arrangement Utterance Cards (Q13–Q17) — Clean Discourse Paper Layout */}
               {Array.isArray(activeQuestion.utterances) && activeQuestion.utterances.length > 0 && (
                 <div
                   style={{
                     display: 'flex',
                     flexDirection: 'column',
-                    gap: '0.5rem',
-                    marginBottom: '1rem',
-                    padding: '0.85rem',
-                    borderRadius: '10px',
+                    gap: '0.55rem',
+                    marginBottom: '1.05rem',
+                    padding: '1rem',
+                    borderRadius: '12px',
                     backgroundColor: 'var(--ds-bg-elevated)',
-                    border: '1px solid var(--ds-border-subtle)',
+                    border: '1px solid var(--ds-border)',
+                    fontFamily: readingFontFamily,
+                    fontSize: `${Math.max(14, fontSize - 0.5)}px`,
+                    lineHeight: 1.72,
                   }}
                 >
                   {activeQuestion.utterances.map((u, idx) => (
-                    <div key={idx} style={{ display: 'flex', gap: '0.55rem', fontSize: '0.88rem', lineHeight: 1.55, color: 'var(--ds-text)' }}>
+                    <div
+                      key={idx}
+                      style={{
+                        display: 'flex',
+                        alignItems: 'flex-start',
+                        gap: '0.65rem',
+                        padding: '0.55rem 0.75rem',
+                        borderRadius: '9px',
+                        backgroundColor: 'var(--ds-card)',
+                        border: '1px solid var(--ds-border-subtle)',
+                      }}
+                    >
                       <span
                         style={{
+                          display: 'inline-flex',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          width: '24px',
+                          height: '24px',
+                          borderRadius: '6px',
+                          fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                          fontSize: '0.78rem',
                           fontWeight: 800,
+                          backgroundColor: 'var(--ds-accent-bg)',
                           color: 'var(--ds-accent)',
-                          minWidth: '22px',
                           flexShrink: 0,
+                          marginTop: '2px',
                         }}
                       >
-                        {u.label}.
+                        {u.label}
                       </span>
-                      <div>
-                        {u.speaker && <strong style={{ color: 'var(--ds-text-heading)' }}>{u.speaker}: </strong>}
+                      <div style={{ color: 'var(--ds-text)' }}>
+                        {u.speaker && (
+                          <strong
+                            style={{
+                              fontFamily: "'Google Sans Text', system-ui, sans-serif",
+                              color: 'var(--ds-text-heading)',
+                              marginRight: '4px',
+                            }}
+                          >
+                            {u.speaker}:
+                          </strong>
+                        )}
                         <span>{u.text}</span>
                       </div>
                     </div>
@@ -905,85 +1467,39 @@ export default function ThptExamStudio({
 
               {/* Question Stem */}
               {activeQuestion.stem && (
-                <div style={{ marginBottom: '1rem', fontWeight: 700, fontSize: '0.96rem', color: 'var(--ds-text-heading)' }}>
-                  {renderRichText(activeQuestion.stem)}
+                <div
+                  style={{
+                    marginBottom: '1rem',
+                    fontWeight: 700,
+                    fontSize: `${Math.max(15, fontSize)}px`,
+                    lineHeight: 1.62,
+                    color: 'var(--ds-text-heading)',
+                  }}
+                >
+                  {renderInlineTokens(activeQuestion.stem, activeQuestion.number)}
                 </div>
               )}
 
-              {/* 4 Choice Buttons (A, B, C, D) */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1.15rem' }}>
+              {/* 4 NATIVE ToeicChoiceCard OPTIONS (A, B, C, D) */}
+              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', marginBottom: '1.15rem' }}>
                 {['A', 'B', 'C', 'D'].map((letter) => {
                   const optText = activeQuestion.options?.[letter];
                   if (!optText) return null;
                   const isSelected = selectedOpt === letter;
                   const isCorrectOpt = letter === activeQuestion.correct_answer;
 
-                  let borderColor = 'var(--ds-border)';
-                  let bgColor = 'var(--ds-card)';
-                  let badgeBg = 'var(--ds-bg-elevated)';
-                  let badgeColor = 'var(--ds-text-secondary)';
-
-                  if (isRevealed) {
-                    if (isCorrectOpt) {
-                      borderColor = 'var(--ds-success)';
-                      bgColor = 'var(--ds-success-bg)';
-                      badgeBg = 'var(--ds-success)';
-                      badgeColor = 'var(--ds-text-on-accent)';
-                    } else if (isSelected && !isCorrectOpt) {
-                      borderColor = 'var(--ds-danger)';
-                      bgColor = 'var(--ds-danger-bg)';
-                      badgeBg = 'var(--ds-danger)';
-                      badgeColor = 'var(--ds-text-on-accent)';
-                    }
-                  } else if (isSelected) {
-                    borderColor = 'var(--ds-accent)';
-                    bgColor = 'var(--ds-accent-bg)';
-                    badgeBg = 'var(--ds-btn-primary)';
-                    badgeColor = 'var(--ds-text-on-accent)';
-                  }
-
                   return (
-                    <button
+                    <ToeicChoiceCard
                       key={letter}
-                      type="button"
-                      onClick={() => handleSelectAnswer(activeQuestion.number, letter)}
-                      className="ds-focusable gp-keycap-btn"
-                      style={{
-                        display: 'flex',
-                        alignItems: 'flex-start',
-                        gap: '0.75rem',
-                        width: '100%',
-                        textAlign: 'left',
-                        padding: '0.75rem 0.9rem',
-                        borderRadius: '11px',
-                        border: `1.5px solid ${borderColor}`,
-                        backgroundColor: bgColor,
-                        color: 'var(--ds-text)',
-                        cursor: isRevealed ? 'default' : 'pointer',
-                      }}
-                    >
-                      <span
-                        style={{
-                          display: 'inline-flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          width: '26px',
-                          height: '26px',
-                          borderRadius: '7px',
-                          fontWeight: 800,
-                          fontSize: '0.8rem',
-                          backgroundColor: badgeBg,
-                          color: badgeColor,
-                          flexShrink: 0,
-                          marginTop: '1px',
-                        }}
-                      >
-                        {letter}
-                      </span>
-                      <span style={{ fontSize: '0.9rem', lineHeight: 1.5, fontWeight: isSelected || (isRevealed && isCorrectOpt) ? 700 : 500 }}>
-                        {optText}
-                      </span>
-                    </button>
+                      choiceKey={letter}
+                      text={optText}
+                      shortcut={letter}
+                      selected={!isRevealed && isSelected}
+                      correct={isRevealed && isCorrectOpt}
+                      wrong={isRevealed && isSelected && !isCorrectOpt}
+                      disabled={isRevealed}
+                      onSelect={(k) => handleSelectAnswer(activeQuestion.number, k)}
+                    />
                   );
                 })}
               </div>
@@ -1022,19 +1538,19 @@ export default function ThptExamStudio({
                 </ToeicButton>
               </div>
 
-              {/* 5-FIELD STRUCTURED EXPLANATION + AI X-RAY (Shown in Practice after answer, or after Submit) */}
+              {/* SCANNABLE 5-FIELD STRUCTURED EXPLANATION CARD */}
               {isRevealed && (
                 <div
                   style={{
-                    marginTop: '1.15rem',
-                    padding: '1rem',
+                    marginTop: '1.2rem',
+                    padding: '1.1rem',
                     borderRadius: '12px',
                     backgroundColor: 'var(--ds-bg-elevated)',
                     border: `1.5px solid ${isCorrect ? 'var(--ds-success-border)' : 'var(--ds-accent-border)'}`,
                   }}
                 >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.75rem' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 800, fontSize: '0.88rem', color: isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.85rem' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', fontWeight: 800, fontSize: '0.9rem', color: isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)' }}>
                       <StatusDot tone={isCorrect ? 'success' : 'danger'} size={8} />
                       <span>
                         {isCorrect
@@ -1046,70 +1562,78 @@ export default function ThptExamStudio({
                       <Link
                         href={`/?lesson=${encodeURIComponent(activeQuestion.linked_lesson_id)}`}
                         style={{
-                          fontSize: '0.74rem',
+                          fontSize: '0.76rem',
                           fontWeight: 700,
                           color: 'var(--ds-accent)',
                           textDecoration: 'none',
                         }}
                       >
-                        Ôn lại bài ngữ pháp liên quan &rarr;
+                        Ôn bài ngữ pháp gốc &rarr;
                       </Link>
                     )}
                   </div>
 
-                  {/* 5-Field Pedagogical Breakdown */}
                   {structuredExp ? (
-                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', fontSize: '0.84rem', lineHeight: 1.55, color: 'var(--ds-text)' }}>
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem', fontSize: '0.86rem', lineHeight: 1.65, color: 'var(--ds-text)' }}>
                       {structuredExp.signal && (
-                        <div>
-                          <strong style={{ color: 'var(--ds-accent)' }}>Dấu hiệu nhận biết: </strong>
-                          <span>{structuredExp.signal}</span>
+                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-accent)' }}>
+                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase', marginBottom: '2px' }}>
+                            1. Dấu hiệu nhận biết
+                          </div>
+                          <div>{structuredExp.signal}</div>
                         </div>
                       )}
                       {structuredExp.rule && (
-                        <div>
-                          <strong style={{ color: 'var(--ds-success)' }}>Quy tắc / Phân tích: </strong>
-                          <span>{structuredExp.rule}</span>
+                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-success)' }}>
+                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-success)', textTransform: 'uppercase', marginBottom: '2px' }}>
+                            2. Quy tắc &amp; Phân tích
+                          </div>
+                          <div>{structuredExp.rule}</div>
                         </div>
                       )}
                       {structuredExp.translation && (
-                        <div>
-                          <strong style={{ color: 'var(--ds-text-heading)' }}>Dịch nghĩa: </strong>
-                          <span>{structuredExp.translation}</span>
+                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-border-strong)' }}>
+                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)', textTransform: 'uppercase', marginBottom: '2px' }}>
+                            3. Dịch nghĩa chuẩn
+                          </div>
+                          <div>{structuredExp.translation}</div>
                         </div>
                       )}
                       {structuredExp.common_mistakes && (
-                        <div style={{ padding: '0.5rem 0.65rem', borderRadius: '8px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
-                          <strong style={{ color: 'var(--ds-warning)' }}>Bẫy thường gặp: </strong>
-                          <span>{structuredExp.common_mistakes}</span>
+                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
+                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-warning)', textTransform: 'uppercase', marginBottom: '2px' }}>
+                            4. Bẫy thường gặp
+                          </div>
+                          <div>{structuredExp.common_mistakes}</div>
                         </div>
                       )}
                       {structuredExp.exam_tips && (
-                        <div>
-                          <strong style={{ color: 'var(--ds-accent)' }}>Mẹo phòng thi: </strong>
-                          <span>{structuredExp.exam_tips}</span>
+                        <div style={{ padding: '0.6rem 0.8rem', borderRadius: '9px', backgroundColor: 'var(--ds-accent-bg)', border: '1px solid var(--ds-accent-border)' }}>
+                          <div style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase', marginBottom: '2px' }}>
+                            5. Mẹo phòng thi
+                          </div>
+                          <div>{structuredExp.exam_tips}</div>
                         </div>
                       )}
                     </div>
                   ) : (
                     activeQuestion.explanation_vi && (
-                      <div style={{ fontSize: '0.84rem', lineHeight: 1.6, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
+                      <div style={{ fontSize: '0.86rem', lineHeight: 1.68, color: 'var(--ds-text)', whiteSpace: 'pre-line' }}>
                         {activeQuestion.explanation_vi}
                       </div>
                     )
                   )}
 
-                  {/* Word Family / Evidence Hint */}
                   {aiAnalysis?.word_family && aiAnalysis.word_family.length > 0 && (
                     <div style={{ marginTop: '0.75rem', paddingTop: '0.65rem', borderTop: '1px solid var(--ds-border-subtle)', display: 'flex', flexWrap: 'wrap', gap: '0.4rem', alignItems: 'center' }}>
-                      <span style={{ fontSize: '0.72rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>Word Family:</span>
+                      <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-text-muted)' }}>Word Family:</span>
                       {aiAnalysis.word_family.map((wf, i) => (
                         <span
                           key={i}
                           style={{
-                            fontSize: '0.72rem',
+                            fontSize: '0.74rem',
                             fontWeight: 700,
-                            padding: '2px 8px',
+                            padding: '2px 9px',
                             borderRadius: '999px',
                             backgroundColor: 'var(--ds-card)',
                             border: '1px solid var(--ds-border)',
@@ -1139,7 +1663,6 @@ export default function ThptExamStudio({
               </span>
             </div>
 
-            {/* Filter Pills */}
             <div style={{ display: 'flex', gap: '4px', flexWrap: 'wrap', marginBottom: '0.75rem' }}>
               {[
                 { id: 'all', label: 'Tất cả' },
@@ -1167,7 +1690,6 @@ export default function ThptExamStudio({
               ))}
             </div>
 
-            {/* 6 GDPT 2018 Section Groups */}
             <div className="gp-right-palette-scroll" style={{ maxHeight: 'calc(100vh - 280px)', overflowY: 'auto', paddingRight: '2px' }}>
               {THPT_SECTION_GROUPS.map((grp) => {
                 const grpQs = questions.filter(
@@ -1215,9 +1737,7 @@ export default function ThptExamStudio({
                           border = 'var(--ds-accent-border)';
                         }
 
-                        if (isCur) {
-                          border = 'var(--ds-btn-primary)';
-                        }
+                        if (isCur) border = 'var(--ds-btn-primary)';
 
                         return (
                           <button

@@ -3,8 +3,8 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import AppShell2026 from '../../../components/ui-2026/AppShell2026';
-import { KitIcon, StatusDot } from '../../../components/ui-2026/KitIcon';
-import { ToeicBadge, ToeicButton } from '../../../components/toeic/ui';
+import { StatusDot } from '../../../components/ui-2026/KitIcon';
+import { ToeicBadge, ToeicButton, ToeicChoiceCard } from '../../../components/toeic/ui';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import drillsIndex from '../../../data/thpt/drills_index.json';
 
@@ -20,6 +20,7 @@ export default function ThptMicroDrillPage() {
   const [sprintOffset, setSprintOffset] = useState(0);
   const [qIdx, setQIdx] = useState(0);
   const [answers, setAnswers] = useState({});
+  const [fontSize, setFontSize] = useState(16);
 
   const activeMeta = drillsIndex.find((d) => d.id === drillId) || drillsIndex[0];
 
@@ -121,7 +122,7 @@ export default function ThptMicroDrillPage() {
                       fontSize: '0.76rem',
                       fontWeight: 800,
                       textDecoration: 'none',
-                      border: `1px solid ${isAct ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      border: `1.5px solid ${isAct ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
                       backgroundColor: isAct ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
                       color: isAct ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
                     }}
@@ -144,18 +145,32 @@ export default function ThptMicroDrillPage() {
                 </Link>
               </div>
             ) : (
-              <div className="toeic-card" style={{ padding: '1.35rem' }}>
-                {/* Header & Sprint Progress */}
-                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', paddingBottom: '0.85rem', marginBottom: '1rem', borderBottom: '1px solid var(--ds-border-subtle)' }}>
+              <div className="toeic-card" style={{ padding: '1.4rem' }}>
+                {/* Header & Sprint Progress + A-/A+ Font Controls */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', paddingBottom: '0.85rem', marginBottom: '1rem', borderBottom: '1px solid var(--ds-border)' }}>
                   <div>
                     <ToeicBadge variant="primary">
                       Chặng {Math.floor(sprintOffset / SPRINT_SIZE) + 1} · Câu {qIdx + 1}/{sprintQuestions.length}
                     </ToeicBadge>
-                    <h1 style={{ fontSize: '1.15rem', fontWeight: 800, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
+                    <h1 style={{ fontSize: '1.18rem', fontWeight: 800, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
                       {pack.title_vi}
                     </h1>
                   </div>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                    <button
+                      type="button"
+                      onClick={() => setFontSize((s) => Math.max(13, s - 1))}
+                      style={{ padding: '3px 8px', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', color: 'var(--ds-text)', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}
+                    >
+                      A-
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setFontSize((s) => Math.min(20, s + 1))}
+                      style={{ padding: '3px 8px', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', color: 'var(--ds-text)', fontSize: '0.74rem', fontWeight: 700, cursor: 'pointer' }}
+                    >
+                      A+
+                    </button>
                     <ToeicBadge variant="success">
                       Đúng {sprintStats.correct}/{sprintStats.answered}
                     </ToeicBadge>
@@ -165,16 +180,18 @@ export default function ThptMicroDrillPage() {
                   </div>
                 </div>
 
-                {/* Passage Excerpt / Context if present */}
+                {/* Passage Excerpt — Editorial Merriweather Paper Frame */}
                 {currentQ.passage_excerpt && (
                   <div
                     style={{
-                      padding: '0.9rem 1rem',
-                      borderRadius: '10px',
+                      padding: '1rem 1.15rem',
+                      borderRadius: '11px',
                       backgroundColor: 'var(--ds-bg-elevated)',
-                      border: '1px solid var(--ds-border-subtle)',
-                      fontSize: '0.88rem',
-                      lineHeight: 1.65,
+                      border: '1px solid var(--ds-border)',
+                      borderLeft: '3.5px solid var(--ds-accent)',
+                      fontFamily: "'Merriweather', Georgia, serif",
+                      fontSize: `${fontSize}px`,
+                      lineHeight: 1.8,
                       color: 'var(--ds-text)',
                       marginBottom: '1rem',
                       whiteSpace: 'pre-line',
@@ -190,19 +207,38 @@ export default function ThptMicroDrillPage() {
                     style={{
                       display: 'flex',
                       flexDirection: 'column',
-                      gap: '0.45rem',
-                      padding: '0.85rem 1rem',
-                      borderRadius: '10px',
+                      gap: '0.5rem',
+                      padding: '0.95rem',
+                      borderRadius: '11px',
                       backgroundColor: 'var(--ds-bg-elevated)',
-                      border: '1px solid var(--ds-border-subtle)',
+                      border: '1px solid var(--ds-border)',
                       marginBottom: '1rem',
+                      fontFamily: "'Merriweather', Georgia, serif",
+                      fontSize: `${fontSize}px`,
+                      lineHeight: 1.72,
                     }}
                   >
                     {currentQ.utterances.map((u, i) => (
-                      <div key={i} style={{ display: 'flex', gap: '0.5rem', fontSize: '0.88rem', lineHeight: 1.55 }}>
-                        <strong style={{ color: 'var(--ds-accent)', minWidth: '20px' }}>{u.label}.</strong>
+                      <div
+                        key={i}
+                        style={{
+                          display: 'flex',
+                          gap: '0.6rem',
+                          padding: '0.5rem 0.7rem',
+                          borderRadius: '8px',
+                          backgroundColor: 'var(--ds-card)',
+                          border: '1px solid var(--ds-border-subtle)',
+                        }}
+                      >
+                        <strong style={{ fontFamily: "'Google Sans Text', sans-serif", color: 'var(--ds-accent)', minWidth: '22px' }}>
+                          {u.label}.
+                        </strong>
                         <div>
-                          {u.speaker && <strong>{u.speaker}: </strong>}
+                          {u.speaker && (
+                            <strong style={{ fontFamily: "'Google Sans Text', sans-serif", marginRight: '4px' }}>
+                              {u.speaker}:
+                            </strong>
+                          )}
                           <span>{u.text}</span>
                         </div>
                       </div>
@@ -212,73 +248,51 @@ export default function ThptMicroDrillPage() {
 
                 {/* Question Stem */}
                 {currentQ.stem && (
-                  <p style={{ fontSize: '0.96rem', fontWeight: 700, color: 'var(--ds-text-heading)', margin: '0 0 0.9rem 0', lineHeight: 1.55 }}>
+                  <p style={{ fontSize: `${Math.max(15, fontSize)}px`, fontWeight: 700, color: 'var(--ds-text-heading)', margin: '0 0 0.95rem 0', lineHeight: 1.6 }}>
                     {currentQ.stem}
                   </p>
                 )}
 
-                {/* Options A–D */}
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem', marginBottom: '1rem' }}>
+                {/* Native ToeicChoiceCard Options A–D */}
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.6rem', marginBottom: '1rem' }}>
                   {['A', 'B', 'C', 'D'].map((letter) => {
                     const text = currentQ.options?.[letter];
                     if (!text) return null;
                     const isSel = selected === letter;
                     const isAns = letter === currentQ.correct_answer;
 
-                    let border = 'var(--ds-border)';
-                    let bg = 'var(--ds-card)';
-                    if (isRevealed) {
-                      if (isAns) {
-                        border = 'var(--ds-success)';
-                        bg = 'var(--ds-success-bg)';
-                      } else if (isSel) {
-                        border = 'var(--ds-danger)';
-                        bg = 'var(--ds-danger-bg)';
-                      }
-                    }
-
                     return (
-                      <button
+                      <ToeicChoiceCard
                         key={letter}
-                        type="button"
-                        onClick={() => {
-                          if (!isRevealed) setAnswers((prev) => ({ ...prev, [currentQ.id]: letter }));
+                        choiceKey={letter}
+                        text={text}
+                        shortcut={letter}
+                        selected={!isRevealed && isSel}
+                        correct={isRevealed && isAns}
+                        wrong={isRevealed && isSel && !isAns}
+                        disabled={isRevealed}
+                        onSelect={(k) => {
+                          if (!isRevealed) setAnswers((prev) => ({ ...prev, [currentQ.id]: k }));
                         }}
-                        className="ds-focusable gp-keycap-btn"
-                        style={{
-                          display: 'flex',
-                          alignItems: 'flex-start',
-                          gap: '0.7rem',
-                          textAlign: 'left',
-                          padding: '0.75rem 0.9rem',
-                          borderRadius: '10px',
-                          border: `1.5px solid ${border}`,
-                          backgroundColor: bg,
-                          color: 'var(--ds-text)',
-                          cursor: isRevealed ? 'default' : 'pointer',
-                        }}
-                      >
-                        <strong style={{ color: 'var(--ds-accent)', minWidth: '22px' }}>{letter}.</strong>
-                        <span style={{ fontSize: '0.9rem', lineHeight: 1.5 }}>{text}</span>
-                      </button>
+                      />
                     );
                   })}
                 </div>
 
-                {/* Instant 5-Field Explanation */}
+                {/* Scannable 5-Field Explanation */}
                 {isRevealed && (
                   <div
                     style={{
-                      padding: '0.95rem',
-                      borderRadius: '10px',
+                      padding: '1rem',
+                      borderRadius: '11px',
                       backgroundColor: 'var(--ds-bg-elevated)',
                       border: `1.5px solid ${isRight ? 'var(--ds-success-border)' : 'var(--ds-accent-border)'}`,
                       marginBottom: '1rem',
-                      fontSize: '0.84rem',
-                      lineHeight: 1.58,
+                      fontSize: '0.86rem',
+                      lineHeight: 1.65,
                     }}
                   >
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 800, color: isRight ? 'var(--ds-success)' : 'var(--ds-danger)', marginBottom: '0.5rem' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px', fontWeight: 800, color: isRight ? 'var(--ds-success)' : 'var(--ds-danger)', marginBottom: '0.65rem' }}>
                       <StatusDot tone={isRight ? 'success' : 'danger'} size={8} />
                       <span>
                         {isRight
@@ -287,27 +301,42 @@ export default function ThptMicroDrillPage() {
                       </span>
                     </div>
                     {currentQ.structured_explanation ? (
-                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem' }}>
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
                         {currentQ.structured_explanation.signal && (
-                          <div><strong>Dấu hiệu:</strong> {currentQ.structured_explanation.signal}</div>
+                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-accent)' }}>
+                            <strong style={{ color: 'var(--ds-accent)' }}>Dấu hiệu: </strong>
+                            {currentQ.structured_explanation.signal}
+                          </div>
                         )}
                         {currentQ.structured_explanation.rule && (
-                          <div><strong>Quy tắc:</strong> {currentQ.structured_explanation.rule}</div>
+                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-success)' }}>
+                            <strong style={{ color: 'var(--ds-success)' }}>Quy tắc: </strong>
+                            {currentQ.structured_explanation.rule}
+                          </div>
                         )}
                         {currentQ.structured_explanation.translation && (
-                          <div><strong>Dịch nghĩa:</strong> {currentQ.structured_explanation.translation}</div>
+                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-card)', borderLeft: '3px solid var(--ds-border-strong)' }}>
+                            <strong>Dịch nghĩa: </strong>
+                            {currentQ.structured_explanation.translation}
+                          </div>
                         )}
                         {currentQ.structured_explanation.common_mistakes && (
-                          <div><strong>Bẫy thường gặp:</strong> {currentQ.structured_explanation.common_mistakes}</div>
+                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-warning-bg)', border: '1px solid var(--ds-warning-border)' }}>
+                            <strong style={{ color: 'var(--ds-warning)' }}>Bẫy thường gặp: </strong>
+                            {currentQ.structured_explanation.common_mistakes}
+                          </div>
                         )}
                         {currentQ.structured_explanation.exam_tips && (
-                          <div><strong>Mẹo thi:</strong> {currentQ.structured_explanation.exam_tips}</div>
+                          <div style={{ padding: '0.5rem 0.7rem', borderRadius: '8px', backgroundColor: 'var(--ds-accent-bg)', border: '1px solid var(--ds-accent-border)' }}>
+                            <strong style={{ color: 'var(--ds-accent)' }}>Mẹo thi: </strong>
+                            {currentQ.structured_explanation.exam_tips}
+                          </div>
                         )}
                       </div>
                     ) : (
                       <div>{currentQ.explanation_vi}</div>
                     )}
-                    <div style={{ marginTop: '0.5rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                    <div style={{ marginTop: '0.6rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
                       Nguồn: {currentQ.exam_title} · Câu {currentQ.number}
                     </div>
                   </div>
