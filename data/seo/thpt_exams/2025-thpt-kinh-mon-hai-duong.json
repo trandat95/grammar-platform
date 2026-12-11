@@ -1,0 +1,755 @@
+{
+  "priorityRank": 72,
+  "seoSlug": "2025-thpt-kinh-mon-hai-duong",
+  "examSlug": "2025_thpt-kinh-mon-hai-duong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kinh Môn - Hải Dương",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Kinh Môn - Hải Dương (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kinh Môn - Hải Dương chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-duong",
+  "provinceName": "Hải Dương",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1080,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Swim To Work - Bern'S Most Unique Commute!",
+    "Discover The Future Of Travel With Moscow'S Pilotless Electric",
+    "Teaching Work",
+    "Iphone And Its Social Symbol"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kinh Môn - Hải Dương được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1080 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Swim To Work - Bern'S Most Unique Commute! & Discover The Future Of Travel With Moscow'S Pilotless Electric.",
+  "sampleQuestions": [
+    {
+      "number": 2,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "The beautiful Aare River offers a refreshing and eco-friendly way to (2) ________ your day.",
+      "utterances": [],
+      "options": {
+        "A": "kick off",
+        "B": "put off",
+        "C": "break off",
+        "D": "show off"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... eco-friendly way to [ kick off ] your day. ...",
+      "explanationVi": "- **A.** kick off\n- **B.** put off\nKiến thức cụm động từ (Phrasal verbs):\n- **A.** kick off something: bắt dau cái gi\n- **B.** put off something: hoãn cái gi\n- **C.** break off something: cat đứt cá: ) njôi ra)\n- **C.** break of\n- **D.** show off\nquan hệ. liên hệ, sự đính ước;...)\n- **D.** show off something: khoe khoang cái gì",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.84,
+      "sentenceXray": {
+        "leftBadge": "SAU \"TO\"",
+        "leftAnchor": "eco-friendly way to",
+        "blankSlot": "kick off",
+        "rightAnchor": "your day",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "cing waste and using sustainable energy.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Tom",
+          "text": "I agree. We should focus on,"
+        },
+        {
+          "label": "b",
+          "speaker": "Thomas",
+          "text": "I think we really need|to act"
+        },
+        {
+          "label": "c",
+          "speaker": "Thomas",
+          "text": "Exactly! Every small effort counts in protecting the planet."
+        }
+      ],
+      "options": {
+        "A": "a.b.c",
+        "B": "c.ab",
+        "C": "b.ac",
+        "D": "c.b.a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Tom: I agree. We should focus on reducing waste and using sustainable energy.\nb. Thomas: I think we really need to act now to protect the environment. Pollution is getting worse.\nc. Thomas: Exactly! Every small effort counts in protecting the planet.\nA.ab.c Bcab C.b.a.c D.c.b.a\nHướng dan giải\nThomas: I think we really need to act now to | Thomas: Tôi nghĩ chúng ta thực sự can hành động protect the environment. Pollution is getting | ngay bay giờ để bao ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.3,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Even though there are challenges like limited resources, cultural differences, and various tribal traditions, (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "classrooms often become places of hope and strength",
+        "B": "classrooms rarely help students to grow or succeed",
+        "C": "classrooms are only used to handle basic knowledge",
+        "D": "classrooms usually face more problems than solutions"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... various tribal traditions, [ classrooms often become places of hope and strength ] . ...",
+      "explanationVi": "- **A.** classrooms often become places of hope and strength\n- **B.** classrooms rarely help students to grow or succeed\n- **C.** classrooms are only used to handle basic knowledge\n- **D.** classrooms usually face more problems than solutions\n- **A.** các lớp học thường trở thành\n- **B.** các lớp học hiếm khi giúp học\nủa hy vọng và sức mạnh\n- **C.** các lớp học chi được sử dụng để xử lý\n- **D.** các lớp học thường đối mặt với nhiêu van đề hơn là giải pháp",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.19,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "various tribal traditions,",
+        "blankSlot": "classrooms often become places of hope and strength",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following statements is NOT true based on the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The iPhone 15 launch in Boston attracted more people than usual.",
+        "B": "In Switzerland, workers need to save 50 days' wages to buy an iPhone.",
+        "C": "Vietnam leads Southeast Asia in iPhone ownership despite its high cost.",
+        "D": "Apple's marketing highlights the social value of owning its products."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following statements is NOT true based on the passage?\n- **A.** The iPhone 15 launch in Boston attracted more people than usual.\n- **B.** In Switzerland, workers need to save 50 days' wages to buy an iPhone.\n- **C.** Vietnam leads Southeast Asia in iPhone ownership despite its high cost.\n- **D.** Apple's marketing highlights the social value of owning its products.\nNhận định nào đưới day là KHÔNG ĐỨNG dựa trên bài đọc?\n- **A.** Sự ra mắt iPhon",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "In Switzerland, workers need to save 50 days' wages to buy an iPhone.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nIts intensity broke records and highlighted the increasing frequency of extreme weather events in the region.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "@)",
+        "B": "q)",
+        "C": "1)",
+        "D": "(V)"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nIts intensity broke records and hig ted the increasing frequency of extreme weather events in the\nigh\nregion.\n- **A.** Œ@\n- **B.** q)\n- **C.** din\n- **D.** (IV)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "q)",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.84
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.16
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.95
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.23
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.32
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.49
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.98
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.64
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.3
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.37
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.86
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.78
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.71
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.04
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.19
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.81
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.26
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.47
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.48
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.71
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.01
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.86
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.64
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.43
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.95
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.39
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.68
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.99
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.61
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.25
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.29
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.73
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.62
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the main idea of paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The government is helping local people and businesses recover.",
+        "B": "Families impacted by the storm are receiving little direct help.",
+        "C": "The government recovery plan focuses on large tax reductions.",
+        "D": "Agricultural recovery efforts have been ignored in the response."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the main idea of paragraph 4?\n- **A.** The government is helping local people and businesses recover.\n- **B.** Families impacted by the storm are receiving little direct help.\n- **C.** The government recovery plan focuses on large tax reductions.\n- **D.** Agricultural recovery efforts have been ignored in the response.\nCâu nào sau đây tóm tat tốt nhất ý chính của đoạn 42\n- **A.** Chính phủ đang giúp đỡ người dân và cá",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "The government is helping local people and businesses recover.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred about the government's recovery plan?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It is focused only on building new roads and local structures.",
+        "B": "It lacks clear steps to assist businesses in recovery efforts.",
+        "C": "It works to provide both immediate help and future solutions.",
+        "D": "It has faced strong opposition from citizens in rural areas."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred about the government's recovery plan?\n- **A.** It is focused only on building new roads and local structures.\n- **B.** It lacks clear steps to assist businesses in recovery efforts.\n- **C.** It works to provide both immediate help and future solutions.\n- **D.** It has faced strong opposition from citizens in rural areas.\nCó thé suy ra điều gi về kế hoạch phục hồi của chính phủ?\n- **A.** Kế hoạch chỉ tập trung vào việc xây dựng các con ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "It works to provide both immediate help and future solutions.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred about the Vietnamese market for iPhones?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "iPhones are more widely us 7ietnam than in Switzerland.",
+        "B": "Social recognition is a key urchasing iPhones in Vietnam.",
+        "C": "Most Vietnamese people can easily afford to buy a latest iPhone model",
+        "D": "Apple has difficulty marketing its products to people in Vietnam"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred about the Vietnamese market for iPhones?\n- **A.** iPhones are more widely used in Vietnam than in Switzerland.\n- **B.** Social recognition is a key factor in purchasing iPhones in Vietnam.\n- **C.** Most Vietnamese people can easily afford to buy a latest iPhone model\n- **D.** Apple has difficulty marketing its products to people in Vietnam Điều gi có thé được suy ra về thị trường iPhone ở Việt Nam?\n- **A.** iPhone được sử dụng rộng rãi",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 10 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Social recognition is a key urchasing iPhones in Vietnam.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the main idea of the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,",
+        "B": "The storm caused significant damage, but the government's response was limited to short-term",
+        "C": "Vietnam's recovery plan centers mainly on economic aid to businesses, with less focus on",
+        "D": "The storm's impact was worsened by climate change, but future storms are unlikely to cause"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the followr3 best summarizes the main idea of the passage?\nel\n- **A.** Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,\nrebuilding, and future disaster planning.\n- **B.** The storm caused significant damage, but the government's response was limited to short-term\nmeasures for the severely affected areas.\n- **C.** Vietnam's recovery plan centers mainly on economic aid to businesses, with less focus on long-ter",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Typhoon No. 3 caused severe damage in Vietnam, and the government is focused on relief,",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "The underlined sentence in paragraph 5 can best be paraphrased as\n' ‘Despite the challenges. the government's robust response reflects resilience and a determination to protect its citizens and ensure a stronger future.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The government has shown strength and determination by overcoming challenges to protect its people and build a better future.",
+        "B": "Citizens have played a key role by coming together and supporting each other in efforts to rebuild",
+        "C": "The challenges faced by the government have made it very difficult to respond effectively,",
+        "D": "Given how serious the challenges were, the idea of creating a strong and effective response seems unlikely or even impossible fo vat vernment."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The underlined sentence in paragraph 5 can best be paraphrased as\n\"Despite the challenges, the government's robust response reflects resilience and a determination\nto protect its citizens and ensure a stronger future.\"\n- **A.** The government has shown strength and determination by overcoming challenges to protect its\npeople and build a better future.\n- **B.** Citizens have played a key role by coming together and supporting each other in efforts to rebuil",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.25,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "The government has shown strength and determination by overcoming challenges to protect its people and build a better future.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(8) ________ by advanced AI technology, they run without a driver, ensuring precise schedules and reducing delays.",
+      "utterances": [],
+      "options": {
+        "A": "Operate",
+        "B": "Operated",
+        "C": "Operating",
+        "D": "To operate"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... [ Operated ] by advanced AI ...",
+      "explanationVi": "- **A.** Operate\n- **B.** Operated\nMệnh đề phân từ:\nSử dụng quá khứ phan từ dang bị\neo:\n- **C.** Operating\n- **D.** To operate\ndhs lê bố sung thông tin cho chủ ngữ của mệnh đề chính.",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.14,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Operated",
+        "rightAnchor": "by advanced AI",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the author discuss the role of social status in buying the latest\niPhone model?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 4",
+        "C": "Paragraph 2",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the author discuss the role of social status in buying the latest\niPhone model?\n- **A.** Paragraph 1\n- **B.** Paragraph 4\n- **C.** Paragraph 2\n- **D.** Paragraph 3 Tác gia thảo luận về vai trò của địa vị xã hội trong việc mua mẫu iPhone mới nhất trong đoạn nao?\nGiải thích: Doan 3 nói về việc sở hữu iPhone như một biêu tượng của thành công và danh tiếng xã hội\nở Việt Nam.\nIn 2022, the country's adoption tag assed even wealthier neigh",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.98,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the author mention the global costs of owning an iPhone?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the author mention the global costs of owning an iPhone?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4 Tac gia đề cập đến chi phí toàn cau của việc sở hữu một chiếc iPhone trong đoạn nào?",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kinh Môn - Hải Dương có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (12 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 10
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "experience",
+      "word": "experience",
+      "meaningVi": "trải nghiệm, kinh nghiệm; trải qua, tận hưởng"
+    },
+    {
+      "slug": "sustainable",
+      "word": "sustainable",
+      "meaningVi": "bền vững (không làm cạn kiệt tài nguyên hoặc gây hại môi trường lâu dài)"
+    },
+    {
+      "slug": "control",
+      "word": "control",
+      "meaningVi": "kiểm soát, khống chế (triệu chứng, chất lượng, chi phí)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "6d1e25ad7416e5c75986102efd73d003"
+}

@@ -1,0 +1,792 @@
+{
+  "priorityRank": 32,
+  "seoSlug": "gp-thpt-2027-19",
+  "examSlug": "gp-thpt-2027-19",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 19 (Vận dụng cao 8.5–10.0)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 19 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 19 (Vận dụng cao 8.5–10.0) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1189,
+  "targetBand": "Tinh hoa 8.5–10.0",
+  "readingThemes": [
+    "Asia-Pacific Clean Energy Policy Forum 2027",
+    "Crisis Communication Handbook: Navigating Public Scrutiny",
+    "Desalination And The Ethics Of Artificial Water Abundance",
+    "Rewilding Degraded Ecosystems: Letting Nature Lead"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 19 (Vận dụng cao 8.5–10.0) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1189 từ, dải điểm mục tiêu Tinh hoa 8.5–10.0), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Asia-Pacific Clean Energy Policy Forum 2027 & Crisis Communication Handbook: Navigating Public Scrutiny.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Hosted at the Saigon Convention Hub, the Asia-Pacific Clean Energy Policy Forum gathers cabinet advisors, utility executives, and energy economists (1) ________ actionable decarbonization blueprints for fast-growing grids.",
+      "utterances": [],
+      "options": {
+        "A": "formulated",
+        "B": "are formulating",
+        "C": "formulating",
+        "D": "which formulated"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Rút gọn mệnh đề quan hệ chủ động",
+      "explanationVi": "Câu đã có động từ chính `gathers`, chỗ trống bổ nghĩa cho `cabinet advisors, utility executives, and energy economists` mang nghĩa chủ động (những người đang xây dựng lộ trình khử carbon khả thi) → rút gọn `who formulate` thành hiện tại phân từ **formulating**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.75,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and energy economists",
+        "blankSlot": "formulating",
+        "rightAnchor": "actionable decarbonization blueprints",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Establish a verified timeline immediately: Gather corroborated facts from (7) ________ internal departments before issuing your first formal briefing so that statements remain internally consistent.",
+      "utterances": [],
+      "options": {
+        "A": "several",
+        "B": "much",
+        "C": "a little",
+        "D": "every"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Danh từ phía sau là `internal departments` (đếm được số nhiều) → chọn **several** (một vài, nhiều). `much` và `a little` đi với danh từ không đếm được; `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.64,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "corroborated facts from",
+        "blankSlot": "several",
+        "rightAnchor": "internal departments before",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Quang",
+          "text": "Fair point—coupling the plant with dedicated offshore wind capacity and brine-mineral recovery would make the project far more defensible."
+        },
+        {
+          "label": "b",
+          "speaker": "Quang",
+          "text": "Did you see the city council's proposal to build a mega-desalination plant along the southern bay, Elena?"
+        },
+        {
+          "label": "c",
+          "speaker": "Elena",
+          "text": "I did, though I'm concerned that powering reverse-osmosis membranes with fossil-heavy grid electricity would worsen coastal emissions."
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "c-b-a",
+        "C": "a-b-c",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Quang hỏi Elena đã xem đề xuất xây siêu nhà máy khử mặn của hội đồng thành phố chưa → (c) Elena trả lời đã xem nhưng lo ngại điện lưới chạy than sẽ làm tăng phát thải ven biển → (a) Quang đồng tình (`Fair point`) và đề xuất kết hợp điện gió ngoài khơi cùng thu hồi khoáng từ nước muối thải. Thứ tự đúng: **b-c-a**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → c → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Modern reverse-osmosis facilities force ocean water through semi-permeable membranes at immense pressure, producing millions of cubic meters of potable water daily—an engineering feat (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "crediting with averting catastrophic urban water shortages",
+        "B": "which credited with averting catastrophic urban water shortages",
+        "C": "that has been credited with averting catastrophic urban water shortages",
+        "D": "having credited with averting catastrophic urban water shortages"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề quan hệ bị động (Thì hiện tại hoàn thành)",
+      "explanationVi": "Bổ nghĩa cho `an engineering feat` mang nghĩa bị động (kỳ tích kỹ thuật **đã được ghi nhận** là ngăn chặn khủng hoảng thiếu nước đô thị) → dùng **that has been credited with averting catastrophic urban water shortages**. A, B, D đều dùng dạng chủ động (sai nghĩa).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 9.03,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "daily—an engineering feat",
+        "blankSlot": "that has been credited with averting catastrophic urban water shortages",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ bị động (Thì hiện tại hoàn thành)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 2 as a species that rebounded dramatically at the Knepp Estate?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "nightingales",
+        "B": "gray wolves",
+        "C": "turtle doves",
+        "D": "purple emperor butterflies"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 2 nêu ba loài phục hồi mạnh tại Knepp Estate: `nightingales` (A), `turtle doves` (C), và `purple emperor butterflies` (D). `gray wolves` (B) không được nhắc ở Knepp Estate (sói chỉ được nhắc chung ở đoạn 3).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "gray wolves",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.64
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.19
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.22
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.64
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.48
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.03
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.08
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.26
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.63
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.69
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.74
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.78
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.72
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.03
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.01
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.56
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.56
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.56
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.7
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.93
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.61
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.8
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.23
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.39
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.4
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.28
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.64
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.99
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.29
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.88
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.29
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Yet despite this widespread admiration, the term itself was originally coined by British sociologist Michael Young in 1958 not as a blueprint to celebrate, but as a satirical warning.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu đầu `[I]` giới thiệu thuật ngữ `meritocracy` đang nhận được sự ngưỡng mộ rộng rãi. Câu cần chèn mở đầu bằng `Indeed, the term itself was originally coined...` (thực ra bản thân thuật ngữ này ban đầu được đặt ra như một lời cảnh báo châm biếm) — quy chiếu trực tiếp về từ `meritocracy` vừa nêu ở câu 1, nên đặt hợp lý nhất tại **[II]** trước khi câu tiếp theo giải thích \"In theory...\" về lời hứa lý thuyết của nó.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Producing freshwater from seawater consumes vast quantities of electricity and discharges hypersaline brine back into coastal shallows, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "which depletes dissolved oxygen and threatens benthic marine life",
+        "B": "that depletes dissolved oxygen and threatens benthic marine life",
+        "C": "depleted dissolved oxygen and threatens benthic marine life",
+        "D": "who depletes dissolved oxygen and threatens benthic marine life"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng đại từ quan hệ **which** thay cho cả việc xả nước muối siêu mặn ra vùng biển nông ven bờ (điều này làm cạn kiệt oxy hòa tan và đe dọa sinh vật đáy biển). Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 9.01,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "into coastal shallows,",
+        "blankSlot": "which depletes dissolved oxygen and threatens benthic marine life",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 1 (\"Rather than micromanaging every species, rewilding seeks to rebuild trophic complexity—the intricate web of interactions among predators, herbivores, scavengers, and vegetation—so that degraded landscapes can gradually regulate themselves.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Instead of tightly controlling individual species, rewilding aims to restore rich food-web relationships across animals and plants so damaged ecosystems can recover self-regulation.",
+        "B": "Rewilding requires park managers to remove all predators and herbivores so vegetation can grow without interference.",
+        "C": "Trophic complexity can only be maintained when humans permanently fence off reserves and mow meadows every season.",
+        "D": "Because degraded landscapes cannot regulate themselves, rewilding relies on strict micromanagement of every native species."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Rather than micromanaging every species` = `Instead of tightly controlling individual species`; `rebuild trophic complexity... so that degraded landscapes can gradually regulate themselves` = `restore rich food-web relationships... so damaged ecosystems can recover self-regulation` → **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Instead of tightly controlling individual species, rewilding aims to restore rich food-web relationships across animals and plants so damaged ecosystems can recover self-regulation.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Unlike conventional conservation, which often relies on continuous human intervention to preserve a fixed landscape, rewilding prioritizes restoring self-sustaining ecological processes."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In practice, this can involve reintroducing keystone herbivores, removing obsolete river dams, or allowing abandoned agricultural parcels to regenerate naturally."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Across Europe and North America, ecological rewilding has gained traction as a bold response to collapsing biodiversity and degraded soils."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Critics, however, caution that reintroducing apex predators or freeing river floodplains without local consent can trigger fierce resistance from rural livestock farmers."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Consequently, successful rewilding initiatives increasingly pair ecological ambition with compensation schemes and co-management agreements that treat nearby communities as partners."
+        }
+      ],
+      "options": {
+        "A": "a-c-b-d-e",
+        "B": "c-a-b-d-e",
+        "C": "c-b-a-d-e",
+        "D": "c-a-d-b-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(c) Câu chủ đề giới thiệu xu hướng tái hoang dã sinh thái tại châu Âu và Bắc Mỹ → (a) Định nghĩa sự khác biệt với bảo tồn truyền thống (ưu tiên tiến trình tự duy trì) → (b) \"In practice...\" đưa ví dụ cụ thể (thả động vật ăn cỏ chủ chốt, tháo dỡ đập cũ) → (d) \"Critics, however...\" nêu lo ngại và phản kháng của nông dân chăn nuôi → (e) \"Consequently...\" kết luận các sáng kiến thành công kết hợp đền bù và đồng quản lý với cộng đồng địa phương. Thứ tự đúng: **",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → d → e",
+        "rightAnchor": "Chốt ý (e): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Yet sociologists have repeatedly demonstrated that inherited wealth, elite schooling, and social networks quietly tilt the starting line long before standardized tests are administered."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "On the surface, meritocracy promises an inspiring moral bargain: individuals rise solely through talent and effort rather than aristocratic birthright."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Worse still, when privileged winners come to believe their success is entirely self-earned, empathy for disadvantaged citizens often gives way to subtle moral condescension."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Recognizing these blind spots does not mean abandoning competence or hard work altogether, but rather tempering meritocratic ideals with robust public safety nets and broader civic dignity."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Only by separating human worth from narrow market credentials can modern democracies sustain social cohesion in an era of widening inequality."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-c-a-d-e",
+        "C": "b-a-d-c-e",
+        "D": "b-a-c-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn nghị luận xã hội",
+      "explanationVi": "(b) Giới thiệu lời hứa đạo đức bề nổi của chế độ trọng dụng nhân tài (meritocracy) → (a) \"Yet...\" chỉ ra thực tế tài sản thừa kế và mạng lưới xã hội làm lệch vạch xuất phát → (c) \"Worse still...\" nêu hệ quả tâm lý khi người thành công thiếu thấu cảm với người yếu thế → (d) Khẳng định nhận diện điểm mù không có nghĩa từ bỏ năng lực mà cần kết hợp lưới an sinh → (e) \"Only by...\" câu kết nhấn mạnh tách biệt phẩm giá con người khỏi bằng cấp thị trường. Thứ tự ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận xã hội"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Rather, reformers advocate decoupling basic human dignity and economic security from elite academic pedigree.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Reformers argue that elite universities should be closed so that every citizen receives identical academic credentials.",
+        "B": "Reformers insist that only graduates of prestigious institutions should determine how public economic security is distributed.",
+        "C": "Instead, advocates for change urge societies to ensure that fundamental respect and financial stability do not depend on possessing prestigious university degrees.",
+        "D": "Reformers maintain that basic human dignity can only be achieved once every worker earns an advanced academic degree."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`decoupling basic human dignity and economic security from elite academic pedigree` = `ensure that fundamental respect and financial stability do not depend on possessing prestigious university degrees` → **C**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Instead, advocates for change urge societies to ensure that fundamental respect and financial stability do not depend on possessing prestigious university degrees.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Elevating the prestige and compensation of skilled vocational careers could help heal civic polarization in post-industrial nations.",
+        "B": "Michael Sandel argues that meritocratic competition should be replaced entirely by hereditary monarchy.",
+        "C": "Unpaid internships primarily benefit students from modest households who lack family connections.",
+        "D": "Expanding universal early-childhood education would weaken the competence of medical and engineering professions."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 chỉ ra sự suy giảm vị thế xã hội của các nghề không yêu cầu bằng đại học gây bất mãn công dân sâu sắc; đoạn 4 đề xuất mở rộng lộ trình đào tạo nghề có vị thế cao (`high-status vocational pathways`). Từ đó suy ra việc nâng cao uy tín và đãi ngộ cho nghề kỹ thuật có thể giúp hàn gắn phân cực xã hội (**A**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Elevating the prestige and compensation of skilled vocational careers could help heal civic polarization in post-industrial nations.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________, water ethicists warn that treating desalination as a limitless tap can encourage wasteful luxury consumption—such as ornamental golf courses and unshaded lawns—while deflecting political will away from repairing leaking municipal pipes or reforming water-intensive agriculture.",
+      "utterances": [],
+      "options": {
+        "A": "In accordance with these marine conservation goals",
+        "B": "Beyond these direct environmental burdens",
+        "C": "Prior to the invention of reverse-osmosis membranes",
+        "D": "Regardless of seasonal rainfall fluctuations"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Liên kết bổ sung ý giữa các câu",
+      "explanationVi": "Câu trước nêu hai gánh nặng môi trường trực tiếp (điện năng lớn và nước muối thải), câu sau mở rộng sang góc độ đạo đức nước (khuyến khích tiêu dùng xa xỉ lãng phí) → chọn **Beyond these direct environmental burdens** (Vượt ra ngoài những gánh nặng môi trường trực tiếp này).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Beyond these direct environmental burdens",
+        "rightAnchor": ", water ethicists",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Liên kết bổ sung ý giữa các câu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 19 (Vận dụng cao 8.5–10.0) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Tinh hoa 8.5–10.0/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "59eec995d0fee3fea5fdf0f80ee02dcf"
+}

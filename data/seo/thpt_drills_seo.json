@@ -1,0 +1,793 @@
+{
+  "generatedAt": "2026-12-11",
+  "drills": [
+    {
+      "drillId": "arrangement",
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "title": "Cách Làm Bài Sắp Xếp Hội Thoại & Đoạn Văn Tiếng Anh THPT",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "targetKeyword": "cách làm bài sắp xếp câu tiếng anh thpt",
+      "examWeightVi": "Chiếm cố định 5/40 câu (1.25 điểm) trong đề thi Tốt nghiệp THPT chuẩn GDPT 2018.",
+      "formulaSummaryVi": "Chốt câu mở đầu (chào hỏi / câu chủ đề không chứa đại từ thay thế this/that/they/however) → nối cặp Hỏi–Đáp hoặc Nguyên nhân–Kết quả → chốt câu kết (tóm lại / lời chúc).",
+      "solvingStepsVi": [
+        "Bước 1: Nhìn nhanh 4 đáp án A/B/C/D xem chữ cái nào đứng đầu nhiều nhất để khoanh vùng 2 ứng viên câu mở đầu.",
+        "Bước 2: Loại ngay các câu bắt đầu bằng Also, However, Therefore, Moreover hoặc có đại từ This/These/Such chưa rõ quy chiếu.",
+        "Bước 3: Tìm cặp dính chặt (câu hỏi – câu trả lời trực tiếp, hoặc First → Second/Next → Finally) để chốt đáp án trong 35 giây."
+      ],
+      "relatedLessonSlug": "cach-doi-cau-truc-tiep-sang-cau-gian-tiep",
+      "totalQuestionsInPack": 120,
+      "metaDescription": "Cách Làm Bài Sắp Xếp Hội Thoại & Đoạn Văn Tiếng Anh THPT (120 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 13,
+          "sectionType": "ARRANGEMENT",
+          "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+          "subtype": "DIALOGUE_ARRANGEMENT",
+          "stem": "",
+          "contextSentence": "",
+          "utterances": [
+            {
+              "label": "a",
+              "speaker": "Minh",
+              "text": "Thanks, Linh! I've been practicing my pronunciation for ten minutes every morning using shadow-reading videos."
+            },
+            {
+              "label": "b",
+              "speaker": "Linh",
+              "text": "Your spoken English sounds so much more natural lately, Minh! What's your secret?"
+            },
+            {
+              "label": "c",
+              "speaker": "Linh",
+              "text": "That's a clever routine—I should definitely try it before our oral exam next month."
+            }
+          ],
+          "options": {
+            "A": "a-b-c",
+            "B": "b-a-c",
+            "C": "c-a-b",
+            "D": "b-c-a"
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "Thứ tự logic: (b) Linh khen tiếng Anh của Minh tự nhiên hơn và hỏi bí quyết → (a) Minh cảm ơn và chia sẻ thói quen luyện shadow-reading mỗi sáng → (c) Linh khen ý tưởng hay và bảo sẽ thử trước kỳ thi nói. Thứ tự đúng: **b-a-c**.",
+          "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+          "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+          "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+            "blankSlot": "b → a → c",
+            "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+            "rightBadge": "",
+            "requiredRole": "Sắp xếp hội thoại 3 lượt"
+          }
+        },
+        {
+          "number": 14,
+          "sectionType": "ARRANGEMENT",
+          "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+          "subtype": "DIALOGUE_ARRANGEMENT",
+          "stem": "",
+          "contextSentence": "",
+          "utterances": [
+            {
+              "label": "a",
+              "speaker": "Hoa",
+              "text": "That sounds manageable—I'd be happy to sort them. Would Saturday morning at the community center work for you?"
+            },
+            {
+              "label": "b",
+              "speaker": "Hoa",
+              "text": "I'd love to help organize the charity book swap, especially for primary school kids in our district."
+            },
+            {
+              "label": "c",
+              "speaker": "David",
+              "text": "Great! We still need someone to sort the donated books by age group and reading level."
+            },
+            {
+              "label": "d",
+              "speaker": "David",
+              "text": "Saturday morning is perfect. I'll bring some labeled boxes so we can categorize everything quickly."
+            },
+            {
+              "label": "e",
+              "speaker": "David",
+              "text": "Hi Hoa, have you decided whether you're joining our Youth Volunteer Club project this weekend?"
+            }
+          ],
+          "options": {
+            "A": "e-b-c-a-d",
+            "B": "e-c-b-d-a",
+            "C": "b-e-c-a-d",
+            "D": "e-b-a-c-d"
+          },
+          "correctAnswer": "A",
+          "keyClue": "",
+          "explanationVi": "Thứ tự logic: (e) David mở lời hỏi Hoa có tham gia dự án cuối tuần không → (b) Hoa đồng ý muốn giúp chương trình đổi sách → (c) David giao việc phân loại sách → (a) David hỏi sáng thứ Bảy có tiện không → (d) Hoa xác nhận sáng thứ Bảy hoàn hảo và sẽ mang hộp dán nhãn. Thứ tự đúng: **e-b-c-a-d**.",
+          "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+          "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+          "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Mở đầu (e): Lời chào mở đầu",
+            "blankSlot": "e → b → c → a → d",
+            "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+            "rightBadge": "",
+            "requiredRole": "Sắp xếp hội thoại 5 lượt"
+          }
+        },
+        {
+          "number": 15,
+          "sectionType": "ARRANGEMENT",
+          "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+          "subtype": "LETTER_ARRANGEMENT",
+          "stem": "Dear Ms. Carter,\nYours sincerely,\nAn Nguyen",
+          "contextSentence": "",
+          "utterances": [
+            {
+              "label": "a",
+              "speaker": "",
+              "text": "In addition to my coursework in environmental science, I coordinated a campus recycling campaign that reduced single-use plastic waste by 30 percent."
+            },
+            {
+              "label": "b",
+              "speaker": "",
+              "text": "I am writing to express my strong interest in the Summer Sustainability Internship advertised on your organization's website."
+            },
+            {
+              "label": "c",
+              "speaker": "",
+              "text": "Thank you very much for considering my application, and I look forward to the opportunity to discuss how I can contribute to your team."
+            },
+            {
+              "label": "d",
+              "speaker": "",
+              "text": "This hands-on experience strengthened my teamwork skills and deepened my commitment to practical climate solutions."
+            },
+            {
+              "label": "e",
+              "speaker": "",
+              "text": "I have attached my resume and a reference letter from my biology teacher for your review."
+            }
+          ],
+          "options": {
+            "A": "b-d-a-e-c",
+            "B": "b-a-d-e-c",
+            "C": "a-b-d-e-c",
+            "D": "b-a-e-d-c"
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "Thứ tự chuẩn thư xin thực tập: (b) Nêu lý do viết thư ứng tuyển → (a) Trình bày thành tích chiến dịch tái chế → (d) \"This hands-on experience\" quy chiếu lại chiến dịch ở (a) → (e) Đính kèm CV và thư giới thiệu → (c) Cảm ơn và kết thư. Thứ tự đúng: **b-a-d-e-c**.",
+          "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+          "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+          "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+            "blankSlot": "b → a → d → e → c",
+            "rightAnchor": "Chốt ý (c): Lời chào kết thư",
+            "rightBadge": "",
+            "requiredRole": "Sắp xếp thư trang trọng (Formal Letter)"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Sắp xếp Hội thoại & Đoạn văn chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Chiếm cố định 5/40 câu (1.25 điểm) trong đề thi Tốt nghiệp THPT chuẩn GDPT 2018."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Sắp xếp Hội thoại & Đoạn văn là gì?",
+          "answer": "Chốt câu mở đầu (chào hỏi / câu chủ đề không chứa đại từ thay thế this/that/they/however) → nối cặp Hỏi–Đáp hoặc Nguyên nhân–Kết quả → chốt câu kết (tóm lại / lời chúc)."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    },
+    {
+      "drillId": "clause-insertion",
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "title": "Mẹo Làm Bài Đọc Điền Mệnh Đề Tiếng Anh THPT Chuẩn GDPT 2018",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "targetKeyword": "đọc điền mệnh đề tiếng anh thpt",
+      "examWeightVi": "Chiếm 3–5/40 câu (0.75–1.25 điểm) thuộc phần Đọc điền đoạn văn 5 câu.",
+      "formulaSummaryVi": "Xác định khung câu đã có Chủ ngữ (S) và Động từ chính (V_chính) chưa: nếu CHƯA có V_chính → chọn động từ chia thì; nếu ĐÃ đủ S + V_chính → chọn Mệnh đề quan hệ hoặc Rút gọn V-ing / V3-ed.",
+      "solvingStepsVi": [
+        "Bước 1: Gạch chân Chủ ngữ chính và tìm xem trong câu đã có Động từ chia thì (finite verb) hay chưa.",
+        "Bước 2: Kiểm tra dấu phẩy trước chỗ trống (, which... / , V-ing...) và sự hòa hợp số ít/số nhiều với danh từ đứng trước.",
+        "Bước 3: Đối chiếu chủ ngữ ngầm khi gặp V-ing/Having V3 đầu câu để tránh lỗi Mệnh đề phân từ treo (Dangling Participle)."
+      ],
+      "relatedLessonSlug": "menh-de-quan-he",
+      "totalQuestionsInPack": 120,
+      "metaDescription": "Mẹo Làm Bài Đọc Điền Mệnh Đề Tiếng Anh THPT Chuẩn GDPT 2018 (120 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 18,
+          "sectionType": "PASSAGE_CLOZE",
+          "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+          "subtype": "CLAUSE_INSERTION",
+          "stem": "",
+          "contextSentence": "Once a knowledge gap is detected, (18) ________, allowing students to master foundational rules before advancing to harder material.",
+          "utterances": [],
+          "options": {
+            "A": "the platform immediately generates targeted practice exercises",
+            "B": "targeted practice exercises immediately generating by the platform",
+            "C": "which immediately generates targeted practice exercises for learners",
+            "D": "immediately generating targeted practice exercises on the platform"
+          },
+          "correctAnswer": "A",
+          "keyClue": "",
+          "explanationVi": "Sau mệnh đề phụ chỉ thời gian `Once a knowledge gap is detected,` cần một mệnh đề chính có đủ Chủ ngữ + Động từ chia thì → **the platform immediately generates targeted practice exercises**. B, C, D đều thiếu động từ chính chia thì.",
+          "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+          "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+          "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+            "leftAnchor": "gap is detected,",
+            "blankSlot": "the platform immediately generates targeted practice exercises",
+            "rightAnchor": ", allowing students",
+            "rightBadge": "CHỐT NGỮ CẢNH SAU",
+            "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+          }
+        },
+        {
+          "number": 19,
+          "sectionType": "PASSAGE_CLOZE",
+          "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+          "subtype": "CLAUSE_INSERTION",
+          "stem": "",
+          "contextSentence": "Students living in remote provinces, (19) ________, can now access interactive grammar drills and pronunciation feedback from a basic smartphone.",
+          "utterances": [],
+          "options": {
+            "A": "whose schools may lack specialized English teachers",
+            "B": "where their schools may lack specialized English teachers",
+            "C": "that schools may lack specialized English teachers",
+            "D": "whom schools may lack specialized English teachers"
+          },
+          "correctAnswer": "A",
+          "keyClue": "",
+          "explanationVi": "Bổ nghĩa cho `Students living in remote provinces` với ý \"những trường học của họ thiếu giáo viên tiếng Anh chuyên môn\" → dùng **whose schools may lack specialized English teachers**.",
+          "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+          "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+          "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+            "leftAnchor": "in remote provinces,",
+            "blankSlot": "whose schools may lack specialized English teachers",
+            "rightAnchor": ", can now",
+            "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+            "requiredRole": "Mệnh đề quan hệ sở hữu (whose + N)"
+          }
+        },
+        {
+          "number": 20,
+          "sectionType": "PASSAGE_CLOZE",
+          "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+          "subtype": "CLAUSE_INSERTION",
+          "stem": "",
+          "contextSentence": "(20) ________, learners who feel shy about asking questions in front of a crowded classroom often feel far more comfortable practicing with a patient digital assistant.",
+          "utterances": [],
+          "options": {
+            "A": "Despite the high cost of upgrading school servers",
+            "B": "Even though many teachers prefer printed textbooks",
+            "C": "Beyond bridging geographic inequalities in education",
+            "D": "Because smartphones are strictly prohibited during exams"
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "Câu trước nói về xóa khoảng cách địa lý (`remote provinces`), câu sau bổ sung thêm lợi ích tâm lý cho học sinh nhút nhát → cụm chuyển tiếp **Beyond bridging geographic inequalities in education** (Không chỉ thu hẹp bất bình đẳng địa lý trong giáo dục) khớp mạch hoàn hảo.",
+          "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+          "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+          "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "MỞ ĐẦU CÂU",
+            "leftAnchor": "",
+            "blankSlot": "Beyond bridging geographic inequalities in education",
+            "rightAnchor": ", learners who",
+            "rightBadge": "CHỐT NGỮ CẢNH SAU",
+            "requiredRole": "Liên kết ý giữa các câu trong đoạn"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Đọc điền Khuyết Mệnh đề chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Chiếm 3–5/40 câu (0.75–1.25 điểm) thuộc phần Đọc điền đoạn văn 5 câu."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Đọc điền Khuyết Mệnh đề là gì?",
+          "answer": "Xác định khung câu đã có Chủ ngữ (S) và Động từ chính (V_chính) chưa: nếu CHƯA có V_chính → chọn động từ chia thì; nếu ĐÃ đủ S + V_chính → chọn Mệnh đề quan hệ hoặc Rút gọn V-ing / V3-ed."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    },
+    {
+      "drillId": "sentence-insertion",
+      "seoSlug": "dien-cau-vao-doan-van",
+      "title": "Chiến Thuật Điền Câu Vào Vị Trí [I] [II] [III] [IV] THPT",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "targetKeyword": "cách làm dạng bài điền câu vào đoạn văn thpt",
+      "examWeightVi": "Câu phân loại 8.5–9.5+ xuất hiện trong bài Đọc hiểu 10 câu chuẩn đề minh họa Bộ GD.",
+      "formulaSummaryVi": "Bám sát 2 mỏ neo trong câu cần chèn: (1) Từ nối chuyển ý (However, For example, As a result) và (2) Từ quy chiếu (this trend, such policies, these researchers) phải khớp danh từ câu ngay trước nó.",
+      "solvingStepsVi": [
+        "Bước 1: Đọc kỹ câu in đậm cần điền, khoanh tròn đại từ chỉ định (this/these/such + N) và liên từ đầu câu.",
+        "Bước 2: Đặt thử vào từng vị trí [I], [II], [III], [IV]: câu đứng trước phải giới thiệu khái niệm mà đại từ quy chiếu tới.",
+        "Bước 3: Kiểm tra câu đứng ngay sau vị trí chèn xem mạch ý có bị đứt gãy hay lặp ý không."
+      ],
+      "relatedLessonSlug": "lien-tu",
+      "totalQuestionsInPack": 79,
+      "metaDescription": "Chiến Thuật Điền Câu Vào Vị Trí [I] [II] [III] [IV] THPT (79 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 31,
+          "sectionType": "READING_10Q",
+          "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+          "subtype": "SENTENCE_INSERTION",
+          "stem": "Where in paragraph 1 does the following sentence best fit?\n\"This frictionless design removes the natural pauses that once prompted people to put down a newspaper or switch off a television.\"",
+          "contextSentence": "THE PSYCHOLOGY OF ATTENTION IN THE SHORT-VIDEO ERA [I] Within less than a decade, short-form video platforms have transformed how billions of people consume information and entertainment. [II] Delivering fifteen- to sixty-second clips tailored by recommendation algorithms, these apps are engineered to capture human curiosity almost instantaneously. [III] Whenever a viewer swipes past an unappealing clip, a fresh burst of novelty appears within a fraction of a second. [IV] Cognitive neuroscientists explain this magnetic pull through the concept of variable rewards. Because users never know whether the next clip will be hilarious, informative, or dull, the brain releases small pulses of dopamine in anticipation of a pleasant surprise. Over time, repeated exposure to rapid-fire stimulation can recalibrate a person's baseline for boredom. Tasks that require sustained, linear effort—such as reading a dense textbook chapter, solving a multi-step math problem, or listening to a forty-minute lecture—begin to feel unusually sluggish by comparison. Psychologists refer to this phenomenon as \"attention fragmentation,\" where the mind grows accustomed to switching contexts every few seconds rather than dwelling deeply on a single idea. Importantly, the effects are not uniformly negative. Short educational videos have democratized access to bite-sized tutorials on everything from physics e",
+          "utterances": [],
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correctAnswer": "D",
+          "keyClue": "",
+          "explanationVi": "Câu cần chèn có cụm quy chiếu `\"This frictionless design\"` (Thiết kế không ma sát này) — quy chiếu trực tiếp vào hành động vuốt qua clip không thích và lập tức xuất hiện nội dung mới trong tích tắc ở ngay trước vị trí **[IV]**.",
+          "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+          "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+          "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+            "blankSlot": "[IV]",
+            "rightAnchor": "Đáp án (D)",
+            "rightBadge": "",
+            "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+          }
+        },
+        {
+          "number": 31,
+          "sectionType": "READING_10Q",
+          "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+          "subtype": "SENTENCE_INSERTION",
+          "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In recent years, however, a growing coalition of companies and policymakers has begun piloting a shorter workweek without reducing salaries.\"",
+          "contextSentence": "THE ECONOMICS OF THE FOUR-DAY WORKWEEK [I] For more than a century, the forty-hour, five-day workweek has served as the default rhythm of industrialized economies. [II] Originally institutionalized in the early twentieth century to balance factory output with workers' rest, this schedule is now being re-examined in light of automation, knowledge work, and rising burnout rates. [III] Under the increasingly popular \"100-80-100\" model, employees receive 100 percent of their pay for working 80 percent of the hours, provided they maintain 100 percent of their productivity. [IV] Large-scale pilot trials conducted in the United Kingdom, Iceland, and New Zealand have yielded striking results. Across dozens of participating firms—ranging from software studios to marketing agencies—revenue remained steady or modestly increased, while sick leave and staff turnover dropped sharply. Employees reported lower stress, stronger sleep quality, and more time for caregiving and personal hobbies. Crucially, these gains did not stem from employees frantically cramming five days of labor into four; rather, companies achieved them by eliminating redundant status meetings, tightening email norms, and protecting uninterrupted blocks of deep work. Yet labor economists warn against treating the four-day week as a universal panacea. The model thrives in salaried knowledge sectors where output can be red",
+          "utterances": [],
+          "options": {
+            "A": "[I]",
+            "B": "[II]",
+            "C": "[III]",
+            "D": "[IV]"
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "Câu cần chèn giới thiệu việc nhiều công ty bắt đầu thí điểm tuần làm việc ngắn hơn không giảm lương (`piloting a shorter workweek without reducing salaries`) — đây chính là cầu nối trực tiếp dẫn sang câu sau giải thích chi tiết mô hình `\"100-80-100\"` tại vị trí **[III]**.",
+          "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+          "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+          "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+            "blankSlot": "[III]",
+            "rightAnchor": "Đáp án (C)",
+            "rightBadge": "",
+            "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+          }
+        },
+        {
+          "number": 31,
+          "sectionType": "READING_10Q",
+          "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+          "subtype": "SENTENCE_INSERTION",
+          "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In fact, skills that were once in high demand can become outdated within just five or ten years.\"",
+          "contextSentence": "LIFELONG LEARNING IN THE DIGITAL AGE [I] For generations, education followed a predictable path: people attended school and university in their youth, earned a qualification, and relied on that knowledge for the rest of their careers. [II] Today, rapid advances in automation, software, and green industries have shortened the shelf life of many technical skills. [III] As a result, learning is no longer a single chapter confined to early adulthood; it has become a continuous, lifelong habit. [IV] Digital technology has dramatically lowered the barriers to ongoing education. In the past, working adults who wanted to pick up a new language, learn data analysis, or study graphic design often had to enroll in expensive evening classes across town. Now, open online courses, interactive mobile apps, and educational podcasts allow people to study at their own pace from almost anywhere. A nurse can review medical updates during a bus commute, while a retired teacher can explore world history or photography from home. This flexibility has made self-directed learning far more inclusive than ever before. However, unlimited access to online materials does not automatically guarantee meaningful progress. Many learners sign up enthusiastically for free courses only to quit within a few weeks because they lack clear goals or personal accountability. Without a structured timetable, daily work",
+          "utterances": [],
+          "options": {
+            "A": "[I]",
+            "B": "[III]",
+            "C": "[II]",
+            "D": "[IV]"
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "Câu cần chèn (`In fact, skills that were once in high demand can become outdated within just five or ten years.`) làm rõ thêm cho ý \"shortened the shelf life of many technical skills\" (rút ngắn vòng đời của nhiều kỹ năng kỹ thuật) ngay trước vị trí **[III]**, và dẫn mượt sang câu kết quả `As a result...` sau **[III]**.",
+          "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+          "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+          "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+            "blankSlot": "[III]",
+            "rightAnchor": "Đáp án (B)",
+            "rightBadge": "",
+            "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Điền câu vào đoạn [I]–[IV] chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Câu phân loại 8.5–9.5+ xuất hiện trong bài Đọc hiểu 10 câu chuẩn đề minh họa Bộ GD."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Điền câu vào đoạn [I]–[IV] là gì?",
+          "answer": "Bám sát 2 mỏ neo trong câu cần chèn: (1) Từ nối chuyển ý (However, For example, As a result) và (2) Từ quy chiếu (this trend, such policies, these researchers) phải khớp danh từ câu ngay trước nó."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    },
+    {
+      "drillId": "grammar-cloze",
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "title": "Bí Quyết Ăn Trọn Điểm Đọc Điền Quảng Cáo & Tờ Rơi THPT",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "targetKeyword": "đọc điền quảng cáo tờ rơi tiếng anh thpt",
+      "examWeightVi": "Chiếm 12/40 câu đầu tiên (3.0 điểm) — phần gỡ điểm chắc chắn nhất để vượt mốc 7.5+.",
+      "formulaSummaryVi": "6 chuyên đề cố định luôn ra: (1) Từ loại POS, (2) Trật tự cụm danh từ (OSASCOMP + N chính), (3) Rút gọn mệnh đề quan hệ (V-ing/V-ed), (4) Giới từ, (5) Danh động từ / To-V, (6) Lượng từ (other/another/many/much).",
+      "solvingStepsVi": [
+        "Bước 1: Không dịch cả bài trước — nhìn thẳng 4 đáp án A/B/C/D để nhận diện ngay câu hỏi kiểm tra Từ loại, Rút gọn hay Lượng từ.",
+        "Bước 2: Nhìn 2 từ ngay trước và ngay sau chỗ trống (mạo từ a/an/the, giới từ, to-V) để khóa loại từ cần điền trong 10 giây.",
+        "Bước 3: Với câu Trật tự từ 3 chữ, luôn xác định Danh từ gốc đặt cuối cùng, Tính từ chỉ tính chất đứng trước Danh từ phụ."
+      ],
+      "relatedLessonSlug": "cach-thanh-lap-tu",
+      "totalQuestionsInPack": 150,
+      "metaDescription": "Bí Quyết Ăn Trọn Điểm Đọc Điền Quảng Cáo & Tờ Rơi THPT (150 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 1,
+          "sectionType": "ADV_CLOZE",
+          "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+          "subtype": "REDUCED_RELATIVE",
+          "stem": "",
+          "contextSentence": "Join us at the GreenStep Eco-Travel Summit, an inspiring event (1) ________ to connect young travelers with sustainable tourism pioneers.",
+          "utterances": [],
+          "options": {
+            "A": "designing",
+            "B": "designed",
+            "C": "which designed",
+            "D": "was designed"
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "Câu đã có động từ chính \"Join\", chỗ trống bổ nghĩa cho danh từ \"an inspiring event\" mang nghĩa bị động (được thiết kế để kết nối) → rút gọn `which is designed` thành quá khứ phân từ **designed**.",
+          "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+          "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+          "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+            "leftAnchor": "an inspiring event",
+            "blankSlot": "designed",
+            "rightAnchor": "to connect young",
+            "rightBadge": "THEO SAU \"TO\"",
+            "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+          }
+        },
+        {
+          "number": 2,
+          "sectionType": "ADV_CLOZE",
+          "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+          "subtype": "WORD_ORDER",
+          "stem": "",
+          "contextSentence": "Throughout the two-day gathering, participants will discover how to plan (2) ________ that leave a minimal carbon footprint while directly supporting rural economies.",
+          "utterances": [],
+          "options": {
+            "A": "memorable green adventures",
+            "B": "green memorable adventures",
+            "C": "adventures memorable green",
+            "D": "memorable adventures green"
+          },
+          "correctAnswer": "A",
+          "keyClue": "",
+          "explanationVi": "Theo quy tắc OSASCOMP, tính từ chỉ quan điểm (`memorable`) đứng trước tính từ chỉ màu sắc/tính chất sinh thái (`green`), và danh từ chính (`adventures`) đứng cuối cùng → **memorable green adventures**.",
+          "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+          "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+          "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+            "leftAnchor": "how to plan",
+            "blankSlot": "memorable green adventures",
+            "rightAnchor": "that leave a",
+            "rightBadge": "CỤM DANH TỪ SAU",
+            "requiredRole": "Trật tự cụm danh từ (Word Order)"
+          }
+        },
+        {
+          "number": 3,
+          "sectionType": "ADV_CLOZE",
+          "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+          "subtype": "WORD_ORDER",
+          "stem": "",
+          "contextSentence": "Our keynote speakers will share practical insights (3) ________ responsible wildlife observation, plastic-free packing, and community-led homestays.",
+          "utterances": [],
+          "options": {
+            "A": "at",
+            "B": "of",
+            "C": "on",
+            "D": "by"
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "Cụm danh từ cố định `insights on/into something` (những góc nhìn sâu sắc về điều gì) → chọn **on**.",
+          "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+          "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+          "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+            "leftAnchor": "share practical insights",
+            "blankSlot": "on",
+            "rightAnchor": "responsible wildlife observation",
+            "rightBadge": "CHỐT NGỮ CẢNH SAU",
+            "requiredRole": "Giới từ cố định (Prepositions)"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Đọc điền Quảng cáo & Tờ rơi chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Chiếm 12/40 câu đầu tiên (3.0 điểm) — phần gỡ điểm chắc chắn nhất để vượt mốc 7.5+."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Đọc điền Quảng cáo & Tờ rơi là gì?",
+          "answer": "6 chuyên đề cố định luôn ra: (1) Từ loại POS, (2) Trật tự cụm danh từ (OSASCOMP + N chính), (3) Rút gọn mệnh đề quan hệ (V-ing/V-ed), (4) Giới từ, (5) Danh động từ / To-V, (6) Lượng từ (other/another/many/much)."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    },
+    {
+      "drillId": "collocation-phrasal",
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "title": "Tổng Hợp Collocations & Phrasal Verbs Hay Thi THPT Nhất",
+      "shortLabel": "Collocations & Cụm động từ",
+      "targetKeyword": "collocation và phrasal verb thi thpt",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) rải đều trong bài Tờ rơi và Đọc hiểu từ vựng ngữ cảnh.",
+      "formulaSummaryVi": "Học theo cụm Động từ + Tân ngữ cố định (make an effort, raise awareness, pose a threat, take measures) và gốc tiểu từ Phrasal Verb (up = tăng/hoàn tất, off = tách/hủy, out = cạn/phát hiện, on = tiếp tục).",
+      "solvingStepsVi": [
+        "Bước 1: Nhìn danh từ tân ngữ đứng ngay sau chỗ trống (VD: '... awareness', '... a contribution') để khóa động từ đi kèm.",
+        "Bước 2: Với Phrasal Verb 4 đáp án khác giới từ (put off / put up / put out / put on), dịch ngữ cảnh câu để loại 2 phương án trái nghĩa.",
+        "Bước 3: Gom các cụm sai vào Sổ Lỗi Sai và ôn lặp lại bằng FSRS-4.5 thay vì học chay danh sách dài."
+      ],
+      "relatedLessonSlug": "gioi-tu",
+      "totalQuestionsInPack": 150,
+      "metaDescription": "Tổng Hợp Collocations & Phrasal Verbs Hay Thi THPT Nhất (150 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 4,
+          "sectionType": "ADV_CLOZE",
+          "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+          "subtype": "COLLOCATION",
+          "stem": "",
+          "contextSentence": "Attendees who register before March 15 will also have the opportunity to (4) ________ hands-on workshops led by award-winning conservationists.",
+          "utterances": [],
+          "options": {
+            "A": "make",
+            "B": "do",
+            "C": "join",
+            "D": "take"
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "Động từ kết hợp tự nhiên với `workshops` (hội thảo thực hành) là **join** (tham gia). `make/do/take` không đi trực tiếp với `hands-on workshops` trong ngữ cảnh này.",
+          "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+          "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+          "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "SAU \"TO\"",
+            "leftAnchor": "the opportunity to",
+            "blankSlot": "join",
+            "rightAnchor": "hands-on workshops led",
+            "rightBadge": "CHỐT NGỮ CẢNH SAU",
+            "requiredRole": "Cụm từ cố định (Collocations)"
+          }
+        },
+        {
+          "number": 8,
+          "sectionType": "LEAFLET_CLOZE",
+          "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+          "subtype": "PHRASAL_VERB",
+          "stem": "",
+          "contextSentence": "- Create phone-free study blocks: Put your device in another room for 45-minute intervals so you can (8) ________ deep concentration without interruption.",
+          "utterances": [],
+          "options": {
+            "A": "turn down",
+            "B": "build up",
+            "C": "give away",
+            "D": "break into"
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "- **A.** turn down: từ chối / vặn nhỏ - **B.** build up: xây dựng, tích lũy dần - **C.** give away: tặng đi / tiết lộ - **D.** break into: đột nhập. Chọn **build up** (tích lũy sự tập trung sâu).",
+          "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+          "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+          "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+            "leftAnchor": "so you can",
+            "blankSlot": "build up",
+            "rightAnchor": "deep concentration without",
+            "rightBadge": "CHỐT NGỮ CẢNH SAU",
+            "requiredRole": "Cụm động từ (Phrasal Verbs)"
+          }
+        },
+        {
+          "number": 10,
+          "sectionType": "LEAFLET_CLOZE",
+          "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+          "subtype": "VOCAB_IN_CONTEXT",
+          "stem": "",
+          "contextSentence": "- Curate your online environment: Unfollow accounts that trigger unnecessary (10) ________ and follow channels that genuinely support your academic goals.",
+          "utterances": [],
+          "options": {
+            "A": "confidence",
+            "B": "curiosity",
+            "C": "anxiety",
+            "D": "gratitude"
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "- **A.** confidence (n): sự tự tin - **B.** curiosity (n): sự tò mò - **C.** anxiety (n): sự lo âu - **D.** gratitude (n): lòng biết ơn. Cần hủy theo dõi các tài khoản gây ra sự **lo âu** không cần thiết → **anxiety**.",
+          "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+          "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+          "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+            "leftAnchor": "that trigger unnecessary",
+            "blankSlot": "anxiety",
+            "rightAnchor": "and follow channels",
+            "rightBadge": "MỆNH ĐỀ NỐI SAU",
+            "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Collocations & Cụm động từ chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Chiếm 4–6/40 câu (1.0–1.5 điểm) rải đều trong bài Tờ rơi và Đọc hiểu từ vựng ngữ cảnh."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Collocations & Cụm động từ là gì?",
+          "answer": "Học theo cụm Động từ + Tân ngữ cố định (make an effort, raise awareness, pose a threat, take measures) và gốc tiểu từ Phrasal Verb (up = tăng/hoàn tất, off = tách/hủy, out = cạn/phát hiện, on = tiếp tục)."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    },
+    {
+      "drillId": "paraphrase-inference",
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "title": "Cách Làm Câu Paraphrase Gạch Chân & Suy Luận Đọc Hiểu THPT",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "targetKeyword": "cách làm câu paraphrase đọc hiểu tiếng anh thpt",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) trong 2 bài đọc dài — chốt chặn phân loại điểm 8.5–10.",
+      "formulaSummaryVi": "Đáp án Paraphrase đúng phải giữ nguyên 100% quan hệ logic (Nhân–Quả, Nhượng bộ, Điều kiện) và mức độ khẳng định (may/often ≠ always/only); loại ngay đáp án thêm thắt so sánh nhất hoặc tuyệt đối hóa.",
+      "solvingStepsVi": [
+        "Bước 1: Tách câu gốc in đậm trong bài thành 2 vế và xác định từ nối quan hệ (Although / Because / Unless / Not only...).",
+        "Bước 2: Gạch bỏ ngay các đáp án chứa từ cực đoan không có trong câu gốc (only, all, never, completely, must).",
+        "Bước 3: Với câu Suy luận (inferred), chọn phương án đi lùi 1 bước an toàn từ bằng chứng câu chữ thật trong đoạn được chỉ định."
+      ],
+      "relatedLessonSlug": "lien-tu",
+      "totalQuestionsInPack": 120,
+      "metaDescription": "Cách Làm Câu Paraphrase Gạch Chân & Suy Luận Đọc Hiểu THPT (120 câu thực chiến chuẩn GDPT 2018): công thức cốt lõi, 3 bước giải nhanh, bẫy hay sai và 3 câu luyện tập có đáp án X-Ray.",
+      "sampleQuestions": [
+        {
+          "number": 27,
+          "sectionType": "READING_8Q",
+          "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+          "subtype": "PARAPHRASE",
+          "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4 (\"Rather than replacing traditional rural farms, urban vertical farms are expected to strengthen local food security and make metropolitan supply chains far more resilient against climate shocks.\")?",
+          "contextSentence": "URBAN VERTICAL FARMING AND RESILIENT CITIES As the global urban population continues to expand, transporting fresh produce over hundreds of kilometers has become increasingly costly and environmentally damaging. In response, architects and agricultural scientists are turning abandoned warehouses, shipping containers, and high-rise rooftops into vertical farms. Instead of spreading crops across vast fields, vertical farming grows leafy greens, herbs, and berries in vertically stacked layers indoors. At the core of most vertical farms are hydroponic or aeroponic systems, which deliver nutrient-rich water directly to plant roots without soil. Because water is continuously recirculated in a closed loop, these facilities use up to 90 percent less water than conventional open-field agriculture. Furthermore, controlled indoor environments shield crops from droughts, floods, and pests, eliminating the need for chemical pesticides. By locating farms inside city limits, distributors can deliver freshly harvested lettuce to local supermarkets within hours rather than days, drastically cutting food spoilage and transport emissions. Despite these promising advantages, vertical farming faces formidable economic hurdles. Artificial LED lighting and climate-control systems demand substantial electricity, making operational costs significantly higher than those of outdoor farms. Consequently",
+          "utterances": [],
+          "options": {
+            "A": "Urban vertical farms will soon make traditional rural agriculture unnecessary by supplying all staple foods to cities.",
+            "B": "Traditional rural farms are more resilient against climate shocks than indoor vertical farms located in metropolitan areas.",
+            "C": "Urban vertical farms are likely to supplement rural agriculture by boosting local food stability and protecting city supply chains from climate disruptions.",
+            "D": "Strengthening local food security requires cities to replace conventional supply chains with fully automated rural farms."
+          },
+          "correctAnswer": "C",
+          "keyClue": "",
+          "explanationVi": "Câu gốc nhấn mạnh nông trại thẳng đứng không thay thế nông trại truyền thống mà bổ trợ (`supplement`), củng cố an ninh lương thực địa phương (`boosting local food stability`) và giúp chuỗi cung ứng chống chịu sốc khí hậu (`protecting city supply chains from climate disruptions`) → khớp 100% với **C**.",
+          "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+          "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+          "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+            "blankSlot": "Urban vertical farms are likely to supplement rural agriculture by boosting local food stability and protecting city supply chains from climate disruptions.",
+            "rightAnchor": "Đáp án (C)",
+            "rightBadge": "",
+            "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+          }
+        },
+        {
+          "number": 35,
+          "sectionType": "READING_10Q",
+          "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+          "subtype": "MAIN_IDEA_SUMMARY",
+          "stem": "Which of the following best summarises paragraph 2?",
+          "contextSentence": "THE PSYCHOLOGY OF ATTENTION IN THE SHORT-VIDEO ERA [I] Within less than a decade, short-form video platforms have transformed how billions of people consume information and entertainment. [II] Delivering fifteen- to sixty-second clips tailored by recommendation algorithms, these apps are engineered to capture human curiosity almost instantaneously. [III] Whenever a viewer swipes past an unappealing clip, a fresh burst of novelty appears within a fraction of a second. [IV] Cognitive neuroscientists explain this magnetic pull through the concept of variable rewards. Because users never know whether the next clip will be hilarious, informative, or dull, the brain releases small pulses of dopamine in anticipation of a pleasant surprise. Over time, repeated exposure to rapid-fire stimulation can recalibrate a person's baseline for boredom. Tasks that require sustained, linear effort—such as reading a dense textbook chapter, solving a multi-step math problem, or listening to a forty-minute lecture—begin to feel unusually sluggish by comparison. Psychologists refer to this phenomenon as \"attention fragmentation,\" where the mind grows accustomed to switching contexts every few seconds rather than dwelling deeply on a single idea. Importantly, the effects are not uniformly negative. Short educational videos have democratized access to bite-sized tutorials on everything from physics e",
+          "utterances": [],
+          "options": {
+            "A": "Dopamine is only released when viewers watch humorous videos rather than educational clips.",
+            "B": "Variable rewards in short-video feeds train the brain to expect constant novelty, making sustained, deep-focus tasks feel harder.",
+            "C": "Neuroscientists have proven that short videos permanently destroy human memory within a few weeks.",
+            "D": "Lectures and textbooks should be shortened to sixty seconds so students will not feel bored."
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "Đoạn 2 giải thích cơ chế phần thưởng biến thiên (`variable rewards`) kích thích dopamine khiến não quen sự mới mẻ liên tục, từ đó khiến các nhiệm vụ đòi hỏi tập trung sâu trở nên khó khăn hơn → **B** tóm tắt chính xác nhất.",
+          "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+          "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+          "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+            "blankSlot": "Variable rewards in short-video feeds train the brain to expect constant novelty, making sustained, deep-focus tasks feel harder.",
+            "rightAnchor": "Đáp án (B)",
+            "rightBadge": "",
+            "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+          }
+        },
+        {
+          "number": 38,
+          "sectionType": "READING_10Q",
+          "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+          "subtype": "PARAPHRASE",
+          "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Ultimately, in an economy that profits from capturing human gaze, protecting one's depth of attention is becoming a defining skill of the twenty-first century.\")?",
+          "contextSentence": "THE PSYCHOLOGY OF ATTENTION IN THE SHORT-VIDEO ERA [I] Within less than a decade, short-form video platforms have transformed how billions of people consume information and entertainment. [II] Delivering fifteen- to sixty-second clips tailored by recommendation algorithms, these apps are engineered to capture human curiosity almost instantaneously. [III] Whenever a viewer swipes past an unappealing clip, a fresh burst of novelty appears within a fraction of a second. [IV] Cognitive neuroscientists explain this magnetic pull through the concept of variable rewards. Because users never know whether the next clip will be hilarious, informative, or dull, the brain releases small pulses of dopamine in anticipation of a pleasant surprise. Over time, repeated exposure to rapid-fire stimulation can recalibrate a person's baseline for boredom. Tasks that require sustained, linear effort—such as reading a dense textbook chapter, solving a multi-step math problem, or listening to a forty-minute lecture—begin to feel unusually sluggish by comparison. Psychologists refer to this phenomenon as \"attention fragmentation,\" where the mind grows accustomed to switching contexts every few seconds rather than dwelling deeply on a single idea. Importantly, the effects are not uniformly negative. Short educational videos have democratized access to bite-sized tutorials on everything from physics e",
+          "utterances": [],
+          "options": {
+            "A": "Modern companies lose money whenever users practice deep focus instead of browsing online.",
+            "B": "In an era where businesses compete financially for people's focus, safeguarding the ability to concentrate deeply is emerging as a crucial modern competency.",
+            "C": "Twenty-first-century workers must master video editing skills to succeed in the attention economy.",
+            "D": "Protecting personal financial data online is more important than maintaining deep concentration."
+          },
+          "correctAnswer": "B",
+          "keyClue": "",
+          "explanationVi": "`an economy that profits from capturing human gaze` = `an era where businesses compete financially for people's focus`; `protecting one's depth of attention is becoming a defining skill` = `safeguarding the ability to concentrate deeply is emerging as a crucial modern competency` → **B**.",
+          "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+          "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+          "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+          "calibratedBand": 7.5,
+          "sentenceXray": {
+            "leftBadge": "",
+            "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+            "blankSlot": "In an era where businesses compete financially for people's focus, safeguarding the ability to concentrate deeply is emerging as a crucial modern competency.",
+            "rightAnchor": "Đáp án (B)",
+            "rightBadge": "",
+            "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Dạng bài Paraphrase & Suy luận Đọc hiểu chiếm bao nhiêu điểm trong đề thi THPT mới?",
+          "answer": "Chiếm 4–6/40 câu (1.0–1.5 điểm) trong 2 bài đọc dài — chốt chặn phân loại điểm 8.5–10."
+        },
+        {
+          "question": "Công thức và dấu hiệu giải nhanh dạng Paraphrase & Suy luận Đọc hiểu là gì?",
+          "answer": "Đáp án Paraphrase đúng phải giữ nguyên 100% quan hệ logic (Nhân–Quả, Nhượng bộ, Điều kiện) và mức độ khẳng định (may/often ≠ always/only); loại ngay đáp án thêm thắt so sánh nhất hoặc tuyệt đối hóa."
+        }
+      ],
+      "honestLastmod": "2026-12-11"
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "priorityRank": 39,
+  "seoSlug": "2025-cum-chuyen-mon-so-3-dak-lak",
+  "examSlug": "2025_cum-chuyen-mon-so-3-dak-lak",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm Chuyên môn số 3 - Đắk Lắk",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm Chuyên môn số 3 - Đắk (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm Chuyên môn số 3 - Đắk Lắk chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "dak-lak",
+  "provinceName": "Đắk Lắk",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 946,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "A Secret Job",
+    "Discover New Travel Buddies With Travelmate",
+    "Explore Cultural Diversity"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "READING_10Q": 10,
+    "READING_8Q": 8,
+    "PASSAGE_CLOZE": 5,
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm Chuyên môn số 3 - Đắk Lắk được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~946 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề A Secret Job & Discover New Travel Buddies With Travelmate.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "miles away in Longreach.\nthe local economy and making Redmond more and more commercially active.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, despite this growth, Redmond still lacks a hospital, as the nearest one is located over 30"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Once abundant parks on Oak Street and Richmond Avenue have been replaced by factories, marking a shift towards industrialization."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The industrial shift has also attracted new businesses, from arcades to shops and factories, boosting"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Redmond has transformed significantly over the past decade."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "This industrial growth has led to a 25% population boom due to an influx of factory workers, resulting in increased traffic congestion."
+        }
+      ],
+      "options": {
+        "A": "d-a-e-b-c",
+        "B": "d-e-b-c-a",
+        "C": "d-c-a-b-e",
+        "D": "d-b-c-e-a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, despite this growth, Redmond still lacks a hospital, as the nearest one is located over 30\nmiles away in Longreach.\nb. Once abundant parks on Oak Street and Richmond Avenue have been replaced by factories, marking\na shift towards industrialization.\nc. The industrial shift has also attracted new businesses, from arcades to shops and factories, boosting\nthe local economy and making Redmond more and more commercially active.\nd. Redmond has transfo",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.06,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → c → e → a",
+        "rightAnchor": "Chốt ý (a): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 2 does the following sentence best fit? “Ihis feedback helps retailers\nimprove their services and maintain customer satisfaction”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "(1)",
+        "C": "D",
+        "D": "[II]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 2 does the following sentence best fit? “his feedback helps retailers\nimprove their services and maintain customer satisfaction”\n- **A.** (IV)\n- **B.** (I)\n- **C.** aI)\n- **D.** (1)\nDICH BAI:\nA SECRET JOB IN THE RETAIL TRADE CONG VIEC Bi MAT TRONG NGANH BAN\nLE\nI am in a supermarket, doing my best to look like any other shopper browsing the shelves. My opinion on this trip is to buy something I fancy from the bakery, which means I'll have",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.85,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "D",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in the passage ?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The process of naming varies significantly across cultures.",
+        "B": "Parents in all cultures choose their child’s name.",
+        "C": "Names are chosen on family traditions.",
+        "D": "Some cultures have specific meanings attached to names."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned in the passage ?\n- **A.** The process of naming varies significantly across cultures.\n- **B.** Parents in all cultures choose their child’s name.\n- **C.** Names are chosen on family traditions.\n- **D.** Some cultures have specific meanings attached to names.\nDICH BAI:\nIn many European cultures, names are typically chosen by parents. Parents’ choice for their child’s name may be based on names of relatives or ancestor",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.45,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Parents in all cultures choose their child’s name.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "(40) ________ art and films from different countries.",
+      "utterances": [],
+      "options": {
+        "A": "Share with",
+        "B": "Commit to",
+        "C": "Engage with",
+        "D": "establishes"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... [ Engage with ] art and films ...",
+      "explanationVi": "- **A.** Share with\n- **B.** Commit to\n- **C.** Engage with\n- **D.** Contribute to\nKiến thức về cụm động từ (Phrasal verbs):\n- share with somebody: chia sẻ với ai\n- commit to something: cam kết với cái gì\n- engage with somebody/something: tham gia, tương tác với ai/cai gì\n- contribute to something: đóng góp vào cái gi",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.58,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Engage with",
+        "rightAnchor": "art and films",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "Hi, Mark! Long time no see. You look so good!"
+        },
+        {
+          "label": "b",
+          "speaker": "Nam",
+          "text": "Yes, I have. I exercise every morning and eat more healthy food."
+        },
+        {
+          "label": "c",
+          "speaker": "Mark",
+          "text": "Hi, Nam! Thanks. You look so fit, too. Have you worked out a lot lately?"
+        }
+      ],
+      "options": {
+        "A": "c-a-b",
+        "B": "c-b-a",
+        "C": "b-c-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Nam: Hi, Mark! Long time no see. You look so good!\nb. Nam: Yes, I have. I exercise every morning and eat more healthy food.\nc. Mark: Hi, Nam! Thanks. You look so fit, too. Have you worked out a lot lately?\n- **A.** c-a-b\n- **B.** c-b-a\n- **C.** b-c-a\n- **D.** a-c-b\nDICH BAI:\nNam: Hi, Mark! Long time no see. You look so\ngood!\nMark: Hi, Nam! Thanks. You look so fit, too.\nHave you worked out a lot lately?\nNam: Yes, I have. I exercise every morning and eat ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Lời chào mở đầu",
+        "blankSlot": "a → c → b",
+        "rightAnchor": "Chốt ý (b): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.06
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.51
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.47
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.91
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.85
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.82
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.81
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.28
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.97
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.08
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.65
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.45
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.89
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.82
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.71
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.26
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.24
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.39
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.09
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.62
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.59
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.48
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.85
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.44
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.24
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.38
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.94
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.91
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.35
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.58
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 13,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence: “Retailers\nincreasingly need to maintain standards so as to offer consumers a quality shopping experience and keep them from turning to the internet”? (\"Retailers increasingly need to maintain standards so as to\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Retailers must uphold high standards to keep customers satisfied and prevent them from shopping",
+        "B": "Consumers are turning to the internet because retailers are not maintaining their standards.",
+        "C": "Retailers are focused on improving their online shopping services to attract more customers.",
+        "D": "Retailers have decided to lower their standards due to competition from online stores."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence: “Retailers\nincreasingly need to maintain standards so as to offer consumers a quality shopping experience\nand keep them from turning to the internet”?\n- **A.** Retailers must uphold high standards to keep customers satisfied and prevent them from shopping\nonline.\n- **B.** Consumers are turning to the internet because retailers are not maintaining their standards.\n- **C.** Retailers are focuse",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 9.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Retailers must uphold high standards to keep customers satisfied and prevent them from shopping",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The writer talks about how the demand for mystery shoppers has decreased over time.",
+        "B": "The writer describes their relationship with their friends and family.",
+        "C": "The writer explains why mystery shopping has become more competitive and how they keep their job a secret.",
+        "D": "The writer talks about the importance of online shopping for retailers."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the follov At, ummarises paragraph 3?\n- **A.** The writer talks about how the demand for mystery shoppers has decreased over time.\n- **B.** The writer describes their relationship with their friends and family.\n- **C.** The writer explains why mystery shopping has become more competitive and how they keep their\njob a secret.\n- **D.** The writer talks about the importance of online shopping for retailers.\nCâu nào sau đây tóm tat đúng nhất đoạn 3?\n-",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "The writer explains why mystery shopping has become more competitive and how they keep their job a secret.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence “No matter where the\nname comes from, a child’s name is the first gift in life”? (\"No matter where the name comes from.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A child’s name is always given by parents.",
+        "B": "Regardless of its origin, a child’s name is an important gift.",
+        "C": "However the name is given, it’s still the child’s event.",
+        "D": "The name a child receives is often not significant."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence “No matter where the\nname comes from, a child’s name is the first gift in life.”2\n- **A.** A child’s name is always given by parents.\n- **B.** Regardless of its origin, a child’s name is an important gift.\n- **C.** However the name is given, it’s still the child’s event.\n- **D.** The name a child receives is often not significant.\nCâu nào sau đây diễn giải lại câu ưằø sạch chân ở đoạn 4 một cá",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 8 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Regardless of its origin, a child’s name is an important gift.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Mystery shoppers are required to reveal their identities at the end of each visit.",
+        "B": "The job of a mystery shopper is highly predictable and steady.",
+        "C": "The growing competition among mystery shoppers is making it harder to find high-paying assignments.",
+        "D": "Mystery shoppers are paid based on how many stores they visit each day."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Mystery shoppers are required to reveal their identities at the end of each visit.\n- **B.** The job of a mystery shopper is highly predictable and steady.\n- **C.** The growing competition among mystery shoppers is making it harder to find high-paying\nassignments.\n- **D.** Mystery shoppers are paid based on how many stores they visit each day.\nDiéu nao sau đây có thé được suy ra từ đoạn văn?\n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The growing competition among mystery shoppers is making it harder to find high-paying assignments.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The passage focuses on the writer’s personal relationship with their friends and family and how they avoid discussing their job as a mystery shopper.",
+        "B": "The writer explains how they manage to make a significant income by shopping for other people and filling reports on store managers.",
+        "C": "The passage describes how the retail industry is declining due to the rise of online shopping, with",
+        "D": "The writer discusses their experience working as a mystery shopper and the challenges of keeping"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** The passage focuses on the writer’s personal relationship with their friends and family and how\nthey avoid discussing their job as a mystery shopper.\n- **B.** The writer explains how they manage to make a significant income by shopping for other people\nand filling reports on store managers.\n- **C.** The passage describes how the retail industry is declining due to the rise of online shopping. wit",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The writer discusses their experience working as a mystery shopper and the challenges of keeping",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention about the culture in which children are most\nlikely named after their grandparents?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 3",
+        "C": "Paragraph 4",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention about the culture in which children are most\nlikely named after their grandparents?\n- **A.** Paragraph 1\n- **B.** Paragraph 3\n- **C.** Paragraph 4\n- **D.** Paragraph 2 Người viết nhac đến nên văn hóa mà trong đó trẻ em có khả năng cao được đặt tên theo ông bà trong đoạn nào?\n- **A.** Đoạn 1\n- **B.** Đoạn 2\n- **C.** Đoạn 3\n- **D.** Đoạn 4",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.26,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 1",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention about the relationship between a child’s\nname and his/her personality?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 4",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention about the relationship between a child’s\nname and his/her personality?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 4\n- **D.** Paragraph 3 Người viết nhắc đến mối quan hệ giữa cái tên của một đứa trẻ và tính cách của nó trong đoạn nào?\n- **A.** Đoạn 1\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Đoạn 4",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "There are only a few mystery s ers registered in the UK.",
+        "B": "The writer makes enough ive comfortably from mystery shopping.",
+        "C": "The writer spends €225 on purchases every day.",
+        "D": "Mystery shoppers usually reveal their identity to the store staff."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** There are only a few mystery shoppers registered in the UK.\n- **B.** The writer makes enough money to live comfortably from mystery shopping.\n- **C.** The writer spends €225 on purchases every day.\n- **D.** Mystery shoppers usually reveal their identity to the store staff.\nDiéu nao sau day 1a DUNG theo doan van?\n- **A.** Chỉ có một vai người mua sim bí ân được đăng ký ở Anh.\n- **B.** Người v",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.97,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "The writer spends €225 on purchases every day.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm Chuyên môn số 3 - Đắk Lắk có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "growing",
+      "word": "growing",
+      "meaningVi": "đang tăng trưởng, đang gia tăng"
+    },
+    {
+      "slug": "prohibit",
+      "word": "prohibit",
+      "meaningVi": "cấm, ngăn cấm (theo luật hoặc quy định an ninh)"
+    },
+    {
+      "slug": "value",
+      "word": "value",
+      "meaningVi": "trân trọng, đánh giá cao; giá trị"
+    },
+    {
+      "slug": "ignore",
+      "word": "ignore",
+      "meaningVi": "bỏ qua, phớt lờ"
+    },
+    {
+      "slug": "impression",
+      "word": "impression",
+      "meaningVi": "ấn tượng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "04926fc7c2574b246996c36eeac75c94"
+}

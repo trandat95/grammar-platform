@@ -1,0 +1,779 @@
+{
+  "priorityRank": 47,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-bac-giang",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-bac-giang",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Giang",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 Sở GD Bắc Giang (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Giang chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-giang",
+  "provinceName": "Bắc Giang",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1099,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Family Time Services",
+    "Apologies"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 6,
+    "ADV_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Giang được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1099 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Family Time Services & Apologies.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "DETERMINER_QUANTIFIER",
+      "stem": "",
+      "contextSentence": "Many individuals spend most of their time taking care of (1) ________ but forget about their own",
+      "utterances": [],
+      "options": {
+        "A": "another",
+        "B": "other",
+        "C": "others",
+        "D": "the others"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... taking care of [ others ] but forget about ...",
+      "explanationVi": "- **A.** another\n- **B.** other\n- **C.** others\n- **D.** the others Giải thích:\nDICH BAI\nPrioritize Your Well-Being! Uu tiên sức khỏe của ban!\nMake self-care a daily habit for a healthier and | Hãy biến việc chăm sóc bản thân thành một thói happier life. quen hang ngày để có một cuộc sông khỏe mạnh và hạnh phúc hơn.\nKey Insights Những điều quan trọng\nMany individuals spend most of their time taking care of others but forget about their own well-being. This",
+      "topicNameVi": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
+      "microRuleFormulaVi": "another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)",
+      "commonTrapWarningVi": "Nhầm lẫn 'other' (cần danh từ sau) với 'others' (đứng độc lập), hoặc dùng 'another' với danh từ số nhiều.",
+      "calibratedBand": 6.63,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "taking care of",
+        "blankSlot": "others",
+        "rightAnchor": "but forget about",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners & Quantifiers)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "That's why we've created a series of programs to make family life more (7) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "excitingly",
+        "B": "excited",
+        "C": "exciting",
+        "D": "excitement"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... family life more [ exciting ] . ...",
+      "explanationVi": "and creating meaningful connections.\n- **A.** excitingly\n- **B.** excited\n- **C.** exciting\n- **D.** excitement Giải thích:\nDICH BAI:\nFAMILY TIME SERVICES FAMILY TIME SERVICES\nAt Family Time Services, we understand how challenging it can be to balance work, life, and family. That's why we've created a series of programs to make family life more exciting. Our services include activities such as a family dinner\nevening or an adventurous camping trip.\nTai Fam",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.75,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "family life more",
+        "blankSlot": "exciting",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "critical thinking skills.\nd their vocabulary, improve their imagination, and develop",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Sarah",
+          "text": "Yes, reading helps kids"
+        },
+        {
+          "label": "b",
+          "speaker": "Sarah",
+          "text": "I'm going to set aside time each day for my kids to read and discover new books."
+        },
+        {
+          "label": "c",
+          "speaker": "Tom",
+          "text": "Do you encourage your kids to read more books?"
+        },
+        {
+          "label": "d",
+          "speaker": "Tom",
+          "text": "How can you make reading fun for your kids?"
+        },
+        {
+          "label": "e",
+          "speaker": "Tom",
+          "text": "Well, I don't know whether this works for my sons or not. They seem to have been addicted to social media and online games. Thanks, anyway."
+        }
+      ],
+      "options": {
+        "A": "c-b-d-a-e",
+        "B": "c-a-d-b-e",
+        "C": "d-a-c-b-e",
+        "D": "c-e-d-b-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Sarah: Yes, reading helps kids expand their vocabulary, improve their imagination, and develop critical thinking skills.\nb. Sarah: I'm going to set aside time each day for my kids to read and discover new books.\nc. Tom: Do you encourage your kids to read more books?\nd. Tom: How can you make reading fun for your kids?\ne. Tom: Well, I don't know whether this works for my sons or not. They seem to have been addicted to\nsocial media and online games. Thanks",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → d → b → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Plastic materials (20) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "which the waste can transform into new products minimize the reliance on producing virgin",
+        "B": "that are properly recycled can be reprocessed and transformed into a wide variety of new products.",
+        "C": "are properly recycled to become new products help to reduce the demand for additional plastic materials.",
+        "D": "can be turned into new goods decrease the need for manufacturing fresh plastic materials."
+      },
+      "correctAnswer": "B",
+      "keyClue": "... Plastic materials [ that are properly recycled can be reprocessed and transformed into a wide variety of new products. ] . ...",
+      "explanationVi": "- **A.** which the waste can transform into new products minimize the reliance on producing virgin\nplastic materials.\n- **B.** that are properly recycled can be reprocessed and transformed into a wide variety of new products.\n- **C.** are properly recycled to become new products help to reduce the demand for additional plastic materials.\n- **D.** can be turned into new goods decrease the need for manufacturing fresh plastic materials.\nTa thay câu đã có chủ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.45,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Plastic materials",
+        "blankSlot": "that are properly recycled can be reprocessed and transformed into a wide variety of new products.",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a result of apologizing?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Healing relationships",
+        "B": "Preventing future mistakes",
+        "C": "Rebuilding trust",
+        "D": "Strengthening connections"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a result of apologizing?\n- **A.** Healing relationships\n- **B.** Preventing future mistakes\n- **C.** Rebuilding trust\n- **D.** Strengthening connections\nDICH BAI:\nApologies have the power to heal and restore relationships, whether personal or professional.\nAdmitting mistakes\ndemonstrates humility and respect for the other\nand showing regret\nperson's feelings. Apologies are not just about saying the right words-the",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Preventing future mistakes",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.87
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.12
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.14
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.19
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.4
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.07
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.09
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.59
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.81
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.56
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.05
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.99
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.21
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.45
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.69
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.66
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.65
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.13
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.62
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.17
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.78
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.48
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.54
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.95
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.81
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.27
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.75
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.48
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Augmented Reality is primarily beneficial for enhancing online shopping rather than entertainment.",
+        "B": "The entertainment industry",
+        "C": "Augmented Reality is transforming entertainment by offering innovative and immersive",
+        "D": "The entertainment industry uses Augmented Reality mainly to gradually replace traditional forms of gaming"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Augmented Reality is primarily beneficial for enhancing online shopping rather than entertainment.\n- **B.** The entertainment industry has nearly reached its peak due to Augmented Reality technologies.\n- **C.** Augmented Reality is transforming entertainment by offering innovative and immersive\nexperiences.\n- **D.** The entertainment industry uses Augmented Reality mainly to gradually replace tra",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Augmented Reality is transforming entertainment by offering innovative and immersive",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nAugmented reality (AR) is transforming the way we learn, work, and play by blending digital content with the physical world.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[II]",
+        "B": "(1)",
+        "C": "[IV]",
+        "D": "[III]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nAugmented reality (AR) is transforming the way we learn, work, and play by blending digital\ncontent with the physical world.\n- **A.** (II)\n- **B.** (1)\nc. (IV)\n- **D.** (II)\nDICH BAI:\nAugmented reality (AR) is transforming the way we learn, work, and play by blending digital content with the physical world. This technology overlays virtual objects and information onto real-world environments, creat",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "(1)",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "AR experiences are likely to replace traditional methods of education and entertainment soon.",
+        "B": "Gaming applications might be the main driving force behind the development of AR technology.",
+        "C": "AR will likely dominate both education and entertainment industries in the near future.",
+        "D": "AR technology presents new opportunities for interactive learning and real-world applications."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** AR experiences are likely to replace traditional methods of education and entertainment soon.\n- **B.** Gaming applications might be the main driving force behind the development of AR technology.\n- **C.** AR will likely dominate both education and entertainment industries in the near future.\n- **D.** AR technology presents new opportunities for interactive learning and real-world application",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "AR technology presents new opportunities for interactive learning and real-world applications.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"Apologies can turn mistakes into opportunities to strengthen teamwork and improve workplace culture.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sincere apologies should focus on improving traditional culture and fixing mistakes rather than building teamwork.",
+        "B": "Mistakes, when followed by apologies, can improve teamwork and workplace culture.",
+        "C": "Thoughtful apologies can reduce teamwork mistakes and help create a perfect workplace.",
+        "D": "Workplace culture improves when there are fewer repeated mistakes to apologize for."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Sincere apologies should focus on improving traditional culture and fixing mistakes rather than\nbuilding teamwork.\n- **B.** Mistakes, when followed by apologies, can improve teamwork and workplace culture.\n- **C.** Thoughtful apologies can reduce teamwork mistakes and help create a perfect workplace.\n- **D.** Workplace culture improve when there are fewer repeated mist",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Mistakes, when followed by apologies, can improve teamwork and workplace culture.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"AR is truly a golden opportunity to reshape our interaction with the world.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Reshaping how people perceive the world can be achieved by adopting AR technology.",
+        "B": "AR has the potential to replace traditional ways of interacting with the environment.",
+        "C": "AR provides a valuable chance to transform the way we engage with the worlD.",
+        "D": "AR is a minor chance to slightly alter how we interact with the world, offering limited benefits."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Reshaping how people perceive the world can be achieved by adopting AR technology.\n- **B.** AR has the potential to replace traditional ways of interacting with the environment.\n- **C.** AR provides a valuable chance to transform the way we engage with the worlD.\n- **D.** AR is a minor chance to slightly alter how we interact with the world, offering limited benefits.\n",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "AR provides a valuable chance to transform the way we engage with the worlD.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In education, AR enhances engagement and understanding, allowing students to explore 3D models and virtual dissections, fostering creativity and real-world application, making learning more",
+        "B": "AR significantly impacts entertainment, with games like Pokémon Go creating immersive experiences, and future applications like holographic performances and virtual shopping,",
+        "C": "AR technology is reshaping how we view the world, but its applications are still limited to gaming. entertainment, niche industries, and certain professions, indicating room for broader",
+        "D": "AR overlays virtual objects onto real environments, transforming education, gaming, and"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** In education, AR enhances engagement and understanding, allowing students to explore 3D\nmodels and virtual dissections, fostering creativity and real-world application, making learning more\ninteractive and effective.\n- **B.** AR significantly impacts entertainment, with games like Pokémon Go creating immersive experiences, and future applications like holographic performances and virtual shopping",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "AR overlays virtual objects onto real environments, transforming education, gaming, and",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention how apologies can encourage\ncommunication in the workplace?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 3",
+        "B": "Paragraph 4",
+        "C": "Paragraph 2",
+        "D": "Paragraph 1"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention how apologies can encourage\ncommunication in the workplace?\n- **A.** Paragraph 3\n- **B.** Paragraph 4\n- **C.** Paragraph 2\n- **D.** Paragraph 1 Giải thích Trong đoạn nào tac giả nhac đến việc lời xin lỗi có thé khuyến khích giao tiếp trong môi trường làm việc?\n- **A.** Đoạn 3\n- **B.** Đoạn 4\n- **C.** Đoạn 2\n- **D.** Đoạn 1",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A simple \"sorry\" is sufficient in workplace conflicts.",
+        "B": "Apologizing shows both courage and emotional maturity.",
+        "C": "Apologies benefit both personal and family relationships.",
+        "D": "Offering solutions can make an apology less effective."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** A simple \"sorry\" is sufficient in workplace conflicts.\n- **B.** Apologizing shows both courage and emotional maturity.\n- **C.** Apologies benefit both personal and family relationships.\n- **D.** Offering solutions can make an apology less effective.\nDiéu nao sau day DUNG theo bai doc?\n- **A.** Một câu \"xin lỗi\" đơn giản là đủ đề giải quyết xung đột trong công việc.\n- **B.** Việc xin lỗi thê ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Apologizing shows both courage and emotional maturity.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Giang có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "confidence",
+      "word": "confidence",
+      "meaningVi": "sự tự tin, sự tin tưởng/tín nhiệm"
+    },
+    {
+      "slug": "recovery",
+      "word": "recovery",
+      "meaningVi": "sự hồi phục"
+    },
+    {
+      "slug": "progress",
+      "word": "progress",
+      "meaningVi": "tiến độ, sự tiến triển; tiến triển"
+    },
+    {
+      "slug": "commercial",
+      "word": "commercial",
+      "meaningVi": "quảng cáo trên TV/radio"
+    },
+    {
+      "slug": "manage",
+      "word": "manage",
+      "meaningVi": "kiểm soát, xoay xở, quản lý (căng thẳng, bệnh mãn tính, công việc)"
+    },
+    {
+      "slug": "reject",
+      "word": "reject",
+      "meaningVi": "từ chối, loại bỏ; phế phẩm"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "3c6f6f29f49047a8540f169ba13ff620"
+}

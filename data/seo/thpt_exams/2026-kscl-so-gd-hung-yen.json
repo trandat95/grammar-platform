@@ -1,0 +1,829 @@
+{
+  "priorityRank": 4,
+  "seoSlug": "2026-kscl-so-gd-hung-yen",
+  "examSlug": "2026_kscl-so-gd-hung-yen",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2026 KSCL Sở GD Hưng Yên (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hung-yen",
+  "provinceName": "Hưng Yên",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1093,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "The Urban Shift"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1093 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Urban Shift.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Global Icons 2025 – People Who Inspire the World The Global Icons 2025 Ceremony, taking place in Singapore this November, aims to honor individuals (1) ________ contributions have changed millions of lives.",
+      "utterances": [],
+      "options": {
+        "A": "whose",
+        "B": "whom",
+        "C": "that",
+        "D": "who"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... to honor individuals [ whose ] contributions have changed ...",
+      "explanationVi": "- Ta cần một đại từ quan hệ chỉ sự sở hữu để đứng trước danh từ ‘contributions’ và mở đầu mệnh đề quan hệ bổ nghĩa cho ‘individuals’ (‘những cá nhân mà đóng góp của họ…’)\n+ Loại B vì ‘whom’ dùng chỉ người và làm tân ngữ\n+ Loại C vì ‘that’ không phải đại từ quan hệ\n+ Loại D vì ‘who’ dùng chỉ người và làm chủ ngữ, không đi trực tiếp với danh từ",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.56,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "to honor individuals",
+        "blankSlot": "whose",
+        "rightAnchor": "contributions have changed",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Anna",
+          "text": "I rarely watch TV now; I mostly stream shows online."
+        },
+        {
+          "label": "b",
+          "speaker": "Mark",
+          "text": "So do I. It’s flexible, though TV still works well for live events."
+        },
+        {
+          "label": "c",
+          "speaker": "Mark",
+          "text": "Do you still watch television regularly?"
+        },
+        {
+          "label": "d",
+          "speaker": "Anna",
+          "text": "Exactly. Each option offers something different depending on our needs."
+        },
+        {
+          "label": "e",
+          "speaker": "Mark",
+          "text": "That’s true. Traditional TV can still bring people together."
+        }
+      ],
+      "options": {
+        "A": "c – b – a – e – d",
+        "B": "c – a – b – e – d",
+        "C": "a – c – b – d – e",
+        "D": "a – b – c – d – e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b → e → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Taking selfies, a cultural phenomenon, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "in which the way people capture and share moments has changed",
+        "B": "transforms the way people capture and share moments",
+        "C": "which transforms the way people capture and share moments",
+        "D": "transforming the way people capture and share moments"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... a cultural phenomenon, [ transforms the way people capture and share moments ] . ...",
+      "explanationVi": "Ta có chủ ngữ ‘Taking selfies’, cụm danh từ ‘a cultural phenomenon’ bổ nghĩa cho chủ ngữ. Vị trí trống cần một động từ chia thì phù hợp.\n- Loại A, C vì là mệnh đề quan hệ.\n- Loại D vì là V-ing, không phải động từ chia thì.\n- B đúng với động từ chia thì hiện tại đơn ‘transforms’ hoà hợp với chủ ngữ.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a cultural phenomenon,",
+        "blankSlot": "transforms the way people capture and share moments",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?\nThey often merge cultural values and combine them in daily life. (\"They often merge cultural values and combine them in daily life.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Different cultural values are often fused by them and reflected in their daily practices.",
+        "B": "The trend of combining cultures and applying them to daily life is encouraged by them.",
+        "C": "Integrating different cultures into their daily lives enables them to adapt more easily.",
+        "D": "They often combine cultural traditions and live by them according to circumstances."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn giải tốt nhất câu được gạch chân ở đoạn 1?\n- **A.** Các giá trị văn hóa khác nhau thường được họ kết hợp và phản ánh trong các hoạt động hàng ngày của họ. => Đúng vì diễn giải tốt nhất ngữ nghĩa của câu gốc.\n- **B.** Họ khuyến khích xu hướng kết hợp các nền văn hóa và áp dụng vào cuộc sống hàng ngày. => Sai hoàn toàn về ngữ nghĩa so với câu gốc.\n- **C.** Việc tích hợp các nền văn hóa khác nhau vào cuộc sống hàng ngày giúp họ thích nghi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.36,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Different cultural values are often fused by them and reflected in their daily practices.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "ANTONYM",
+      "stem": "The word “pernicious” in paragraph 2 is OPPOSITE in meaning to _______ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "beneficial",
+        "B": "extensive",
+        "C": "fascinating",
+        "D": "supportive"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Từ vựng trái nghĩa theo ngữ cảnh bài đọc",
+      "explanationVi": "Từ “” ở đoạn 2 có nghĩa TRÁI NGƯỢC với ________.\n- **A.** beneficial /ˌbenɪˈfɪʃl/ (adj): có lợi\n- **B.** extensive /ɪkˈstensɪv/ (adj): rộng lớn, bao quát\n- **C.** fascinating /ˈfæsɪneɪtɪŋ/ (adj): hấp dẫn, lôi cuốn\n- **D.** supportive /səˈpɔːtɪv/ (adj): ủng hộ, hỗ trợ\n- pernicious /pəˈnɪʃəs/ (adj): có hại, nguy hiểm >< beneficial (adj)",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.33,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "pernicious",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Từ vựng trái nghĩa theo ngữ cảnh bài đọc"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.56
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.18
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.16
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.3
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.5
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.08
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.89
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.43
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.64
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.97
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.4
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.61
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.37
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.04
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.31
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.74
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.83
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.83
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.36
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.61
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.72
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.34
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.25
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.33
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.84
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.11
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.79
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.43
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.35
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.51
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nEvery British child interviewed for the Ofcom study had watched violent materials on the internet.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[IV]",
+        "C": "[II]",
+        "D": "[III]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Trong đoạn 1, câu sau đây phù hợp nhất để đặt ở vị trí nào?\nTất cả các trẻ em Anh được phỏng vấn trong nghiên cứu của Ofcom đều đã xem các nội dung bạo lực trên internet.\n- **A.** (I)\n- **B.** (IV)\n- **C.** (II)\n- **D.** (III)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The NSPCC believes that children are too sheltered from online dangers and should explore more.",
+        "B": "Tech platforms are failing to protect children from harmful online content, leading to unintentional exposure to violence.",
+        "C": "Rani Govender supports the idea that algorithms are beneficial for children’s online experiences.",
+        "D": "Children actively seek out extreme content online and are not affected by intentional exposure to violence."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Phương án nào sau đây tóm tắt đúng nhất nội dung đoạn 2?\n- **A.** NSPCC tin rằng trẻ em đang được bảo vệ quá mức khỏi các nguy hiểm trên mạng và nên khám phá nhiều hơn. => Sai vì đoạn 2 ngụ ý rằng trẻ em không được bảo vệ đầy đủ khỏi các nội dung độc hại.\n- **B.** Các nền tảng công nghệ đang không bảo vệ được trẻ em khỏi nội dung trực tuyến có hại, dẫn đến việc trẻ vô tình tiếp xúc với bạo lực. => Đúng với nội dung của đoạn.\n- **C.** Rani Govender ủng hộ q",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Tech platforms are failing to protect children from harmful online content, leading to unintentional exposure to violence.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "This trend has gained immense popularity, especially among younger generations, (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "who use selfies to express their identity and showcase their experiences",
+        "B": "use selfies to express their identity and showcase their experiences",
+        "C": "express their identity and showcase their experiences through selfies",
+        "D": "from whom the use of selfies for self-expression and showcasing experiences"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... among younger generations, [ who use selfies to express their identity and showcase their experiences ] . ...",
+      "explanationVi": "Ta có thể dùng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ bổ nghĩa cho ‘younger generations’ (các thế hệ trẻ).\n- Loại B, C vì là động từ chia thì, không phù hợp liên kết hay bổ nghĩa.\n- Loại D vì mệnh đề quan hệ này thiếu động từ chính.\n- A là mệnh đề quan hệ phù hợp bổ nghĩa.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.83,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "among younger generations,",
+        "blankSlot": "who use selfies to express their identity and showcase their experiences",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Tech platforms are fully compliant with the Online Safety Act and effectively protect children.",
+        "B": "Children have chosen to ignore the existence of violent content online.",
+        "C": "The prevalence of violent online content is largely due to children actively seeking it out.",
+        "D": "There’s a growing concern about the impact of online violence on children’s mental and emotional"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Suy luận",
+      "explanationVi": "Điều nào sau đây có thể được suy ra từ bài đọc?\n- **A.** Các nền tảng công nghệ đã hoàn toàn tuân thủ Đạo luật An toàn Trực tuyến và bảo vệ trẻ em một cách hiệu quả.\n- **B.** Trẻ em đã chọn phớt lờ sự tồn tại của nội dung bạo lực trên mạng.\n- **C.** Sự phổ biến của nội dung bạo lực trên mạng chủ yếu là do trẻ em chủ động tìm kiếm.\n- **D.** Mối lo ngại về tác động của bạo lực trực tuyến đối với sức khỏe tinh thần và cảm xúc của trẻ em đang ngày càng gia tăn",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "There’s a growing concern about the impact of online violence on children’s mental and emotional",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nChildren should not feel that seriously harmful content is an unavoidable part of their lives online. (\"[I] Violent online content is now “unavoidable” for children in the UK.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Children should not have to accept seriously harmful content as an inevitable part of being online.",
+        "B": "Children should embrace the idea that harmful content is a regular part of their online interactions.",
+        "C": "It is essential for children to believe that harmful online content is a natural aspect of their digital experience.",
+        "D": "It is important for children to accept that encountering harmful content online is inevitable."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Phương án nào sau đây diễn đạt lại đúng nhất câu được gạch chân ở đoạn 4?\n- **A.** Trẻ em không nên phải chấp nhận nội dung gây hại nghiêm trọng như một điều tất yếu khi online. => Đúng vì diễn đạt chính xác câu gốc.\n- **B.** Trẻ em nên đón nhận quan điểm rằng nội dung có hại là một phần thường xuyên trong các tương tác trực tuyến của mình. => Sai vì trái ngược với câu gốc.\n- **C.** Điều cần thiết là trẻ em phải tin rằng nội dung có hại trên mạng là một kh",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Children should not have to accept seriously harmful content as an inevitable part of being online.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "These changes reflect a broader shift in Riverdale from a quiet rural town to a more economically active urban center."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "This transformation was further highlighted by the conversion of farmland into industrial zones, including several warehouses and manufacturing units."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Housing patterns changed considerably, as older cottages were demolished to make way for modern apartment blocks."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "At the same time, commercial facilities expanded, most notably with the development of a shopping complex and an adjacent parking area."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Between 1995 and 2010, the northern edge of Riverdale experienced substantial redevelopment, signaling increased urban growth."
+        }
+      ],
+      "options": {
+        "A": "e – d – b – a – c",
+        "B": "e – c – d – b – a",
+        "C": "e – c – b – a – d",
+        "D": "e – b – a – c – d"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → d → b → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Children in the UK are actively seeking out violent content online and find it entertaining.",
+        "B": "Research reveals widespread exposure to violent content among UK children, leading to calls for stronger responsibility from tech firms.",
+        "C": "The NSPCC believes that children are overreacting to online violence and that tech platforms are doing enough to protect them.",
+        "D": "The Online Safety Act has had no impact on the availability of harmful content for children in the UK."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Phương án nào sau đây tóm tắt tốt nhất toàn bài đọc?\n- **A.** Trẻ em ở Vương quốc Anh đang chủ động tìm kiếm nội dung bạo lực trên mạng và thấy điều đó thú vị. => Sai vì các em không chủ động tìm kiếm.\n- **B.** Nghiên cứu cho thấy trẻ em ở Vương quốc Anh tiếp xúc rộng rãi với nội dung bạo lực, dẫn đến lời kêu gọi các công ty công nghệ phải có trách nhiệm hơn. => Đúng vì tóm tắt chính xác bài đọc.\n- **C.** NSPCC tin rằng trẻ em đang phản ứng thái quá với bạ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Research reveals widespread exposure to violent content among UK children, leading to calls for stronger responsibility from tech firms.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "I spent hours practicing my presentation, hoping to impress both my teachers and classmates."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, things did not go as planned when I became nervous and forgot several key points."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This experience taught me an important lesson and helped me grow more confident over time."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Taking part in the school debate competition was both challenging and inspiring for me."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Rather than feeling discouraged, I reviewed my mistakes and prepared more carefully for the next round."
+        }
+      ],
+      "options": {
+        "A": "d – a – b – e – c",
+        "B": "c – b – e – a – d",
+        "C": "d – b – a – e – c",
+        "D": "a – d – b – e – c"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.37,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → a → b → e → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (12 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 16
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 4
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "motivate",
+      "word": "motivate",
+      "meaningVi": "thúc đẩy, truyền động lực"
+    },
+    {
+      "slug": "position",
+      "word": "position",
+      "meaningVi": "tư thế, vị trí, chức vụ; đặt vào đúng vị trí"
+    },
+    {
+      "slug": "status",
+      "word": "status",
+      "meaningVi": "tình trạng, trạng thái"
+    },
+    {
+      "slug": "reputation",
+      "word": "reputation",
+      "meaningVi": "danh tiếng, uy tín"
+    },
+    {
+      "slug": "beneficial",
+      "word": "beneficial",
+      "meaningVi": "có ích, có lợi"
+    },
+    {
+      "slug": "extensive",
+      "word": "extensive",
+      "meaningVi": "rộng rãi, bao quát, quy mô lớn"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "f50eec335f4f52a7789ea8e1e171809d"
+}

@@ -1,0 +1,768 @@
+{
+  "priorityRank": 38,
+  "seoSlug": "2025-cum-cac-truong-thpt-tinh-hai-duong",
+  "examSlug": "2025_cum-cac-truong-thpt-tinh-hai-duong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường THPT tỉnh Hải Dương",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm các THPT tỉnh Hải Dương (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường THPT tỉnh Hải Dương chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-duong",
+  "provinceName": "Hải Dương",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1114,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Job Advertisement: Storm Chaser",
+    "Green Haven Eco-City"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường THPT tỉnh Hải Dương được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1114 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Job Advertisement: Storm Chaser & Green Haven Eco-City.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "PREPOSITION",
+      "stem": "",
+      "contextSentence": "We are looking (1) ________ adventurous and",
+      "utterances": [],
+      "options": {
+        "A": "for",
+        "B": "in",
+        "C": "up",
+        "D": "at"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... We are looking [ for ] adventurous and ...",
+      "explanationVi": "- **A.** for\n- **B.** in\n- **C.** up\n- **D.** at\nDICH BAI\nJOB ADVERTISEMENT: STORM THONG BAO TUYỂN DUNG: NGƯỜI SAN\nCHASER BAO\nAre you passionate about extreme weather and | Ban có đam mê với thời tiét cuc doan va khoa hoc? science? We are looking for adventurous and | Chúng tôi đang tìm kiếm những người săn bão thích skilled storm chasers to join our meteorology | mạo hiểm và có kinh nghiệm đề gia nhập đôi ngũ khí team. This role requires tracking severe w",
+      "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+      "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+      "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+      "calibratedBand": 5.71,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "We are looking",
+        "blankSlot": "for",
+        "rightAnchor": "adventurous and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Giới từ & Cụm giới từ (Prepositions)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "to.\n&©\n»",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Phong",
+          "text": "That sounds unique! I wonder if you gave it a try."
+        },
+        {
+          "label": "b",
+          "speaker": "Manh",
+          "text": "It was a bit shocking! Reopis.eat with their hands, and it felt so different from what I'm used"
+        },
+        {
+          "label": "c",
+          "speaker": "Phong",
+          "text": "How was your first day in India?"
+        }
+      ],
+      "options": {
+        "A": "b-c-a",
+        "B": "c-b-a",
+        "C": "b-a-c",
+        "D": "a-b-c"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Phong: That sounds unique! I wonder if you gave it a try.\nb. Manh: It was a bit shocking! People eat with their hands, and it felt so different from what I'm used to.\nc. Phong: How was your first day in India?\n- **A.** b-c-a\n- **B.** c-b-a\n- **C.** b-a-ec\n- **D.** a-b-ec",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "One of the most noticeable effects of globalization is the spread of cultural influences, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "as people from different backgrounds come into contact more frequently",
+        "B": "because of the decline in the number of international cultural exchanges",
+        "C": "in the light of the global spread of modern communication technologies",
+        "D": "since this has recently led to a reduction in traditional cultural practices"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... of cultural influences, [ as people from different backgrounds come into contact more frequently ] . ...",
+      "explanationVi": "while embracing the benefits of global\n- **A.** as people from different backgrounds come into contact more frequently\n- **B.** because of the decline in the number of international cultural exchanges\n- **C.** in the light of the global spread of modern communication technologies\n- **D.** since this has recently led to a reduction in traditional cultural practices\nDICH BAI\nGlobalization has had a profound impact on cultural diversity, shaping the way peopl",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.98,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "of cultural influences,",
+        "blankSlot": "as people from different backgrounds come into contact more frequently",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Plastic pollution does harm to all of the following EXCEPT",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "wildlife",
+        "B": "habitats",
+        "C": "humans",
+        "D": "technology"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Plastic pollution does harm to all of the following EXCEPT\n- **A.** wildlife\n- **B.** habitats\n- **C.** humans\n- **D.** technology",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "technology",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nMany airports are, therefore, being redesigned to accommodate this new way of urban living.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nMany airports are, therefore, being redesigned to accommodate this new way of urban living.\n- **A.** (I)\n- **B.** (II)\n- **C.** (Il)\n- **D.** (IV)\nDICH BAI\nAirport cities are a new and innovative urban model where airports are integrated with commercial, residential, and This model\nmodern infrastructure with urban development,\nsurrounding\nrecreational areas. combines\ntransforming airports from mere",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.01,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.71
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.95
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.93
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.36
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.7
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.57
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.92
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.66
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.99
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.77
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.67
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.56
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.98
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.99
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.79
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.23
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.26
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.56
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.48
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.95
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.74
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.01
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.7
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.2
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.09
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.87
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.73
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.18
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.22
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.06
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.65
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "However, while globalization promotes cultural exchange, (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "it also poses a threat to cultural diversity",
+        "B": "they discourage the preservation of local traditions",
+        "C": "it fosters a deeper understanding of global cultures",
+        "D": "they help strengthens regional connections"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... promotes cultural exchange, [ it also poses a threat to cultural diversity ] . ...",
+      "explanationVi": "- **A.** it also poses a threat to cultural diversity\n- **B.** they discourage the preservation of local traditions\n- **C.** it fosters a deeper understanding of global cultures\n- **D.** they help strengthens regional connections Ta can một mệnh đề hoàn chỉnh phù hợp về ngữ nghĩa. Ta xét từng đáp án:\n- **A.** nó cũng gây ra một mối đe dọa với sự đa dạng văn hóa —› Đúng vì phù hợp về ngữ nghĩa và ngữ cảnh.\n- **B.** chúng không khuyến khích việc bảo tồn các ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.99,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "promotes cultural exchange,",
+        "blankSlot": "it also poses a threat to cultural diversity",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Airports should focus more on travel services, not entertainment.",
+        "B": "Successful airport cities combine convenience with attractions.",
+        "C": "Airport cities depend heavily on government funding for success.",
+        "D": "Air travel hubs are best located in regions with smaller populations."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Airports should focus more on travel services, not entertainment.\n- **B.** Successful airport cities combine convenience with attractions.\n- **C.** Airport cities depend heavily on government funding for success.\n- **D.** Air travel hubs are best loc: sẩ # egions with smaller populations.\nCâu nào sau đây tóm tắt đúng nhất nội dung của đoạn 32\n- **A.** Các sân bay nên tập trung nhiêu hơn vào dịch ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Successful airport cities combine convenience with attractions.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage as a whole?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Airport cities are transforming airports into vibrant urban centers that combine air travel with business, leisure, and cultural experiences.",
+        "B": "The airport city model is becoming increasingly popular, offering significant economic, social, and environmental benefits worldwide.",
+        "C": "Airports are evolving from transportation hubs into comprehensive urban developments, integrating residential, business, and recreational areas.",
+        "D": "The development of airport cities enhances global connectivity, offering new job opportunities and supporting local businesses in growing regions."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage as a whole?\n- **A.** Airport cities are transforming airports into vibrant urban centers that combine air travel with business, leisure, and cultural experiences.\n- **B.** The airport city model is becoming increasingly popular, offering significant economic, social, and environmental benefits worldwide.\n- **C.** Airports are evolving from transportation hubs into comprehensive urban developments, integrat",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Airport cities are transforming airports into vibrant urban centers that combine air travel with business, leisure, and cultural experiences.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 4,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Special safety equipment (4) ________ to ensure protection during dangerous weather conditions.",
+      "utterances": [],
+      "options": {
+        "A": "is provided",
+        "B": "provides",
+        "C": "will provide",
+        "D": "was provided"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Special safety equipment [ is provided ] to ensure protection ...",
+      "explanationVi": "- **A.** is provided\n- **B.** provides\n- **C.** will provide\n- **D.** was provided\nKiến thức về cau trúc bị động với thì hiện tại đơn:\n- am/is/are + V3/ed\n- Ta thay việc “các thiết bi an toàn đặc biệt được cung cap’ là một sự thật chung nên ta dùng cau trúc bị\nđộng với thì hiện tại đơn.",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.36,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Special safety equipment",
+        "blankSlot": "is provided",
+        "rightAnchor": "to ensure protection",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Balancing these effects requirés rts (22) ________ while embracing the benefits of global",
+      "utterances": [],
+      "options": {
+        "A": "embracing technological development",
+        "B": "to preserve cultural heritage",
+        "C": "having focused only on local cultures",
+        "D": "to connect the global economy"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... effects requirés rts [ to preserve cultural heritage ] while embracing the ...",
+      "explanationVi": "- **A.** embracing technological development\n- **B.** to preserve cultural heritage\n- **C.** having focused only on local cultures\n- **D.** to connect the global econo aN\n°\n- Cau trúc:\neffort to do something: một nỗ lực để làm việc gi đó\n- Dựa vào ý nghĩa câu ta chọn ‘to preserve cultural heritage’ (để bảo vệ di sản văn hóa).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.23,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "effects requires rts",
+        "blankSlot": "to preserve cultural heritage",
+        "rightAnchor": "while embracing the",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "The underlined sentence in paragraph 4 can best be paraphrased as (\"The development of airport cities has proven to be a powerful economic driver.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Airport cities depend on strong economies to be developed successfully",
+        "B": "Building airport cities has gi helped to stimulate economic growth",
+        "C": "Urban development in areas near airports is progressing very slowly",
+        "D": "Creating large airports has caused major harm to local businesses nearby"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The underlined sentence in paragraph 4 can best be paraphrasedas_ — _\n- **A.** Airport cities depend on strong economies to be developed successfully\n- **B.** Building airport cities has greatly helped to stimulate economic growth\n- **C.** Urban development in areas near airports is progressing very slowly\n- **D.** Creating large airports has caused major harm to local businesses nearby\nCâu được gach chân trong đoạn 4 có thé được diễn đạt lại tốt nhất là\n-",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Building airport cities has gi helped to stimulate economic growth",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(8) ________ with sustainability in mind, the city combines advanced green technology and",
+      "utterances": [],
+      "options": {
+        "A": "Designed",
+        "B": "Design",
+        "C": "Designing",
+        "D": "Having designed"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ Designed ] with sustainability in ...",
+      "explanationVi": "- **A.** Designed\n- **B.** Design\n- **C.** Designing\n- **D.** Having designed\nKiến thức về rút gọn 2 mệnh đề có cùng chủ ngữ:\n- Đề rút gọn 2 mệnh đề có cùng\nđề thứ nhất, giữ lại quá khứ phân ti\nir dang bi động, ta lược bo chủ ngữ và động từ “to be’ của mệnh\n- Chủ ngữ chung: ‘the city’ (The city is designed with sustainability in mind —> Designed with\nsustainability in mind).",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.99,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Designed",
+        "rightAnchor": "with sustainability in",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "We (10) ________ attention from investors and families",
+      "utterances": [],
+      "options": {
+        "A": "had already attracted",
+        "B": "will already attract",
+        "C": "are already attracting",
+        "D": "have already attracted"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... We [ have already attracted ] attention from investors ...",
+      "explanationVi": "- **A.** had already attracted\n- **B.** will already attract\n- **C.** are already attracting\n- **D.** have already attracted\nKiến thức về thì:\n- Ta có ‘already’ (đã. ..rôi) là dau hiệu của thì Hiện tại hoàn thành.\n- Cau trúc: S + have/has + V3/ed\nTam dịch: We have already attracted attention from investors and families seeking a sustainable lifestyle. (Chúng tôi đã thu hút sự quan tâm từ các nhà dau tư và các gia đình dang tìm kiếm một lối sông bên vững rô",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.92,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "We",
+        "blankSlot": "have already attracted",
+        "rightAnchor": "attention from investors",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường THPT tỉnh Hải Dương có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (12 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 21
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "expense",
+      "word": "expense",
+      "meaningVi": "chi phí"
+    },
+    {
+      "slug": "transition",
+      "word": "transition",
+      "meaningVi": "sự chuyển đổi"
+    },
+    {
+      "slug": "boost",
+      "word": "boost",
+      "meaningVi": "thúc đẩy, đẩy mạnh"
+    },
+    {
+      "slug": "recyclable",
+      "word": "recyclable",
+      "meaningVi": "có thể tái chế"
+    },
+    {
+      "slug": "disposable",
+      "word": "disposable",
+      "meaningVi": "dùng một lần rồi bỏ"
+    },
+    {
+      "slug": "prevent",
+      "word": "prevent",
+      "meaningVi": "ngăn ngừa, phòng chống (bệnh tật, tai nạn - đi với from)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "cebb9a59f3e1c88c1f862156aeeb72a9"
+}

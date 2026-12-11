@@ -370,6 +370,7 @@ function renderLocalHqHtml() {
         <button class="btn primary" onclick="runAction('/api/generate-pillar')">✨ AI Viết bài Pillar (Gemini)</button>
         <button class="btn" onclick="runAction('/api/run-radar')">📡 Quét Radar Đối thủ</button>
         <button class="btn" onclick="runAction('/api/drip-vocab')">📦 Mở +20 Từ Gold Sitemap</button>
+        <button class="btn" onclick="runAction('/api/drip-thpt')">🎓 Mở Đề THPT Sitemap</button>
         <button class="btn" onclick="refresh()">🔄 Làm mới</button>
         <a class="btn" href="https://grammarpro.io.vn/admin/seo-agent" target="_blank" style="text-decoration:none;">🌐 Mở Cloud Dashboard</a>
       </div>
@@ -705,6 +706,24 @@ const server = http.createServer(async (req, res) => {
       return sendJson(500, { ok: false, error: e.message });
     }
   }
+  if (req.method === "POST" && url.pathname === "/api/drip-thpt") {
+    try {
+      const cfgs = await sbRest("seo_agent_config?id=eq.default&select=thpt_sitemap_limit,max_thpt_releases_per_week,mode");
+      const cfg = cfgs?.[0] || {};
+      const current = Number(cfg.thpt_sitemap_limit || 0);
+      const step = current === 0 ? 13 : Math.min(15, Math.max(5, Number(cfg.max_thpt_releases_per_week || 10)));
+      const nextLimit = Math.min(81, current + step);
+      await sbRest("seo_agent_config?id=eq.default", {
+        method: "PATCH",
+        prefer: "return=minimal",
+        body: { thpt_sitemap_limit: nextLimit, thpt_drills_enabled: true, thpt_provinces_enabled: true },
+      });
+      addLog(`Mở van Đề THPT Sitemap: ${current} -> ${nextLimit}/81 đề (kèm 6 Dạng bài & 10 Tỉnh)`);
+      return sendJson(200, { ok: true, prevLimit: current, nextLimit });
+    } catch (e) {
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
   if (req.method === "POST" && url.pathname === "/api/review") {
     const body = await readBody(req);
     const statusMap = { approve: "approved", reject: "rejected", rollback: "rolled_back" };
@@ -812,11 +831,29 @@ server.listen(PORT, "127.0.0.1", async () => {
         await fetch(`http://127.0.0.1:${PORT}/api/generate-pillar`, { method: "POST" });
       } catch {}
     }
-    // 1 random weekday/week: Auto +15..20 Gold Vocab Sitemap Drip-Feed
+    // 1 random weekday/week: Auto +15..20 Gold Vocab Sitemap Drip-Feed & Auto THPT Drip-Feed (on/after thpt_auto_unlock_date 2026-12-17)
     if (dayOfWeek === plan.vocabDay && hourVn >= plan.vocabHour && hourVn <= 20 && state.lastVocabDripDate !== today) {
       state.lastVocabDripDate = today;
       try {
         await fetch(`http://127.0.0.1:${PORT}/api/drip-vocab`, { method: "POST" });
+        const cfgs = await sbRest("seo_agent_config?id=eq.default&select=mode,thpt_auto_unlock_date,thpt_sitemap_limit");
+        const cfg = cfgs?.[0] || {};
+        const unlockDate = String(cfg.thpt_auto_unlock_date || "2026-12-17");
+        if (cfg.mode === "FULL_AUTO" && today >= unlockDate && Number(cfg.thpt_sitemap_limit || 0) < 81) {
+          await fetch(`http://127.0.0.1:${PORT}/api/drip-thpt`, { method: "POST" });
+        }
+      } catch {}
+    }
+    // Immediate Wave-1 THPT Auto-Unlock on 2026-12-17 (15 days post Dec 2 GSC launch)
+    if (today >= "2026-12-17" && hourVn >= 10 && hourVn <= 20 && state.checkedThptWave1Today !== today) {
+      state.checkedThptWave1Today = today;
+      try {
+        const cfgs = await sbRest("seo_agent_config?id=eq.default&select=mode,thpt_auto_unlock_date,thpt_sitemap_limit");
+        const cfg = cfgs?.[0] || {};
+        const unlockDate = String(cfg.thpt_auto_unlock_date || "2026-12-17");
+        if (cfg.mode === "FULL_AUTO" && today >= unlockDate && Number(cfg.thpt_sitemap_limit || 0) === 0) {
+          await fetch(`http://127.0.0.1:${PORT}/api/drip-thpt`, { method: "POST" });
+        }
       } catch {}
     }
     // Sun: Competitor Radar + Phase 4 404 Hygiene + Auto-Healing Refresher (max 1 stale pillar/week) + Telegram Digest

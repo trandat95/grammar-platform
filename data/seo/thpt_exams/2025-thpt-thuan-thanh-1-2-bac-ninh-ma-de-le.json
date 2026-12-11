@@ -1,0 +1,799 @@
+{
+  "priorityRank": 80,
+  "seoSlug": "2025-thpt-thuan-thanh-1-2-bac-ninh-ma-de-le",
+  "examSlug": "2025_thpt-thuan-thanh-1-2-bac-ninh-ma-de-le",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 1&2 - Bắc Ninh (Mã đề lẻ)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Thuận Thành 1&2 - Bắc (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 1&2 - Bắc Ninh (Mã đề lẻ) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1060,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "option that bestfits each of the numbered blanks from 22 to 27"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "READING_10Q": 10,
+    "PASSAGE_CLOZE": 5,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 1&2 - Bắc Ninh (Mã đề lẻ) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1060 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề option that bestfits each of the numbered blanks from 22 to 27.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "by (1) ________ instructors.",
+      "utterances": [],
+      "options": {
+        "A": "experiencedly",
+        "B": "experiences",
+        "C": "experience",
+        "D": "experienced"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... by [ experienced ] instructors. ...",
+      "explanationVi": "- **A.** experiencedly\n- **B.** experiences\n- **C.** experience\n- **D.** experienced",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.87,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "classes taught by",
+        "blankSlot": "experienced",
+        "rightAnchor": "instructors",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SYNONYM",
+      "stem": "The word \"expansion\" in paragraph 2 is closest in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "development",
+        "B": "reduction",
+        "C": "decrease",
+        "D": "suppression"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"expansion\" in paragraph 2 is closest in meaning to\n- **A.** development\n- **B.** reduction\n- **C.** decrease\n- **D.** suppression\nDICH BAI:\nURBANIZATION: REASONS AND\nRESULTS\nDO THI HOA: NGUYEN NHAN VA KET\nQUÁ\nUrbanization, the movement of people from tural to urban areas, has become a defining trend globally. This population shift can have both positive and negative impacts on cities. The primary reason for urbanization is the search for better e",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.06,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+        "blankSlot": "expansion",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "It (21) ________ , serving as a source of encouragement for those who seek to make a positive impact and reminding us of the",
+      "utterances": [],
+      "options": {
+        "A": "serves as an example of the power of kindness and faith",
+        "B": "lives on through the work of the Missionaries of Charity",
+        "C": "remains a source of encouragement for future generations",
+        "D": "continues to inspire people worldwide with its impact and vision"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... It [ continues to inspire people worldwide with its impact and vision ] , serving as ...",
+      "explanationVi": "- **A.** serves as an example of the power of kindness and faith\n- **B.** lives on through the work of the Missionaries of Charity\n- **C.** remains a source of encouragement for future generations\n- **D.** continues to inspire people worldwide with its impact and vision\n- **A.** là vi dụ về sức mạnh của lòng tốt và đức tin\n- **B.** sống mãi qua công việc của Hội Truyền giáo Bác ái\n- **C.** vẫn là nguôn động viên cho các thé hệ tương lai\n- **D.** tiếp tục t",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.15,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "It",
+        "blankSlot": "continues to inspire people worldwide with its impact and vision",
+        "rightAnchor": ", serving as",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "Hi Freddie,\nI can't wait to see you,\nCheers,\nRyan",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "I did that last year in the park near my house and the trees have already grown taller."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "I'd love to get together next weekend, especially as I am having more free time now."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Can we visit the national park near your village, too? We could take a picnic if the weather is nice."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Anyway, I'll be at your house early on Saturday morning."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The environmental club sounds fun! I'd rather help to plant trees, I think."
+        }
+      ],
+      "options": {
+        "A": "a-d-b-c-e",
+        "B": "b-e-a-c-d",
+        "C": "c-a-d-b-e",
+        "D": "d-b-a-c-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Hi Freddie,\na. I did that last year in the park near my house and the trees have already grown taller.\nb. I'd love to get together next weekend, especially as I am having more free time now.\nc. Can we visit the national park near your village, too? We could take a picnic if the weather is nice.\nd. Anyway, I'll be at your house early on Saturday morning.\ne. The environmental club sounds fun! I'd rather help to plant trees, I think.\nI can't wait to see you,\n",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word \"challenging\" in paragraph 4 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "enjoyable",
+        "B": "overwhelming",
+        "C": "frustrating",
+        "D": "effortless"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"challengins\" in paragraph 4 is OPPOSITE in meaning to\n- **A.** enjoyable\n- **B.** o ming\n- **C.** frustrating\n- **D.** effortless",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "challenging",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.87
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.67
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.93
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.17
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.06
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.61
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.34
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.76
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.7
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.98
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.86
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.15
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.34
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.94
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.07
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.98
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.47
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.95
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.91
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.17
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.03
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.53
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.05
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.06
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.68
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 13,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Urbanization is likely to decrease in the future as cities face more issues.",
+        "B": "The majority of urban growth happens in developing countries.",
+        "C": "Cities with limited infrastructure are better suited to handle population growth.",
+        "D": "Managing urban growth sustainably is a challenge many cities currently face."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Urbanization is likely to decrease in the future as cities face more issues.\n- **B.** The majority of urban growth happens in developing countries.\n- **C.** Cities with limited infrastructure are better suited to handle population growth.\n- **D.** Managing urban growth sustainably is a challenge many cities currently face.\nĐiều nào sau đây có thé suy ra từ bai doc?\n- **A.** Đô thị hóa có khả",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Managing urban growth sustainably is a challenge many cities currently face.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "People move to cities for education and healthcare access.",
+        "B": "Urbanization often causes environmental challenges for cities.",
+        "C": "Infrastructure development enhances urban life and drives economic growth.",
+        "D": "Smart growth policies can manage urban expansion."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 2?\n- **A.** People move to cities for education and healthcare access.\n- **B.** Urbanization often causes environmental challenges for cities.\n- **C.** Infrastructure development enhances urban life and drives economic growth.\n- **D.** Smart growth policies can manage urban expansion.\nCâu nào sau đây tóm tat đúng nhất đoạn 2?\n- **A.** Mọi người chuyên đến thành phố đề tiếp cận giáo duc và chăm sóc sức khỏe.\n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Infrastructure development enhances urban life and drives economic growth.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 would the following sentence best fit in the passage?\n\"This population shift can have both positive and negative impacts on cities.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[III]",
+        "B": "[IV]",
+        "C": "(ID)",
+        "D": "()"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 would the following sentence best fit in the passage?\n\"This population shift can have both positive and negative impacts on cities.\"\n- **A.** (IID)\n- **B.** (IV)\n- **C.** ID)\n- **D.** @)\nCâu sau đây phù hợp nhất ở đâu trong đoạn 12 “Sự dịch chuyển dân số này có thể có cả tác động tích cực và tiêu cực đôi với các thành phố.”\n- **A.** (III)\n- **B.** (IV)\nC.D\nD.()\nCâu trên phù hợp nhất ở vị trí (1) ________ vì vị trí này tạo ra sự chuyên ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "()",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the followin\na est paraphrases the underlined sentence in paragraph 1? \"The primary reason for urbanization is the search for better economic opportunities.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Economic opportunity drives many people to move to cities.",
+        "B": "Better living conditions are the main reason for migration.",
+        "C": "People move to cities mainly to find improved education.",
+        "D": "Urban areas are attracting residents due to economic incentives."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\nThe primary reason for urbanization is the search for better economic opportunities.\"\n- **A.** Economic opportunity dri\ny people to move to cities.\n- **B.** Better living conditions are the main reason for migration.\n- **C.** People move to cities mainly to find improved education.\n- **D.** Urban areas are attracting residents due to economic incentives.\nCâu nào sau đây diễn đạ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Economic opportunity drives many people to move to cities.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cities are expanding too qúieE",
+        "B": "Smart growth policies are urgently needed to address the consequences of rapid urbanization",
+        "C": "Urbanization in many developing countries often results in significant economic benefits for",
+        "D": "Urbanization is driven by economic opportunities and improved services but causes"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Cities are expanding too quickly, that’s why it often leads to overpopulation, pollution and lack of resources.\n- **B.** Smart growth policies are urgently needed to address the consequences of rapid urbanization\nin rural areas.\n- **C.** Urbanization in many developing countries often results in significant economic benefits for tural regions.\n- **D.** Urbanization is driven by economic opportuni",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Urbanization is driven by economic opportunities and improved services but causes",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n\"Bilingualism not only improves memory and concentration but also increases cognitive flexibility, allowing individuals to switch between tasks more efficiently.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Learning multiple languages enhances memory much more but has no effect on cognitive",
+        "B": "Learning two languages has no measurable effect on people’s memory or concentration.",
+        "C": "Bilingual individuals are better at focusing but do not benefit in terms of multitasking.",
+        "D": "Bilingualism helps people improve their focus and memory, as well as their ability to adapt mentally."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\nBilingualism not only improves memory and concentration but also increases cognitive flexibility, allowing individuals to switch between tasks more efficiently.\"\n- **A.** Learning multiple languages enhances memory much more but has no effect on cognitive flexibility.\n- **B.** Learning two languages has no measurable effect on people’s memory or concentration.\n- **C.** Bilingua",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Bilingualism helps people improve their focus and memory, as well as their ability to adapt mentally.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "continues to attract millions of travelers each year.\nflourish, thereby boosting the local economy.\nopportunities for growth and development.\ne.In recent years, popular destinations have seen a significant increase in visitors, leading to a vibrant atmosphere filled with cultural exchanges.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Despite these issues, the allure of exploring new places and experiencing different cultures"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "This surge in tourism has also encouraged local businesses, from restaurants to souvenir shops, to"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, with increased foot traffic comes challenges, such as overcrowding and strain on infrastructure."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Tourism has become a vital part of many economies around the world, offering countless"
+        }
+      ],
+      "options": {
+        "A": "d-e-b-c-a",
+        "B": "d-c-a-b-e",
+        "C": "d-a-e-b-c",
+        "D": "d-b-c-e-a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Despite these issues, the allure of exploring new places and experiencing different cultures continues to attract millions of travelers each year.\nb. This surge in tourism has also encouraged local businesses, from restaurants to souvenir shops, to flourish, thereby boosting the local economy.\nc. However, with increased foot traffic comes challenges, such as overcrowding and strain on infrastructure.\nd. Tourism has become a vital part of many economies ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → e → b → c → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the cognitive benefits of bilingualism?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 1",
+        "C": "Paragraph 2",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the cognitive benefits of bilingualism?\n- **A.** Paragraph 4\n- **B.** Paragraph 1\n- **C.** Paragraph 2\n- **D.** Paragraph 3\nTác giả để cập đến lợi ích vẻ nhận thức của song ngữ trong đoạn văn nào?\n- **A.** Doan 4\n- **B.** Doan 1\n- **C.** Doan 2\n- **D.** Doan 3\nThong tin:\nOn a cognitive level, learning Beco d language has been proven to enhance brain function.\nLe:\nBilingualism not only improves memory and concentra",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 1&2 - Bắc Ninh (Mã đề lẻ) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "POS_CONJUNCTIONS",
+      "slug": "lien-tu",
+      "titleVi": "Liên từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "border",
+      "word": "border",
+      "meaningVi": "ranh giới, biên giới"
+    },
+    {
+      "slug": "travel",
+      "word": "travel",
+      "meaningVi": "di chuyển"
+    },
+    {
+      "slug": "development",
+      "word": "development",
+      "meaningVi": "sự phát triển"
+    },
+    {
+      "slug": "reduction",
+      "word": "reduction",
+      "meaningVi": "sự cắt giảm, sự thu nhỏ"
+    },
+    {
+      "slug": "opportunity",
+      "word": "opportunity",
+      "meaningVi": "cơ hội"
+    },
+    {
+      "slug": "collection",
+      "word": "collection",
+      "meaningVi": "bộ sưu tập (nghệ thuật, thời trang), sự thu gom/thu nợ"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "82f2c8b9cd4f909da5577e51a268c637"
+}

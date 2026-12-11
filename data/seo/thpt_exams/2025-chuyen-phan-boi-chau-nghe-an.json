@@ -1,0 +1,797 @@
+{
+  "priorityRank": 34,
+  "seoSlug": "2025-chuyen-phan-boi-chau-nghe-an",
+  "examSlug": "2025_chuyen-phan-boi-chau-nghe-an",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Phan Bội Châu – Nghệ An",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Chuyên Phan Bội Châu – Nghệ (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Phan Bội Châu – Nghệ An chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1135,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Annual Debating Contest - Join The Debate!",
+    "Introducing The Iphone 16 - The Future Of Mobile Technology!",
+    "Vocation Education",
+    "Ai Robots"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 6,
+    "ADV_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Phan Bội Châu – Nghệ An được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1135 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Annual Debating Contest - Join The Debate! & Introducing The Iphone 16 - The Future Of Mobile Technology!.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "We're excited to announce our Annual Debating Contest will (1) ________ on December 15, 2024.",
+      "utterances": [],
+      "options": {
+        "A": "take place",
+        "B": "go for",
+        "C": "bring in",
+        "D": "work out"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Debating Contest will [ take place ] on December 15, ...",
+      "explanationVi": "- **A.** take place\n- **B.** go for\n- **C.** bring in\n- **D.** work out\nDICH BAI:\nANNUAL DEBATING CONTEST - JOIN | CUOC THI HUNG BIEN THUONG NIEN - HAY\nTHE DEBATE! THAM GIA TRANH LUAN!\nWe're excited to announce our Annual | Chúng tôi vui mừng thông báo Cuộc Thi Hùng Biện\nDebating Contest will take place on December 15, 2024. atThe Grand Hall! This is a fantastic opportunity for both experienced debaters and newcomers to showcase their skills in argumentati",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.29,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "Debating Contest will",
+        "blankSlot": "take place",
+        "rightAnchor": "on December 15",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(7) ________ a new standard in smartphone innovation.",
+      "utterances": [],
+      "options": {
+        "A": "setting",
+        "B": "taking",
+        "C": "doing",
+        "D": "changing"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ setting ] a new standard ...",
+      "explanationVi": "- **A.** setting\n- **B.** taking\n- **C.** doing\n- **D.** changing\n10",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.4,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "setting",
+        "rightAnchor": "a new standard",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Binh",
+          "text": "I'm pretty much ready, just waiting for the family to arrive. I'm really looking forward to all the festive food and, of course, the Christmas movies!"
+        },
+        {
+          "label": "b",
+          "speaker": "Binh",
+          "text": "I can't believe Christmas is just around the comer! Are you ready for the holidays?"
+        },
+        {
+          "label": "c",
+          "speaker": "Mark",
+          "text": "Almost! I've done most of my shopping, but I still need to decorate the tree. How about you?"
+        }
+      ],
+      "options": {
+        "A": "b-c-a",
+        "B": "c-b-a",
+        "C": "c-a-b",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Binh: I'm pretty much ready, just ws aiting for the family to arrive. I'm really looking forward to all the festive food and, of course, the Chri 3\nb. Binh: I can't believe Christmas is just around the comer! Are you ready for the holidays?\nc. Mark: Almost! I've done most of my shopping, but I still need to decorate the tree. How about you?\n- **A.** b-c-a\n- **B.** c-b-a\n- **C.** c-a-b\n- **D.** a-c-b\nDICH BAI:\nBinh: I can't believe Christmas is just arou",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.91,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → c → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "These schools focus on hands-on training from day one, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "ensuring students gain real-world experience that enhances skill retention",
+        "B": "ensured students obtain hands-on experience that improves skill retention",
+        "C": "that helps students gain real-life experience and reinforce skill retention",
+        "D": "to guarantee students develop practical knowledge that boosts skill retention"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... from day one, [ ensuring students gain real-world experience that enhances skill retention ] . ...",
+      "explanationVi": "- **A.** ensuring students gain real-world experience that enhances skill retention\n- **B.** ensured students obtain hands-on experience that improves skill retention\n- **C.** that helps students gain real-life experience and reinforce skill retention\n16\n- **D.** to guarantee students develop practical knowledge that boosts skill retention",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.76,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "from day one,",
+        "blankSlot": "ensuring students gain real-world experience that enhances skill retention",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word they in paragraph 1 refers to.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Al-powered robots",
+        "B": "previous surgeries",
+        "C": "human surgeons",
+        "D": "surgical systems"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word they in paragraph 1 refers to.\n- **A.** Al-poweredrobots\n- **B.** previous surgeries Giải thích:\n- **C.** human surgeons\n- **D.** surgical systems\nDICH BAI:\nArtificial intelligence (AI) and _ robotics are | Trí tuệ nhân tao (AI) và robot dang cách mang hóa\nrevolutionizing medicine, especially in areas like disease diagnosis and surgical procedures. Robotic surgical systems, like the da Vinci Surgical System, assist human surgeons in performing min",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "Al-powered robots",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.29
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.57
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.06
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.31
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.71
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.4
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.46
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.55
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.15
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.67
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.91
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.2
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.33
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.37
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.76
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.62
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.18
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.78
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.87
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.61
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.64
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.33
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.43
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.73
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.88
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.8
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.71
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.25
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.06
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.84
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.62
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 4 does the following sentence best fit?\n‘Similarly, Co To Island has implemented rules banning plastic bottles and bags to protect the environment.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 4 does the following sentence best fit?\n‘Similarly, Co To Island has implemented rules banning plastic bottles and bags to protect the environment.’\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nCâu sau day phù hợp nhat với vi trí nao trong đoạn 4?\n\"Tương tự, dao Cô Tô đã triển khai các quy định cấm chai và túi nhựa để bảo vệ môi trường. \"\"\nA.(®\n- **B.** (I)\nc. di)\nTa thay câu trước vị tri (IIT) đang nêu vi dụ vê Hội An trong n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.25,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A majority of tourists are more informed about their environmental impact and are willing to adopt sustainable travel practices.",
+        "B": "Tourists are unwilling to change their travel habits and do not support sustainable tourism initiatives.",
+        "C": "Tourists in the EU and Vietnam have no interest in reducing their environmental footprint when traveling.",
+        "D": "The European Commission and VNAT found that tourists prefer to travel during peak seasons and avoid ecofriendly options."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 2?\n- **A.** A majority of tourists are more informed about their environmental impact and are willing to adopt sustainable travel practices.\n- **B.** Tourists are unwilling to change their travel habits and do not support sustainable tourism initiatives.\n- **C.** Tourists in the EU and Vietnam have no interest in reducing their environmental footprint when traveling.\n- **D.** The European Commission and VNAT",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "A majority of tourists are more informed about their environmental impact and are willing to adopt sustainable travel practices.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1? (\"Vietnam's tourism sector has seen significant growth in recent years, with increasing numbers of both international and domestic visitors.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In response to these challenges, the country is embracing green tourism, ignoring environmental sustainability and social responsibility towards local communities.",
+        "B": "To tackle these issues. the country is moving towards green tourism. focusing on sustainability and being responsible towards both nature and local communities",
+        "C": "To overcome these obstacles, the country is adopting green tourism. highlighting its commitment to sustainability and its responsibility to industry and local populations.",
+        "D": "The country is switching to green tourism, with an emphasis on sustainable practices and a commitment to protecting endangered species to combat these challenges."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n- **A.** In response to these challenges, the country is embracing green tourism. ignoring\nenvironmental sustainability responsibility towards local communities.\n25\n- **B.** To tackle these issues, the country is moving towards green tourism, focusing on sustainability and being responsible towards both nature and local communities\n- **C.** To overcome these obstacles, the coun",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "To tackle these issues. the country is moving towards green tourism. focusing on sustainability and being responsible towards both nature and local communities",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green tourism in Vietnam is mostly driven by the Vietnamese government's policies.",
+        "B": "Most tourists in Vietnam prefer visiting crowded destinations to enjoy a variety of services.",
+        "C": "The COVID-19 pandemic has had no impact on the growth of green tourism in Vietnam.",
+        "D": "Tourists are increasingly interested in sustainable travel practices to protect the environment."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Green tourism in Vietnam is mostly driven by the Vietnamese government's policies.\n- **B.** Most tourists in Vietnam prefer visiting crowded destinations to enjoy a variety of services.\n- **C.** The COVID-19 pandemic has had no impact on the growth of green tourism in Vietnam.\n- **D.** Tourists are increasingly interested in sustainable travel practices to protect the environment.\nCâu nào sa",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Tourists are increasingly interested in sustainable travel practices to protect the environment.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Balancing the benefits of AI with the ethical and emotional complexities it presents will be crucial in shaping the future of healthcare.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It will be essential to weigh the benefits of Al against the medical and physical issues it raises to shape the future of healthcare effectively.",
+        "B": "Striking a balance between the advantages of AI and the ethical and emotional challenges it brings will play a key role in determining the future of healthcare.",
+        "C": "The future of healthcare is independent of managing both the positive aspects of AI and the ethical and emotional dilemmas it introduces.",
+        "D": "Reconciling Al's benefits with the ethical and emotional concerns it entails has little effects on shaping healthcare's future."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** It will be essential to weigh the benefits of Al against the medical and physical issues it raises to shape the future of healthcare effectively.\n- **B.** Striking a balance between the advantages of AI and the ethical and emotional challenges it brings will play a key role in determining the future of healthcare.\n- **C.** The future of healthcare is independent of man",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Striking a balance between the advantages of AI and the ethical and emotional challenges it brings will play a key role in determining the future of healthcare.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Vietnam's tourism industry is expanding rapidly, with the government prioritizing green tourism efforts to promote sustainability. protect the environment, and support local communities.",
+        "B": "The increase in international tourists to Vietnam has led to environmental challenges. and the government is struggling to address them with minimal success.",
+        "C": "Vietnam is shifting towards green tourism by emphasizing eco-friendly travel options, and tourists are increasingly adopting sustainable behaviors.",
+        "D": "Green tourism in Vietnam is only popular among international tourists, with limited interest from domestic travelers."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the followin uummarises the passage?\n31\n- **A.** Vietnam's tourism industry is expanding rapidly, with the government prioritizing green tourism efforts to promote sustainability, protect the environment, and support local communities.\n- **B.** The increase in international tourists to Vietnam has led to environmental challenges, and the government is struggling to address them with minimal success.\n- **C.** Vietnam is shifting towards green touri",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 8 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Vietnam's tourism industry is expanding rapidly, with the government prioritizing green tourism efforts to promote sustainability. protect the environment, and support local communities.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer explore the potential for collaboration between AI and\nhuman surgeons, highlighting the complementary roles they could play in the future of surgery?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer explore the potential for collaboration between AI and\nhuman surgeons, highlighting the complementary roles they could play in the future of surgery?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4 Trong doan nao, tac gia kham pha tiêm năng hợp tác giữa AI va bác sĩ phẫu thuật con người, làm nồi bật vai trò bổ sung mà chúng có thể đóng trong tương lai của phẫu thuật?\n- **A.** Đoạn 1\n- *",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Despite these modern developments, Tokyo continues to host major international events while preserving its rich cultural heritage, making it a dynamic blend of the old and new."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To support these advancements, Tokyo is expanding its infrastructure with eco-friendly public transit systems and new, energy-efficient buildings that contribute to reducing congestion and carbon emissions."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The city is focusing on inclusivity and smart city concepts by integrating digital solutions to improve public services and enhance residents’ quality of life."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Moreover, a key part of this transformation is the rise of green architecture. which emphasizes sustainable design and advanced energy-saving technologies."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In 2024. Tokyo is solidifying its position as a global leader in technology. sustainability, and urban innovation."
+        }
+      ],
+      "options": {
+        "A": "a-d-b-c-e",
+        "B": "c-e-d-b-a",
+        "C": "e-b-a-d-c",
+        "D": "e-c-b-d-a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Despite these modern developments, Tokyo continues to host major international events while preserving its rich cultural heritage, making it a dynamic blend of the old and new.\nb. To support these advancements, Tokyo is expanding its infrastructure with eco-friendly public transit systems and new, energy-efficient buildings that contribute to reducing congestion and carbon emissions.\nc. The city is focusing on inclusivity and smart city concepts by inte",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.37,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → b → d → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Phan Bội Châu – Nghệ An có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "showcase",
+      "word": "showcase",
+      "meaningVi": "buổi triển lãm, giới thiệu sản phẩm"
+    },
+    {
+      "slug": "sustainable",
+      "word": "sustainable",
+      "meaningVi": "bền vững (không làm cạn kiệt tài nguyên hoặc gây hại môi trường lâu dài)"
+    },
+    {
+      "slug": "solve",
+      "word": "solve",
+      "meaningVi": "giải quyết, tháo gỡ (vấn đề, bài toán kỹ thuật)"
+    },
+    {
+      "slug": "delay",
+      "word": "delay",
+      "meaningVi": "làm chậm trễ, trì hoãn; sự chậm trễ"
+    },
+    {
+      "slug": "ignore",
+      "word": "ignore",
+      "meaningVi": "bỏ qua, phớt lờ"
+    },
+    {
+      "slug": "perfect",
+      "word": "perfect",
+      "meaningVi": "hoàn hảo"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "d8471bf7f7509c409580ffec8220d9be"
+}

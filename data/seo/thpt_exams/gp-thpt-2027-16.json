@@ -1,0 +1,798 @@
+{
+  "priorityRank": 29,
+  "seoSlug": "gp-thpt-2027-16",
+  "examSlug": "gp-thpt-2027-16",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 16 (Tinh hoa 8.5–10.0)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 16 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 16 (Tinh hoa 8.5–10.0) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1205,
+  "targetBand": "Tinh hoa 8.5–10.0",
+  "readingThemes": [
+    "Global Ai Ethics Symposium 2027: Governance At The Frontier",
+    "Navigating Information Noise: A Critical Fact-Checking Guide",
+    "Quantum Computing Horizons: From Noise To Utility",
+    "Geoengineering Dilemmas: Cooling A Warming Planet"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 16 (Tinh hoa 8.5–10.0) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1205 từ, dải điểm mục tiêu Tinh hoa 8.5–10.0), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Global Ai Ethics Symposium 2027: Governance At The Frontier & Navigating Information Noise: A Critical Fact-Checking Guide.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Convened in Geneva this November, the Global AI Ethics Symposium is an interdisciplinary forum (1) ________ to bridge the widening divide between computer scientists, ethicists, and public regulators.",
+      "utterances": [],
+      "options": {
+        "A": "designing",
+        "B": "which designed",
+        "C": "designed",
+        "D": "was designed"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính `is`, chỗ trống bổ nghĩa cho `an interdisciplinary forum` mang nghĩa bị động (một diễn đàn được thiết kế để thu hẹp khoảng cách...) → rút gọn `which is designed` thành quá khứ phân từ **designed**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.7,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an interdisciplinary forum",
+        "blankSlot": "designed",
+        "rightAnchor": "to bridge the",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Practice lateral reading: Open new browser tabs to inspect what independent outlets say about an unfamiliar publisher, rather than spending (7) ________ time judging a website solely by its polished layout.",
+      "utterances": [],
+      "options": {
+        "A": "many",
+        "B": "excessive",
+        "C": "several",
+        "D": "a great number of"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Lượng từ & Tính từ bổ nghĩa danh từ không đếm được",
+      "explanationVi": "Danh từ `time` không đếm được → loại `many`, `several`, `a great number of` (đều đi với danh từ đếm được số nhiều) → chọn **excessive** (quá mức).",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.33,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "rather than spending",
+        "blankSlot": "excessive",
+        "rightAnchor": "time judging a",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Tính từ bổ nghĩa danh từ không đếm được"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Dr. Park: True, though without formal peer review, flawed methodology can occasionally trigger premature media headlines before errors are caught."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Dr. Morales: Have you noticed how quickly preprint servers have accelerated collaboration in climate modeling over the past five years?"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Dr. Morales: That's why our lab now pairs preprint releases with open code repositories so independent teams can stress-test our findings immediately."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-c-a",
+        "C": "c-b-a",
+        "D": "b-a-c"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Dr. Morales hỏi về tác động tăng tốc hợp tác của các kho bản thảo tiền ấn phẩm (preprint servers) → (a) Dr. Park đồng ý nhưng nêu mặt trái là thiếu bình duyệt dễ gây tiêu đề báo chí vội vàng → (c) Dr. Morales đáp lại giải pháp đính kèm mã nguồn mở để kiểm chứng ngay. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "By exploiting quantum entanglement, a sufficiently large quantum machine could evaluate vast combinatorial landscapes in parallel—a capability (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "what promises to unlock molecular simulations far beyond classical supercomputers",
+        "B": "that promises to unlock molecular simulations far beyond classical supercomputers",
+        "C": "promised to unlock molecular simulations far beyond classical supercomputers",
+        "D": "where it promises to unlock molecular simulations far beyond classical supercomputers"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề quan hệ xác định chủ động",
+      "explanationVi": "Bổ nghĩa cho `a capability` (một năng lực hứa hẹn mở khóa các mô phỏng phân tử...) → dùng mệnh đề quan hệ chủ động **that promises to unlock molecular simulations far beyond classical supercomputers**. Loại A (`what` không có tiền ngữ), C (bị động sai nghĩa), D (`where it` sai cấu trúc).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 9.14,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "in parallel—a capability",
+        "blankSlot": "that promises to unlock molecular simulations far beyond classical supercomputers",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ xác định chủ động"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 2 as a potential consequence of stratospheric aerosol injection?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "rapid reversal of ocean acidification",
+        "B": "disruption to regional monsoon rainfall patterns",
+        "C": "sudden, severe temperature rebound if deployment stops",
+        "D": "continued threats to coral reefs and shell-forming plankton"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 2 khẳng định SAI **không** loại bỏ CO2 nên đại dương tiếp tục bị axit hóa (`oceans would continue absorbing excess carbon and acidifying`), đe dọa san hô và sinh vật phù du có vỏ (D), làm rối loạn mưa gió mùa (B) và gây sốc nhiệt khi ngừng phun (C). Không hề có \"đảo ngược nhanh quá trình axit hóa đại dương\" (**A**).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "rapid reversal of ocean acidification",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.7
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.45
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.41
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.37
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.41
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.33
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.24
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.52
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.29
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.08
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.22
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.68
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.78
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.14
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.12
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.6
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.55
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.64
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.53
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.4
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.86
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.3
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.04
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.1
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.69
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.64
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.33
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.85
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.64
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.44
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.3
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Qubits are acutely vulnerable to environmental decoherence: minute thermal fluctuations or stray electromagnetic waves can scramble calculations within microseconds, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "that forces engineers to house processors inside near-absolute-zero dilution refrigerators",
+        "B": "forced engineers to house processors inside near-absolute-zero dilution refrigerators",
+        "C": "which forces engineers to house processors inside near-absolute-zero dilution refrigerators",
+        "D": "forcing to house processors inside near-absolute-zero dilution refrigerators"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng `which` thay thế cho toàn bộ mệnh đề trước (biến động nhiệt nhỏ hoặc sóng điện từ lạc có thể làm nhiễu tính toán trong vài micro giây), từ đó buộc kỹ sư phải đặt bộ xử lý trong tủ làm lạnh gần độ không tuyệt đối → **which forces engineers...**. Không dùng `that` sau dấu phẩy; D thiếu tân ngữ (`forcing engineers to house...`).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 9.12,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "calculations within microseconds,",
+        "blankSlot": "which forces engineers to house processors inside near-absolute-zero dilution refrigerators",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Today's generative systems, by contrast, step directly into the interpretive domain once reserved exclusively for human judgment.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu trước `[IV]` khẳng định các công cụ cũ chỉ là kho lưu trữ thụ động hoặc cỗ máy tính hẹp (`passive repositories or narrow computational engines`), câu cần chèn chuyển ý tương phản (`by contrast`) sang các hệ thống AI tạo sinh bước thẳng vào lãnh địa diễn giải vốn dành riêng cho phán đoán con người — đây là cầu nối hoàn hảo dẫn sang đoạn 2 (`Generative artificial intelligence fundamentally alters that division...`) tại vị trí **[IV]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "When independent researchers later attempted to reproduce dozens of landmark behavioral experiments under stricter protocols, a surprisingly large fraction failed to replicate."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Rather than signaling the collapse of empirical psychology, however, this reckoning catalyzed sweeping methodological reforms across the discipline."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "For decades, academic journals heavily favored counterintuitive, headline-grabbing findings while quietly shelving null results that showed no statistically significant effect."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Today, preregistered study designs, larger sample sizes, and mandatory data sharing are gradually replacing opaque research practices with verifiable rigor."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "That publication bias incentivized subtle analytical flexibility, inflating the apparent reliability of fragile discoveries."
+        }
+      ],
+      "options": {
+        "A": "c-a-e-b-d",
+        "B": "a-c-e-b-d",
+        "C": "c-e-a-b-d",
+        "D": "c-e-b-a-d"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp đoạn văn khoa học",
+      "explanationVi": "(c) Nêu thực trạng nhiều thập kỷ tạp chí học thuật chuộng kết quả gây sốc và gạt bỏ kết quả âm tính → (e) \"That publication bias...\" giải thích thiên lệch xuất bản làm phóng đại độ tin cậy của phát hiện mong manh → (a) Hệ quả là khi tái lập thí nghiệm, tỷ lệ lớn thất bại → (b) \"Rather than signaling...\" chuyển hướng sang cải cách phương pháp → (d) \"Today...\" nêu các chuẩn mực mới đang thay thế thực hành cũ. Thứ tự đúng: **c-e-a-b-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → e → a → b → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn khoa học"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Consequently, unshielded LED streetlights do not merely obscure the night sky for amateur astronomers; they also disrupt nocturnal pollinators and migratory songbirds."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In response, more than two hundred municipalities have adopted dark-sky ordinances requiring downward-directed fixtures and warmer amber color temperatures."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Rapid urbanization has bathed modern cities in an artificial glow that suppresses melatonin production in both humans and wildlife."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Crucially, these low-glare lighting upgrades improve pedestrian visibility by eliminating harsh shadows while trimming municipal electricity bills by up to thirty percent."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Far from demanding a return to pitch-black streets, thoughtful illumination proves that urban safety and ecological stewardship can reinforce one another."
+        }
+      ],
+      "options": {
+        "A": "c-b-a-d-e",
+        "B": "a-c-b-d-e",
+        "C": "c-a-d-b-e",
+        "D": "c-a-b-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn nghị luận học thuật",
+      "explanationVi": "(c) Nêu thực trạng ánh sáng nhân tạo đô thị ức chế melatonin → (a) \"Consequently...\" mở rộng hậu quả tới sinh vật thụ phấn về đêm và chim di cư → (b) \"In response...\" nêu giải pháp sắc lệnh bầu trời tối ở hơn 200 đô thị → (d) \"Crucially...\" bổ sung lợi ích kép về tầm nhìn người đi bộ và tiết kiệm điện → (e) Kết luận tổng quát về chiếu sáng thông minh. Thứ tự đúng: **c-a-b-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận học thuật"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Although universal quantum computers remain years away, hybrid workflows pairing classical algorithms with specialized quantum co-processors suggest that the field is transitioning not through a sudden singular breakthrough, (22) ________.",
+      "utterances": [],
+      "options": {
+        "A": "nor through any measurable improvements in error-correction hardware",
+        "B": "or through abandoning classical algorithms in favor of unproven hardware",
+        "C": "but through steady, incremental gains in qubit stability and architectural scale",
+        "D": "so that pharmaceutical firms can dispense with laboratory validation altogether"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Cấu trúc song song (`not through ... but through ...`)",
+      "explanationVi": "Vế trước có `not through a sudden singular breakthrough` → vế sau bắt buộc đối xứng bằng **but through steady, incremental gains in qubit stability and architectural scale**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "sudden singular breakthrough,",
+        "blankSlot": "but through steady, incremental gains in qubit stability and architectural scale",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Cấu trúc song song (not through ... but through ...)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Preserving human agency in an automated era therefore hinges less on banning intelligent tools than on deliberately designing workflows that keep effortful thinking alive.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Banning intelligent software is the only guaranteed method for maintaining human autonomy in modern workplaces.",
+        "B": "Maintaining human control in an age of automation depends more on intentionally structuring work processes to sustain active mental effort than on prohibiting AI tools.",
+        "C": "Automated workflows have already eliminated the need for effortful human thinking across law firms and software studios.",
+        "D": "Human agency is preserved automatically whenever intelligent tools replace deliberate workflow design."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Preserving human agency` = `Maintaining human control`; `hinges less on banning intelligent tools than on deliberately designing workflows that keep effortful thinking alive` = `depends more on intentionally structuring work processes to sustain active mental effort than on prohibiting AI tools` → **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Maintaining human control in an age of automation depends more on intentionally structuring work processes to sustain active mental effort than on prohibiting AI tools.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________, today's \"noisy intermediate-scale\" processors still struggle to outperform classical supercomputers on most commercially relevant tasks.",
+      "utterances": [],
+      "options": {
+        "A": "Owing to this persistent fragility",
+        "B": "Notwithstanding the scarcity of classical chips",
+        "C": "In anticipation of universal encryption standards",
+        "D": "Contrary to the laws of thermodynamics"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Liên kết nguyên nhân – kết quả giữa các câu",
+      "explanationVi": "Câu trước nói về tính dễ tổn thương cực độ của qubit trước nhiễu môi trường (`acutely vulnerable`), câu sau nêu thực tế bộ xử lý hiện tại vẫn khó vượt siêu máy tính cổ điển → chọn **Owing to this persistent fragility** (Do tính mong manh dai dẳng này).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Owing to this persistent fragility",
+        "rightAnchor": ", today's \"noisy",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Liên kết nguyên nhân – kết quả giữa các câu"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "By continuously detecting parity anomalies without directly measuring and collapsing the underlying quantum state, (21) ________.",
+      "utterances": [],
+      "options": {
+        "A": "classical supercomputers have been rendered completely obsolete in chemistry labs",
+        "B": "electromagnetic waves are permanently shielded from every laboratory on Earth",
+        "C": "fragile binary bits can immediately replace cryogenic cooling equipment",
+        "D": "research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Mệnh đề phân từ đồng chủ ngữ (`By + V-ing, S + V`)",
+      "explanationVi": "Chủ thể thực hiện hành động `continuously detecting parity anomalies without directly measuring...` phải là các nhà nghiên cứu → **research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits** (**D**).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "underlying quantum state,",
+        "blankSlot": "research teams have recently demonstrated logical error rates lower than those of their constituent physical qubits",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 16 (Tinh hoa 8.5–10.0) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Tinh hoa 8.5–10.0/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "durable",
+      "word": "durable",
+      "meaningVi": "bền bỉ, lâu hỏng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "bec98e256ddcfc9cb1be7630e6c77811"
+}

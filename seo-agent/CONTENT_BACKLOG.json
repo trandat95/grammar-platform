@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-11",
   "scoring_formula": "priority_score = (search_intent * 0.4) + (vip_conversion * 0.4) + (ease_to_rank * 0.2)",
   "items": [
     {
@@ -182,6 +182,96 @@
       "priority_score": 84,
       "status": "planned",
       "rationale": "Chuyên đề khó nhất đối với người Việt; dẫn thẳng vào bài ngữ pháp + Sentence X-Ray."
+    },
+    {
+      "id": "THPT-BLOG-001",
+      "type": "pillar_article",
+      "funnel": "MOFU",
+      "cluster": "thpt_exam_hub",
+      "title": "Cấu Trúc Đề Thi Tốt Nghiệp THPT Tiếng Anh 2026–2027 (GDPT 2018) & Chiến Thuật Phân Bổ 50 Phút",
+      "target_keyword": "cấu trúc đề thi tốt nghiệp thpt tiếng anh 2026",
+      "target_path": "/bai-viet/cau-truc-de-thi-tot-nghiep-thpt-tieng-anh-gdpt-2018",
+      "search_intent": 96,
+      "vip_conversion": 90,
+      "ease_to_rank": 85,
+      "priority_score": 91,
+      "status": "planned",
+      "rationale": "Pillar trung tâm kéo học sinh lớp 12 vào Kho 81 Đề THPT & bài Đo trình độ 15 phút."
+    },
+    {
+      "id": "THPT-BLOG-002",
+      "type": "pillar_article",
+      "funnel": "MOFU",
+      "cluster": "thpt_exam_hub",
+      "title": "Mẹo Làm Bài Sắp Xếp Đoạn Hội Thoại & Lá Thư Tiếng Anh THPT Trong 35 Giây",
+      "target_keyword": "mẹo làm bài sắp xếp hội thoại tiếng anh thpt",
+      "target_path": "/bai-viet/meo-lam-bai-sap-xep-hoi-thoai-la-thu-tieng-anh-thpt",
+      "search_intent": 94,
+      "vip_conversion": 88,
+      "ease_to_rank": 90,
+      "priority_score": 91,
+      "status": "planned",
+      "rationale": "Dạng bài mới 5/40 câu học sinh 2k8-2k9 tìm nhiều nhất, cạnh tranh rất thấp."
+    },
+    {
+      "id": "THPT-BLOG-003",
+      "type": "pillar_article",
+      "funnel": "BOFU",
+      "cluster": "thpt_exam_hub",
+      "title": "Lộ Trình Tự Ôn Thi Tiếng Anh THPT Từ 5.5 Lên 8.5+ Trong 60 Ngày Không Cần Học Thêm Quá Tải",
+      "target_keyword": "lộ trình ôn thi tiếng anh thpt từ 5 lên 8.5",
+      "target_path": "/bai-viet/lo-trinh-on-thi-tieng-anh-thpt-len-8-5-trong-60-ngay",
+      "search_intent": 95,
+      "vip_conversion": 94,
+      "ease_to_rank": 84,
+      "priority_score": 92,
+      "status": "planned",
+      "rationale": "Bài BoFU chuyển đổi mạnh sang 200 phút VIP & xuất PDF đề thi cho học sinh/phụ huynh."
+    },
+    {
+      "id": "THPT-BLOG-004",
+      "type": "pillar_article",
+      "funnel": "MOFU",
+      "cluster": "thpt_exam_hub",
+      "title": "Bí Quyết Xử Lý Câu Điền Vị Trí [I] [II] [III] [IV] & Paraphrase Đọc Hiểu THPT 9+",
+      "target_keyword": "cách làm câu điền vị trí đọc hiểu tiếng anh thpt",
+      "target_path": "/bai-viet/bi-quyet-lam-cau-dien-vi-tri-va-paraphrase-thpt",
+      "search_intent": 92,
+      "vip_conversion": 89,
+      "ease_to_rank": 92,
+      "priority_score": 91,
+      "status": "planned",
+      "rationale": "Đánh thẳng nhóm học sinh mục tiêu 8.5-9.5+ cần giải thích X-Ray 5 tầng."
+    },
+    {
+      "id": "THPT-BLOG-005",
+      "type": "pillar_article",
+      "funnel": "MOFU",
+      "cluster": "grammar_hub",
+      "title": "6 Chuyên Đề Ngữ Pháp Chắc Chắn Xuất Hiện Trong 12 Câu Quảng Cáo & Tờ Rơi THPT",
+      "target_keyword": "ngữ pháp đọc điền quảng cáo tờ rơi tiếng anh thpt",
+      "target_path": "/bai-viet/6-chuyen-de-ngu-phap-quang-cao-to-roi-thpt",
+      "search_intent": 93,
+      "vip_conversion": 87,
+      "ease_to_rank": 88,
+      "priority_score": 90,
+      "status": "planned",
+      "rationale": "Cầu nối hoàn hảo giữa 81 Đề THPT và 53 Bài Ngữ pháp cốt lõi."
+    },
+    {
+      "id": "THPT-BLOG-006",
+      "type": "pillar_article",
+      "funnel": "BOFU",
+      "cluster": "thpt_exam_hub",
+      "title": "Top Nền Tảng Luyện Đề Thi Thử Tiếng Anh THPT Chuẩn Mới 2026–2027 Có Giải Chi Tiết",
+      "target_keyword": "web luyện đề thi thử tiếng anh thpt chuẩn mới",
+      "target_path": "/bai-viet/top-web-luyen-de-thi-thu-tieng-anh-thpt-chuan-moi",
+      "search_intent": 94,
+      "vip_conversion": 95,
+      "ease_to_rank": 86,
+      "priority_score": 93,
+      "status": "planned",
+      "rationale": "Từ khóa cuối phễu (BoFU) chuyển đổi trực tiếp sang dùng thử 200 phút VIP."
     }
   ]
 }

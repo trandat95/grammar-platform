@@ -1,0 +1,802 @@
+{
+  "priorityRank": 9,
+  "seoSlug": "2026-so-gd-ninh-binh-2",
+  "examSlug": "2026_so-gd-ninh-binh-2",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Ninh Bình (Đề 2)",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 Sở GD Ninh Bình (Đề 2) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Ninh Bình (Đề 2) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ninh-binh",
+  "provinceName": "Ninh Bình",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1177,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Chủ đề Đọc hiểu Học thuật & Đời sống GDPT 2018"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_10Q": 18
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Ninh Bình (Đề 2) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1177 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Chủ đề Đọc hiểu Học thuật & Đời sống GDPT 2018.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "SMOKEJUMPERS RECRUITMENT ANNOUNCEMENT The National Fire Service is recruiting smokejumpers - a special type of firefighters (1) ________ help stop wildfires in remote forest areas.",
+      "utterances": [],
+      "options": {
+        "A": "which",
+        "B": "whose",
+        "C": "who",
+        "D": "whom"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... type of firefighters [ who ] help stop wildfires ...",
+      "explanationVi": "Ta dùng đại từ quan hệ ‘who’ để bổ nghĩa cho danh từ chỉ người ‘firefighters’ (lính cứu hỏa).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.55,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "type of firefighters",
+        "blankSlot": "who",
+        "rightAnchor": "help stop wildfires",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Through this gradual adjustment, the experience ultimately enhanced my awareness of environmental protection and encouraged me to contribute more actively to a green lifestyle."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "This was largely because I had underestimated how difficult it would be to completely give up plastic bags and other single-use items."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Confronted with this difficulty, I began by introducing small but concrete changes into my daily routine, such as bringing my own cloth bags to the market, refusing plastic straws, and sorting my waste carefully each day."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Taking part in a green lifestyle for a month was initially just an experiment, yet it soon turned into a demanding personal challenge."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "However, as these actions required constant attention, the process of reducing waste forced me to plan my shopping more deliberately and abandon long-standing habits."
+        }
+      ],
+      "options": {
+        "A": "d – e – c – a – b",
+        "B": "a – d – b – e – c",
+        "C": "b – d – c – e – a",
+        "D": "d – b – c – e – a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → c → e → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Marie Sklodowska Curie (1867–1934), one of the most distinguished members of the Curie family, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "was universally renowned for her outstanding scientific achievements",
+        "B": "her outstanding scientific achievements made her universally renowned",
+        "C": "who was universally renowned for her outstanding scientific achievements",
+        "D": "it was her outstanding scientific achievements that brought her universal renown"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... the Curie family, [ was universally renowned for her outstanding scientific achievements ] . ...",
+      "explanationVi": "Ta thấy câu đã có chủ ngữ chính ‘Marie Sklodowska Curie (1867–1934)’ nên ta cần một động từ chính có chia thì.\n- Loại B và D vì là mệnh đề độc lập.\n- Loại C vì là mệnh đề quan hệ.\n- A đúng vì ‘was’ là động từ to be ở thì quá khứ đơn nên hoàn toàn phù hợp để làm động từ chính.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "the Curie family,",
+        "blankSlot": "was universally renowned for her outstanding scientific achievements",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "DETAIL_FACT",
+      "stem": "The word “underscores” in paragraph 1 mostly means ________ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "compares",
+        "B": "complicates",
+        "C": "emphasizes",
+        "D": "determines"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc",
+      "explanationVi": "Từ “” ở đoạn 1 gần nghĩa nhất với _________.\n- **A.** compare /kəmˈpeə(r)/ (v): so sánh\n- **B.** complicate /ˈkɒmplɪkeɪt/ (v): làm phức tạp\n- **C.** emphasize /ˈemfəsaɪz/ (v): nhấn mạnh\n- **D.** determine /dɪˈtɜːmɪn/ (v): xác định, quyết định\n- underscore /ˌʌndəˈskɔː(r)/ (v): nhấn mạnh = emphasize (v)",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "emphasizes",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "They use basic equipment and must operate with a limited (2) ________ of water.",
+      "utterances": [],
+      "options": {
+        "A": "amount",
+        "B": "range",
+        "C": "multitude",
+        "D": "variety"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... with a limited [ amount ] of water. ...",
+      "explanationVi": "- **A.** ​​amount of + N không đếm được: lượng\n- **B.** a range of + N đếm được số nhiều: nhiều, đa dạng\n- **C.** a multitude of + N đếm được số nhiều: rất nhiều\n- **D.** a variety of + N đếm được số nhiều: đa dạng, nhiều\n‘water’ là danh từ không đếm được nên ta dùng ‘amount’.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 5.55,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "with a limited",
+        "blankSlot": "amount",
+        "rightAnchor": "of water",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Cụm từ chỉ lượng"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.55
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.55
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.58
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.4
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.21
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.38
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.01
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.69
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.63
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.8
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.18
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.34
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.7
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.28
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.47
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.96
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.91
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.86
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.84
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 6.95
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.07
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.78
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.55
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.05
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.84
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.03
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.01
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.57
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.03
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.76
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.44
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.1
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.79
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.08
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.59
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in the passage does the following sentence best fit?\n“Whether offering shade, solace, or quiet reflection, trees continue to strike a chord.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Trong đoạn văn này, câu nào sau đây phù hợp nhất?\n‘Dù là mang lại bóng mát, sự an ủi hay không gian tĩnh lặng để suy ngẫm, cây cối vẫn tiếp tục chạm đến cảm xúc của chúng ta.’\n- **A.** (III)\n- **B.** (IV)\n- **C.** (II)\n- **D.** (I)\n- Vị trí (IV) phù hợp nhất vì câu cần chèn giúp làm rõ cho cụm từ ‘mối liên hệ tình cảm’ ở câu trước. Nó chỉ ra cây cối ‘chạm đến cảm xúc’ bằng cách cung cấp bóng mát, sự an ủi hay không gian tĩnh lặng. Hơn nữa, cụm từ ‘this end",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "H Becquerel's research into uranium's radioactive properties, (20) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "Marie Curie's own investigations into radioactivity were initiated",
+        "B": "The initiation was investigated into radioactivity on her own",
+        "C": "The investigations into radioactivity were initiated by Marie Curie",
+        "D": "Marie Curie initiated her own investigations into radioactivity"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... uranium's radioactive properties, [ Marie Curie initiated her own investigations into radioactivity ] . ...",
+      "explanationVi": "Ta thấy vế phía trước dùng rút gọn dạng chủ động với hiện tại phân từ ‘Following’ (tiếp nối) nên ta xét từng đáp án:\n- **A.** Chủ ngữ chung ‘Marie Curie's own investigations into radioactivity’ (những nghiên cứu riêng của Marie Curie về tính phóng xạ) => Sai vì không thể kết hợp với ‘Following’ ở mệnh đề phía trước.\n- **B.** Chủ ngữ chung ‘The initiation’ (sự khởi đầu) => Sai vì không thể kết hợp với ‘Following’ ở mệnh đề phía trước.\n- **C.** Chủ ngữ chung",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.91,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "uranium's radioactive properties,",
+        "blankSlot": "Marie Curie initiated her own investigations into radioactivity",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Rút gọn 2 mệnh đề có cùng chủ ngữ"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(22) ________ , prioritizing scientific progress over personal profit.",
+      "utterances": [],
+      "options": {
+        "A": "If the method of extracting radium was notable, its free availability was made",
+        "B": "Indeed, it was their method of extracting radium that made it freely available",
+        "C": "Notably, they made their method of extracting radium freely available",
+        "D": "Due to the notable method of extracting radium, its free availability was made"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... [ Notably, they made their method of extracting radium freely available ] , prioritizing scientific ...",
+      "explanationVi": "- **A.** Nếu phương pháp chiết xuất radium đã đáng chú ý thì việc nó có sẵn miễn phí đã được thực hiện. => Sai vì ngữ nghĩa không phù hợp và không liên kết với phần sau ‘ưu tiên sự tiến bộ khoa học….’\n- **B.** Quả thực, chính phương pháp chiết xuất radium của họ đã khiến nó được cung cấp miễn phí => Sai vì ‘Indeed’ thường dùng để nhấn mạnh, khẳng định lại thông tin và ngữ nghĩa cũng không liên kết với phần sau ‘ưu tiên sự tiến bộ khoa học….’\n- **C.** Đáng ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Notably, they made their method of extracting radium freely available",
+        "rightAnchor": ", prioritizing scientific",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nBy restricting vehicles to perimeter roads, cities can transform interior streets into communal spaces without throwing accessibility out of the window. (\"By restricting vehicles to perimeter roads, cities can transform interior streets into communal spaces without throwing accessibility out of the window.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "If vehicles are restricted to inner streets, perimeter roads will likely become more accessible as communal spaces for urban citizens.",
+        "B": "Restricting vehicles to outer roads enables cities to turn inner streets into shared spaces while maintaining accessibility.",
+        "C": "More and more cities are turning outer roads into communal spaces with a view to restricting vehicular accessibility to interior streets.",
+        "D": "Directing vehicles to communal spaces allows cities to make perimeter roads more accessible to city dwellers."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Phương án nào sau đây diễn đạt đúng nhất câu được gạch chân ở đoạn 4?\n- **A.** Nếu phương tiện bị hạn chế ở các con đường bên trong, các tuyến đường bao quanh sẽ trở nên dễ tiếp cận hơn như những không gian sinh hoạt chung cho người dân đô thị. => Sai vì câu gốc nói giới hạn phương tiện ở các các con đường bên ngoài và các con đường bên trong là những không gian chung.\n- **B.** Việc hạn chế phương tiện giao thông ở các tuyến đường bên ngoài cho phép các th",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Restricting vehicles to outer roads enables cities to turn inner streets into shared spaces while maintaining accessibility.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Although explicit sacred associations may have receded, certain enduring customs suggest that symbolic attachments to trees remain.",
+        "B": "As mythic associations surrounding trees have waned, contemporary societies have relinquished their symbolic engagement with them.",
+        "C": "Modern ecological discourse has supplanted earlier spiritual conceptions of trees, redefining their significance in predominantly utilitarian terms.",
+        "D": "Because trees no longer occupy a central position in collective belief systems, their broader cultural resonance has substantially eroded."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Suy luận",
+      "explanationVi": "Từ bài đọc, điều nào sau đây có thể được suy luận?\n- **A.** Mặc dù các mối liên hệ tâm linh rõ rệt có thể đã mờ nhạt đi, nhưng một số phong tục bền vững cho thấy sự gắn bó mang tính biểu tượng với cây cối vẫn còn tồn tại.\n- **B.** Khi những liên tưởng thần thoại xung quanh cây cối dần phai nhạt, các xã hội đương đại cũng từ bỏ sự gắn kết mang tính biểu tượng của họ với chúng.\n- **C.** Quan điểm sinh thái hiện đại đã thay thế những quan niệm tâm linh trước ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Although explicit sacred associations may have receded, certain enduring customs suggest that symbolic attachments to trees remain.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Trees supplied early humans with firewood and nourishment, offering temporary relief when hunting was, in the majority of cases, unsuccessful.",
+        "B": "Early human communities relied heavily on trees for survival, but this dependence declined sharply with the advent of metal technology.",
+        "C": "As hunting became unreliable, trees gradually replaced animal resources as the principal foundation of early human economies.",
+        "D": "Trees were vital to early human life, providing nourishment, materials, and fuel that underpinned survival and technological development."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt nội đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đoạn văn thứ 2 một cách chính xác nhất?\n- **A.** Cây cối cung cấp củi đốt và dinh dưỡng cho con người sơ khai, mang lại sự hỗ trợ tạm thời khi việc săn bắn thất bại trong đa số các trường hợp. → Sai ở ‘temporary relief’ vì đoạn văn miêu tả cây cối là ’steadfast benefactors’ (ân nhân kiên định) và ’the backbone’ (xương sống), cho thấy vai trò lâu dài, nền tảng, chứ không phải chỉ là ‘cứu trợ tạm thời’.\n- **B.** Các cộng đồng người sơ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Trees were vital to early human life, providing nourishment, materials, and fuel that underpinned survival and technological development.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As a result, these smart initiatives have not only reduced carbon emissions but also improved the overall quality of life for urban dwellers."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To address these challenges, city authorities have implemented a \"Green City\" project, focusing on expanding public parks and promoting electric transportation."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Over the last few years, the rapid pace of urbanisation has led to severe air pollution and a lack of green spaces in many metropolitan areas."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Building on this success, the city is now planning to integrate AI technology into waste management to further enhance sustainability as well."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In addition, new regulations were introduced to encourage residents to adopt eco-friendly habits, such as recycling and energy conservation."
+        }
+      ],
+      "options": {
+        "A": "e – b – c – a – d",
+        "B": "b – c – e – a – d",
+        "C": "c – b – e – a – d",
+        "D": "c – a – b – e – d"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → b → e → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nTales of enlightenment beneath a tree or forbidden wisdom plucked from one recur across traditions, implying that knowledge is a double-edged sword. (\"Tales of enlightenment beneath a tree or forbidden wisdom plucked from one recur across traditions, implying that knowledge is a double-edged sword.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In mythological accounts, trees frequently function as barriers to human advancement by obstructing access to progress and rational understanding.",
+        "B": "Across different cultures, wisdom acquired from trees is presented as both enlightening and risky, offering insight while carrying potential consequences.",
+        "C": "Many cultural narratives use trees as symbols to warn against the pursuit of knowledge that challenges established moral or social boundaries.",
+        "D": "Knowledge derived from trees is consistently portrayed as a wholly positive force that is celebrated across cultures and historical traditions."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 4 một cách chính xác nhất?\n- **A.** Trong các ghi chép thần thoại, cây cối thường đóng vai trò là rào cản đối với sự tiến bộ của con người bằng cách ngăn cản sự tiếp cận với tiến bộ và hiểu biết hợp lý. → Sai ở ‘barriers’ vì trong câu gốc, cây cối là nguồn cung cấp tri thức (người ta giác ngộ dưới gốc cây hoặc hái trí tuệ từ cây), chứ không phải vật cản ngăn con người đến với tri thức.\n- **B.** Ở c",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Across different cultures, wisdom acquired from trees is presented as both enlightening and risky, offering insight while carrying potential consequences.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Ninh Bình (Đề 2) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (12 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (26 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 16
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "satisfy",
+      "word": "satisfy",
+      "meaningVi": "thỏa mãn, đáp ứng"
+    },
+    {
+      "slug": "achieve",
+      "word": "achieve",
+      "meaningVi": "đạt được, giành được (mục tiêu, thành tựu)"
+    },
+    {
+      "slug": "applicant",
+      "word": "applicant",
+      "meaningVi": "người nộp đơn"
+    },
+    {
+      "slug": "application",
+      "word": "application",
+      "meaningVi": "đơn đăng ký"
+    },
+    {
+      "slug": "applicable",
+      "word": "applicable",
+      "meaningVi": "có thể áp dụng"
+    },
+    {
+      "slug": "apply",
+      "word": "apply",
+      "meaningVi": "nộp đơn ứng tuyển; áp dụng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "7c63396b59e446b41fe889e5f08b8ea3"
+}

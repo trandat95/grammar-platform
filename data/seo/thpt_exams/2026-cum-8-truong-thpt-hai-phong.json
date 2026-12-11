@@ -1,0 +1,815 @@
+{
+  "priorityRank": 1,
+  "seoSlug": "2026-cum-8-truong-thpt-hai-phong",
+  "examSlug": "2026_cum-8-truong-thpt-hai-phong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 Cụm 8 THPT - Hải Phòng (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-phong",
+  "provinceName": "Hải Phòng",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1269,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Beauty Standards Throughout Culture"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1269 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Beauty Standards Throughout Culture.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "UNBREAKABLE SPIRIT: AN EVENING WITH NICK VUJICIC We are thrilled to announce that (1) ________ Nick Vujicic will be visiting our community for an exclusive seminar (2) ________ to inspire, empower, and create lasting change.",
+      "utterances": [],
+      "options": {
+        "A": "world-renowned motivation speaker",
+        "B": "motivation world-renowned speaker",
+        "C": "world-renowned motivational speaker",
+        "D": "motivational world-renowned speaker"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... to announce that [ world-renowned motivational speaker ] Nick Vujicic will ...",
+      "explanationVi": "- Ta có ‘motivational speaker’ (diễn giả truyền cảm hứng) là cụm danh từ chính.\n- Ta dùng tính từ ‘world-renowned’ (nổi tiếng thế giới) đứng trước cụm danh từ này để bổ nghĩa.",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 7.73,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "to announce that",
+        "blankSlot": "world-renowned motivational speaker",
+        "rightAnchor": "Nick Vujicic will",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Trật tự từ"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "(7) ________ these super simple tips.",
+      "utterances": [],
+      "options": {
+        "A": "Hand out",
+        "B": "Hand in",
+        "C": "Check out",
+        "D": "Check in"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... [ Check out ] these super simple ...",
+      "explanationVi": "- **A.** Hand out: phân phát\n- **B.** Hand in: nộp\n- **C.** Check out: kiểm tra, tìm hiểu, xem xét\n- **D.** Check in: đăng ký, xác nhận sự có mặt hoặc làm thủ tục tại một địa điểm (sân bay, khách sạn…)",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Check out",
+        "rightAnchor": "these super simple",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Cụm động từ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Petter",
+          "text": "Do you have any suggestions for us, Ms Hoa?"
+        },
+        {
+          "label": "b",
+          "speaker": "Ms Hoa",
+          "text": "I'd recommend Trang An Scenic Landscape Complex."
+        },
+        {
+          "label": "c",
+          "speaker": "Ms Hoa",
+          "text": "We need to plan a field trip to a heritage site in Vietnam. So, where would you like to go?"
+        }
+      ],
+      "options": {
+        "A": "a – c – b",
+        "B": "c – b – a",
+        "C": "c – a – b",
+        "D": "b – c – a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.14,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Counter-urbanisation, the process of people migrating from urban areas to live in rural ones, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "which has become increasingly common in Vietnam in recent years",
+        "B": "having become increasingly common in Vietnam in recent years",
+        "C": "who has become increasingly common in Vietnam in recent years",
+        "D": "has become increasingly common in Vietnam in recent years"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... in rural ones, [ has become increasingly common in Vietnam in recent years ] . ...",
+      "explanationVi": "- Ta thấy câu đã có chủ ngữ chính ‘Counter-urbanisation’, do vậy, ta cần một động từ chính có chia thì.\n- Loại A và C vì sử dụng mệnh đề quan hệ. Loại B vì sử dụng phân từ hoàn thành.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "in rural ones,",
+        "blankSlot": "has become increasingly common in Vietnam in recent years",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "The word \"slender\" in paragraph 4 could be replaced by _______ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "slim",
+        "B": "overweight",
+        "C": "chubby",
+        "D": "plump"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc",
+      "explanationVi": "Từ ‘’ trong đoạn 4 có thể được thay thế bằng _________.\n- **A.** slim /slɪm/ (adj): mảnh mai, thon gọn\n- **B.** overweight /ˌəʊvəˈweɪt/ (adj): thừa cân, béo phì\n- **C.** chubby /ˈtʃʌbi/ (adj): mũm mĩm, phúng phính\n- **D.** plump /plʌmp/ (adj): đầy đặn, tròn trịa\n- slender /ˈslendə(r)/ (adj): mảnh mai, thon thả = slim",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "slim",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.73
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.92
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.1
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.9
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.08
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.61
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.17
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.96
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.51
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.44
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.14
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.99
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.64
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.71
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.39
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.54
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.81
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.21
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.72
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.06
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.8
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.51
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.68
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.31
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.99
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.52
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.54
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.73
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.36
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.08
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 3 does the following sentence best fit?\nIt is about humans paying more attention to negative things because that kept us alive in the past and this is reflected in the news we consume.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "[III]",
+        "C": "[I]",
+        "D": "[II]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất với vị trí nào trong đoạn 3?\n- **A.** (IV)\n- **B.** (III)\n- **C.** (I)\n- **D.** (II)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which option best paraphrases the underlined sentence in paragraph 5?\nCultural diversity and globalization have brought about increased exposure to different beauty standards (\"Cultural diversity and globalization have brought about increased exposure to different beauty standards.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Globalization and cultural diversity have made beauty standards the same everywhere.",
+        "B": "Cultural diversity is reducing, and people are now seeing fewer beauty standards than ever before.",
+        "C": "Globalization has caused people to lose interest in beauty standards from other cultures.",
+        "D": "People see more beauty ideas from different cultures because of cultural diversity and globalization."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào diễn đạt lại câu được gạch chân trong đoạn 5 một cách chính xác nhất?\n- **A.** Toàn cầu hóa và đa dạng văn hóa đã làm cho các tiêu chuẩn cái đẹp trở nên giống nhau ở mọi nơi. → Sai ở ‘the same everywhere’.\n- **B.** Đa dạng văn hóa đang giảm dần, và con người hiện đang nhìn thấy ít tiêu chuẩn cái đẹp hơn so với trước đây. → Sai ở ‘reducing’ và ‘fewer beauty standards than ever before’.\n- **C.** Toàn cầu hóa đã khiến con người mất đi sự quan tâm đến ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "People see more beauty ideas from different cultures because of cultural diversity and globalization.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Staying updated with the news is important, and the way we access news has changed, with an increase in negative news that can impact both mental and physical health, but we have the choice of how much and what type of news to consume.",
+        "B": "Staying informed about global events is vital and the way we access news has changed dramatically in recent decades, with constant negative content that can affect both our mental and physical health, causing stress, anxiety, and poor sleep.",
+        "C": "While the rise of negative news has been shown to affect mental health, staying informed is necessary for safety, but avoiding all news is impossible, and we must accept the consequences of constant exposure to disturbing content.",
+        "D": "The constant exposure to negative news affects both physical and mental health, but we are capable of controlling the amount or type of news we consume, allowing us to protect ourselves from its potential implications."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đúng nhất bài đọc?\n- **A.** Việc cập nhật tin tức là quan trọng, và cách chúng ta tiếp cận tin tức đã thay đổi, với sự gia tăng của tin tiêu cực có thể ảnh hưởng đến cả sức khỏe tinh thần lẫn thể chất; tuy nhiên, chúng ta có quyền lựa chọn mức độ và loại tin tức mình tiếp nhận.\n→ Đúng, tóm tắt đúng nhất bài đọc\n- **B.** Việc theo dõi các sự kiện toàn cầu là thiết yếu và cách tiếp cận tin tức đã thay đổi mạnh mẽ trong những thập kỷ g",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Staying updated with the news is important, and the way we access news has changed, with an increase in negative news that can impact both mental and physical health, but we have the choice of how much and what type of news to consume.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Negative news affects emotional health more than physical health.",
+        "B": "We have a tendency to follow the latest news on channels rather than newspapers.",
+        "C": "Individuals have the right to control the amount and type of news they choose to access.",
+        "D": "Staying updated with news is essential for all professional fields due to the current economy."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Suy luận",
+      "explanationVi": "Điều nào sau đây có thể được suy ra từ bài đọc?\n- **A.** Tin tức tiêu cực ảnh hưởng đến sức khỏe tinh thần nhiều hơn sức khỏe thể chất.\n- **B.** Con người có xu hướng theo dõi tin tức mới nhất qua truyền hình hơn là báo chí.\n- **C.** Mỗi cá nhân có quyền kiểm soát lượng và loại tin tức mà họ lựa chọn tiếp cận.\n- **D.** Việc cập nhật tin tức là cần thiết cho mọi lĩnh vực nghề nghiệp do tình hình kinh tế hiện nay.\n→ A sai vì bài đọc đề cập đến việc tin tức t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Individuals have the right to control the amount and type of news they choose to access.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "At first, many students are overwhelmed by the unfamiliar environment and the academic expectations."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Ultimately, they grow into self-reliant individuals, confidently managing their schedules and academic commitments."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, with time, most students cultivate effective study techniques that help them adapt."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Starting university is both exciting and challenging."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "For instance, balancing deadlines and responsibilities is quite tough."
+        }
+      ],
+      "options": {
+        "A": "b – a – d – e – c",
+        "B": "e – d – c – a – b",
+        "C": "d – a – e – c – b",
+        "D": "d – a – e – b – c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → a → e → c → b",
+        "rightAnchor": "Chốt ý (b): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "In many urban areas, people are adopting green rooftops and community gardens to improve air quality and provide local food sources."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Schools are incorporating environmental education into their curriculums, teaching students the importance of sustainability."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The Green Movement is transforming cities around the world."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "These efforts collectively contribute to creating healthier, more sustainable living environments."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Public transportation systems are being upgraded to be more energy-efficient, encouraging residents to reduce their car usage."
+        }
+      ],
+      "options": {
+        "A": "b – a – e – d – c",
+        "B": "c – d – e – b – a",
+        "C": "d – b – e – a – c",
+        "D": "c – a – e – b – d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → e → b → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Recent studies show that news causes stress, but only in specific situations and does not affect sleep.",
+        "B": "Bad news consumption negatively impacts both mental and physical health.",
+        "C": "More than half of Americans stated that the news triggers stress, often resulting in sleep disturbance.",
+        "D": "Watching terrible news causes stress and anxiety, but does not worsen people's moods or health."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đúng nhất nội dung đoạn 4?\n- **A.** Các nghiên cứu gần đây cho thấy tin tức gây căng thẳng, nhưng chỉ trong những tình huống cụ thể và không ảnh hưởng đến giấc ngủ.\n→ Sai ở ‘does not affect sleep’ (không ảnh hưởng đến giấc ngủ), đoạn 4 đề cập đến việc tin tức tiêu cực có thể dẫn đến việc ngủ kém\n- **B.** Việc tiếp nhận tin xấu ảnh hưởng tiêu cực đến cả sức khỏe tinh thần và thể chất.\n→ Đúng, tóm tắt đúng nhất nội dung đoạn 4\n- **C.*",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "Bad news consumption negatively impacts both mental and physical health.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In conclusion, counter-urbanisation is a new trend (22) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "comes with advantages and disadvantages",
+        "B": "that comes with advantages and disadvantages",
+        "C": "brings both advantages and disadvantages",
+        "D": "of which the advantages and disadvantages"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... a new trend [ that comes with advantages and disadvantages ] . ...",
+      "explanationVi": "- Ta thấy câu đã có chủ ngữ chính ‘counter-urbanisation’ và động từ chính ‘is’. Do vậy, ta có thể sử dụng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ.\n- Loại A và C vì sử dụng động từ có chia thì ‘comes’ và ‘brings’. Loại D vì mệnh đề quan hệ thiếu động từ.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.4,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a new trend",
+        "blankSlot": "that comes with advantages and disadvantages",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 16
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "strength",
+      "word": "strength",
+      "meaningVi": "thế mạnh"
+    },
+    {
+      "slug": "strong",
+      "word": "strong",
+      "meaningVi": "mạnh mẽ, vững chắc, khả quan"
+    },
+    {
+      "slug": "damage",
+      "word": "damage",
+      "meaningVi": "thiệt hại"
+    },
+    {
+      "slug": "common",
+      "word": "common",
+      "meaningVi": "phổ biến, chung (không gian chung, sở thích chung)"
+    },
+    {
+      "slug": "serious",
+      "word": "serious",
+      "meaningVi": "nghiêm trọng (bệnh, chấn thương, vấn đề), nghiêm túc"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "1ef438ccaf6f57c9991740fe8f31280f"
+}

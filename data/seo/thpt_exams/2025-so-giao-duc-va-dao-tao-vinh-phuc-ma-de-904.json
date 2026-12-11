@@ -1,0 +1,820 @@
+{
+  "priorityRank": 56,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-904",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-vinh-phuc-ma-de-904",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 904)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Sở GD Vĩnh Phúc (Mã đề 904) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 904) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "vinh-phuc",
+  "provinceName": "Vĩnh Phúc",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1095,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Future Transportation Systems"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "LEAFLET_CLOZE": 6,
+    "READING_10Q": 10,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 904) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1095 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Future Transportation Systems.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Lisa",
+          "text": "Hi, Anna! It’s been a while. You look fantastic!"
+        },
+        {
+          "label": "b",
+          "speaker": "Lisa",
+          "text": "Thanks! I’ve started jogging every morning and eating more vegetables."
+        },
+        {
+          "label": "c",
+          "speaker": "Anna",
+          "text": "Hi, Lisa! Thank you. You look great, too. Have you been doing something new lately?"
+        }
+      ],
+      "options": {
+        "A": "c-a-b",
+        "B": "b-c-a",
+        "C": "a-c-b",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Lisa: Hi, Anna! It’s been a while. You look fantastic!\nb. Lisa: Thanks! I’ve started jogging every morning and eating more vegetables.\nc. Anna: Hi, Lisa! Thank you. You look great, too. Have you been doing something new lately?\n- **A.** c-a-b\n- **B.** b-c-a\n- **C.** a-c-b\n- **D.** c-b-a\nDICH BAI\nLisa: Hi, Anna! It’s been a while. You look | Lisa: Chao Anna! Lâu rồi không gặp. Trông cậu fantastic! tuyét lam!\nAnna: Hi, Lisa! Thank you. You look great, too",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Lời chào mở đầu",
+        "blankSlot": "a → c → b",
+        "rightAnchor": "Chốt ý (b): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Have you considered (6) ________ in our futuristic transportation projects?",
+      "utterances": [],
+      "options": {
+        "A": "to invest",
+        "B": "to investing",
+        "C": "invested",
+        "D": "investing"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... Have you considered [ investing ] in our futuristic ...",
+      "explanationVi": "- **A.** to invest\n- **B.** to investing\n- **C.** invested\n- **D.** investing Giải thích:\nDICH BAI\nFUTURE TRANSPORTATION SYSTEMS NHUNG HE THONG GIAO THONG TUONG\nLAI\nHave you considered investing in our futuristic | Ban đã từng cân nhac đến việc dau tư vào các dự án transportation projects? As technology advances, | giao thông tương lai của chúng tôi chưa? Khi công eco-friendly transportation systems in cities are | nghệ tiến bộ, các hệ thông giao thông thâ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.02,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "Have you considered",
+        "blankSlot": "investing",
+        "rightAnchor": "in our futuristic",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a factor influencing modern career paths?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Globalization",
+        "B": "Automation",
+        "C": "Organizational policies",
+        "D": "The gig economy"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a factor influencing modern career paths?\n- **A.** Globalization\n- **B.** Automation\n- **C.** Organizational policies\n- **D.** The gig economy Giải thích:\nDICH BAI\nIn a world increasingly shaped by technological advancement, the concept of a “career path” has evolved dramatically. Traditionally, a career path was seen as a linear progression within a single industry or profession. Today, however, it is often nonli",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Globalization",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "culture, with (20) ________ of attractions to see and (21) ________ to experience.",
+      "utterances": [],
+      "options": {
+        "A": "pursuits",
+        "B": "destinations",
+        "C": "moments",
+        "D": "activities"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... to see and [ activities ] to experience. ...",
+      "explanationVi": "- **A.** pursuits\n- **B.** destinations\nKiến thức từ vựng:\n- pursuit /pa`sju:t/ (n): sự theo đuôi, mưu cầu\n- destination / destr' nerfn/ (n): điểm đến\n- moment /'maumant/ (n): khoảnh khắc\n- activity /œk trvett/ (n): hoạt đôn A +\n- **C.** moments\n- **D.** activities\nTạm địch:\nIt’s also rich in history and culture, with plenty of attractions to see and activities to experience. (Nơi day cũng giàu lịch sử và van hóa, với nhiều điểm tham quan đề khám phá và ho",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.11,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "to see and",
+        "blankSlot": "activities",
+        "rightAnchor": "to experience",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n“Over the years, people from different parts of the world have become more connected through various cultural exchanges.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "@",
+        "B": "[IV]",
+        "C": "qD",
+        "D": "[III]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n“Over the years, people from different parts of the world have become more connected through various cultural exchanges.”\n- **A.** @\n- **B.** (IV)\n- **C.** (I)\n- **D.** (I)\nDICH BAI\nCultural diversity has long been a defining trait of human societies, and in recent years, the world has\nwitnessed a significant surge ¡in cultural exchanges. Various factors, including globalization, migration, and tec",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "qD",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.87
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.83
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.72
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.6
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.1
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.14
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.52
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.36
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.61
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.72
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.89
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.64
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.04
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.67
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.55
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.07
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.12
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.7
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.56
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.2
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.59
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.77
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.09
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.98
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.59
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.68
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.28
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.12
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.77
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.54
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 30,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Migration and technology are major drivers of cultural exchange, enabling individuals to share",
+        "B": "People migrate primarily to escape conflict, and technology helps them maintain their original",
+        "C": "Technological advancements are the sole factor in increasing cultural exchange, without the need",
+        "D": "While migration promotes the blending of cultures, technology has no role to play in the facilitation of cultural exchange."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 2?\n- **A.** Migration and technology are major drivers of cultural exchange, enabling individuals to share and experience diverse cultures.\n- **B.** People migrate primarily to escape conflict, and technology helps them maintain their original cultural practices.\n- **C.** Technological advancements are the sole factor in increasing cultural exchange, without the need for migration.\n- **D.** While migration p",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.77,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Migration and technology are major drivers of cultural exchange, enabling individuals to share",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The more people are exposed to and experience other cultures, the less they value their own cultural identity.",
+        "B": "Migration and technology have made the world more interconnected, but they also pose challenges.",
+        "C": "Cultural exchange is only beneficial if it does not affect local traditions.",
+        "D": "Western culture is the primary cause of cultural clashes and misunderstandings globally."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** The more people are exposed to and experience other cultures, the less they value their own cultural identity.\n- **B.** Migration and technology have made the world more interconnected, but they also pose\nchallenges.\n- **C.** Cultural exchange is only beneficial if it does not affect local traditions.\n- **D.** Western culture is the primary cause of cultural clashes and misunderstandings glo",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Migration and technology have made the world more interconnected, but they also pose challenges.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nYounger generations, particularly millennials and Gen Z. increasingly prioritize roles that align with their values and contribute to societal or environmental change. (\"increasingly prioritize roles that align with their values and contribute to societal or environmental change.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Millennials and Gen Z prioritize societal and environmental change over job opportunities.",
+        "B": "Younger generations focus more on jobs with better contribution to societal or environmental change than on roles that are suitable with their values.",
+        "C": "Younger generations prefer jobs that match their principles and have a positive impact on society",
+        "D": "Younger generations avoid roles that do not offer societal or environmental benefits."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nYounger generations, particularly millennials and Gen Z. increasingly prioritize roles that align sith their val i it ictal : Lol /\n- **A.** Millennials and Gen Z prioritize societal and environmental change over job opportunities.\n- **B.** Younger generations focus more on jobs with better contribution to societal or environmental\nchange than on roles that are suitable with th",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Younger generations prefer jobs that match their principles and have a positive impact on society",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Technology and migration are the main drivers of cultural clashes, undermining the benefits of cultural diversity.",
+        "B": "Migration and technology boost cultural exchange but can erode traditions and increase tensions.",
+        "C": "Cultural exchange, driven by migration and technology, not only offers benefits but also presents challenges to maintaining cultural identities.",
+        "D": "Global cultural exchange offers opportunities to promote understanding, but it requires careful management to avoid social conflicts."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Technology and migration are the main drivers of cultural clashes, undermining the benefits of cultural diversity.\n- **B.** Migration and technology boost cultural exchange but can erode traditions and increase tensions.\n- **C.** Cultural exchange, driven by migration and technology, not only offers benefits but also presents challenges to maintaining cultural identities.\n- **D.** Global cultural",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Cultural exchange, driven by migration and technology, not only offers benefits but also presents challenges to maintaining cultural identities.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 4,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, despite these challenges, many young individuals remain hopeful and are actively seeking out networking opportunities to enhance their prospects."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Many young people in Vietnam are experiencing significant difficulties in finding suitable employment."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This struggle is exacerbated by a lack of internships and practical experience, which many companies prioritize when hiring."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Moreover, the mismatch between their qualifications and the demands of employers further complicates their job search."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The competitive job market, especially in urban areas, has made it increasingly challenging for recent graduates to secure positions."
+        }
+      ],
+      "options": {
+        "A": "e-b-d-c-a",
+        "B": "b-e-d-c-a",
+        "C": "b-c-a-e-d",
+        "D": "c-e-a-d-b"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, despite these challenges, many young individuals remain hopeful and are actively seeking\nout networking opportunities to enhance their prospects.\nb. Many young people in Vietnam are experiencing significant difficulties in finding suitable\nemployment.\nc. This struggle is exacerbated by a lack of internships and practical experience, which many\ncompanies prioritize when hiring.\nd. Moreover, the mismatch between their qualifications and the deman",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → d → c → a",
+        "rightAnchor": "Chốt ý (a): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nDespite these impediments, cultural exchange remains an invaluable mechanism for fostering mutual comprehension and respect among diverse communities. (\"Despite these impediments, cultural exchange remains an invaluable mechanism for fostering\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cultural exchange is difficult but necessary for creating lasting connections between diverse",
+        "B": "Cultural exchange is important because it helps us learn about other communities, regardless of the obstacles it faces.",
+        "C": "Because of its challenges, cultural exchange is not an effective means of fostering understanding and respect between different communities.",
+        "D": "Cultural exchange, despit"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nDespite these impediments, cultural exchange remains an invaluable mechanism for fostering\n- **A.** Cultural exchange is diffi ut put necessary for creating lasting connections between diverse\ncommunities.\n- **B.** Cultural exchange is important because it helps us learn about other communities, regardless of the obstacles it faces.\n- **C.** Because of its challenges, cultural ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Cultural exchange, despit",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "existence to space technology.\nshape modern society.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Discoveries made through space exploration fuel curiosity and inspire future generations to pursue careers in science and engineering."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Additionally, space exploration often leads to advancements in technology, which eventually find applications in daily life."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "As a result, everyday devices like GPS systems, weather satellites, and satellite television owe their"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Such technology has greatly improved life on Earth, offering solutions to global challenges like communication, navigation, and climate monitoring."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The benefits of space research extend beyond the cosmos, providing us with essential tools that"
+        }
+      ],
+      "options": {
+        "A": "d-a-e-b-c",
+        "B": "b-d-e-a-c",
+        "C": "e-a-b-c-d",
+        "D": "e-c-a-d-b"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Discoveries made through space exploration fuel curiosity and inspire future generations to pursue\ncareers in science and engineering.\nb. Additionally, space exploration often leads to advancements in technology, which eventually find applications in daily life.\nc. As a result, everyday devices like GPS systems, weather satellites, and satellite television owe their\nexistence to space technology.\nd. Such technology has greatly improved life on Earth, of",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.1,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → a → b → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer highlight the adaptability required in modern career\npaths?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 3",
+        "C": "Paragraph 1",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer highlight the adaptability required in modern career\npaths?\n- **A.** Paragraph 4\n- **B.** Paragraph 3\n- **C.** Paragraph 1\n- **D.** Paragraph 2 Tác giả nhân mạnh khả năng thích ứng cân thiết trong các con đường sự nghiệp hiện đại ở đoạn văn nào?\n- **A.** Đoạn 4\n- **B.** Đoạn 3\n- **C.** Doan 1\n- **D.** Doan 2 Tác giả nhấn mạnh khả năng thích ứng cân thiết trong các con đường sự nghiệp hiện đại ở đoạn 2.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 904) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "development",
+      "word": "development",
+      "meaningVi": "sự phát triển"
+    },
+    {
+      "slug": "reduction",
+      "word": "reduction",
+      "meaningVi": "sự cắt giảm, sự thu nhỏ"
+    },
+    {
+      "slug": "temporary",
+      "word": "temporary",
+      "meaningVi": "tạm thời"
+    },
+    {
+      "slug": "loyal",
+      "word": "loyal",
+      "meaningVi": "trung thành, gắn bó lâu dài"
+    },
+    {
+      "slug": "long-term",
+      "word": "long-term",
+      "meaningVi": "dài hạn, lâu dài"
+    },
+    {
+      "slug": "destination",
+      "word": "destination",
+      "meaningVi": "điểm đến, nơi đến"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "bf9d999b3c1e4090163cb1b25a4d92ce"
+}

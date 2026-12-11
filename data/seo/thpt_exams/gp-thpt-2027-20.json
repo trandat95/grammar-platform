@@ -1,0 +1,792 @@
+{
+  "priorityRank": 33,
+  "seoSlug": "gp-thpt-2027-20",
+  "examSlug": "gp-thpt-2027-20",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 20 (Vận dụng cao 8.5–10.0)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 20 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 20 (Vận dụng cao 8.5–10.0) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1192,
+  "targetBand": "Tinh hoa 8.5–10.0",
+  "readingThemes": [
+    "Future Of The Humanities International Conference 2027",
+    "Research Integrity Checklist: Safeguarding Scientific Rigor",
+    "Nuclear Fusion Breakthroughs: From Ignition To The Power Grid",
+    "Cultural Homogenization And The Paradox Of Global Connectivity"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 20 (Vận dụng cao 8.5–10.0) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1192 từ, dải điểm mục tiêu Tinh hoa 8.5–10.0), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Future Of The Humanities International Conference 2027 & Research Integrity Checklist: Safeguarding Scientific Rigor.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Hosted in Hanoi, the Future of the Humanities Conference brings together philosophers, digital archivists, and literary scholars (1) ________ how humanistic thinking can guide emerging technologies responsibly.",
+      "utterances": [],
+      "options": {
+        "A": "exploring",
+        "B": "explored",
+        "C": "are exploring",
+        "D": "which explored"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Rút gọn mệnh đề quan hệ chủ động",
+      "explanationVi": "Câu đã có động từ chính `brings together`, chỗ trống bổ nghĩa cho `philosophers, digital archivists, and literary scholars` mang nghĩa chủ động (những người khám phá cách tư duy nhân văn định hướng công nghệ) → rút gọn `who explore` thành hiện tại phân từ **exploring**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.72,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and literary scholars",
+        "blankSlot": "exploring",
+        "rightAnchor": "how humanistic thinking",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Pre-register primary hypotheses: Document your analytical plan before collecting (7) ________ experimental observations so that unexpected correlations are not retroactively framed as predictions.",
+      "utterances": [],
+      "options": {
+        "A": "much",
+        "B": "every",
+        "C": "numerous",
+        "D": "a little"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Danh từ phía sau là `experimental observations` (đếm được số nhiều) → chọn **numerous** (nhiều). `much` và `a little` đi với danh từ không đếm được; `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.42,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "plan before collecting",
+        "blankSlot": "numerous",
+        "rightAnchor": "experimental observations so",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Sofia",
+          "text": "I did—achieving net energy gain inside the plasma chamber is a genuine scientific milestone, though commercial grid power is still decades away."
+        },
+        {
+          "label": "b",
+          "speaker": "Tuan",
+          "text": "Did you read about the latest magnetic-confinement fusion ignition test reported in Nature this morning, Sofia?"
+        },
+        {
+          "label": "c",
+          "speaker": "Tuan",
+          "text": "True—solving continuous tritium breeding and neutron-resistant reactor walls remains just as formidable as igniting the plasma itself."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "b-c-a",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Tuấn hỏi Sofia đã đọc tin về thử nghiệm kích hoạt nhiệt hạch trên tạp chí Nature sáng nay chưa → (a) Sofia xác nhận đã đọc và nhận định đó là cột mốc khoa học dù điện lưới thương mại còn cách nhiều thập kỷ → (c) Tuấn đồng tình (`True`) và bổ sung thách thức về tái tạo triti và vật liệu tường lò chịu nơtron. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Unlike conventional nuclear fission, which splits heavy uranium atoms and leaves behind long-lived radioactive waste, nuclear fusion merges light hydrogen isotopes to release immense heat—a process (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "that is widely heralded as virtually carbon-free and meltdown-proof",
+        "B": "heralding widely as virtually carbon-free and meltdown-proof",
+        "C": "which heralded widely as virtually carbon-free and meltdown-proof",
+        "D": "having heralded widely as virtually carbon-free and meltdown-proof"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ bị động",
+      "explanationVi": "Chỗ trống bổ nghĩa cho `a process` mang nghĩa bị động (một tiến trình **được ca ngợi rộng rãi** là hầu như không phát thải carbon và chống tan chảy lõi) → dùng **that is widely heralded as virtually carbon-free and meltdown-proof**. B, C, D đều dùng dạng chủ động (sai nghĩa).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.99,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "immense heat—a process",
+        "blankSlot": "that is widely heralded as virtually carbon-free and meltdown-proof",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a recurring feature of gentrified commercial districts worldwide?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "exposed brick walls",
+        "B": "minimalist typography",
+        "C": "curated ambient playlists",
+        "D": "traditional open-air markets"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê các đặc điểm quen thuộc ở khu thương mại chỉnh trang: `exposed brick walls` (A), `minimalist typography` (B), `curated ambient playlists` (C), `Scandinavian-inspired coffee bars`. `traditional open-air markets` (D) không được đề cập.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "traditional open-air markets",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.72
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.67
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.72
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.42
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.32
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.61
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.98
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.32
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.67
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.82
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.01
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.78
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.76
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.99
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.91
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.45
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.54
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.92
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.73
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.08
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.73
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.4
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.84
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.32
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.39
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.99
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.07
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.75
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.95
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.55
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.31
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.87
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.34
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Taken together, these subtle shifts compel us to examine whether efficiency is quietly hollowing out our capacity for self-governance.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn mở đầu bằng `Taken together, these subtle shifts compel us to examine...` nhằm tổng kết câu hỏi triết học nền tảng về quyền tự chủ (`human agency`) vừa được đặt ra ở câu ngay trước **[IV]**, đóng vai trò câu chuyển khép lại đoạn mở bài.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.99,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Sustaining plasma hotter than the solar core while shielding reactor walls from relentless neutron bombardment demands exotic materials, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "that drives construction costs and maintenance complexity to extraordinary levels",
+        "B": "drove construction costs and maintenance complexity to extraordinary levels",
+        "C": "who drives construction costs and maintenance complexity to extraordinary levels",
+        "D": "which drives construction costs and maintenance complexity to extraordinary levels"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng đại từ quan hệ **which** để thay cho toàn bộ yêu cầu vật liệu đặc chủng ở mệnh đề trước (điều này đẩy chi phí xây dựng và độ phức tạp bảo trì lên mức phi thường). Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.91,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "demands exotic materials,",
+        "blankSlot": "which drives construction costs and maintenance complexity to extraordinary levels",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 2 (\"Unlike earlier waves of cultural standardization driven by colonial administration or state broadcasting, today's homogenization operates largely through voluntary convenience and recommendation engines.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Modern cultural standardization is enforced primarily by colonial governments and state-owned television networks.",
+        "B": "Recommendation engines have completely eliminated voluntary consumer convenience in global retail markets.",
+        "C": "Earlier historical eras experienced far stronger algorithmic homogenization than contemporary metropolitan cities.",
+        "D": "Whereas past cultural uniformity was imposed by imperial governance or public broadcasters, contemporary convergence spreads mainly via consumer convenience and algorithmic curation."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Unlike earlier waves of cultural standardization driven by colonial administration or state broadcasting` = `Whereas past cultural uniformity was imposed by imperial governance or public broadcasters`; `voluntary convenience and recommendation engines` = `consumer convenience and algorithmic curation` → **D**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Whereas past cultural uniformity was imposed by imperial governance or public broadcasters, contemporary convergence spreads mainly via consumer convenience and algorithmic curation.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Yet critics observe that global streaming platforms and multinational architectural franchises increasingly replicate identical cafes, playlists, and visual trends from Tokyo to Lisbon."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Proponents of cultural globalization once predicted that instant digital connectivity would usher in an unprecedented renaissance of local artistic expression."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This creeping convergence, known as cultural homogenization, does not usually erase local traditions through overt prohibition, but rather crowds them out through economies of scale."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Still, anthropologists point out that local communities are rarely passive recipients; instead, they routinely remix global formats with indigenous idioms to forge vibrant hybrid forms."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Understanding contemporary culture therefore requires holding both realities in view: the real pressure toward uniformity and the persistent resilience of local reinvention."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-c-a-d-e",
+        "C": "b-a-c-d-e",
+        "D": "b-a-d-c-e"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Nêu kỳ vọng trước đây của người ủng hộ toàn cầu hóa văn hóa về thời kỳ phục hưng nghệ thuật địa phương → (a) \"Yet critics observe...\" chỉ ra thực tế nền tảng phát trực tuyến và chuỗi kiến trúc lặp lại khuôn mẫu giống hệt nhau → (c) Định nghĩa hiện tượng này (`This creeping convergence`) là đồng nhất hóa văn hóa → (d) \"Still, anthropologists point out...\" phản biện rằng cộng đồng địa phương vẫn sáng tạo lai ghép năng động → (e) \"Understanding contempora",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "When automated systems absorb routine scheduling, navigation, and diagnostic triage, citizens gain undeniable convenience and speed."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Over time, however, surrendering incremental judgment calls to opaque optimization engines can dull the civic muscles required for independent deliberation."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Preserving human agency in automated societies therefore demands designing interfaces that explain uncertainty, invite contestation, and keep consequential trade-offs visibly in human hands."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Scholars describe this subtle erosion as \"automation complacency,\" a state in which human operators rubber-stamp machine outputs even when contextual red flags appear."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Ultimately, the measure of a humane technological order is not how effortlessly machines decide for us, but how thoughtfully they expand our capacity to decide for ourselves."
+        }
+      ],
+      "options": {
+        "A": "b-a-d-c-e",
+        "B": "a-b-d-c-e",
+        "C": "a-d-b-c-e",
+        "D": "a-b-c-d-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn nghị luận công nghệ",
+      "explanationVi": "(a) Mở đầu với lợi ích tiện lợi và tốc độ khi hệ thống tự động đảm nhiệm việc thường nhật → (b) \"Over time, however...\" cảnh báo việc giao phó dần quyền phán đoán làm cùn mòn năng lực cân nhắc độc lập → (d) Giới thiệu khái niệm học thuật `automation complacency` mô tả sự xói mòn tinh vi này → (c) \"Preserving human agency... therefore...\" nêu yêu cầu thiết kế giao diện giải thích độ bất định và cho phép phản biện → (e) \"Ultimately...\" câu kết khẳng định thư",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận công nghệ"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"In an automated century, preserving freedom will depend less on whether machines can think than on whether human institutions preserve meaningful spaces in which people must still think, argue, and decide together.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In an age of automation, safeguarding liberty hinges not primarily on machine intelligence, but on maintaining civic institutions that require people to reason, debate, and make collective choices.",
+        "B": "Human freedom in the twenty-first century will only survive if engineers prevent machines from developing any form of computational intelligence.",
+        "C": "Meaningful civic debate becomes unnecessary once human institutions transfer collective decision-making to intelligent machines.",
+        "D": "Preserving freedom requires abolishing all automated systems so that citizens can argue about every routine daily task."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`preserving freedom will depend less on whether machines can think` = `safeguarding liberty hinges not primarily on machine intelligence`; `whether human institutions preserve meaningful spaces in which people must still think, argue, and decide together` = `maintaining civic institutions that require people to reason, debate, and make collective choices` → **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "In an age of automation, safeguarding liberty hinges not primarily on machine intelligence, but on maintaining civic institutions that require people to reason, debate, and make collective choices.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Human intuition consistently achieves higher statistical accuracy than predictive software on every complex forecasting task.",
+        "B": "Clinicians and urban planners should rely solely on predictive algorithms to resolve ethical trade-offs objectively.",
+        "C": "Fatigue and prejudice prove that democratic deliberation should be replaced by calibrated computational optimization.",
+        "D": "While automated models can surpass human intuition in predictive accuracy, public choices involving competing moral values require transparent human deliberation and democratic accountability to be legitimate."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 3 thừa nhận mô hình hiệu chỉnh tốt vượt trội trực giác con người về độ chính xác dự báo, nhưng nhấn mạnh tính chính danh của các quyết định công mang giá trị đạo đức phải đến từ sự cân nhắc minh bạch của con người và trách nhiệm giải trình dân chủ → **D**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "While automated models can surpass human intuition in predictive accuracy, public choices involving competing moral values require transparent human deliberation and democratic accountability to be legitimate.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "By funding modular pilot reactors alongside aggressive deployment of existing renewables, (21) ________.",
+      "utterances": [],
+      "options": {
+        "A": "commercial fusion reactors will automatically halve global electricity prices next year",
+        "B": "governments can hedge against future baseload demand without stalling current emissions cuts",
+        "C": "high-temperature magnets have eliminated the need for wind and solar farms",
+        "D": "neutron bombardment has ceased to degrade metallic reactor chambers"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+      "explanationVi": "Chủ thể thực hiện hành động `funding modular pilot reactors alongside aggressive deployment of existing renewables` (tài trợ lò phản ứng thí điểm mô-đun song song với triển khai mạnh năng lượng tái tạo sẵn có) phải là **governments** (các chính phủ) → chọn **B**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "of existing renewables,",
+        "blankSlot": "governments can hedge against future baseload demand without stalling current emissions cuts",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 20 (Vận dụng cao 8.5–10.0) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Tinh hoa 8.5–10.0/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "df8e8e6161cb2a2bbf7865db05d60a3b"
+}

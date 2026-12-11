@@ -1,0 +1,785 @@
+{
+  "priorityRank": 41,
+  "seoSlug": "2025-cum-lien-truong-thpt-nam-dan-thai-hoa-nghe-an",
+  "examSlug": "2025_cum-lien-truong-thpt-nam-dan-thai-hoa-nghe-an",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Nam Đàn - Thái Hòa (Nghệ An)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm liên THPT Nam Đàn - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Nam Đàn - Thái Hòa (Nghệ An) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 874,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Humanoid Robots",
+    "Endangered Languages",
+    "The Urban Shift"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Nam Đàn - Thái Hòa (Nghệ An) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~874 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Humanoid Robots & Endangered Languages.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "At EcoSolutions, we provide innovative products and services to help you reduce your (1) ________ on the environment.",
+      "utterances": [],
+      "options": {
+        "A": "depend",
+        "B": "dependable",
+        "C": "dependence",
+        "D": "depending"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... you reduce your [ dependence ] on the environment. ...",
+      "explanationVi": "- **A.** depend\n- **B.** dependable C. dependence D. depending\nDICH BAI\nJoin the Green Revolution! Hãy cùng tham gia vào Cuộc Cách Mang\nAre you looking for ways to live a more | Xanh!\nsustainable life? At EcoSolutions, we provide | Bạn đang tim kiếm những cách để sông bên vững\ninnovative products and services to help you reduce your dependence on home\nFrom eco-friendly\nhơn? Tại EcoSolutions, chúng tôi cung cấp các sản phẩm và dich vụ tiên tiến đề giúp bạn ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.91,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "you reduce your",
+        "blankSlot": "dependence",
+        "rightAnchor": "on the environment",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Come and (7) ________ us for an exciting",
+      "utterances": [],
+      "options": {
+        "A": "take part in",
+        "B": "involve",
+        "C": "participate",
+        "D": "join"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... Come and [ join ] us for an ...",
+      "explanationVi": "- **A.** take part in\n- **B.** involve\n- **C.** participate\n- **D.** join\nDICH BAI\nJoin Our Cooking Classes!\nDo you love cooking and want to learn new skills?\nCome and join us for an exciting experience in the kitchen.\nWe offer some courses for beginners and advanced cooks. Whether you want to learn the basics or dishes,\nprofessional chefs is here to help.\nmaster international our team of\nClasses are held every Saturday at our studio.\nEach class lasts 3 ho",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 6.77,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "Come and",
+        "blankSlot": "join",
+        "rightAnchor": "us for an",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "education and healthcare",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Rapid growth can lead to a lack of affordable housing and overcrowded public spaces"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "More people are moving to cities in search of better job opportunities and access to services like"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "While cities offer many advantages, they also face challenges such as traffic congestion and pollution"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "To manage urbanisation effectively, governments must invest in sustainable infrastructure"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Urbanisation has become a major trend in the modem world"
+        },
+        {
+          "label": "f",
+          "speaker": "",
+          "text": "With proper planning, cities can become better places for people to live and work"
+        }
+      ],
+      "options": {
+        "A": "e-c-b-a-d-f",
+        "B": "e-b-c-a-d-f",
+        "C": "e-a-b-c-f-d",
+        "D": "e-d-b-a-c-f"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Rapid growth can lead to a lack of affordable housing and overcrowded public spaces\nb. More people are moving to cities in search of better job opportunities and access to services like\neducation and healthcare\nc. While cities offer many advantages, they also face challenges such as traffic congestion and pollution\nd. To manage urbanisation effectively, governments must invest in sustainable infrastructure\ne. Urbanisation has become a major trend in the",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → b → c → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "International organizations, (18) ________ , bring countries together to solve shared problems.",
+      "utterances": [],
+      "options": {
+        "A": "which play a vital role in global cooperation",
+        "B": "played a vital role in global ation",
+        "C": "play a vital role in global e opatit +",
+        "D": "that play a vital role in global cooperation"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... International organizations, [ which play a vital role in global cooperation ] , bring countries ...",
+      "explanationVi": "- **A.** which play a vital role in global cooperation\n- **B.** played a vital role in global cooperation\n- **C.** play a vital role in global cooperation\n- **D.** that play a vital role in global cooperation",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.79,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "International organizations,",
+        "blankSlot": "which play a vital role in global cooperation",
+        "rightAnchor": ", bring countries",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a focus of international organizations in the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Promoting peace and security",
+        "B": "Establishing trade agreements between nations",
+        "C": "Reducing poverty in developing countries",
+        "D": "Providing medical care and vaccines"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT das a focus of international organizations in the passage?\n- **A.** Promoting peace and security,\n- **B.** Establishing trade agreements between nations\n- **C.** Reducing poverty in developing countries\n- **D.** Providing medical care and vaccines\nDICH BAI\nInternational Organizations\nInternational organizations are groups that work different countries to address global\nproblems. One well-known example is the United Nations (UN",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Establishing trade agreements between nations",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.86
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.95
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.77
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.61
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.77
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.98
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.38
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.42
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.19
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.54
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.95
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.79
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.01
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.89
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.3
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.44
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.34
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.93
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.33
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.85
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.45
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.05
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.9
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.9
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.78
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.45
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.76
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.53
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.05
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in this passa) the following sentence best fit\n“These strategies can significantly improve water availability in stressed regions.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[III]",
+        "B": "(@)",
+        "C": "(V)",
+        "D": "[II]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in this passage does the following sentence best fit\n“These strategies can significantly improve water availability in stressed regions.”\n- **A.** (III)\n- **B.** ()\nC.(V)\nD.(T)\nCâu sau đây phù hợp nhất ở đâu trong đoạn văn này?\n“Những chiến lược này có thé cải thiện đáng kế tinh trạng thiêu nước ở những vùng khó khan.”\n- **A.** (IID)\n- **B.** (I)\nc. (IV)\n- **D.** (ID)\nVi tri (IV) phù hợp nhất vì ý 1ié tụ trọng của các thiết bị tiệt kiệm nữớaavà\nthảo ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "(V)",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "a- This diversity allows individuals to learn and appreciate cultures beyond their own b- However, living in a multicultural society also requires tolerance and open-mindedness. c- Living in a multicultural world is both exciting and enriching d- For example, festivals like Diwali, Chinese New Year, and Thanksgiving are celebrated globally, promoting mutual understanding\ne- People from different backgrounds bring unique traditions, languages, and cuisines f- By respecting each other's differences, we can build harmonious communities where everyone feels valued and included",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "c-e-a-d-b-f",
+        "B": "a-b-c-d-e-f",
+        "C": "c-b-e-a-d-f",
+        "D": "e-c-f-d-a-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a- This diversity allows individuals to learn and appreciate cultures beyond their own\nb- However, living in a multicultural society also requires tolerance and open-mindedness.\nc- Living in a multicultural world is both exciting and enriching\nd- For example, festivals like Diwali, Chinese New Year, and Thanksgiving are celebrated globally,\npromoting mutual understanding\ne- People from different backgrounds bring unique traditions, languages, and cuisines\n",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → e → a → d → b",
+        "rightAnchor": "Chốt ý (b): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Governments should focus solely on technology to solve water issues.",
+        "B": "Water conservation is primarily a government responsibility, not individual.",
+        "C": "The role of each individual in protecting water resources is very important.",
+        "D": "Both the government and each individual have a role to play in protecting water resources."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Governments should focus solely on technology to solve water issues.\n- **B.** Water conservation is primarily a government responsibility, not individual.\n- **C.** The role of each individual in protecting water resources is very important.\n- **D.** Both the government and each individual have a role to play in protecting water resources.\nCâu nào sau đây tóm tat tốt nhất vay lạ\n- **A.** Chính phủ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.9,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Both the government and each individual have a role to play in protecting water resources.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________ , such organizations",
+      "utterances": [],
+      "options": {
+        "A": "To have worked tirelessly",
+        "B": "Having been worked tirelessly",
+        "C": "Having worked tirelessly",
+        "D": "Worked tirelessly"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... [ Having worked tirelessly ] , such organizations ...",
+      "explanationVi": "- **A.** To have worked tirelessly\n- **B.** Having been worked tirelessly\n- **C.** Having worked tirelessly\n- **D.** Worked tirelessly\nVi trong câu đã có mệnh đề chính: ‘such organizations have improved the lives of millions.’, nên vị trí can điển một cụm phân từ để bd nghĩa cho chủ ngữ ‘international organizations’ hoặc một mệnh đề phụ.\n- **A.** Sai vi dùng ‘to have worked tirelessly, chỉ mục dich làm việc không ngừng nghi.\n- **B.** Sai vì dùng bị động ‘h",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.89,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Having worked tirelessly",
+        "rightAnchor": ", such organizations",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Governments play an important role in protecting polluted water sources.",
+        "B": "Water conservation measures need to be widely applied to create an impact.",
+        "C": "Applying technology can solve all problems of water shortage.",
+        "D": "Climate change is an important factor that affects water resources globally."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Governments play an important role in protecting polluted water sources.\n- **B.** Water conservation measures need to be widely applied to create an impact.\n- **C.** Applying technology can solve all problems of water shortage.\n- **D.** Climate change is an important factor that affects water resources globally.\nCó thé suy ra điều nào sau đây từ đoan van?\n- **A.** Chính phủ đóng vai trò quan",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Climate change is an important factor that affects water resources globally.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Immediate action is needed to address the growing water shortage crisis.",
+        "B": "The impact of water shortage due to climate change on human life and agricultural development.",
+        "C": "The importance of water conservation to combat the growing water shortage caused by increased",
+        "D": "Water shortage is a major problem that requires immediate government action."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Immediate action is needed to address the growing water shortage crisis.\n- **B.** The impact of water shortage due to climate change on human life and agricultural development.\n- **C.** The importance of water conservation to combat the growing water shortage caused by increased demand and climate change.\n- **D.** Water shortage is a major problem that requires immediate government action.\nCâu nà",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The importance of water conservation to combat the growing water shortage caused by increased",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined part in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Individuals should consider water conservation a secondary concern when addressing this",
+        "B": "Society needs to focus on water conservation to effectively address the growing water shortage",
+        "C": "People can manage the crisis without prioritizing water conservation.",
+        "D": "Water conservation is not an urgent issue for people facing this crisis."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined part in paragraph 3?\n- **A.** Individuals should consider water conservation a secondary concern when addressing this\nproblem.\n- **B.** Society needs to focus on water conservation to effectively address the growing water shortage\nproblem.\n- **C.** People can manage the crisis without prioritizing water conservation.\n- **D.** Water conservation is not an urgent issue for people facing this crisis.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Society needs to focus on water conservation to effectively address the growing water shortage",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The WHO takes many actions to improve global health.",
+        "B": "The WHO focuses only on fighting diseases.",
+        "C": "The WHO does not focus on health issues.",
+        "D": "The WHO helps countries create their own vaccines."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n- **A.** The WHO takes many actions to improve global health.\n- **B.** The WHO focuses only on fighting diseases.\n- **C.** The WHO does not focus on health issues.\n- **D.** The WHO helps countries create their own vaccines.\nCâu nào sau đây diễn giải tốt nhất câu được gạch chân trong đoạn 12\n- **A.** WHO thực hiện nhiều hành đông đề cải thiện sức khỏe toàn câu. (A đúng với nghĩa",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.45,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The WHO takes many actions to improve global health.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Nam Đàn - Thái Hòa (Nghệ An) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 7
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "dependable",
+      "word": "dependable",
+      "meaningVi": "đáng tin cậy"
+    },
+    {
+      "slug": "confident",
+      "word": "confident",
+      "meaningVi": "tự tin"
+    },
+    {
+      "slug": "confidential",
+      "word": "confidential",
+      "meaningVi": "tuyệt mật, bảo mật, kín"
+    },
+    {
+      "slug": "security",
+      "word": "security",
+      "meaningVi": "an ninh"
+    },
+    {
+      "slug": "prevent",
+      "word": "prevent",
+      "meaningVi": "ngăn ngừa, phòng chống (bệnh tật, tai nạn - đi với from)"
+    },
+    {
+      "slug": "ignore",
+      "word": "ignore",
+      "meaningVi": "bỏ qua, phớt lờ"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "7b34e2340775cd031eb5d814e0b3e095"
+}

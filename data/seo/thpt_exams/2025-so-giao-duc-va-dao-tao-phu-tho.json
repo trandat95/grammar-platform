@@ -1,0 +1,807 @@
+{
+  "priorityRank": 50,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-phu-tho",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-phu-tho",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Phú Thọ",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 Sở GD Phú Thọ (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Phú Thọ chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "phu-tho",
+  "provinceName": "Phú Thọ",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1171,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Go Green, Build The Future!",
+    "Why Should We Support Charity?",
+    "New Ways Of Learning",
+    "Green Living"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Phú Thọ được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1171 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Go Green, Build The Future! & Why Should We Support Charity?.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(1) ________ to protect our planet.",
+      "utterances": [],
+      "options": {
+        "A": "which designed",
+        "B": "designing",
+        "C": "was designed",
+        "D": "designed"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... [ designed ] to protect our ...",
+      "explanationVi": "A which designed\n- **B.** designing\n- **C.** was designed\n- **D.** designed\nDICH BAI\nGO GREEN, BUILD THE FUTURE!\nJoin us in creating a cleaner, greener world with “ Earth Alliance”, a sustainable initiative designed to protect our planet. We're dedicated to reducing waste, conserving energy, and promoting eco-friendly solutions that make a\nreal impact.\nSONG XANH, XAY DUNG TUONG LAI!\nHãy cùng chúng tôi tao nên một thế giới sạch hơn, xanh hơn với “Liên minh ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.34,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "designed",
+        "rightAnchor": "to protect our",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Helping those in need is (7) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "deliberate",
+        "B": "accessible",
+        "C": "rewarding",
+        "D": "ambitious"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... in need is [ rewarding ] . ...",
+      "explanationVi": "- **A.** deliberate\n- **B.** accessible\n- **C.** rewarding\n- **D.** ambitious\nDICH BAI\nWHY SHOULD WE _ SUPPORT TAI SAO CHUNG TA NEN HO TRO TU\nCHARITY? THIEN?\nTogether, even small acts can lead to Cùng nhau, ngay cả những hành động nhỏ\nmeaningful change!\nReasons:\nHelping those in need is rewarding, but there's more to it. Every day, many people struggle with issues like poverty or lack of resources. By supporting charities, you can build empathy and be part",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 6.87,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "in need is",
+        "blankSlot": "rewarding",
+        "rightAnchor": ". but there's",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "©\nC>\nmore than a day.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Salesperson",
+          "text": "Sure! This model has a great camera, a fast processor, and a very reasonable price."
+        },
+        {
+          "label": "b",
+          "speaker": "Salesperson",
+          "text": "We have some excellent models with high-resolution cameras and batteries that last"
+        },
+        {
+          "label": "c",
+          "speaker": "Alex",
+          "text": "That sounds great! Can you recommend a phone that is not too expensive but works well?"
+        },
+        {
+          "label": "d",
+          "speaker": "Alex",
+          "text": "Excuse me. I'm looking for a new smartphone with a good camera and long battery life."
+        },
+        {
+          "label": "e",
+          "speaker": "Alex",
+          "text": "Perfect! Ill take it, but can you also help me transfer my data?"
+        }
+      ],
+      "options": {
+        "A": "d-b-a-e-c",
+        "B": "b-d-e-c-a",
+        "C": "b-c-a-e-d",
+        "D": "d-b-c-a-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Salesperson: Sure! This model has a great camera, a fast processor, and a very reasonable price.\nb. Salesperson: We have some excellent models with high-resolution cameras and batteries that last\nmore than a day.\nc. Alex: That sounds great! Can you recommend a phone that is not too expensive but works well?\nd. Alex: Excuse me. I'm looking for a new smartphone with a good camera and long battery life.\ne. Alex: Perfect! I'1l take it, but can you also help",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.97,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Lời chào mở đầu",
+        "blankSlot": "d → b → c → a → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Varied and interactive methods that make studying more engaging and accessible (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "that have been introduced by technology recently",
+        "B": "having have been introduced by technology recently",
+        "C": "have been introduced by technology recently",
+        "D": "by which they have been introduced by technology recently"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... engaging and accessible [ have been introduced by technology recently ] . ...",
+      "explanationVi": "- **A.** that have been introduced by technology recently\n- **B.** having have been introduced by technology recently\n- **C.** have been introduced by technology recently\n- **D.** by which they have been introduced by technology recently\nDICH BAI\nIn recent years, the landscape of education has undergone a significant transformation, driven by technological advancements and innovative methodologies. Traditional classroom learning is no longer the only optio",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "engaging and accessible",
+        "blankSlot": "have been introduced by technology recently",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as one of the green living practices?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Conserving energy",
+        "B": "Reducing waste",
+        "C": "Using sustainable products",
+        "D": "Composting organic waste"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as one of the green living practices?\n- **A.** Conserving energy\n- **C.** Using sustainable products\n- **B.** Reducing waste\n- **D.** Composting organic waste\nDICH BAI\nIn an era marked by climate change and environmental degradation, adopting green living habits has become increasingly vital.\nGreen living refers to a lifestyle that seeks to minimize one's ecological footprint through conscious choices in daily activi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Composting organic waste",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.34
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.86
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.15
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.88
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.46
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.24
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.4
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.97
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.46
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.96
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.66
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.39
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.8
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.67
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.87
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.51
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.58
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.08
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.67
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.99
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.73
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.15
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.19
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.15
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.52
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.27
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.03
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 3 does the following sentence best fit?\nThink biodegradable wearables or devices powered entirely by renewable energy sources.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "()",
+        "B": "[II]",
+        "C": "[IV]",
+        "D": "(Il)"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 3 does the following sentence best fit?\nThink biodegradable wearables or devices powered entirely by renewable energy sources.\n- **A.** (1)\n- **B.** (ID)\n- **C.** (IV)\n- **D.** (Il)\nCâu sau đây phù hợp nhất ở vị trí nào trong đoạn 3?\nHãy nghĩ đến các thiết bi đeo phan hủy sinh hoc hoặc các thiết bi được cung cấp năng lương\nA.()\n- **B.** (I)\nc. (IV)\n- **D.** (Il)\nThong tin:\nTech companies are increasingly conscious of their environmental ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.15,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "(Il)",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred about the author's attitude toward technological advancements at\nCES?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Indifferent to the considerable changes they may bring",
+        "B": "Concerned about technological overreach",
+        "C": "Optimistic and enthusiastic about their potential impact",
+        "D": "Skeptical about their practical applications"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred about the author's attitude toward technological advancements at\nCES?\n- **A.** Indifferent to the considerable\nAt\nges they may bring\n- **B.** Concerned about technological overreach\n- **C.** Optimistic and enthusiastic about their potential impact\n- **D.** Skeptical about their practical applications Giải thích Có thé suy ra điều gì về thái độ của tác giả đối với những tiền bộ công nghệ tai CES?\n- **A.** Thờ ơ với những thay đôi đáng k",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.03,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Optimistic and enthusiastic about their potential impact",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Another emerging trend is personalized learning, (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "uses artificial intelligence adjustment to educational content to suit individual strengths and weaknesses",
+        "B": "in which artificial intelligence tailors educational content to individual strengths and weaknesses",
+        "C": "where the use of artificial intelligence in adapting content to individual strengths and",
+        "D": "tailors educational content to individual strengths and weaknesses with the help of artificial intelligence"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... is personalized learning, [ in which artificial intelligence tailors educational content to individual strengths and weaknesses ] . ...",
+      "explanationVi": "- **A.** uses artificial intelligence adjustment to educational content to suit individual strengths and weaknesses\n- **B.** in which artificial intelligence tailors educational content to individual strengths and weaknesses\n- **C.** where the use of artificial intelligence in adapting content to individual strengths and weaknesses\n- **D.** tailors educational content to individual strengths and weaknesses with the help of artificial intelligence Giải thíc",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "is personalized learning,",
+        "blankSlot": "in which artificial intelligence tailors educational content to individual strengths and weaknesses",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"By choosing products that are eco-friendly, consumers can support businesses that prioritize environmental responsibility.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Opting for eco-friendly products might make consumers overlook irresponsible businesses.",
+        "B": "Buying non-eco-friendly products harms eco-conscious companies.",
+        "C": "Choosing eco-friendly products supports businesses focusing on environmental responsibility.",
+        "D": "Purchasing harmful products supports businesses ignoring environmental issues."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Opting for eco-friendly products might make consumers overlook irresponsible businesses.\n- **B.** Buying non-eco-friendly products harms eco-conscious companies.\n- **C.** Choosing eco-friendly products supports businesses focusing on environmental responsibility.\n- **D.** Purchasing harmful products supports businesses ignoring environmental issues.\nCâu nào sau đây diễ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Choosing eco-friendly products supports businesses focusing on environmental responsibility.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Biotechnology is about to seamlessly integrate in personal health monitoring.",
+        "B": "The rise of sustainable technologies could help reduce negative environmental impacts.",
+        "C": "The loT being more intuitive and interconnected may enhance everyday conveniences.",
+        "D": "Our daily life is likely to undergo a transformation with the help of smart companions."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 4?\n- **A.** Biotechnology is about to seamlessly integrate in personal health monitoring.\n- **B.** The rise of sustainable technologies could help reduce negative environmental impacts.\n- **C.** The loT being more intuitive and interconnected may enhance everyday conveniences.\n- **D.** Our daily life is likely to undergo a transformation with the help of smart companions.\nĐiều nào sau đây tóm tat tốt nhất đo",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "The loT being more intuitive and interconnected may enhance everyday conveniences.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "There are speculated to be transformative technological innovations at CES 2025, impacting",
+        "B": "Current technological advancements are being widely criticised because of their shortcomings.",
+        "C": "A report on confirmed technologies is to be presented at CES 2025, highlighting potential impacts on various aspects of life.",
+        "D": "A detailed analysis of past CES events led to some profound changes in current technology."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** There are speculated to be transformative technological innovations at CES 2025, impacting various aspects of life.\n- **B.** Current technological advancements are being widely criticised because of their shortcomings.\n- **C.** A report on confirmed technologies is to be presented at CES 2025, highlighting potential impacts on various aspects of life.\n- **D.** A detailed analysis of past CES even",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "There are speculated to be transformative technological innovations at CES 2025, impacting",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 6? (\"of tech and wellness could empower us to lead healthier, more informed lives.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The fusion of technology) vụ thy ealth may enable us to live better and more knowledgeable",
+        "B": "Using technology in wellness is unnecessary for remarkably improving ordinary people's lifestyles.",
+        "C": "Combining technology and health might completely mystify us about our well-being.",
+        "D": "Technology and wellness merging could make health services more and more expensive."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 6?\n- **A.** The fusion of technology with health may enable us to live better and more knowledgeable lives.\n- **B.** Using technology in wellness is unnecessary for remarkably improving ordinary people's lifestyles.\n- **C.** Combining technology and health might completely mystify us about our well-being.\n- **D.** Technology and wellness merging could make health services more and",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The fusion of technology) vụ thy ealth may enable us to live better and more knowledgeable",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "communication and access to information.\nconcerns.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The rise of the internet and smartphones has connected people globally, enabling instant"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Technology and innovation have revolutionized the way we live, work, and communicate."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, rapid technological changes also pose challenges, such as job displacement and privacy"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Balancing the benefits and risks of technology is crucial for sustainable development."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Advances in artificial intelligence, robotics, and biotechnology are transforming industries and creating new opportunities."
+        }
+      ],
+      "options": {
+        "A": "c-d-b-a-e",
+        "B": "e-c-a-b-d",
+        "C": "b-a-e-c-d",
+        "D": "a-b-d-e-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The rise of the internet and smartphones has connected people globally, enabling instant\ncommunication and access to information.\nb. Technology and innovation have revolutionized the way we live, work, and communicate.\nc. However, rapid technological changes also pose challenges, such as job displacement and privacy\nconcerns.\nd. Balancing the benefits and risks of technology is crucial for sustainable development.\ne. Advances in artificial intelligence,",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → e → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Phú Thọ có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "accessible",
+      "word": "accessible",
+      "meaningVi": "có thể tiếp cận, có thể truy cập"
+    },
+    {
+      "slug": "experience",
+      "word": "experience",
+      "meaningVi": "trải nghiệm, kinh nghiệm; trải qua, tận hưởng"
+    },
+    {
+      "slug": "popular",
+      "word": "popular",
+      "meaningVi": "phổ biến"
+    },
+    {
+      "slug": "vital",
+      "word": "vital",
+      "meaningVi": "quan trọng, cấp thiết"
+    },
+    {
+      "slug": "maintain",
+      "word": "maintain",
+      "meaningVi": "duy trì, giữ gìn, bảo dưỡng"
+    },
+    {
+      "slug": "prohibit",
+      "word": "prohibit",
+      "meaningVi": "cấm, ngăn cấm (theo luật hoặc quy định an ninh)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "22b204a2bbe7b7477393af1e314adf63"
+}

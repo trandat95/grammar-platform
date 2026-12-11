@@ -1,0 +1,755 @@
+{
+  "priorityRank": 45,
+  "seoSlug": "2025-lien-truong-thpt-nghe-an-ma-de-chan",
+  "examSlug": "2025_lien-truong-thpt-nghe-an-ma-de-chan",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề chẵn)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Liên THPT Nghệ An (Mã đề (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề chẵn) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1097,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Autonomous Vehicles",
+    "Self-Organized Learning",
+    "Content Creators"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề chẵn) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1097 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Autonomous Vehicles & Self-Organized Learning.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Jimmy",
+          "text": "I've been studying for my university entrance exams."
+        },
+        {
+          "label": "b",
+          "speaker": "Ann",
+          "text": "How are your preparations going?"
+        },
+        {
+          "label": "c",
+          "speaker": "Ann",
+          "text": "Hey, long time no see! What have you been up to?"
+        }
+      ],
+      "options": {
+        "A": "c-a-b",
+        "B": "b-a-c",
+        "C": "b-a-a",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Jimmy: I've been studying for my university entrance exams.\nb. Ann: How are your preparations going?\nc. Ann: Hey, long time no see! What have you been up to?\n- **A.** c-a-b\n- **B.** b-a-c\n- **C.** b-a-a\n- **D.** c-b-a\nDICH BAI:\nAnn: Hey, long time no see! What have you been | Ann: Nay, lâu quá không gặp! Ban dao nay thé\nup to? nao?\nJimmy: I've been studying for my university | Jimmy: Minh dang 6n thi dai hoc day.\nentrance exams.\nAnn: How are your prepar",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.85,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Lời chào mở đầu",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Get ready for a(n) (6) ________ experlence in the ancient town of Hoi An, chosen as the prestigious venue for the World Pickleball Championship in January 2025!",
+      "utterances": [],
+      "options": {
+        "A": "unforgettable",
+        "B": "forgetful",
+        "C": "forgettable",
+        "D": "forgetfully"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... ready for a(n) [ unforgettable ] experlence in the ...",
+      "explanationVi": "- **A.** unforgettable\n- **B.** forgetful\n- **C.** forgettable\n- **D.** forgetfully Giải thích:\nDICH BAI:\nHoi An: World Pickleball Championship | Hội An: Điểm đến cho Giải Vô địch Pickleball Destination Thế giới\nGet ready for an unforgettable experience in the ancient town of Hoi An, chosen as the prestigious venue for the World Pickleball Championship in January 2025!\nCompete and cheer at the Hoiana Resort & Golf, where the brand-new premium court feature",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.12,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "ready for a(n)",
+        "blankSlot": "unforgettable",
+        "rightAnchor": "experlence in the",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Whether you’re a beginner seeking a new (12) ________ or an experienced adventurer!",
+      "utterances": [],
+      "options": {
+        "A": "task",
+        "B": "challenge",
+        "C": "obstacle",
+        "D": "contest"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... seeking a new [ challenge ] or an experienced ...",
+      "explanationVi": "- **A.** task\n- **B.** challenge\n- **C.** obstacle\n- **D.** contest\nDICH BAI:\nWeekend Adventure Club\nLooking to spice up your weekend? Join our Weekend Adventure Club for\nactivities. Whether you’re a beginner seeking a\nexhilarating\nnew challenge or an experienced adventurer!\nSome members gravitate toward water sports, while others enjoy rock climbing and trekking.\nWhy limit yourself to just one activity?\nUpcoming Event:\nOur next adventure features a breath",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.37,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "seeking a new",
+        "blankSlot": "challenge",
+        "rightAnchor": "or an experienced",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In 2020, the fully autonomous car (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "was first officially demonstrated at a major auto show",
+        "B": "demonstrating its capabilities at a major auto show",
+        "C": "that demonstrated its capabilities at a major auto show",
+        "D": "which the demonstration was introduced at a major auto show"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... fully autonomous car [ was first officially demonstrated at a major auto show ] . ...",
+      "explanationVi": "- **A.** was first officially demonstrated at a major auto show\n- **B.** demonstrating its capabilities at a major auto show\n- **C.** that demonstrated its capabilities at a major auto show\n- **D.** which the demonstration was introduced at a major auto show\nDICH BAI:\nThe Rise of Autonomous Vehicles\nAutonomous vehicles are transforming the transportation landscape, dramatically altering the way we think about and experience mobility.\nCompanies around the w",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "fully autonomous car",
+        "blankSlot": "was first officially demonstrated at a major auto show",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a challenge in self-organized learning?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Time management",
+        "B": "Lack of motivation",
+        "C": "Unreliable information",
+        "D": "Limited access to mentors"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a challenge in self-organized learning?\n- **A.** Time management\n- **B.** Lack of motivation\n- **C.** Unreliable information\n- **D.** Limited access to mentors\nDICH BAI\nSelf-organized learning is an educational approach where individuals take charge of their own\nlearning process. Instead of relying solely on\nteachers or formal instruction, learners\nindependently identify their seek out\nHọc tập tự tô chức là một ph",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Limited access to mentors",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.85
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.11
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.72
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.59
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.08
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.12
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.45
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.11
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.58
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.26
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.37
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.23
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.27
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.07
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.33
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.65
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.5
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.73
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.83
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.6
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.07
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.67
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.01
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.51
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.83
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.73
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.1
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.57
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nThis accessibility of content creation empowers diverse voices and perspectives.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "@",
+        "C": "qm)",
+        "D": "[II]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nThis accessibility of content creation empowers diverse voices and perspectives.\n- **A.** (IV)\n- **B.** @\n- **C.** (ID)\n- **D.** (I)\nCâu sau đây phù hợp nhất với vi trí nào trong đoạn 1?\nKha năng tiếp cận nội dung này giúp trao quyên cho nhiêu tiếng nói và quan điểm khác nhau.\n- **A.** (IV)\n- **B.** @)\nc.qm)\nD.p)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.01,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Content creators are often overwhelmed by the pressures of social media.",
+        "B": "Many content creators struggle to maintain their audience and create unique content.",
+        "C": "The main challenge for content creators is staying up-to-date with the latest technology.",
+        "D": "Content creators face challenges like burnout, quality maintenance, and competition."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the follov uyg Dest summarizes paragraph 4?\n- **A.** Content creators are often overwhelmed by the pressures of social media.\n- **B.** Many content creators struggle to maintain their audience and create unique content.\n- **C.** The main challenge for content creators is staying up-to-date with the latest technology.\n- **D.** Content creators face challenges like burnout, quality maintenance, and competition.\nCâu nao dưới day tóm tắt tốt nhất đoạn",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.83,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "Content creators face challenges like burnout, quality maintenance, and competition.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Content creators significantly influence consumer behavior and brand engagement.",
+        "B": "The challenges faced by content creators are minimal compared to traditional careers.",
+        "C": "The popularity of content creators is solely based on entertainment value.",
+        "D": "Content creators are becoming less relevant in modern marketing strategies."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Content creators significantly influence consumer behavior and brand engagement.\n- **B.** The challenges faced by content creators are minimal compared to traditional careers.\n- **C.** The popularity of content e\nators is solely based on entertainment value.\n- **D.** Content creators are becoming less relevant in modern marketing strategies.\nCâu nào dưới đây có thé suy ra từ bai đọc?\n- **A.*",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Content creators significantly influence consumer behavior and brand engagement.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"However, self-organized learning is not without its challenges.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Self-organized learning comes with certain obstacles.",
+        "B": "Self-organized learning does 9410",
+        "C": "Self-organized learning leads to failure.",
+        "D": "Self-organized learning is free of challenges."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Self-organized learning comes with certain obstacles.\n- **B.** Self-organized learning does not offer benefits.\n- **C.** Self-organized learning leads to failure.\n- **D.** Self-organized learning is free of challenges.\nCâu nào đưới đây là cach dién đạt lại tốt nhất câu được gạch dưới trong đoạn 3?\n- **A.** Học tập tự tô chức đi kèm với một số trở ngại.\n- **B.** Học tập",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Self-organized learning comes with certain obstacles.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Content creators are professional artists who dominate traditional media spaces.",
+        "B": "Content creators produce material for social media, facing minimal challenges in their work.",
+        "C": "Content creators engage audiences through various platforms, adapting to trends and challenges in the digital age.",
+        "D": "Content creators are limited to video production and have little influence on marketing."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Content creators are professional artists who dominate traditional media spaces.\n- **B.** Content creators produce material for social media, facing minimal challenges in their work.\n- **C.** Content creators engage audiences through various platforms, adapting to trends and challenges in the digital age.\n- **D.** Content creators are limited to video production and have little influence on marke",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Content creators engage audiences through various platforms, adapting to trends and challenges in the digital age.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"This interaction fosters a sense of community and\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Creators have no obligation to respond to their audience's comments.",
+        "B": "Creators can disregard audience preferences since they have dedicated followings.",
+        "C": "Creators need to engage with their followers to cultivate connection and commitment.",
+        "D": "Creators should ignore audience feedback to maintain their unique style."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nond to their audience's comments.\nrences since they have dedicated followings.\n- **C.** Creators need to engage with their followers to cultivate connection and commitment.\n- **D.** Creators should ignore audience feedback to maintain their unique style.\nCâu nào dưới đây diễn đạt lại tốt nhất câu được gạch dưới trong đoạn 3?\n- **A.** Người sáng tạo không có nghĩa vụ phải trả lờ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Creators need to engage with their followers to cultivate connection and commitment.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "These vehicles utilize advanced sensors and software (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "combined various technologies for safe navigation",
+        "B": "which combine various technologies to navigate safely",
+        "C": "that combines advanced technologies for better navigation",
+        "D": "is a combination of different technologies for navigation"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... sensors and software [ which combine various technologies to navigate safely ] . ...",
+      "explanationVi": "- **A.** combined various technologies for safe navigation\n- **B.** which combine various technologies to navigate safely\n- **C.** that combines advanced technologies for better navigation\n- **D.** is a combination of different technologies for navigation\nTa thấy câu đã có chủ ngữ chính ‘These vehicles’\n(các phương tiện này) và động từ chính ‘utilize’ (sử\nđụng). Do vậy, ta có thé sử dụng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ thay thé cho danh từ\n‘se",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.33,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "sensors and software",
+        "blankSlot": "which combine various technologies to navigate safely",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Jan David, founder of Pickleball Global, assures us that Hoi An’s globally recognized facilities (8) ________ —_—sit the perfect host",
+      "utterances": [],
+      "options": {
+        "A": "do",
+        "B": "make",
+        "C": "take",
+        "D": "get"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... globally recognized facilities [ make ] —_—sit the perfect ...",
+      "explanationVi": "- **A.** do\n- **B.** make\n- **C.** take\n- **D.** get\nCau tric:\n- make something + noun: làm cho cái gi đó thành cái gi đó",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.11,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "globally recognized facilities",
+        "blankSlot": "make",
+        "rightAnchor": "—_—sit the perfect",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề chẵn) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "alternative",
+      "word": "alternative",
+      "meaningVi": "lựa chọn thay thế; thay thế (y học cổ truyền/thay thế, năng lượng thay thế)"
+    },
+    {
+      "slug": "confused",
+      "word": "confused",
+      "meaningVi": "bối rối"
+    },
+    {
+      "slug": "anxious",
+      "word": "anxious",
+      "meaningVi": "nóng lòng mong đợi, lo lắng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "55807077eb64a61854acef9546f89a49"
+}

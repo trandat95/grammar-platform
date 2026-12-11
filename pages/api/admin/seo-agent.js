@@ -891,6 +891,32 @@ export default async function handler(req, res) {
         });
         return res.status(200).json({ ok: true, action, prevLimit: current, nextLimit });
       }
+      if (action === "drip_release_thpt_batch") {
+        const { data: cfg } = await serverClient
+          .from("seo_agent_config")
+          .select("thpt_sitemap_limit, max_thpt_releases_per_week, thpt_drills_enabled, thpt_provinces_enabled, mode")
+          .eq("id", "default")
+          .maybeSingle();
+        const current = Number(cfg?.thpt_sitemap_limit || 0);
+        const step = current === 0 ? 13 : Math.min(15, Math.max(5, Number(cfg?.max_thpt_releases_per_week || 10)));
+        const nextLimit = Math.min(81, current + step);
+        await serverClient
+          .from("seo_agent_config")
+          .update({
+            thpt_sitemap_limit: nextLimit,
+            thpt_drills_enabled: true,
+            thpt_provinces_enabled: true,
+          })
+          .eq("id", "default");
+        await serverClient.from("seo_agent_runs").insert({
+          run_type: "thpt_drip_release",
+          mode_at_run: cfg?.mode || "APPROVAL",
+          status: "completed",
+          summary_vi: `Mở khóa Drip-Feed Đề THPT Sitemap: ${current} → ${nextLimit}/81 đề (kèm 6 Dạng bài & 10 Tỉnh).`,
+          actions_taken_json: [{ prevLimit: current, nextLimit, drills: true, provinces: true }],
+        });
+        return res.status(200).json({ ok: true, action, prevLimit: current, nextLimit });
+      }
       return res.status(400).json({ error: "Hành động không hợp lệ." });
     }
 

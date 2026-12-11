@@ -1,0 +1,763 @@
+{
+  "priorityRank": 36,
+  "seoSlug": "2025-chuyen-vo-nguyen-giap-quang-binh",
+  "examSlug": "2025_chuyen-vo-nguyen-giap-quang-binh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Võ Nguyên Giáp - Quảng Bình",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Chuyên Võ Nguyên Giáp - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Võ Nguyên Giáp - Quảng Bình chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "quang-binh",
+  "provinceName": "Quảng Bình",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1167,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Green Living"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Võ Nguyên Giáp - Quảng Bình được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1167 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Green Living.",
+  "sampleQuestions": [
+    {
+      "number": 2,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Our devices, (2) ________ smart lights and thermostats.",
+      "utterances": [],
+      "options": {
+        "A": "include",
+        "B": "to include",
+        "C": "including",
+        "D": "which including"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... Our devices, [ including ] smart lights and ...",
+      "explanationVi": "- **A.** include\nRút gon mệnh đề quan hệ:\n- **B.** to include\n- **C.** including\n- **D.** which including\nMệnh đê quan hệ dang chủ động rút gon bang cách lược bỏ đại từ va tobe (néu có), chuyển V sang V-ing.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 6.63,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Our devices,",
+        "blankSlot": "including",
+        "rightAnchor": "smart lights and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(7) ________ forests, we have clean air and a home for many animals.",
+      "utterances": [],
+      "options": {
+        "A": "Thanks to",
+        "B": "In light of",
+        "C": "With regard to",
+        "D": "According to"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ Thanks to ] forests, we have ...",
+      "explanationVi": "- **A.** Thanks to\n- **B.** ight of\n- **C.** With regard to\n- **D.** According to\n9",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.05,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Thanks to",
+        "rightAnchor": "forests, we have",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "(Adapted from Global Success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Hoa",
+          "text": "Yes, I tried learning it last year, but I found it a bit challenging."
+        },
+        {
+          "label": "b",
+          "speaker": "Mai",
+          "text": "Have you ever learned how to play the guitar?"
+        },
+        {
+          "label": "c",
+          "speaker": "Mai",
+          "text": "I understand. It takes time. but it’s worth the effort once you get the hang of it."
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "a-b-c",
+        "C": "c-b-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Hoa: Yes, I tried learning it last year, but I found it a bit challenging.\nb. Mai: Have you ever learned how to play the guitar?\nc. Mai: I understand. It takes time. but it’s worth the effort once you get the hang of it.\n(Adapted from Global Success)\n11\n- **A.** b-a-c\n- **B.** a-b-c\n- **C.** c-b-a\n- **D.** a-c-b\nDICH BAI\nMai: Have you ever learned how to play the guitar?\nHoa: Yes, I tried learning it last year. but I found it a bit\nchallenging.\nMat: I u",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(18) ________ most people simply end up taking some form of over-the-counter medication.",
+      "utterances": [],
+      "options": {
+        "A": "While we wait for a cold cure to be developed",
+        "B": "When a cold cure is waiting to be developing",
+        "C": "If waiting for a cold cure to be developed",
+        "D": "We wait for a cold cure to have been developed"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ While we wait for a cold cure to be developed ] most people simply ...",
+      "explanationVi": "- **A.** While we wait for a cold cure to be developed\n- **B.** When a cold cure is waiting to be developing\n- **C.** If waiting for a cold cure to be developed\n- **D.** We wait for a cold cure to have been developed Giải thích:\nDICH BAI:\n14\nEveryone has suffered from a cold at one time or another. While we wait for a cold cure to be developed. most people simply end up taking some form of over-the-counter medication. The scary thing is that some of the me",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.25,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "While we wait for a cold cure to be developed",
+        "rightAnchor": "most people simply",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word them in paragraph 1 refers to.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "animals",
+        "B": "shows",
+        "C": "humans",
+        "D": "mistakes"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word them in paragraph 1 refers to.\n- **A.** animals\n- **B.** shows\n- **C.** humans\n- **D.** mistakes\nDICH BAI:\nAnimals are primed to be wary through | Déng vật được huấn luyện để cảnh giác thông qua quá natural selection rather than scary television shows, | trình chọn lọc tự nhiên thay vì các chương trình truyền but like humans. they often make mistakes when | hình dang sợ, nhưng cũng như con người ching watching out for threats. thường mặc sai lâm k",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "animals",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.52
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.78
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 8.47
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.05
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.9
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.94
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.14
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.12
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.66
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.21
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.56
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.25
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.17
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.32
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.59
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.05
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.09
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.74
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.53
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.25
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.96
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.92
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.56
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.01
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.96
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.46
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.9
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.58
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.56
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nGreen living practices are gaining popularity as people become more aware of environmental issues.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nGreen living practices are gaining popularity as people become more aware of environmental issues.\nA.D\n- **B.** dD\n- **C.** )\n- **D.** dV)\nDICH BAI:\nGreen living practices are gaining popularity as people become more aware of environmental issues. Green living. often referred to as sustainable living. encourages individuals to adopt environmentally friendly practices in their daily lives. This life",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [I]",
+        "blankSlot": "[I]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Energy conservation is crucial for green living, reducing carbon emissions, air pollution, and improving energy efficiency.",
+        "B": "Energy conservation is vital for green living. helping to reduce carbon emissions and mitigate climate change.",
+        "C": "Energy conservation is essential for green living. helping to reduce emissions and energy consumption.",
+        "D": "Energy conservation helps reduce carbon emissions and mitigate climate change, but it also involves recycling and using renewable resources."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Energy conservation is crucial for green living, reducing carbon emissions, air pollution, and improving energy efficiency.\n- **B.** Energy conservation is vital for green living, helping to reduce carbon emissions and mitigate climate change.\n- **C.** Energy conservation is essential for green living, helping to reduce emissions and energy consumption.\n- **D.** Energy conservation helps reduce c",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Energy conservation is vital for green living. helping to reduce carbon emissions and mitigate climate change.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living practices are only effective if implemented on a global scale.",
+        "B": "Recycling and composting are the most important aspects of green living.",
+        "C": "Individuals can have a positive impact on the environment by making small lifestyle changes.",
+        "D": "Green living is primarily focused on reducing the use of plastic products."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Green living practices are only effective if implemented on a global scale.\n- **B.** Recycling and composting are the most important aspects of green living.\n- **C.** Individuals can have a positive impact on the environment by making small lifestyle changes.\n- **D.** Green living is primarily focused on reducing the use of plastic products.\nĐiều nao có thé suy ra từ đoạn văn?\n- **A.** Các h",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Individuals can have a positive impact on the environment by making small lifestyle changes.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"By making informed purchases, consumers can support eco-friendly industries and help create a demand for greener alternatives.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "When consumers buy products thoughtfully. they can encourage industries to adopt environmentally friendly practices and increase the need for more sustainable options.",
+        "B": "Consumers can make eco-friendly choices by buying products that support industries focused on reducing waste and pollution.",
+        "C": "By supporting eco-friendly industries. consumers help to increase the production of greener alternatives.",
+        "D": "When consumers choose sustainably sourced goods, they can help the environment by reducing the need for chemical pesticides and fertilizers."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** When consumers buy products thoughtfully, they can encourage industries to adopt environmentally friendly practices and increase the need for more sustainable options.\n- **B.** Consumers can make eco-friendly choices by buying products that support industries focused on reducing waste and pollution.\n25\n- **C.** By supporting eco-friendly industries. consumers help to i",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "When consumers buy products thoughtfully. they can encourage industries to adopt environmentally friendly practices and increase the need for more sustainable options.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living promotes reducing waste, conserving energy, and supporting local businesses to create a more sustainable environment.",
+        "B": "Green living focuses on reducing energy consumption and using reusable items, with little regard for the products we consume.",
+        "C": "Sustainable living encourages individuals to minimize waste, conserve energy. and avoid all forms of plastic.",
+        "D": "Green living requires significant lifestyle changes. including the reduction of waste, the use of sustainable products, and the support of eco-friendly industries."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Green living promotes reducing waste, conserving energy. and supporting local businesses to create a more sustainable environment.\n- **B.** Green living focuses on reducing energy consumption and using reusable items. with little regard for the products we consume.\n- **C.** Sustainable living encourages individuals to minimize waste. conserve energy, and avoid all forms of plastic.\n- **D.** Green",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Green living requires significant lifestyle changes. including the reduction of waste, the use of sustainable products, and the support of eco-friendly industries.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"Identifying stealthy predators is already a difficult task.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Prey animals sometimes make mistakes when watching out for threats.",
+        "B": "Detecting hidden predators is challenging for prey animals.",
+        "C": "Songbirds find it easy to distinguish between different types of predators.",
+        "D": "Prey animals focus only on predators without worrying about other tasks."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Prey animals sometimes make mistakes when watching out for threats.\n- **B.** Detecting hidden predators is challenging for prey animals.\n- **C.** Songbirds find it easy to distinguish between different types of predators.\n19\n- **D.** Prey animals focus only on predators without worrying about other tasks.\nCâu nao sau đây diễn giải lại câu được gach chân ở đoạn 2 một cá",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Detecting hidden predators is challenging for prey animals.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "That means you could potentially (20) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "infects a lot more people who are exposed to you by the virus",
+        "B": "infect a lot more people who are exposed to you with the virus",
+        "C": "be infected a lot more people who are exposed to you with the virus",
+        "D": "infected a lot more people who are exposed to you by the virus"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... you could potentially [ infect a lot more people who are exposed to you with the virus ] . ...",
+      "explanationVi": "- **A.** infects a lot more people who are exposed to you by the virus\n- **B.** infect a lot more people who are exposed to you with the virus\n- **C.** be infected a lot more people who are exposed to you with the virus\n- **D.** infected a lot more people who are exposed to you by the virus\nDang động từ:\ninfect somebody with something: lây nhiễm cái gi cho ai",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.32,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "you could potentially",
+        "blankSlot": "infect a lot more people who are exposed to you with the virus",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer point out the identifying predators’ difficulty in distinguishing\nflying predators?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer point out the identifying predators’ difficulty in distinguishing\nflying predators?\n20\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4 Người viết chi ra khó khan trong xác việc định động vật ăn thịt khi phân biệt động vật ăn thịt biết bay?\n- **A.** Đoạn 1\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Doan 4\nThong tin:\nIdentifying stealthy predators is already a difficult task. From the persp",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.25,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Võ Nguyên Giáp - Quảng Bình có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 7
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "efficient",
+      "word": "efficient",
+      "meaningVi": "hiệu quả, tối ưu (tiết kiệm thời gian và chi phí)"
+    },
+    {
+      "slug": "quality",
+      "word": "quality",
+      "meaningVi": "chất lượng; có chất lượng cao"
+    },
+    {
+      "slug": "level",
+      "word": "level",
+      "meaningVi": "mức độ, cấp độ; bằng phẳng, ổn định"
+    },
+    {
+      "slug": "reasonable",
+      "word": "reasonable",
+      "meaningVi": "hợp lý"
+    },
+    {
+      "slug": "remarkable",
+      "word": "remarkable",
+      "meaningVi": "đáng chú ý, tuyệt vời"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "8c497a6e7fb81fe8a1ee7b29b851f35d"
+}

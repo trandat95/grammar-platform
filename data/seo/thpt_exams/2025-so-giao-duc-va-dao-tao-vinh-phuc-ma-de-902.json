@@ -1,0 +1,768 @@
+{
+  "priorityRank": 55,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-902",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-vinh-phuc-ma-de-902",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 902)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Sở GD Vĩnh Phúc (Mã đề 902) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 902) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "vinh-phuc",
+  "provinceName": "Vĩnh Phúc",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1007,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Smartphones",
+    "Human Life Expectancy"
+  ],
+  "sectionBreakdown": {
+    "READING_10Q": 10,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 11,
+    "READING_8Q": 8,
+    "LEAFLET_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 902) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1007 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Smartphones & Human Life Expectancy.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph following sentence best fit?\n“This form of self-employment enables people to choose their projects, set flexible schedules, and work independently.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n“This form of self-employment enables people to choose their projects, set flexible schedules, and\nwork independently.”\n- **A.** @\n- **B.** (IV)\n- **C.** a)\n- **D.** aD)\nDICH BAI\nFreelancing has emerged as a popular career choice, allowing individuals to take the reins of their professional journeys while balancing personal aspirations. For many, it serves as an escape from the rigidity of the conv",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "studies with personal and professioyÀftz4sponsibilities. si\nspecific location.\nlectures, discussion forums, and interactive assignments.\nd.In short, online education offers students the flexibility and resources they need to succeed, especially in today’s fast — paced world.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Online education has grown i ularity due to its flexibility, allowing students to balance their"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "This means that students can attend classes from anywhere in the world, without being tied to a"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In addition to convenience, online courses often provide a wide range of resources, such as recorded"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Online platforms are accessible at any time, allowing learners to study at their own pace, which is particularly beneficial for those with busy schedules."
+        }
+      ],
+      "options": {
+        "A": "a-b-e-c-d",
+        "B": "a-c-e-b-d",
+        "C": "d-a-c-e-b",
+        "D": "a-e-b-c-d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Online education has grown in popularity due to its flexibility, allowing students to balance their studies with personal and professional responsibilities.\nb. This means that students can attend classes from anywhere in the world, without being tied to a specific location.\nc. In addition to convenience, online courses often provide a wide range of resources, such as recorded lectures, discussion forums, and interactive assignments.\nd.In short, online e",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.2,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → e → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________ and sustainable transportation.",
+      "utterances": [],
+      "options": {
+        "A": "the future of electric vehicles holds immense potential for innovation",
+        "B": "the future for innovation holds immense potential of electric vehicles",
+        "C": "immense potential for innovation holds the future of electric vehicles",
+        "D": "electric vehicles for innovation hold immense potential for the future"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ the future of electric vehicles holds immense potential for innovation ] and sustainable transportation. ...",
+      "explanationVi": "- **A.** the future of electric vehicles holds immense potential for innovation\n- **B.** the future for innovation holds immense potential of electric vehicles\n- **C.** immense potential for innovation holds the future of electric vehicles\n- **D.** electric vehicles for innovation hold immense potential for the future Ta cần một mệnh đề độc lập để liên kết mach lạc với ý liên trước: “Quá trình chuyên đôi sang xe điện này không chỉ hứa hẹn giảm lượng khí th",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 9,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "the future of electric vehicles holds immense potential for innovation",
+        "rightAnchor": "and sustainable transportation",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "Which of the follow:",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The irrational fear of being atte +",
+        "B": "The irrational fear of not being with a mobile phone.",
+        "C": "The irrational fear of being unable to afford a mobile phone.",
+        "D": "The irrational fear of losing or being separated from one's phone."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is not mentioned as nomophobia?\n- **A.** The irrational fear of being unable to operate a mobile phone.\n- **B.** The irrational fear of not being with a mobile phone.\n- **C.** The irrational fear of being unable to afford a mobile phone.\n- **D.** The irrational fear of losing or being separated from one's phone.\nDICH BAI\nNomophobia, short for \"no-mobile-phone phobia,\" is a modern phenomenon that affects many people in today's digital",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.21,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "The irrational fear of being unable to afford a mobile phone.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SYNONYM",
+      "stem": "The phrase take the reins of in paragraph 1 could be best replaced by",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "accept the terms of",
+        "B": "struggle with",
+        "C": "lose control of",
+        "D": "take control of"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The phrase take the reins of in paragraph 1 could be best replaced by\n- **A.** accept the terms of\n- **B.** struggle with\n- **C.** lose control of\n- **D.** take control of Cum từ take the reins of ở đoạn 1 có thé được thay thé tốt nhất băng\n- **A.** accept the terms of: chấp nhận các điều khoản\n- **B.** struggle with: dau tranh với\n- **C.** lose control of: mất kiểm soát\n- **D.** take control of: năm quyền kiểm soát\n- take the reins of: nam quyên kiểm soát",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.3,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+        "blankSlot": "take control of",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.84
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.3
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.7
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.87
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.98
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.2
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.15
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.85
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.56
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.37
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.51
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.48
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.36
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.9
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.33
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.76
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.42
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.8
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.49
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.35
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.2
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.21
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.76
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.66
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 5,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Freelancers thrive on adaptability and resourcefulness despite the absence of traditional",
+        "B": "Freelancing offers independence and flexibility but demands careful financial planning due to its",
+        "C": "Freelancers face challenges like irregular income, self-management, and lack of benefits, despite the career’s flexibility.",
+        "D": "Both the advantages and disadvantages of freelancing depend on the individual’s ability to manage unpredictability."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Freelancers thrive on adaptability and resourcefulness despite the absence of traditional employment benefits.\n- **B.** Freelancing offers independence and flexibility but demands careful financial planning due to its inherent unpredictability.\n- **C.** Freelancers face challenges like irregular income, self-management, and lack of benefits, despite the career’s flexibility.\n- **D.** Both the adv",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Freelancers face challenges like irregular income, self-management, and lack of benefits, despite the career’s flexibility.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Most freelancers avoid tasks like managing finances and negotiating contracts because online platforms handle everything for them.",
+        "B": "Freelancers rarely need to market their skills because online platforms guarantee a steady stream of clients.",
+        "C": "Freelancers enjoy consistent income after their first year of freelancing due to growing demand for remote work.",
+        "D": "Freelancing offers freedom and flexibility but comes with significant challenges that require self-discipline and adaptability."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the follow: hgvan be inferred from the passage?\n- **A.** Most freelancers avoid tasks like managing finances and negotiating contracts because online platforms handle everything for them.\n- **B.** Freelancers rarely need to market their skills because online platforms guarantee a steady stream of clients.\n- **C.** Freelancers enjoy consistent income after their first year of freelancing due to growing demand for remote work.\n- **D.** Freelancing o",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Freelancing offers freedom and flexibility but comes with significant challenges that require self-discipline and adaptability.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following Dest@araphrases the underlined sentence in paragraph 4?\npersonal goals and interests. While freelancing requires resilience and adaptability. it offers unparalleled freedom to build a career tailored to individual strengths and passions. (\"freelancing requires resilience and adaptability, it offers unparalleled freedom to build a career tailored to individual strengths and passions.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Freelancing eliminates the need for hard work while ensuring consistent success in a chosen career path without challenges.",
+        "B": "Freelancing demands perseverance and flexibility but allows individuals to design careers that",
+        "C": "Freelancing guarantees financial stability and provides individuals with easy career choices that",
+        "D": "Freelancing restricts career options to a narrow range of skills but provides a predictable work-life balance for most people."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nWhile freelancing requires resilience and adaptability. it offers unparalleled freedom to build a career tailored to individual strengths and passions.\n- **A.** Freelancing eliminates the need for hard work while ensuring consistent success in a chosen\ncareer path without challenges.\n- **B.** Freelancing demands perseverance and flexibility but allows individuals to design care",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Freelancing demands perseverance and flexibility but allows individuals to design careers that",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Freelancing provides opportunities for creativity and flexibility, but freelancers can overcome financial instability easily and take on multiple roles at the same time.",
+        "B": "Freelancing combines the benefits of autonomy and self-direction with challenges like financial instability and lack of job security.",
+        "C": "With available platforms, freelancing has become accessible, offering opportunities for personal and professional growth.",
+        "D": "Freelancers are guaranteed full-time job benefits, including paid vacation and health insurance."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Freelancing provides opportunities for creativity and flexibility, but freelancers can overcome\nfinancial instability easily and take on multiple roles at the same time.\n- **B.** Freelancing combines the benefits of autonomy and self-direction with challenges like financial instability and lack of job security.\n- **C.** With available platforms, freelancing has become accessible, offering opportu",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Freelancing combines the benefits of autonomy and self-direction with challenges like financial instability and lack of job security.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Smartphones have become an essential part of our daily lives, (21) ________ a variety of apps that can help us with various tasks.",
+      "utterances": [],
+      "options": {
+        "A": "offering",
+        "B": "is offering",
+        "C": "offered",
+        "D": "to offer"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... our daily lives, [ offering ] a variety of ...",
+      "explanationVi": "- **A.** offering\n- **B.** is offering\n- **C.** offered\n- **D.** to offer Giải thích:\nDICH BAI\nSMARTPHONES DIEN THOAI THONG MINH\nSmartphones have become an essential part of our daily lives, offering a variety of apps that can help us with various tasks. One particularly useful smartphone app is Giant. It allows users to create to-do lists and set reminders for important deadlines. The app provides users with a well-organized way to organize tasks effectiv",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "our daily lives,",
+        "blankSlot": "offering",
+        "rightAnchor": "a variety of",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "One particularly (22) ________ is Giant.",
+      "utterances": [],
+      "options": {
+        "A": "app useful smartphone",
+        "B": "smartphone useful app",
+        "C": "useful app smartphone",
+        "D": "useful smartphone app"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... One particularly [ useful smartphone app ] is Giant. ...",
+      "explanationVi": "- **A.** app useful smartphone\n- **B.** smartphone useful app\n- **C.** useful app smartphone\n- **D.** useful smartphone app\nKiến thức về trật tự từ:\n- useful /'Ju:s.fal/ (adj): lợi ích, hữu ích\n- smartphone app (np): ứng dụng điện thoại thông minh\nTa dùng tính từ trước cụm danh từ.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.36,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "One particularly",
+        "blankSlot": "useful smartphone app",
+        "rightAnchor": "is Giant",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nNomophobia is not limited to any age group and can affect individuals of all backgrounds. (\"Nomophobia is not limited to any age group and can affect individuals of all backgrounds.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Hardly anyone remains unaffected by nomophobia.",
+        "B": "Naturally, everyone is easily immune to nomophobia.",
+        "C": "Only some people can avoid nomophobia while others easily get stuck in it.",
+        "D": "Nomophobia affects everyone in the world, but some people can easily get over it."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nNomophobia is not limited to any age group and can affect individuals of all backgrounds.\n- **A.** Hardly anyone remains unaffected by nomophobia.\n- **B.** Naturally, everyone is easily immune to nomophobia.\n- **C.** Only some people can avoid nomophobia while others easily get stuck in it.\n- **D.** Nomophobia affects everyone in the world, but some people can easily get over i",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Hardly anyone remains unaffected by nomophobia.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the people who get nomophobia easily?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 3",
+        "B": "Paragraph 1",
+        "C": "Paragraph 4",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the people who get nomophobia easily?\n- **A.** Paragraph 3\n- **B.** Paragraph 1\n- **C.** Paragraph 4\n- **D.** Paragraph 2 Trong đoạn văn nào tac giả để cập đến những người để mac chứng sợ thiết bi điện tử?\n- **A.** Doan 3\n- **B.** Doan 1\n- **C.** Doan 4\n- **D.** Doan 2\nTác giả để cập đến những người để mắc chứng sợ thiết bi điện tử ở đoạn 3.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.21,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 902) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (11 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 25
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "overwhelming",
+      "word": "overwhelming",
+      "meaningVi": "áp đảo, vô cùng lớn"
+    },
+    {
+      "slug": "import",
+      "word": "import",
+      "meaningVi": "nhập khẩu; hàng nhập khẩu (/ˈɪm.pɔːrt/)"
+    },
+    {
+      "slug": "weakness",
+      "word": "weakness",
+      "meaningVi": "điểm yếu, nhược điểm"
+    },
+    {
+      "slug": "feature",
+      "word": "feature",
+      "meaningVi": "tính năng, đặc điểm nổi bật; có trang bị tính năng"
+    },
+    {
+      "slug": "symptom",
+      "word": "symptom",
+      "meaningVi": "triệu chứng (của bệnh), dấu hiệu cảnh báo (của vấn đề)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "efcfc7ab8f334cf990136f11902887d8"
+}

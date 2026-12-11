@@ -1,0 +1,796 @@
+{
+  "priorityRank": 46,
+  "seoSlug": "2025-lien-truong-thpt-nghe-an-ma-de-le",
+  "examSlug": "2025_lien-truong-thpt-nghe-an-ma-de-le",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề Lẻ)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Liên THPT Nghệ An (Mã đề Lẻ) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề Lẻ) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1026,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "The Flipped Classroom",
+    "Autonomous Vehicles",
+    "Meme"
+  ],
+  "sectionBreakdown": {
+    "READING_8Q": 8,
+    "ARRANGEMENT": 5,
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "ADV_CLOZE": 6,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề Lẻ) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1026 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Flipped Classroom & Autonomous Vehicles.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a feature of the flipped classroom?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teachers provide individual support during class.",
+        "B": "Lectures are delivered live during class.",
+        "C": "Students watch lessons at home.",
+        "D": "Classroom time is used for pro"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a feature of the flipped classroom?\n- **A.** Teachers provide individual support during class.\n- **B.** Lectures are delivered live during class.\n- **C.** Students watch lessons at RP\n- **D.** Classroom time is used for problem-solving activities.\nDICH BAI:\nThe flipped classroom is an innovative teaching method where traditional learning structures are reversed. Instead of listening to lectures in class and doing ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Lectures are delivered live during class.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Mary",
+          "text": "I've been doing well. I've just finished my final exams."
+        },
+        {
+          "label": "b",
+          "speaker": "Jane",
+          "text": "It's been so long! How have you been?"
+        },
+        {
+          "label": "c",
+          "speaker": "Jane",
+          "text": "That’s great! How did they go?"
+        }
+      ],
+      "options": {
+        "A": "b-c-a",
+        "B": "c-b-a",
+        "C": "b-a-c",
+        "D": "a-b-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Mary: I've been doing well. I've just finished my final exams.\nb. Jane: It's been so long! How have you been?\nc. Jane: That’s great! How did they go?\n- **A.** b-c-a\n- **B.** c-b-a\n- **C.** b-a-c\n- **D.** a-b-c",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "Bring along curiosity and (16) ________ our community.",
+      "utterances": [],
+      "options": {
+        "A": "succeed in",
+        "B": "take part in",
+        "C": "come out",
+        "D": "deal with"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... along curiosity and [ take part in ] our community. ...",
+      "explanationVi": "- **A.** succeed in\n- **B.** take part in\n- **C.** come out\n- **D.** deal with Giải thích\nKiến thức về cụm động từ (Phrasal verbs):\n- **A.** succeed in: thành công trong việc gi\n- **B.** take part in: tham gia vào\n- **C.** come out: xuất hiện, ra mat\n- **D.** deal with: đối phó với",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.88,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "along curiosity and",
+        "blankSlot": "take part in",
+        "rightAnchor": "our community",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In 2021, a major breakthrough occurred when an autonomous vehicle (20) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "demonstrating its effectiveness in a real-world environment",
+        "B": "which was successfully tested in a real-world environment",
+        "C": "that demonstrated its effectiveness in a real-world environment",
+        "D": "was successfully tested in a real-world environment"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... an autonomous vehicle [ was successfully tested in a real-world environment ] . ...",
+      "explanationVi": "- **A.** demonstrating its effectiveness in a real-world environment\n- **B.** which was successfully tested in a real-world environment\n- **C.** that demonstrated its effectiveness in a real-world environment\n- **D.** was successfully tested in a real-world environment",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an autonomous vehicle",
+        "blankSlot": "was successfully tested in a real-world environment",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Experience the thrill of competition at the new premium court of the Hoiana Resort & Golf, (26) ________ eight state-of-the-art indoor and outdoor competition areas.",
+      "utterances": [],
+      "options": {
+        "A": "featured",
+        "B": "featuring",
+        "C": "where feature",
+        "D": "was featured"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... Resort & Golf, [ featuring ] eight state-of-the-art indoor ...",
+      "explanationVi": "- **A.** featured\n- **B.** featuring\n- **C.** where feature\n- **D.** was featured Giải thích Rút gọn mệnh đề quan hệ:\n- Khi rút gọn mệnh đề quan hệ dang chủ động. ta lược bỏ đại từ quan hệ và to be (nếu có), chuyển V\nthành V-ing (which features featuring).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Resort & Golf,",
+        "blankSlot": "featuring",
+        "rightAnchor": "eight state-of-the-art indoor",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.53
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.35
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.79
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.54
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.73
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.79
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.92
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.53
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.66
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.14
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.01
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.36
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.66
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.59
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.47
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.49
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.43
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.08
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.8
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.77
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.8
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.01
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.47
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.49
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.5
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.14
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.58
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 3 does the following sentence best fit?\nThis widespread reach leads to diverse interpretations, with each version of a meme adding a unique twist or perspective to the original idea.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 3 does the following sentence best fit?\nThis widespread reach leads to diverse interpretations, with each version of a meme adding a\nunique twist or perspective to the original idea.\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nCâu nao sau đây phù hợp nhất với vi tri nào trong đoạn 3?\nSự lan truyên rộng rãi này dẫn đến nhiều cách diễn giải khác nhau, trong đó môi phiên bản meme lại bo sung thêm một góc nhìn hoặc nét độc đáo ch",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.01,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 5?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Memes showcase the creativity of internet users, turning concepts into viral content.",
+        "B": "Memes reflect society's consciousness, uniting people and revealing cultural insights.",
+        "C": "Memes capture societal trends, spreading ideas quickly across online communities.",
+        "D": "Memes often mirror public opinions, providing commentary on social issues or events."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 5?\n- **A.** Memes showcase the creativity of internet users, turning concepts into viral content.\n- **B.** Memes reflect society's consciousness, uniting people and revealing cultural insights.\n- **C.** Memes capture societal trends, spreading ideas quickly across online communities.\n- **D.** Memes often mirror public opinions, providing commentary on social issues or events.\nCâu nào sau đây tóm tat tốt nhất",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tóm tắt ý chính Đoạn 5",
+        "blankSlot": "Memes reflect society's consciousness, uniting people and revealing cultural insights.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Memes are a form of modern folk art that reflects societal values.",
+        "B": "Memes are generally restricted to specific audiences on some certain platforms.",
+        "C": "Memes are limited in their ability to address social issues.",
+        "D": "Memes primarily serve as entertainment with no deeper meaning."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the foll an be inferred from the passage?\n- **A.** Memes are a form of modern folk art that reflects societal values.\n- **B.** Memes are generally restricted to specific audiences on some certain platforms.\n- **C.** Memes are limited in their ability to address social issues.\n- **D.** Memes primarily serve as entertainment with no deeper meaning.\nĐiều nào có thể suy ra từ bài đọc?\n- **A.** Meme là một dang nghệ thuật dân gian hiện dai phan ánh các",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Memes are a form of modern folk art that reflects societal values.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "industry.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, being adaptable and learning quickly are critical skills for succeeding in this fast- paced"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In the past three years, I have developed these abilities through various challenges and projects."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Therefore, I am confident that I can meet the demands of any high-pressure work environment."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Having a strong foundation in problem-solving has allowed me to thrive in my career."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "This skillset has been essential to my progress and will be a valuable asset moving forward."
+        }
+      ],
+      "options": {
+        "A": "b-d-a-c-e",
+        "B": "d-e-b-a-c",
+        "C": "d-b-a-e-c",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, being adaptable and learning quickly are critical skills for succeeding in this fast- paced\nindustry.\nb. In the past three years, I have developed these abilities through various challenges and projects.\nc. Therefore, I am confident that I can meet the demands of any high-pressure work environment.\nd. Having a strong foundation in problem-solving has allowed me to thrive in my career.\ne. This skillset has been essential to my progress and will ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → e → b → a → c",
+        "rightAnchor": "Chốt ý (c): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Autonomous vehicles rely on sophisticated systems (21) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "that combines various technologies for improved safety",
+        "B": "integrate various technologies for optimal performance",
+        "C": "which incorporate multiple technologies for effective navigation",
+        "D": "combined different technologies for safe travel"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... on sophisticated systems [ which incorporate multiple technologies for effective navigation ] . ...",
+      "explanationVi": "- **A.** that combines various technologies for improved safety\n- **B.** integrate various technologies for optimal performance\n- **C.** which incorporate multiple technologies for effective navigation\n- **D.** combined different technofoci\nor safe travel\nTa thay câu đã có chủ ngữ chính ‘Autonomous vehicles’ (Các phương tiện tự lái) và động từ chính ‘rely’. Do vậy, ta có thé sử dụng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ.\nLoại A vi chia sai dang động",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "on sophisticated systems",
+        "blankSlot": "which incorporate multiple technologies for effective navigation",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Meme là một hình thức thê hiện băng hình ảnh thay đổi nhanh chong, cung cấp sự giải trí và định hình xu hướng mạng xã hội của giới trẻ. => Sai ở ‘among teenagers’ và chưa tóm tat được day đủ nội dung bai.",
+        "B": "A meme is a humorous or satirical cultural element that spreads quickly online, serving as modern folk art and social commentary.",
+        "C": "A meme is a neutral image or video that evolves rapidly, providing insight into popular culture and cyber bullying issues.",
+        "D": "A meme is a piece of content that spreads through TikTok and Facebook, often influenced by current events and humor."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\nA.A meme is a visual representation that changes quickly, offering entertainment and shaping\nsocial media trends among teenagers.\n- **B.** A meme is a humorous or satirical cultural element that spreads quickly online, serving as modern folk art and social commentary.\n- **C.** A meme is a neutral image or video that evolves rapidly, providing insight into popular culture and cyber bullying issues.\n- **D.*",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "A meme is a humorous or satirical cultural element that spreads quickly online, serving as modern folk art and social commentary.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"actively participate in their learning process tend to retain information longer.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Research indicates that active learners forget information more quickly.",
+        "B": "Information is always forgotten without teacher involvement.",
+        "C": "Active learning has no significant effect on information retention.",
+        "D": "Students remember information better when they actively engage in learning."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Research indicates that active learners forget information more quickly.\n- **B.** Information is always forgotten without teacher involvement.\n- **C.** Active learning has no significant effect on information retention.\n- **D.** Students remember information better when they actively engage in learning.\nCâu nào sau đây diễn đạt lại tot nhất câu được gạch duéi trong đoạ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Students remember information better when they actively engage in learning.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"They serve as a means of social commentary, often providing a quick and_relatable_way to express opinions or highlight irrationalities.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "They provide social commentary, expressing opinions and highlighting irrationalities effectively.",
+        "B": "They spread easily, becoming symbols of popular culture that resonate with a wide audience.",
+        "C": "Memes evolve rapidly, influencing trends and shaping online culture in many unique ways.",
+        "D": "Memes are often shared for fun, providing a way to lighten the mood and connect with others."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** They provide social commentary, expressing opinions and highlighting irrationalities effectively.\n- **B.** They spread easily, becoming symbols of popular culture that resonate with a wide audience.\n- **C.** Memes evolve rapidly, influencing trends and shaping online culture in many unique ways.\n- **D.** Memes are often shared for fun, providing a way to lighten the mo",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "They provide social commentary, expressing opinions and highlighting irrationalities effectively.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Nghệ An (Mã đề Lẻ) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "beneficial",
+      "word": "beneficial",
+      "meaningVi": "có ích, có lợi"
+    },
+    {
+      "slug": "flexible",
+      "word": "flexible",
+      "meaningVi": "linh hoạt, mềm dẻo"
+    },
+    {
+      "slug": "plan",
+      "word": "plan",
+      "meaningVi": "lên kế hoạch; bản kế hoạch, sơ đồ"
+    },
+    {
+      "slug": "stage",
+      "word": "stage",
+      "meaningVi": "tổ chức, dàn dựng (sự kiện, vở kịch, triển lãm); sân khấu, giai đoạn"
+    },
+    {
+      "slug": "position",
+      "word": "position",
+      "meaningVi": "tư thế, vị trí, chức vụ; đặt vào đúng vị trí"
+    },
+    {
+      "slug": "host",
+      "word": "host",
+      "meaningVi": "tổ chức, đăng cai"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "371ca668901da0999a4c91d021ee979c"
+}

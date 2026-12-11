@@ -1,0 +1,823 @@
+{
+  "priorityRank": 51,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-thanh-hoa",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-thanh-hoa",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Thanh Hóa",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 Sở GD Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Thanh Hóa chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1198,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Discover The Stunning Beauty Of Moc Chau, Son La!",
+    "How To Stay Alive In The Job Market?",
+    "Nellie Bly",
+    "Being A Responsible Digital Citizen"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Thanh Hóa được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1198 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Discover The Stunning Beauty Of Moc Chau, Son La! & How To Stay Alive In The Job Market?.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Looking for a (1) ________ destination to escape from the busy city life?",
+      "utterances": [],
+      "options": {
+        "A": "fascinated",
+        "B": "fascinating",
+        "C": "fascination",
+        "D": "fascinate"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... Looking for a [ fascinating ] destination to escape ...",
+      "explanationVi": "- **A.** fascinated\n- **B.** fascinating\n- **C.** fascination\n- **D.** fascinate Giải thích:\nDICH BAI:\nDISCOVER THE STUNNING BEAUTY OF KHAM PHA VE ĐẸP TUYET VOI CUA\nMOC CHAU, SON LA! MOC CHAU, SON LA!\nLooking for a fascinating destination to | Bạn đang tìm kiếm một điểm đến day cuốn hút escape from the busy city life? Moc Chau, | để thoát khỏi nhịp sống hối hả của thành phố? located in Son La province, is a paradise for | Mộc Châu, năm ở tỉnh Sơn La, là th",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.75,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "Looking for a",
+        "blankSlot": "fascinating",
+        "rightAnchor": "destination to escape",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "More and more businesses are using (8) ________ human resources, working remotely.",
+      "utterances": [],
+      "options": {
+        "A": "imported",
+        "B": "outsourced",
+        "C": "utilized",
+        "D": "orchestrated"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... businesses are using [ outsourced ] human resources, working ...",
+      "explanationVi": "- **A.** imported\n- **B.** outsourced\nKiến thức về từ vựng:\n- **A.** imported /1m 'po:rtid/ (adj): nhập khâu\n- **C.** utilized\n- **D.** orchestrated\n- **B.** outsourced /'aut.so:rst/ (v): thuê ngoài, gia công bên ngoài\n- **C.** utilized /‘ju:.tel.aizd/ (v): tận dụng. sử dụng hiệu qua\n- **D.** orchestrated /'2:r.ke.strer.trd/ (v): dàn dung, sắp xếp một cách có tô chức\nTam dịch: More and more businesses are using outsourced human resources, working remotely.",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.42,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "businesses are using",
+        "blankSlot": "outsourced",
+        "rightAnchor": "human resources, working",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "(Adapted from i-Learn Smart World)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Linda",
+          "text": "Not recently, but I'm really interested in the upcoming Mid-Autumn Festival."
+        },
+        {
+          "label": "b",
+          "speaker": "Nam",
+          "text": "Me too! I love the mooncakes and the lantern parade."
+        },
+        {
+          "label": "c",
+          "speaker": "Nam",
+          "text": "Hi Linda! Have you been to any cultural festivals lately?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "c-a-b",
+        "C": "c-b-a",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Linda: Not recently, but I'm really interested in the upcoming Mid-Autumn Festival.\nb. Nam: Me too! I love the mooncakes and the lantern parade.\nc. Nam: Hi Linda! Have you been to any cultural festivals lately?\n(Adapted from i-Learn Smart World)\n- **A.** a-b-c\n- **B.** c-a-b\n- **C.** c-b-a\n- **D.** b-c-a",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Lời chào mở đầu",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Her parents named her Elizabeth Jane Cochran She (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "was originally named Elizabeth Jane Cochran by her parents.",
+        "B": "originally named her Elizabeth Jane Cochran by her parents.",
+        "C": "was her original name, given by her parents as Elizabeth Jane Cochran.",
+        "D": "had been named Elizabeth Jane Cochran from her parents."
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Jane Cochran She [ was originally named Elizabeth Jane Cochran by her parents. ] . ...",
+      "explanationVi": "(Adapted from i-Learn Smart World)\n- **A.** was originally named Elizabeth Jane Cochran by her parents.\n- **B.** originally named her Elizabeth Jane Cochran by her parents.\n- **C.** was her original name, given by her parents as Elizabeth Jane Cochran.\n- **D.** had been named Elizabeth Jane Cochran from her parents.\nDICH BAI\nNellie Bly was an American journalist, best known for her investigative reporting. She also made the fastest trip around the world. S",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.2,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Jane Cochran She",
+        "blankSlot": "was originally named Elizabeth Jane Cochran by her parents.",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "According to the passage, which of the following is NOT mentioned as a characteristic\nof a responsible digital citizen?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "They always respect other people's privacy.",
+        "B": "They are careful about their online behaviour",
+        "C": "They avoid using social m dpe. © protect themselves.",
+        "D": "They try to be polite in online interactions."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "According to the passage, which of the following is NOT mentioned as a characteristic\nof a responsible digital citizen?\n- **A.** They always respect other people's privacy.\n- **B.** They are careful about their online behaviour\n- **C.** They avoid using social media to protect themselves.\n- **D.** They try to be polite in online interactions.\nDICH BAI\nBEING A RESPONSIBLE DIGITAL|TRG THÀNH MỘT CONG DAN SỐ\nCITIZEN TRACH NHIEM\nThese days, digital technology i",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "They avoid using social m dpe. © protect themselves.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.72
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.89
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.01
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.65
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.94
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.52
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.55
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.2
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.72
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.21
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.82
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.26
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.19
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.2
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.99
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.67
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.12
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.13
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.54
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.6
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.67
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.14
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.35
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.91
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.9
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.57
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.51
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.01
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.42
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.23
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\n\"It includes similar pushing and stretching exercises but is performed using special equipment that resembles a rowing machine.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\n\"It includes similar pushing and stretching exercises but is performed using special equipment\nthat resembles a rowing machine.\"\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Dynamic Running Therapy combines exercise with talk therapy in a comfortable setting.",
+        "B": "Running therapy is a modern fitness trend that blends affordability with long-distance training.",
+        "C": "Running with a therapist improves emotional well-being but does not enhance physical",
+        "D": "Running therapy is an effective workout designed for active individuals who enjoy exercising"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the followin\nA*\nest summarises paragraph 3?\n- **A.** Dynamic Running Therapy combines exercise with talk therapy in a comfortable setting.\n- **B.** Running therapy is a modern fitness trend that blends affordability with long-distance training.\n- **C.** Running with a therapist improves emotional well-being but does not enhance physical endurance.\n- **D.** Running therapy is an effective workout designed for active individuals who enjoy exercising",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Dynamic Running Therapy combines exercise with talk therapy in a comfortable setting.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1? (\"stairs for a few days afterward.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Although it appears simple at first, be cautious—by the end of the session, your thighs will",
+        "B": "It may seem easy at first, but you'll feel relaxed afterward and find walking up and down stairs easy for days.",
+        "C": "While it looks uncomplicated initially, be warned— by the end of the session, your thighs will swell, and you could struggle with stair climbing for several days.",
+        "D": "Even though it seems effortless at first, don't underestimate it by the end of the session, you'll"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n- **A.** Although it appears simple at first, be cautious—by the end of the session, your thighs will hurt, and you might find it difficult to go up or down stairs for a few days.\n- **B.** It may seem easy at first, but you'll feel relaxed afterward and find walking up and down stairs easy for days.\n- **C.** While it looks uncomplicated initially, be warned— by the end of the s",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Although it appears simple at first, be cautious—by the end of the session, your thighs will",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1? (\"These days, digital technology is a major part of everyday life for all of us.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "These days, people mainly depend on digital technology for studying and working, not much for fun.",
+        "B": "Digital technology is widely used in various aspects of modern life, including work, education, and leisure.",
+        "C": "The role of digital technology in daily life is not very significant, and people do not rely on it often.",
+        "D": "Nowadays, digital technology is used mostly for career and educational purposes rather than"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n- **A.** These days, people mainly depend on digital technology for studying and working, not much for fun.\n- **B.** Digital technology is widely used in various aspects of modern life, including work, education, and leisure.\n- **C.** The role of digital technology in daily life is not very significant, and people do not rely on it\noften.\n- **D.** Nowadays, digital technology i",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Digital technology is widely used in various aspects of modern life, including work, education, and leisure.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "People who engage in fitness activities are generally less likely to experience emotional distress.",
+        "B": "The popularity of trampol ng ï",
+        "C": "Individuals who prefer traditional workouts may find it challenging to adapt to newer fitness trends like Dynamic Running Therapy.",
+        "D": "Specialized fitness centers are more beneficial than home workouts for achieving significant physical improvements."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** People who engage in fitness activities are generally less likely to experience emotional\ndistress.\n- **B.** The popularity of trampolining indicates a growing interest in innovative and enjoyable forms of exercise.\n- **C.** Individuals who prefer traditional workouts may find it challenging to adapt to newer fitness trends like Dynamic Running Therapy.\n- **D.** Specialized fitness centers a",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.42,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The popularity of trampol ng ï",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Cross-cultural learning has three main benefits."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Secondly, it allows us to learn new ways of thinking and problem-solving by exchanging ideas with others."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Finally, it encourages us to appreciate diversity and work together with people from various cultures"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Firstly, it helps understand and respect different backgrounds, making us more open-minded."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "So it is important to learn about different cultures around the world."
+        }
+      ],
+      "options": {
+        "A": "e-b-d-a-c",
+        "B": "a-d-b-c-e",
+        "C": "a-c-d-b-e",
+        "D": "e-d-b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Cross-cultural learning has three main benefits.\nb. Secondly, it allows us to learn new ways of thinking and problem-solving by exchanging ideas\nwith others.\nc. Finally, it encourages us to appreciate diversity and work together with people from various\ncultures\nd. Firstly, it helps understand and respect different backgrounds, making us more open-minded.\ne. So it is important to learn about different cultures around the world.\n- **A.** e-b-d-a-c\n- **C.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.26,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → d → b → c → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Additionally, local food festivals celebrate culinary diversity, offering a chance to taste various dishes while enjoying music and community."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Culinary culture connects people and reflects the identity of nations. Each dish tells a story about its history and traditions, offering a delicious way to explore different lifestyles."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In conclusion, preserving and sharing traditional cuisine helps strengthen cultural bonds and fosters deeper understanding across generations."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Moreover, cooking traditional recipes at home allows families to pass down valuable heritage and create lasting memories together."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Around the world, street food and regional specialties attract travelers who want to experience authentic flavors firsthand."
+        }
+      ],
+      "options": {
+        "A": "e-a-b-d-c",
+        "B": "a-d-e-b-c",
+        "C": "e-b-a-d-c",
+        "D": "b-e-d-a-c"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Additionally, local food festivals celebrate culinary diversity, offering a chance to taste various dishes while enjoying music and community.\nb. Culinary culture connects people and reflects the identity of nations. Each dish tells a story about\nits history and traditions, offering a delicious way to explore different lifestyles.\n- **C.** In summary, exploring culinary cultures enriches our understanding of the worl\n- **D.** Each experience, from tasti",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.19,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → d → a → c",
+        "rightAnchor": "Chốt ý (c): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention a present causal relationship of digital\nbehavior?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention a present causal relationship of digital\nbehavior?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4 Trong doan van nao tac gia đề cập đến mối quan hệ nhân qua hiện tại của hành vi kỹ thuật số?\n- **A.** Đoạn 1\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Doan 4\nTác giả đề cập đến mối quan hệ nhân quả hiện tại của hành vi kỹ thuật số ở đoạn 2.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.14,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Thanh Hóa có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 20
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "fascinating",
+      "word": "fascinating",
+      "meaningVi": "hấp dẫn, thú vị"
+    },
+    {
+      "slug": "avoid",
+      "word": "avoid",
+      "meaningVi": "tránh, ngăn ngừa"
+    },
+    {
+      "slug": "reject",
+      "word": "reject",
+      "meaningVi": "từ chối, loại bỏ; phế phẩm"
+    },
+    {
+      "slug": "protect",
+      "word": "protect",
+      "meaningVi": "bảo vệ, che chở"
+    },
+    {
+      "slug": "reasonable",
+      "word": "reasonable",
+      "meaningVi": "hợp lý"
+    },
+    {
+      "slug": "sensible",
+      "word": "sensible",
+      "meaningVi": "hợp lý, sáng suốt"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "52aae1737fa98457a74ee1fcefe6e12c"
+}

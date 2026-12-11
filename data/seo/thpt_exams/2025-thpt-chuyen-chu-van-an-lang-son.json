@@ -1,0 +1,807 @@
+{
+  "priorityRank": 61,
+  "seoSlug": "2025-thpt-chuyen-chu-van-an-lang-son",
+  "examSlug": "2025_thpt-chuyen-chu-van-an-lang-son",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Chu Văn An - Lạng Sơn",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Chu Văn An - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Chu Văn An - Lạng Sơn chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "lang-son",
+  "provinceName": "Lạng Sơn",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 895,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Lifelong Learning",
+    "The Joy Of Reading",
+    "Boosting Your Confidence",
+    "Fhe Rban Shift"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 5,
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Chu Văn An - Lạng Sơn được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~895 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Lifelong Learning & The Joy Of Reading.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In recent years, advancements in AI, to a large extent, (1) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "have led to the development of innovative diagnostic solutions",
+        "B": "of which has enabled the creation of diagnostic tools",
+        "C": "while bringing advanced diagnostic equipment into practice",
+        "D": "that created new diagnostic tools for diseases"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... a large extent, [ have led to the development of innovative diagnostic solutions ] . ...",
+      "explanationVi": "- **A.** have led to the development of innovative diagnostic solutions\n- **B.** of which has enabled the creation of diagnostic tools\n- **C.** while bringing advanced diagnostic equipment into practice\n- **D.** that created new diagnostic tools for diseases\nDICH BAI:\nArtificial intelligence (AI) is transforming various\nsectors, and healthcare is no exception. In recent\nyears, advancements in AI, to a extent, has\nled to the development of inno vative iagno",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.8,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a large extent,",
+        "blankSlot": "have led to the development of innovative diagnostic solutions",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Many people find reading to be an (6) ________ experience, as it allows them to escape into a different world.",
+      "utterances": [],
+      "options": {
+        "A": "excited",
+        "B": "excite",
+        "C": "exciting",
+        "D": "excitement"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... to be an [ exciting ] experience, as it ...",
+      "explanationVi": "- **A.** excited\n- **B.** excite\n- **C.** exciting\n- **D.** excitement\nDICH BAI:\nTHE JOY OF READING NIEM VUL CUA VIỆC ĐỌC SÁCH\nMany people find reading to be an exciting experience, as it allows them to escape into a different world. For those who want to build a lifelong reading habit, choosing books that match their interests can make reading more enjoyable.\nA \"Read Together’\nencourages people to share books with friends and\nrecent program named\ndiscuss ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.7,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "to be an",
+        "blankSlot": "exciting",
+        "rightAnchor": "experience, as it",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "DETERMINER_QUANTIFIER",
+      "stem": "",
+      "contextSentence": "Confidence Facts: Studies show that only 35% of people report feeling confident in their abilities, while (12) ________ struggle with self-doubt.",
+      "utterances": [],
+      "options": {
+        "A": "other",
+        "B": "another",
+        "C": "the other",
+        "D": "the others"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... their abilities, while [ the others ] struggle with self-doubt. ...",
+      "explanationVi": "- **A.** other C. the other D. the others",
+      "topicNameVi": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
+      "microRuleFormulaVi": "another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)",
+      "commonTrapWarningVi": "Nhầm lẫn 'other' (cần danh từ sau) với 'others' (đứng độc lập), hoặc dùng 'another' với danh từ số nhiều.",
+      "calibratedBand": 7.48,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "their abilities, while",
+        "blankSlot": "the others",
+        "rightAnchor": "struggle with self-doubt",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners & Quantifiers)"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "Hi Alex,\nBest,\nCatherine",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "I feel much more confident about presenting it now."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "I hope we can work together again in the future!"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Let me know if you're available for another collaboration soon."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Thanks so much for your help with the project last week."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Your suggestions really improved the final outcome."
+        }
+      ],
+      "options": {
+        "A": "a-c-b-d-e",
+        "B": "a-b-c-d-e",
+        "C": "a-d-b-c-e",
+        "D": "d-e-a-b-c"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Hi Alex,\na. I feel much more confident about presenting it now.\nb. I hope we can work together again in the future!\nc. Let me know if you're available for another collaboration soon.\nd. Thanks so much for your help with the project last week.\ne. Your suggestions really improved the final outcome.\nBest,\nCatherine\n- **A.** a-c-b-d-e\n- **B.** a-b-c-d-e\n- **C.** a-d-b-c-e\n- **D.** d-e-a-b-c\nDICH BAI:\nHi Alex, Xin chao Alex,\nThanks so much for your help with th",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.88,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Phản hồi trực tiếp lượt trước",
+        "blankSlot": "d → e → a → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 1? (\"Kazuhiko Moriyama is betting that well-rested workers are good for business.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The points provide discounts on food items in the cafeteria worth up to 64,000 yen.",
+        "B": "The points give priority access to meals costing up to 64.000 yen in the cafeteria.",
+        "C": "The points can be used to buy meals on the house valued at up to 64,000 yen.",
+        "D": "The points can be redeemed for food in the company cafeteria worth up to 64,000 yen."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 1?\n- **A.** The points provide discounts on food items in the cafeteria worth up to 64,000 yen.\n- **B.** The points give priority access to meals costing up to 64.000 yen in the cafeteria.\n- **C.** The points can be used to buy meals on the house valued at up to 64,000 yen.\n- **D.** The points can be redeemed for food in the company cafeteria worth up to 64,000 yen.\nDICH BAI:\nKazu",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The points can be redeemed for food in the company cafeteria worth up to 64,000 yen.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.37
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.53
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.92
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.7
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.66
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.81
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.1
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.73
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.28
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.48
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.22
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.41
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.46
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.15
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.09
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.88
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.98
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.38
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.99
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.87
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.76
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.16
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.64
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.59
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.01
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.22
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.26
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.06
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.61
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.57
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.13
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.07
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.59
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n- **A.** (ID\nDICH BAI:\nSustainable agriculture has emerged as a solution to the environmental and health issues caused by traditional farming methods. Basically, sustainable agriculture seeks to balance environmental and economic needs. This approach focuses on balancing food production with the preservation of\nnatural resources and aims to pro\nsupply for future generations] “\nNông nghiệp bên vững ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.26,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sustainable agriculture is more costly but offers minimal environmental benefits.",
+        "B": "Natural pest control methods are insufficient to reduce farming's carbon footprint.",
+        "C": "Sustainable agriculture alone cannot fully address climate change.",
+        "D": "Greenhouse gas emissions are mostly produced through agricultural practices."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Sustainable agriculture is more costly but offers minimal environmental benefits.\n- **B.** Natural pest control methods are insufficient to reduce farming's carbon footprint.\n- **C.** Sustainable agriculture alone cannot fully address climate change.\n- **D.** Greenhouse gas emissions are mostly produced through agricultural practices.\nĐiều nao sau đây có thể suy ra từ bài đọc?\n- **A.** Nông ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Sustainable agriculture alone cannot fully address climate change.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sustainable agriculture involves complex changes that prevent many from adopting it.",
+        "B": "Sustainable farming has grown in popularity due to increased consumer awareness.",
+        "C": "The environmental effects of food choices are less significant than previously thought.",
+        "D": "Organic farming techniques are difficult for farmers to adopt."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Sustainable agriculture involves complex changes that prevent many from adopting it.\n- **B.** Sustainable farming has grown in popularity due to increased consumer awareness.\n- **C.** The environmental effects of food choices are less significant than previously thought.\n- **D.** Organic farming techniques are difficult for farmers to adopt.\nCâu nào sau đây tóm tắt tot nhất đoạn 3?\n- **A.** Nông ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Sustainable farming has grown in popularity due to increased consumer awareness.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Conventional agriculture remains efficient, but sustainable methods reduce dependency on",
+        "B": "Sustainable farming practices are effective primarily due to technological advancements in",
+        "C": "Sustainable agriculture aims to balance resource preservation with farming needs while",
+        "D": "Sustainable farming should be implemented worldwide as it is the preferred method for"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Conventional agriculture remains efficient, but sustainable methods reduce dependency on\nnatural resources and assist in solving environmental problems.\n- **B.** Sustainable farming practices are effective primarily due to technological advancements in\nagriculture and the increasing demand for organic food.\n- **C.** Sustainable agriculture aims to balance resource preservation with farming needs ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Sustainable agriculture aims to balance resource preservation with farming needs while",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"methods contribute to greenhouse gas emissions, practices like crop diversity, natural pest i i inimi int.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Global sustainability efforts encourage farming practices with low environmental impact.",
+        "B": "By focusing on crop diversity, sustainable practices can limit future farming options.",
+        "C": "Sustainable agriculture methods improve soil health while maximizing output.",
+        "D": "Farming methods that produce greenhouse gases are harmful to the environment."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Global sustainability efforts encourage farming practices with low environmental impact.\n- **B.** By focusing on crop diversity, sustainable practices can limit future farming options.\n- **C.** Sustainable agriculture methods improve soil health while maximizing output.\n- **D.** Farming methods that produce greenhouse gases are harmful to the environment.\nCau nao sau d",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Global sustainability efforts encourage farming practices with low environmental impact.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "offensive or disrespectful, particularly among younger generations.\nsocial media etiquette.\n65% of social media users in Vietnam have encountered\noffensive language in online interactions.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Furthermore, language that includes slurs or derogatory terms can escalate tensions and lead to online conflicts among users."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "A recent study found that certain Vietnamese phrases used on social media are often perceived as"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This highlights the importance of promoting a positive online environment in discussions about"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In fact, research indicates that ac"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In conclusion, being mindful of language use on social media is essential to fostering respectful communication and avoiding misunderstandings"
+        }
+      ],
+      "options": {
+        "A": "d-b-c-a-e",
+        "B": "b-a-d-c-e",
+        "C": "e-a-d-b-c",
+        "D": "b-e-a-c-d"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Furthermore, language that includes slurs or derogatory terms can escalate tensions and lead to\nonline conflicts among users.\nb. A recent study found that certain Vietnamese phrases used on social media are often perceived as\noffensive or disrespectful, particularly among younger generations.\nc. This highlights the importance of promoting a positive online environment in discussions about\nsocial media etiquette.\nd. In fact, research indicates that nearl",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the specific reward system for employees\nwho get enough sleep?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 3",
+        "B": "Paragraph 1",
+        "C": "Paragraph 2",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the specific reward system for employees\nwho get enough sleep?\n- **A.** Paragraph 3\n- **B.** Paragraph 1\n- **C.** Paragraph 2\n- **D.** Paragraph 4 Trong đoạn nào tác gia để cập đến hệ thong thưởng cụ thé cho nhân viên ngủ đủ giấc?\n- **A.** Đoạn 3\n- **B.** Đoạn 1\n- **C.** Đoạn 2\n- **D.** Đoạn 4",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 1",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Demand for sustainably sourced food has minimal impact on farming methods.",
+        "B": "Soil degradation increases as a result of sustainable practices.",
+        "C": "Conventional agriculture offers better methods for combating climate change.",
+        "D": "Sustainable farming is a contributory factor in mitigating climate change."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Demand for sustainably sourced food has minimal impact on farming methods.\n- **B.** Soil degradation increases as a result of sustainable practices.\n- **C.** Conventional agriculture offers better methods for combating climate change.\n- **D.** Sustainable farming is a contributory factor in mitigating climate change.\nCau nao sau day DUNG theo bai doc?\n- **A.** Nhu câu về thực phẩm có nguôn g",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Sustainable farming is a contributory factor in mitigating climate change.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Chu Văn An - Lạng Sơn có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "excitement",
+      "word": "excitement",
+      "meaningVi": "sự phấn khích, hào hứng"
+    },
+    {
+      "slug": "reward",
+      "word": "reward",
+      "meaningVi": "phần thưởng"
+    },
+    {
+      "slug": "remind",
+      "word": "remind",
+      "meaningVi": "nhắc nhở"
+    },
+    {
+      "slug": "reduce",
+      "word": "reduce",
+      "meaningVi": "giảm bớt"
+    },
+    {
+      "slug": "offer",
+      "word": "offer",
+      "meaningVi": "đề nghị, cung cấp; lời đề nghị, ưu đãi"
+    },
+    {
+      "slug": "create",
+      "word": "create",
+      "meaningVi": "tạo ra"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "3bc1465794bcf72f9da722fbbaa16f4f"
+}

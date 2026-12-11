@@ -1,0 +1,781 @@
+{
+  "priorityRank": 48,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-bac-ninh",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-bac-ninh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Ninh",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 Sở GD Bắc Ninh (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Ninh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1270,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "A Place In The Sun",
+    "Can You Help Save Our Planet?",
+    "The Rise Of Airbnb",
+    "Power Of Connection"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 7,
+    "PASSAGE_CLOZE": 6,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Ninh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1270 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề A Place In The Sun & Can You Help Save Our Planet?.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "I seem to have no (1) ________ , these days.",
+      "utterances": [],
+      "options": {
+        "A": "feeling",
+        "B": "energy",
+        "C": "health",
+        "D": "spirit"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... to have no [ energy ] , these days. ...",
+      "explanationVi": "- **A.** feeling\n- **B.** energy\n- **C.** health\n- **D.** spirit Giải thích:\nDICH BAI\nTo think that there are places where the sky is | Thật khó tin khi nghĩ rang có những noi bau trời always blue and the flowers bloom in January! lúc nao cũng xanh và hoa nở rộ vào thang Giêng!\n... Goodness me! Is that the time! And I’ve sucha\nlot to do. I seem to have no energy, these days. I | Ôi trời, đã muộn thé này rôi sao! Mà tôi còn bao `\nthink perhaps it’s the weat",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 6.87,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "to have no",
+        "blankSlot": "energy",
+        "rightAnchor": ", these days",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "DETERMINER_QUANTIFIER",
+      "stem": "",
+      "contextSentence": "Soot from open waste burning has (7) ________ strong",
+      "utterances": [],
+      "options": {
+        "A": "an",
+        "B": "the",
+        "C": "a",
+        "D": "no article"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... waste burning has [ a ] strong ...",
+      "explanationVi": "- **A.** an\n- **B.** the Ca D. no article",
+      "topicNameVi": "Mạo từ (a / an / the / Ø)",
+      "microRuleFormulaVi": "a/an + N đếm được số ít (chưa xác định) | the + N xác định / so sánh nhất | Ø + N số nhiều/KĐĐ nói chung",
+      "commonTrapWarningVi": "Dùng 'a/an' trước danh từ không đếm được hoặc quên 'the' trong so sánh nhất/vật duy nhất.",
+      "calibratedBand": 5.66,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "waste burning has",
+        "blankSlot": "a",
+        "rightAnchor": "strong",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mạo từ (a / an / the / Ø)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "surgeons are also men...\n(Adapted from Global Success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Mai",
+          "text": "You're right. But I’m sure I can."
+        },
+        {
+          "label": "b",
+          "speaker": "Mum",
+          "text": "Besides medical knowledge, a surgeon must have physical and mental strength. Most"
+        },
+        {
+          "label": "c",
+          "speaker": "Mum",
+          "text": "I’m afraid I disagree. It’s not easy to be a surgeon."
+        },
+        {
+          "label": "d",
+          "speaker": "Mai",
+          "text": "Absolutely. That’s why we need more women surgeons. We can be as good as men."
+        },
+        {
+          "label": "e",
+          "speaker": "Mum",
+          "text": "Mai, Dad and I would like you to be a shop assistant."
+        },
+        {
+          "label": "f",
+          "speaker": "Mai",
+          "text": "I’m sorry, but that’s not possible. I want to go to medical school and become a surgeon."
+        }
+      ],
+      "options": {
+        "A": "e-d-c-a-f-b",
+        "B": "e-f-c-a-b-d",
+        "C": "c-a-b-d-e-f",
+        "D": "d-c-a-b-f-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Mai: You're right. But I’m sure I can.\nb. Mum: Besides medical knowledge, a surgeon must have physical and mental strength. Most\nsurgeons are also men...\nc. Mum: I’m afraid I disagree. It’s not easy to be a surgeon.\nd. Mai: Absolutely. That’s why we need more women surgeons. We can be as good as men.\ne. Mum: Mai, Dad and I would like you to be a shop assistant.\nf. Mai: I’m sorry, but that’s not possible. I want to go to medical school and become a surge",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.16,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → a → b → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word state-of-the-art in paragraph 3 OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "unconventional",
+        "B": "modern",
+        "C": "old-fashioned",
+        "D": "cutting-edge"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word state-of-the-art in paragraph 3 OPPOSITE in meaning to\n- **C.** old-fashioned\n- **A.** unconventional\n- **B.** modern D. cutting-edge\nDICH BAI\nIn 2007, design graduates, Joe Gebbie and Brian Chesky, were struggling to pay the rent for their San Francisco apartment. Hearing that there was a conference coming to town and there were no hotel rooms available, they created the website airbedandbreakfast.com where they advertised\nthree airbeds in their ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.11,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "old-fashioned",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "SYNONYM",
+      "stem": "The word handle : ph 3 could be best replaced by",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "refuse",
+        "B": "operatg ,",
+        "C": "receive",
+        "D": "manage"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word handle in paragraph 3 could be best replaced by\n- **A.** refuse\n- **B.** operate\n- **C.** receive\n- **D.** manage\n- **A.** refuse /rr fju:z/ (v): từ chối, không chấp nhận\n- **B.** operate /'pparert/ (v): vận hành, điêu khiến\n- **C.** receive /r1 si:v/ (v): nhận, tiếp nhận\n- **D.** manage /'mœnidz/ (v): quản lý, điêu hành, xoay xở handle (v); xử lý = manage Thong tin:\nThe team decided that they would have to handle payment for the bookings. (Nhóm s",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.72,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "best replaced by",
+        "blankSlot": "manage",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.7
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.27
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.75
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.39
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.66
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.25
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.92
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.38
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.04
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.16
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.55
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.55
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.9
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.48
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.36
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 6.72
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.49
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.6
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.26
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.49
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.96
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.8
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.49
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.77
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.91
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.94
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.6
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.15
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.31
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.7
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.85
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.43
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.48
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.75
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 2 does the following sentence best fit?\nSolar power is all about harnessing the energy of the sun by using solar panels to convert sunlight into usable electricity.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "dD",
+        "B": "®",
+        "C": "dV)",
+        "D": "dID"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 2 does the following sentence best fit?\nSolar power is all about harnessing the energy of the sun by using solar panels to convert sunlight\ninto usable electricity.\nA.D\nB.@\n- **C.** (IV)\n- **D.** ID",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.94,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "®",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In response to the challenges of climate change, the growing use of renewable energy sources is the cornerstone of the energy transition, and no type of energy is better than solar and wind power.",
+        "B": "In the context of climate change, the energy transition with two particular types of energy at the centre of this movement, namely solar power and wind power, will definitely address the need for a better and more sustainable future.",
+        "C": "In response to climate change, the green transition is adopted to reduce emissions and mitigate",
+        "D": "The critical importance of and the strong commitment to energy transition in climate change response are highlighted."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** In response to the challenges of climate change, the growing use of renewable energy sources is\nthe cornerstone of the energy transition, and no type of energy is better than solar and wind power.\n- **B.** In the context of climate change, the energy transition with two particular types of energy at the centre of this movement, namely solar power and wind power, will definitely address the need f",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "In the context of climate change, the energy transition with two particular types of energy at the centre of this movement, namely solar power and wind power, will definitely address the need for a better and more sustainable future.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Wind and solar power make a considerable contribution to a green environment, and switching to green energy sources promotes investment in sustainable development.",
+        "B": "Using renewable energy sources can boost sustainable development and create ecosystem resiliency.",
+        "C": "Switching to renewable energy sources like wind and solar power can enhance energy independence and mitigate climate change.",
+        "D": "Wind and solar energy have an important role in reducing greenhouse gas emissions and"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 4?\n- **A.** Wind and solar power make a considerable contribution to a green environment, and switching to green energy sources promotes investment in sustainable development.\n- **B.** Using renewable energy sourqss can boost sustainable development and create ecosystem\nresiliency.\nỶ ©\n»\n- **C.** Switching to renewable energy sources like wind and solar power can enhance energy\nindependence and mitigate clim",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "Wind and solar energy have an important role in reducing greenhouse gas emissions and",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer imply that there was a temporary need for\naccommodation in the city, which led to Gebbie and Chesky’s decision?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 3",
+        "B": "paragraph 2",
+        "C": "Paragraph 1",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer imply that there was a temporary need for\naccommodation in the city, which led to Gebbie and Chesky’s decision?\n- **A.** Paragraph 3\n- **B.** paragraph 2\n- **C.** Paragraph 1\n- **D.** Paragraph 4 Trong đoạn nao, người viết ám chỉ rang có nhu cau tạm thời về chỗ ở trong thành pho, dan đến quyết định của Gebbie và Chesky?\n- **A.** Đoạn 3\n- **B.** Đoạn 2\n- **C.** Đoạn 1\n- **D.** Đoạn 4\nTrong đoạn 1, người viết ám chỉ răng có",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 1",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 25,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Since then Airbnb has gone from strength to strength.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Airbnb has built up more strength in the present economic climate.",
+        "B": "Since that time Airbnb has been out of the frying pan into the fire.",
+        "C": "Airbnb has become more and more successful ever since.",
+        "D": "From that moment on Airbnb has been supposed to be smooth sailing."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Airbnb has built up more strength in the present economic climate.\n- **B.** Since that time Airbnb has been out of the frying pan into the fire.\n- **C.** Airbnb has become more and more successful ever since.\n- **D.** From that moment on Airbnb has been supposed to be smooth sailing.\nĐiều nào sau đây là cách diễn đạt tốt nhất câu được gạch chân trong đoạn 4?\n- **A.** A",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Airbnb has become more and more successful ever since.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred from the last paragraph of the text?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "There exists little infrastructure for renewable energy at present.",
+        "B": "Green energy costs are rising.",
+        "C": "The downsides of green energy could soon outweigh the benefits.",
+        "D": "Green energy will enhance green living."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred from the last paragraph of the text?\n- **A.** There exists little infrastructure for renewable energy at present.\n- **B.** Green energy costs are rising.\n- **C.** The downsides of green energy could soon outweigh the benefits.\n- **D.** Green energy will enhance green living.\nĐiêu gì có thé được suy ra từ đoạn cuối của bài viết?\n- **A.** Hiện nay, cơ sở hạ tâng cho năng lượng tái tạo còn rất ít.\n- **B.** Chi phí năng lượng xanh đang tăn",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Green energy will enhance green living.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5? (\"climate crisis and create a beffer and more sustainable future, green energy sources will undoubtedly be the key.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Should we want to halt global warming and foster more sustainable development, renewable",
+        "B": "Green energy stands as a positive example for a sustainable future, offering many benefits, from stopping the climate crisis and creating a better and more sustainable future.",
+        "C": "Green energy is another important step in stopping the climate crisis and creating a better and",
+        "D": "The key to tackling the climate crisis is to end our reliance on energy generated from fossil fuels and take advantage of renewable energy."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 5?\n- **A.** Should we want to halt global warming and foster more sustainable development, renewable\nenergy sources will, without doubt, be the most important determining factor.\n- **B.** Green energy stands as a positive example for a sustainable future, offering many benefits, from\nstopping the climate crisis and creating a better and more sustainable future.\n- **C.** Green ener",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Should we want to halt global warming and foster more sustainable development, renewable",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The tiny pieces of indoor carbon (10) ________ from indoor stoves can enter the human body and cause serious health problems.",
+      "utterances": [],
+      "options": {
+        "A": "release",
+        "B": "releases",
+        "C": "released",
+        "D": "releasing Rút gon mệnh đề quan hệ:"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... of indoor carbon [ released ] from indoor stoves ...",
+      "explanationVi": "- **A.** release\n- **B.** releases\n- **C.** released\n- **D.** releasing Rút gon mệnh đề quan hệ:\nTa rút gon mệnh đề quan hệ ‘which is released’ băng cách lược bỏ đại từ quan hệ và to be, giữ lại động từ ở V3 ‘released’.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "of indoor carbon",
+        "blankSlot": "released",
+        "rightAnchor": "from indoor stoves",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Ninh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (6 câu) và 2 bài Đọc hiểu (17 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "component",
+      "word": "component",
+      "meaningVi": "linh kiện, thành phần, bộ phận cấu thành"
+    },
+    {
+      "slug": "pollutant",
+      "word": "pollutant",
+      "meaningVi": "chất gây ô nhiễm (trong nước, không khí)"
+    },
+    {
+      "slug": "operate",
+      "word": "operate",
+      "meaningVi": "vận hành, hoạt động, chạy (tuyến tàu/xe)"
+    },
+    {
+      "slug": "manage",
+      "word": "manage",
+      "meaningVi": "kiểm soát, xoay xở, quản lý (căng thẳng, bệnh mãn tính, công việc)"
+    },
+    {
+      "slug": "feasible",
+      "word": "feasible",
+      "meaningVi": "khả thi, có thể thực hiện được"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "45bd6ab6e5af5a2add6ba83ccb1777f9"
+}

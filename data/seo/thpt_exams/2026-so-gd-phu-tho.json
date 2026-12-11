@@ -1,0 +1,819 @@
+{
+  "priorityRank": 11,
+  "seoSlug": "2026-so-gd-phu-tho",
+  "examSlug": "2026_so-gd-phu-tho",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Phú Thọ",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2026 Sở GD Phú Thọ (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Phú Thọ chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "phu-tho",
+  "provinceName": "Phú Thọ",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1085,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Regenerative Agriculture And Eco-System Restoration"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 11,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Phú Thọ được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1085 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Regenerative Agriculture And Eco-System Restoration.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "VINFAST: VIETNAMESE AUTOMAKER’S GLOBAL AMBITION In the competitive automotive industry, VinFast (1) ________ significant financial resources to develop its electric vehicle technology.",
+      "utterances": [],
+      "options": {
+        "A": "invested",
+        "B": "saved",
+        "C": "borrowed",
+        "D": "wasted"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... automotive industry, VinFast [ invested ] significant financial resources ...",
+      "explanationVi": "- **A.** invest /ɪnˈvest/ (v): đầu tư\n- **B.** save /seɪv/ (v): tiết kiệm, dành dụm\n- **C.** borrow /ˈbɒrəʊ/ (v): vay, mượn\n- **D.** waste /weɪst/ (v): lãng phí, làm phí phạm",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "automotive industry, VinFast",
+        "blankSlot": "invested",
+        "rightAnchor": "significant financial resources",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "The summit will highlight digital platforms (7) ________ have revolutionized the way students access academic resources.",
+      "utterances": [],
+      "options": {
+        "A": "whom",
+        "B": "whose",
+        "C": "who",
+        "D": "which"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... highlight digital platforms [ which ] have revolutionized the ...",
+      "explanationVi": "Ta dùng đại từ quan hệ ‘which’ để thay thế cho danh từ ‘digital platforms’ (các nền tảng kỹ thuật số), đóng vai trò chủ ngữ trong mệnh đề quan hệ.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 6.97,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "highlight digital platforms",
+        "blankSlot": "which",
+        "rightAnchor": "have revolutionized the",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Anna",
+          "text": "I just heard APT on Youtube, and it made my day!"
+        },
+        {
+          "label": "b",
+          "speaker": "Anna",
+          "text": "Exactly! Music has such a powerful way of lifting our spirits."
+        },
+        {
+          "label": "c",
+          "speaker": "Ben",
+          "text": "That’s awesome! I love that song too; it always puts me in a good mood."
+        }
+      ],
+      "options": {
+        "A": "a – c – b",
+        "B": "a – b – c",
+        "C": "b – a – c",
+        "D": "c – b – a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.15,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → c → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "SYNONYM",
+      "stem": "The word “scorching” in paragraph 1 could be best replaced by _______.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "cool",
+        "B": "boiling",
+        "C": "freezing",
+        "D": "mild"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc",
+      "explanationVi": "Từ “” ở đoạn 1 có thể được thay thế phù hợp nhất bằng _______.\n- **A.** cool /kuːl/ (adj): mát\n- **B.** boiling /ˈbɔɪlɪŋ/ (adj): rất nóng\n- **C.** freezing /ˈfriːzɪŋ/ (adj): rất lạnh\n- **D.** mild /maɪld/ (adj): ôn hòa, dịu\n- scorching /ˈskɔːtʃɪŋ/ (adj): nóng như thiêu đốt, rất nóng = boiling (adj)",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+        "blankSlot": "scorching",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "REFERENCE",
+      "stem": "The word “itself” in paragraph 1 refers to _______.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "tradition",
+        "B": "education",
+        "C": "the SAT",
+        "D": "the demand"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Từ quy chiếu",
+      "explanationVi": "Từ ‘’ trong đoạn 1 đề cập đến _______.\n- **A.** truyền thống\n- **B.** giáo dục\n- **C.** kỳ thi SAT\n- **D.** nhu cầu\n- Từ ‘itself’ trong đoạn 1 đề cập đến ‘the SAT’.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "itself",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Từ quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.6
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.3
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.64
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.08
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.63
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.01
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.97
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.45
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.6
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.15
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.71
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.91
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.66
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.26
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.29
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.54
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.88
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.96
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.3
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.52
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.17
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.63
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.9
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.84
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.72
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.32
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.03
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.59
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.2
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.3
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.2
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.6
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in the passage does the following sentence best fit?\nOpponents, however, maintain that human potential cannot be reduced to a numerical value.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[IV]",
+        "C": "[III]",
+        "D": "[II]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất ở vị trí nào trong bài đọc?\nTuy nhiên, những người phản đối cho rằng tiềm năng của con người không thể bị thu hẹp thành một giá trị số.\n- **A.** (I)\n- **B.** (IV)\n- **C.** (III)\n- **D.** (II)\n- Vị trí (IV) phù hợp nhất vì câu cần chèn giúp hoàn thiện bức tranh về cuộc tranh luận giữa hai phe ủng hộ và phản đối tại các trường đại học.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.2,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Traditional gatherings such as family dinners and neighborhood events have long provided opportunities for people to strengthen their interpersonal bonds."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, the widespread adoption of social networking sites has significantly expanded the ways in which individuals can initiate and nurture relationships."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Social interaction patterns have changed dramatically in recent decades as digital communication tools have become ubiquitous worldwide."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This shift has prompted researchers to investigate whether online friendships offer the same psychological benefits as those formed through physical proximity."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Consequently, many experts now suggest maintaining a healthy balance between virtual connections and real-world social engagements for optimal well-being."
+        }
+      ],
+      "options": {
+        "A": "a – c – b – e – d",
+        "B": "c – a – b – d – e",
+        "C": "c – b – a – d – e",
+        "D": "c – a – d – b – e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.91,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → d → e",
+        "rightAnchor": "Chốt ý (e): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(22) ________ , particularly when local communities are empowered to manage their own resources through innovative land-use agreements.",
+      "utterances": [],
+      "options": {
+        "A": "Indeed, promising outcomes emerge in areas where scientific research is combined with indigenous practices",
+        "B": "Similarly, negative outcomes always emerge when scientific research ignores indigenous knowledge completely",
+        "C": "By contrast, promising outcomes emerge where indigenous practices replace scientific research entirely",
+        "D": "Financial obstacles prevent a wide range of positive outcomes despite scientific research and local efforts, for example"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ Indeed, promising outcomes emerge in areas where scientific research is combined with indigenous practices ] , particularly when ...",
+      "explanationVi": "- **A.** Thật vậy, những kết quả đầy hứa hẹn xuất hiện ở những khu vực nơi mà nghiên cứu khoa học được kết hợp với các tập quán bản địa => Đúng vì ngữ nghĩa củng cố,\n- **B.** Tương tự, những kết quả tiêu cực luôn luôn xuất hiện khi nghiên cứu khoa học bỏ qua hoàn toàn kiến ​​thức bản địa => Sai vì ‘always’ khiến cho ngữ nghĩa bị tuyệt đối hoá và ‘negative outcomes’ mâu thuẫn với ý ‘đặc biệt khi cộng đồng địa phương được trao quyền để quản lý nguồn tài nguy",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.88,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Indeed, promising outcomes emerge in areas where scientific research is combined with indigenous practices",
+        "rightAnchor": ", particularly when",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Furthermore, the high cost of living in cities often forces people to work longer hours, leading to a poor work-life balance."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In conclusion, while urban areas offer numerous opportunities, the associated social and financial pressures cannot be ignored."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, this rapid growth brings about significant challenges, such as housing shortages and increased pollution levels."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Urbanization has become a global phenomenon, with more people moving to cities in search of better job prospects and modern amenities."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Consequently, many urban residents struggle to find affordable accommodation near their workplaces, resulting in long daily commutes."
+        }
+      ],
+      "options": {
+        "A": "d – c – e – a – b",
+        "B": "d – a – c – e – b",
+        "C": "c – d – e – a – b",
+        "D": "d – c – a – e – b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → c → e → a → b",
+        "rightAnchor": "Chốt ý (b): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 1?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The SAT's historical role as a symbol of fair opportunity is being challenged by its shift to a digital format.",
+        "B": "The SAT's evolution is primarily driven by the need to balance tradition with comprehensive methods of student potential.",
+        "C": "The SAT, once a respected measure of ability, is now facing scrutiny regarding its fairness and ability to assess modern learners.",
+        "D": "Debates about the SAT's relevance have led to calls for more traditional methods of evaluating student readiness."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đoạn 1 một cách chính xác nhất?\n- **A.** Vai trò lịch sử của SAT như một biểu tượng của cơ hội công bằng đang bị thách thức bởi sự chuyển dịch sang định dạng kỹ thuật số. → Sai vì đoạn văn nói rằng tính công bằng của SAT bị nghi ngờ do nó không phản ánh được ‘trí tuệ phức tạp của người học hiện đại’ và do giáo dục đang phát triển, chứ không phải do nó chuyển sang thi trên máy tính (việc chuyển sang kỹ thuật số mãi đến đoạn 2 mới đượ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính Đoạn 1",
+        "blankSlot": "The SAT, once a respected measure of ability, is now facing scrutiny regarding its fairness and ability to assess modern learners.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(4) ________ the company invested heavily in research and development, it still needed to prove its credibility compared to other (5) ________ in the market.",
+      "utterances": [],
+      "options": {
+        "A": "vehicle makers electric",
+        "B": "makers vehicle electric",
+        "C": "electric vehicle makers",
+        "D": "makers electric vehicle"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... compared to other [ electric vehicle makers ] in the market. ...",
+      "explanationVi": "- electric /ɪˈlektrɪk/ (adj): thuộc về điện, chạy bằng điện\n- vehicle /ˈviːəkl/ (n): phương tiện, xe cộ\n- maker /ˈmeɪkə(r)/ (n): người hoặc công ty sản xuất, nhà chế tạo\nTa có tính từ ‘electric’ đứng trước danh từ ‘vehicle’ tạo thành cụm danh từ thông dụng ‘electric vehicle’ (xe điện). Cụm danh từ này đứng trước bổ nghĩa cho danh từ chính số nhiều ‘makers’ (các nhà sản xuất).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "compared to other",
+        "blankSlot": "electric vehicle makers",
+        "rightAnchor": "in the market",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Trật tự từ"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the main idea of the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The primary challenge for the SAT is adapting its assessment methods to accurately measure critical thinking skills in an increasingly digital learning environment.",
+        "B": "The SAT's transition to a digital format has successfully resolved its long-standing issues concerning fairness and relevance in higher education.",
+        "C": "Despite its historical role, the SAT is currently undergoing significant scrutiny regarding its fairness and relevance, prompting a shift towards more comprehensive evaluation methods in higher education.",
+        "D": "The College Board's efforts to provide equitable access to SAT preparation have largely mitigated the socioeconomic disparities associated with the exam."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt ý chính của bài đọc một cách tốt nhất?\n- **A.** Thách thức chính đối với SAT là thích ứng các phương pháp đánh giá để đo lường chính xác các kỹ năng tư duy phản biện trong môi trường học tập ngày càng kỹ thuật số. → Sai vì nó chỉ tập trung vào khía cạnh kỹ thuật số (đoạn 2) mà không bao quát được các vấn đề là tính công bằng, sự thay đổi trong chính sách tuyển sinh của các trường đại học và xu hướng đánh giá toàn diện hơn.\n- **B.** ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Despite its historical role, the SAT is currently undergoing significant scrutiny regarding its fairness and relevance, prompting a shift towards more comprehensive evaluation methods in higher education.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? Whether the SAT endures or diminishes in influence, one principle remains clear: education must evolve not to measure conformity, but to open doors to possibility. (\"Whether the SAT endures or diminishes in influence, one principle remains clear: education must evolve not to measure conformity, but to open doors to possibility.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Education will only truly evolve if it focuses on standardizing learning outcomes to open more doors for students.",
+        "B": "For education to progress, it must prioritize the measurement of students' ability to conform over their potential for innovation.",
+        "C": "Education's primary goal should be to ensure students adhere to established norms rather than explore new avenues.",
+        "D": "The purpose of education is to adapt and create opportunities, not merely to assess how well individuals fit predefined standards."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 4 một cách chính xác nhất?\n- **A.** Giáo dục sẽ chỉ thực sự phát triển nếu nó tập trung vào việc chuẩn hóa kết quả học tập để mở ra nhiều cánh cửa hơn cho học sinh. → Sai vì trái ngược với nghĩa của câu gốc (tiêu chuẩn hóa thường đi đôi với sự rập khuôn).\n- **B.** Để giáo dục tiến bộ, nó phải ưu tiên việc đo lường khả năng tuân thủ của học sinh hơn là tiềm năng đổi mới của họ. → Sai vì trái ngược v",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The purpose of education is to adapt and create opportunities, not merely to assess how well individuals fit predefined standards.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Phú Thọ có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (11 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 24
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "deal-with",
+      "word": "deal with",
+      "meaningVi": "xử lý, giải quyết, đối phó với"
+    },
+    {
+      "slug": "invest",
+      "word": "invest",
+      "meaningVi": "đầu tư (tiền bạc, thời gian, công sức)"
+    },
+    {
+      "slug": "borrow",
+      "word": "borrow",
+      "meaningVi": "vay, mượn (tiền, tài sản)"
+    },
+    {
+      "slug": "waste",
+      "word": "waste",
+      "meaningVi": "lãng phí (thời gian, tiền bạc, tài nguyên); rác thải, sự lãng phí"
+    },
+    {
+      "slug": "vehicle",
+      "word": "vehicle",
+      "meaningVi": "phương tiện giao thông, xe cộ; công cụ truyền tải"
+    },
+    {
+      "slug": "cool",
+      "word": "cool",
+      "meaningVi": "làm nguội, nguội đi"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "00471191177027b23b00d2eef3a090c7"
+}

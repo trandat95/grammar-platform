@@ -1,0 +1,788 @@
+{
+  "priorityRank": 12,
+  "seoSlug": "2026-so-ninh-binh-l1",
+  "examSlug": "2026_so-ninh-binh-l1",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở Ninh Bình L1",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2026 Sở Ninh Bình L1 (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở Ninh Bình L1 chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ninh-binh",
+  "provinceName": "Ninh Bình",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1083,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Cycling In London"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở Ninh Bình L1 được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1083 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Cycling In London.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Gardner, a developmental psychologist at Harvard University (1) ________ introduced the Theory of Multiple Intelligences.",
+      "utterances": [],
+      "options": {
+        "A": "which",
+        "B": "who",
+        "C": "whom",
+        "D": "whose"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... at Harvard University [ who ] introduced the Theory ...",
+      "explanationVi": "- **A.** which\n- **B.** who\n- **C.** whom\n- **D.** whose\n- **A.** which - SAI: Đại từ quan hệ thay thế cho danh từ chỉ vật.\n- **B.** who - ĐÚNG: Đại từ quan hệ thay thế cho danh từ chỉ người (\"Howard E. Gardner\") và đóng vai trò làm chủ ngữ cho động từ \"introduced\".\n- **C.** whom - SAI: Đại từ quan hệ thay thế cho danh từ chỉ người nhưng đóng vai trò tân ngữ (sau \"whom\" phải là một mệnh đề).\n- **D.** whose - SAI: Đại từ quan hệ chỉ sự sở hữu (sau \"whose\" p",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.57,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "at Harvard University",
+        "blankSlot": "who",
+        "rightAnchor": "introduced the Theory",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Liam",
+          "text": "That’s amazing! Did you learn any specific lessons from them?"
+        },
+        {
+          "label": "b",
+          "speaker": "Emma",
+          "text": "I love hearing my grandparents’ life stories. They faced so many challenges growing up."
+        },
+        {
+          "label": "c",
+          "speaker": "Emma",
+          "text": "Definitely. They taught me to be strong and face my own challenges with confidence."
+        }
+      ],
+      "options": {
+        "A": "b – c – a",
+        "B": "b – a – c",
+        "C": "a – c – b",
+        "D": "c – b – a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Liam: That’s amazing! Did you learn any specific lessons from them?\nb. Emma: I love hearing my grandparents’ life stories. They faced so many challenges growing up.\nc. Emma: Definitely. They taught me to be strong and face my own challenges with confidence.\n- **A.** b – c – a\n- **B.** b – a – c\n- **C.** a – c – b\n- **D.** c – b – a\n1. b. Emma: I love hearing my grandparents’ life stories. They faced so many challenges growing up.\nGiải thích: Đây là câu ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Much of the progress is thanks to the National Cycle Network project, (20) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "which has recently encouraged people to cycle for commuting and leisure",
+        "B": "where many critics argue has not improved cycling habits across the country in recent years",
+        "C": "whose primary focus is on maintaining existing roads rather than expanding the network",
+        "D": "that has been recently criticized for uneven cycling access between central and outer areas"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Cycle Network project, [ which has recently encouraged people to cycle for commuting and leisure ] . ...",
+      "explanationVi": "- **A.** which has recently encouraged people to cycle for commuting and leisure\n- **B.** where many critics argue has not improved cycling habits across the country in recent years\n- **C.** whose primary focus is on maintaining existing roads rather than expanding the network\n- **D.** that has been recently criticized for uneven cycling access between central and outer areas\n- **A.** which has recently encouraged... - ĐÚNG: Dùng đại từ quan hệ \"which\" tha",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.77,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Cycle Network project,",
+        "blankSlot": "which has recently encouraged people to cycle for commuting and leisure",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word “vital” in paragraph 1 is OPPOSITE in meaning to ____________.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "resistant",
+        "B": "unnecessary",
+        "C": "important",
+        "D": "incredible"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word “vital” in paragraph 1 is OPPOSITE in meaning to ____________.\n- **A.** resistant\n- **B.** unnecessary\n- **C.** important\n- **D.** incredible\n(Từ “vital” ở đoạn 1 có nghĩa trái ngược với từ nào sau đây?\n- **A.** có khả năng chống chịu, kháng lại\n- **B.** không cần thiết\n- **C.** quan trọng\n- **D.** khó tin, đáng kinh ngạc)\n- **A.** resistant - SAI: Có tính kháng cự.\n- **B.** unnecessary - ĐÚNG: \"Vital\" nghĩa là thiết yếu/quan trọng. Trái nghĩa là ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.14,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "vital",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nInstead of reacting out of fear, many people see this as a practical way to stay safe.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nInstead of reacting out of fear, many people see this as a practical way to stay safe.\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\n(Ở vị trí nào trong đoạn 1, câu sau đây là phù hợp nhất để chèn vào?\n“Thay vì phản ứng vì sợ hãi, nhiều người xem đây là một cách thiết thực để tự bảo vệ mình.”\n- **A.** [II]\n- **B.** [I]\n- **C.** [III]\n- **D.** [IV])\n- **A.** [II] - SAI: Chưa phù hợp mạch l",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.57
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.69
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.64
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.12
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.65
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.56
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.77
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.43
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.22
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.42
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.7
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.87
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.77
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.08
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.47
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.14
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.08
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.58
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.05
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.68
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.5
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.23
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.89
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.36
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.93
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.61
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "In recent years, many places in Vietnam - especially the central region - have suffered severe floods that damaged houses, farmland, and essential infrastructure."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Many communities are now improving early-warning systems, strengthening flood-resistant infrastructure, and restoring natural areas to reduce future danger."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "These efforts help protect both the environment and local livelihoods, allowing communities to recover faster and become more resilient over time."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Because of these rising risks, more organizations and local authorities are paying greater attention to disaster preparedness and sustainable development."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "As weather patterns become more unpredictable, such flooding has occurred more frequently and affected people’s daily lives more seriously."
+        }
+      ],
+      "options": {
+        "A": "a – d – b – e – c",
+        "B": "a – e – b – d – c",
+        "C": "a – e – d – b – c",
+        "D": "a – b – d – e – c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. In recent years, many places in Vietnam - especially the central region - have suffered severe floods that damaged houses, farmland, and essential infrastructure.\nb. Many communities are now improving early-warning systems, strengthening flood-resistant infrastructure, and restoring natural areas to reduce future danger.\nc. These efforts help protect both the environment and local livelihoods, allowing communities to recover faster and become more resil",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → e → d → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "To improve, I plan to join school clubs where I can practice working with others and get more comfortable sharing my opinions."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "At times, I avoid speaking up because I’m afraid of saying something wrong or not expressing my ideas clearly."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "I’ve realized recently that I lack many soft skills, especially communication and teamwork, which makes me feel unsure of my abilities in group projects."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Little by little, I hope these efforts will help me become more confident and develop the skills needed to connect well in a global environment."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "I also want to learn from classmates who are confident speakers and observe how they interact with people from different backgrounds."
+        }
+      ],
+      "options": {
+        "A": "c – b – a – e – d",
+        "B": "c – a – e – b – d",
+        "C": "b – c – a – e – d",
+        "D": "c – b – e – a – d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. To improve, I plan to join school clubs where I can practice working with others and get more comfortable sharing my opinions.\nb. At times, I avoid speaking up because I’m afraid of saying something wrong or not expressing my ideas clearly.\nc. I’ve realized recently that I lack many soft skills, especially communication and teamwork, which makes me feel unsure of my abilities in group projects.\nd. Little by little, I hope these efforts will help me beco",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → b → a → e → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"These contextual differences are easy to see in the business world.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "These situational differences are quite visible in business contexts.",
+        "B": "These contextual differences make business communication easy to see.",
+        "C": "These situational differences have little effect on business communication.",
+        "D": "All business practices are likely to be the same in contextual differences."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** These situational differences are quite visible in business contexts.\n- **B.** These contextual differences make business communication easy to see.\n- **C.** These situational differences have little effect on business communication.\n- **D.** All business practices are likely to be the same in contextual differences.\n(Câu nào sau đây diễn đạt lại đúng nhất câu được gạc",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "These situational differences are quite visible in business contexts.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Workers with transferable abilities are better prepared for the job market changes.",
+        "B": "Remote work and digital communication create stable positions for most employees.",
+        "C": "Employers mainly value employees who follow instructions rather than show initiative.",
+        "D": "Companies now appear to offer greater job security as they reshape their structures."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Workers with transferable abilities are better prepared for the job market changes.\n- **B.** Remote work and digital communication create stable positions for most employees.\n- **C.** Employers mainly value employees who follow instructions rather than show initiative.\n- **D.** Companies now appear to offer greater job security as they reshape their structures.\n(Phương án nào sau đây tóm tắt đúng",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Workers with transferable abilities are better prepared for the job market changes.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Failing to build an alternative career plan may leave workers more vulnerable when the job market changes.",
+        "B": "Employers increasingly favor workers who remain specialized in one area instead of developing broader transferable skills.",
+        "C": "Some employees believe career cushioning can reduce the risk of unemployment, though it cannot completely remove uncertainty.",
+        "D": "Remote work has made traditional job security less important, causing workers to rely mainly on digital tools rather than wider skills."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Failing to build an alternative career plan may leave workers more vulnerable when the job market changes.\n- **B.** Employers increasingly favor workers who remain specialized in one area instead of developing broader transferable skills.\n- **C.** Some employees believe career cushioning can reduce the risk of unemployment, though it cannot completely remove uncertainty.\n- **D.** Remote work",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Failing to build an alternative career plan may leave workers more vulnerable when the job market changes.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"An essential component of career cushioning is broadening one’s work experience across diverse professional settings.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A key area of career cushioning is gaining greater exposure to different types of work.",
+        "B": "An essential part of career cushioning is relying mainly on one’s existing work experience.",
+        "C": "A major aspect of career cushioning is broadening skills while keeping experience the same.",
+        "D": "An essential element of career cushioning is developing experience focusing on familiar areas."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** A key area of career cushioning is gaining greater exposure to different types of work.\n- **B.** An essential part of career cushioning is relying mainly on one’s existing work experience.\n- **C.** A major aspect of career cushioning is broadening skills while keeping experience the same.\n- **D.** An essential element of career cushioning is developing experience focus",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "A key area of career cushioning is gaining greater exposure to different types of work.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Career cushioning encourages individuals to cultivate a range of skills, gain experience in various roles, and establish multiple pathways to ensure stability in a constantly evolving job market.",
+        "B": "Career cushioning highlights the value of developing diverse skills and improving work experience, mainly discussing these aspects while briefly mentioning alternative paths.",
+        "C": "Career cushioning emphasizes gaining work experience and exploring different roles, mainly focusing on short-term jobs rather than long-term planning and skill development.",
+        "D": "Career cushioning is described as a strategy placing more emphasis on reducing stress and discovering new interests relative to broader skills, work experience, or multiple career paths."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Career cushioning encourages individuals to cultivate a range of skills, gain experience in various roles, and establish multiple pathways to ensure stability in a constantly evolving job market.\n- **B.** Career cushioning highlights the value of developing diverse skills and improving work experience, mainly discussing these aspects while briefly mentioning alternative paths.\n- **C.** Career cus",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Career cushioning encourages individuals to cultivate a range of skills, gain experience in various roles, and establish multiple pathways to ensure stability in a constantly evolving job market.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(22) ________ , people are making more cycling journeys than ever before, which is helping transform London into a healthier and more sustainable city.",
+      "utterances": [],
+      "options": {
+        "A": "While some areas continue to suffer from poor maintenance of cycling paths",
+        "B": "Because access has become more convenient with upgraded infrastructure",
+        "C": "In order to manage rising concerns about overcrowded cycling routes",
+        "D": "Unless cycling infrastructure improves significantly in some areas"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... [ Because access has become more convenient with upgraded infrastructure ] , people are ...",
+      "explanationVi": "- **A.** While some areas continue to suffer from poor maintenance of cycling paths\n- **B.** Because access has become more convenient with upgraded infrastructure\n- **C.** In order to manage rising concerns about overcrowded cycling routes\n- **D.** Unless cycling infrastructure improves significantly in some areas\n- **A.** While... - SAI: Sai liên từ (đang nói về kết quả tích cực, không phải sự nhượng bộ/tương phản tiêu cực).\n- **B.** Because access has b",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Because access has become more convenient with upgraded infrastructure",
+        "rightAnchor": ", people are",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở Ninh Bình L1 có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (12 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "0315703af5d84e700974d6a9d9e52997"
+}

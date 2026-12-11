@@ -1,0 +1,823 @@
+{
+  "priorityRank": 69,
+  "seoSlug": "2025-thpt-dao-duy-tu-thanh-hoa-lan-2",
+  "examSlug": "2025_thpt-dao-duy-tu-thanh-hoa-lan-2",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Đào Duy Từ - Thanh Hóa (Lần 2)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Đào Duy Từ - Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Đào Duy Từ - Thanh Hóa (Lần 2) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 887,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Go Green, Live Clean!",
+    "Single-Use Plastics",
+    "*Prepare For The Future Of Work!",
+    "Technology In Education"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "LEAFLET_CLOZE": 6,
+    "READING_10Q": 10,
+    "PASSAGE_CLOZE": 5,
+    "ARRANGEMENT": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Đào Duy Từ - Thanh Hóa (Lần 2) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~887 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Go Green, Live Clean! & Single-Use Plastics.",
+  "sampleQuestions": [
+    {
+      "number": 2,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "(2) ________ for your shopping.",
+      "utterances": [],
+      "options": {
+        "A": "reusable bag shopping",
+        "B": "shopping bag reusable",
+        "C": "reusable shopping bag",
+        "D": "bag shopping reusable"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... [ reusable shopping bag ] for your shopping. ...",
+      "explanationVi": "- **A.** reusable bag shopping\n- **B.** shopping bag reusable\n- **C.** reusable shopping bag\n- **D.** bag shopping reusable Trật tự từ:\nDùng tính từ “resuable” để bé nghĩa cho cụm từ “shopping bag”",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 6.4,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "reusable shopping bag",
+        "rightAnchor": "for your shopping",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Trật tự từ & Cụm danh từ (Word Order)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a type of single-use plastic?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Water bottles",
+        "B": "Cutlery",
+        "C": "Food containers",
+        "D": "Plastic bags"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a type of single-use plastic?\n- **A.** Water bottles\n- **B.** Cutlery\n- **C.** Food containers\n- **D.** Plastic bags",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Food containers",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "To succeed, you need to (16) ________ new opportunities whenever possible.",
+      "utterances": [],
+      "options": {
+        "A": "take up to",
+        "B": "take advantage of",
+        "C": "take on",
+        "D": "take in"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... you need to [ take advantage of ] new opportunities whenever ...",
+      "explanationVi": "- **A.** take up to\n- **B.** take advantage of\n- **C.** takeon\n- **D.** take in\n- **A.** take up to something: lên đến, có thé chứa đến bao nhiêu\n- **B.** take advantage of someone/ something: tan dung, lợi dụng a1 cái gi\n- **C.** take on something: đảm nhận, tiếp nhận cái gi\n- **D.** take in someone/ something: lừa đối ai, bao gồm cái gì Tạm dịch: To succeed, you need to take advantage of new opportunities whenever possible. (Để thanh công, bạn cân tận dụ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "SAU \"TO\"",
+        "leftAnchor": "you need to",
+        "blankSlot": "take advantage of",
+        "rightAnchor": "new opportunities whenever",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nTechnology is a hot topic these days in education",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "@",
+        "B": "(II)",
+        "C": "(IV)",
+        "D": "(1)"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nTechnology is a hot topic these days in education\n- **A.** @\n- **B.** (II)\n- **C.** (IV)\n- **D.** (1)\nDICH BAI\nTechnology is a hot topic these days in education.\nSome people strongly support integrating\ntechnology in classrooms, while others highlight the potential negative effects on students. Parents and teachers about\noften express concerms\nincreased screen time, reduced face-to-face interaction",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "@",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "(Adapted from Global success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Mai",
+          "text": "No, I don't. Shall we do something together?"
+        },
+        {
+          "label": "b",
+          "speaker": "Ann",
+          "text": "Yes, I'd love to. How about going to a music show? Let me check the weekend programme at the Modem Arts Centre."
+        },
+        {
+          "label": "c",
+          "speaker": "Ann",
+          "text": "Do you have any plans for this Saturday evening?"
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "a-c-b",
+        "C": "c-b-a",
+        "D": "c-a-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Mai: No, I don't. Shall we do something together?\nb. Ann: Yes, I'd love to. How about going to a music show? Let me check the weekend programme at the Modem Arts Centre.\nc. Ann: Do you have any plans for this Saturday evening?\n(Adapted from Global success)\n- **A.** b-a-c\n- **B.** a-c-b\n- **C.** c-b-a\n- **D.** c-a-b\nDICH BAI\nAnn: Do you have any plans for this Saturday | Ann: Bạn có kế hoạch gì cho tối thứ bay nay evening? không?\nMai: No, I don't. Shall ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.4
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.74
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.87
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.38
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.61
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.5
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.61
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.96
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.94
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.14
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.55
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.7
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.81
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.9
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.55
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.43
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.04
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.34
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.92
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.84
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.11
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.64
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.05
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.41
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 25,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Online tools are essential for efficient learning processes.",
+        "B": "Teachers must adapt to using technology for lesson planning.",
+        "C": "Technology eliminates the need for traditional classroom attendance.",
+        "D": "Technology simplifies teachers’ workloads and enhances communication."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Online tools are essential for efficient learning processes.\n- **B.** Teachers must adapt to using technology for lesson planning.\n- **C.** Technology eliminates the need for traditional classroom attendance.\n- **D.** Technology simplifies teachers' workloads and enhances communication.\nCâu nào sau đây tóm tat đoạn 3 đúng nhất?\n- **A.** Các công cụ trực tuyến rất cân thiết cho quá trình học tập h",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Technology simplifies teachers’ workloads and enhances communication.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Students' reliance on technology may hinder their interpersonal skills.",
+        "B": "Technology will continue to do min ate educational practices.",
+        "C": "Education systems must eva corporate more technology.",
+        "D": "All teachers are trained to use technology effectively in the classroom."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the followine\n- **A.** Students’ reliance on techn Ay\nsod\nbe inferred from the passage?\nhinder their interpersonal skills.\n- **B.** Technology will continue to dominate educational practices.\n- **C.** Education systems must evolve to incorporate more technology.\n- **D.** All teachers are trained to use technology effectively in the classroom.\nCó thé suy ra điều nao sau đây từ đoạn van?\n- **A.** Sự phụ thuộc vào công nghệ của học sinh có thé cản tr",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Students' reliance on technology may hinder their interpersonal skills.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"tasks, teachers can dedicate more time to developing course _materials_and_ providing individualized instruction.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teachers can reduce their workload by automating tasks, allowing them to focus more on course",
+        "B": "Teachers can only automate tasks without gaining more time for other important activities.",
+        "C": "By automating tasks, teachers no longer need to focus on course materials or individualized",
+        "D": "Automating routine tasks is a waste of time for teachers and does not contribute to improving"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Teachers can reduce their workload by automating tasks, allowing them to focus more on course\ncontent and individualized teaching.\n- **B.** Teachers can only automate tasks without gaining more time for other important activities.\n- **C.** By automating tasks, teachers no longer need to focus on course materials or individualized\ninstruction.\n- **D.** Automating routin",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Teachers can reduce their workload by automating tasks, allowing them to focus more on course",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The integration of technology in classrooms is controversial but almost all people believe that it is ultimately beneficial for students.",
+        "B": "As technology evolves, students must adapt to new tools to remain competitive in their careers.",
+        "C": "While technology provides benefits in education, concerns about its effects on students persist.",
+        "D": "Technology offers valuable resources and skills that enhance the educational experience and prepare students for future success."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** The integration of technology in classrooms is controversial but almost all people believe that it\nis ultimately beneficial for students.\n- **B.** As technology evolves, students must adapt to new tools to remain competitive in their careers.\n- **C.** While technology provides benefits in education, concerns about its effects on students persist.\n- **D.** Technology offers valuable resources and ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "While technology provides benefits in education, concerns about its effects on students persist.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Some countries encourage reusable plastic by law.",
+        "B": "Plastic bag bans are common in some places.",
+        "C": "Companies are looking for o-friendly plastic options.",
+        "D": "Sustainable products have replace"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Some countries encourage reusable plastic by law.\n- **B.** Plastic bag bans are common in some places.\n- **C.** Companies are looking for more eco-friendly plastic options.\n- **D.** Sustainable products have replaced single-use plastics.\nCau nao sau day dién giải lại câu được gạch chân ở đoạn 3 một cách tốt nhất?\n- **A.** Một số quốc gia khuyến khích sử dụng nhựa tái c",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Some countries encourage reusable plastic by law.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "significant deforestation.\nbiodiversity and migration patterns.\nemissions, impacting global climate.\nlogging. mining, and land clearin At",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The expansion of agriculture and cattle ranching has destroyed vast areas of forest, leading to"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Home to diverse species, the Amazon rainforest has undergone substantial changes in recent years."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In addition to forest loss, the development of new roads has narrowed wildlife habitats, affecting"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This rapid deforestation has not only contributed to habitat destruction but also accelerated carbon"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Although conservation efforts increased, the Amazon continues to face threats from illegal"
+        }
+      ],
+      "options": {
+        "A": "b-c- a-e-d",
+        "B": "b-a-d-c-e",
+        "C": "b-e-d-a-c",
+        "D": "b-d-c-a-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The expansion of agriculture and cattle ranching has destroyed vast areas of forest, leading to\nsignificant deforestation.\nb. Home to diverse species, the Amazon rainforest has undergone substantial changes in recent years.\nc. In addition to forest loss, the development of new roads has narrowed wildlife habitats, affecting\nbiodiversity and migration patterns\n+\nd. This rapid deforestation has gal\nntributed to habitat destruction but also accelerated car",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.41,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "immense fulfillment.\npermanent homes.\nsafe and nurturing environment for each animal.\nappreciation for the welfare of animals.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "While tasks like cleaning enclosures and preparing food are quite repetitive, the reward of seeing the animals thrive makes it all worthwhile."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "My long-standing passion for animal welfare has led me to volunteer at the shelter, where I find"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Beyond daily care, I assist in coordinating adoption events to help match animals with loving,"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Over the past year, I have cherished every opportunity at this place, where I contribute to creating a"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Altogether, this experience has instilled in me patience, a strong sense of responsibility, and a deeper"
+        }
+      ],
+      "options": {
+        "A": "a-c-d-b-e",
+        "B": "d-c-a-b-e",
+        "C": "c- d- a- b-e",
+        "D": "b-d-a-c-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. While tasks like cleaning enclosures and preparing food are quite repetitive, the reward of seeing the\nanimals thrive makes it all worth ONS\nb. My long-standing passion for amm\nvelfare has led me to volunteer at the shelter, where I find\nimmense fulfillment.\nc. Beyond daily care, I assist in coordinating adoption events to help match animals with loving,\npermanent homes.\nd. Over the past year, I have cherished every opportunity at this place, where I co",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → d → a → c → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer discuss scientific efforts to address plastic pollution?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 4",
+        "C": "Paragraph 2",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer discuss scientific efforts to address plastic pollution?\n- **A.** Paragraph 1\n- **B.** Paragraph 4\n- **C.** Paragraph 2\n- **D.** Paragraph 3\nDoan văn nào tác giả thảo luận về những nỗ lực khoa hoc nham giải quyết 6 nhiễm nhựa?\n- **A.** Đoạn 1\n- **B.** Đoạn 4\n- **C.** Đoạn 2\n- **D.** Đoạn 3",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Đào Duy Từ - Thanh Hóa (Lần 2) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "SENT_BASIC_PATTERNS",
+      "slug": "cac-mau-cau-co-ban",
+      "titleVi": "Các mẫu câu cơ bản",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "recycle",
+      "word": "recycle",
+      "meaningVi": "tái chế (rác thải nhựa, giấy, kim loại)"
+    },
+    {
+      "slug": "dispose",
+      "word": "dispose",
+      "meaningVi": "vứt bỏ, xử lý chất thải (luôn đi với of: dispose of)"
+    },
+    {
+      "slug": "promotion",
+      "word": "promotion",
+      "meaningVi": "sự thăng chức"
+    },
+    {
+      "slug": "replacement",
+      "word": "replacement",
+      "meaningVi": "sự thay thế, sản phẩm/người thay thế"
+    },
+    {
+      "slug": "supply",
+      "word": "supply",
+      "meaningVi": "nguồn cung, vật tư; cung cấp"
+    },
+    {
+      "slug": "development",
+      "word": "development",
+      "meaningVi": "sự phát triển"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "21b9b80bc0f940897b507ef1308c4297"
+}

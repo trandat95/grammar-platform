@@ -643,6 +643,16 @@ export default function AdminSeoAgentDashboard() {
                           <button
                             type="button"
                             disabled={Boolean(actionBusy)}
+                            onClick={() => triggerAdminAction("drip_release_thpt_batch")}
+                            style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
+                          >
+                            {actionBusy === "drip_release_thpt_batch"
+                              ? "Đang mở van THPT..."
+                              : `Mở Đề THPT (${brainConfig.thpt_sitemap_limit || 0}/81 · Auto 17/12)`}
+                          </button>
+                          <button
+                            type="button"
+                            disabled={Boolean(actionBusy)}
                             onClick={() => triggerAdminAction("refill_backlog")}
                             style={{ ...secondaryBtnStyle, width: "100%", justifyContent: "center" }}
                           >

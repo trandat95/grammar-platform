@@ -1,0 +1,802 @@
+{
+  "priorityRank": 37,
+  "seoSlug": "2025-cum-cac-truong-phia-nam-hung-yen",
+  "examSlug": "2025_cum-cac-truong-phia-nam-hung-yen",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường Phía Nam Hưng Yên",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm các trường Phía Nam (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường Phía Nam Hưng Yên chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hung-yen",
+  "provinceName": "Hưng Yên",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1029,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Discover Your Travel Buddy",
+    "The Role Of Urban Green Spaces",
+    "Taking Action To Protect Our Planet",
+    "The Journey To Mars"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "READING_10Q": 10,
+    "READING_8Q": 8,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường Phía Nam Hưng Yên được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1029 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Discover Your Travel Buddy & The Role Of Urban Green Spaces.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Will they be friendly or will they just (1) ________ quiet?",
+      "utterances": [],
+      "options": {
+        "A": "to stay",
+        "B": "staying",
+        "C": "stayed",
+        "D": "stay"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... will they just [ stay ] quiet? ...",
+      "explanationVi": "- **A.** to stay\n- **B.** staying\n- **C.** stayed\nthe world with a travel buddy!\n- **D.** stay\nDICH BAI:\nDISCOVER YOUR TRAVEL BUDDY\n\"Who will I share my journey with? Will they be friendly or will they just stay quiet?\" Are these the thoughts you often have before starting a long distance travel? Say goodbye to uncertainty! A travel company has launched an innovative program called ‘Buddy Finder’. This platform helps you connect with like-minded travelers\n",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.21,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "will they just",
+        "blankSlot": "stay",
+        "rightAnchor": "quiet",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Over-reliance on technology enhances critical thinking skills among students.",
+        "B": "The digital divide only affects students in developing countries.",
+        "C": "Personalized lessons enabled by technology cater to students’ individual needs.",
+        "D": "Students in rural areas often outperform their urban counterparts due to access to online"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Over-reliance on technology enhances critical thinking skills among students.\n- **B.** The digital divide only affects students in developing countries.\n- **C.** Personalized lessons enabled by technology cater to students’ individual needs.\n- **D.** Students in rural areas often outperform their urban counterparts due to access to online\nresources.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.03,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Personalized lessons enabled by technology cater to students’ individual needs.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph dogs t\neveryone. writer mention an issue related to fairness?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 3",
+        "C": "Paragraph 2",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention an issue related to fairness?\n- **A.** Paragraph 1\n- **B.** Paragraph 3\n- **C.** Paragraph 2\n- **D.** Paragraph 4 Giải thích:\nDICH BAI:\nTHE ROLE OF URBAN GREEN SPACES VAI TRO CUA CAC KHÔNG GIAN XANH\nDO THI\nUrban green spaces, such as parks. gardens, and | Cac không gian xanh đô thi, như công viên, vườn\nforests, are vital to the health of gitie3 and their | tược và rừng, đóng vai trò quan trọng đối với sức\nThese\nre",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "is underdeveloped, with the nearest subway station located several miles away.\noffices boosting the economy and making Springfield a more commercial hub.\nworkers, leading to greater traffic and congestion in the city center.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Despite the rapid growth, Springfield still faces significant challenges, as the public transport system"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Green spaces that once flourished along Main Street and Park Avenue have gradually been replaced by high-rise buildings, reflecting the city's shift towards urban expansion."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This urbanisation has brought abou an influx of businesses, ranging from restaurants to corporate"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Springfield has undergone rapid changes in the past decade."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "As a result of urban growth, the population has increased by 40%, largely due to an influx of"
+        }
+      ],
+      "options": {
+        "A": "d-c-a-b-e",
+        "B": "d-e-b-c-a",
+        "C": "d-b-c-e-a",
+        "D": "d-a-e-b-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Despite the rapid growth, Springfield still faces significant challenges, as the public transport system\nis underdeveloped, with the nearest subway station located several miles away.\nb. Green spaces that once flourished along Main Street and Park Avenue have gradually been replaced by high-rise buildings, reflecting the city's shift towards urban expansion.\nc. This urbanisation has brought about an influx of businesses, ranging from restaurants to corp",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → c → e → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "\" Are these the thoughts you often have before starting a (2) ________ ?",
+      "utterances": [],
+      "options": {
+        "A": "travel long distance",
+        "B": "long travel distance",
+        "C": "distance travel long",
+        "D": "long distance travel"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... before starting a [ long distance travel ] ? ...",
+      "explanationVi": "- **A.** travel long distance\n- **C.** distance travel long\nTrat tu tir:\n- **B.** long travel distance\n- **D.** long distance travel\n- Sau mạo từ ‘a’, ta can một danh từ hoặc cụm danh từ.\n- Ta có danh từ ‘travel’ nên tinh từ “long distance’ cần đứng trước danh từ này để bé sung ý nghĩa.",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 6.51,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "before starting a",
+        "blankSlot": "long distance travel",
+        "rightAnchor": "?",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Trật tự từ & Cụm danh từ (Word Order)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.21
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.8
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.05
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.01
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.21
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.03
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.5
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.58
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.84
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.36
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.84
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.63
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.49
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.15
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.54
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.57
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.09
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.92
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.17
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.64
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.13
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.05
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.92
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.87
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.79
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.69
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 8,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Technology continues to revolutionize the traditional classroom setting, bringing global knowledge to students’ fingertips.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n\"Technology continues to revolutionize the traditional classroom setting, bringing global knowledge to students’ fingertips.\"\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nCâu sau đây phù hợp nhất ở vi trí nào trong đoạn 1?\n\"Céng nghệ tiếp tục cách mạng hóa lớp học truyền thong, mang\nA.(@)\n- **B.** 1)\nC.D\n- **D.** (IV)\nThong tin:\nThe 21st century has witnessed remarkable advancements in t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Over-reliance on technology has caused students to lose interest in traditional education systems.",
+        "B": "Cybersecurity issues outweigh other challenges in implementing technology in schools.",
+        "C": "Technology integration in education presents challenges such as educational inequality, reduced",
+        "D": "The digital divide highlights how access to technology varies between urban and rural areas."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Over-reliance on technology has caused students to lose interest in traditional education systems.\n- **B.** Cybersecurity issues outweigh other challenges in implementing technology in schools.\n- **C.** Technology integration in education presents challenges such as educational inequality, reduced social interaction, and data security risks.\n- **D.** The digital divide highlights how access to te",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Technology integration in education presents challenges such as educational inequality, reduced",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Students' privacy concerns will decline as technology in education advances.",
+        "B": "Effective technology integration requires collaboration between governments and schools.",
+        "C": "The benefits of educational technology outweigh its challenges in all contexts.",
+        "D": "Technology in education primarily benefits students from well-resourced families."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Students' privacy concerns will decline as technology in education advances.\n- **B.** Effective technology integration requires collaboration between governments and schools.\n- **C.** The benefits of educational technology outweigh its challenges in all contexts.\n- **D.** Technology in education primarily benefits students from well-resourced families.\nĐiều nào sau đây có thé suy ra từ bai d",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Effective technology integration requires collaboration between governments and schools.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"THE ROLE OF URBAN GREEN SPACES\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Urban heat island effects occur less in areas where green spaces are abundant.",
+        "B": "The urban heat island effect causes rural areas to be warmer than urban centers.",
+        "C": "Green spaces reduce the difference in temperature between urban and rural areas.",
+        "D": "Urban areas with more green spaces tend to be cooler than those with fewer green spaces."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Urban heat island effects occur less in areas where green spaces are abundant.\n- **B.** The urban heat island effect causes rural areas to be warmer than urban centers.\n- **C.** Green spaces reduce the difference in temperature between urban and rural areas.\n- **D.** Urban areas with more green spaces tend to be cooler than those with fewer green spaces.\nCau nao sau da",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Urban areas with more green spaces tend to be cooler than those with fewer green spaces.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Although technological advancements transform education, they create more challenges than",
+        "B": "The integration of technology into education offers accessibility and engagement benefits but",
+        "C": "Governments’ efforts to promote technology in schools have led to equal opportunities for all",
+        "D": "Over-reliance on educational technology has limited students’ social and critical thinking skills."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Although technological advancements transform education, they create more challenges than\nopportunities for learners.\n- **B.** The integration of technology into education offers accessibility and engagement benefits but requires addressing challenges like inequality and privacy risks.\n- **C.** Governments’ efforts to promote technology in schools have led to equal opportunities for all students ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The integration of technology into education offers accessibility and engagement benefits but",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Providing affordable digital access, offering teacher training programs, and\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Digital access and training programs are important, but data security can be overlooked in",
+        "B": "Accessibility, teacher preparation, and cybersecurity are crucial for effective use of technology in",
+        "C": "Equitable technology integration relies solely on providing affordable access and teacher training.",
+        "D": "Affordable access, along with teacher training, guarantees full technology integration in"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Digital access and training programs are important, but data security can be overlooked in\ntechnology-based education.\n- **B.** Accessibility, teacher preparation, and cybersecurity are crucial for effective use of technology in\neducation.\n- **C.** Equitable technology integration relies solely on providing affordable access and teacher training.\n- **D.** Affordable ac",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Accessibility, teacher preparation, and cybersecurity are crucial for effective use of technology in",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer explore modern technological solutions for urban\ngreen spaces?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 3",
+        "C": "Paragraph 1",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer explore modern technological solutions for urban\ngreen spaces?\n- **A.** Paragraph 4\n- **B.** Paragraph 3\n- **C.** Paragraph 1\n- **D.** Paragraph 2 Trong đoạn nào tác gia khám pha các giải pháp công nghệ hiện dai cho không gian xanh đô thi?\n- **A.** Đoạn 4\n- **B.** Doan 3\n- **C.** Doan 1\n- **D.** Doan 2\nThong tin:\nTechnology plays a role in enhancing urban green spaces as well. Apps that track air quality and offer maps of",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "spans, as viewers become accustomed to rapid changes and instant gratification.\nđ. In recent years, the rise of short-form content has become a significant trend, but its negative effects on viewers cannot be overlooked. At\nimpacting physical health and social interactions.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The quick and easy nature of platforms like Tik Tok and Instagram often leads to decreased attention"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In conclusion, while short-form content can be entertaining and engaging, it is essential to be aware of its potential harms and to practice moderation in consumption to maintain a healthy balance in our lives."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This type of media can also contribute to feelings of anxiety and inadequacy, as individuals may find themselves comparing their lives to the highlights showcased by others."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Furthermore, the addictive nature of short-form content can lead to excessive screen time, negatively"
+        }
+      ],
+      "options": {
+        "A": "d-a-c-e-b",
+        "B": "b-d-c-a-e",
+        "C": "a-d-c-e-b",
+        "D": "b-a-c-d-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The quick and easy nature of platforms like Tik Tok and Instagram often leads to decreased attention\nspans, as viewers become accustomed to rapid changes and instant gratification.\nb. In conclusion, while short-form content can be entertaining and engaging, it is essential to be aware of its potential harms and to practice moderation in consumption to maintain a healthy balance in our lives.\nc. This type of media can also contribute to feelings of anxie",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → a → c → e → b",
+        "rightAnchor": "Chốt ý (b): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm các trường Phía Nam Hưng Yên có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "SENT_BASIC_PATTERNS",
+      "slug": "cac-mau-cau-co-ban",
+      "titleVi": "Các mẫu câu cơ bản",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "optional",
+      "word": "optional",
+      "meaningVi": "tùy chọn, không bắt buộc"
+    },
+    {
+      "slug": "fragile",
+      "word": "fragile",
+      "meaningVi": "dễ vỡ, mỏng manh"
+    },
+    {
+      "slug": "resource",
+      "word": "resource",
+      "meaningVi": "nguồn lực, tài nguyên, vốn liếng (thường dùng số nhiều)"
+    },
+    {
+      "slug": "item",
+      "word": "item",
+      "meaningVi": "mặt hàng, món đồ, khoản mục"
+    },
+    {
+      "slug": "factor",
+      "word": "factor",
+      "meaningVi": "nhân tố, yếu tố (ảnh hưởng đến kết quả)"
+    },
+    {
+      "slug": "storage",
+      "word": "storage",
+      "meaningVi": "kho chứa"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "5a1f4ca007518911dd694b47d6ea432e"
+}

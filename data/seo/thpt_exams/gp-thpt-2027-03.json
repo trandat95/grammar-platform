@@ -1,0 +1,803 @@
+{
+  "priorityRank": 16,
+  "seoSlug": "gp-thpt-2027-03",
+  "examSlug": "gp-thpt-2027-03",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 03 (Nền tảng 6.5–7.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 03 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 03 (Nền tảng 6.5–7.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1103,
+  "targetBand": "Nền tảng 6.5–7.5",
+  "readingThemes": [
+    "Spring Community Library Festival 2027",
+    "Better Nights, Brighter Days: Healthy Sleep Habits For Teens",
+    "Volunteer Tourism: Traveling With A Purpose",
+    "Why Urban Green Spaces Matter More Than Ever"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 03 (Nền tảng 6.5–7.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1103 từ, dải điểm mục tiêu Nền tảng 6.5–7.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Spring Community Library Festival 2027 & Better Nights, Brighter Days: Healthy Sleep Habits For Teens.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Come to the Spring Community Library Festival, a lively weekend celebration (1) ________ to bring book lovers of all ages together.",
+      "utterances": [],
+      "options": {
+        "A": "organizing",
+        "B": "which organized",
+        "C": "organized",
+        "D": "was organized"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính \"Come\", chỗ trống bổ nghĩa cho danh từ \"a lively weekend celebration\" mang nghĩa bị động (được tổ chức để gắn kết) → rút gọn `which is organized` thành quá khứ phân từ **organized**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.41,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "lively weekend celebration",
+        "blankSlot": "organized",
+        "rightAnchor": "to bring book",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "- Keep a regular schedule: Going to bed and waking up at the same time every day—even on weekends—helps (7) ________ your body's natural internal clock.",
+      "utterances": [],
+      "options": {
+        "A": "turn off",
+        "B": "set up",
+        "C": "break down",
+        "D": "give in"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Cụm động từ (Phrasal Verbs)",
+      "explanationVi": "- **A.** turn off: tắt - **B.** set up: thiết lập - **C.** break down: hỏng hóc / phân hủy - **D.** give in: đầu hàng. Ngủ và dậy đúng giờ giúp **thiết lập** đồng hồ sinh học tự nhiên → **set up**.",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.96,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "day—even on weekends—helps",
+        "blankSlot": "set up",
+        "rightAnchor": "your body's natural",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Cụm động từ (Phrasal Verbs)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "I just joined the school photography club, and we're going to the botanical garden this Sunday."
+        },
+        {
+          "label": "b",
+          "speaker": "Lan",
+          "text": "You look really excited today, Nam! Did something fun happen?"
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "That sounds wonderful! Don't forget to show me your best photos next week."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "c-a-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "Thứ tự logic: (b) Lan thấy Nam hào hứng và hỏi có chuyện gì vui → (a) Nam trả lời vừa tham gia câu lạc bộ nhiếp ảnh và Chủ nhật sẽ đi vườn bách thảo → (c) Lan khen hay và nhắc Nam cho xem ảnh tuần sau. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "When planned carefully with local leaders, (18) ________, creating lasting friendships across cultures.",
+      "utterances": [],
+      "options": {
+        "A": "meaningful support for both visitors and host communities",
+        "B": "which brings meaningful benefits to both visitors and host communities",
+        "C": "these journeys can bring meaningful benefits to both visitors and host communities",
+        "D": "bringing meaningful benefits to both visitors and host communities"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Phía trước là mệnh đề phân từ rút gọn `When planned carefully with local leaders,`, phía sau bắt buộc phải có một mệnh đề chính đầy đủ Chủ ngữ + Động từ chia thì → **these journeys can bring meaningful benefits to both visitors and host communities**. A, B, D đều thiếu động từ chính.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "with local leaders,",
+        "blankSlot": "these journeys can bring meaningful benefits to both visitors and host communities",
+        "rightAnchor": ", creating lasting",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as an example of an urban green space?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "public parks",
+        "B": "tree-lined boulevards",
+        "C": "community gardens",
+        "D": "rooftop swimming pools"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê `public parks` (A), `tree-lined boulevards` (B), `community gardens` (C). Không hề nhắc đến `rooftop swimming pools` (D).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "rooftop swimming pools",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.41
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.02
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.1
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.96
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.19
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.14
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.62
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.64
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.78
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.05
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.1
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.69
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.3
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.29
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.53
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.43
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.23
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.06
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.07
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.47
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.73
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.38
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.81
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.93
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.96
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.74
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.58
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.44
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.37
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.81
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.4
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.46
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.26
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In fact, skills that were once in high demand can become outdated within just five or ten years.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[III]",
+        "C": "[II]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn (`In fact, skills that were once in high demand can become outdated within just five or ten years.`) làm rõ thêm cho ý \"shortened the shelf life of many technical skills\" (rút ngắn vòng đời của nhiều kỹ năng kỹ thuật) ngay trước vị trí **[III]**, và dẫn mượt sang câu kết quả `As a result...` sau **[III]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Online courses will completely replace primary and secondary schools within five years.",
+        "B": "Having consistent study habits and external support is just as important as having access to digital courses.",
+        "C": "Only workers in software and green industries need to update their skills regularly.",
+        "D": "People who learn during their bus commute cannot remember what they study."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Bài đọc chỉ ra rằng việc tiếp cận khóa học số không tự động đảm bảo tiến bộ (đoạn 3), mà người học cần mục tiêu nhỏ, nhóm học tập và sự hỗ trợ từ nhà tuyển dụng (đoạn 4) → suy ra thói quen học đều đặn và môi trường hỗ trợ quan trọng không kém việc có tài liệu số (**B**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Having consistent study habits and external support is just as important as having access to digital courses.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Free online courses are always poorly designed and should be avoided by working adults.",
+        "B": "Although digital learning materials are widely available, learners often struggle with motivation, time management, and choosing trustworthy content.",
+        "C": "Family duties make it impossible for anyone over thirty to finish an online course.",
+        "D": "Beginners should watch as many internet tutorials as possible to find reliable information."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 3 trình bày các rào cản dù tài liệu số rất sẵn có: thiếu mục tiêu/động lực, bận việc công việc-gia đình, và khó chọn nguồn uy tín giữa biển nội dung → **B** tóm tắt chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.44,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Although digital learning materials are widely available, learners often struggle with motivation, time management, and choosing trustworthy content.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Many young participants are drawn to rural regions (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "where extra hands and community funding are genuinely needed",
+        "B": "which extra hands and community funding are genuinely needed",
+        "C": "whose extra hands and community funding are genuinely needed",
+        "D": "that extra hands and community funding are genuinely needed"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ trạng ngữ chỉ nơi chốn (where)",
+      "explanationVi": "Bổ nghĩa cho danh từ chỉ địa điểm `rural regions`, phía sau là mệnh đề đầy đủ thành phần (`extra hands and community funding are genuinely needed`) → dùng trạng từ quan hệ **where**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "to rural regions",
+        "blankSlot": "where extra hands and community funding are genuinely needed",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ trạng ngữ chỉ nơi chốn (where)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"When people view every new challenge as an opportunity to grow, lifelong learning ceases to feel like a burden and instead becomes a source of lasting confidence and adaptability.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Lifelong learning is always stressful unless employers pay for every online course.",
+        "B": "People who avoid difficult challenges usually feel more confident and adaptable at work.",
+        "C": "Traditional classroom study is less demanding than learning new skills on the job.",
+        "D": "Seeing each new difficulty as a chance to improve turns continuous learning from a chore into a foundation for enduring self-assurance and flexibility."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`view every new challenge as an opportunity to grow` = `Seeing each new difficulty as a chance to improve`; `ceases to feel like a burden` = `turns ... from a chore`; `source of lasting confidence and adaptability` = `foundation for enduring self-assurance and flexibility` → **D**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Seeing each new difficulty as a chance to improve turns continuous learning from a chore into a foundation for enduring self-assurance and flexibility.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Investing in urban nature is ultimately an investment in fairer, happier, and more resilient cities.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cities should spend money on nature only after they have solved all housing and transport issues.",
+        "B": "Urban parks are too expensive for most city governments to build in low-income neighborhoods.",
+        "C": "Building taller apartment blocks is the quickest way to make modern cities fairer and happier.",
+        "D": "Putting resources into city green spaces directly helps create more equal, joyful, and adaptable urban communities."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Investing in urban nature` = `Putting resources into city green spaces`; `fairer, happier, and more resilient cities` = `more equal, joyful, and adaptable urban communities` → khớp chính xác với **D**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Putting resources into city green spaces directly helps create more equal, joyful, and adaptable urban communities.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "First, keeping a small notebook of daily tasks allows students to see their deadlines clearly at a glance."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Learning to manage time effectively is one of the most valuable skills a high school student can develop."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In addition, breaking large assignments into smaller steps prevents the panic that often comes from last-minute cramming."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "When students practice these simple planning habits regularly, they usually achieve better grades with far less stress."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "However, many teenagers struggle to balance homework, extracurricular clubs, and personal rest."
+        }
+      ],
+      "options": {
+        "A": "b-a-e-c-d",
+        "B": "e-b-a-c-d",
+        "C": "b-e-c-a-d",
+        "D": "b-e-a-c-d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề khẳng định kỹ năng quản lý thời gian rất quý giá → (e) \"However...\" nêu thực tế nhiều bạn trẻ gặp khó khăn khi cân bằng lịch trình → (a) \"First...\" nêu giải pháp sổ ghi chép đầu việc → (c) \"In addition...\" bổ sung giải pháp chia nhỏ bài tập → (d) Câu kết nêu lợi ích khi áp dụng đều đặn. Thứ tự đúng: **b-e-a-c-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.3,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, experts warn that fast fashion produces millions of tons of textile waste every year."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Online shopping has made it cheaper and faster than ever for young consumers to follow the latest clothing trends."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Choosing durable fabrics, repairing worn items, or shopping at secondhand stores are practical ways to break this cycle."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Many inexpensive garments are worn only a few times before being discarded in landfills."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "By adopting more mindful buying habits, shoppers can still express their personal style while protecting the environment."
+        }
+      ],
+      "options": {
+        "A": "b-d-a-c-e",
+        "B": "b-a-d-c-e",
+        "C": "a-b-d-c-e",
+        "D": "b-a-c-d-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn trình bày vấn đề và giải pháp",
+      "explanationVi": "(b) Giới thiệu mua sắm trực tuyến giúp chạy theo xu hướng thời trang rẻ và nhanh → (a) \"However...\" cảnh báo thời trang nhanh gây rác thải dệt may lớn → (d) Giải thích rõ quần áo rẻ mặc vài lần rồi bỏ → (c) Nêu giải pháp chọn vải bền, sửa đồ, mua đồ cũ → (e) Kết luận lợi ích của thói quen mua sắm có ý thức. Thứ tự đúng: **b-a-d-c-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.29,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → d → c → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn trình bày vấn đề và giải pháp"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 03 (Nền tảng 6.5–7.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Nền tảng 6.5–7.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 17
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "vacant",
+      "word": "vacant",
+      "meaningVi": "bỏ trống, chưa có người ở/thuê (phòng, mặt bằng) hoặc chưa có người làm (vị trí công việc)"
+    },
+    {
+      "slug": "confined",
+      "word": "confined",
+      "meaningVi": "bị giam giữ, hạn chế, cách ly"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "de2daeeb9e61d1bf6634aed3015e8f26"
+}

@@ -1,0 +1,821 @@
+{
+  "priorityRank": 75,
+  "seoSlug": "2025-thpt-my-duc-b-ha-noi",
+  "examSlug": "2025_thpt-my-duc-b-ha-noi",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Mỹ Đức B - Hà Nội",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Mỹ Đức B - Hà Nội (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Mỹ Đức B - Hà Nội chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ha-noi",
+  "provinceName": "Hà Nội",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 909,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "The Problem Of Child Labour",
+    "133 Tuition"
+  ],
+  "sectionBreakdown": {
+    "READING_10Q": 16,
+    "ARRANGEMENT": 5,
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Mỹ Đức B - Hà Nội được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~909 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Problem Of Child Labour & 133 Tuition.",
+  "sampleQuestions": [
+    {
+      "number": 7,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Mia",
+          "text": "I'm really excited for the trig\\next month!"
+        },
+        {
+          "label": "b",
+          "speaker": "Lisa",
+          "text": "The food there is amazing! You'll love it."
+        },
+        {
+          "label": "c",
+          "speaker": "Lisa",
+          "text": "Absolutely! What are you most looking forward to?"
+        },
+        {
+          "label": "d",
+          "speaker": "Mia",
+          "text": "I can't wait to see the beaches and try the local food."
+        },
+        {
+          "label": "e",
+          "speaker": "Mia",
+          "text": "I'm sure I will. How about you?"
+        }
+      ],
+      "options": {
+        "A": "a-c-d-b-e",
+        "B": "a-b-c-e-d",
+        "C": "a-d-c-b-e",
+        "D": "a-d-b-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Mia: I'm really excited for the trip next month!\nb. Lisa: The food there is amazing! You'll love it.\nc. Lisa: Absolutely! What are you most looking forward to?\nd. Mia: I can't wait to see the beaches and try the local food.\ne. Mia: I'm sure I will. How about you?\n- **A.** a-c-d-b-e\n- **B.** a-b-c-e-d\n- **C.** a-d-c-b-e\n- **D.** a-d-b-c-e\nDICH BAI\nMia: I'm really excited for the trip next month!\nLisa: Absolutely! What are you most looking\nforward to?\nMia",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.89,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → c → d → b → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "DETAIL_FACT",
+      "stem": "The word \"novel\" in paragraph 2 could best be replaced by",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "common",
+        "B": "customary",
+        "C": "flexible",
+        "D": "new"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"novel\" in paragraph 2 could best be replaced by\n- **A.** common\n- **B.** customary\n- **C.** flexible\n- **D.** new\nDICH BAI\nIn today's globalized world, cultural diversity has become a fundamental aspect of many societies.\nMany countries are experiencing increasing levels of migration. With the rise of immigration and the blending of traditions, people from various cultural backgrounds are now living side by side in cities across the globe. This i",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "new",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "We need some tutors (22) ________ students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this summer.",
+      "utterances": [],
+      "options": {
+        "A": "who has ability to assist",
+        "B": "have ability to assist",
+        "C": "having ability to assist",
+        "D": "who to assist"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... need some tutors [ having ability to assist ] students aged 6 ...",
+      "explanationVi": "- **A.** who has ability to assist\n- **C.** having ability to assist\n- **B.** have ability to assist\n- **D.** who to assist\nDICH BAI\n133 TUITION\nDo you love children? We need some tutors having ability to assist students aged 6 and 9 at 133 Duong Ba Trac, Ward 1, District 8 this\nsummer.\ne You will work with children full of energy.\ne@ Good appearance is needed. Don't worry if you have tutored before.\ne Flexible working hours.\nHow to apply? Our tutors must ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.55,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "need some tutors",
+        "blankSlot": "having ability to assist",
+        "rightAnchor": "students aged 6",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as one of the green living practices?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Using sustainable products",
+        "B": "Reducing waste",
+        "C": "Conserving energy",
+        "D": "Composting organic waste"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as one of the green living practices?\n- **A.** Using sustainable products\n- **B.** Reducing waste\n- **C.** Conserving energy\n- **D.** Composting organic waste\nDICH BAI:\nIn an era marked by climate change and environmental degradation, adopting green living habits has become increasingly vital. Green living refers to a lifestyle that seeks to minimize one's ecological footprint through conscious choices in daily activ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Composting organic waste",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "relaxation.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Anna",
+          "text": "I mostly do Hatha yoga; it's perfect for beginners and really focuses on breathing and"
+        },
+        {
+          "label": "b",
+          "speaker": "Anna",
+          "text": "I've started doing yoga every morning, and it's amazing how much it helps with my stress levels."
+        },
+        {
+          "label": "c",
+          "speaker": "Sarah",
+          "text": "That sounds great! What kind of yoga do you practice?"
+        }
+      ],
+      "options": {
+        "A": "c-b-a",
+        "B": "a-c-b",
+        "C": "b-c-a",
+        "D": "b-a-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Anna: I mostly do Hatha yoga; it's perfect for beginners and really focuses on breathing and\nrelaxation.\nb. Anna: I've started doing yoga every morning, and it's amazing how much it helps with my stress\nlevels.\nc. Sarah: That sounds great! What kind of yoga do you practice?\n- **A.** c-b-a\n- **B.** a-c-b\n- **C.** b-c-a\n- **D.** a-c-b\nDICH BAI\nAnna: I've started doing yoga every morning, and it's amazing how much it helps with my stress levels.\nSarah: Tha",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.85,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.86
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.65
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.95
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.67
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 6.7
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.06
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.02
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.08
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.47
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.64
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.93
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.55
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.48
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.65
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.29
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.39
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.55
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.59
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.67
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.18
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.3
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.73
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.8
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.89
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.51
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.64
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.13
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.06
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.54
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.99
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 13,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nThis increasing diversity brings about both challenges and opportunities.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "(IID)",
+        "B": "[IV]",
+        "C": "@",
+        "D": "[I]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nThis increasing diversity brings about both challenges and opportunities.\n- **A.** (I)\n- **B.** (IV)\nCâu sau đây phù hợp nhất ở đâu trong đoạn 1?\nC.()\n- **D.** dD\nSự da dang ngày càng tang nay mang lại ca thách thức va cơ hội.\n- **A.** (IID\n- **B.** (IV)\n- **C.** @)D. dD",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.93,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cultural diversity can be both an benefit and a challenge for communities.",
+        "B": "Increased immigration automatically leads to social harmony.",
+        "C": "Cultural sensitivity programs are ineffective in reducing communication barriers.",
+        "D": "Governments are failing to address the complexities of cultural diversity."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Cultural diversity can be both an benefit and a challenge for communities.\n- **B.** Increased immigration automatically leads to social harmony.\n- **C.** Cultural sensitivity programs are ineffective in reducing communication barriers.\n- **D.** Governments are failing to dg the complexities of cultural diversity.\nCó thé suy ra điều nao sau đây từ đoạn văn?\n- **A.** Sự đa dang văn hóa có thê ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Cultural diversity can be both an benefit and a challenge for communities.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"By choosing roducts that are eco-friendly, consumers can support businesses that prioritize environmental responsibility.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Choosing eco-friendly products allows consumers to back businesses that emphasize",
+        "B": "When consumers select non-eco-friendly products, they undermine companies committed to environmental responsibility.",
+        "C": "Opting for eco-friendly products may distract consumers from recognizing businesses that neglect",
+        "D": "By purchasing items that are harmful to the planet, consumers can inadvertently encourage businesses that do not care about environmental issues."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Choosing eco-friendly products allows consumers to back businesses that emphasize environmental protection.\n- **B.** When consumers select non-eco-friendly products, they undermine companies committed to environmental responsibility.\n- **C.** Opting for eco-friendly products may distract consumers from recognizing businesses that neglect\nenvironmental responsibility.\n-",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Choosing eco-friendly products allows consumers to back businesses that emphasize",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"education, and media representation, communities can create environments where people feel valued regardless of their background.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Celebrating diversity alone cannot solve the issues in culturally diverse communities.",
+        "B": "Communities can create inclusive environments by encouraging cultural events and education.",
+        "C": "Misunderstandings will persist without education about different cultures.",
+        "D": "Understanding cultural diversity fully is necessary for harmonious societies."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Celebrating diversity alone cannot solve the issues in culturally diverse communities.\n- **B.** Communities can create inclusive environments by encouraging cultural events and education.\n- **C.** Misunderstandings will persist without education about different cultures.\n- **D.** Understanding cultural diversity fully is necessary for harmonious societies.\nCau nao sau ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Communities can create inclusive environments by encouraging cultural events and education.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Immigration has led to chal es for societies that can only be solved by eliminating cultural",
+        "B": "Embracing cultural diversity is easy for societies that celebrate traditions and language",
+        "C": "Governments should focus on reducing immigration to prevent the problems associated with cultural diversity.",
+        "D": "Cultural diversity enriches societies by promoting new perspectives and innovation, but it also requires efforts to overcome misunderstandings and communication barriers."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Immigration has led to challenges for societies that can only be solved by eliminating cultural differences.\n- **B.** Embracing cultural diversity is easy for societies that celebrate traditions and language differences without the need for cross-cultural exchange.\n- **C.** Governments should focus on reducing immigration to prevent the problems associated with cultural diversity.\n- **D.** Cultur",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Cultural diversity enriches societies by promoting new perspectives and innovation, but it also requires efforts to overcome misunderstandings and communication barriers.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Although the population has increased, public transportation hasn't improved much."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "The city has grown rapidly in the last decade."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "New shopping centers, apartments, and parks have been built."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Actually, traffic congestion has also become a serious problem."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "This is mainly due to the lack of sufficient infrastructure to handle the growing number of residents."
+        }
+      ],
+      "options": {
+        "A": "b-c-a-d-e",
+        "B": "b-c-e-a-d",
+        "C": "b-c-d-a-e",
+        "D": "b-d-c-e-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Although the population has increased, public transportation hasn't improved much.\nb. The city has grown rapidly in the last decade.\nc. New shopping centers, apartments, and parks have been built.\nd. Actually. traffic congestion has also become a serious problem.\ne. This is mainly due to the lack of sufficient infrastructure to handle the growing number of residents.\n- **A.** b-c-a-d-e\n- **B.** b-c-e-a-d\n- **C.** b-c-d-a-e\n- **D.** b-d-c-e-a\nDICH BAI\nTh",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → e → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living exclusively focuses on reducing energy consumption and does not address waste",
+        "B": "Using reusable products can contribute to a decrease in plastic waste and promote sustainability.",
+        "C": "Teaching people about green living practices is not essential for promoting a sustainable future.",
+        "D": "The movement toward greener practices has lost momentum as fewer individuals recognize the"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Green living exclusively focuses on reducing energy consumption and does not address waste management.\n- **B.** Using reusable products œ e to a decrease in plastic waste and promote sustainability.\n- **C.** Teaching people about green living practices is not essential for promoting a sustainable future.\n- **D.** The movement toward greener practices has lost momentum as fewer individuals re",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.06,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Using reusable products can contribute to a decrease in plastic waste and promote sustainability.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The local park has been renovated and now features a brand-new playground."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, the increase in visitors has led to some littering issues."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Many families and children enjoy spending time there on weekends."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "To address this, the city plans to install more trash bins and hire extra staff for maintenance."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Overall, it's a great improvement, but keeping the park clean will require community effort."
+        }
+      ],
+      "options": {
+        "A": "a-d-b-c-e",
+        "B": "a-b-e-c-d",
+        "C": "a-c-d-b-e",
+        "D": "a-c-b-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The local park has been renovated and now features a brand-new playground.\nb. However, the increase in visitors has led to some littering issues.\nc. Many families and children enjoy spending time there on weekends.\nd. To address this, the city plans to install more trash bins and hire extra staff for maintenance.\ne. Overall, it's a great improvement, but keeping the park clean will require community effort.\n- **A.** a-d-b-c-e\n- **B.** a-b-e-c-d\n- **C.**",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.02,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → c → b → d → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Mỹ Đức B - Hà Nội có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (24 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 26
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 2
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "flexible",
+      "word": "flexible",
+      "meaningVi": "linh hoạt, mềm dẻo"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "1d782bbc382e68f3db7adc3627e0e158"
+}

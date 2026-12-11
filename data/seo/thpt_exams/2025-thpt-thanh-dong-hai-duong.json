@@ -1,0 +1,780 @@
+{
+  "priorityRank": 79,
+  "seoSlug": "2025-thpt-thanh-dong-hai-duong",
+  "examSlug": "2025_thpt-thanh-dong-hai-duong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thành Đông - Hải Dương",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Thành Đông - Hải Dương (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thành Đông - Hải Dương chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-duong",
+  "provinceName": "Hải Dương",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1027,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Protecting Vietnamese Culture",
+    "Endangered Languages",
+    "Ai And Mark The Letter A"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thành Đông - Hải Dương được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1027 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Protecting Vietnamese Culture & Endangered Languages.",
+  "sampleQuestions": [
+    {
+      "number": 3,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Communities must turn in to sustainable practices that enhance both living (3) ________",
+      "utterances": [],
+      "options": {
+        "A": "arrangement",
+        "B": "conditions",
+        "C": "area",
+        "D": "environment"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... enhance both living [ conditions ] ...",
+      "explanationVi": "- **A.** arrangement\n- **B.** conditions\n- **C.** area\n- **D.** environment\nKiến thức từ vựng:\n- **A.** arrangement /a'reindz_mant/ (n): sự sắp xếp, sự sap đặt\n- **B.** condition /ken địʃ-an/ (n): điều kiên, hoàn cảnh — living condition: điều kiện sống\n- **C.** area /'ea.ri.a/ (n): khu vực, điện tích\n- **D.** environment /m`vai.ra.mant/ (n): môi trường Tạm địch:\nCommunities must turn in to sustainable practices that enhance both living conditions and econo",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.63,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "enhance both living",
+        "blankSlot": "conditions",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "To learn about ancient customs and (7) ________ is an opportunity not to be missed.",
+      "utterances": [],
+      "options": {
+        "A": "innovations modern",
+        "B": "modernly innovations",
+        "C": "modern innovations",
+        "D": "modern innovation"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... ancient customs and [ modern innovations ] is an opportunity ...",
+      "explanationVi": "- **A.** innovations modern\n- **C.** modern innovations\nis an opportunity not to be missed.\ncalligraphy workshops, and savor delicious dishes\nunderstanding and appreciation of Chinese cultural heritage. Don't miss\nlasting memories. Come and\nin every form-together, let's celebrate the spirit of unity\n(Adapted from Bright)\n- **B.** modernly innovations\n- **D.** modern innovation\nDICH BAI\nExperience the Wonders of\nChinese Culture!\nJoin us for an extraordinary",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.82,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "ancient customs and",
+        "blankSlot": "modern innovations",
+        "rightAnchor": "is an opportunity",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Tom",
+          "text": "Why a cooking class?"
+        },
+        {
+          "label": "b",
+          "speaker": "Sarah",
+          "text": "I'm going to join a cooking class."
+        },
+        {
+          "label": "c",
+          "speaker": "Tom",
+          "text": "How are you going to improve your cooking skills?"
+        },
+        {
+          "label": "d",
+          "speaker": "Tom",
+          "text": "I think classes can be quite pricey. I might just watch videos instead."
+        },
+        {
+          "label": "e",
+          "speaker": "Sarah",
+          "text": "They teach hands-on skills, and it's fun to cook with others."
+        }
+      ],
+      "options": {
+        "A": "d-b-a-e-c",
+        "B": "c-e-d-b-a",
+        "C": "d-e-a-b-c",
+        "D": "c-b-a-e-d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "b. Sarah: I'm planning to take a cooking class.\nc. Tom: How are you going to learn to cook?\ne. Sarah: They teach hands-on skills, and it's fun to cook with others.\na. Tom: Why a cooking class?\nd. Tom: I think classes can be quite pricey. I might just watch videos instead.\n- **A.** d-b-a-e-c\n- **B.** c-e-d-b-a\n- **C.** d-e-a-b-c\n- **D.** c-b-a-e-d\nDICH BAI\nTom: How are you going to learn to cook? Tom: Bạn định học nau ăn như thé nào?\nSarah: Im planning to t",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.97,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a → e → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word \"pursue\" in paragraph 2 refers to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "To end",
+        "B": "To ignore",
+        "C": "To give up",
+        "D": "To follow or seek"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"pursue\" in paragraph 2 refers to\n- **A.** To end\n- **B.** To ignore\n- **C.** To give up\n- **D.** To follow or seek\nDICH BAI\nIn recent years, the job market has undergone significant changes, driven by advancements in technology and shifts in worker preferences.\nRemote work has gained immense popularity, allowing employees to work from home or anywhere with an internet connection. This flexibility has become a top priority for many job seekers, le",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "pursue",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "ANTONYM",
+      "stem": "The word \"widespread\" in paragraph 3 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "restricted",
+        "B": "rare",
+        "C": "local",
+        "D": "popular"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"widespread\" in paragraph 3 is OPPOSITE in meaning to\n- **A.** restricted\n- **B.** rare\n- **C.** local\n- **D.** popular\nDICH BAI\nAI is becoming a powerful tool across different | AI đang trở thành một công cụ hiệu qua trong sectors. Artificial Intelligence ( s rapidly nhiêu lĩnh vực khác nhau. Tri tuệ nhân tao (AI) đã\nbecome a major force in tran TA ni: various | nhanh chóng trở thành một lực lượng chính trong l©i\nsectors of modern life, from heal",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.16,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "widespread",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 5.82
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.63
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.75
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.68
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.18
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.13
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.44
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.97
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.47
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.45
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.93
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.34
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.93
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.67
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.9
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.17
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.62
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.37
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.95
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.54
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.16
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.89
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.95
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.2
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.2
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.64
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.72
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\n\"ATis becoming a powerful tool across different sectors.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\n\"AT is becoming a powerful tool across different sectors.\"\n- **A.** (IID)\n- **B.** D\n- **C.** @\n- **D.** (IV)\nCâu sau đây phù hợp nhất ở vị trí nao trong đoạn I2 $j quả trong nhiêu lĩnh vực khác nhau.\"\n\"AI đang trở thành một công cụ\n- **A.** (IID)\n- **B.** (1) ________\nc.\n- **D.** (IV)\nGiải thích: Câu trên phù hop nhất ở vị trí (D để cung cấp phân giới thiệu chung về chủ đề ảnh hưởng\ncủa AI trước k",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.2,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Al systems replace human jobs, leading to unemployment.",
+        "B": "Al improves customer experience but brings about ethical concerns.",
+        "C": "AI helps industries save money and improve accuracy.",
+        "D": "AI creates efficiencies but also poses significant ethical and privacy concerns."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** AI systems replace human jobs, leading to unemployment.\n- **B.** AI improves customer experience but brings about ethical concerns.\n- **C.** AI helps industries save money and improve accuracy.\n- **D.** AI creates efficiencies but also poses significant ethical and privacy concerns.\nCau nao sau day tom tat tốt nhất đoạn 3?\n- **A.** Hệ thông AI thay thế công việc của con người, dẫn đến tình trạng ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "AI creates efficiencies but also poses significant ethical and privacy concerns.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n\"AT contributes to a positive and sustainable future for society\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "AI contributes to a positive future for society.",
+        "B": "Al contribute to a positive and sustainable future for society.",
+        "C": "AI plays a key role in creating a positive and sustainable future for society.",
+        "D": "Al contributes to a negative and unsustainable future for society."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n\"AT contributes to a positive and sustainable future for society\"\n- **A.** AI contributes to a positive future for society.\n- **B.** Al contribute to a positive and sustainable future for society.\n- **C.** AI plays a key role in creating a positive and sustainable future for society.\n- **D.** Al contributes to a negative and unsustainable future for society.\nCâu nào sau đây diễ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "AI plays a key role in creating a positive and sustainable future for society.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence \"Workers are\nbecoming more vocal about their rights\" in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Employees are discouraged from speaking up.",
+        "B": "Workers are expressing their concerns more openly.",
+        "C": "Employees are silent about their issues.",
+        "D": "Laborers are indifferent to their rights."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence \"Workers are\nbecoming more vocal about their rights\" in paragraph 3?\n- **A.** Employees are discouraged from speaking up.\n- **B.** Workers are expressing their concerns more openly.\n- **C.** Employees are silent about their issues.\n- **D.** Laborers are indifferent to their rights.\nCâu nào sau đây diễn giải đúng nhất câu gạch chân \"Người lao động ngày càng lên tiếng về quyên của mình\" ở đoạn 3",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Workers are expressing their concerns more openly.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "People will reject AI in favor of traditional systems.",
+        "B": "Proper regulation can help mitigate the negative impacts of AI.",
+        "C": "Al will continue to evolve without causing any issues.",
+        "D": "AI will eliminate the need for human workers entirely."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** People will reject AI in favor of traditional systems.\n- **B.** Proper regulation can help mitigate the negative impacts of AI.\n- **C.** Al will continue to evolve without causing any issues.\n- **D.** AI will eliminate the need for human workers entirely.\nCó thé suy ra điều nào sau đây từ đoạn van?\n- **A.** Mọi người sẽ từ chối AI để ủng hộ các hệ thống truyền thông.\n- **B.** Quy định phù hợ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Proper regulation can help mitigate the negative impacts of AI.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The ethical concerns surrounding AI must be addressed before further implementation.",
+        "B": "AI adoption is widespread and will lead to increased efficiency in all industries.",
+        "C": "Al is mostly beneficial for ing customer experiences, but it poses risks to job security.",
+        "D": "AI is transforming many sectors, bringing both benefits and challenges that require"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** The ethical concerns surrounding AI must be addressed before further implementation.\n- **B.** AI adoption is widespread and will lead to increased efficiency in all industries.\n- **C.** Al is mostly beneficial for enhancing customer experiences, but it poses risks to job security.\n- **D.** AI is transforming many sectors, bringing both benefits and challenges that require\ncarefulmanagement and re",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "AI is transforming many sectors, bringing both benefits and challenges that require",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "Engage with skilled artisans, participate (8) ________ calligraphy workshops, and savor delicious dishes (9) ________ centuries of tradition.",
+      "utterances": [],
+      "options": {
+        "A": "at",
+        "B": "from",
+        "C": "in",
+        "D": "about"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... skilled artisans, participate [ in ] calligraphy workshops, and ...",
+      "explanationVi": "- **A.** at\n- **B.** from\n- **C.** in\n- **D.** about\nKiến thức về cụm động từ (Phrasal verbs):\nparticipate in something: tham gia vào cái gi đó",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 8.18,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "skilled artisans, participate",
+        "blankSlot": "in",
+        "rightAnchor": "calligraphy workshops, and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Our mission is (10) ________ understanding and appreciation of Chinese cultural heritage.",
+      "utterances": [],
+      "options": {
+        "A": "to promoting",
+        "B": "promoting",
+        "C": "to promote",
+        "D": "to be promoted"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... Our mission is [ to promote ] understanding and appreciation ...",
+      "explanationVi": "- **A.** to promoting\n- **B.** promoting\n- **C.** to promote\n- **D.** to be promoted\nKiến thức về động từ nguyên mau có \"to\":\nsb's mission to do sth: sứ mệnh của ai là làm gì Tạm dịch: Our mission is to promote understanding and appreciation of Chinese cultural heritage. (Sứ mệnh của chúng tôi là thúc day sự hiéu biết và trân trong di san văn hóa Trung Hoa.)",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.13,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "Our mission is",
+        "blankSlot": "to promote",
+        "rightAnchor": "understanding and appreciation",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thành Đông - Hải Dương có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "investment",
+      "word": "investment",
+      "meaningVi": "sự đầu tư, khoản đầu tư"
+    },
+    {
+      "slug": "decision",
+      "word": "decision",
+      "meaningVi": "quyết định"
+    },
+    {
+      "slug": "arrangement",
+      "word": "arrangement",
+      "meaningVi": "sự sắp xếp, công tác chuẩn bị"
+    },
+    {
+      "slug": "condition",
+      "word": "condition",
+      "meaningVi": "tình trạng (máy móc), điều kiện (hợp đồng)"
+    },
+    {
+      "slug": "item",
+      "word": "item",
+      "meaningVi": "mặt hàng, món đồ, khoản mục"
+    },
+    {
+      "slug": "portion",
+      "word": "portion",
+      "meaningVi": "khẩu phần ăn, một phần; chia phần"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "47016b15535d7e71be9910a8b3c2512d"
+}

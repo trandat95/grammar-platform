@@ -1,0 +1,804 @@
+{
+  "priorityRank": 71,
+  "seoSlug": "2025-thpt-hau-loc-1-thanh-hoa",
+  "examSlug": "2025_thpt-hau-loc-1-thanh-hoa",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Hậu Lộc 1 - Thanh Hóa",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Hậu Lộc 1 - Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Hậu Lộc 1 - Thanh Hóa chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1160,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Langbot: The Ultimate Ai Language Learning App For Teens!",
+    "Harry Potter Reboot Movie!",
+    "Coffee",
+    "The Future Of Energy"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 17,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Hậu Lộc 1 - Thanh Hóa được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1160 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Langbot: The Ultimate Ai Language Learning App For Teens! & Harry Potter Reboot Movie!.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "David",
+          "text": "Hey, Sarah! You've been traveling a lot lately, right?"
+        },
+        {
+          "label": "b",
+          "speaker": "David",
+          "text": "That's amazing!"
+        },
+        {
+          "label": "c",
+          "speaker": "Sarah",
+          "text": "Hi, David! Yes, I just got back from Europe."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "c-a-b",
+        "C": "a-c-b",
+        "D": "b-a-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. David: Hey, Sarah! You've been traveling a lot lately, right?\nb. David: That's amazing!\nc. Sarah: Hi, David! Yes, I just got back from Europe.\n- **A.** a-b-c\n- **B.** c-a-b\n- **C.** a-c-b\n- **D.** b-a-c\nDICH BAI\nDavid: Hey, Sarah! You've been traveling a lot | David: Nay, Sarah! Dao này cậu đi du lịch nhiều\nlately, right? lam phải không?\nSarah: Hi, David! Yes, I just got back from | Sarah: Chào, David! Đúng vậy, mình vừa trở về từ Europe. châu Âu.\nDavid",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Lời chào mở đầu",
+        "blankSlot": "a → c → b",
+        "rightAnchor": "Chốt ý (b): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Meet LangBot, an Al-powered app (6) ________ just for you!",
+      "utterances": [],
+      "options": {
+        "A": "is designed",
+        "B": "designing",
+        "C": "which designs",
+        "D": "designed"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... an Al-powered app [ designed ] just for you! ...",
+      "explanationVi": "- **A.** is designed\n- **B.** designing\n- **C.** which designs\n- **D.** designed Giải thích:\nDICH BAI\nLANGBOT: THE ULTIMATE AI | LANGBOT: UNG DUNG HỌC NGON NGU\nLANGUAGE LEARNING APP FOR TEENS!\nAI TOT NHAT DANH CHO THANH THIEU\nNIEN!\nAre you a teen eager to master a foreign language but feeling disappointed by traditional learning methods? Meet LangBot, an Al-powered app designed just for you! With LangBot, you'll take through\nand personalised practice\ncontr",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.75,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an Al-powered app",
+        "blankSlot": "designed",
+        "rightAnchor": "just for you",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "Which of the folloy img?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It uses mRNA technology. | :ø:",
+        "B": "It is undergoing clinical trials.",
+        "C": "It predicts specific cancer types.",
+        "D": "It improves immune response to tumors."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT a feature of Russia's cancer vaccine?\n- **A.** It uses mRNA technology.\n- **B.** It is undergoing clinical trials.\n- **C.** It predicts specific cancer types.\n- **D.** It improves immune response to tumors.\nDICH BAI\nRussia is on track to introduce its first cancer | Nga đang trên đà giới thiệu vắc-xin ung thư dau vaccine by early 2025, marking a significant | tiên vào đầu năm 2025, đánh đấu một cột mốc milestone in medical inn",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.82,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "It predicts specific cancer types.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\nIt is a rare experience given to both locals and visitors of the deep stillness in harmony of the whole island.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "(Œ)",
+        "B": "(D",
+        "C": "D",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\nIt is a rare experience given to both locals and visitors of the deep stillness in harmony of the\nwhole island.\n- **A.** (I)\n- **B.** (ID)\nc. dD\n- **D.** (IV)\nDICH BAI\nNestling within dynamic Balinese culture comes one of the world's most intriguing and peculiar events: Nyepi. The Balinese New Year, better known as Nyepi, doesn't involve parties or fireworks. This follows with a deep silent day of ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Liam",
+          "text": "I'm sure they'd be up for it. I'll text them now and see if they're free."
+        },
+        {
+          "label": "b",
+          "speaker": "Sophia",
+          "text": "Great! If they agree, I'll book the session. Let's aim for Saturday afternoon!"
+        },
+        {
+          "label": "c",
+          "speaker": "Sophia",
+          "text": "Yes, but we'll need a group. Do you think we could convince Mia and Ethan to join us?"
+        },
+        {
+          "label": "d",
+          "speaker": "Sophia",
+          "text": "Hey Liam, have you heard about the new escape room that just opened?"
+        },
+        {
+          "label": "e",
+          "speaker": "Liam",
+          "text": "I have! People say it's pretty challenging. Are you thinking of trying it this weekend?"
+        }
+      ],
+      "options": {
+        "A": "d-e-c-a-b",
+        "B": "d-a-c-e-b",
+        "C": "b-a-c-e-d",
+        "D": "d-a-b-e-c"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Liam: I'm sure they'd be up for it. I'll text them now and see if they're free.\nb. Sophia: Great! If they agree, I'll book the session. Let's aim for Saturday afternoon!\nc. Sophia: Yes, but we'll need a group. Do you think we could convince Mia and Ethan to join us?\nd. Sophia: Hey Liam, have you heard about the new escape room that just opened?\ne. Liam: I have! People say it's pretty challenging. Are you thinking of trying it this weekend?\n- **A.** d-e-",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Lời chào mở đầu",
+        "blankSlot": "d → e → c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.87
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.95
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.59
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.1
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.66
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.03
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.26
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.13
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.12
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.09
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.82
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.67
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.95
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.73
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.58
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.99
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.45
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.41
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.93
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.22
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.43
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.78
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.93
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.58
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.56
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.01
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.66
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The silence of Nyepi is a form of spiritual reflection and a way to protect the islanders.",
+        "B": "The preparation for Nyepi includes loud parades and celebrations, which contrast with the quiet of the actual day.",
+        "C": "The Ogoh-Ogoh statues are destroyed in a ritual that symbolizes cleansing the island from negative forces.",
+        "D": "Nyepi is an event mostly aimed at tourists who visit Bali for a cultural experience."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** The silence of Nyepi is a form of spiritual reflection and a way to protect the islanders.\n- **B.** The preparation for Nyepi includes loud parades and celebrations, which contrast with the quiet of the actual day.\n- **C.** The Ogoh-Ogoh statues are destroyed in a ritual that symbolizes cleansing the island from\nnegative forces.\n- **D.** Nyepi is an event mostly aimed at tourists who visit B",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The silence of Nyepi is a form of spiritual reflection and a way to protect the islanders.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "communities.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "In some countries, more young people are joining volunteer programs than before."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, in other places, the number of volunteers is going down, as adults have less free time to help."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "These changes show that age, time, and support can all affect how many people volunteer."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This increase might be because schools and groups are encouraging students to help their"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The percentage of people who volunteer has changed over time."
+        }
+      ],
+      "options": {
+        "A": "e-a-d-c-b",
+        "B": "d-a-c-b-e",
+        "C": "e-a-d-b-c",
+        "D": "e-c-a-d-b"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. In some countries, more young people are joining volunteer programs than before.\nb. However, in other places, the number of volunteers is going down, as adults have less free time to\nhelp.\nc. These changes show that age, time, and support can all affect how many people volunteer.\nd. This increase might be because schools and groups are encouraging students to help their\ncommunities.\ne. The percentage of people who volunteer has changed over time.\n- **A.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → a → d → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Nyepi Day involves a complete halt of all activities, including travel, lights, and noise, creating a rare experience of stillness.",
+        "B": "The island prepares for Nyepi by engaging in large parades, including loud celebrations and fireworks.",
+        "C": "Tourists are invited to join in traditional ceremonies, including meditation and spiritual cleansing.",
+        "D": "The silence during Nyepi is an opportunity for residents to engage in large community events for spiritual renewal."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the folloy iddbe summarizes paragraph 3?\nol\n- **A.** Nyepi Day involves a complete halt of all activities, including travel, lights, and noise, creating a rare experience of stillness.\n- **B.** The island prepares for Nyepi by engaging in large parades, including loud celebrations and\nfireworks.\n- **C.** Tourists are invited to join in traditional ceremonies, including meditation and spiritual cleansing.\n- **D.** The silence during Nyepi is an opp",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Nyepi Day involves a complete halt of all activities, including travel, lights, and noise, creating a rare experience of stillness.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Nyepi is a day of profound spiritual reflection, where both locals and visitors take part in complete silence to foster self-awareness and protection from evil spirits.",
+        "B": "Nyepi is an annual event in Bali, featuring parades, silence, and rituals, all aimed at cleansing the spirit and creating harmony between locals and visitors.",
+        "C": "Nyepi is a significant religious event in Bali, observed with various rituals, a grand parade, and a complete day of silence for everyone, fostering spiritual awareness and inner peace.",
+        "D": "During Nyepi, the residents of the island practice complete silence, and tourists are encouraged to"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Nyepi is a day of profound spiritual reflection, where both locals and visitors take part in\ncomplete silence to foster self-awareness and protection from evil spirits.\n- **B.** Nyepi is an annual event in Bali, featuring parades, silence, and rituals, all aimed at cleansing the\nspirit and creating harmony between locals and visitors.\n- **C.** Nyepi is a significant religious event in Bali, obser",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Nyepi is a significant religious event in Bali, observed with various rituals, a grand parade, and a complete day of silence for everyone, fostering spiritual awareness and inner peace.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"The introduction of this vaccine aligns with the growing global momentum in cancer prevention and treatment.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The production of this vaccine demonstrates the potential of biotechnology in addressing global health challenges.",
+        "B": "Efforts to create this vaccine emphasize the need for investment in medical research to tackle",
+        "C": "The launch of this vaccine supports the increasing worldwide efforts in cancer prevention and treatment.",
+        "D": "The development of this vaccine highlights the importance of collaborative research in advancing"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** The production of this vaccine demonstrates the potential of biotechnology in addressing global health challenges.\n- **B.** Efforts to create this vaccine emphasize the need for investment in medical research to tackle\ncomplex diseases.\n- **C.** The launch of this vaccine supports the increasing worldwide efforts in cancer prevention and treatment.\n- **D.** The develop",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The launch of this vaccine supports the increasing worldwide efforts in cancer prevention and treatment.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the folloy ing t paraphrases the underlined sentence in paragraph 3? (\"The silence is said to deceive the evil spirits that the island is indeed uninhabited, thus offering protection for the forthcomin:\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The absence of noise makes evil spirits believe that no one is living on the island, offering",
+        "B": "The noise of Nyepi is thought to be a signal to evil spirits, making them think the island is empty and keeping it safe for the year ahead.",
+        "C": "The stillness during Nyepi keeps the islanders safe by making evil spirits believe the island is inhabited.",
+        "D": "The silence of Nyepi creates an illusion for the evil spirits, ensuring its protection for the following year."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** The absence of noise makes evil spirits believe that no one is living on the island, offering protection for the coming year.\n- **B.** The noise of Nyepi is thought to be a signal to evil spirits, making them think the island is empty and keeping it safe for the year ahead.\n- **C.** The stillness during Nyepi keeps the islanders safe by making evil spirits believe the ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "The absence of noise makes evil spirits believe that no one is living on the island, offering",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "With LangBot, you'll (7) ________ control of your language journey through interactive games and (8) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "practice personalised sessions",
+        "B": "sessions personalised practice",
+        "C": "personalised practice sessions",
+        "D": "personalised sessions practice"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... interactive games and [ personalised practice sessions ] . ...",
+      "explanationVi": "- **A.** practice personalised sessions\n- **B.** sessions personalised practice\n- **C.** personalised practice sessions\n- **D.** personalised sessions practice Trật tự từ: practice sessions (np): các buôi thực hành personalised (adj): cá nhân hoá Ta dùng tính từ ‘personalised’ trước cụm danh từ ‘practice sessions’ để bô nghĩa.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.26,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "interactive games and",
+        "blankSlot": "personalised practice sessions",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "This innovative app offers real-time feedback and daily challenges to help you succeed (9) ________ building fluency, vocabulary, and confidence.",
+      "utterances": [],
+      "options": {
+        "A": "for",
+        "B": "at",
+        "C": "on",
+        "D": "in"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... help you succeed [ in ] building fluency, vocabulary, ...",
+      "explanationVi": "- **A.** for\n- **B.** at\n- **C.** on\n- **D.** in\nKiến thức về giới từ:\nsucceed in: thành công trong (việc gi)",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.13,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "help you succeed",
+        "blankSlot": "in",
+        "rightAnchor": "building fluency, vocabulary",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Hậu Lộc 1 - Thanh Hóa có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (17 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 31
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "engagement",
+      "word": "engagement",
+      "meaningVi": "cuộc hẹn, sự cam kết"
+    },
+    {
+      "slug": "engage",
+      "word": "engage",
+      "meaningVi": "tham gia, thuê, tuyển dụng"
+    },
+    {
+      "slug": "anxious",
+      "word": "anxious",
+      "meaningVi": "nóng lòng mong đợi, lo lắng"
+    },
+    {
+      "slug": "landscape",
+      "word": "landscape",
+      "meaningVi": "cảnh quan"
+    },
+    {
+      "slug": "reflection",
+      "word": "reflection",
+      "meaningVi": "sự phản ánh, sự suy ngẫm, hình ảnh phản chiếu"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "56ae518bba2a7fda9a60cf9354c7c63c"
+}

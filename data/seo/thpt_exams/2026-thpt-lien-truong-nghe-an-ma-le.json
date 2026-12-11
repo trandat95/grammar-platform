@@ -1,0 +1,830 @@
+{
+  "priorityRank": 13,
+  "seoSlug": "2026-thpt-lien-truong-nghe-an-ma-le",
+  "examSlug": "2026_thpt-lien-truong-nghe-an-ma-le",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – THPT Liên Trường Nghệ An (Mã Lẻ)",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 THPT Liên Trường Nghệ An (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – THPT Liên Trường Nghệ An (Mã Lẻ) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1093,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "ECOSAVER: YOUR PARTNER FOR A GREENER FUTURE “How can I reduce waste"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – THPT Liên Trường Nghệ An (Mã Lẻ) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1093 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề ECOSAVER: YOUR PARTNER FOR A GREENER FUTURE “How can I reduce waste.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "With EcoSaver, (1) ________ a green lifestyle is easier than ever!",
+      "utterances": [],
+      "options": {
+        "A": "supporting",
+        "B": "promoting",
+        "C": "rejecting",
+        "D": "adopting"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... With EcoSaver, [ adopting ] a green lifestyle ...",
+      "explanationVi": "- **A.** support /səˈpɔːt/ (v): hỗ trợ, ủng hộ\n- **B.** promote /prəˈməʊt/ (v): thúc đẩy; quảng bá\n- **C.** reject /rɪˈdʒekt/ (v): từ chối, bác bỏ\n- **D.** adopt /əˈdɒpt/ (v): chấp nhận, áp dụng",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.59,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "With EcoSaver,",
+        "blankSlot": "adopting",
+        "rightAnchor": "a green lifestyle",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "DETERMINER_QUANTIFIER",
+      "stem": "",
+      "contextSentence": "(7) ________ of us face hard times, but the stories of others can help us find hope and strength.",
+      "utterances": [],
+      "options": {
+        "A": "Number",
+        "B": "Many",
+        "C": "None",
+        "D": "Level"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... [ Many ] of us face ...",
+      "explanationVi": "- **A.** Number → cần là ‘the number of’ hoặc ‘a number of’\n- **B.** Many of us: nhiều người trong chúng ta → hợp lý về ngữ pháp và ngữ nghĩa\n- **C.** None of us: không ai trong chúng ta → ngữ nghĩa mâu thuẫn với mệnh đề phía sau\n- **D.** Level of us: lượng/mức độ của chúng ta → không hợp lý",
+      "topicNameVi": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
+      "microRuleFormulaVi": "another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)",
+      "commonTrapWarningVi": "Nhầm lẫn 'other' (cần danh từ sau) với 'others' (đứng độc lập), hoặc dùng 'another' với danh từ số nhiều.",
+      "calibratedBand": 5.93,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Many",
+        "rightAnchor": "of us face",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Cụm từ chỉ lượng"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "LETTER_ARRANGEMENT",
+      "stem": "Dear Friend,\nshared cultural heritage.\nWarm regards,\nJohn.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Though our team didn’t win, the experience was enriching, celebrating not just competition but our"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "The festival atmosphere was lively with music, dance, and food, deepening my connection to our local traditions and community."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The races were thrilling, filled with teamwork and the cheers of spectators, enhancing the communal spirit."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "I hope you can join next year to experience this exciting and uniting festival!"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "I recently participated in our local boat racing festival, a vibrant event that brings the community together along the riverbanks."
+        }
+      ],
+      "options": {
+        "A": "e – b – c – a – d",
+        "B": "d – c – a – e – b",
+        "C": "d – a – b – c – e",
+        "D": "e – c – b – a – d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → b → c → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Vo Thi Sau, who was born in 1933 in Ba Rịa – Vũng Tàu province, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "was one of the national heroes in Vietnamese history",
+        "B": "having been one of the most typical historical heroes in Vietnamese",
+        "C": "is one of the most iconic figure in Vietnamese history",
+        "D": "where are the most typical female generals in Vietnamese history died"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Vũng Tàu province, [ was one of the national heroes in Vietnamese history ] . ...",
+      "explanationVi": "Ta thấy câu đã có chủ ngữ chính ‘Vo Thi Sau’ và mệnh đề quan hệ ‘who was born in 1933 in Ba Rịa – Vũng Tàu province’ đang bổ nghĩa cho chủ ngữ chính này nên ta cần một động từ chính có chia thì phù hợp.\n- Loại B vì là phân từ hoàn thành ‘having been’.\n- Loại C vì sai ngữ pháp, ‘one of + N (số nhiều)’ nên ta cần là ‘figures’.\n- Loại D vì là mệnh đề quan hệ nhưng cũng sai về ngữ pháp.\n- A đúng vì ‘was’ là động từ to be của thì quá khứ đơn nên hoà hợp về thì ",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.99,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Vũng Tàu province,",
+        "blankSlot": "was one of the national heroes in Vietnamese history",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word \"This\" in paragraph 1 refers to _______ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "habit",
+        "B": "impact",
+        "C": "environment",
+        "D": "eco-friendly"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Từ quy chiếu",
+      "explanationVi": "Từ \"\" trong đoạn 1 ám chỉ đến __________.\n- **A.** thói quen\n- **B.** tác động\n- **C.** môi trường\n- **D.** thân thiện với môi trường\n- Từ \"\" trong đoạn 1 ám chỉ đến ‘eco-friendly’",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "This",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Từ quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.46
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.91
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.57
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.93
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.63
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.06
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.58
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.77
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.45
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.04
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.33
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.59
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.62
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.83
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.06
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.66
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.6
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.13
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.94
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.12
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.39
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.66
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.45
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.19
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.84
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.13
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.32
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.32
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.91
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.64
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 37,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Preserving cultures creates a blend that honors the values that people have inherited.",
+        "B": "Cultural diversity preserves historical traditions and celebrates the inherited wisdom of various cultures.",
+        "C": "Origins are only recognized when cultures are preserved and their inherited value is respected.",
+        "D": "Cultural diversity ignores historical traditions in favor of modern innovation and the richness of wisdom."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đúng nhất đoạn 3?\n- **A.** Bảo tồn văn hóa tạo ra sự pha trộn tôn vinh những giá trị mà con người được thừa hưởng.\n→ Sai vì thiếu ý về việc công nhận nguồn gốc của mọi người\n- **B.** Đa dạng văn hóa bảo tồn các truyền thống lịch sử và tôn vinh trí tuệ được thừa hưởng của các nền văn hóa khác nhau.\n→ Đúng, tóm tắt đúng nhất đoạn 3\n- **C.** Nguồn gốc chỉ được công nhận khi các nền văn hóa được bảo tồn và giá trị được thừa hưởng của ch",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.91,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Cultural diversity preserves historical traditions and celebrates the inherited wisdom of various cultures.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "On the positive side, celebrating these festivals encourages extracurricular activities and fosters creativity and teamwork among the youth."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Many young Vietnamese are increasingly embracing global festivals like Christmas and Halloween, which has both positive and negative effects."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, there is a risk of losing cultural identity if local traditions are neglected in favor of foreign celebrations."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Exposure to different cultures through global festivals also helps young people gain a broader understanding of the world."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Ultimately, maintaining a balance between embracing foreign cultures and preserving local traditions is crucial for positive growth."
+        }
+      ],
+      "options": {
+        "A": "d – c – b – a – e",
+        "B": "c – b – d – a – e",
+        "C": "a – c – b – e – d",
+        "D": "b – a – d – c – e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.83,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred from the passage about the impact of cultural diversity on the workplace?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It causes misunderstandings among employees during work.",
+        "B": "Cultural diversity contributes to higher work efficiency.",
+        "C": "Creative ideas are often only thought of when there is a mix of cultures.",
+        "D": "It expands how problems are understood and solved."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Suy luận",
+      "explanationVi": "Từ bài đọc, ta có thể suy luận được điều gì về tác động của sự đa dạng văn hóa đến môi trường làm việc?\n- **A.** Nó gây ra những hiểu lầm giữa các nhân viên trong quá trình làm việc.\n- **B.** Sự đa dạng văn hóa góp phần nâng cao hiệu quả công việc.\n- **C.** Những ý tưởng sáng tạo thường chỉ xuất hiện khi có sự pha trộn các nền văn hóa.\n- **D.** Nó mở rộng cách thức hiểu và giải quyết vấn đề.\n→ A sai vì theo bài đọc, sự đa dạng văn hóa ở môi trường làm việc",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "It expands how problems are understood and solved.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined part in paragraph 5?\n“cultural diversity is not just a fancy term, it's about appreciating and celebrating the richness of human differences\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cultural diversity is about valuing and honoring the beauty of human uniqueness and differences.",
+        "B": "Cultural diversity requires people to abandon their individual identities to fit into a collective culture.",
+        "C": "Cultural diversity dismisses the importance of human differences and focuses only on similarities.",
+        "D": "Cultural diversity is a term that recognizes and celebrates the diversity of one's different lands."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại đúng nhất phần được gạch chân trong đoạn 5?\n“”\n- **A.** Sự đa dạng văn hóa là việc coi trọng và tôn vinh vẻ đẹp của sự độc đáo và khác biệt của con người.\n→ Đúng, diễn đạt lại đúng nhất phần được gạch chân trong đoạn 5\n- **B.** Sự đa dạng văn hóa đòi hỏi mọi người phải từ bỏ bản sắc cá nhân để hòa nhập vào một nền văn hóa tập thể.\n→ Sai về ngữ nghĩa ở ‘abandon their individual identities’\n- **C.** Sự đa dạng văn hóa coi nhẹ tầm",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Cultural diversity is about valuing and honoring the beauty of human uniqueness and differences.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The essence of cultural diversity lies in its ability to preserve historic narratives and maintain traditional practices across various societies.",
+        "B": "Cultural diversity primarily focuses on exchanging ideas and traditions to enhance mutual understanding and learning among different cultures.",
+        "C": "Celebrating cultural diversity involves recognizing and integrating a variety of cultural insights to foster innovation and inclusivity in our global community.",
+        "D": "Cultural diversity enriches human life by fostering understanding, preserving traditions, promoting creativity, and creating a world where everyone feels valued and connected."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt tốt nhất bài đọc?\n- **A.** Bản chất của sự đa dạng văn hóa nằm ở khả năng bảo tồn các câu chuyện lịch sử và duy trì các tập quán truyền thống trong các xã hội khác nhau.\n→ Sai vì phạm vi quá hẹp, thiếu các ý về lợi ích của sự đa dạng văn hóa\n- **B.** Sự đa dạng văn hóa chủ yếu tập trung vào việc trao đổi ý tưởng và truyền thống để tăng cường sự hiểu biết lẫn nhau và học hỏi giữa các nền văn hóa khác nhau.\n→ Sai vì phạm vi quá hẹp (‘",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Cultural diversity enriches human life by fostering understanding, preserving traditions, promoting creativity, and creating a world where everyone feels valued and connected.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "They bring people together, fostering a sense of belonging and unity among participants."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Festivals in Vietnam offer a vibrant celebration of culture and community."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "These events showcase traditional music, dance, and cuisine, allowing attendees to experience the rich heritage of the country."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Overall, they create a joyful atmosphere that promotes cultural exchange and strengthens social bonds."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Festivals also boost local economies by attracting tourists, which helps small businesses thrive."
+        }
+      ],
+      "options": {
+        "A": "d – e – a – b – c",
+        "B": "b – a – c – e – d",
+        "C": "a – e – c – b – d",
+        "D": "c – b – d – a – e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c → e → d",
+        "rightAnchor": "Chốt ý (d): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in this passage does the following sentence best fit?\n\"It's like a buffet of creativity!\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "[III]",
+        "C": "[I]",
+        "D": "[II]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất ở vị trí nào trong đoạn văn này?\n- **A.** (IV)\n- **B.** (III)\n- **C.** (I)\n- **D.** (II)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.45,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Điền câu vào vị trí [I]",
+        "blankSlot": "[I]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n“Living in cleaner environments with reduced pollution can lead to better “respiratory” health and a lower risk of chronic diseases.” (\"Living in cleaner environments with reduced pollution levels can lead to better “respiratory” health and a lower risk of chronic diseases.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Living in less polluted environments improves health and reduces disease risks.",
+        "B": "Adopting eco-friendly lifestyles is the only way to improve respiratory health.",
+        "C": "Cleaner surroundings ensure both respiratory and overall better health outcomes.",
+        "D": "People benefit from cleaner environments by improving their health and well-being."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại đúng nhất câu được gạch chân trong đoạn 3?\n- **A.** Sống trong môi trường ít ô nhiễm hơn giúp cải thiện sức khỏe và giảm nguy cơ mắc bệnh.\n→ Đúng, diễn đạt lại đúng nhất câu được gạch chân trong đoạn 3\n- **B.** Áp dụng lối sống thân thiện với môi trường là cách duy nhất để cải thiện sức khỏe hô hấp.\n→ Sai ở ‘the only way’ vì đoạn 3 không khẳng định lối sống xanh là cách ‘duy nhất’ để cải thiện sức khỏe hô hấp\n- **C.** Môi trườn",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Living in less polluted environments improves health and reduces disease risks.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – THPT Liên Trường Nghệ An (Mã Lẻ) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 17
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 4
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "collective",
+      "word": "collective",
+      "meaningVi": "mang tính tập thể, chung"
+    },
+    {
+      "slug": "initiative",
+      "word": "initiative",
+      "meaningVi": "sáng kiến, sự chủ động"
+    },
+    {
+      "slug": "overcome",
+      "word": "overcome",
+      "meaningVi": "vượt qua"
+    },
+    {
+      "slug": "spectator",
+      "word": "spectator",
+      "meaningVi": "khán giả xem trực tiếp (đặc biệt là sự kiện thể thao, diễu hành ngoài trời)"
+    },
+    {
+      "slug": "deal-with",
+      "word": "deal with",
+      "meaningVi": "xử lý, giải quyết, đối phó với"
+    },
+    {
+      "slug": "support",
+      "word": "support",
+      "meaningVi": "sự ủng hộ"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "7b0baf44e4817aaf89e66cf14afba601"
+}

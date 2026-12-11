@@ -1,0 +1,778 @@
+{
+  "priorityRank": 43,
+  "seoSlug": "2025-cum-lien-truong-thpt-thanh-hoa",
+  "examSlug": "2025_cum-lien-truong-thpt-thanh-hoa",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Thanh Hóa",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm liên THPT Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Thanh Hóa chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1072,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Save Our Forests"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_10Q": 10,
+    "READING_8Q": 8,
+    "ADV_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Thanh Hóa được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1072 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Save Our Forests.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Every year, the world loses vast areas of forests, with nearly 15 billion trees being (1) ________",
+      "utterances": [],
+      "options": {
+        "A": "thrown away",
+        "B": "run out",
+        "C": "cut down",
+        "D": "pulled down"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... billion trees being [ cut down ] ...",
+      "explanationVi": "- **A.** thrown away\n- **B.** run out\n- **C.** cut down\n- **D.** pulled down\nDICH BAI\nSAVE OUR FORESTS BAO VE RUNG CUA CHUNG TA\nLet's protect nature for future generations\nHãy bảo vệ thiên nhiên cho các thê hệ tương lai\nFacts and Figures\nEvery year, the world loses vast areas of forests, with nearly 15 billion trees being cut down annually. Forests, which cover 31% of the Earth's land area, are crucial for maintaining biodiversity and regulating the climat",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.35,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "billion trees being",
+        "blankSlot": "cut down",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "significantly harm overall well-being.\npoor concentration during the day.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Another issue is that it weakens the immune system, making the body more susceptible to illnesses."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Staying up late can have numerous negative effects on both physical and mental health."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In conclusion, while occasional late nights may seem harmless, consistently staying up late can"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "It can also negatively affect mood, increasing stress and irritability over time."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "One major consequence is the disruption of the body's natural sleep cycle, leading to fatigue and"
+        }
+      ],
+      "options": {
+        "A": "d-a-b-e-c",
+        "B": "a-d-e-b-c",
+        "C": "e-d-a-b-c",
+        "D": "b-e-a-d-c"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Another issue is that it weakens the immune system, making the body more susceptible to illnesses.\nb. Staying up late can have numerous negative effects on both physical and mental health.\nc. In conclusion, while occasional late nights may seem harmless, consistently staying up late can\nsignificantly harm overall well-being.\nd. It can also negatively affect mood, increasing stress and irritability over time.\ne. One major consequence is the disruption of",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.02,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → d → c",
+        "rightAnchor": "Chốt ý (c): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "ChihiraAico is an advanced humanoid robot designed by Toshiba, (12) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "making its primary debut in commercial software development",
+        "B": "developed as a project aimed at healthcare and service industries",
+        "C": "that replaces industrial robots in manufacturing facilities",
+        "D": "which was built specifically for factory automation"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... designed by Toshiba, [ developed as a project aimed at healthcare and service industries ] . ...",
+      "explanationVi": "- **A.** making its primary debut in commercial software development\n- **B.** developed as a project aimed at healthcare and service industries\n- **C.** that replaces industrial robots in manufacturing facilities\n- **D.** which was built specifically for factory automation",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.23,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "designed by Toshiba,",
+        "blankSlot": "developed as a project aimed at healthcare and service industries",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nBeing a responsible digital citizen involves more than just knowing how to operate devices.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "(IID)",
+        "B": "(@) At",
+        "C": "D",
+        "D": "(IV)"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n‘ves more than just knowing how to operate devices.\n- **A.** (IID)\n- **B.** (@) At\n- **C.** D\n- **D.** (IV)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.88,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "(IID)",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word \"them\" in paragraph 1 refers to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "languages",
+        "B": "exercises",
+        "C": "shows",
+        "D": "students"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"them\" in paragraph 1 refers to\n- **A.** languages\n- **B.** exercises\n- **C.** shows\n- **D.** students\nDICH BAI\nWhen learning foreign languages such as English, | Khi học ngoại ngữ như tiếng Anh, nhiều hoc sinh many students spend hours doing grammar | đành hàng giờ để làm bài tập ngữ pháp và xem các exercises and watching shows in their target | chương trình bang ngôn ngữ mục tiêu của mình. sp deYhem don't | Tuy nhiên, rất nhiêu người trong sô họ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "them",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.35
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.38
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.74
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.02
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.58
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.66
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.03
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.23
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.34
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.27
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.12
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.88
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.92
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.61
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.71
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.82
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.13
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.59
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.33
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.89
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.63
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.56
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.19
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.42
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.47
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.8
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.38
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Responsible digital citizens are not only aware of online risks but also report these threats to the",
+        "B": "Scammers frequently design websites to lure users into providing sensitive information, including",
+        "C": "When facing such online threats, responsible citizens must alert the relevant authorities, like",
+        "D": "Responsible digital citizens know how to identify fake websites and take steps to avoid them in"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Responsible digital citizens are not only aware of online risks but also report these threats to the authorities to help make the Internet a safer place.\n- **B.** Scammers frequently design websites to lure users into providing sensitive information, including\nlogin credentials and bank account numbers.\n- **C.** When facing such online threats, responsible citizens must alert the relevant authori",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.82,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Responsible digital citizens are not only aware of online risks but also report these threats to the",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 25,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nitizenship helps people avoid digital technology altogether, (\"By practicing responsible digital citizenship, we\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Practicing responsible di tA",
+        "B": "Digital technology should be limited to those who understand its risks and avoid sharing",
+        "C": "By using technology responsibly, we can make sure everyone can enjoy its advantages safely and without putting themselves in danger.",
+        "D": "If we all behave responsibly online, we can enjoy the benefits of digital technology without worrying about potential risks."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Practicing responsible digital citizenship helps people avoid digital technology altogether, ensuring no one faces any harm.\n- **B.** Digital technology should be limited to those who understand its risks and avoid sharing\ninformation that might cause harm to others.\n- **C.** By using technology responsibly, we can make sure everyone can enjoy its advantages safely and",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "By using technology responsibly, we can make sure everyone can enjoy its advantages safely and without putting themselves in danger.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Digital technology has no risks if we use it responsibly.",
+        "B": "Reporting online scams is unnecessary since most people know to avoid them.",
+        "C": "The Internet is a dangerous place that should be avoided at all costs.",
+        "D": "Many people today are still unaware of how to protect themselves online."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Digital technology has no risks if we use it responsibly.\n- **B.** Reporting online scams is unnecessary since most people know to avoid them.\n- **C.** The Internet is a dangerous place that should be avoided at all costs.\n- **D.** Many people today are still unaware of how to protect themselves online.\nDiéu nao sau đây có thé được suy ra từ bài đọc?\n- **A.** Công nghệ kỹ thuật số không có r",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Many people today are still unaware of how to protect themselves online.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Digital technology plays a vital role in our daily lives, and while it has many benefits, it also",
+        "B": "Because of digital technology poses many risks, it is crucial to recognize the potential dangers of",
+        "C": "Digital technology plays a vital role in modern life, and responsible digital citizenship helps",
+        "D": "To make the Internet a safer place for everyone, responsible digital citizenship must be mindful of"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Digital technology plays a vital role in our daily lives, and while it has many benefits, it also\ncomes with risks that need to be resolved.\n- **B.** Because of digital technology poses many risks, it is crucial to recognize the potential dangers of\nonline crams and how responsible users can help protect others from harm.\n- **C.** Digital technology plays a vital role in modern life, and responsi",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Digital technology plays a vital role in modern life, and responsible digital citizenship helps",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Having a wide vocabulary makes it more difficult to express ideas when speaking or writing",
+        "B": "With an extensive vocabulary, expressing thoughts while writing or speaking becomes simpler.",
+        "C": "Using fewer words makes it more difficult to explain complex ideas in writing or conversation.",
+        "D": "A small vocabulary helps you communicate your thoughts more clearly when writing or speaking."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Having a wide vocabulary makes it more difficult to express ideas when speaking or writing\n- **B.** With an extensive vocabulary, expressing thoughts while writing or speaking becomes simpler.\n- **C.** Using fewer words makes it more difficult to explain complex ideas in writing or conversation.\n- **D.** A small vocabulary helps you communicate your thoughts more clear",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "With an extensive vocabulary, expressing thoughts while writing or speaking becomes simpler.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Her design combines cutting-edge robotics and artificial intelligence (AI) technology (13) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "allowing her to perform repetitive tasks without fatigue",
+        "B": "enabling her to communicate and display human-like emotions",
+        "C": "meant to increase efficiency in industrial production lines",
+        "D": "designed for wide-scale manufacturing improvements"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... intelligence (AI) technology [ enabling her to communicate and display human-like emotions ] . ...",
+      "explanationVi": "- **A.** allowing her to perform repetitive tasks without fatigue\n- **B.** enabling her to communicate and display human-like emotions\n- **C.** meant to increase efficiency in industrial production lines\n- **D.** designed for wide-scale manufacturing improvements Giải thích Ta thay câu đã có chủ ngữ chính ‘her design’ (thiết kế của cô ấy) và đông từ chính ‘combines’ (kết hợp). Do vậy, ta có thê sử dụng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ phù hợp v",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.34,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "intelligence (AI) technology",
+        "blankSlot": "enabling her to communicate and display human-like emotions",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the importance of vocabulary for reading\ncomprehension?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 2",
+        "B": "Paragraph 3",
+        "C": "Paragraph 4",
+        "D": "Paragraph 1"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the importance of vocabulary for reading\ncomprehension?\n- **A.** Paragraph 2\n- **B.** Paragraph 3\n- **C.** Paragraph 4\n- **D.** Paragraph 1\nTrong đoạn văn nao tác giả đề cập đến tâm quan trong của từ vựng đối với việc đọc hiệu?\n- **A.** Doan 2\n- **B.** Doan 3\n- **C.** Doan 4\n- **D.** Doan 1\nTác giả đề cập đến tam quan trong của từ vựng đối với việc doc hiéu ở đoạn 3.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.19,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Responsible digital citizens know that there are few risks online as long as we avoid clicking on suspicious or untrustworthy links.",
+        "B": "Responsible digital citizens can share photos and personal information as long as it doesn't infringe on the privacy or well-being of others.",
+        "C": "Responsible digital citizens should avoid becoming overly reliant on the Internet so that they",
+        "D": "Responsible digital citizens use technology thoughtfully, respect others online, and encourage"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Responsible digital citizens know that there are few risks online as long as we avoid clicking on\nsuspicious or untrustworthy li\n- **B.** Responsible digital citize: share photos and personal information as long as it doesn't\n>\ninfringe on the privacy or well-being of others.\n- **C.** Responsible digital citizens should avoid becoming overly reliant on the Internet so that they reduce the ri",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.13,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Responsible digital citizens use technology thoughtfully, respect others online, and encourage",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Thanh Hóa có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "certified",
+      "word": "certified",
+      "meaningVi": "có chứng chỉ hành nghề"
+    },
+    {
+      "slug": "policy",
+      "word": "policy",
+      "meaningVi": "hợp đồng bảo hiểm; chính sách, quy định của công ty"
+    },
+    {
+      "slug": "incentive",
+      "word": "incentive",
+      "meaningVi": "tiền thưởng khuyến khích, động lực thúc đẩy"
+    },
+    {
+      "slug": "property",
+      "word": "property",
+      "meaningVi": "bất động sản, tài sản thuộc quyền sở hữu; đặc tính (vật lý/hóa học)"
+    },
+    {
+      "slug": "initiative",
+      "word": "initiative",
+      "meaningVi": "sáng kiến, sự chủ động"
+    },
+    {
+      "slug": "reliable",
+      "word": "reliable",
+      "meaningVi": "đáng tin cậy"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "7c3cb05d658f99152b51a448fcef7ddf"
+}

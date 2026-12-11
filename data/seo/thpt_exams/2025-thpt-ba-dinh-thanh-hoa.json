@@ -1,0 +1,795 @@
+{
+  "priorityRank": 59,
+  "seoSlug": "2025-thpt-ba-dinh-thanh-hoa",
+  "examSlug": "2025_thpt-ba-dinh-thanh-hoa",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ba Đình - Thanh Hóa",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Ba Đình - Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ba Đình - Thanh Hóa chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1076,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Celebrate Cultural Diversity",
+    "Media Influence On Culture"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ba Đình - Thanh Hóa được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1076 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Celebrate Cultural Diversity & Media Influence On Culture.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Embracing colourful cultural diversity can help create (1) ________ that thrive on creativity and innovation.",
+      "utterances": [],
+      "options": {
+        "A": "diverse community plans",
+        "B": "diverse plans community",
+        "C": "plans diverse community",
+        "D": "community diverse plans"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... can help create [ diverse community plans ] that thrive on ...",
+      "explanationVi": "- **A.** diverse community plans\n- **B.** diverse plans community\n- **C.** plans diverse community\n- **D.** community diverse plans Giải thích:\nDICH BAI:\nCELEBRATE CULTURAL DIVERSITY TON VINH SU DA DANG VAN HOA\nCultural diversity brings numerous benefits that | Sự đa dang văn hóa mang lại nhiéu loi ich lam enrich our lives! phong phú thêm cuộc sông của chúng ta!\nEmbracing colourful cultural diversity can help | Việc chấp nhận sự đa dạng văn hóa day màu sắc",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "can help create",
+        "blankSlot": "diverse community plans",
+        "rightAnchor": "that thrive on",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "media can promote cultural (9) ________ , respect, and diversity.",
+      "utterances": [],
+      "options": {
+        "A": "background",
+        "B": "protection",
+        "C": "exchange",
+        "D": "preservation"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... can promote cultural [ exchange ] , respect, and ...",
+      "explanationVi": "- **A.** background\n- **B.** protection\n- **C.** exchange\n- **D.** preservation\nKiến thức từ vựng:\n- **A.** background /'bekgraund/ (n): nên tang, bối cảnh\n- **B.** protection /pra tekʃan/ (n): sự bảo vệ\n- **C.** exchange /tks'tfemd3/ (n): sự trao đôi\n- **D.** preservation / prezar'verfen/ (n): sự bảo tồn\n- cultural exchange: trao đôi văn hóa",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.53,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "can promote cultural",
+        "blankSlot": "exchange",
+        "rightAnchor": ", respect, and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Tom",
+          "text": "I’ve been really focused on my studies lately, trying to improve my grades."
+        },
+        {
+          "label": "b",
+          "speaker": "Anna",
+          "text": "That’s awesome! What subjects are you concentrating on?"
+        },
+        {
+          "label": "c",
+          "speaker": "Tom",
+          "text": "Mainly math and science, as those are my weakest areas."
+        }
+      ],
+      "options": {
+        "A": "c-b-a",
+        "B": "a-b-c",
+        "C": "a-c-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Tom: I’ve been really focused on my studies lately, trying to improve my grades.\nb. Anna: That’s awesome! Whatsebjects are you concentrating on?\nc. Tom: Mainly math and science ose are my weakest areas.\n- **A.** c-b-a\n- **B.** a-b-c\n- **C.** a-c—-b\n- **D.** b-c-a",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In many countries, where people speak different (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "can help travelers connect with locals and navigate easily.",
+        "B": "which travelers can help connect with locals and navigate easily.",
+        "C": "having helped travelers connect with locals and navigate easily.",
+        "D": "that can help travelers connect with locals and navigate easily."
+      },
+      "correctAnswer": "A",
+      "keyClue": "... people speak different [ can help travelers connect with locals and navigate easily. ] . ...",
+      "explanationVi": "- **A.** can help travelers connect with locals and navigate easily.\n- **B.** which travelers can help connect with locals and navigate easily.\n- **C.** having helped travelers connect with locals and navigate easily.\n- **D.** that can help travelers connect with locals and navigate easily.\nTa thay câu đã có chủ ngữ chính ‘knowing basic phrases in the local language’ (biết một số cum từ cơ bản bang ngôn ngữ dia phương), do vậy, ta can một động từ chính có ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "people speak different",
+        "blankSlot": "can help travelers connect with locals and navigate easily.",
+        "rightAnchor": "..",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a source of dangerous gases in the city?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "cars",
+        "B": "factories",
+        "C": "asthma",
+        "D": "burning waste"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a source of dangerous gases in the city?\n- **A.** cars\n- **B.** factories\n- **C.** asthma\n- **D.** burning waste\nDICH BAI:\nThe increase in urbanization causes different problems. Air and water pollution are amongst the major issues we have to tackle.\nIn the first page, cars, factories, and burning waste emit dangerous gases that change the air quality in our cities and pose threats to our health. Dangerous gases s",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.41,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "asthma",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.11
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.13
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.22
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.35
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.98
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.56
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.26
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.14
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.86
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.1
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.54
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.48
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.5
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.16
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.41
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.14
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.6
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.03
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.66
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.34
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.9
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.78
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.43
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.99
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.52
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nGreenpeace is committed to making the public aware of environmental abuses.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nGreenpeace is committed to making the public aware of environmental abuses.\n- **A.** (I)\n- **B.** (I)\n- **C.** (ID)\n- **D.** (IV)\nDICH BAI:\nGreenpeace is an international, non-profit organization with offices in more than forty countries throughout Asia, Europe, North and South America, and the Pacific. Its headquarters is in Amsterdam, the Netherlands. Each office has its own board of directors an",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.9,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Greenpeace aims to end nuclear weapons and toxic chemicals.",
+        "B": "Greenpeace addresses radiation and promotes environmental awareness.",
+        "C": "Greenpeace's actions against nuclear tests protect public health.",
+        "D": "Greenpeace focuses on reducing nuclear testing and chemicals in agriculture."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 2?\n- **A.** Greenpeace aims to end nuclear weapons and toxic chemicals.\n- **B.** Greenpeace addresses radiation and promotes environmental awareness.\n- **C.** Greenpeace's actions against nuclear tests protect public health.\nuclear testing and chemicals in agriculture.\n- **D.** Greenpeace focuses on re wit\nCâu nào dưới đây tóm tắt tốt nhất đoạn 2?\n- **A.** Greenpeace hướng đến việc chấm đứt vũ khí hạt nhân v",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Greenpeace aims to end nuclear weapons and toxic chemicals.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Greenpeace is primarily focused on urban environmental issues rather than global ones.",
+        "B": "The loss of forests has significant implications for the planet's biodiversity and climate.",
+        "C": "Most consumers prefer genetically engineered food products over organic ones.",
+        "D": "Greenpeace views protecting ancient forests as less important than tackling chemical contamination."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Greenpeace is primarily focused on urban environmental issues rather than global ones.\n- **B.** The loss of forests has significant implications for the planet's biodiversity and climate.\n- **C.** Most consumers prefer genetically engineered food products over organic ones.\n- **D.** Greenpeace views protecting ancient forests as less important than tackling chemical contamination.\nĐiều nào s",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The loss of forests has significant implications for the planet's biodiversity and climate.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence: \"Air and water pollution are\namongst the major issues we have to tackle\"?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "We must address several other issues aside from air and water pollution.",
+        "B": "One of our main challenges is dealing with air and water pollution.",
+        "C": "Tackling air and water pollution is not as important as other issues.",
+        "D": "Air and water pollution are minor problems we need to handle."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the sentence: \"Air and water pollution are\namongst the major issues we have to tackle\"?\n- **A.** We must address several other issues aside from air and water pollution.\n- **B.** One of our main challenges is dealing with air and water pollution.\n- **C.** Tackling air and water pollution is not as important as other issues.\n- **D.** Air and water pollution are minor problems we need to handle.\nCâu nào sau đây diễn đạ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "One of our main challenges is dealing with air and water pollution.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Furthermore, language that includes slurs or derogatory terms can escalate tensions and lead to online conflicts among users."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "A recent study found that certain Vietnamese phrases used on social media are often perceived as offensive or disrespectful, particularly among younger generations."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This highlights the importance of promoting a positive online environment in discussions about social media etiquette."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In fact, research indicates that nearly 65% of social media users in Vietnam have encountered offensive language in online interactions."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In conclusion, being mindful of language use on social media is essential to fostering respectful communication and avoiding misunderstandings"
+        }
+      ],
+      "options": {
+        "A": "b-a-d-c-e",
+        "B": "e-a-d-b-c",
+        "C": "b-e-a-c-d",
+        "D": "d-b-c-a-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Furthermore, language that includes slurs or derogatory terms can escalate tensions and lead to\nonline conflicts among users.\nb. A recent study found that certain Vietnamese phrases used on social media are often perceived as\noffensive or disrespectful, particularly among younger generations.\nc. This highlights the importan¢sO\nsocial media etiquette.\nromoting a positive online environment in discussions about\nđ. In fact, research indicates that nearly 6",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"left seems more urgent than ever.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It is increasingly important to protect the remaining forests of the world.",
+        "B": "Most of the world's forests have been preserved for future generations.",
+        "C": "The loss of forests has bec!",
+        "D": "There are still many forests left to explore and protect."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** It is increasingly important to protect the remaining forests of the world.\n- **B.** Most of the world's forests have been preserved for future generations.\n- **C.** The loss of forests has become less urgent in recent years.\n- **D.** There are still many forests left to explore and protect.\nCâu nào dưới đây diễn đạt lại tốt nhất câu được gạch dưới trong đoạn 4?\n- **A.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "It is increasingly important to protect the remaining forests of the world.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Greenpeace focuses on promoting sustainable agriculture and improving organic food",
+        "B": "Greenpeace is an international organization addressing various environmental threats,",
+        "C": "Greenpeace primarily operates in urban areas to combat pollution and enhance waste management strategies.",
+        "D": "Greenpeace's main goal is to support the logging industry by advocating for sustainable forestry practices."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Greenpeace focuses on promoting sustainable agriculture and improving organic food production practices.\n- **B.** Greenpeace is an international organization addressing various environmental threats,\nincluding deforestation and nuclear weapons.\n- **C.** Greenpeace primarily operates in urban areas to combat pollution and enhance waste\nmanagement strategies.\n- **D.** Greenpeace's main goal is to s",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Greenpeace is an international organization addressing various environmental threats,",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Tourist attractions, (21) ________",
+      "utterances": [],
+      "options": {
+        "A": "which are visited by millions of people each year, require careful scheduling to avoid long lines and wasted time.",
+        "B": "avoiding by most travelers, can be discovered without planning.",
+        "C": "visiting at peak hours for the best experience.",
+        "D": "that are hidden from tourists, should be explored without maps."
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Tourist attractions, [ which are visited by millions of people each year, require careful scheduling to avoid long lines and wasted time",
+      "explanationVi": "- **A.** which are visited by millions of people each year, require careful scheduling to avoid long lines and wasted time.\n- **B.** avoiding by most travelers, can be discovered without planning.\n- **C.** visiting at peak hours for the best experience.\n- **D.** that are hidden from tourists, should be explored without maps.\nTa thay câu đã có chủ ngữ chính ‘Tourist attractions’ (Các điểm tham quan du lịch), do vậy, ta cần một động từ chính có chia thì.\nLoạ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.16,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Tourist attractions,",
+        "blankSlot": "which are visited by millions of people each year, require careful scheduling to avoid long lines and wasted time.",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ba Đình - Thanh Hóa có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "background",
+      "word": "background",
+      "meaningVi": "nền tảng (học vấn, kinh nghiệm), lý lịch"
+    },
+    {
+      "slug": "protection",
+      "word": "protection",
+      "meaningVi": "sự bảo vệ"
+    },
+    {
+      "slug": "exchange",
+      "word": "exchange",
+      "meaningVi": "sự trao đổi"
+    },
+    {
+      "slug": "preservation",
+      "word": "preservation",
+      "meaningVi": "sự bảo tồn"
+    },
+    {
+      "slug": "regulation",
+      "word": "regulation",
+      "meaningVi": "quy định"
+    },
+    {
+      "slug": "attraction",
+      "word": "attraction",
+      "meaningVi": "điểm thu hút"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "a083ac164316f73be1307b1d6e8a3627"
+}

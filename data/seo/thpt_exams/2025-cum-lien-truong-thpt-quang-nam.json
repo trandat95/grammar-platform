@@ -1,0 +1,768 @@
+{
+  "priorityRank": 42,
+  "seoSlug": "2025-cum-lien-truong-thpt-quang-nam",
+  "examSlug": "2025_cum-lien-truong-thpt-quang-nam",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Quảng Nam",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Cụm liên THPT Quảng Nam (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Quảng Nam chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "quang-nam",
+  "provinceName": "Quảng Nam",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1049,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "The Mid-Autumn Festival",
+    "Cities Of The Future: Building Tomorrow'S Urban Landscape"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_10Q": 18,
+    "READING_8Q": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Quảng Nam được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1049 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Mid-Autumn Festival & Cities Of The Future: Building Tomorrow'S Urban Landscape.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The Mid-Autumn Festival is a traditional celebration (1) ________ on the 15th day of the eighth lunar month.",
+      "utterances": [],
+      "options": {
+        "A": "held",
+        "B": "is held",
+        "C": "holding",
+        "D": "which held"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... a traditional celebration [ held ] on the 15th ...",
+      "explanationVi": "- **A.** held\n- **B.** is held\n- **C.** holding\n- **D.** which held Giải thích:\nDICH BAI\nTHE MID-AUTUMN FESTIVAL TET TRUNG THU\nThe Mid-Autumn Festival is a traditional | Tết Trung Thu là một lễ hội truyền thống được tô celebration held on the 15th day of the eighth | chức vào ngày 15 thang 8 âm lịch. Lễ hội này rất lunar month. It is widely known in many Asian | phô biến ở nhiều quốc gia châu A. Ở Việt Nam, đây countries. In Vietnam, it is a special occasi",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.11,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a traditional celebration",
+        "blankSlot": "held",
+        "rightAnchor": "on the 15th",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "(7) ________ sustainable cities, it is essential to establish clear urban goals.",
+      "utterances": [],
+      "options": {
+        "A": "On account of",
+        "B": "Regardless of",
+        "C": "In spite of",
+        "D": "For the sake of"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... [ For the sake of ] sustainable cities, it ...",
+      "explanationVi": "- **A.** On account of\n- **B.** Regardless of\n- **C.** In spite of\n- **D.** For the sake of\nDICH BAI\nCITIES OF THE FUTURE: BUILDING\nTOMORROW'S URBAN LANDSCAPE\nDefine the Vision\nFor the sake of sustainable cities, it is essential to establish clear urban goals. From reducing carbon footprints to increasing connectivity, setting these objectives will steer urban development and ensure that our cities are ready\nto meet future demands.\nDesign Infrastructure\nA ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.5,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "For the sake of",
+        "rightAnchor": "sustainable cities, it",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "A\n+",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Mai",
+          "text": "I love that! It's a great way toghelpthe environment."
+        },
+        {
+          "label": "b",
+          "speaker": "Mai",
+          "text": "That's awesome, Phuc! How does this work?"
+        },
+        {
+          "label": "c",
+          "speaker": "Phuc",
+          "text": "Our school started a recycling program and I'm so excited to be a part of it."
+        },
+        {
+          "label": "d",
+          "speaker": "Phuc",
+          "text": "Exactly, everyone should get involved in this initiative."
+        },
+        {
+          "label": "e",
+          "speaker": "Phuc",
+          "text": "We collect plastic and paper every week to reduce waste."
+        }
+      ],
+      "options": {
+        "A": "c-b-e-a-d",
+        "B": "a-d-c-e-b",
+        "C": "c-d-e-b-a",
+        "D": "d-e-a-b-c"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Mai: I love that! It's a great way to help the environment.\nb. Mai: That's awesome, Phuc! How does this work?\nc. Phuc: Our school started a recycling program and I'm so excited to be a part of it.\nd. Phuc: Exactly, everyone should get involved in this initiative.\ne. Phuc: We collect plastic and paper every week to reduce waste.\n- **A.** c-b-e-a-d\n- **B.** a-d-c-e-b\n- **C.** c-d-e-b-a\n- **D.** d-e-a-b-c Giải thích\nDICH BAI\nPhuc: Our school started a recy",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.89,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → b → e → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "ANTONYM",
+      "stem": "The word hands-on in paragraph 3 is OPPOSITE in meaning to:",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "imposing",
+        "B": "impartial",
+        "C": "impossible",
+        "D": "impractical"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word hands-on in paragraph 3 is OPPOSITE in meaning to:\n- **A.** imposing\n- **B.** impartial\n- **C.** impossible\n- **D.** impractical\nDICH BAI\nMore and more young people are choosing to take a gap year between finishing school and starting university. Alternatively, they may decide to take a gap year between graduating from university and starting a career feeling the need for some time out before joining the rat race. Most students see the opportunity",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.12,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "impractical",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In Vietnam, it is a (2) ________ occasion for families to gather, and for children to enjoy various activities.",
+      "utterances": [],
+      "options": {
+        "A": "specialize",
+        "B": "specially",
+        "C": "special",
+        "D": "specialty"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... it is a [ special ] occasion for families ...",
+      "explanationVi": "- **A.** specialize\n- **B.** specially\nKiến thức về từ loại:\n- **A.** specialize /'speʃalaiz/ (v): chuyên môn hóa\n- **B.** specially /'speʃal (adv): đặc biệt là\n- **C.** special /‘spefl/ (adj): đặc biệt\n- **D.** specialty /‘spefelti/ (n): đặc sản, chuyên môn\n- **C.** special\n- **D.** specialty\nTrước danh từ ‘occasion’ (dip), ta dùng tinh từ để bô nghĩa — ta chọn ‘special’.\nTạm địch:\n| At\nIn Vietnam, it is a special occasion {o7 ilies to gather, and for chi",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.44,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "it is a",
+        "blankSlot": "special",
+        "rightAnchor": "occasion for families",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.11
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.44
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.73
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.5
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.93
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.13
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.54
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.77
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.11
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.87
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.88
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.47
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.12
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.94
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.07
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.87
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.94
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.42
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.44
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.52
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.63
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.05
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.93
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.08
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.05
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.59
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.57
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.05
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.54
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 3 does the following sentence best fit?\nWithout these technologies, identifying and responding to such challenges in a timely manner would have been almost impossible.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 3 does the following sentence best fit?\nWithout these technologies, identifying and responding to such challenges in a timely manner\nwould have been almost impossible.\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nCâu sau sé phù hợp nhất ở vi tri nào trong đoạn 3?\n“Nếu không có những công nghệ này, xác định và ứng phó kịp thời với những thách thức đó gần như là không thé.’\nA.@\n- **B.** (III)\nc. dD\n- **D.** (IV)\nThong tin:\nThese",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "AI systems have significantly enhanced efforts to detect poaching and safeguard endangered species.",
+        "B": "AI systems are only effective during low-visibility conditions and in detecting unauthorized",
+        "C": "Illegal poaching remains the biggest challenge for conservation efforts despite technological advancements.",
+        "D": "AI technology has replaced the role of rangers in monitoring vast forests and ensuring the protection of wildlife."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 2?\n- **A.** AI systems have significantly enhanced efforts to detect poaching and safeguard endangered species.\n- **B.** AI systems are only effective during low-visibility conditions and in detecting unauthorized\nvehicles.\n- **C.** Illegal poaching remains the biggest challenge for conservation efforts despite technological\nadvancements.\n- **D.** AI technology has replac\nprotection of wildlife.\nrole of rang",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "AI systems have significantly enhanced efforts to detect poaching and safeguard endangered species.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Conservation organizations are shifting focus away from public awareness campaigns.",
+        "B": "Governments should focus on technological solutions like Al rather than implementing policies.",
+        "C": "AI technology will likely become more widely used in future conservation efforts.",
+        "D": "Economic development has had minimal impact on biodiversity loss."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Conservation organizations are shifting focus away from public awareness campaigns.\n- **B.** Governments should focus on technological solutions like Al rather than implementing policies.\n- **C.** AI technology will likely become more widely used in future conservation efforts.\n- **D.** Economic development has ag imal impact on biodiversity loss.\nĐiều nào sau đây có thê được suy ra từ bài đ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "AI technology will likely become more widely used in future conservation efforts.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Preventing biodiversity loss involves focusing solely on habitat restoration initiatives.",
+        "B": "Addressing biodiversity loss requires a combination of strategies to ensure effectiveness.",
+        "C": "A single method is enough to combat the challenges of biodiversity loss effectively.",
+        "D": "Biodiversity loss can be effectively tackled through technological solutions alone."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Preventing biodiversity loss involves focusing solely on habitat restoration initiatives.\n- **B.** Addressing biodiversity loss requires a combination of strategies to ensure effectiveness.\n- **C.** A single method is enough to combat the challenges of biodiversity loss effectively.\n- **D.** Biodiversity loss can be effectively tackled through technological solutions a",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Addressing biodiversity loss requires a combination of strategies to ensure effectiveness.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "Smart energy grids, green buildings, and sustainable transportation are essential to creating an urban environment that (10) ________ as one of the most charming among global cities.",
+      "utterances": [],
+      "options": {
+        "A": "gets off",
+        "B": "stands out",
+        "C": "brings up",
+        "D": "breaks out"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... urban environment that [ stands out ] as one of ...",
+      "explanationVi": "- **A.** gets off\n- **B.** stands out\n- **C.** brings up\n- **D.** breaks out Giải thích\nKiến thức về cụm động từ (Phrasal verbs):\n- **A.** get off: xuống xe, rời khỏi\n- **B.** stand out: nỗi bật\n- **C.** bring up: nuôi dưỡng, đề cập đến\n- **D.** break out: bùng nô, nỗ ra",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "urban environment that",
+        "blankSlot": "stands out",
+        "rightAnchor": "as one of",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"on their own two feet, ap-vear students have to learnt\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Gap-year students need to rely on their friends for emotional support.",
+        "B": "Gap-year students must develop their independence, and self-sufficiency.",
+        "C": "Gap-year students are encouraged to seek assistance from mentors.",
+        "D": "Gap-year students should maintain close ties with their families for guidance."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Gap-year students need to rely on their friends for emotional support.\n- **B.** Gap-year students must develop their independence, and self-sufficiency.\n- **C.** Gap-year students are encouraged to seek assistance from mentors.\n- **D.** Gap-year students should maintain close ties with their families for guidance.\nCâu nào sau đây diễn giải tốt nhất câu được gạch chân ở",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Gap-year students must develop their independence, and self-sufficiency.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The destruction of natural habitats is widely regarded as the primary reason behind the rapid",
+        "B": "AI technology is being increasingly used to support conservation efforts and improve wildlife",
+        "C": "Governments and conservation organizations are primarily focused on tackling pollution.",
+        "D": "Biodiversity loss caused by human activities is being addressed through AI and comprehensive"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** The destruction of natural habitats is widely regarded as the primary reason behind the rapid decline in biodiversity worldwide, as it disrupts ecosystems.\n- **B.** AI technology is being increasingly used to support conservation efforts and improve wildlife\nmonitoring in response to biodiversity loss.\n- **C.** Governments and conservation organizations are primarily focused on tackling pollution",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Biodiversity loss caused by human activities is being addressed through AI and comprehensive",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The festival also represents the appreciation of a (5) ________",
+      "utterances": [],
+      "options": {
+        "A": "harvest successful season",
+        "B": "successful season harvest",
+        "C": "successful harvest season",
+        "D": "season harvest successful"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... appreciation of a [ successful harvest season ] ...",
+      "explanationVi": "- **A.** harvest successful season\n- **B.** successful season harvest\n- **C.** successful harvest season\n- **D.** season harvest successful Giải thích\nKiến thức về trật tự từ:\nTa dùng tinh từ ‘successful’ (bội thu, thành công) đứng trước danh từ ‘harvest season’ (mùa vụ) đề bd sung ý nghĩa.\nTạm địch:\nThe festival also represents the appreciation of a successful harvest season. (Lễ hội cũng là dip đề bày tỏ lòng biết ơn về một mùa vu bội thu.)",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "appreciation of a",
+        "blankSlot": "successful harvest season",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Cụm liên trường THPT Quảng Nam có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (6 câu) và 2 bài Đọc hiểu (23 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 25
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "specialize",
+      "word": "specialize",
+      "meaningVi": "chuyên về, chuyên môn hóa"
+    },
+    {
+      "slug": "objective",
+      "word": "objective",
+      "meaningVi": "mục tiêu; khách quan"
+    },
+    {
+      "slug": "commercial",
+      "word": "commercial",
+      "meaningVi": "quảng cáo trên TV/radio"
+    },
+    {
+      "slug": "subsidize",
+      "word": "subsidize",
+      "meaningVi": "trợ cấp, hỗ trợ một phần chi phí"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "0000b3f463413c606c033a4f59f1eea0"
+}

@@ -1,0 +1,792 @@
+{
+  "priorityRank": 78,
+  "seoSlug": "2025-thpt-son-thinh-yen-bai",
+  "examSlug": "2025_thpt-son-thinh-yen-bai",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Sơn Thịnh - Yên Bái",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Sơn Thịnh - Yên Bái (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Sơn Thịnh - Yên Bái chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "yen-bai",
+  "provinceName": "Yên Bái",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1123,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Finding Your Travel Buddy",
+    "Promote Mental Well-Being At Home!",
+    "Endangered Birds",
+    "Dependence On Technology: Time For Change!"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Sơn Thịnh - Yên Bái được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1123 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Finding Your Travel Buddy & Promote Mental Well-Being At Home!.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Will they be friendly or will they be too (1) ________ ?",
+      "utterances": [],
+      "options": {
+        "A": "silent",
+        "B": "silenced",
+        "C": "silently",
+        "D": "silence"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... they be too [ silent ] ? ...",
+      "explanationVi": "- **A.** silent\n- **B.** silenced\n- **C.** silently\n- **D.** silence",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.28,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "they be too",
+        "blankSlot": "silent",
+        "rightAnchor": "?\" Are these",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "» Screen Time Concerns: Excessive daily (8) ________ time is linked to increased anxiety and",
+      "utterances": [],
+      "options": {
+        "A": "tea",
+        "B": "bed",
+        "C": "screen",
+        "D": "meal"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... Concerns: Excessive daily [ screen ] time is linked ...",
+      "explanationVi": "- **A.** tea\n- **A.** tea (n): tra\n- **B.** bead (n): giường\n- **B.** bed\n- **C.** screen\n- **D.** meal\n- **C.** screen (n): màn hình — screen time: thời gian dung các thiét bi dién te\n- **D.** meal (n): bữa ăn",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.16,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "Concerns: Excessive daily",
+        "blankSlot": "screen",
+        "rightAnchor": "time is linked",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Lan",
+          "text": "We have. I really like him because he doesn't rely on other people for help and isn't influenced by other people's opinions."
+        },
+        {
+          "label": "b",
+          "speaker": "Mai",
+          "text": "I can see that you and Hoang Minh have become close friends. Lan"
+        },
+        {
+          "label": "c",
+          "speaker": "Mai",
+          "text": "I see. So he's very independent."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "b-c-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Lan: We have. I really like him because he other people's opinions.\nb. Mai: I can see that you and Hoang Minh have\nc. Mai: I see. So he's very independent.\n- **A.** a-b-c\n- **B.** b-a-c\ndoesn't rely on other people for help and isn't influenced by\nbecome close friends, Lan\n- **C.** b-c-a\n- **D.** a-c-b\nDICH BAI:\nMai: I can see that you and Hoang Minh have become\nclose friends. Lan.\nLan: We have. I really like him because he doesn't rely on other people ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "a highly advanced robot designed for social interaction, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "that was created to bridge the gap between humans and machines",
+        "B": "who aims to redefine human-robot relationships",
+        "C": "which was designed to enhance social communication",
+        "D": "that first stepped into the spotlight in the early 2020"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... for social interaction, [ which was designed to enhance social communication ] . ...",
+      "explanationVi": "- **A.** that was created to bridge the gap between humans and machines\n- **B.** who aims to redefine human-robot relationships\n- **C.** which was designed to enhance social communication\n- **D.** that first stepped into the spotlight in the early 2020\nDICH BAI:\nThe development of humanoid robots has captured the imagination of many. One such creation is Apollo. a highly advanced robot designed for social interaction, which was designed to enhance social c",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "for social interaction,",
+        "blankSlot": "which was designed to enhance social communication",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a widely recognized bird?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Pigeon",
+        "B": "Parrot",
+        "C": "Eagle",
+        "D": "Honeycreeper"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a widely recognized bird?\n- **A.** Pigeon\n- **B.** Parrot\n- **C.** Eagle\n- **D.** Honeycreeper\nDICH BAI:\nThere are approximately 8.000 species of birds in the world today. However, only a few of these are widely recognized: sparrows, pigeons, eagles, parrots, and others. So, what about the lesser known bird species? According to the International Union for Conservation of Nature (IUCN). nearly one-third of the wor",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.42,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Honeycreeper",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.68
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.59
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.8
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.12
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.14
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.94
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.96
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.02
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.1
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.95
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.71
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.48
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.19
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.42
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.58
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.92
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.53
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.03
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.14
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.21
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.28
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.45
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.91
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.5
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nRealising he had to do something to stop this, Brian made a rather daring suggestion.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nRealising he had to do something to stop this, Brian made a rather daring suggestion.\nAO C. ID D. (IV)\n21",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.21,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Banning electronic devices during family meals helps improve communication and connection.",
+        "B": "Parents find it easy to disconnect from work during meal times.",
+        "C": "Family meals should be brief to accommodate everyone's schedules.",
+        "D": "Teenagers resist limits on device use but benefit from family interaction"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Banning electronic devices during family meals helps improve communication and connection.\n- **B.** Parents find it easy to disconnect from work during meal times.\n- **C.** Family meals should be brief to accommodate everyone's schedules.\n- **D.** Teenagers resist limits on device use but benefit from family interaction Câu nào sau đây tóm tắt tốt nhất đoạn 3?\n- **A.** Cam các thiết bị điện tử tr",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Banning electronic devices during family meals helps improve communication and connection.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence \"With technology out of the room, a\nline has been drawn between daytime and sleep time\"?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
+        "B": "Keeping technology in the bedroom allows for better sleep quality.",
+        "C": "Limiting device usage at night makes it easier to stay awake.",
+        "D": "Having devices in the bedroom 1s beneficial for sleep routines."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the sentence \"With technology out of the room, a\nline has been drawn between daytime and sleep time\"?\n- **A.** Removing devices from the bedroom helps distinguish between waking hours and rest.\n- **B.** Keeping technology in the bedroom allows for better sleep quality.\n- **C.** Limiting device usage at night makes it easier to stay awake.\n- **D.** Having devices in the bedroom 1s beneficial for sleep routines.\nCâu nà",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Technology might help preserveybird diversity.",
+        "B": "Bird-watching apps can’t replace traditional conservation methods.",
+        "C": "Bird conservation relies solely on technology.",
+        "D": "Only technology can protect birds from extinction."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following bes!\nA‘\naraphrases the underlined sentence in paragraph 4?\n19\n- **A.** Technology might help preserve bird diversity.\n- **B.** Bird-watching apps can't replace traditional conservation methods.\n- **C.** Bird conservation relies solely on technology.\n- **D.** Only technology can protect birds from extinction.\nCâu nao sau đây diễn đạt lại đúng nhất câu gạch chân trong đoạn 4?\n- **A.** Công nghệ có thé giúp bảo tôn sự da dang của các lo",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Technology might help preserveybird diversity.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Taking breaks from technology promotes family interaction, peaceful evenings. and better sleep through simple measures.",
+        "B": "Banning all technology use throughout the day significantly reduces its negative impact on daily life.",
+        "C": "Social games like phone stacking’ are the most effective method for reducing smartphone dependence.",
+        "D": "Devices left on silent at work prevent distractions and improve professional productivity and relationships."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Taking breaks from technology promotes family interaction, peaceful evenings. and better sleep through simple measures.\n- **B.** Banning all technology use throughout the day significantly reduces its negative impact on daily life.\n- **C.** Social games like phone stacking’ are the most effective method for reducing smartphone dependence.\n- **D.** Devices left on silent at work prevent distractio",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Taking breaks from technology promotes family interaction, peaceful evenings. and better sleep through simple measures.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "As humanoid robots like Apollo become more integrated into society, (22) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "they could lead to more personalized user experiences",
+        "B": "their integration could enhance daily about ethics and empathy",
+        "C": "their development raised questions about ethics and empathy",
+        "D": "they may change the landscape of communication in the future."
+      },
+      "correctAnswer": "D",
+      "keyClue": "... integrated into society, [ they may change the landscape of communication in the future. ] . ...",
+      "explanationVi": "- **A.** they could lead to more personalized user experiences\n- **B.** their integration could enhance daily about ethics and empathy\n- **C.** their development raised questions about ethics and empathy\n- **D.** they may change the landscape of communication in the future.\n- **A.** Chúng có thé dan đến những trải nghiệm người ding cá nhân hóa hon\n- **B.** Việc tích hợp của chúng có thể nâng cao các cuộc thảo luận hang ngày về đạo đức và sự đồng cảm\n- **C.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.19,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "integrated into society,",
+        "blankSlot": "they may change the landscape of communication in the future.",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer discuss modern technology's role in conservation?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer discuss modern technology's role in conservation?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4 Trong đoạn văn nào tác gia bàn luận đến việc vai trò của công nghệ hiện dai trong việc bảo tôn?\n- **A.** Đoạn 1\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Doan 4\nThong tin:\nTechnology also offers promising tools for bird conservation. Bird-watching apps, for example. allow scientists and citi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.14,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Also, volunteering helps students connect with the community, making them aware of the needs around them."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Finally. doing volunteer work can be a rewarding experience, as students feel good about helping others."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "High school students benefit from doing voluntary work in many ways."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Additionally. students develop such important skills as teamwork and communication ones while they volunteer."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Firstly, students who do voluntary work gain valuable real-world experience which can help in their future careers."
+        }
+      ],
+      "options": {
+        "A": "e-c-a-b-d",
+        "B": "e-a-c-b-d",
+        "C": "c-a-b-d-e",
+        "D": "c-e-d-a-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Also, volunteering helps students connect with the cornmunity, making them aware of the needs around\nthem.\nb. Finally. doing volunteer work can be a rewarding experience, as students feel good about helping others.\nc. High school students benefit from doing voluntary work in many ways.\nd. Additionally.\nthey volunteer.\nstudents develop such important\nskills as teamwork and communication ones while\ne. Firstly, students who do voluntary work gain valuable ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.1,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → e → d → a → b",
+        "rightAnchor": "Chốt ý (b): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Sơn Thịnh - Yên Bái có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 20
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "POS_VERBS",
+      "slug": "dong-tu",
+      "titleVi": "Động từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "ignore",
+      "word": "ignore",
+      "meaningVi": "bỏ qua, phớt lờ"
+    },
+    {
+      "slug": "eliminate",
+      "word": "eliminate",
+      "meaningVi": "loại bỏ"
+    },
+    {
+      "slug": "allow",
+      "word": "allow",
+      "meaningVi": "cho phép, cấp cho (mức chi trả, thời gian)"
+    },
+    {
+      "slug": "prohibit",
+      "word": "prohibit",
+      "meaningVi": "cấm, ngăn cấm (theo luật hoặc quy định an ninh)"
+    },
+    {
+      "slug": "prevent",
+      "word": "prevent",
+      "meaningVi": "ngăn ngừa, phòng chống (bệnh tật, tai nạn - đi với from)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "b775fa601c1cc6da4cd20e9bd1087365"
+}

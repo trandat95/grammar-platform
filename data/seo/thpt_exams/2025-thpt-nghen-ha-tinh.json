@@ -1,0 +1,780 @@
+{
+  "priorityRank": 76,
+  "seoSlug": "2025-thpt-nghen-ha-tinh",
+  "examSlug": "2025_thpt-nghen-ha-tinh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Nghèn - Hà Tĩnh",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 THPT Nghèn - Hà Tĩnh (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Nghèn - Hà Tĩnh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ha-tinh",
+  "provinceName": "Hà Tĩnh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1046,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Lifelong Learning",
+    "Plastic Pollution",
+    "Endangered Languages"
+  ],
+  "sectionBreakdown": {
+    "READING_10Q": 10,
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "ARRANGEMENT": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Nghèn - Hà Tĩnh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1046 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Lifelong Learning & Plastic Pollution.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "ANTONYM",
+      "stem": "The word \"proliferation\" in paragraph 3 is OPPOSITE in meaningto ___..",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "reduction",
+        "B": "ine PRS",
+        "C": "stabilization",
+        "D": "disappearance"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \" paragraph 3 is OPPOSITE in meaning to -\n- **A.** reduction\n- **B.** increase\n- **C.** stabilization\n- **D.** disappearance\nDICH BAI:\nUrbanization refers to the increasing population shift from rural to urban areas, resulting in the growth of cities and metropolitan regions (Hall, 2014).This phenomenon is driven by various factors, including economic opportunities, improved living standards. and social amenities available in urban centers. Urban ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "proliferation",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "Imagine if everyone (12) ________ their car just one day per week—our air would be much cleaner!",
+      "utterances": [],
+      "options": {
+        "A": "puts off",
+        "B": "takes out",
+        "C": "gives up",
+        "D": "cuts down"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... Imagine if everyone [ cuts down ] their car just ...",
+      "explanationVi": "- **A.** puts off\n- **B.** takes out\n- **C.** gives up\n- **D.** cuts down\nKiến thức về cụm động từ (Phrasal verbs):\n- **A.** put off something: hoãn cái gi\n- **B.** take something out: mang cái gi ra ngoài\n- **C.** give up something: tir bo cai gi\n- **D.** cut down something: cat giảm cái gi Tạm dịch:\nImagine if everyone cuts down their car just one day per week—our air would be much cleaner! (Hay tưởng tượng nếu mọi người giảm bớt việc sử dung xe 6 tô chi",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 7.82,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Imagine if everyone",
+        "blankSlot": "cuts down",
+        "rightAnchor": "their car just",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Scientists, (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "whose researches conducte iple fields have shown concerning results",
+        "B": "warning the public about the hazards, use plastic reduction as a key solution",
+        "C": "concerned with the safety of ecosystems, study pollution across regions",
+        "D": "who work in environmental science has highlighted pollution dangers"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Scientists, [ whose researches conducte iple fields have shown concerning results ] . ...",
+      "explanationVi": "A\n+\n- **A.** whose researches conducted inn\nle fields have shown concerning results\n- **B.** warning the public about the hazards, use plastic reduction as a key solution\n- **C.** concerned with the safety of ecosystems, study pollution across regions\n- **D.** who work in environmental science has highlighted pollution dangers Phan tich thanh phan cau:\n+ Chủ ngữ chính: ‘scientists’ (các nha khoa hoc)\n+ Vi ngữ: “are increasingly concerned about the effects ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.83,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Scientists,",
+        "blankSlot": "whose researches conducte iple fields have shown concerning results",
+        "rightAnchor": ".. are increasingly",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Udemy is an online learning platform (22) ________ people learn new skills and improve their knowledge.",
+      "utterances": [],
+      "options": {
+        "A": "helped",
+        "B": "hel ing +",
+        "C": "that help",
+        "D": "which help"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... online learning platform [ hel ing + ] people learn new ...",
+      "explanationVi": "- **A.** helped\n- **B.** helping\n- **C.** that help\n(Adapted from Udemy — Online Courses)\n- **D.** which help\nDICH BAI:\nUdemy: Learn Anything, Anytime\nUdemy is an online learning platform helping people learn new skills and improve their knowledge. With over 150,000 online learning courses, students can choose from a wide range of subjects. Whether you want to learn about topics like business, design, IT, and more, Udemy offers flexible learning at your ow",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.4,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "online learning platform",
+        "blankSlot": "hel ing +",
+        "rightAnchor": "people learn new",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word “encompasses” in paragraph 1 is opposite in meaning to:",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "diminishes",
+        "B": "includes",
+        "C": "separates",
+        "D": "excludes"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word “encompasses” in paragraph 1 is opposite in meaning to:\n- **A.** diminishes\n- **B.** includes\n- **C.** separates\n- **D.** excludes\nDICH BAI:\nCultural diversity refers to the presence of multiple cultural groups and their practices within a society.\nIt encompasses various aspects such as language, traditions, beliefs, and values. Embracing cultural diversity can lead to a more inclusive and\nharmonious society, where individuals, appreciate\noe\nIVETS",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "encompasses",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.6
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.53
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.49
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.2
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.97
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.46
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.69
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.36
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.59
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.47
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.83
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.19
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.41
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.44
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.4
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.2
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.62
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.67
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.65
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.89
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.67
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.05
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.34
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.86
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.81
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.84
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.72
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.05
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.49
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 7,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\nUrban areas offer a wide array of social services that are often unavailable in rural areas.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "D",
+        "C": "qm)",
+        "D": "@"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\nUrban areas offer a wide array of social services that are often unavailable in rural areas.\n- **A.** (IV) c. 1) D. (1)\nCâu sau đây phù hợp nhất với vị trí nào trong đoạn 1?\nCác khu vực đô thị cung cấp một loạt các dich vụ xã hội thường không có ở các khu vực nông thôn.\n- **A.** (IV)\nB.q)\n- **C.** (1)\nD.@\nTa thấy câu trước vị tri (III) nói về ‘social amenities’ và câu cần điển nói về ‘social servic",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.97,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "qm)",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Economic opportunities in urban areas lead to an equal distribution of wealth.",
+        "B": "Sustainable urban planning can help mitigate some of the negative effects of urbanization.",
+        "C": "Urbanization is a recent phenomenon that has minimal global impact.",
+        "D": "Slums are a direct result of effective urban planning."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Economic opportunities in urban areas lead to an equal distribution of wealth.\n- **B.** Sustainable urban planning can help mitigate some of the negative effects of urbanization.\n- **C.** Urbanization is a recent phenomenon that has minimal global impact.\n- **D.** Slums are a direct result of effective urban planning.\nCâu nào đưới đây có thé được suy ra từ bai đọc?\n- **A.** Các cơ hội kinh t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Sustainable urban planning can help mitigate some of the negative effects of urbanization.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 3,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The growth of cities automatically improves living conditions for all.",
+        "B": "Urban areas have ample housing options for all residents.",
+        "C": "Urbanization creates a range of challenges, including overcrowding and insufficient public",
+        "D": "Rapid urbanization has no impact on crime rates or health issues."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** The growth of cities automatically improves living conditions for all.\n- **B.** Urban areas have ample housing options for all residents.\n- **C.** Urbanization creates a range of challenges, including overcrowding and insufficient public\nservices.\n- **D.** Rapid urbanization has no impact on crime rates or health issues.\nDoan 3 có thê được tom tat đúng nhất băng câu nào sau đây?\n- **A.** Sự phát ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Urbanization creates a range of challenges, including overcrowding and insufficient public",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The shift from rural to urban living has little effect on economic productivity or community growth.",
+        "B": "Urban areas are perfect solutions for all rural problems, including housing and public services.",
+        "C": "Cities provide the best quality of life without the need for any planning or development.",
+        "D": "Urbanization leads to job creation and economic growth, but also results in challenges such as"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** The shift from rural to urban living has little effect on economic productivity or community growth.\n- **B.** Urban areas are perfect solutions for all rural problems, including housing and public services.\n- **C.** Cities provide the best quality of life without the need for any planning or development.\n- **D.** Urbanization leads to job creation and economic growth, but also results in challeng",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Urbanization leads to job creation and economic growth, but also results in challenges such as",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "cing employment opportunities and boosting the local economy.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, despite these advancements, the region still struggles with infrastructure challenges, as public transportation remains underdeveloped."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Over the past decade, Greystone has undergone a remarkable transformation, shifting from a quiet suburban town to a vibrant hub of commercial activity."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The influx of new residents has increased demand for housing, resulting in a rapid expansion of resid ential developments across the city."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This economic growth has attracted businesses from tech startups to retail giants, significantly enhan"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The surge in population, along with the expansion of commercial sectors, has led to a noticeable strai n on public services and transportation networks."
+        }
+      ],
+      "options": {
+        "A": "b-d-c-e-a",
+        "B": "b-e-d-c-a",
+        "C": "b-c-d-a-e",
+        "D": "b-c-e-d-a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, despite these advancements, the region still struggles with infrastructure challenges, as\npublic transportation remains underdeveloped.\nb. Over the past decade, Greystone has undergone a remarkable transformation, shifting from a quiet\nsuburban town to a vibrant hub of commercial activity.\nc. The influx of new residents has increased demand for housing, resulting in a rapid expansion of resid\nential developments across the city.\nd. This economi",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → d → a → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nGovernments and urban planners must prioritize creating inclusive. well-connected cities that provide access to essential services for all residents. . (\"Governments and urban planners must prioritize creating inclusive, well-connected cities that provide access to essential services for all residents.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "It is essential for governme tên nplement urban planning strategies to enhance city life.",
+        "B": "Urban planning should prioritize attracting businesses rather than improving living standards.",
+        "C": "Creating well-designed urban areas requires collaboration between governments and city planners.",
+        "D": "The planning of urban areas must not focus on environmental sustainability."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nGovernments and urban planners must prioritize creating inclusive, well-connected cities that provide access to essential services for all residents.\n- **A.** It is essential for governments to implement urban planning strategies to enhance city life.\n- **B.** Urban planning should prioritize attracting businesses rather than improving living standards.\n- **C.** Creating well-d",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "It is essential for governme tên nplement urban planning strategies to enhance city life.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nBy doing so. educational institutions help students develop a global mindset and prepare them for a multicultural world. (\"educational institutions help students develop a global mindset and prepare them for a multicultural world.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Schools and universities should incorporate diverse perspectives.",
+        "B": "Education should avoid addressing cultural diversity.",
+        "C": "Education plays no role in promoting cultural diversity.",
+        "D": "Educational institutions should focus solely on local cultures."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nBy doing so. educational institutions help students develop a global mindset and prepare them for a multicultural world.\n- **A.** Schools and universities should incorporate diverse perspectives.\n- **B.** Education should avoid addressing cultural diversity.\n- **C.** Education plays no role in promoting cultural diversity.\n- **D.** Educational institutions should focus solely o",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.34,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Schools and universities should incorporate diverse perspectives.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cultural diversity has no impact on creativity.",
+        "B": "Cultural diversity can reduce prejudices and promote tolerance.",
+        "C": "Cultural diversity is irrelevant in the workplace.",
+        "D": "Cultural diversity always leads to misunderstandings."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Cultural diversity has no impact on creativity.\n- **B.** Cultural diversity can reduce prejudices and promote tolerance.\n- **C.** Cultural diversity is irrelevant in the workplace.\n- **D.** Cultural diversity always leads to misunderstandings.\nCâu nao dudi đây là DUNG theo bài doc?\n- **A.** Sự đa dang van hóa không ảnh hưởng đến sự sáng tao.\n- **B.** Sự đa dạng văn hóa có thê giảm thiêu định",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.05,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 10 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Cultural diversity can reduce prejudices and promote tolerance.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Nghèn - Hà Tĩnh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "reduction",
+      "word": "reduction",
+      "meaningVi": "sự cắt giảm, sự thu nhỏ"
+    },
+    {
+      "slug": "increase",
+      "word": "increase",
+      "meaningVi": "tăng lên"
+    },
+    {
+      "slug": "distance",
+      "word": "distance",
+      "meaningVi": "khoảng cách"
+    },
+    {
+      "slug": "passenger",
+      "word": "passenger",
+      "meaningVi": "hành khách"
+    },
+    {
+      "slug": "route",
+      "word": "route",
+      "meaningVi": "tuyến đường"
+    },
+    {
+      "slug": "rate",
+      "word": "rate",
+      "meaningVi": "mức giá (phòng khách sạn, cước phí), tỷ lệ; đánh giá xếp hạng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "497dbbb9ef4f76c22edb5bf96b6996c5"
+}

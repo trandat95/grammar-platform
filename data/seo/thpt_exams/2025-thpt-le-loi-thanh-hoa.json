@@ -1,0 +1,807 @@
+{
+  "priorityRank": 74,
+  "seoSlug": "2025-thpt-le-loi-thanh-hoa",
+  "examSlug": "2025_thpt-le-loi-thanh-hoa",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Lê Lợi - Thanh Hóa",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Lê Lợi - Thanh Hóa (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Lê Lợi - Thanh Hóa chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "thanh-hoa",
+  "provinceName": "Thanh Hóa",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1146,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Want To Be A Product Reviewer?",
+    "Endangered Languages",
+    "The Urban Shift",
+    "Humanoid Robots"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "READING_10Q": 10,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "LEAFLET_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Lê Lợi - Thanh Hóa được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1146 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Want To Be A Product Reviewer? & Endangered Languages.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "individuals who are (1) ________ about electronic products and can express their opinions clearly.",
+      "utterances": [],
+      "options": {
+        "A": "passionate",
+        "B": "passionateness",
+        "C": "passion",
+        "D": "passionately"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... individuals who are [ passionate ] about electronic products ...",
+      "explanationVi": "- **A.** passionate\n- **B.** passionateness\n- **C.** passion\n- **D.** passionately Giải thích:\nDICH BAI\nWANT TO BE A PRODUCT REVIEWER?\nTech World Magazine Online is hiring for two positions in our technology section. We're looking individuals\nelectronic products and can express their opinions\nfor who are passionate about\nclearly. Ideal candidates should have a strong\nproducts. A\nunderstanding of tech trends\nbackground in writing or review. ology is\nBAN MUO",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.32,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "individuals who are",
+        "blankSlot": "passionate",
+        "rightAnchor": "about electronic products",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as one of the achievements of Vietnam's\nurbanisation process?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "the promotion of GDP growth",
+        "B": "advancements in many aspects",
+        "C": "the balanced development among regions",
+        "D": "the synchronized infrastructures"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the followin:\nurbanisation process?\nis NOT mentioned as one of the achievements of Vietnam's\n- **A.** the promotion of GDP growth\n- **B.** advancements in many aspects\n- **C.** the balanced development among regions\n- **D.** the synchronized infrastructures Giải thích:\nDICH BAI\nThe urbanization process in Vietnam has yielded many significant achievements. The urbanization rate has now reached approximately 40%, with 870 urban areas distributed rel",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "the synchronized infrastructures",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "DETAIL_FACT",
+      "stem": "Which of the following is the synonym of\" reducing\" as used in the first paragraph?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "getting away with",
+        "B": "cutting in on",
+        "C": "running out of",
+        "D": "cutting down on"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is the synonym of\" reducing\" as used in the first paragraph?\n- **A.** getting away with\n- **B.** cutting in on\n- **C.** running out of\n- **D.** cutting down on\nDICH BAI\nSweden is widely recognized as a global leader in environmental sustainability and green living.\nThe country's commitment to preserving its natural environment and reducing its carbon footprint has become an integral part of its national identity. Swedish citizens are",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "cutting down on",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 25,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "(Adapted from Learn Smart World)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "David",
+          "text": "That's good! What kind of work will you be doing?"
+        },
+        {
+          "label": "b",
+          "speaker": "Sophie",
+          "text": "I'm a bit nervous but excited to take a new role."
+        },
+        {
+          "label": "c",
+          "speaker": "Sophie",
+          "text": "I'm about to start my internship next week."
+        },
+        {
+          "label": "d",
+          "speaker": "David",
+          "text": "Sounds like a fantastic opportunity! Are you feeling prepared?"
+        },
+        {
+          "label": "e",
+          "speaker": "Sophie",
+          "text": "I'll be assisting in marketing and social media projects."
+        }
+      ],
+      "options": {
+        "A": "c-e-d-b-a",
+        "B": "e-a-c-d-b",
+        "C": "e-d-a-b-c",
+        "D": "c-a-e-d-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. David: That's good! What kind of work will you be doing?\nb. Sophie: I'm a bit nervous but excited to take a new role.\nc. Sophie: I'm about to start my internship next week.\nd. David: Sounds like a fantastic opportunity! Are you feeling prepared?\ne. Sophie: I'll be assisting in marketing and social media projects.\n(Adapted from Learn Smart World)\n- **A.** c-e-d-b-a\n- **B.** e-a-c-d-b\n- **C.** e-d-a-b-c\n- **D.** c-a-e-d-b\nDICH BAI\nSophie: I'm about to sta",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.89,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → e → d → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "otive field has garnered nationwide attention",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "VinFast quickly became the first Vietnamese car manufacturer to reach the international stage",
+        "B": "VinFast quickly became the first Vietnamese car maker reaching the international stage",
+        "C": "Vietnam quickly became the first car producer to reach the international stage",
+        "D": "Vietnam quickly became the first car manufacturer reaching the international stage"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "explanationVi": "- **A.** VinFast quickly became the first Vietnamese car manufacturer to reach the international stage\n- **B.** VinFast quickly became the first Vietnamese car maker reaching the international stage\n- **C.** Vietnam quickly became the first car producer to reach the international stage\n- **D.** Vietnam quickly became the first car manufacturer reaching the international stage Ta cân điên một mệnh đề phù hợp về ngữ nghĩa và ngữ cảnh. Ta xét từng đáp án:\n- L",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.4,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "technology and sustainability,",
+        "blankSlot": "VinFast quickly became the first Vietnamese car manufacturer to reach the international stage",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.32
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.29
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.76
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.7
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.89
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.83
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.14
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.78
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.03
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.61
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.03
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.78
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.94
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.34
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.65
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.82
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.81
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.23
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.88
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.05
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.81
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.05
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.18
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.19
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 16,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 2 does the following sentence best fit?\nSweden's success in transitioning to clean energy offers a model for other nations seeking sustainability.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "(IID)",
+        "B": "(1)",
+        "C": "dD",
+        "D": "(IV)"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 2 does the following sentence best fit?\nSweden's success in transitioning to clean energy offers a model for other nations seeking sustainability.\n- **A.** (III)\n- **B.** (I)\n- **C.** (I)\n- **D.** (IV)\nCâu sau sẽ phù hợp nhất ở vi trí nào trong đoạn 2?\nThành công của Thụy Điền trong việc chuyển đổi sang nang lượng sạch mang lại hình mau cho các quốc gia khác đang tim kiếm sự bên vững.\n- **A.** (III)\nB.()\nC.D\n- **D.** (IV)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.03,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "(IID)",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which sentence best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sweden focuses on recycling and incinerating waste to generate energy.",
+        "B": "Sweden uses waste-to-energy and encourages a circular economy, but does not ban single-use plastics.",
+        "C": "Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics.",
+        "D": "Sweden promotes recycling and bans single-use plastics to reduce environmental impact."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which sentence best summarizes paragraph 32\n- **A.** Sweden focuses on recycling and incinerating waste to generate energy.\n- **B.** Sweden uses waste-to-energy and encourages a circular economy, but does not ban single-use plastics.\n- **C.** Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics.\n- **D.** Sweden promotes recycling and bans single-use plastics to reduce environmental impact.\nCâu nao tóm tắt tốt",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.94,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Sweden recycles nearly all its waste and uses the rest for energy, while banning single-use plastics.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following sentences best summarizes the main idea of the entire passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability.",
+        "B": "Despite its efforts, Swede: aces significant challenges in adopting renewable energy and",
+        "C": "Sweden's green living policies have been effective in the areas of waste management and public transport, being a global leader in environmental sustainability.",
+        "D": "Sweden has a complex waste management system, but its success is evident in its high recycling rate, making it a globally leading country in environmental sustainability."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following sentences best summarizes the main idea of the entire passage?\n- **A.** Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability.\n- **B.** Despite its efforts, Sweden still faces significant challenges in adopting renewable energy and sustainable transportation.\n- **C.** Sweden's green living policies have been effective in the areas of wast",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.82,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 11 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Sweden has taken substantial measures in renewable energy, waste management, and sustainable transport to lead the way in environmental sustainability.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"The Vietnamese government has given great importance to urban planning and development.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The Vietnamese government has been actively involved in urban planning and development.",
+        "B": "Urban planning and development have been a minor concern for the Vietnamese government.",
+        "C": "The Vietnamese government has largely ignored urban planning and development in recent years.",
+        "D": "Urban planning and development have not been prioritized by the Vietnamese government."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** The Vietnamese government has been actively involved in urban planning and development.\n- **B.** Urban planning and development have been a minor concern for the Vietnamese government.\n- **C.** The Vietnamese government has largely ignored urban planning and development in recent years.\n- **D.** Urban planning and development have not been prioritized by the Vietnamese",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The Vietnamese government has been actively involved in urban planning and development.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following sentences best paraphrases the highlighted sentence of paragraph\n4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sweden's green initiatives heavily depend on sustainable transportation.",
+        "B": "Sustainable transportation is a minor aspect of Sweden's green efforts.",
+        "C": "Another key part of Sweden's green initiatives is the focus on sustainable transportation.",
+        "D": "Sustainable transportation in Sweden mainly focuses on creating cornerstones."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following sentences best paraphrases the highlighted sentence of paragraph\n4?\n- **A.** Sweden's green initiatives heavily depend on sustainable transportation.\n- **B.** Sustainable transportation is a minor aspect of Sweden's green efforts.\n- **C.** Another key part of Sweden's green initiatives is the focus on sustainable transportation.\n- **D.** Sustainable transportation in Sweden mainly focuses on creating cornerstones.\nCâu nào sau đây diễ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Another key part of Sweden's green initiatives is the focus on sustainable transportation.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sweden's transportation infrastructure is outdated and needs improvement.",
+        "B": "Swedish people are encouraged to cycle to help reduce the carbon emissons.",
+        "C": "Sweden has no interest in biofuels and sustainable aviation technologies.",
+        "D": "Sweden plans to eliminate the cycling lanes and car-free zones in cities by 2045."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Sweden's transportation infrastructure is outdated and needs improvement.\n- **B.** Swedish people are encouraged to cycle to help reduce the carbon emissons.\n- **C.** Sweden has no interest in biofuels and sustainable aviation technologies.\n- **D.** Sweden plans to eliminate the cycling lanes and car-free zones in cities by 2045.\nĐiều nào sau đây có thể được suy ra từ bài đọc?\n- **A.** Cơ sở",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Swedish people are encouraged to cycle to help reduce the carbon emissons.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "operational costs and offers a better work-life balance for staff.\nincreases flexibility and productivity.\npositively.\n(Adapted from Global Success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "More and more companies are embracing this model since they have realised that it reduces"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Despite its advantages, some challenges remain, such as maintaining team collaboration and ensuring clear communication."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "It allows employees to work from anywhere, as long as they have an Internet connection, which"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "However, remote work is still a great option and has the potential to change the labour market"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The rise of remote work has completely changed modern working environments and practices."
+        }
+      ],
+      "options": {
+        "A": "e-b-d-c-a",
+        "B": "a-c-d-b-e",
+        "C": "e-c-a-b-d",
+        "D": "a-e-c-b-d"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. More and more companies are embracing this model since they have realised that it reduces\noperational costs and offers a better work-life balance for staff.\nb. Despite its advantages, some challenges remain, such as maintaining team collaboration and ensuring clear communication.\nc. It allows employees to work from anywhere, as long as they have an Internet connection, which increases flexibility and productivity.\nd. However, remote work is still a grea",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.23,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → a → b → d",
+        "rightAnchor": "Chốt ý (d): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the orientation of urban development in\nVietnam?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 1",
+        "C": "Paragraph 2",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragrap\nVietnam?\nh_do es the writer mention the orientation of urban development in\n- **A.** Paragraph 4\n- **B.** Paragraph 1\n- **C.** Paragraph 2\n- **D.** Paragraph 3 Đoạn văn nào tác gia để cập đến định hướng phát triển đô thị ở Việt Nam?\n- **A.** Đoạn 4\n- **B.** Đoạn 1\n- **C.** Đoạn 2\n- **D.** Đoạn 3\n- Tác giả đê cập đến định hướng phát triển đô thị ở Việt Nam ở đoạn 3.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Lê Lợi - Thanh Hóa có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "fulfill",
+      "word": "fulfill",
+      "meaningVi": "hoàn thành, đáp ứng, thực hiện (đơn hàng, lời hứa)"
+    },
+    {
+      "slug": "reduce",
+      "word": "reduce",
+      "meaningVi": "giảm bớt"
+    },
+    {
+      "slug": "pension",
+      "word": "pension",
+      "meaningVi": "lương hưu, quỹ hưu trí"
+    },
+    {
+      "slug": "wage",
+      "word": "wage",
+      "meaningVi": "tiền công, tiền lương (thường tính theo giờ/tuần)"
+    },
+    {
+      "slug": "complaint",
+      "word": "complaint",
+      "meaningVi": "lời phàn nàn"
+    },
+    {
+      "slug": "regret",
+      "word": "regret",
+      "meaningVi": "sự tiếc nuối"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "74e0a973d62fee89a59e26b50c481676"
+}

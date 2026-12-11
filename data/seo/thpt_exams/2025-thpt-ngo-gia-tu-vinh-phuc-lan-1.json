@@ -1,0 +1,765 @@
+{
+  "priorityRank": 77,
+  "seoSlug": "2025-thpt-ngo-gia-tu-vinh-phuc-lan-1",
+  "examSlug": "2025_thpt-ngo-gia-tu-vinh-phuc-lan-1",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ngô Gia Tự - Vĩnh Phúc - Lần 1",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Ngô Gia Tự - Vĩnh Phúc (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ngô Gia Tự - Vĩnh Phúc - Lần 1 chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "vinh-phuc",
+  "provinceName": "Vĩnh Phúc",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 966,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "The Urban Shift",
+    "Being Independent",
+    "Social Media Using"
+  ],
+  "sectionBreakdown": {
+    "READING_10Q": 10,
+    "ARRANGEMENT": 5,
+    "LEAFLET_CLOZE": 6,
+    "ADV_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ngô Gia Tự - Vĩnh Phúc - Lần 1 được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~966 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Urban Shift & Being Independent.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\n\"The demand for green technology is growing rapidly as the impacts of climate change become more evident.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\n\"The demand for green technology is growing rapidly as the impacts of climate change become more evident.\"\nATI B. Ill C1 D.IV",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.16,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Alex",
+          "text": "\"Hey Sam, how's your semester going so far?\""
+        },
+        {
+          "label": "b",
+          "speaker": "Sam",
+          "text": "\"It's going pretty well, thanks! How about you?”"
+        },
+        {
+          "label": "c",
+          "speaker": "Alex",
+          "text": "\"It's been challenging. I have early classes every day and I'm not a morning person”"
+        }
+      ],
+      "options": {
+        "A": "c-b-a",
+        "B": "b-c-a",
+        "C": "a-b-c",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "a → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Are you looking to (16) ________ new hobbies and meet people?",
+      "utterances": [],
+      "options": {
+        "A": "take off",
+        "B": "take up",
+        "C": "take in",
+        "D": "take over"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... you looking to [ take up ] new hobbies and ...",
+      "explanationVi": "- **A.** take off\n- **B.** take up\n- **C.** take in\n- **D.** take over\nDICH BAI\nWelcome to Riverside Community Center!\nAre you looking to take up new hobbies and meet people? Look no further! Our center offers a wide range of activities for all ages.\nFitness Classes: We have several exercise classes every week, including yoga, Zumba, and weightlifting. Don’t forget to bring along comfortable clothes and a water bottle.\nChao mừng đến với Trung tâm Cộng đông",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.34,
+      "sentenceXray": {
+        "leftBadge": "SAU \"TO\"",
+        "leftAnchor": "you looking to",
+        "blankSlot": "take up",
+        "rightAnchor": "new hobbies and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Our beautiful resort is located just 2 hours from the city, (22) ________ in the heart of (23) .",
+      "utterances": [],
+      "options": {
+        "A": "to nest",
+        "B": "nestled",
+        "C": "nests",
+        "D": "nestling"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... from the city, [ nestled ] in the heart ...",
+      "explanationVi": "- **A.** to nest\n- **B.** nestled\n- **C.** nests\n- **D.** nestling\nDICH BAI:\n16\nExperience the Magic of Sunville Resort!\nLooking for the perfect getaway? Sunville Resort is the ideal destination for your next vacation!\nOur beautiful resort is located just 2 hours from the city, nestled in the heart of stunning natural scenery. We offer comfortable rooms with amazing views of the mountains or the sea.\nEnjoy our wide range of activities, including swimming i",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.48,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "from the city,",
+        "blankSlot": "nestled",
+        "rightAnchor": "in the heart",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "According to the passage, what is one way politicians use social media?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "To replace traditional media entirely",
+        "B": "To regulate businesses",
+        "C": "To spread misinformation",
+        "D": "To communicate directly with constituents"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "According to the passage, what is one way politicians use social media?\n- **A.** To replace traditional media entirely\n- **C.** To spread misinformation\n- **B.** To regulate businesses\n- **D.** To communicate directly with constituents\nDICH BAI\nThe rise of social media has dramatically transformed the way we communicate. share information, and perceive the world around us. Platforms like Facebook, Twitter, and Instagram have become integral parts of daily ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.06,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "To communicate directly with constituents",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.16
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.83
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.5
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.58
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.72
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.48
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.11
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.81
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.8
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.03
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.58
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.9
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.34
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.37
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.84
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.12
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.48
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.74
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.21
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.42
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.35
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.23
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.1
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.01
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.3
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.66
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.03
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.69
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.01
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 9,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The cost of transitioning to green technology is the only barrier for businesses.",
+        "B": "Innovative practices can help overcome the challenges of transitioning to green technology.",
+        "C": "Green technology is solely focused on reducing carbon emissions without economic considerations.",
+        "D": "All companies are equally capable of adopting green technology."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** The cost of transitioning to green technology is the only barrier for businesses.\n- **B.** Innovative practices can help overcome the challenges of transitioning to green technology.\n- **C.** Green technology is solely focused on reducing carbon emissions without economic considerations.\n- **D.** All companies are equally capable of adopting green technology.\nĐiều nào sau đây có thé được suy",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Innovative practices can help overcome the challenges of transitioning to green technology.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The adoption of green technology has significant benefits for the environment and businesses but creates disparities among companies based on their ability to transition.",
+        "B": "The use of renewable energy leads to increased emissions and higher operating costs.",
+        "C": "Disparities between companies that can and cannot transition to green technology are minimal.",
+        "D": "Adopting green technology is beneficial only for larger organizations with significant resources."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** The adoption of green technology has significant benefits for the environment and businesses but creates disparities among companies based on their ability to transition.\n- **B.** The use of renewable energy leads to increased emissions and higher operating costs.\n- **C.** Disparities between companies that can and cannot transition to green technology are minimal.\n- **D.** Adopting green technol",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "The adoption of green technology has significant benefits for the environment and businesses but creates disparities among companies based on their ability to transition.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The demand for green technology is decreasing as businesses revert to traditional practices.",
+        "B": "Green technology is driven by environmental necessity, offering benefits and challenges for businesses.",
+        "C": "Sustainable practices in businesses are often costly and do not provide any competitive advantage.",
+        "D": "The growth of green technology is irrelevant to climate change and environmental issues."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** The demand for green technology is decreasing as businesses revert to traditional practices.\n- **B.** Green technology is driven by environmental necessity, offering benefits and challenges for businesses.\n- **C.** Sustainable practices in businesses are often costly and do not provide any competitive advantage.\n- **D.** The growth of green technology is irrelevant to climate change and environme",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Green technology is driven by environmental necessity, offering benefits and challenges for businesses.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Green technology ¡is a multifaceted concept, and understanding its implications is crucial.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A clear understanding of green technology's implications is unnecessary for innovation.",
+        "B": "Without understanding green technology, companies cannot achieve sustainable growth.",
+        "C": "Understanding the impact of green technology is straightforward and requires minimal effort.",
+        "D": "It is essential to understand the many dimensions of green technology and its effects."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** A clear understanding of green technology's implications is unnecessary for innovation.\n- **B.** Without understanding green technology, companies cannot achieve sustainable growth.\n- **C.** Understanding the impact of green technology is straightforward and requires minimal effort.\n- **D.** It is essential to understand the many dimensions of green technology and its ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "It is essential to understand the many dimensions of green technology and its effects.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which sentence best paraphrases the following statement from the passage: \"As we navigate\nthis digital landscape, it's crucial to approach social media with both enthusiasm and caution.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "We need to balance the benefits of social media with awareness of its risks.",
+        "B": "Enthusiasm is more important than caution when using social media.",
+        "C": "Social media is dangerous and should be used carefully.",
+        "D": "We should avoid using soci) ia altogether."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which sentence best paraphrases the following statement from the passage:\n\"As we navigate\nthis digital landscape, it's crucial to approach social media with both enthusiasm and caution.\"\n- **A.** We need to balance the benefits of social media with awareness of its risks.\n- **B.** Enthusiasm is more important than caution when using social media.\n- **C.** Social media is dangerous and should be used carefully.\n- **D.** We should avoid using social media al",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.3,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "We need to balance the benefits of social media with awareness of its risks.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green technology has no impact on consumer behavior.",
+        "B": "Businesses adopting sustainable practices face minimal challenges.",
+        "C": "There are both benefits and drawbacks to implementing green technology.",
+        "D": "Governments are solely responsible for the transition to green technology."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Green technology has no impact on consumer behavior.\n- **B.** Businesses adopting sustainable practices face minimal challenges.\n- **C.** There are both benefits and drawbacks to implementing green technology.\n- **D.** Governments are solely responsible for the transition to green technology.\nDiéu nao sau day la DUNG theo doan van?\n- **A.** Công nghệ xanh không anh hưởng đến hành vi của ngườ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.11,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "There are both benefits and drawbacks to implementing green technology.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "In 1927, at the age of 16, he joined the Communist Party of Viet Nam, setting the stage for a lifelong commitment to the revolutionary cause."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "General Vo Nguyen Giap was a military genius and was born in Quang Binh Province in 1911."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In 1954, he achieved a historic victory at the Battle of Dien Bien Phu and continued to showcase his military prowess in the final Ho Chi Minh campaign in 1975."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In 2013. General Vo Nguyen Giap passed away in Ha Noi but his contributions remain deeply embedded in the nation’s history."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The years 1946-1975 were regarded as a remarkable period of his military leadership."
+        }
+      ],
+      "options": {
+        "A": "b-a-e-c-d",
+        "B": "a-b-d-c-e",
+        "C": "d-c-e-b-a",
+        "D": "b-c-c-a-d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. In 1927, at the age of 16. he joined the Communist Party of Viet Nam, setting the stage for a lifelong commitment to the revolutionary cause.\nb. General Vo Nguyen Giap was a military genius and was born in Quang Binh Province in 1911.\nc. In 1954, he achieved a historic victory at the Battle of Dien Bien Phu and continued to showcase his military prowess in the final Ho Chi Minh campaign in 1975.\nd. In 2013, General Vo Nguyen Giap passed away in Ha Noi b",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → e → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the impact on mental health as a concern related\nto social media use?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 2",
+        "B": "Paragraph 1",
+        "C": "Paragraph 4",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the impact on mental health as a concern related\nto social media use?\n- **A.** Paragraph 2\n- **B.** Paragraph 1\n- **C.** Paragraph 4\n- **D.** Paragraph 3 Trong đoạn nao tác gia đề cập đến tác động đến sức khỏe tinh than như một môi lo ngại liên quan đến việc sử dụng mạng xã hội?\n- **A.** Đoạn 2\n- **B.** Doan 1\n- **C.** Doan 4\n- **D.** Doan 3\nThong tin:\n“Additionally, there are growing concerns about the addictive ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Ngô Gia Tự - Vĩnh Phúc - Lần 1 có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "9039d6d027cbd8864a06dadd1ea6b73a"
+}

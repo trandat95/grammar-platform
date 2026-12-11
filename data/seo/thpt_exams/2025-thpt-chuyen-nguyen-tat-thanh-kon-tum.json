@@ -1,0 +1,836 @@
+{
+  "priorityRank": 65,
+  "seoSlug": "2025-thpt-chuyen-nguyen-tat-thanh-kon-tum",
+  "examSlug": "2025_thpt-chuyen-nguyen-tat-thanh-kon-tum",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Tất Thành - Kon Tum",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Nguyễn Tất (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Tất Thành - Kon Tum chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "kon-tum",
+  "provinceName": "Kon Tum",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1149,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Celebrating Traditional Holidays Worldwide!",
+    "Exciting Volunteer Opportunity: Join Us!"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "ARRANGEMENT": 5,
+    "LEAFLET_CLOZE": 6,
+    "ADV_CLOZE": 6,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Tất Thành - Kon Tum được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1149 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Celebrating Traditional Holidays Worldwide! & Exciting Volunteer Opportunity: Join Us!.",
+  "sampleQuestions": [
+    {
+      "number": 3,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Quality education is a powerful tool for breaking the cycle of poverty, empowering individuals (2) - In an interconnected global society, (3) ________ and tolerance, fostering a more harmonious world.",
+      "utterances": [],
+      "options": {
+        "A": "promotes education understanding",
+        "B": "promoting education understanding",
+        "C": "education promotes understanding",
+        "D": "understanding education promotes"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... interconnected global society, [ education promotes understanding ] and tolerance, fostering ...",
+      "explanationVi": "- **A.** promotes education understanding\n- **B.** promoting education understanding\n- **C.** education promotes understanding\n- **D.** understanding education promotes\nTa có rút gọn mệnh đề quan hệ ‘fostering a more harmonious world’. Ta can một mệnh đề chính ở phía trước.\nA sai vi là cụm vi ngữ.\nB sai vì không có động từ chính.\nD sai vi sau động từ ‘promotes’ cân một danh từ trước “and tolerance’.\nC là mệnh đề chính phù hợp.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.97,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "interconnected global society,",
+        "blankSlot": "education promotes understanding",
+        "rightAnchor": "and tolerance, fostering",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following could be the best title for the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Different sources of energy: Advantages and Disadvantages.",
+        "B": "Different sources of energy are limited.",
+        "C": "Mining fossil fuel can bring harm to the environment.",
+        "D": "We don't use much of different sources of energy."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following could be the best title for the passage?\n- **A.** Different sources of energy: Advantages and Disadvantages.\n- **B.** Different sources of energy are limited.\n- **C.** Mining fossil fuel can bring harm to the environment.\n- **D.** We don't use much of different sources of energy.\nDICH BAI\nRight now, the biggest source of energy in the world is fossil fuel. Fossil fuels are oil, gas, and coal. More than 80 percent of the world's energ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Different sources of energy: Advantages and Disadvantages.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "LETTER_ARRANGEMENT",
+      "stem": "Dear John,\nhappening in America while sitting in India.\nBetty",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "When we look at the positive aspect of social media, we find numerous advantages."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Firstly, it is a great device for e"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Moreover, live lectures are of ssible because of social media, so you can attend a lecture"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Most importantly, it also provides a great platform for young budding artists to showcase their talent for free."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Best wishes."
+        },
+        {
+          "label": "f",
+          "speaker": "",
+          "text": "Students can educate themselves on various topics using social media."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e-f",
+        "B": "a-b-f-c-d-e",
+        "C": "a-b-c-d-e",
+        "D": "a-f-b-e-d-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Dear John,\na. When we look at the positive aspect of social media, we find numerous advantages.\nb. Firstly, it is a great device for education.\nc. Moreover, live lectures are now possible because of social media, so you can attend a lecture\nhappening in America while sitting in India.\nd. Most importantly, it also provides a great platform for young budding artists to showcase their talent\nfor free.\ne. Best wishes.\nf. Students can educate themselves on vari",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.29,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Lời chào kết thư",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "These (21) ________ foster a strong sense of",
+      "utterances": [],
+      "options": {
+        "A": "celebrations",
+        "B": "developments",
+        "C": "observances",
+        "D": "donations"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... These [ celebrations ] foster a strong ...",
+      "explanationVi": "- **A.** celebrations\n- **B.** developments\n- **C.** observances\n- **D.** donations\nKiến thức về từ vựng:\n- **A.** celebration / selr'bretfan/ (n): sự ăn mừng, lễ kỷ niệm\n- **B.** development /di velapmant/ (n): sự phát triển, sự tiền bộ\n- **C.** observance /ab'z3:rvens/ (n): sự tuân thủ, sự tôn trọng (đặc biệt là các lễ hội, nghi thức)\n- **D.** donation (đau netʃan/ (n): sự quyên góp, sự tang cho Tam dịch: These celebrations foster a strong sense of commu",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.08,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "These",
+        "blankSlot": "celebrations",
+        "rightAnchor": "foster a strong",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SYNONYM",
+      "stem": "The word \"digital\" in paragraph 1 is CLOSEST in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "analogue",
+        "B": "online",
+        "C": "numeracy",
+        "D": "numerous"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"digital\" in paragraph 1 is CLOSEST in meaning to\n- **B.** online\n- **A.** analogue D. numerous\n- **C.** numeracy\nDICH BAI\nDo you feel like your teenager is spending most of the day glued to a phone screen? You're not too far off. A new survey from the Pew Research Center reveals the surprising ways that technology intersects with teen friendships and the results show that 57 percent of teens have made at least one new friend online. Even more sur",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.98,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+        "blankSlot": "digital",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.85
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.97
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.86
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.47
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.51
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.35
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.5
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.84
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.85
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.97
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.32
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.29
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.75
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.91
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.57
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.2
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.75
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.08
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.46
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.82
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.11
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.98
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.35
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.73
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.32
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.29
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 6.73
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.08
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.32
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Additionally, such intergenerational interactions promote the transfer of invaluable knowledge and experiences, enriching the overall societal tapestry."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Furthermore, engaging in open dialogues across generations facilitates the exchange of diverse ideas, contributing to a more inclusive and harmonious community."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Bridging the generation gap is a multifaceted journey that presents both challenges and opportunities."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Firstly, bridging the generational divide fosters mutual understanding, allowing younger and older individuals to share perspectives and insights."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Ultimately, embracing the generational diversity becomes a catalyst for personal growth, fostering a culture of respect and collaboration that transcends age differences."
+        }
+      ],
+      "options": {
+        "A": "c-e-d-a-b",
+        "B": "c-d-a-b-e",
+        "C": "a-c-d-b-e",
+        "D": "c-a-b-d-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Additionally, such intergenerational interactions promote the transfer of invaluable knowledge and experiences, enriching the overall societal tapestry.\nb. Furthermore, engaging in open dialogues across generations facilitates the exchange of diverse ideas,\ncontributing to a more inclusive and harmonious community.\nc. Bridging the generation gap is a multifaceted journey that presents both challenges and opportunities.\nd. Firstly, bridging the generatio",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → d → a → b → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teens spend more time texting their friends than meeting them in person.",
+        "B": "Teen friendships are rarely maintained outside of school ?",
+        "C": "Face-to-face communication is a thing of the past for teens.",
+        "D": "Teens have few friends outside of their school community."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 2?\n- **A.** Teens spend more time texting their friends than meeting them in person.\n- **B.** Teen friendships are rarely maintained outside of school ?\n- **C.** Face-to-face communication is a thing of the past for teens.\n- **D.** Teens have few friends outside of their school community.\nCau nao sau day tom tắt tốt nhất đoạn 22\n- **A.** Thanh thiếu niên đành nhiêu thời gian nhăn tin cho bạn bè hon là gặp tr",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Teens spend more time texting their friends than meeting them in person.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "communities that thrive on the principles (5) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "to know",
+        "B": "knowledge",
+        "C": "ofknowing",
+        "D": "ofknowledge"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... on the principles [ ofknowledge ] . ...",
+      "explanationVi": "- **A.** to know\n- **B.** knowledge\n- **C.** of knowing\n- **D.** of knowledge\n- the principles of + N (trừu tượng/không đếm được): nguyên tac\nVi vay ‘of knowledge’ 1a đáp án ding.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "on the principles",
+        "blankSlot": "ofknowledge",
+        "rightAnchor": ". innovation, and",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "We should consider seriously nuclear power because it has both advantages and disadvantages.",
+        "B": "Some governments are wrong when they are using nuclear energy.",
+        "C": "We can continue using nuclear energy until there is an accident.",
+        "D": "Many people don't want nuclear power in their countries and governments should follow their"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred from the passage?\n- **A.** We should consider seriously nuclear power because it has both advantages and disadvantages.\n- **B.** Some governments are wrong when they are using nuclear energy.\n- **C.** We can continue using nuclear energy until there is an accident.\n- **D.** Many people don't want nuclear power in their countries and governments should follow their people.\nCó thé suy ra điều gì từ đoạn văn?\n- **A.** Chúng ta nên cân nhắ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.32,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "We should consider seriously nuclear power because it has both advantages and disadvantages.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Boys are more likely to meet new friends than girls.",
+        "B": "The majority of teenage users agree that social media has negative consequences in their lives.",
+        "C": "Thanks to social media, more than two thirds of teens are supported when they face with",
+        "D": "Most teens are not easy to give others their usernames when making new friends."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred from the passage?\n- **A.** Boys are more likely to meet new friends than girls.\n- **B.** The majority of teenage users agree that social media has negative consequences in their lives.\n- **C.** Thanks to social media, more than two thirds of teens are supported when they face with\nchallenges in their lives.\n- **D.** Most teens are not easy to give others their usernames when making new friends.\nCó thê suy ra điều gì từ đoạn văn?\n- **A.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.32,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Thanks to social media, more than two thirds of teens are supported when they face with",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the statement \"Despite the negative\nsocial media -teens also have found support and connection through various platforms.\" in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teenagers generally have a positive experience with social media.",
+        "B": "Though some teens feel negatively impacted by social media, many still find emotional support on it.",
+        "C": "Social media causes more harm than good to teens.",
+        "D": "A large percentage of teens pv,"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the statement \"Despife the negative\nconsequences, 21 percent of teenage users feel worse about their lives because of posts they see on\nsocial media -teens also have found support and connection through various platforms.\" in paragraph 3?\n- **A.** Teenagers generally have a positive experience with social media.\n- **B.** Though some teens feel negatively impacted by social media, many still find emotional support\non ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.29,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Though some teens feel negatively impacted by social media, many still find emotional support on it.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "What is the main idea of the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teenagers are making and keeping friends in a surprising way.",
+        "B": "The difference in making new friends between girls and boys.",
+        "C": "Social media connect friendship.",
+        "D": "Social media affect friendship too much."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What is the main idea of the passage?\n- **A.** Teenagers are making and keeping friends in a surprising way.\n- **B.** The difference in making new\n- **C.** Social media connect friend! tà?\nLea\niends between girls and boys.\n- **D.** Social media affect friendship too much.\nÝ chính của bài viết là gi?\n- **A.** Thanh thiếu niên đang kết bạn và giữ bạn theo một cách đáng ngạc nhiên.\n- **B.** Sự khác biệt trong việc kết bạn mới giữa con gái và con trai.\n- **C.*",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Teenagers are making and keeping friends in a surprising way.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "around them.\nthey volunteer.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Also, volunteering helps students connect with the community, making them aware of the needs"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Additionally, students develop such important skills as teamwork and communication ones while"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Firstly, students who do voluntary work gain valuable real-world experience which can help in their future careers."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Finally, doing volunteer work can be a rewarding experience, as students feel good about helping others."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "High school students benefit from doing voluntary work in many ways."
+        }
+      ],
+      "options": {
+        "A": "e-a-c-b-d",
+        "B": "c-a-b-d-e",
+        "C": "c-e-a-b-đ",
+        "D": "e-c-a-b-d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Also, volunteering helps students connect with the community, making them aware of the needs\naround them.\nb. Additionally, students develop such important skills as teamwork and communication ones while\nthey volunteer.\nc. Firstly, students who do voluntary work gain valuable real-world experience which can help in their\nfuture careers.\nd. Finally, doing volunteer work can be a rewarding experience, as students feel good about helping\nothers.\ne. High sch",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.91,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → a → b → d",
+        "rightAnchor": "Chốt ý (d): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Tất Thành - Kon Tum có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 17
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 10
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "heritage",
+      "word": "heritage",
+      "meaningVi": "di sản"
+    },
+    {
+      "slug": "celebration",
+      "word": "celebration",
+      "meaningVi": "lễ kỷ niệm"
+    },
+    {
+      "slug": "development",
+      "word": "development",
+      "meaningVi": "sự phát triển"
+    },
+    {
+      "slug": "diverse",
+      "word": "diverse",
+      "meaningVi": "đa dạng"
+    },
+    {
+      "slug": "casual",
+      "word": "casual",
+      "meaningVi": "bình thường, không trang trọng (trang phục), thời vụ"
+    },
+    {
+      "slug": "party",
+      "word": "party",
+      "meaningVi": "bên (tham gia hợp đồng, tranh chấp)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "90e2dc49334a3b09f120e82309f2ac11"
+}

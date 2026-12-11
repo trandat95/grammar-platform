@@ -1,0 +1,808 @@
+{
+  "priorityRank": 26,
+  "seoSlug": "gp-thpt-2027-13",
+  "examSlug": "gp-thpt-2027-13",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 13 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 13 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 13 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1133,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "National Robotics Olympiad Open Day 2027",
+    "Stay Ready, Stay Safe: Household Disaster Preparedness Guide",
+    "Hydrogen Fuel Aviation: Clearing The Skies For Clean Flight",
+    "Cooling The Concrete Jungle: Urban Heat Island Solutions"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 13 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1133 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề National Robotics Olympiad Open Day 2027 & Stay Ready, Stay Safe: Household Disaster Preparedness Guide.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Come explore the National Robotics Olympiad Open Day, an annual showcase (1) ________ to inspire high school innovators across the country.",
+      "utterances": [],
+      "options": {
+        "A": "created",
+        "B": "creating",
+        "C": "which created",
+        "D": "was created"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính \"Come explore\", danh từ `an annual showcase` mang nghĩa bị động (\"được tạo ra để truyền cảm hứng\") → rút gọn `which is created` thành quá khứ phân từ **created**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.36,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an annual showcase",
+        "blankSlot": "created",
+        "rightAnchor": "to inspire high",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Assemble an emergency kit: Store bottled water, non-perishable snacks, flashlights, and (7) ________ essential supplies in a waterproof backpack near the front door.",
+      "utterances": [],
+      "options": {
+        "A": "another",
+        "B": "every",
+        "C": "much",
+        "D": "other"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Phía sau là danh từ đếm được số nhiều `essential supplies` → dùng **other** (+ danh từ số nhiều: những vật dụng thiết yếu khác). `another` và `every` đi với danh từ số ít; `much` đi với danh từ không đếm được.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.47,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "snacks, flashlights, and",
+        "blankSlot": "other",
+        "rightAnchor": "essential supplies in",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Tuan",
+          "text": "Thanks, Vy! We finally replaced the old ultrasonic sensor, so it stops smoothly before hitting any wall."
+        },
+        {
+          "label": "b",
+          "speaker": "Vy",
+          "text": "Your line-following robot looks much faster and steadier today, Tuan! What did you upgrade?"
+        },
+        {
+          "label": "c",
+          "speaker": "Vy",
+          "text": "That's impressive—I bet your team has a real shot at reaching the regional finals next month."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "c-a-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Vy khen robot dò đường của Tuấn chạy nhanh và ổn định hơn, hỏi đã nâng cấp gì → (a) Tuấn cảm ơn và giải thích đã thay cảm biến siêu âm → (c) Vy khen ấn tượng và tin đội Tuấn có cơ hội vào chung kết khu vực. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.11,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "When liquid hydrogen reacts with oxygen inside an onboard fuel cell, (18) ________, leaving behind nothing more than harmless water vapor.",
+      "utterances": [],
+      "options": {
+        "A": "generating electricity to spin the aircraft's propellers",
+        "B": "which generates electricity to spin the aircraft's propellers",
+        "C": "the system generates electricity to spin the aircraft's propellers",
+        "D": "electricity generating to spin the aircraft's propellers"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau mệnh đề phụ chỉ thời gian `When liquid hydrogen reacts with oxygen inside an onboard fuel cell,`, câu cần một mệnh đề chính có đủ Chủ ngữ + Động từ chia thì → **the system generates electricity to spin the aircraft's propellers**. A, B, D đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "onboard fuel cell,",
+        "blankSlot": "the system generates electricity to spin the aircraft's propellers",
+        "rightAnchor": ", leaving behind",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as an urban surface that absorbs sunlight?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "wooden park benches",
+        "B": "dark asphalt roads",
+        "C": "tar-coated rooftops",
+        "D": "glass skyscrapers"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê 3 bề mặt hấp thụ ánh nắng: `Dark asphalt roads` (B), `tar-coated rooftops` (C), `glass skyscrapers` (D). Không đề cập đến `wooden park benches` (A).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "wooden park benches",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.36
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.37
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.44
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.47
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.93
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.62
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.11
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.27
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.55
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.6
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.62
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.84
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.48
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.31
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.59
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.32
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.61
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.01
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.81
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.83
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.83
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.91
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.27
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.79
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.63
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.53
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.85
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.34
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Because of this recent single-block expectation, people who wake up briefly in the middle of the night today often worry that they suffer from clinical insomnia.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu [I] nêu khuyến nghị ngủ liền mạch 8 tiếng, câu [II] chỉ ra lịch ngủ một pha (`monophasic`) chỉ là phát minh văn hóa gần đây. Câu cần chèn (`\"In fact, people who wake up briefly in the middle of the night today often worry that they suffer from clinical insomnia.\"`) nói tiếp tâm lý lo lắng ngày nay do định kiến về lịch ngủ một pha ở câu trước, rồi câu sau [III] (`Before the spread of streetlamps...`) đối chiếu về quá khứ khi con người ngủ hai pha → vị t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.27,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Engineers working on these prototypes, (19) ________, must rethink the entire shape of the fuselage because hydrogen takes up roughly four times more volume than conventional jet fuel.",
+      "utterances": [],
+      "options": {
+        "A": "whose designs prioritize both aerodynamic lift and safe fuel storage",
+        "B": "whom designs prioritize both aerodynamic lift and safe fuel storage",
+        "C": "where designs prioritize both aerodynamic lift and safe fuel storage",
+        "D": "that designs prioritize both aerodynamic lift and safe fuel storage"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ sở hữu (`whose + N`)",
+      "explanationVi": "Bổ nghĩa cho `Engineers working on these prototypes` với nghĩa \"những thiết kế của họ ưu tiên cả lực nâng khí động học lẫn lưu trữ nhiên liệu an toàn\" → dùng **whose designs prioritize both aerodynamic lift and safe fuel storage**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "on these prototypes,",
+        "blankSlot": "whose designs prioritize both aerodynamic lift and safe fuel storage",
+        "rightAnchor": ", must rethink",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Mệnh đề quan hệ sở hữu (whose + N)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Rather than relying solely on energy-hungry mechanical cooling, cities that blend reflective materials, shade canopies, and natural ventilation can remain livable even as global summers intensify.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Instead of depending only on power-intensive air conditioning, cities can stay habitable during hotter summers by combining reflective surfaces, greenery, and airflow design.",
+        "B": "Mechanical air conditioning is the only reliable solution for keeping cities habitable when summer temperatures intensify globally.",
+        "C": "Reflective materials and shade canopies consume far more electricity than traditional mechanical cooling systems in tropical cities.",
+        "D": "Cities must ban all mechanical cooling devices before they can install reflective rooftops or natural ventilation corridors."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Rather than relying solely on energy-hungry mechanical cooling` = `Instead of depending only on power-intensive air conditioning`; `blend reflective materials, shade canopies, and natural ventilation` = `combining reflective surfaces, greenery, and airflow design` → khớp 100% với **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Instead of depending only on power-intensive air conditioning, cities can stay habitable during hotter summers by combining reflective surfaces, greenery, and airflow design.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"By dimming artificial screens before bed, respecting natural circadian cues, and releasing panic over occasional midnight awakenings, people can cultivate calmer, healthier nights in an always-on world.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "People should stay awake using dimmed screens at midnight to train their circadian rhythm for an always-on world.",
+        "B": "Reducing screen glare at night, aligning with natural biological clocks, and staying calm if one wakes briefly can foster more restful sleep in modern life.",
+        "C": "Occasional midnight awakenings always indicate that artificial screens have permanently damaged a person's circadian rhythm.",
+        "D": "Modern workers can only achieve healthy sleep by completely removing electricity and artificial lighting from their homes."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`dimming artificial screens before bed` = `Reducing screen glare at night`; `respecting natural circadian cues` = `aligning with natural biological clocks`; `releasing panic over occasional midnight awakenings` = `staying calm if one wakes briefly` → **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Reducing screen glare at night, aligning with natural biological clocks, and staying calm if one wakes briefly can foster more restful sleep in modern life.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As temperatures soar across dense concrete districts, electricity demand for air conditioning spikes and worsens local air quality."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Fortunately, municipal planners are combining reflective \"cool roofs\" with expanded urban tree canopies to absorb less solar radiation."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Many rapidly growing cities now experience nighttime temperatures up to five degrees warmer than surrounding rural farmland."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In addition, restoring small neighborhood wetlands allows natural evaporation to cool surrounding streets without consuming extra power."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Taken together, these practical interventions prove that thoughtful urban design can protect residents from extreme summer heat."
+        }
+      ],
+      "options": {
+        "A": "c-b-a-d-e",
+        "B": "c-a-b-d-e",
+        "C": "a-c-b-d-e",
+        "D": "c-a-d-b-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn giải pháp đô thị",
+      "explanationVi": "(c) Nêu thực trạng thành phố nóng hơn nông thôn về đêm → (a) Nêu hệ quả: nhu cầu điều hòa tăng vọt và chất lượng không khí xấu đi → (b) \"Fortunately...\" đưa giải pháp mái nhà phản quang và tán cây → (d) \"In addition...\" bổ sung giải pháp khôi phục vùng đất ngập nước nhỏ → (e) \"Taken together...\" kết luận. Thứ tự đúng: **c-a-b-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn giải pháp đô thị"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Consequently, aviation engineers are racing to develop liquid-hydrogen propulsion systems that emit only water vapor during flight."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Commercial air travel connects continents rapidly, yet it remains one of the hardest sectors to decarbonize using batteries alone."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "First, storing hydrogen safely requires lightweight cryogenic tanks that keep the fuel chilled to minus 253 degrees Celsius."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Even with these daunting hurdles, successful regional test flights suggest that zero-emission short-haul aviation could arrive within the next two decades."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "However, redesigning aircraft around hydrogen introduces major engineering challenges for both manufacturers and airports."
+        }
+      ],
+      "options": {
+        "A": "b-e-a-c-d",
+        "B": "a-b-e-c-d",
+        "C": "b-a-c-e-d",
+        "D": "b-a-e-c-d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề nêu hàng không khó khử carbon bằng pin → (a) \"Consequently...\" giới thiệu động cơ hydro lỏng chỉ thải hơi nước → (e) \"However...\" chuyển sang các thách thức kỹ thuật lớn → (c) \"First...\" nêu thách thức cụ thể đầu tiên về bình đông lạnh → (d) \"Even with these daunting hurdles...\" kết luận triển vọng trong hai thập kỷ tới. Thứ tự đúng: **b-a-e-c-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → e → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Historical records reveal that pre-industrial people calmly practiced two-part nighttime sleep, which may also have helped ancient groups stay safe.",
+        "B": "Medieval Europeans suffered from severe midnight anxiety because they lacked candlelight and medical manuals.",
+        "C": "Evolutionary biologists proved that waking up around midnight prevented ancestors from entering deep sleep.",
+        "D": "Pre-industrial societies slept only four hours per night because they had to watch for predators until dawn."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 dẫn tư liệu lịch sử cho thấy người thời tiền công nghiệp ngủ hai giấc một cách bình thản, và các nhà sinh học tiến hóa gợi ý điều này có thể mang lại lợi thế sinh tồn giúp nhóm người cảnh giác an toàn → **A**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Historical records reveal that pre-industrial people calmly practiced two-part nighttime sleep, which may also have helped ancient groups stay safe.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Factory owners during the Industrial Revolution prioritized workers' natural circadian rhythms over punctuality.",
+        "B": "Pre-industrial people never experienced deep REM sleep because they woke up around midnight.",
+        "C": "Worrying excessively about a brief midnight awakening can itself make returning to sleep harder than the awakening alone.",
+        "D": "Neuroscientists now advise all high school students to stay awake for two hours every midnight."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 2 cho thấy tổ tiên tỉnh giấc giữa đêm với sự chấp nhận bình thản và dễ dàng ngủ tiếp, còn đoạn 4 khuyên `\"releasing panic over occasional midnight awakenings\"` để có đêm ngủ khỏe mạnh hơn → suy ra chính nỗi lo âu thái quá khi tỉnh giấc ngắn có thể làm việc ngủ lại khó khăn hơn bản thân cơn tỉnh giấc đó (**C**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Worrying excessively about a brief midnight awakening can itself make returning to sleep harder than the awakening alone.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 13 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "benefit",
+      "word": "benefit",
+      "meaningVi": "phúc lợi (nhân viên), lợi ích; hưởng lợi"
+    },
+    {
+      "slug": "appliance",
+      "word": "appliance",
+      "meaningVi": "thiết bị điện (gia dụng, văn phòng)"
+    },
+    {
+      "slug": "attendance",
+      "word": "attendance",
+      "meaningVi": "sự tham dự, số người tham dự"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "bb2dac7f12f7adabf1dcc2ca2f32b899"
+}

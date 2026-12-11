@@ -59,6 +59,7 @@ function getRelatedGrammarLesson(posRaw) {
 export default function VocabWordSeoPage({
   card,
   toeicQuestions = [],
+  thptBridge = null,
   wordFamily = [],
   relatedConfusablePairs = [],
   prevWord,
@@ -148,6 +149,9 @@ export default function VocabWordSeoPage({
             <span style={badgeStyle}>{card.topicNameVi}</span>
             {card.toeicScoreBand && <span style={badgeStyle}>Band {card.toeicScoreBand}</span>}
             {card.cefrLevel && <span style={badgeStyle}>CEFR {card.cefrLevel}</span>}
+            {Array.isArray(card.examTags) && card.examTags.includes("THPT") && (
+              <span style={{ ...badgeStyle, fontWeight: 800 }}>Trọng tâm cả TOEIC &amp; TN THPT</span>
+            )}
             <AiContentBadge label="Ví dụ & tổng hợp tạo bởi AI" compact />
           </div>
 
@@ -328,6 +332,37 @@ export default function VocabWordSeoPage({
                 </span>
               ))}
             </div>
+          </section>
+        )}
+
+        {thptBridge && (thptBridge.thptExampleEn || thptBridge.thptRealExamSentences?.length > 0) && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Ứng dụng "{card.word}" trong Đề Thi Thử Tốt Nghiệp THPT</h2>
+            {thptBridge.thptExampleEn && (
+              <div style={{ padding: "0.85rem 1rem", borderRadius: "12px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", marginBottom: "0.75rem" }}>
+                <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "var(--ds-accent)", marginBottom: "0.2rem" }}>
+                  {thptBridge.thptModuleNameVi}
+                </div>
+                <div style={{ fontWeight: 700, color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                  {thptBridge.thptExampleEn}
+                </div>
+                {thptBridge.thptExampleVi && (
+                  <div style={{ fontSize: "0.88rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                    → {thptBridge.thptExampleVi}
+                  </div>
+                )}
+              </div>
+            )}
+            {(thptBridge.thptRealExamSentences || []).map((st, sIdx) => (
+              <div key={sIdx} style={{ padding: "0.85rem 1rem", borderRadius: "12px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)", marginTop: "0.55rem" }}>
+                <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-text-secondary)", marginBottom: "0.2rem" }}>
+                  Trích câu {st.questionNumber} — {st.examTitle}
+                </div>
+                <div style={{ fontSize: "0.94rem", color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                  {st.sentenceEn}
+                </div>
+              </div>
+            ))}
           </section>
         )}
 

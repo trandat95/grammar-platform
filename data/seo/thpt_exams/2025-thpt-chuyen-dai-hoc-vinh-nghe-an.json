@@ -1,0 +1,797 @@
+{
+  "priorityRank": 62,
+  "seoSlug": "2025-thpt-chuyen-dai-hoc-vinh-nghe-an",
+  "examSlug": "2025_thpt-chuyen-dai-hoc-vinh-nghe-an",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Đại học Vinh - Nghệ An",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Đại học Vinh - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Đại học Vinh - Nghệ An chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "nghe-an",
+  "provinceName": "Nghệ An",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1240,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "What To Do If Your Child Is Unwell",
+    "Family Day And",
+    "Technology",
+    "Ecotourism"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Đại học Vinh - Nghệ An được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1240 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề What To Do If Your Child Is Unwell & Family Day And.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "We offer high-quality programmes for international students all over the world, (1) ________",
+      "utterances": [],
+      "options": {
+        "A": "include",
+        "B": "included",
+        "C": "which includes",
+        "D": "including"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... over the world, [ including ] ...",
+      "explanationVi": "- **A.** include\n- **B.** included\n- **C.** which includes\n- **D.** including Giải thích:\nDICH BAI\nLaunch Your Global Car at the | Khởi Động Sự Nghiệp Toàn Câu Của Ban Tại Dai University of Brickerry!\nHoc Brickerry!\nWe\ninternational students all over the world,\noffer high-quality programmes for\nincluding fast-growing sectors of computer\nscience, engineering, biotechnology and tourism-hospitality. In addition to reasonable annual fees, the institution provi",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.81,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "over the world,",
+        "blankSlot": "including",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "However, some (8) ________ need immediate medical attention.",
+      "utterances": [],
+      "options": {
+        "A": "expressions",
+        "B": "symptoms",
+        "C": "allergies",
+        "D": "treatments"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... However, some [ symptoms ] need immediate medical ...",
+      "explanationVi": "- **A.** expressions\n- **B.** symptoms\n- **C.** allergies\n- **D.** treatments\nKiến thức về từ vựng:\n- **A.** expression /1k spreʃ.en/ (n): biêu cam, sự diễn đạt\n- **B.** symptom /sưn.pa.tam/ (n): triệu chứng\n- **C.** allergy /'œl.a.dz1 (n): di ứng\n- **D.** treatment /'tri:t.mant/ (n): phương pháp điều trị Tạm dịch: However, some symptoms need immediate medical attention. (Tuy nhiên, một số triệu chứng can sự chăm sóc y tế ngay lập tức.)",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.91,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "However, some",
+        "blankSlot": "symptoms",
+        "rightAnchor": "need immediate medical",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "buy a new house.\n(Adapted from Explore New Worlds)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "David",
+          "text": "That’s fantastic! Congratulations! You really deserve it."
+        },
+        {
+          "label": "b",
+          "speaker": "Alessandra",
+          "text": "I guess with my new salary, we can repay our loan more quickly and set aside some to"
+        },
+        {
+          "label": "c",
+          "speaker": "Alessandra",
+          "text": "I have great news! I was given a promotion at work today."
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "a-c-b",
+        "C": "a-b-c",
+        "D": "c-a-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. David: That’s fantastic! Congratulations! You really deserve it.\nb. Alessandra: I guess with my nev/\\sel\n;, we can repay our loan more quickly and set aside some to\nbuy a new house.\nc. Alessandra: I have great news! I was given a promotion at work today.\n- **A.** b-a-c\n- **B.** a-c-b\n(Adapted from Explore New Worlds)\n- **C.** a-b-c\n- **D.** c-a-b",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Viet Nam, as a nation, (19) ________ , with a profound emphasis on the enduring values of family loyalty and harmony.",
+      "utterances": [],
+      "options": {
+        "A": "of which the pride is in preserving its core cultural ideals ultural ideals",
+        "B": "prides itself on preserving 1",
+        "C": "that prides itself on preserving ais",
+        "D": "with pride in preserving its core cultural ideals"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... as a nation, [ prides itself on preserving 1 ] , with a ...",
+      "explanationVi": "- **A.** of which the pride is in preserving its core cultural ideals\n- **B.** prides itself on preserving its core cultural ideals\n- **C.** that prides itself on preserving its core cultural ideals\n- **D.** with pride in preserving its core cultural ideals Ta thay câu đã có chủ ngữ chính ‘Viet Nam’ (Việt Nam) và mệnh đề danh từ ‘with a profound emphasis on the enduring values of family loyalty and harmony’ (với sự nhắn mạnh sâu sắc đến các giá trị lâu đài",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "as a nation,",
+        "blankSlot": "prides itself on preserving 1",
+        "rightAnchor": ", with a",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as one use of digital technology?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Work",
+        "B": "School",
+        "C": "Communication",
+        "D": "Entertainment"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as one use of digital technology?\n- **C.** Communication\n- **D.** Entertainment\n- **A.** Work\n- **B.** School\nDICH BAI\nThese days, digital technology is a major part of everyday life for all of us and we use it for almost everything, from work to school and with\nspending so much time connected to the\nentertainment. Therefore, everyone\nInternet and using digital devices, it’s important that we all understand how to be",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Work",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.81
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.1
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.98
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.65
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.9
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.89
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.39
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.69
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.5
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.62
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.58
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.75
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.7
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.62
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.68
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.5
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.97
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.05
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.61
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Corruption is a significant 0 e to effective ecotourism practices in some developed countries.",
+        "B": "Ecotourism plays a fundame le in educating tourists about environmental conservation.",
+        "C": "A lot of people are keeping their eye on places of natural beauty such as forests or beaches.",
+        "D": "Such industrial activities as logging or mining might cause irreversible damage to natural areas."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Corruption is a significant obstacle to effective ecotourism practices in some developed countries.\n- **B.** Ecotourism plays a fundamental role in educating tourists about environmental conservation.\n- **C.** A lot of people are keeping their eye on places of natural beauty such as forests or beaches.\n- **D.** Such industrial activities as logging or mining might cause irreversible damage t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Such industrial activities as logging or mining might cause irreversible damage to natural areas.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Ecotourism can have unintended negative consequences, such as overcrowding and disruptions to wildlife behavior.",
+        "B": "Many ecotourists are too obsessed with such fragile ecosystems as rare animals and plants in high",
+        "C": "That wild species forcefully steals food from tourists is a major concern for ecotourism destinations in Costa Rica.",
+        "D": "Human beings should minimize the commercialization of ecotourism to protect nature and ensure"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Ecotourism can have unintended negative consequences, such as overcrowding and disruptions to wildlife behavior.\n- **B.** Many ecotourists are too obsessed with such fragile ecosystems as rare animals and plants in high\nseason.\n- **C.** That wild species forcefully steals food from tourists is a major concern for ecotourism destinations in Costa Rica.\n- **D.** Human beings should minimize the com",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Ecotourism can have unintended negative consequences, such as overcrowding and disruptions to wildlife behavior.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Ecotourism has been successful in balancing environmental protection with economic growth, but challenges like overtourism and corruption threaten its sustainability.",
+        "B": "While ecotourism offers economic benefits and environmental education, its potential negative impacts on fragile ecosystems and wildlife require careful management and regulation.",
+        "C": "Costa Rica's ecotourism model, despite challenges like corruption and human-wildlife conflict, demonstrates the potential for sustainable tourism to benefit both nature and local communities.",
+        "D": "Ecotourism, though often praised for its environmental and economic benefits, can have unintended consequences if not carefully managed, as evidenced by the challenges faced in Costa Rica."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Ecotourism has been successful in balancing environmental protection with economic growth, but challenges like overtourism and corruption threaten its sustainability.\n- **B.** While ecotourism offers economic benefits and environmental education, its potential negative\nimpacts on fragile ecosystems and wildlife require careful management and regulation.\n- **C.** Costa Rica's ecotourism m\nespite c",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Ecotourism has been successful in balancing environmental protection with economic growth, but challenges like overtourism and corruption threaten its sustainability.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"this, digital citizens play an important role in making the Internet a safer place for all users.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Digital citizens are mainly responsible for reporting scams to the police.",
+        "B": "Scam report helps digital citizens contribute greatly to online safety.",
+        "C": "The Internet will never be secure unless digital citizens report scams.",
+        "D": "All digital citizens must make the Internet a safer place to report scams."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Digital citizens are mainly responsible for reporting scams to the police.\n- **B.** Scam report helps digital citizens contribute greatly to online safety.\n- **C.** The Internet will never be secure unless digital citizens report scams.\n- **D.** All digital citizens must make the Internet a safer place to report scams.\nCâu hoi nào đưới day dién đạt lại tốt nhất cho câu",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Scam report helps digital citizens contribute greatly to online safety.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 5 does the following sentence best fit?\n\"In this way, the children of future generations can learn respect for nature.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "@)",
+        "B": "q)",
+        "C": "(ID",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 5 does the following sentence best fit?\n\"In this way, the children of future generations can learn respect for nature.\"\n- **A.** @\n- **B.** q)\n- **C.** aI)\n- **D.** (IV)\nCâu sau sẽ phù hợp nhất ở vi trí nào trong đoạn 5?\n“Băng cách này, trẻ em thé hệ tương lai có thé học cách tôn trọng thiên nhiên.\"\nA.@\nB.q)\nc. di)\n- **D.** (IV)\nThong tin:\nWitnessing the beauty of rainforests and rare wildlife at first hand can instill a sense of value t",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 10 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 6? (\"It is easy to be critical of the ecotourism industry.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Finding fault with ecotourism is commonplace.",
+        "B": "Protecting the wildlife is not challenging.",
+        "C": "Criticizing the ecotourism industry is unexpected.",
+        "D": "Staying positive about ecotourism 1s vital."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 6?\n- **A.** Finding fault with ecotourism is commonplace.\n- **B.** Protecting the wildlife is not challenging.\n- **C.** Criticizing the ecotourism industry is unexpected.\n- **D.** Staying positive about ecotourism is vital.\nCâu hỏi nao dưới đây diễn đạt lại tốt nhất cho câu được gạch chân trong đoạn 6?\n- **A.** Tìm lỗi trong du lịch sinh thái là bình thường. > Diễn đạt đúng và đây",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Finding fault with ecotourism is commonplace.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "site’s significance, actively participate in responsible tourism practices and support local communities.\ncauses inappropriate behaviors a ient support for conservation efforts.\n(Adapted from Global Success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, this scenic landscape complex may be adversely affected by mass tourism."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "This kind of tourism can result in environmental degradation, such as pollution of rivers and caves, erosion of trails and disturbance of wildlife."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Trang An (Ninh Binh province), the first site in Vietnam to be recognized by UNESCO as a mixed World Heritage Site, is famous for its outstanding karst landscape and important cultural landmarks."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "To preserve Trang An, it is recommended that Vietnamese people increase their awareness of the"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Another problem might be yo meople's lack of knowledge about the cultural heritage, which"
+        }
+      ],
+      "options": {
+        "A": "c-a-b-e-d",
+        "B": "c-d-a-b-e",
+        "C": "c-e-a-b-d",
+        "D": "c-b-d-e-a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, this scenic landscape complex may be adversely affected by mass tourism.\nb. This kind of tourism can result in environmental degradation, such as pollution of rivers and caves,\nerosion of trails and disturbance of wildlife.\nc. Trang An (Ninh Binh province), the first site in Vietnam to be recognized by UNESCO as a mixed World Heritage Site, is famous for its outstanding karst landscape and important cultural landmarks.\nd. To preserve Trang An, ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → e → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Families can participate in fun games and activities such as scavenger hunts, obstacle courses, and relay races (21) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "encourage their teamwork and bonding",
+        "B": "of which teamwork and bonding are encouraged",
+        "C": "that promote teamwork and bonding",
+        "D": "whose promotion in teamwork and bonding"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... and relay races [ that promote teamwork and bonding ] . ...",
+      "explanationVi": "- **A.** encourage their teamwork and bonding\n- **B.** of which teamwork and bonding are encouraged\n- **C.** that promote teamwork and bonding\n- **D.** whose promotion in teamwork and bonding Ta thay câu đã có chủ ngữ chính ‘families’ (các gia đình) và động từ chính ‘can’ (có thé). Do vậy, ta có thé sử dung mệnh đề quan hệ hoặc rút gọn mệnh đã quan hệ.\nLoại A vi sử dung động từ có chia thi ‘encourage’.\nLoại B vì dùng sai mệnh đề quan hệ.\nLoại D vi mệnh đề ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and relay races",
+        "blankSlot": "that promote teamwork and bonding",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Đại học Vinh - Nghệ An có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "attract",
+      "word": "attract",
+      "meaningVi": "thu hút, hấp dẫn (khách hàng, đầu tư)"
+    },
+    {
+      "slug": "pursue",
+      "word": "pursue",
+      "meaningVi": "theo đuổi"
+    },
+    {
+      "slug": "increase",
+      "word": "increase",
+      "meaningVi": "tăng lên"
+    },
+    {
+      "slug": "supply",
+      "word": "supply",
+      "meaningVi": "nguồn cung, vật tư; cung cấp"
+    },
+    {
+      "slug": "symptom",
+      "word": "symptom",
+      "meaningVi": "triệu chứng (của bệnh), dấu hiệu cảnh báo (của vấn đề)"
+    },
+    {
+      "slug": "alternative",
+      "word": "alternative",
+      "meaningVi": "lựa chọn thay thế; thay thế (y học cổ truyền/thay thế, năng lượng thay thế)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "603109083bd7ff8756c63f65d9398873"
+}

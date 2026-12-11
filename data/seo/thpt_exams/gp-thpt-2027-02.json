@@ -1,0 +1,808 @@
+{
+  "priorityRank": 15,
+  "seoSlug": "gp-thpt-2027-02",
+  "examSlug": "gp-thpt-2027-02",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 02 (Nâng cao 8.0–9.0)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 02 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 02 (Nâng cao 8.0–9.0) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1117,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Nextgen Ai & Career Readiness Bootcamp",
+    "Zero-Waste Campus Initiative: Every Habit Counts",
+    "Preserving Intangible Cultural Heritage In A Globalized World",
+    "Ocean Microplastics And Coastal Communities"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 02 (Nâng cao 8.0–9.0) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1117 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Nextgen Ai & Career Readiness Bootcamp & Zero-Waste Campus Initiative: Every Habit Counts.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Enroll in the NextGen Bootcamp, a six-week program (1) ________ senior high schoolers and first-year university students for emerging digital careers.",
+      "utterances": [],
+      "options": {
+        "A": "prepared",
+        "B": "preparing",
+        "C": "is preparing",
+        "D": "which prepared"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Rút gọn mệnh đề quan hệ chủ động",
+      "explanationVi": "Câu đã có động từ chính \"Enroll\", chỗ trống bổ nghĩa cho \"a six-week program\" mang nghĩa chủ động (chương trình chuẩn bị cho học sinh...) → rút gọn `which prepares` thành hiện tại phân từ **preparing**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.44,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a six-week program",
+        "blankSlot": "preparing",
+        "rightAnchor": "senior high schoolers",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Bring a refillable bottle: Water refill stations have been installed on every floor, eliminating the need to buy (7) ________ disposable plastic bottles from the canteen.",
+      "utterances": [],
+      "options": {
+        "A": "a little",
+        "B": "every",
+        "C": "countless",
+        "D": "much"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Danh từ phía sau là `disposable plastic bottles` (đếm được số nhiều) → chọn **countless** (vô số). `a little` và `much` đi với danh từ không đếm được; `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.3,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "need to buy",
+        "blankSlot": "countless",
+        "rightAnchor": "disposable plastic bottles",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "I'm leaning toward renewable energy engineering, because Vietnam is expanding its wind and solar sectors rapidly."
+        },
+        {
+          "label": "b",
+          "speaker": "Trang",
+          "text": "Have you narrowed down which university major you want to apply for this year, Nam?"
+        },
+        {
+          "label": "c",
+          "speaker": "Trang",
+          "text": "That's a forward-looking choice—there will definitely be strong demand for skilled engineers in that field."
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "a-b-c",
+        "C": "b-c-a",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Trang hỏi Nam đã thu hẹp ngành đại học muốn nộp chưa → (a) Nam trả lời nghiêng về kỹ thuật năng lượng tái tạo → (c) Trang khen đó là lựa chọn có tầm nhìn. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Yet a nation's identity is equally shaped by its intangible heritage—folk songs, oral epics, seasonal rituals, and traditional craftsmanship (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "that have been transmitted across generations through lived practice",
+        "B": "transmitting across generations through lived practice",
+        "C": "which transmitted across generations through lived practice",
+        "D": "having transmitted across generations through lived practice"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ bị động",
+      "explanationVi": "Bổ nghĩa cho chuỗi danh từ `folk songs, oral epics, seasonal rituals, and traditional craftsmanship` mang nghĩa bị động (đã được truyền lại qua nhiều thế hệ) → dùng mệnh đề quan hệ bị động **that have been transmitted across generations through lived practice**. B, C, D đều dùng dạng chủ động (sai nghĩa).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.92,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and traditional craftsmanship",
+        "blankSlot": "that have been transmitted across generations through lived practice",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a source of secondary microplastics?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "discarded fishing nets",
+        "B": "beverage bottles",
+        "C": "synthetic textiles",
+        "D": "industrial abrasives"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 phân biệt rõ: `industrial abrasives` thuộc nhóm **primary microplastics** (vi nhựa nguyên sinh), KHÔNG phải secondary microplastics (A, B, C đều thuộc secondary).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "industrial abrasives",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.21
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.61
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.05
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.3
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.2
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.1
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.47
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.51
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.67
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.5
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.57
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.92
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.6
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.66
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.29
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.61
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.04
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.67
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.44
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.62
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.14
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.47
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.01
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.64
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.87
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.38
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.94
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.4
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.33
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In recent years, however, a growing coalition of companies and policymakers has begun piloting a shorter workweek without reducing salaries.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn giới thiệu việc nhiều công ty bắt đầu thí điểm tuần làm việc ngắn hơn không giảm lương (`piloting a shorter workweek without reducing salaries`) — đây chính là cầu nối trực tiếp dẫn sang câu sau giải thích chi tiết mô hình `\"100-80-100\"` tại vị trí **[III]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "By blending traditional pentatonic melodies with contemporary acoustic arrangements and sharing short documentaries online, (21) ________.",
+      "utterances": [],
+      "options": {
+        "A": "ancient folk songs are listened to by teenagers across the country",
+        "B": "social media algorithms automatically promote traditional crafts",
+        "C": "these creators have introduced ancestral art forms to millions of young listeners",
+        "D": "rural communities have abandoned their historical festivals"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)",
+      "explanationVi": "Chủ thể thực hiện hành động `blending traditional pentatonic melodies... and sharing short documentaries online` phải là **these creators** (những nhà sáng tạo trẻ này) → chọn **C**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "short documentaries online,",
+        "blankSlot": "these creators have introduced ancestral art forms to millions of young listeners",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề phân từ đồng chủ ngữ (By + V-ing, S + V)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 2 (\"Declining shellfish quality and growing consumer anxiety can depress seafood prices, squeezing the incomes of fishing households that contributed very little to global plastic production.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Fishing households produce most of the world's marine plastics, which explains why shellfish prices have fallen sharply.",
+        "B": "Lower shellfish quality and buyer concerns can push seafood prices down, hurting the earnings of fishing families who played a minimal role in creating global plastic waste.",
+        "C": "Consumer anxiety about seafood has encouraged fishing communities to switch away from aquaculture toward plastic recycling.",
+        "D": "High seafood prices have protected coastal fishing families from the financial impacts of ocean pollution."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`depress seafood prices` = `push seafood prices down`; `squeezing the incomes of fishing households that contributed very little...` = `hurting the earnings of fishing families who played a minimal role in creating global plastic waste` → **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Lower shellfish quality and buyer concerns can push seafood prices down, hurting the earnings of fishing families who played a minimal role in creating global plastic waste.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Younger generations often move to major cities in pursuit of modern careers, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "which leaves master artisans with few local successors to train",
+        "B": "that leaves master artisans with few local successors to train",
+        "C": "left master artisans with few local successors to train",
+        "D": "who leaves master artisans with few local successors to train"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng đại từ quan hệ **which** để thay thế cho cả sự việc \"thế hệ trẻ chuyển lên thành phố lớn tìm việc\" (khiến nghệ nhân còn rất ít người kế cận). Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "of modern careers,",
+        "blankSlot": "which leaves master artisans with few local successors to train",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Yet without careful oversight, citizen-science data can suffer from inconsistent measurement methods or regional sampling gaps."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Smartphone apps now allow ordinary volunteers to photograph rare birds, log air-quality readings, and map invasive plant species in real time."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "By pooling millions of observations from everyday people, ecologists can track seasonal migrations on a scale no single university lab could afford alone."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "To solve this, leading platforms pair volunteer submissions with automated image verification and review by professional biologists."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "As a result, community-powered research has matured into a credible pillar of modern conservation science."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "c-b-a-d-e",
+        "C": "b-c-d-a-e",
+        "D": "b-c-a-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn khoa học",
+      "explanationVi": "(b) Giới thiệu ứng dụng giúp tình nguyện viên ghi nhận dữ liệu tự nhiên → (c) Lợi ích khi gộp hàng triệu quan sát → (a) \"Yet...\" nêu hạn chế thiếu đồng nhất dữ liệu → (d) \"To solve this...\" giải pháp kết hợp AI và chuyên gia thẩm định → (e) \"As a result...\" kết luận khoa học công dân đã trở nên đáng tin cậy. Thứ tự đúng: **b-c-a-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a → d → e",
+        "rightAnchor": "Chốt ý (e): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn khoa học"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "International trials of the four-day week showed steady revenue and higher employee wellbeing, driven mainly by smarter workflows rather than rushed overwork.",
+        "B": "Employees in the United Kingdom and Iceland worked twice as fast on Mondays so they could avoid attending software training.",
+        "C": "Marketing agencies suffered sharp revenue losses during the four-day workweek trials because of reduced staff attendance.",
+        "D": "Eliminating email communication completely is the only way companies can reduce sick leave."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 tổng kết các thử nghiệm ở Anh, Iceland, New Zealand cho thấy doanh thu ổn định, phúc lợi nhân viên tăng, và thành quả đến từ tinh gọn quy trình (bỏ họp thừa, bảo vệ giờ làm sâu) chứ không phải nhồi việc → **A**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "International trials of the four-day week showed steady revenue and higher employee wellbeing, driven mainly by smarter workflows rather than rushed overwork.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A single rigid national law forcing every sector into an identical four-day schedule would create uneven financial burdens across industries.",
+        "B": "Software studios and hospitals face identical operational constraints when scheduling staff hours.",
+        "C": "Staff turnover increased in New Zealand after firms adopted the \"100-80-100\" model.",
+        "D": "Automation has made it impossible for workers to experience burnout in modern economies."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3–4 phân tích ngành tri thức áp dụng rất tốt trong khi ngành theo ca gặp áp lực chi phí nhân sự nặng nề, và các nhà phân tích dự báo các điều chỉnh linh hoạt thay vì mệnh lệnh cứng nhắc toàn quốc (`blanket nationwide mandate`) → suy ra một đạo luật cứng nhắc áp chung mọi ngành sẽ tạo gánh nặng tài chính không đồng đều (**A**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "A single rigid national law forcing every sector into an identical four-day schedule would create uneven financial burdens across industries.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Specifically, when residents walk or cycle to neighborhood shops, they spend more frequently at local businesses than drivers who merely pass through."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Designing walkable streets brings measurable economic benefits alongside clearer air and lower traffic noise."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In addition, vibrant pedestrian plazas attract outdoor cafes and cultural events that boost property values across the surrounding district."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Therefore, municipal leaders who reclaim road lanes for sidewalks often discover that retail revenue rises rather than falls."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "For decades, however, many city merchants feared that reducing curbside parking would drive loyal customers away."
+        }
+      ],
+      "options": {
+        "A": "b-e-a-c-d",
+        "B": "e-b-a-c-d",
+        "C": "b-a-c-e-d",
+        "D": "b-e-c-a-d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề khẳng định phố đi bộ mang lại lợi ích kinh tế → (e) \"For decades, however...\" nêu nỗi lo cũ của tiểu thương → (a) \"Specifically...\" chứng minh người đi bộ chi tiêu thường xuyên hơn → (c) \"In addition...\" bổ sung lợi ích quảng trường đi bộ → (d) \"Therefore...\" kết luận doanh thu bán lẻ tăng lên. Thứ tự đúng: **b-e-a-c-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → c → d",
+        "rightAnchor": "Chốt ý (d): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 02 (Nâng cao 8.0–9.0) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "deal-with",
+      "word": "deal with",
+      "meaningVi": "xử lý, giải quyết, đối phó với"
+    },
+    {
+      "slug": "revitalize",
+      "word": "revitalize",
+      "meaningVi": "làm hồi sinh, cải tạo, đổi mới"
+    },
+    {
+      "slug": "budget",
+      "word": "budget",
+      "meaningVi": "ngân sách; lập ngân sách, phân bổ chi tiêu"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "e425632717642f77d8eed4a721774dbf"
+}

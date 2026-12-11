@@ -1,0 +1,794 @@
+{
+  "priorityRank": 7,
+  "seoSlug": "2026-so-gd-bac-ninh",
+  "examSlug": "2026_so-gd-bac-ninh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2026 Sở GD Bắc Ninh (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1174,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Forecasters Warn Of Tornadoes In Us In Coming Days",
+    "The Rise Of Diy Healthcare"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 12,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1174 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Forecasters Warn Of Tornadoes In Us In Coming Days & The Rise Of Diy Healthcare.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "This year, our focus has been \"Wellness for All\", (1) ________ means we have aimed to provide valuable resources and services to every member of our community.",
+      "utterances": [],
+      "options": {
+        "A": "who",
+        "B": "which",
+        "C": "whom",
+        "D": "that"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... \"Wellness for All\", [ which ] means we have ...",
+      "explanationVi": "- Ta cần một đại từ quan hệ chỉ vật để thay thế cho mệnh đề ‘our focus has been \"Wellness for All\"’ và làm chủ ngữ của mệnh đề quan hệ → which\n+ Loại A vì ‘who’ dùng cho người\n+ Loại C vì ‘whom’ dùng cho người và làm tân ngữ\n+ Loại D vì ‘that’ không đứng sau dấu phẩy",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 6.76,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "\"Wellness for All\",",
+        "blankSlot": "which",
+        "rightAnchor": "means we have",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Alex",
+          "text": "No, it uses special light and water. Do you want one for your birthday?"
+        },
+        {
+          "label": "b",
+          "speaker": "Alex",
+          "text": "Look! My plant cube grew tomatoes in just one day!"
+        },
+        {
+          "label": "c",
+          "speaker": "Mia",
+          "text": "Wow! How does it work? Is it magic?"
+        }
+      ],
+      "options": {
+        "A": "c – a – b",
+        "B": "b – c – a",
+        "C": "c – b – a",
+        "D": "a – b – c"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.01,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a",
+        "rightAnchor": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Nomophobia, a term meaning \"no-mobile-phone phobia,\" has become a widely recognized term for (18) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "the pervasive sense of anxiety people experience when they are separated from their smartphones",
+        "B": "being separated from their smartphones enables people to avoid the pervasive sense of anxiety",
+        "C": "the smartphone, separated from its pervasive people, experienced a sense of anxiety",
+        "D": "the pervasive sense of anxiety means being separated from their smartphones"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... recognized term for [ the pervasive sense of anxiety people experience when they are separated from their smartphones ] . ...",
+      "explanationVi": "- Ta cần một cụm danh từ có ngữ nghĩa phù hợp để\n- **A.** cảm giác lo lắng bao trùm mà mọi người trải nghiệm khi họ bị tách rời khỏi điện thoại thông minh của mình\n→ Đúng, ngữ nghĩa phù hợp\n- **B.** việc bị tách rời khỏi điện thoại thông minh giúp mọi người tránh được cảm giác lo lắng lan tỏa\n→ Sai về ngữ nghĩa (‘nỗi sợ không có điện thoại di động’ đề cập đến cảm giác lo lắng khi bị tách rời khỏi điện thoại, không phải tránh được cảm giác lo lắng)\n- **C.**",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.42,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "recognized term for",
+        "blankSlot": "the pervasive sense of anxiety people experience when they are separated from their smartphones",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a detail of the severe weather events?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The number of tornadoes that occurred in Missouri on Friday",
+        "B": "The specific time frame when the tornado risk was expected to be highest",
+        "C": "The duration for which power cuts were expected to last",
+        "D": "Some of the states where the tornado risk was projected to continue"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tìm thông tin không có trong đoạn",
+      "explanationVi": "Điều nào sau đây KHÔNG được đề cập trong đoạn 1 như một chi tiết về các hiện tượng thời tiết khắc nghiệt?\n- **A.** Số lượng lốc xoáy xảy ra ở Missouri vào thứ Sáu\n- **B.** Khung thời gian cụ thể khi nguy cơ lốc xoáy được dự báo là cao nhất\n- **C.** Thời gian dự kiến ​​mất điện kéo dài\n- **D.** Một số tiểu bang nơi nguy cơ lốc xoáy được dự báo sẽ tiếp tục xảy ra\n→ A được đề cập\n+ Accuweather predicted the storm risk to peak from Saturday afternoon to Saturd",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "The duration for which power cuts were expected to last",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tìm thông tin không có trong đoạn"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "DETAIL_FACT",
+      "stem": "According to the passage, a reason why healthcare is becoming a more \"do-it-yourself\" endeavor for patients is _______ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "the decreasing complexity of medical conditions.",
+        "B": "a rise in the number of available medical specialists.",
+        "C": "the convenience and accessibility of online health platforms.",
+        "D": "challenges like a scarcity of doctors and longer appointment waits."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu thông tin chi tiết",
+      "explanationVi": "Theo bài đọc, lý do khiến việc chăm sóc sức khỏe ngày càng trở thành một nỗ lực “tự làm” hơn đối với bệnh nhân là ______.\n- **A.** sự phức tạp ngày càng giảm của tình trạng y tế.\n- **B.** sự gia tăng trong số lượng các chuyên gia y tế có sẵn.\n- **C.** sự tiện lợi và khả năng tiếp cận của các nền tảng y tế trực tuyến.\n- **D.** những thách thức như sự khan hiếm bác sĩ và thời gian chờ đợi cuộc hẹn lâu hơn.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.22,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "challenges like a scarcity of doctors and longer appointment waits.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu thông tin chi tiết"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.76
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.18
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.37
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.22
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.26
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.91
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.54
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.54
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.01
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.47
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.6
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.24
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.83
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.42
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.62
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.61
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.54
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.74
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.71
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.15
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.66
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.63
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.2
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.05
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.2
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.8
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.3
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.63
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.37
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.79
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.56
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 1?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Patients are increasingly self-managing their healthcare due to doctor shortages and chronic diseases, with technology assisting this.",
+        "B": "The healthcare system is failing due to a lack of doctors, long wait times, and an increase in chronic illnesses among adults.",
+        "C": "AI and new technologies are the primary drivers enabling patients to take a more active role in managing their own health.",
+        "D": "Patients prefer to manage their own healthcare and find medical information, as it is more convenient and efficient for them."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Điều nào sau đây tóm tắt tốt nhất đoạn 1?\n- **A.** Bệnh nhân ngày càng tự quản lý việc chăm sóc sức khỏe của mình do sự thiếu hụt bác sĩ và các bệnh mãn tính, với công nghệ hỗ trợ việc này. => Tóm tắt tốt nhất ý chính của đoạn 1.\n- **B.** Hệ thống chăm sóc sức khỏe đang thất bại do thiếu bác sĩ, thời gian chờ đợi lâu và sự gia tăng các bệnh mãn tính ở người lớn. => Sai vì ‘is failing’ không được đề cập trong đoạn 1.\n- **C.** AI và các công nghệ mới là động",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính Đoạn 1",
+        "blankSlot": "Patients are increasingly self-managing their healthcare due to doctor shortages and chronic diseases, with technology assisting this.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in the passage does the following sentence best fit?\n“This shift empowers individuals with greater agency over their well-being, but also places more responsibility on them.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất ở đâu trong bài đọc?\nSự thay đổi này trao quyền cho các cá nhân có quyền tự chủ lớn hơn đối với tình trạng khoẻ mạnh và hạnh phúc của họ, nhưng cũng đặt ra nhiều trách nhiệm hơn cho họ.\n- **A.** (I)\n- **B.** (II)\n- **C.** (III)\n- **D.** (IV)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The shift towards DIY healthcare is solely driven by technological advancements.",
+        "B": "While beneficial, patient-led healthcare also presents potential challenges and risks.",
+        "C": "Doctors universally approve of patients taking full control of their own medical care.",
+        "D": "All at-home diagnostic tests are completely reliable and free from any data privacy issues."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Suy luận",
+      "explanationVi": "Điều nào sau đây có thể được suy ra từ bài đọc?\n- **A.** Sự chuyển đổi sang xu hướng tự chăm sóc sức khoẻ chỉ được thúc đẩy bởi những tiến bộ công nghệ.\n- **B.** Mặc dù mang lại lợi ích, việc chăm sóc sức khỏe do bệnh nhân tự dẫn dắt cũng đặt ra những thách thức và rủi ro tiềm ẩn.\n- **C.** Các bác sĩ trên toàn thế giới đều tán thành việc bệnh nhân được toàn quyền kiểm soát việc chăm sóc y tế của chính họ.\n- **D.** Tất cả các xét nghiệm chẩn đoán tại nhà đề",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "While beneficial, patient-led healthcare also presents potential challenges and risks.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The National Guard is currently engaged and actively involved due to the proclamation.",
+        "B": "Following the proclamation, the National Guard is ready for potential mobilization if necessary.",
+        "C": "The proclamation ensures the National Guard is prepared to issue a statewide warning.",
+        "D": "The National Guard's activation has been confirmed by the official proclamation."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 3 một cách chính xác nhất?\n- **A.** Lực lượng Vệ binh Quốc gia hiện đang được huy động và tham gia tích cực do tuyên bố này.\n→ Sai ở ‘currently engaged and actively involved’ (hiện đang được huy động và tham gia tích cực) (theo câu gốc, Lực lượng có thể được huy động, không phải đang tham gia)\n- **B.** Sau tuyên bố, Lực lượng Vệ binh Quốc gia đã sẵn sàng cho việc huy động có thể xảy ra nếu cần thiế",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Following the proclamation, the National Guard is ready for potential mobilization if necessary.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "It can be the sudden panic that arises when you pat your pocket and find it empty, (20) ________ , or the reluctance to ever let the battery run low.",
+      "utterances": [],
+      "options": {
+        "A": "checking for notifications constantly a pervasive habit in the digital age",
+        "B": "the digital age and its profound impact on human behavior",
+        "C": "the compulsive need to check for notifications every few minutes",
+        "D": "notifications on smartphones, beeping and buzzing all the time"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... find it empty, [ the compulsive need to check for notifications every few minutes ] , or the ...",
+      "explanationVi": "- Ta cần một cụm danh từ có ngữ nghĩa phù hợp để liên kết với những cụm danh từ còn lại trong câu nhằm mô tả những triệu chứng của nomophobia, ta xét từng lựa chọn:\n- **A.** việc liên tục kiểm tra thông báo một thói quen phổ biến trong thời đại kỹ thuật số\n→ Sai về cấu trúc vì thiếu sự liên kết giữa cụm danh động từ ‘checking for notifications constantly’ và cụm danh từ ‘a pervasive habit in the digital age’\n- **B.** thời đại kỹ thuật số và tác động sâu sắ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "find it empty,",
+        "blankSlot": "the compulsive need to check for notifications every few minutes",
+        "rightAnchor": ", or the",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\nIn the future, primary-care doctors could act more as expert consultants rather than paternalistic bosses to patients. (\"In the future, primary-care doctors could act more as expert consultants rather than paternalistic bosses to patients.”, said Dr.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "In the future, patients will likely take on the primary responsibility for their own healthcare decisions, with minimal interference from primary-care doctors",
+        "B": "Future primary doctors will serve as knowledgeable guides, controlling patients instead of directing their healthcare process.",
+        "C": "Future primary-care doctors might guide patients like knowledgeable advisors, instead of making all decisions for them.",
+        "D": "In the future, primary-care doctors will likely maintain their traditional role as authoritative figures, directing all aspects of patient care."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn giải tốt nhất câu được gạch chân ở đoạn 3?\n- **A.** Trong tương lai, bệnh nhân có thể sẽ đảm nhận trách nhiệm chính về các quyết định chăm sóc sức khỏe của chính mình với sự can thiệp tối thiểu từ các bác sĩ chăm sóc ban đầu. => Sai vì câu gốc nói bác sĩ vẫn đóng vai trò là ‘expert consultants’, không phải là ‘minimal interference’.\n- **B.** Các bác sĩ chính trong tương lai sẽ đóng vai trò là người hướng dẫn có\n- **C.** Các bác sĩ chăm",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Future primary-care doctors might guide patients like knowledgeable advisors, instead of making all decisions for them.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "A student may begin skipping classes after observing peers do the same, driven not by personal desire but by fear of exclusion."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Peer pressure exerts a powerful influence on individual choices through unspoken expectations and group dynamics."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Gradually, the repeated need to conform can weaken personal boundaries and blur the line between independent thought and social influence."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Strong internal values and a supportive environment remain essential for resisting such pressures and maintaining authentic decision-making."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "This behavioral shift often stems from an internal conflict between belonging and integrity, creating emotional stress and self-doubt."
+        }
+      ],
+      "options": {
+        "A": "b – e – d – c – a",
+        "B": "b – d – a – c – e",
+        "C": "b – c – e – a – d",
+        "D": "b – a – e – c – d"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → e → c → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The rise of DIY healthcare, driven by doctor shortages and technology, offers benefits like better outcomes but also presents risks.",
+        "B": "New technologies are transforming healthcare, enabling patients to self-diagnose and manage chronic diseases with ease and safety.",
+        "C": "Dr. Tom Delbanco believes that patients should take full control of their healthcare, despite minor reliability and privacy concerns.",
+        "D": "Healthcare is moving towards a patient-centric model where doctors will primarily serve as consultants, and sometimes decision-makers."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Điều nào sau đây tóm tắt tốt nhất bài đọc?\n- **A.** Sự trỗi dậy của xu hướng tự chăm sóc sức khỏe, được thúc đẩy bởi tình trạng thiếu hụt bác sĩ và công nghệ, mang lại những lợi ích như kết quả tốt hơn nhưng cũng đặt ra những rủi ro. => Đúng vì tóm tắt tốt nhất ý chính của bài đọc.\n- **B.** Các công nghệ mới đang làm thay đổi ngành y tế, cho phép bệnh nhân tự chẩn đoán và quản lý các bệnh mãn tính với sự dễ dàng và an toàn. => Sai vì chỉ tập trung vào khía",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The rise of DIY healthcare, driven by doctor shortages and technology, offers benefits like better outcomes but also presents risks.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (12 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "adopt",
+      "word": "adopt",
+      "meaningVi": "áp dụng, thông qua"
+    },
+    {
+      "slug": "assessment",
+      "word": "assessment",
+      "meaningVi": "sự đánh giá, thẩm định"
+    },
+    {
+      "slug": "authentic",
+      "word": "authentic",
+      "meaningVi": "đích thực, nguyên bản, thật (không phải đồ giả)"
+    },
+    {
+      "slug": "conform",
+      "word": "conform",
+      "meaningVi": "tuân theo, phù hợp với (tiêu chuẩn, quy chuẩn - đi với to/with)"
+    },
+    {
+      "slug": "disruption",
+      "word": "disruption",
+      "meaningVi": "sự gián đoạn, sự xáo trộn"
+    },
+    {
+      "slug": "knowledgeable",
+      "word": "knowledgeable",
+      "meaningVi": "am hiểu, hiểu biết"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "be95a7d35ac8e75483e3788e25f076f5"
+}

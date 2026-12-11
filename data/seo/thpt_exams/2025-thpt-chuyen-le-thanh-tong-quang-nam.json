@@ -1,0 +1,770 @@
+{
+  "priorityRank": 64,
+  "seoSlug": "2025-thpt-chuyen-le-thanh-tong-quang-nam",
+  "examSlug": "2025_thpt-chuyen-le-thanh-tong-quang-nam",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Lê Thánh Tông - Quảng Nam",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Lê Thánh Tông - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Lê Thánh Tông - Quảng Nam chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "quang-nam",
+  "provinceName": "Quảng Nam",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1142,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "City Life Or Countryside?",
+    "4D Cinemas",
+    "Peer Pressure Among Students",
+    "Green Living"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 11,
+    "ADV_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Lê Thánh Tông - Quảng Nam được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1142 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề City Life Or Countryside? & 4D Cinemas.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Some people love the fast pace and convenience of city life, while others find it too (1) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "stressful",
+        "B": "stressed",
+        "C": "stressing",
+        "D": "stress"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... find it too [ stressful ] . ...",
+      "explanationVi": "- **A.** stressful\n- **B.** stressed\n- **C.** stressing\n- **D.** stress Giải thích:\nDICH BAI:\nCITY LIFE OR COUNTRYSIDE? CUOC SONG THANH PHO HAY NONG\nTHON?\nPeople often wonder if it's better to live in the city or the countryside. Some people love the fast pace and convenience of city life, while others find it too stressful. City dwellers enjoy access to a variety of restaurants, shops, and entertainment venues. However, living in the city comes with chall",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.24,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "find it too",
+        "blankSlot": "stressful",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Are you tired of the same old recipes and (7) ________ other ways to spice up your meals?",
+      "utterances": [],
+      "options": {
+        "A": "looking for",
+        "B": "turning down",
+        "C": "making up",
+        "D": "taking over"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... old recipes and [ looking for ] other ways to ...",
+      "explanationVi": "- **A.** looking for\n- **B.** turning down\n- **C.** making up\n- **D.** taking over\nDICH BAI:\nDiscover Your Culinary Passion with Our\nOnline Cooking Course!\nAre you tired of the same old recipes and looking for other ways to spice up your meals?\nJoin our online cooking course, where you'll learn to create delicious dishes using a variety of ingredients. Each lesson is designed to give you\npractical skills that will transform your cooking.\nInstead of relying",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.2,
+      "sentenceXray": {
+        "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+        "leftAnchor": "old recipes and",
+        "blankSlot": "looking for",
+        "rightAnchor": "other ways to",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "Yes, Mai and I did. The fair was great, and we got a lot of useful information."
+        },
+        {
+          "label": "b",
+          "speaker": "Ms Hoa",
+          "text": "I'm glad to hear that both of you attended the fair."
+        },
+        {
+          "label": "c",
+          "speaker": "Ms Hoa",
+          "text": "Good morning, class. There was an education fair last weekend. Did anyone go?"
+        }
+      ],
+      "options": {
+        "A": "b-a-c",
+        "B": "c-a-b",
+        "C": "a-c-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Nam: Yes, Mai and I did. The fair was great, and\nwe got a lot of useful information.\nb. Ms Hoa: I'm glad to hear that both of you attended the fair.\nc. Ms Hoa: Good morning, class. There was an education fair last weekend. Did anyone go?\n- **A.** b-a-c\n- **B.** c-a-b\n- **C.** a-c-b\n- **D.** b-c-a\nDICH BAI:\nMs Hoa: Good morning, class. There was an\neducation fair last weekend. Did anyone go?\nNam: Yes, Mai and I did. The fair was great, and\nwe got a lot o",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a strategy to help teenagers resist\nnegative peer pressure?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Building self-confidence",
+        "B": "Encouraging critical thinking",
+        "C": "Forcing teenagers to follow rules",
+        "D": "Fostering open relationships"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a strategy to help teenagers resist\nnegative peer pressure?\n- **A.** Building self-confidence\n- **B.** Encouraging critical thinking\n- **C.** Forcing teenagers to follow rules\n- **D.** Fostering open relationships\nDICH BAI:\nPeer pressure can be particularly prevalent among teenagers, who are at a vulnerable stage of development and seeking their identity. It is a powerful force that can significantly impact the th",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Forcing teenagers to follow rules",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nGreen living practices are gaining popularity as people become more aware of environmental issues.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nGreen living practices are gaining popularity as people become more aware of environmental\nissues.\n- **A.** (I)\n- **B.** (11) ________ c. (I) D. (IV)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.24
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.21
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.84
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.2
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.89
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.2
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.21
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.9
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.96
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.81
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.56
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.91
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.67
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.04
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.98
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.05
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.27
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.76
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.33
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.53
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.78
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.52
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.99
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.9
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.46
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.6
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.39
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.73
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.28
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.91
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.57
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 3,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "even argue that the countryside encourages a healthier lifestyle, (3) ________ and outdoor activities as part of daily life.",
+      "utterances": [],
+      "options": {
+        "A": "food healthy organic",
+        "B": "healthy organic food",
+        "C": "organic healthy food",
+        "D": "food organic healthy"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... a healthier lifestyle, [ healthy organic food ] and outdoor activities ...",
+      "explanationVi": "- **A.** food healthy organic\n- **B.** healthy organic food\n- **C.** organic healthy food\n- **D.** food organic healthy Trật tự từ:\norganic food (np): thực pham hữu cơ\nhealthy (adj): lành mạnh\nTa dùng tính từ ‘healthy’ đề bô nghĩa cho cụm danh từ ‘organic food’.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.84,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a healthier lifestyle,",
+        "blankSlot": "healthy organic food",
+        "rightAnchor": "and outdoor activities",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living involves small steps, such as using public transportation and switching to",
+        "B": "The main focus of green living igo increase individual energy consumption by switching to",
+        "C": "Green living requires individuals to only use eco-friendly items, such as reusable shopping",
+        "D": "The main goal of green living is to decrease pollution and the use of natural resources by making environmentally conscious choices."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 4?\n- **A.** Green living involves small steps, such as using public transportation and switching to\nreusable items, to help conserve resources.\n- **B.** The main focus of green living is to increase individual energy consumption by switching to\nenergy-efficient products.\n- **C.** Green living requires individuals to only use eco-friendly items, such as reusable shopping\nbags.\n- **D.** The main goal of green ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "The main goal of green living is to decrease pollution and the use of natural resources by making environmentally conscious choices.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Sustainable agriculture practices reduce the need for chemical pesticides and fertilizers, which can harm both the soil and water sources.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Sustainable farming practices increase the use of harmful chemicals.",
+        "B": "Sustainable farming practices avoid harmful chemicals that can pollute the environment.",
+        "C": "The use of chemical fertilizers is encouraged in sustainable agriculture.",
+        "D": "Chemical pesticides help improve the soil and water sources."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Sustainable farming practices increase the use of harmful chemicals.\n- **B.** Sustainable farming practices avoid harmful chemicals that can pollute the environment.\n- **C.** The use of chemical fertilizers is encouraged in sustainable agriculture.\n- **D.** Chemical pesticides help improve the soil and water sources.\nCâu nào sau đây diễn giải tốt nhất câu được gạch châ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Sustainable farming practices avoid harmful chemicals that can pollute the environment.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living only requires minimal effort and does not significantly affect daily routines.",
+        "B": "Energy conservation is crucial in reducing global energy consumption and carbon emissions.",
+        "C": "Single-use plastics are essential for sustainability.",
+        "D": "Organic produce and sustainable products are irrelevant to green living."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Green living only requires minimal effort and does not significantly affect daily routines.\n- **B.** Energy conservation is crucial in reducing global energy consumption and carbon emissions.\n- **C.** Single-use plastics are essential for sustainability.\n- **D.** Organic produce and sustainable products are irrelevant to green living.\nCó thé suy ra điều nào sau đây từ đoạn van?\n- **A.** Sống",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Energy conservation is crucial in reducing global energy consumption and carbon emissions.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green living only focuses on recycling and reducing waste, without considering other",
+        "B": "Sustainable living encourages practices such as waste reduction, energy conservation, and",
+        "C": "Green living mainly involves using eco-friendly products from large corporations.",
+        "D": "Sustainable living requires no effort and provides minor benefits to the environment."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Green living only focuses on recycling and reducing waste, without considering other practices.\n- **B.** Sustainable living encourages practices such as waste reduction, energy conservation, and\nconscious consumption to protect the environment.\n- **C.** Green living mainly involves using eco-friendly products from large corporations.\n- **D.** Sustainable living requires no effort and provides min",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Sustainable living encourages practices such as waste reduction, energy conservation, and",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"Teenagers may feel compelled to adopt certain behaviors, preferences.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Teenagers are pressured by their peers to reject certain behaviors and preferences.",
+        "B": "Teenagers might choose behaviors and attitudes that help them avoid being excluded from a group.",
+        "C": "Teenagers feel comfortable adopting their own personal preferences without pressure from peers.",
+        "D": "Teenagers feel free to ignore social expectations in favor of their personal interests."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Teenagers are pressured by their peers to reject certain behaviors and preferences.\n- **B.** Teenagers might choose sors and attitudes that help them avoid being excluded from a\ngroup.\n- **C.** Teenagers feel comfortable adopting their own personal preferences without pressure from peers.\n- **D.** Teenagers feel free to ignore social expectations in favor of their pers",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Teenagers might choose behaviors and attitudes that help them avoid being excluded from a group.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The countryside, on the other hand, offers a slower lifestyle, ideal for those (2) ________",
+      "utterances": [],
+      "options": {
+        "A": "preferring",
+        "B": "who prefers",
+        "C": "preferred",
+        "D": "to prefer"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... ideal for those [ preferring ] ...",
+      "explanationVi": "- **A.** preferring\n- **B.** who prefers\n- **C.** preferred\n- **D.** to prefer Rút gọn mệnh đề quan hệ:\nTa rút gọn mệnh đề quan hệ ‘who prefer’ bang cách lược bỏ đại từ quan hệ ‘who’ và động từ ‘prefer’ ta chuyền sang dạng V-ing ‘preferring’.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.21,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "ideal for those",
+        "blankSlot": "preferring",
+        "rightAnchor": "",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 4,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Choosing where to live is a personal decision and depends largely (4) ________ one's lifestyle",
+      "utterances": [],
+      "options": {
+        "A": "on",
+        "B": "in",
+        "C": "to",
+        "D": "with"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... and depends largely [ on ] one's lifestyle ...",
+      "explanationVi": "- **A.** on\n- **B.** in\n- **C.** to\n- **D.** with\nKiến thức về giới từ:\nđepend on: phụ thuộc vào\nTam dịch:\nChoosing where to live is a personal decision and depends largely on one's lifestyle preferences.\n(Việc chọn nơi sống là một quyết định cá nhân và phụ thuộc chủ yếu vào sở thích lối sống của mỗi\nTIEƯỜI.)",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.2,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "and depends largely",
+        "blankSlot": "on",
+        "rightAnchor": "one's lifestyle",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Lê Thánh Tông - Quảng Nam có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (11 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 24
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "feature",
+      "word": "feature",
+      "meaningVi": "tính năng, đặc điểm nổi bật; có trang bị tính năng"
+    },
+    {
+      "slug": "quality",
+      "word": "quality",
+      "meaningVi": "chất lượng; có chất lượng cao"
+    },
+    {
+      "slug": "resource",
+      "word": "resource",
+      "meaningVi": "nguồn lực, tài nguyên, vốn liếng (thường dùng số nhiều)"
+    },
+    {
+      "slug": "memorable",
+      "word": "memorable",
+      "meaningVi": "đáng nhớ"
+    },
+    {
+      "slug": "dependable",
+      "word": "dependable",
+      "meaningVi": "đáng tin cậy"
+    },
+    {
+      "slug": "abundant",
+      "word": "abundant",
+      "meaningVi": "dồi dào, phong phú, nhiều"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "84f71afc0657df9331cef2d57c44f394"
+}

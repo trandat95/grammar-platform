@@ -1,0 +1,794 @@
+{
+  "priorityRank": 52,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-tuyen-quang-ma-de-chan",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-tuyen-quang-ma-de-chan",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Tuyên Quang - Mã đề chẵn",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Sở GD Tuyên Quang - Mã đề (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Tuyên Quang - Mã đề chẵn chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "tuyen-quang",
+  "provinceName": "Tuyên Quang",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1285,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Discovering New Friends In Class",
+    "Make A Difference - Volunteer With Us!"
+  ],
+  "sectionBreakdown": {
+    "READING_8Q": 14,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_10Q": 10,
+    "LEAFLET_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Tuyên Quang - Mã đề chẵn được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1285 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Discovering New Friends In Class & Make A Difference - Volunteer With Us!.",
+  "sampleQuestions": [
+    {
+      "number": 7,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "John",
+          "text": "That sounds amazing! Italy is such a beautiful country to visit."
+        },
+        {
+          "label": "b",
+          "speaker": "Mary",
+          "text": "Yes, I'm going to Italy next month, and I can't wait to explore the countryside."
+        },
+        {
+          "label": "c",
+          "speaker": "John",
+          "text": "Have you booked your holiday for this summer yet?"
+        }
+      ],
+      "options": {
+        "A": "c-b-a",
+        "B": "c-a-b",
+        "C": "b-c-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. John: That sounds amazing! Italy is such a beautiful country to visit.\nb. Mary: Yes, I'm going to Italy next month, and I can't wait to explore the countryside.\nc. John: Have you booked your holiday for this summer yet?\n- **A.** c-b-a\n- **B.** c-a-b\n- **C.** b-c-a\n- **D.** a-c-b",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Mother Teresa, one of the most admired figures of the 20th century, (12) ________ for her unwavering dedication to the poor and suffering.",
+      "utterances": [],
+      "options": {
+        "A": "was globally respected for her steadfast compassion",
+        "B": "being recognized as one of the most charitable figures",
+        "C": "became largely unknown for her lifelong devotion to humanitarian work",
+        "D": "has been celebrated worldwide for her dedication to helping others"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... the 20th century, [ was globally respected for her steadfast compassion ] for her unwavering ...",
+      "explanationVi": "- **A.** was globally respected for her steadfast compassion\n- **B.** being recognized as one of the most charitable figures\n- **C.** became largely unknown for her lifelong devotion to humanitarian work\n- **D.** has been celebrated worldwide for her dedication to helping others\nDICH BAI\nMother Teresa, one of the most admired figures of the 20th century, was globally respected for her steadfast compassion for her unwavering dedication to the poor and suffe",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.14,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "the 20th century,",
+        "blankSlot": "was globally respected for her steadfast compassion",
+        "rightAnchor": "for her unwavering",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 5 does the following sentence best fit?\nHence, there are new regular summits on the subject. where environmental issues have been taken into consideration.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[III]",
+        "B": "[IV]",
+        "C": "D",
+        "D": "@)"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 5 does the following sentence best fit?\nHence. there are new regular summits on the subject. where environmental issues have been taken into consideration.\n- **A.** (III)\n- **B.** (IV)\n- **C.** a)\n- **D.** (DD\nDICH BAI\nExperts in climatology and other scientists are | Các chuyên gia về khí hậu học cùng nhiêu nhà khoa becoming extremely concerned about the | học khác đang ngày càng lo ngại về những thay đôi changes to our climate which ar",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "D",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as one of the aims of using screens?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "finding information",
+        "B": "face timing with grandparents",
+        "C": "watching television",
+        "D": "playing on touchscreen apps"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as one of the aims of using screens?\n- **A.** finding information\n- **C.** watching television\n- **B.** face timing with grandparents\n- **D.** playing on touchscreen apps\nDICH BAI\nYoung children spend a lot of time using watching\ntouchscreen apps,\nscreens: television, playing on\nor face timing with\ngrandparents. In fact, research on global screen time guidelines has found that around 75% of\nchildren aged up to two ye",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "face timing with grandparents",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Peter",
+          "text": "Me too. There are too many things to think about."
+        },
+        {
+          "label": "b",
+          "speaker": "Mary",
+          "text": "I want to go to university, but it's really hard to choose one."
+        },
+        {
+          "label": "c",
+          "speaker": "Peter",
+          "text": "That's a really good idea."
+        },
+        {
+          "label": "d",
+          "speaker": "Peter",
+          "text": "Mary, do you know what you're doing after graduation yet?"
+        },
+        {
+          "label": "e",
+          "speaker": "Mary",
+          "text": "Maybe we should make a list of what we think is most important and just focus on that."
+        }
+      ],
+      "options": {
+        "A": "c-e-d-b-a",
+        "B": "c-b-a-e-d",
+        "C": "d-b-a-e-c",
+        "D": "d-e-a-b-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Peter: Me too. There are too many things to think about.\nb. Mary: I want to go to university, but it's really hard to choose one.\nc. Peter: That's a really good idea.\nd. Peter: Mary, do you know what you're doing after graduation yet?\ne. Mary: Maybe we should make a list of what we think is most important and just focus on that.\n- **A.** c-e-d-b-a\n- **B.** c-b-a-e-d\n- **C.** d-b-a-e-c\n- **D.** d-e-a-b-c\nDICH BAI\nPeter: Mary, do you know what you're doin",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.13,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "d → b → a → e → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.62
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.66
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.58
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.52
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.04
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.13
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.95
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.07
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.12
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.37
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.06
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.55
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.78
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.91
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.62
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.01
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.93
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.96
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.27
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.4
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.2
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.58
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.75
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.53
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.17
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.07
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 25,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Only developed countries are responsible for global warming",
+        "B": "Countries with the warmest climate are not responsible for global warming.",
+        "C": "Developing countries are mainly responsible for global warming",
+        "D": "The most industrialized countries are mainly responsible for global warming."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Only developed countries are responsible for global warming\n- **B.** Countries with the warmest climate are not responsible for global warming.\n- **C.** Developing countries are mainly responsible for global warming\n- **D.** The most industrialized countries are mainly responsible for global warming.\nCó thé suy ra điều nào sau đây từ bai đọc?\n- **A.** Chi các quốc gia phát trién mới chịu trá",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The most industrialized countries are mainly responsible for global warming.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 6?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Deforestation has been caused by the demand for agricultural land.",
+        "B": "Greenhouse gases are supposed to cause the rapid change in climate and deforestation.",
+        "C": "The problem of rapid climate change should be discussed at international conferences.",
+        "D": "Planting more forests can contribute to fighting against climate change."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 6?\n- **A.** Deforestation has been caused by the demand for agricultural land.\n- **B.** Greenhouse gases are supposed to cause the rapid change in climate and deforestation.\n- **C.** The problem of rapid climate change should be discussed at international conferences.\n- **D.** Planting more forests can contribute to fighting against climate change.\nCâu nào sau đây tóm tat đúng nhất nội dung của đoạn 6?\n- **A",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Tóm tắt ý chính Đoạn 6",
+        "blankSlot": "Planting more forests can contribute to fighting against climate change.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"The major problem is that the planet appears to be warming up.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The main issue is that the planet seems to be getting warmer, leading to widespread concern.",
+        "B": "The major problem is that the planet's temperature remains stable and unchangeD.",
+        "C": "The warming of the planet is seldom a significant concern for most people in the worlD.",
+        "D": "The planet is cooling down, which is causing serious concern for all people in the worlD."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** The main issue is that the planet seems to be getting warmer, leading to widespread concern.\n- **B.** The major problem is that the planet's temperature remains stable and unchangeD.\n- **C.** The warming of the planet is seldom a significant concern for most people in the worlD.\n- **D.** The planet is cooling down, which is causing serious concern for all people in the",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The main issue is that the planet seems to be getting warmer, leading to widespread concern.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the folloy ng t paraphrases the underlined sentence in paragraph 3? (\"relate to the digital content better.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "By participating in digital media activities together, adults can get better understanding and",
+        "B": "Collaborating with children on digital media allows adults to grasp and relate to the material more",
+        "C": "Adults who use digital media alongside children can reduce their ability to comprehend and",
+        "D": "When adults share digital media experiences with children, it can improve the children's"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** By participating in digital media activities together, adults can get better understanding and relating to what they see online\n- **B.** Collaborating with children on digital media allows adults to grasp and relate to the material more effectively.\n- **C.** Adults who use digital media alongside children can reduce their ability to comprehend and engage with the conte",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "When adults share digital media experiences with children, it can improve the children's",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The rapid change in climate, which can result in many severe social impacts, is caused by human",
+        "B": "Global warming is occurring at an unprecedented rate, leading to serious ecological consequences",
+        "C": "Despite global warnings, countries are failing to meet their climate change targets, and these",
+        "D": "Experts are increasingly coneer"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the folloy At, ummiarises the passage?\n- **A.** The rapid change in climate, which can result in many severe social impacts, is caused by human\nactivities and in need of great concern from experts and scientists all over the world.\n- **B.** Global warming is occurring at an unprecedented rate, leading to serious ecological consequences\nlike increased flooding, droughts, and storms, which could harm agriculture.\n- **C.** Despite global warnings, co",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.27,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Experts are increasingly coneer",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 32,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Co-use of digital media by adults and children enhances children's learning.",
+        "B": "Screen time should be completely eliminated for children under five years old.",
+        "C": "Most children aged up to two years do not use digital media daily.",
+        "D": "Children learn better from digital media when they use it without adults."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Co-use of digital media by adults and children enhances children's learning.\n- **B.** Screen time should be completely eliminated for children under five years old.\n- **C.** Most children aged up to two years do not use digital media daily.\n- **D.** Children learn better from digital media when they use it without adults.\nCau nao sau day 1a DUNG theo bai doc?\n- **A.** Việc cùng sử dụng phươn",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Co-use of digital media by adults and children enhances children's learning.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The Missionaries of Charity, (13) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "where hope and love were the cornerstones of its mission",
+        "B": "which was a global symbol of kindness and care",
+        "C": "whose goal was to serve the poorest of the poor",
+        "D": "that was led by Mother Teresa until her passing"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... Missionaries of Charity, [ which was a global symbol of kindness and care ] . ...",
+      "explanationVi": "- **A.** where hope and love were the cornerstones of its mission\n- **B.** which was a global symbol of kindness and care\n- **C.** whose goal was to serve the poorest of the poor\n- **D.** that was led by Mother Teresa until her passing\nTa thấy câu đã có chủ ngữ chính ‘The Missionaries of Charity’ (Dòng Thừa sai Bác ái) và động từ chính ‘became’ (trở nên). Do vậy, ta có thể sử dụng mệnh đề quan hệ hoặc rút gọn mệnh đề quan hệ.\nLoại A vi ding mệnh đề quan hệ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.12,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Missionaries of Charity,",
+        "blankSlot": "which was a global symbol of kindness and care",
+        "rightAnchor": ". became known",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer explain the advantage of parent and children\ncollaboration?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 1"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer explain the advantage of parent and children\ncollaboration?\n- **A.** Paragraph 4\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 1\nTrong đoạn văn nao tác giả\n- **A.** Đoạn 4\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Doan 1\nTác giả",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 3",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Tuyên Quang - Mã đề chẵn có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (24 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 25
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "realistic",
+      "word": "realistic",
+      "meaningVi": "thực tế, khả thi (mục tiêu, dự toán)"
+    },
+    {
+      "slug": "different",
+      "word": "different",
+      "meaningVi": "khác nhau"
+    },
+    {
+      "slug": "feasible",
+      "word": "feasible",
+      "meaningVi": "khả thi, có thể thực hiện được"
+    },
+    {
+      "slug": "severe",
+      "word": "severe",
+      "meaningVi": "dữ dội, khắc nghiệt"
+    },
+    {
+      "slug": "active",
+      "word": "active",
+      "meaningVi": "tích cực, hoạt động"
+    },
+    {
+      "slug": "assignment",
+      "word": "assignment",
+      "meaningVi": "nhiệm vụ được giao, chuyến công tác/phóng sự"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "0fa9cde247f6cba3ffa9964a5e76ba47"
+}

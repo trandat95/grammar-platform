@@ -1,0 +1,822 @@
+{
+  "priorityRank": 81,
+  "seoSlug": "2025-thpt-thuan-thanh-3-bac-ninh-ma-de-chan",
+  "examSlug": "2025_thpt-thuan-thanh-3-bac-ninh-ma-de-chan",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 3 - Bắc Ninh (Mã đề chẵn)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Thuận Thành 3 - Bắc (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 3 - Bắc Ninh (Mã đề chẵn) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1246,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Promote Mental Well-Being At Home!",
+    "Avicii’S Life After Rehab",
+    "Dependence On Technology: Time For Change!"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 3 - Bắc Ninh (Mã đề chẵn) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1246 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Promote Mental Well-Being At Home! & Avicii’S Life After Rehab.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "“A healthy mind lives in a healthy body” is a saying (1) ________ to have often been used by the ancient Greeks.",
+      "utterances": [],
+      "options": {
+        "A": "believed",
+        "B": "believe",
+        "C": "believing",
+        "D": "which believed"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... is a saying [ believed ] to have often ...",
+      "explanationVi": "- **A.** believed\n- **B.** believe\n- **C.** believing\n- **D.** which believed\nDICH BAI:\n“A healthy mind lives in a healthy body” is a saying believed to have often been used by the ancient Greeks. Thousands of years later, the same idea still applies. According to health experts. it’s advisable to drink eight to ten glasses of water every day. However. water itself is not enough: a balanced diet is essential, too. A healthy body naturally is the result of ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.76,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "is a saying",
+        "blankSlot": "believed",
+        "rightAnchor": "to have often",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Taking care of our mental health is just as important as our physical health, which helps us (7) ________ stress, build resilience, and lead fulfilling lives.",
+      "utterances": [],
+      "options": {
+        "A": "cope with",
+        "B": "put up with",
+        "C": "agree with",
+        "D": "begin with"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... which helps us [ cope with ] stress, build resilience, ...",
+      "explanationVi": "- **A.** cope with\n- **B.** put up with\n- **C.** agree with\n- **D.** begin with",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.97,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "which helps us",
+        "blankSlot": "cope with",
+        "rightAnchor": "stress, build resilience",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Linda",
+          "text": "They all sound fun. I'll try to join all of them ifI can."
+        },
+        {
+          "label": "b",
+          "speaker": "Nam",
+          "text": "I can see it on the map. It's an open booth and it looks huge! Visitors can play Vietnamese traditional games such as tug of war and bamboo dancing."
+        },
+        {
+          "label": "c",
+          "speaker": "Linda",
+          "text": "But where's the Vietnamese booth?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-c-a",
+        "C": "c-b-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Linda: They all sound fun. I'll try to join all of them if I can.\nb. Nam: I can see it on the map. It's an open booth and it looks huge! Visitors can play Vietnamese traditional games such as tug of war and bamboo dancing.\nc. Linda: But where's the Vietnamese booth?\n- **A.** a-b-c C. c-b-a D. a-c-b\n11",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Apollo was developed by a team of engineers and psychologists (19) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "whose goal was to merge technology with emotional intelligence",
+        "B": "combining expertise in robotics and behavioral science",
+        "C": "that collaborated to bring a human touch to robotics",
+        "D": "whose members specialized in AI and human interaction"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... engineers and psychologists [ whose goal was to merge technology with emotional intelligence ] . ...",
+      "explanationVi": "- **A.** whose goal was to merge technology with emotional intelligence\n- **B.** combining expertise in robotics and behavioral science\n- **C.** that collaborated to bring a human touch to robotics\n- **D.** whose members specialized in AI and human\ninteraction\n15\n- **A.** những người có mục tiêu kết hợp công nghệ với trí tuệ cảm xúc — Phù hợp, dùng đại từ quan hệ “whose” thay cho hình thức sở hữu của danh từ chi người\n- **B.** kết hợp chuyên môn trong robo",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "engineers and psychologists",
+        "blankSlot": "whose goal was to merge technology with emotional intelligence",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "Which of the following activities did Avici NOT engage in after rehab?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Performing live",
+        "B": "Meditating regularly",
+        "C": "Reading about the collective unconscious",
+        "D": "Getting a puppy"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following activities did Avicii NOT engage in after rehab?\n- **A.** Performing live\n- **B.** Meditating regularly\n- **C.** Reading about the collective unconscious\n- **D.** Getting a puppy Giải thích:\nDICH BAI:\n17\nOnce he completed his month in rehab, Avici seemed to have a new outlook on life. He was meditating regularly, reading about the collective unconscious, and got a puppy. After not performing for a long period of time, he returned to ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Performing live",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.76
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.85
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.31
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.06
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.35
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.96
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.76
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.67
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.81
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.58
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.39
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.11
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.34
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.37
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.71
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.55
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.51
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.94
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.67
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.97
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.12
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.61
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.21
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.23
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.6
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.28
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.04
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.45
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.91
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.58
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nRealising he had to do something to stop this, Brian made a rather daring suggestion.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nRealising he had to do something to stop this, Brian made a rather daring suggestion.\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nDICH BAI:\nLos Angeles dancer, Brian Perez, was eating out | Vi công ở Los Angeles, Brian Perez, đang ăn ở with his friends one evening when suddenly | nha hàng cùng bạn bè vào một chiều nọ thi đột nhiên everyone went quiet. To his horror, he saw that the | mọ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.21,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred about Avicii's mental state after rehab?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "He was completely cured of his anxiety and depression.",
+        "B": "He still faced challenges despite some improvements.",
+        "C": "He became more socially active and engaged.",
+        "D": "He lost interest in meditation and wellness practices."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred about Avicii's mental state after rehab?\n- **A.** He was completely cured of his anxiety and depression.\n- **B.** He still faced challenges despite some improvements.\n- **C.** He became more socially active and engaged.\n- **D.** He lost interest in meditation and wellness practices.\nCó thé suy ra điều gì về trang thái tinh than của Avicii sau khi rời trai cai nghiện?\n- **A.** Anh hoàn toàn khỏi lo âu và tram cảm.\n- **B.** Anh vẫn gặp k",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "He still faced challenges despite some improvements.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Frequent technology use can enhance family communication, but it often leads to disconnection during important moments.",
+        "B": "Setting boundaries on device usage is essential for fostering meaningful interactions among family members.",
+        "C": "While technology offers benefits. it can disrupt family life, necessitating limits on its use during shared times.",
+        "D": "Families should embrace technology fully, as it provides more opportunities for communication and connection."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Frequent technology use can enhance family communication, but it often leads to disconnection during important moments.\n- **B.** Setting boundaries on device usage is essential for fostering meaningful interactions among family members.\n- **C.** While technology offers benefits, it can disrupt family life, necessitating limits on its use during shared times.\n- **D.** Families should embrace techn",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "While technology offers benefits. it can disrupt family life, necessitating limits on its use during shared times.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Banning electronic devices during family meals helps improve communication and connection.",
+        "B": "Parents find it easy to disconnect from work during meal times.",
+        "C": "Family meals should be brief to accommodate everyone's schedules.",
+        "D": "Teenagers resist limits on device use but benefit from family interaction."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the paragraph 3?\n- **A.** Banning electronic devices during family meals helps improve communication and connection.\n- **B.** Parents find it easy to disconnect from work during meal times.\n- **C.** Family meals should be brief to accommodate everyone's schedules.\n- **D.** Teenagers resist limits on device use but benefit from family interaction.\nCau nao dưới đây tóm tắt tốt nhất đoạn 3?\n- **A.** Việc cam sử dụng thiế",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Banning electronic devices during family meals helps improve communication and connection.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence “With technology out of the room, a\nline has been drawn between daytime and sleep time”?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
+        "B": "Keeping technology in the bedroom allows for better sleep quality.",
+        "C": "Limiting device usage at night makes it easier to stay awake.",
+        "D": "Having devices in the bedroom is beneficial for sleep routines."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the sentence “With technology out of the room, a\nline has been drawn between daytime and sleep time”?\n- **A.** Removing devices from the bedroom helps distinguish between waking hours and rest.\n- **B.** Keeping technology in the bedroom allows for better sleep quality.\n- **C.** Limiting device usage at night makes it easier to stay awake.\n- **D.** Having devices in the bedroom 1s beneficial for sleep routines.\nCâu na",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Removing devices from the bedroom helps distinguish between waking hours and rest.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As a result, globalization has made the world of music more diverse and inclusive, bringing people together through the universal language of music."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "With the internet and digital technology, musicians can easily distribute their music to fans in different countries."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In conclusion, the ability to share music globally is a significant benefit of globalization that has enriched the music industry and brought joy to people everywhere."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Globalization has many benefits for music, one of which is the ability to share music with people all around the world."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "For example. a musician from Africa can now share their music with fans in Europe or Asia with just a few clicks."
+        }
+      ],
+      "options": {
+        "A": "b-d-a-e-c",
+        "B": "d-b-e-a-c",
+        "C": "d-b-a-e-c",
+        "D": "b-a-e-c-d"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. As a result, globalization has made the world of music more diverse and inclusive. bringing people together through the universal language of music.\nb. With the internet and digital technology, musicians can easily distribute their music to fans in different countries.\n13\nc. In conclusion, the ability to share music globally is a significant benefit of globalization that has enriched the music industry and brought joy to people everywhere.\nd. Globalizat",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.34,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → e → a → c",
+        "rightAnchor": "Chốt ý (c): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following statements is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Avicii found meditation to be unhelpful.",
+        "B": "He frequently questioned his perception of reality.",
+        "C": "He stopped smoking and drinking entirely.",
+        "D": "Avicii returned to performing at multiple festivals."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following statements is TRUE according to the passage?\n- **A.** Avicii found meditation to be unhelpful.\n- **B.** He frequently questioned his perception of reality.\n- **C.** He stopped smoking and drinking entirely.\n- **D.** Avicii returned to performing at multiple festivals.\nCau nao sau day DUNG theo bai doc?\n- **A.** Avicii thay thiên định không hữu ích.\n- **B.** Anh thường xuyên nghi ngờ nhận thức của minh về thực tế.\n- **C.** Anh hoàn to",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.12,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "He frequently questioned his perception of reality.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "For example. here in Viet Nam, we can enjoy Italian pizza or Japanese sushi, in addition to our traditional food."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "On the other hand, Vietnamese specialties, such as pho and banh mi, are also gaining popularity worldwide."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Fast food chains and international restaurants have become popular. offering a wide range of dishes and more food choices to local people."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Moreover, some international dishes use local ingredients, which make them unique and more suitable to local tastes."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In short, you can explore the flavorful world of traditional Vietnamese food or enjoy dishes from other countries around the world in"
+        }
+      ],
+      "options": {
+        "A": "d-c-a-b-e",
+        "B": "c-a-d-b-e",
+        "C": "d-b-c-e-a",
+        "D": "e-b-a-c-d"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. For example. here in Viet Nam, we can enjoy Italian pizza or Japanese sushi, in addition to our traditional food.\nb. On the other hand, Vietnamese specialties. such as pho and banh m1, are also gaining popularity worldwide.\nc. Fast food chains and international restaurants have become popular. offering a wide range of dishes and more food choices to local people.\nd. Moreover. some international dishes use local ingredients, which make them unique and mo",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.11,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → d → b → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Thuận Thành 3 - Bắc Ninh (Mã đề chẵn) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "level",
+      "word": "level",
+      "meaningVi": "mức độ, cấp độ; bằng phẳng, ổn định"
+    },
+    {
+      "slug": "allow",
+      "word": "allow",
+      "meaningVi": "cho phép, cấp cho (mức chi trả, thời gian)"
+    },
+    {
+      "slug": "prohibit",
+      "word": "prohibit",
+      "meaningVi": "cấm, ngăn cấm (theo luật hoặc quy định an ninh)"
+    },
+    {
+      "slug": "prevent",
+      "word": "prevent",
+      "meaningVi": "ngăn ngừa, phòng chống (bệnh tật, tai nạn - đi với from)"
+    },
+    {
+      "slug": "expect",
+      "word": "expect",
+      "meaningVi": "mong đợi, dự kiến, kỳ vọng"
+    },
+    {
+      "slug": "emphasize",
+      "word": "emphasize",
+      "meaningVi": "nhấn mạnh, chú trọng vào"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "faf655ebf6b49b9ee5b69cee01097ea4"
+}

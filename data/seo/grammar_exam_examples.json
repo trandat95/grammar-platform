@@ -1,0 +1,1220 @@
+{
+  "TENSE_PRES_SIMPLE": {
+    "lessonCode": "TENSE_PRES_SIMPLE",
+    "slug": "thi-hien-tai-don",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PRES_CONT": {
+    "lessonCode": "TENSE_PRES_CONT",
+    "slug": "thi-hien-tai-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PRES_PERF": {
+    "lessonCode": "TENSE_PRES_PERF",
+    "slug": "thi-hien-tai-hoan-thanh",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PRES_PERF_CONT": {
+    "lessonCode": "TENSE_PRES_PERF_CONT",
+    "slug": "thi-hien-tai-hoan-thanh-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PAST_SIMPLE": {
+    "lessonCode": "TENSE_PAST_SIMPLE",
+    "slug": "thi-qua-khu-don",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PAST_CONT": {
+    "lessonCode": "TENSE_PAST_CONT",
+    "slug": "thi-qua-khu-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PAST_PERF": {
+    "lessonCode": "TENSE_PAST_PERF",
+    "slug": "thi-qua-khu-hoan-thanh-tien-qua-khu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_PAST_PERF_CONT": {
+    "lessonCode": "TENSE_PAST_PERF_CONT",
+    "slug": "thi-qua-khu-hoan-thanh-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_FUT_SIMPLE": {
+    "lessonCode": "TENSE_FUT_SIMPLE",
+    "slug": "thi-tuong-lai-don",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_NEAR_FUT": {
+    "lessonCode": "TENSE_NEAR_FUT",
+    "slug": "tuong-lai-gan",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_FUT_CONT": {
+    "lessonCode": "TENSE_FUT_CONT",
+    "slug": "thi-tuong-lai-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_FUT_PERF": {
+    "lessonCode": "TENSE_FUT_PERF",
+    "slug": "thi-tuong-lai-hoan-thanh",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "TENSE_FUT_PERF_CONT": {
+    "lessonCode": "TENSE_FUT_PERF_CONT",
+    "slug": "thi-tuong-lai-hoan-thanh-tiep-dien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "SEQ_MAIN_SUB": {
+    "lessonCode": "SEQ_MAIN_SUB",
+    "slug": "su-phoi-hop-trong-menh-de-chinh-va-menh-de-phu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "SEQ_TIME_CLAUSES": {
+    "lessonCode": "SEQ_TIME_CLAUSES",
+    "slug": "su-phoi-hop-trong-menh-de-chinh-va-menh-de-trang-ngu-chi-thoi-gian",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_CONDITION": {
+    "lessonCode": "CLAUSE_CONDITION",
+    "slug": "menh-de-chi-dieu-kien",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_WISH": {
+    "lessonCode": "CLAUSE_WISH",
+    "slug": "menh-de-sau-wish-if-only",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_PURPOSE": {
+    "lessonCode": "CLAUSE_PURPOSE",
+    "slug": "cum-tu-va-menh-de-chi-muc-dich",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_RESULT": {
+    "lessonCode": "CLAUSE_RESULT",
+    "slug": "cum-tu-va-menh-de-chi-ket-qua",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_REASON": {
+    "lessonCode": "CLAUSE_REASON",
+    "slug": "cum-tu-va-menh-de-chi-ly-do",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_CONCESSION": {
+    "lessonCode": "CLAUSE_CONCESSION",
+    "slug": "cum-tu-va-menh-de-chi-su-nhuong-bo",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_AS_IF_TIME_RATHER": {
+    "lessonCode": "CLAUSE_AS_IF_TIME_RATHER",
+    "slug": "menh-de-sau-as-if-as-though-it-s-time-would-rather",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_NOUN": {
+    "lessonCode": "CLAUSE_NOUN",
+    "slug": "menh-de-danh-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "CLAUSE_RELATIVE": {
+    "lessonCode": "CLAUSE_RELATIVE",
+    "slug": "menh-de-quan-he",
+    "corpusStats": {
+      "thptQuestionCount": 119,
+      "thptExamsAppearingCount": 67,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.84
+    },
+    "thptQuestions": [
+      {
+        "number": 2,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "REDUCED_RELATIVE",
+        "stem": "",
+        "contextSentence": "UNBREAKABLE SPIRIT: AN EVENING WITH NICK VUJICIC We are thrilled to announce that (1) ________ Nick Vujicic will be visiting our community for an exclusive seminar (2) ________ to inspire, empower, and create lasting change.",
+        "utterances": [],
+        "options": {
+          "A": "which designed",
+          "B": "designed",
+          "C": "designing",
+          "D": "is designed"
+        },
+        "correctAnswer": "B",
+        "keyClue": "... an exclusive seminar [ designed ] to inspire, empower, ...",
+        "explanationVi": "- Ta thấy câu đã có chủ ngữ chính ‘We’ và động từ chính ‘are’ nên ta có thể dùng mệnh đề quan hệ hoặc mệnh đề quan hệ rút gọn để bổ nghĩa cho cụm danh từ ‘an exclusive seminar’.\n- Để rút gọn mệnh đề quan hệ dạng bị động, ta lược bỏ đại từ quan hệ và to be (nếu có), giữ nguyên quá khứ phân từ (V3/ed) (which is designed → designed).",
+        "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+        "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+        "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+        "calibratedBand": 7.82,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "an exclusive seminar",
+          "blankSlot": "designed",
+          "rightAnchor": "to inspire, empower",
+          "rightBadge": "THEO SAU \"TO\"",
+          "requiredRole": "Rút gọn mệnh đề quan hệ"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 3,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "REDUCED_RELATIVE",
+        "stem": "",
+        "contextSentence": "The products (3) ________ by our experts use renewable energy sources.",
+        "utterances": [],
+        "options": {
+          "A": "which designed",
+          "B": "was designed",
+          "C": "designing",
+          "D": "designed"
+        },
+        "correctAnswer": "D",
+        "keyClue": "... The products [ designed ] by our experts ...",
+        "explanationVi": "Ta rút gọn mệnh đề quan hệ bị động bằng cách lược bỏ đại từ quan hệ và to be, giữ nguyên quá khứ phân từ (which/that are designed → designed).",
+        "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+        "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+        "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+        "calibratedBand": 6.96,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "The products",
+          "blankSlot": "designed",
+          "rightAnchor": "by our experts",
+          "rightBadge": "CỤM GIỚI TỪ SAU",
+          "requiredRole": "Rút gọn mệnh đề quan hệ"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": {
+      "ruleType": "PARTICIPLE_DIRECTION_FLIP",
+      "stem": "Any applicants ------- the upcoming leadership seminar must submit their registration forms online.",
+      "options": {
+        "A": "update",
+        "B": "updating",
+        "C": "updates",
+        "D": "updated"
+      },
+      "correctAnswer": "B",
+      "origAnswer": "D",
+      "whatChangedVi": "Chuyển danh từ sang chủ thể chủ động thực hiện hành động có tân ngữ phía sau → đảo từ Phân từ bị động (updated) sang Phân từ chủ động (updating)."
+    }
+  },
+  "QUANT_SOME_ANY": {
+    "lessonCode": "QUANT_SOME_ANY",
+    "slug": "some-any-mot-it-mot-vai",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "QUANT_MOST": {
+    "lessonCode": "QUANT_MOST",
+    "slug": "most-most-of-phan-lon-da-so",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "QUANT_MUCH_MANY": {
+    "lessonCode": "QUANT_MUCH_MANY",
+    "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+    "corpusStats": {
+      "thptQuestionCount": 59,
+      "thptExamsAppearingCount": 49,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.59
+    },
+    "thptQuestions": [
+      {
+        "number": 11,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "DETERMINER_QUANTIFIER",
+        "stem": "",
+        "contextSentence": "Don't worry, you can find protein in many (11) ________ foods, even in plants.",
+        "utterances": [],
+        "options": {
+          "A": "another",
+          "B": "other",
+          "C": "the others",
+          "D": "others"
+        },
+        "correctAnswer": "B",
+        "keyClue": "... protein in many [ other ] foods, even in ...",
+        "explanationVi": "- **A.** another + N (đếm được số ít): một người/cái khác\n- **B.** other + N (đếm được số nhiều/không đếm được): những người/cái khác\n- **C.** the others: những người/cái còn lại\n- **D.** others: những người/cái khác\n- Ta có ‘foods’ (những loại thực phẩm) là danh từ đếm được số nhiều nên ta chọn ‘other’.",
+        "topicNameVi": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
+        "microRuleFormulaVi": "another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)",
+        "commonTrapWarningVi": "Nhầm lẫn 'other' (cần danh từ sau) với 'others' (đứng độc lập), hoặc dùng 'another' với danh từ số nhiều.",
+        "calibratedBand": 6.44,
+        "sentenceXray": {
+          "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+          "leftAnchor": "protein in many",
+          "blankSlot": "other",
+          "rightAnchor": "foods, even in",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Lượng từ"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 7,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "DETERMINER_QUANTIFIER",
+        "stem": "",
+        "contextSentence": "Some employees prefer remote work, while (7) ________ enjoy the office environment more during busy days.",
+        "utterances": [],
+        "options": {
+          "A": "other",
+          "B": "the others",
+          "C": "another",
+          "D": "others"
+        },
+        "correctAnswer": "D",
+        "keyClue": "... remote work, while [ others ] enjoy the office ...",
+        "explanationVi": "- **A.** other + N số nhiều/ không đếm được: những…khác\n- **B.** the others: những cái/người khác\n- **C.** another + N số ít: một…khác\n- **D.** others: những cái/người khác\nSau ‘while’ và trước động từ ‘enjoy’, ta cần một chủ ngữ. Dựa vào ngữ cảnh, ta dùng đại từ ‘others’ (những người khác).",
+        "topicNameVi": "Lượng từ & Từ hạn định (Determiners & Quantifiers)",
+        "microRuleFormulaVi": "another + N(ít) | other + N(nhiều/KĐĐ) | others = other + N | much/little + KĐĐ | many/few + N(nhiều)",
+        "commonTrapWarningVi": "Nhầm lẫn 'other' (cần danh từ sau) với 'others' (đứng độc lập), hoặc dùng 'another' với danh từ số nhiều.",
+        "calibratedBand": 7.15,
+        "sentenceXray": {
+          "leftBadge": "LIÊN TỪ / ĐẠI TỪ QH",
+          "leftAnchor": "remote work, while",
+          "blankSlot": "others",
+          "rightAnchor": "enjoy the office",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Lượng từ"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "QUANT_FEW_LITTLE": {
+    "lessonCode": "QUANT_FEW_LITTLE",
+    "slug": "few-a-few-little-a-little-it-mot-it-mot-vai",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "STYLE_PATTERNS": {
+    "lessonCode": "STYLE_PATTERNS",
+    "slug": "cac-cach-dien-dat-cau-van",
+    "corpusStats": {
+      "thptQuestionCount": 722,
+      "thptExamsAppearingCount": 81,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.87
+    },
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "STYLE_VERB_NOUN_PAIRS": {
+    "lessonCode": "STYLE_VERB_NOUN_PAIRS",
+    "slug": "mot-so-tu-duoc-su-dung-duoi-dang-dong-tu-va-danh-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "EMPH_PRONUNCIATION": {
+    "lessonCode": "EMPH_PRONUNCIATION",
+    "slug": "nhan-manh-trong-phat-am",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "EMPH_WRITING": {
+    "lessonCode": "EMPH_WRITING",
+    "slug": "nhan-manh-trong-cach-viet",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "POS_NOUNS": {
+    "lessonCode": "POS_NOUNS",
+    "slug": "danh-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "POS_PRONOUNS": {
+    "lessonCode": "POS_PRONOUNS",
+    "slug": "dai-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": {
+      "ruleType": "PRONOUN_CASE_FLIP",
+      "stem": "The senior director completed the entire compliance audit by ------- before the Friday deadline.",
+      "options": {
+        "A": "he",
+        "B": "his",
+        "C": "him",
+        "D": "himself"
+      },
+      "correctAnswer": "D",
+      "origAnswer": "B",
+      "whatChangedVi": "Chuyển chỗ trống vào sau 'by' (tự làm một mình) → đảo từ his sang Đại từ phản thân (himself)."
+    }
+  },
+  "POS_ADJECTIVES": {
+    "lessonCode": "POS_ADJECTIVES",
+    "slug": "tinh-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": {
+      "ruleType": "PARTICIPLE_DIRECTION_FLIP",
+      "stem": "Any applicants ------- the upcoming leadership seminar must submit their registration forms online.",
+      "options": {
+        "A": "update",
+        "B": "updating",
+        "C": "updates",
+        "D": "updated"
+      },
+      "correctAnswer": "B",
+      "origAnswer": "D",
+      "whatChangedVi": "Chuyển danh từ sang chủ thể chủ động thực hiện hành động có tân ngữ phía sau → đảo từ Phân từ bị động (updated) sang Phân từ chủ động (updating)."
+    }
+  },
+  "POS_ADVERBS": {
+    "lessonCode": "POS_ADVERBS",
+    "slug": "trang-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": {
+      "ruleType": "ADJ_ADV_SLOT_FLIP",
+      "stem": "According to the client survey, our redesigned billing portal remains ------- for small business owners.",
+      "options": {
+        "A": "perfect",
+        "B": "perfects",
+        "C": "perfectly",
+        "D": "perfection"
+      },
+      "correctAnswer": "A",
+      "origAnswer": "C",
+      "whatChangedVi": "Đổi động từ thường thành Động từ nối 'remains + ___' → đảo từ Trạng từ (perfectly) sang Tính từ (perfect)."
+    }
+  },
+  "POS_COMPARISON": {
+    "lessonCode": "POS_COMPARISON",
+    "slug": "cac-muc-do-so-sanh-cua-tinh-tu-va-trang-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "POS_VERBS": {
+    "lessonCode": "POS_VERBS",
+    "slug": "dong-tu",
+    "corpusStats": {
+      "thptQuestionCount": 35,
+      "thptExamsAppearingCount": 33,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.97
+    },
+    "thptQuestions": [
+      {
+        "number": 6,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "VERB_PATTERN",
+        "stem": "",
+        "contextSentence": "This event is organized (6) ________ personal growth, motivate change, and cultivate unity.",
+        "utterances": [],
+        "options": {
+          "A": "to fostering",
+          "B": "to foster",
+          "C": "foster",
+          "D": "fostering"
+        },
+        "correctAnswer": "B",
+        "keyClue": "... event is organized [ to foster ] personal growth, motivate ...",
+        "explanationVi": "- Ta dùng ‘to V’ để diễn tả mục đích → be organized to do something: được tổ chức để làm gì",
+        "topicNameVi": "Danh động từ & Động từ nguyên mẫu (V-ing / to V)",
+        "microRuleFormulaVi": "aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing",
+        "commonTrapWarningVi": "Quên rằng sau 'to' trong một số cụm cố định (look forward to, be used to, contribute to) là V-ing chứ không phải V nguyên mẫu.",
+        "calibratedBand": 7.08,
+        "sentenceXray": {
+          "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+          "leftAnchor": "event is organized",
+          "blankSlot": "to foster",
+          "rightAnchor": "personal growth, motivate",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Danh động từ và động từ nguyên mẫu"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 6,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "VERB_PATTERN",
+        "stem": "",
+        "contextSentence": "We want (6) ________ a greener future for everyone.",
+        "utterances": [],
+        "options": {
+          "A": "to create",
+          "B": "to creating",
+          "C": "create",
+          "D": "creating"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... We want [ to create ] a greener future ...",
+        "explanationVi": "- want to do something: muốn làm gì",
+        "topicNameVi": "Danh động từ & Động từ nguyên mẫu (V-ing / to V)",
+        "microRuleFormulaVi": "aim/want/decide/manage + to V | enjoy/avoid/suggest/look forward to + V-ing",
+        "commonTrapWarningVi": "Quên rằng sau 'to' trong một số cụm cố định (look forward to, be used to, contribute to) là V-ing chứ không phải V nguyên mẫu.",
+        "calibratedBand": 6.6,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "We want",
+          "blankSlot": "to create",
+          "rightAnchor": "a greener future",
+          "rightBadge": "CỤM DANH TỪ SAU",
+          "requiredRole": "Danh động từ và động từ nguyên mẫu"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "POS_NUMERALS": {
+    "lessonCode": "POS_NUMERALS",
+    "slug": "so-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "POS_PREPOSITIONS": {
+    "lessonCode": "POS_PREPOSITIONS",
+    "slug": "gioi-tu",
+    "corpusStats": {
+      "thptQuestionCount": 99,
+      "thptExamsAppearingCount": 68,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.11
+    },
+    "thptQuestions": [
+      {
+        "number": 4,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "PREPOSITION",
+        "stem": "",
+        "contextSentence": "He has spoken to millions of people around the globe, spreading messages of hope, and the courage to turn obstacles (4) ________ opportunities.",
+        "utterances": [],
+        "options": {
+          "A": "for",
+          "B": "with",
+          "C": "into",
+          "D": "by"
+        },
+        "correctAnswer": "C",
+        "keyClue": "... to turn obstacles [ into ] opportunities. ...",
+        "explanationVi": "- turn something into something: biến cái gì thành cái gì",
+        "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+        "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+        "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+        "calibratedBand": 6.1,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "to turn obstacles",
+          "blankSlot": "into",
+          "rightAnchor": "opportunities",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Giới từ"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 4,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "PREPOSITION",
+        "stem": "",
+        "contextSentence": "We bring quality service (4) ________ your doorstep.",
+        "utterances": [],
+        "options": {
+          "A": "to",
+          "B": "about",
+          "C": "on",
+          "D": "with"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... bring quality service [ to ] your doorstep. ...",
+        "explanationVi": "- bring something to somebody/ somewhere: mang, đem, đưa (một thứ gì đó) đến cho ai / đến một nơi nào đó",
+        "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+        "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+        "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+        "calibratedBand": 5.74,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "bring quality service",
+          "blankSlot": "to",
+          "rightAnchor": "your doorstep",
+          "rightBadge": "CỤM DANH TỪ SAU",
+          "requiredRole": "Giới từ"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": {
+      "ruleType": "PREP_VS_CONJ_FLIP",
+      "stem": "------- the software upgrade was running overnight, all remote access portals remained temporarily closed.",
+      "options": {
+        "A": "between",
+        "B": "while",
+        "C": "beside",
+        "D": "during"
+      },
+      "correctAnswer": "B",
+      "origAnswer": "D",
+      "whatChangedVi": "Mở rộng cụm danh từ thời gian thành mệnh đề (S + was running) → đảo từ Giới từ (during) sang Liên từ (while)."
+    }
+  },
+  "POS_CONJUNCTIONS": {
+    "lessonCode": "POS_CONJUNCTIONS",
+    "slug": "lien-tu",
+    "corpusStats": {
+      "thptQuestionCount": 24,
+      "thptExamsAppearingCount": 22,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.73
+    },
+    "thptQuestions": [
+      {
+        "number": 11,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "CONJUNCTION",
+        "stem": "",
+        "contextSentence": "(11) ________ , please note that all entries must remain authentic and easily recognizable to the public.",
+        "utterances": [],
+        "options": {
+          "A": "In addition",
+          "B": "Meanwhile",
+          "C": "Otherwise",
+          "D": "Nevertheless"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... [ In addition ] , please note ...",
+        "explanationVi": "- **A.** In addition\n- **B.** Meanwhile\n- **C.** Otherwise\n- **D.** Nevertheless\n- **A.** In addition - ĐÚNG: Liên từ bổ sung thông tin (thêm một lưu ý bên cạnh thông tin về thời gian).\n- **B.** Meanwhile - SAI: Trong khi đó (chỉ thời gian song song).\n- **C.** Otherwise - SAI: Nếu không thì (chỉ điều kiện/hệ quả).\n- **D.** Nevertheless - SAI: Tuy nhiên (chỉ sự tương phản).",
+        "topicNameVi": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
+        "microRuleFormulaVi": "Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V",
+        "commonTrapWarningVi": "Nhầm giữa liên từ đi với mệnh đề (Although/Because) và giới từ đi với cụm danh từ (Despite/Because of).",
+        "calibratedBand": 7,
+        "sentenceXray": {
+          "leftBadge": "MỞ ĐẦU CÂU",
+          "leftAnchor": "",
+          "blankSlot": "In addition",
+          "rightAnchor": ", please note",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Liên từ & Từ nối câu (Conjunctions & Linking Words)"
+        },
+        "examSeoSlug": "2026-so-ninh-binh-l1",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở Ninh Bình L1"
+      },
+      {
+        "number": 8,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "CONJUNCTION",
+        "stem": "",
+        "contextSentence": "it's the perfect device for those who demand the best, (8) ________ you can enjoy an entirely next-level experience.",
+        "utterances": [],
+        "options": {
+          "A": "however",
+          "B": "although",
+          "C": "despite",
+          "D": "so"
+        },
+        "correctAnswer": "D",
+        "keyClue": "... demand the best, [ so ] you can enjoy ...",
+        "explanationVi": "- **A.** however\nMénh để quan hé:\n- **A.** however: tuy nhién\n- **B.** although: mac du\n- **C.** despite: mặc dù\n- **D.** so: vi thé, vi vay",
+        "topicNameVi": "Liên từ & Từ nối câu (Conjunctions & Linking Words)",
+        "microRuleFormulaVi": "Although/Because + S + V | Despite/In spite of/Because of + N/V-ing | However/Therefore, S + V",
+        "commonTrapWarningVi": "Nhầm giữa liên từ đi với mệnh đề (Although/Because) và giới từ đi với cụm danh từ (Despite/Because of).",
+        "calibratedBand": 6.81,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "demand the best,",
+          "blankSlot": "so",
+          "rightAnchor": "you can enjoy",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Liên từ & Từ nối câu (Conjunctions & Linking Words)"
+        },
+        "examSeoSlug": "2025-chuyen-phan-boi-chau-nghe-an",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Chuyên Phan Bội Châu – Nghệ An"
+      }
+    ],
+    "minimalPair": {
+      "ruleType": "PREP_VS_CONJ_FLIP",
+      "stem": "------- the software upgrade was running overnight, all remote access portals remained temporarily closed.",
+      "options": {
+        "A": "between",
+        "B": "while",
+        "C": "beside",
+        "D": "during"
+      },
+      "correctAnswer": "B",
+      "origAnswer": "D",
+      "whatChangedVi": "Mở rộng cụm danh từ thời gian thành mệnh đề (S + was running) → đảo từ Giới từ (during) sang Liên từ (while)."
+    }
+  },
+  "POS_ARTICLES": {
+    "lessonCode": "POS_ARTICLES",
+    "slug": "mao-tu",
+    "corpusStats": {
+      "thptQuestionCount": 3,
+      "thptExamsAppearingCount": 3,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.51
+    },
+    "thptQuestions": [
+      {
+        "number": 7,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "DETERMINER_QUANTIFIER",
+        "stem": "",
+        "contextSentence": "Soot from open waste burning has (7) ________ strong",
+        "utterances": [],
+        "options": {
+          "A": "an",
+          "B": "the",
+          "C": "a",
+          "D": "no article"
+        },
+        "correctAnswer": "C",
+        "keyClue": "... waste burning has [ a ] strong ...",
+        "explanationVi": "- **A.** an\n- **B.** the Ca D. no article",
+        "topicNameVi": "Mạo từ (a / an / the / Ø)",
+        "microRuleFormulaVi": "a/an + N đếm được số ít (chưa xác định) | the + N xác định / so sánh nhất | Ø + N số nhiều/KĐĐ nói chung",
+        "commonTrapWarningVi": "Dùng 'a/an' trước danh từ không đếm được hoặc quên 'the' trong so sánh nhất/vật duy nhất.",
+        "calibratedBand": 5.66,
+        "sentenceXray": {
+          "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+          "leftAnchor": "waste burning has",
+          "blankSlot": "a",
+          "rightAnchor": "strong",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Mạo từ (a / an / the / Ø)"
+        },
+        "examSeoSlug": "2025-so-giao-duc-va-dao-tao-bac-ninh",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Bắc Ninh"
+      },
+      {
+        "number": 2,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "DETERMINER_QUANTIFIER",
+        "stem": "",
+        "contextSentence": "\" Are these thoughts that run through your mind before a (2) ________ ?",
+        "utterances": [],
+        "options": {
+          "A": "long trip",
+          "B": "lengthy trip",
+          "C": "trip long",
+          "D": "long trips"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... mind before a [ long trip ] ? ...",
+        "explanationVi": "- **A.** long trip\n- **B.** lengthy trip\n- **C.** trip long\n- **D.** long trips\nlong (adj) + trip (noun)\nVi phía trước có mạo từ ‘a’ nên ta dùng ‘trip’.",
+        "topicNameVi": "Mạo từ (a / an / the / Ø)",
+        "microRuleFormulaVi": "a/an + N đếm được số ít (chưa xác định) | the + N xác định / so sánh nhất | Ø + N số nhiều/KĐĐ nói chung",
+        "commonTrapWarningVi": "Dùng 'a/an' trước danh từ không đếm được hoặc quên 'the' trong so sánh nhất/vật duy nhất.",
+        "calibratedBand": 6.53,
+        "sentenceXray": {
+          "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+          "leftAnchor": "mind before a",
+          "blankSlot": "long trip",
+          "rightAnchor": "?",
+          "rightBadge": "KẾT THÚC CÂU",
+          "requiredRole": "adj + noun"
+        },
+        "examSeoSlug": "2025-thpt-son-thinh-yen-bai",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Sơn Thịnh - Yên Bái"
+      }
+    ],
+    "minimalPair": null
+  },
+  "WORD_FORMATIONS": {
+    "lessonCode": "WORD_FORMATIONS",
+    "slug": "cach-thanh-lap-tu",
+    "corpusStats": {
+      "thptQuestionCount": 98,
+      "thptExamsAppearingCount": 56,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 6.26
+    },
+    "thptQuestions": [
+      {
+        "number": 3,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "WORD_FORM",
+        "stem": "",
+        "contextSentence": "Born without limbs, Nick has transformed his circumstances into a source of (3) ________ .",
+        "utterances": [],
+        "options": {
+          "A": "strength",
+          "B": "strengthen",
+          "C": "strongly",
+          "D": "strong"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... a source of [ strength ] . ...",
+        "explanationVi": "- **A.** strength /streŋθ/ (n): sức mạnh\n- **B.** strengthen /ˈstreŋθn/ (v): củng cố, làm cho mạnh thêm\n- **C.** strongly /ˈstrɒŋli/ (adv): một cách mạnh mẽ, quyết liệt\n- **D.** strong /strɒŋ/ (adj): mạnh\n- Sau cụm ‘a source of’, ta cần điền một danh từ nên ta chọn ‘strength’ → a source of strength: một nguồn sức mạnh",
+        "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+        "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+        "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+        "calibratedBand": 5.92,
+        "sentenceXray": {
+          "leftBadge": "GIỚI TỪ CHỐT",
+          "leftAnchor": "a source of",
+          "blankSlot": "strength",
+          "rightAnchor": ".",
+          "rightBadge": "KẾT THÚC CÂU",
+          "requiredRole": "Từ loại"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 1,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "WORD_FORM",
+        "stem": "",
+        "contextSentence": "Smart home (1) ________ offers exciting solutions for everyone.",
+        "utterances": [],
+        "options": {
+          "A": "technological",
+          "B": "technology",
+          "C": "technologically",
+          "D": "technician"
+        },
+        "correctAnswer": "B",
+        "keyClue": "... Smart home [ technology ] offers exciting solutions ...",
+        "explanationVi": "- **A.** technological /ˌtek.nəˈlɒdʒ.ɪ.kəl/ (adj): thuộc về công nghệ\n- **B.** technology /tekˈnɒl.ə.dʒi/ (n): công nghệ\n- **C.** technologically /ˌtek.nəˈlɒdʒ.ɪ.kli/ (adv): về mặt công nghệ\n- **D.** technician /tekˈnɪʃ.ən/ (n): kỹ thuật viên\nSau cụm ‘smart home’ (nhà thông minh) ta cần một danh từ chính nên ‘technology’ là danh từ phù hợp, tạo thành cụm ‘smart home technology’ (công nghệ thông minh).",
+        "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+        "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+        "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+        "calibratedBand": 6.18,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "Smart home",
+          "blankSlot": "technology",
+          "rightAnchor": "offers exciting solutions",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Từ loại"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "WORD_FORMS": {
+    "lessonCode": "WORD_FORMS",
+    "slug": "hinh-thuc-cua-tu",
+    "corpusStats": {
+      "thptQuestionCount": 327,
+      "thptExamsAppearingCount": 80,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.59
+    },
+    "thptQuestions": [
+      {
+        "number": 8,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "VOCAB_IN_CONTEXT",
+        "stem": "",
+        "contextSentence": "They look good, taste great, and have all the vitamins to protect your body from diseases and heal from (8) ________ .",
+        "utterances": [],
+        "options": {
+          "A": "damages",
+          "B": "injuries",
+          "C": "wounds",
+          "D": "disabilities"
+        },
+        "correctAnswer": "B",
+        "keyClue": "... and heal from [ injuries ] . ...",
+        "explanationVi": "- **A.** damage /ˈdæmɪdʒ/ (n): sự hư hại, thiệt hại\n- **B.** injury /ˈɪndʒəri/ (n): chấn thương, tổn thương (rộng và bao quát)\n- **C.** wound /wuːnd/ (n): vết thương hở (vết rách, cắt, hoặc lỗ thủng trên da thịt do vật sắc nhọn, vũ khí gây ra)\n- **D.** disability /ˌdɪsəˈbɪləti/ (n): sự khuyết tật, sự tàn tật\n- Dựa vào ngữ cảnh đang nhấn mạnh đến việc rau củ quả giúp bảo vệ và phục hồi cơ thể một cách toàn diện, không chỉ riêng một bệnh tật hay vết thương c",
+        "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+        "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+        "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+        "calibratedBand": 7.17,
+        "sentenceXray": {
+          "leftBadge": "GIỚI TỪ CHỐT",
+          "leftAnchor": "and heal from",
+          "blankSlot": "injuries",
+          "rightAnchor": ".",
+          "rightBadge": "KẾT THÚC CÂU",
+          "requiredRole": "Từ vựng theo ngữ cảnh"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 11,
+        "sectionType": "LEAFLET_CLOZE",
+        "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+        "subtype": "VOCAB_IN_CONTEXT",
+        "stem": "",
+        "contextSentence": "The seminar will also discuss the critical importance of intrinsic (11) ________ and how it significantly influences employee performance and job satisfaction.",
+        "utterances": [],
+        "options": {
+          "A": "opportunities",
+          "B": "environment",
+          "C": "qualifications",
+          "D": "motivation"
+        },
+        "correctAnswer": "D",
+        "keyClue": "... importance of intrinsic [ motivation ] and how it ...",
+        "explanationVi": "- **A.** opportunity /ˌɒp.əˈtjuː.nə.ti/ (n): cơ hội\n- **B.** environment /ɪnˈvaɪə.rən.mənt/ (n): môi trường\n- **C.** qualification /ˌkwɒl.ɪ.fɪˈkeɪ.ʃən/ (n): trình độ, bằng cấp\n- **D.** motivation /ˌməʊ.tɪˈveɪ.ʃən/ (n): động lực",
+        "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+        "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+        "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+        "calibratedBand": 8,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "importance of intrinsic",
+          "blankSlot": "motivation",
+          "rightAnchor": "and how it",
+          "rightBadge": "MỆNH ĐỀ NỐI SAU",
+          "requiredRole": "Từ vựng theo ngữ cảnh"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "WORD_ACRONYMS": {
+    "lessonCode": "WORD_ACRONYMS",
+    "slug": "tu-viet-tat-acronyms",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "WORD_IDIOMS": {
+    "lessonCode": "WORD_IDIOMS",
+    "slug": "thanh-ngu",
+    "corpusStats": {
+      "thptQuestionCount": 132,
+      "thptExamsAppearingCount": 65,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.6
+    },
+    "thptQuestions": [
+      {
+        "number": 5,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "COLLOCATION",
+        "stem": "",
+        "contextSentence": "Nick's dynamic and engaging approach has (5) ________ a lasting impact on audiences of all ages and backgrounds.",
+        "utterances": [],
+        "options": {
+          "A": "made",
+          "B": "put",
+          "C": "paid",
+          "D": "taken"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... engaging approach has [ made ] a lasting impact ...",
+        "explanationVi": "- make an impact on somebody: tạo ra, có tác động đến ai",
+        "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+        "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+        "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+        "calibratedBand": 6.9,
+        "sentenceXray": {
+          "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+          "leftAnchor": "engaging approach has",
+          "blankSlot": "made",
+          "rightAnchor": "a lasting impact",
+          "rightBadge": "CỤM DANH TỪ SAU",
+          "requiredRole": "Cụm từ cố định (Collocations)"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 5,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "COLLOCATION",
+        "stem": "",
+        "contextSentence": "Our technology (5) ________ like a charm in every home.",
+        "utterances": [],
+        "options": {
+          "A": "performs",
+          "B": "takes",
+          "C": "works",
+          "D": "operates"
+        },
+        "correctAnswer": "C",
+        "keyClue": "... Our technology [ works ] like a charm ...",
+        "explanationVi": "- work like a charm: hoạt động trơn tru, hiệu quả hoàn hảo, không gặp trục trặc",
+        "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+        "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+        "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+        "calibratedBand": 6.74,
+        "sentenceXray": {
+          "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+          "leftAnchor": "Our technology",
+          "blankSlot": "works",
+          "rightAnchor": "like a charm",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Thành ngữ (Idioms)"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "REP_CHANGES": {
+    "lessonCode": "REP_CHANGES",
+    "slug": "thay-doi-thi-tinh-tu-va-trang-tu",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "REP_TYPES": {
+    "lessonCode": "REP_TYPES",
+    "slug": "cach-doi-cau-truc-tiep-sang-cau-gian-tiep",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "PASSIVE_RULES": {
+    "lessonCode": "PASSIVE_RULES",
+    "slug": "quy-tac-chuyen-cau-chu-dong-sang-cau-bi-dong",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "PASSIVE_SPECIAL": {
+    "lessonCode": "PASSIVE_SPECIAL",
+    "slug": "mot-so-dang-cau-bi-dong-dac-biet",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  },
+  "SENT_CLASSIFICATION_KINDS": {
+    "lessonCode": "SENT_CLASSIFICATION_KINDS",
+    "slug": "phan-loai-cau-va-cac-loai-cau",
+    "corpusStats": {
+      "thptQuestionCount": 1558,
+      "thptExamsAppearingCount": 81,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.66
+    },
+    "thptQuestions": [
+      {
+        "number": 18,
+        "sectionType": "PASSAGE_CLOZE",
+        "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+        "subtype": "CLAUSE_INSERTION",
+        "stem": "",
+        "contextSentence": "(18) ________ , these mentors often see potential that students themselves might overlook, guiding them towards self-discovery and personal growth.",
+        "utterances": [],
+        "options": {
+          "A": "Having consistently provided a supportive and challenging environment",
+          "B": "Becoming an indispensable source of inspiration and guidance for students",
+          "C": "By deeply understanding students' individual needs and aspirations",
+          "D": "Recognizing unique strengths and fostering a love for lifelong learning"
+        },
+        "correctAnswer": "C",
+        "keyClue": "... [ By deeply understanding students' individual needs and aspirations ] , these mentors ...",
+        "explanationVi": "- **A.** Luôn cung cấp một môi trường hỗ trợ và đầy thử thách => Sai vì ngữ nghĩa không liên kết với ý ‘nhìn thấy tiềm năng mà bản thân học sinh có thể bỏ qua’ ở vế sau.\n- **B.** Trở thành một nguồn cảm hứng và hướng dẫn không thể thiếu đối với học sinh => Sai vì ngữ nghĩa không liên kết với ý ‘nhìn thấy tiềm năng mà bản thân học sinh có thể bỏ qua’ ở vế sau.\n- **C.** Bằng cách hiểu sâu sắc nhu cầu và khát vọng cá nhân của học sinh => Đúng vì mô tả cách th",
+        "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+        "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+        "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+        "calibratedBand": 8.51,
+        "sentenceXray": {
+          "leftBadge": "MỞ ĐẦU CÂU",
+          "leftAnchor": "",
+          "blankSlot": "By deeply understanding students' individual needs and aspirations",
+          "rightAnchor": ", these mentors",
+          "rightBadge": "CỤM DANH TỪ SAU",
+          "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      },
+      {
+        "number": 39,
+        "sectionType": "PASSAGE_CLOZE",
+        "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+        "subtype": "CLAUSE_INSERTION",
+        "stem": "",
+        "contextSentence": "(39) ________ , these smaller initiatives may influence them to rethink their practices.",
+        "utterances": [],
+        "options": {
+          "A": "While large supermarkets are slow to change their long-established practices",
+          "B": "Because environmental initiatives often require significant financial investment",
+          "C": "If government regulations fail to keep pace with environmental challenges",
+          "D": "Since consumer awareness of sustainability issues varies across social groups"
+        },
+        "correctAnswer": "A",
+        "keyClue": "... [ While large supermarkets are slow to change their long-established practices ] , these smaller ...",
+        "explanationVi": "- Vì câu đã có mệnh đề chính ‘these smaller initiatives may influence them to rethink their practices’, ta xét từng lựa chọn để bổ sung thông tin phù hợp:\n- **A.** Trong khi các siêu thị lớn chậm thay đổi những thông lệ đã được thiết lập từ lâu của mình\n→ Đúng, liên kết mạch lạc với câu trước đó về việc tiến trình hướng tới sự bền vững diễn ra chậm chạp, đồng thời có ngữ nghĩa phù hợp với mệnh đề chính của câu (hai mệnh đề mang hàm ý tương phản: trong khi ",
+        "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+        "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+        "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+        "calibratedBand": 7.8,
+        "sentenceXray": {
+          "leftBadge": "MỞ ĐẦU CÂU",
+          "leftAnchor": "",
+          "blankSlot": "While large supermarkets are slow to change their long-established practices",
+          "rightAnchor": ", these smaller",
+          "rightBadge": "CỤM DANH TỪ SAU",
+          "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+        },
+        "examSeoSlug": "2026-kscl-so-gd-hung-yen-ma-de-le-1109",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên – Mã Đề Lẻ (1109)"
+      }
+    ],
+    "minimalPair": null
+  },
+  "SENT_BASIC_PATTERNS": {
+    "lessonCode": "SENT_BASIC_PATTERNS",
+    "slug": "cac-mau-cau-co-ban",
+    "corpusStats": {
+      "thptQuestionCount": 64,
+      "thptExamsAppearingCount": 55,
+      "totalThptExams": 81,
+      "avgThptIrtBand": 7.09
+    },
+    "thptQuestions": [
+      {
+        "number": 1,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "WORD_ORDER",
+        "stem": "",
+        "contextSentence": "UNBREAKABLE SPIRIT: AN EVENING WITH NICK VUJICIC We are thrilled to announce that (1) ________ Nick Vujicic will be visiting our community for an exclusive seminar (2) ________ to inspire, empower, and create lasting change.",
+        "utterances": [],
+        "options": {
+          "A": "world-renowned motivation speaker",
+          "B": "motivation world-renowned speaker",
+          "C": "world-renowned motivational speaker",
+          "D": "motivational world-renowned speaker"
+        },
+        "correctAnswer": "C",
+        "keyClue": "... to announce that [ world-renowned motivational speaker ] Nick Vujicic will ...",
+        "explanationVi": "- Ta có ‘motivational speaker’ (diễn giả truyền cảm hứng) là cụm danh từ chính.\n- Ta dùng tính từ ‘world-renowned’ (nổi tiếng thế giới) đứng trước cụm danh từ này để bổ nghĩa.",
+        "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+        "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+        "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+        "calibratedBand": 7.73,
+        "sentenceXray": {
+          "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+          "leftAnchor": "to announce that",
+          "blankSlot": "world-renowned motivational speaker",
+          "rightAnchor": "Nick Vujicic will",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Trật tự từ"
+        },
+        "examSeoSlug": "2026-cum-8-truong-thpt-hai-phong",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Cụm 8 Trường THPT - Hải Phòng"
+      },
+      {
+        "number": 2,
+        "sectionType": "ADV_CLOZE",
+        "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+        "subtype": "WORD_ORDER",
+        "stem": "",
+        "contextSentence": "Our (2) ________ help you connect nature with technology.",
+        "utterances": [],
+        "options": {
+          "A": "innovative systems garden",
+          "B": "garden innovative systems",
+          "C": "systems garden innovative",
+          "D": "innovative garden systems"
+        },
+        "correctAnswer": "D",
+        "keyClue": "... Our [ innovative garden systems ] help you connect ...",
+        "explanationVi": "- innovative /ˈɪn.ə.və.tɪv/ (adj): sáng tạo, đổi mới\n- garden /ˈɡɑː.dən/ (n): khu vườn\n- system /ˈsɪs.təm/ (n): hệ thống\nTa dùng danh từ phụ ‘garden’ đứng trước danh từ chính số nhiều ‘systems’ tạo thành cụm ‘garden systems’ (hệ thống sân vườn). Tính từ ‘innovative’ đứng trước bổ nghĩa cho cả cụm.\n→ Trật tự từ đúng: innovative garden systems (Hệ thống sân vườn sáng tạo)",
+        "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+        "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+        "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+        "calibratedBand": 6.78,
+        "sentenceXray": {
+          "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+          "leftAnchor": "Our",
+          "blankSlot": "innovative garden systems",
+          "rightAnchor": "help you connect",
+          "rightBadge": "CHỐT NGỮ CẢNH SAU",
+          "requiredRole": "Trật tự từ"
+        },
+        "examSeoSlug": "2026-kscl-lien-truong-thpt-bac-ninh-2",
+        "examTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Liên Trường THPT Bắc Ninh"
+      }
+    ],
+    "minimalPair": null
+  },
+  "PRACTICE_SENTENCE_TRANSFORMATION": {
+    "lessonCode": "PRACTICE_SENTENCE_TRANSFORMATION",
+    "slug": "viet-lai-cau-sao-cho-nghia-khong-doi-283-cau",
+    "corpusStats": null,
+    "thptQuestions": [],
+    "minimalPair": null
+  }
+}

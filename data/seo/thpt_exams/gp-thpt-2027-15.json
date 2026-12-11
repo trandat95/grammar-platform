@@ -1,0 +1,798 @@
+{
+  "priorityRank": 28,
+  "seoSlug": "gp-thpt-2027-15",
+  "examSlug": "gp-thpt-2027-15",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 15 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 15 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 15 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1147,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Harborview International Book Fair 2027",
+    "Breathe Better: Simple Habits For Cleaner Indoor Air",
+    "Precision Medicine And The Genomic Revolution",
+    "Floating Cities Of The Future"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 15 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1147 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Harborview International Book Fair 2027 & Breathe Better: Simple Habits For Cleaner Indoor Air.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "This autumn, the Harborview Convention Center will host the 12th International Book Fair, a four-day cultural gathering (1) ________ readers with independent publishers from over thirty countries.",
+      "utterances": [],
+      "options": {
+        "A": "connected",
+        "B": "connecting",
+        "C": "is connecting",
+        "D": "which connected"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Rút gọn mệnh đề quan hệ chủ động",
+      "explanationVi": "Câu đã có động từ chính `will host`, chỗ trống bổ nghĩa cho `a four-day cultural gathering` mang nghĩa chủ động (sự kiện kết nối độc giả với các nhà xuất bản độc lập) → rút gọn `which connects` thành **connecting**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.7,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "four-day cultural gathering",
+        "blankSlot": "connecting",
+        "rightAnchor": "readers with independent",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "- Ventilate strategically: Open windows on opposite sides of a room for ten minutes each morning to let fresh air circulate, while keeping them shut during (7) ________ peak rush-hour traffic near busy roads.",
+      "utterances": [],
+      "options": {
+        "A": "a few",
+        "B": "many",
+        "C": "several",
+        "D": "periods of"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Cụm danh từ chỉ thời lượng / lượng từ (Determiners)",
+      "explanationVi": "Danh từ `peak rush-hour traffic` là danh từ không đếm được, nên loại `a few`, `many`, `several` (chỉ đi với danh từ đếm được số nhiều) → chọn **periods of** (những khung giờ/khoảng thời gian cao điểm giao thông).",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 6.86,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "them shut during",
+        "blankSlot": "periods of",
+        "rightAnchor": "peak rush-hour traffic",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm danh từ chỉ thời lượng / lượng từ (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Minh",
+          "text": "Actually, I've switched to audiobooks during my morning bus ride, and I already finished two science histories this month."
+        },
+        {
+          "label": "b",
+          "speaker": "Lan",
+          "text": "Have you had any time to read for pleasure lately, Minh, or has exam prep taken over completely?"
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "That's a clever workaround—I might try downloading one for my evening walks too."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "b-c-a",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Lan hỏi Minh dạo này có thời gian đọc sách giải trí không → (a) Minh trả lời đã chuyển sang nghe sách nói trên xe buýt → (c) Lan khen đó là cách hay và muốn thử theo. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Today, rapid advances in genomic sequencing are ushering in precision medicine—an approach (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "what tailors medical treatments to a person's unique genetic makeup, lifestyle, and environment",
+        "B": "tailored medical treatments to a person's unique genetic makeup, lifestyle, and environment",
+        "C": "which tailored medical treatments to a person's unique genetic makeup, lifestyle, and environment",
+        "D": "that tailors medical treatments to a person's unique genetic makeup, lifestyle, and environment"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Mệnh đề quan hệ chủ động",
+      "explanationVi": "Bổ nghĩa cho `an approach` (một phương pháp cá nhân hóa phác đồ điều trị...) ở thì hiện tại đơn, mang nghĩa chủ động → **that tailors medical treatments to a person's unique genetic makeup, lifestyle, and environment**. Loại A (`what` không dùng sau danh từ tiền ngữ), B (bị động sai nghĩa), C (quá khứ đơn không hợp chân lý hiện tại).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.86,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "precision medicine—an approach",
+        "blankSlot": "that tailors medical treatments to a person's unique genetic makeup, lifestyle, and environment",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 2 as a function performed by each interconnected floating module?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "generating solar electricity",
+        "B": "desalinating seawater",
+        "C": "harvesting offshore wind energy",
+        "D": "treating organic waste via hydroponic greenhouses"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 2 liệt kê các chức năng của mỗi mô-đun nổi gồm: tạo điện mặt trời (`generate its own solar power` - A), khử muối nước biển (`desalinate seawater` - B), xử lý rác hữu cơ qua nhà kính thủy canh (`treat organic waste through closed-loop hydroponic greenhouses` - D). Không nhắc đến khai thác điện gió ngoài khơi (**C**).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "harvesting offshore wind energy",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.7
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.61
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.04
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.77
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.86
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.41
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.87
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.35
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.35
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.69
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.61
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.55
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.86
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.85
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.41
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.43
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.45
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.79
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.95
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.69
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.58
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.26
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.71
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.84
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.48
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.45
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.33
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Yet alongside these vital instruments orbits a growing cloud of metallic junk, ranging from spent rocket boosters to millimeter-sized shards.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[III]",
+        "C": "[II]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu trước `[III]` nói về hàng chục nghìn vệ tinh đang hoạt động (`these vital instruments`), câu cần chèn chuyển ý bằng `Yet alongside these vital instruments orbits a growing cloud of metallic junk...` (rác kim loại từ tầng tên lửa đến mảnh vỡ milimet), dẫn thẳng sang câu sau nói về tốc độ bay 27.000 km/h khiến ngay cả mảnh sơn hay ốc vít cũng phá hỏng tàu vũ trụ → vị trí **[III]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.26,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "By analyzing a tumor's DNA profile, doctors can select targeted therapies that attack cancer cells while sparing healthy tissue, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "which markedly reduces the debilitating side effects associated with conventional chemotherapy",
+        "B": "that markedly reduces the debilitating side effects associated with conventional chemotherapy",
+        "C": "reduced the debilitating side effects associated with conventional chemotherapy",
+        "D": "where it markedly reduces the debilitating side effects associated with conventional chemotherapy"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng `which` thay thế cho cả sự việc \"chọn liệu pháp nhắm trúng đích tiêu diệt tế bào ung thư mà bảo toàn mô lành\" → **which markedly reduces...**. Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.85,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "sparing healthy tissue,",
+        "blankSlot": "which markedly reduces the debilitating side effects associated with conventional chemotherapy",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "For instance, an average household electric drill is used for fewer than fifteen minutes over its entire lifetime before sitting idle in a closet."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Community tool libraries address this inefficiency by letting residents borrow drills, ladders, sewing machines, and gardening gear for a modest annual fee."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Beyond saving families hundreds of dollars, shared inventories significantly lower the raw materials and factory emissions needed to manufacture duplicate goods."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Modern apartment living often leaves residents with neither the storage space nor the budget to purchase specialized maintenance equipment."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Consequently, neighborhood lending hubs are gaining momentum as practical cornerstones of the urban sharing economy."
+        }
+      ],
+      "options": {
+        "A": "d-b-a-c-e",
+        "B": "b-d-a-c-e",
+        "C": "d-a-b-c-e",
+        "D": "a-d-b-c-e"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(d) Nêu thực trạng sống ở căn hộ hiện đại thiếu chỗ chứa và ngân sách mua đồ sửa chữa → (a) \"For instance...\" dẫn chứng máy khoan gia đình dùng chưa tới 15 phút cả đời → (b) \"Community tool libraries address this inefficiency...\" nêu giải pháp thư viện dụng cụ cộng đồng → (c) \"Beyond saving...\" mở rộng lợi ích môi trường → (e) \"Consequently...\" kết luận vai trò của mô hình này trong kinh tế chia sẻ. Thứ tự đúng: **d-a-b-c-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → a → b → c → e",
+        "rightAnchor": "Chốt ý (e): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Critics also caution that floating developments could inadvertently become exclusive enclaves for affluent buyers unless public housing quotas are embedded from the outset.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Critics insist that floating neighborhoods should be reserved exclusively for wealthy investors to cover high construction costs.",
+        "B": "Public housing quotas have already prevented affluent residents from purchasing apartments in floating districts.",
+        "C": "Skeptics warn that without early requirements for affordable public housing, floating communities might unintentionally turn into luxury zones only the wealthy can access.",
+        "D": "Critics argue that floating cities are too unstable to support either affluent residents or public housing projects."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Critics also caution` = `Skeptics warn`; `unless public housing quotas are embedded from the outset` = `without early requirements for affordable public housing`; `inadvertently become exclusive enclaves for affluent buyers` = `unintentionally turn into luxury zones only the wealthy can access` → **C**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Skeptics warn that without early requirements for affordable public housing, floating communities might unintentionally turn into luxury zones only the wealthy can access.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "During intense monsoon downpours, impervious concrete surfaces prevent rain from soaking into the ground, overwhelming municipal storm drains."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To counter this dual challenge of seasonal flooding and dry-season water scarcity, several Asian cities are reviving rooftop rainwater harvesting."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Once filtered through simple mesh screens and stored in underground cisterns, the collected water can safely irrigate public parks and flush building toilets."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "However, installing storage tanks across older residential districts still requires targeted subsidies so lower-income homeowners can afford the upfront cost."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "When supported by smart municipal incentives, decentralized rain capture reduces flood peaks while easing pressure on regional reservoirs."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "a-b-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn giải thích – giải pháp",
+      "explanationVi": "(a) Nêu vấn đề bề mặt bê tông gây ngập úng mùa mưa → (b) \"To counter this dual challenge...\" nêu giải pháp thu gom nước mưa mái nhà → (c) Mô tả quy trình lọc và tái sử dụng nước mưa → (d) \"However...\" nêu rào cản chi phí lắp đặt ở khu dân cư cũ → (e) Kết luận hiệu quả khi có chính sách hỗ trợ hợp lý. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn giải thích – giải pháp"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Private satellite firms have already solved orbital congestion by voluntarily paying for deep-space disposal.",
+        "B": "The Kessler syndrome proves that collisions in low-Earth orbit can never damage active commercial satellites.",
+        "C": "National governments own separate orbital lanes and charge steep fines to any company leaving debris behind.",
+        "D": "Because no single nation owns orbit, operators externalize disposal costs onto all users, risking a runaway chain reaction of collisions."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 lý giải tắc nghẽn quỹ đạo như \"bi kịch của tài sản chung\": không quốc gia nào sở hữu quỹ đạo nên các hãng phóng bỏ mặc chi phí dọn rác, đẩy rủi ro va chạm lên mọi bên và có nguy cơ gây hiệu ứng dây chuyền Kessler → **D**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Because no single nation owns orbit, operators externalize disposal costs onto all users, risking a runaway chain reaction of collisions.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Because space debris ignores national borders, strict rules imposed by one country will fail if rival launch providers simply register spacecraft under lenient jurisdictions.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Rival launch providers always obey strict domestic space laws regardless of where their spacecraft are registered.",
+        "B": "National borders in low-Earth orbit prevent debris from drifting into another country's satellite lanes.",
+        "C": "Since orbital junk crosses all boundaries, tough regulations in a single nation will be ineffective if competing firms relocate registrations to countries with weaker oversight.",
+        "D": "Countries with lenient oversight have agreed to ban all commercial rocket launches until debris is removed."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`ignores national borders` = `crosses all boundaries`; `strict rules imposed by one country will fail` = `tough regulations in a single nation will be ineffective`; `register spacecraft under lenient jurisdictions` = `relocate registrations to countries with weaker oversight` → **C**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Since orbital junk crosses all boundaries, tough regulations in a single nation will be ineffective if competing firms relocate registrations to countries with weaker oversight.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Expanding diverse genetic biobanks and lowering sequencing costs will ensure that precision medicine becomes not a luxury reserved for wealthy clinics, (22) ________.",
+      "utterances": [],
+      "options": {
+        "A": "but a foundational standard of care accessible to communities worldwide",
+        "B": "or an experimental curiosity limited to university laboratories",
+        "C": "nor a substitute for basic preventive hygiene and vaccines",
+        "D": "so that pharmaceutical companies can eliminate clinical trials"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Cấu trúc song song (`not ... but ...`)",
+      "explanationVi": "Vế trước có `not a luxury reserved for wealthy clinics` (không phải món xa xỉ chỉ dành cho phòng khám giàu có) → vế sau đối xứng bằng **but a foundational standard of care accessible to communities worldwide**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.45,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "for wealthy clinics,",
+        "blankSlot": "but a foundational standard of care accessible to communities worldwide",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Cấu trúc song song (not ... but ...)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 15 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 17
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "qualification",
+      "word": "qualification",
+      "meaningVi": "bằng cấp, trình độ chuyên môn"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    },
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "7f26a124483358cbf7aaf1540eb2a29f"
+}

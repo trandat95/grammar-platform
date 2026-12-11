@@ -1,0 +1,803 @@
+{
+  "priorityRank": 27,
+  "seoSlug": "gp-thpt-2027-14",
+  "examSlug": "gp-thpt-2027-14",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 14 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 14 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 14 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1171,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Highlands Sustainable Coffee Expo 2027",
+    "Unplug To Recharge: Preventing Digital Burnout",
+    "3D-Printed Homes: Reimagining Affordable Housing",
+    "Migratory Birds And The Hidden Cost Of Artificial Night Light"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 14 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1171 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Highlands Sustainable Coffee Expo 2027 & Unplug To Recharge: Preventing Digital Burnout.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Visit the Highlands Sustainable Coffee Expo, a landmark gathering (1) ________ to celebrate ethical cultivation across Vietnam's Central Highlands.",
+      "utterances": [],
+      "options": {
+        "A": "organizing",
+        "B": "which organized",
+        "C": "was organized",
+        "D": "organized"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính \"Visit\", danh từ `a landmark gathering` mang nghĩa bị động (\"được tổ chức để tôn vinh canh tác có đạo đức\") → rút gọn `which is organized` thành quá khứ phân từ **organized**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.68,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "a landmark gathering",
+        "blankSlot": "organized",
+        "rightAnchor": "to celebrate ethical",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Silence non-urgent alerts: Turn off badges and pop-up banners from (7) ________ messaging apps during evening revision so your attention stays intact.",
+      "utterances": [],
+      "options": {
+        "A": "several",
+        "B": "another",
+        "C": "every",
+        "D": "much"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Phía sau là danh từ đếm được số nhiều `messaging apps` → dùng **several** (một vài, nhiều). `another` và `every` đi với danh từ số ít; `much` đi với danh từ không đếm được.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.25,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "pop-up banners from",
+        "blankSlot": "several",
+        "rightAnchor": "messaging apps during",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Huy",
+          "text": "You seem so much more energetic in class this week, Thao! Did you change your routine?"
+        },
+        {
+          "label": "b",
+          "speaker": "Thao",
+          "text": "Yes! I started leaving my phone outside my bedroom at 10 p.m., and I finally sleep through the night."
+        },
+        {
+          "label": "c",
+          "speaker": "Huy",
+          "text": "That sounds like a game-changer—I really need to stop scrolling in bed before our mock exams."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "c-a-b",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(a) Huy nhận xét Thảo tuần này nhiều năng lượng hơn và hỏi có đổi thói quen không → (b) Thảo xác nhận đã để điện thoại ngoài phòng ngủ từ 10 giờ tối nên ngủ ngon suốt đêm → (c) Huy khen đó là bước ngoặt và bảo mình cũng cần ngừng lướt điện thoại trên giường trước kỳ thi thử. Thứ tự đúng: **a-b-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.88,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "a → b → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Once a digital blueprint is uploaded to the onsite printer, (18) ________, forming curved or straight structural walls with millimeter precision.",
+      "utterances": [],
+      "options": {
+        "A": "extruding a fast-curing concrete mixture layer by layer",
+        "B": "a fast-curing concrete mixture extruding layer by layer",
+        "C": "which extrudes a fast-curing concrete mixture layer by layer",
+        "D": "a robotic arm extrudes a fast-curing concrete mixture layer by layer"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau mệnh đề phụ chỉ thời gian `Once a digital blueprint is uploaded to the onsite printer,`, câu cần mệnh đề chính có đủ Chủ ngữ + Động từ chia thì → **a robotic arm extrudes a fast-curing concrete mixture layer by layer**. A, B, C đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "the onsite printer,",
+        "blankSlot": "a robotic arm extrudes a fast-curing concrete mixture layer by layer",
+        "rightAnchor": ", forming curved",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as an advantage of migrating after sunset?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "cooler air",
+        "B": "calmer winds",
+        "C": "abundant roadside insects",
+        "D": "fewer daytime predators"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 nêu 3 lợi ích của việc di cư sau hoàng hôn: `cooler air` (A), `calmer winds` (B), `fewer daytime predators` (D). Không đề cập đến `abundant roadside insects` (C).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "abundant roadside insects",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.68
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.01
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.53
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.06
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.36
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.25
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.05
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.37
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.35
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.08
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.23
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.88
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.14
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.97
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.47
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.56
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.89
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.61
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.77
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.73
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.82
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.78
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.42
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.61
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.94
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.47
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.87
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.45
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.32
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Families moving into these printed neighborhoods, (19) ________, report lower indoor cooling costs because the hollow layered walls can be filled with insulating foam or natural fibers.",
+      "utterances": [],
+      "options": {
+        "A": "whom homes withstand earthquakes and extreme heat",
+        "B": "whose homes withstand earthquakes and extreme heat",
+        "C": "where homes withstand earthquakes and extreme heat",
+        "D": "that homes withstand earthquakes and extreme heat"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề quan hệ sở hữu (`whose + N`)",
+      "explanationVi": "Bổ nghĩa cho `Families moving into these printed neighborhoods` với nghĩa \"những ngôi nhà của họ chịu được động đất và nắng nóng cực đoan\" → dùng **whose homes withstand earthquakes and extreme heat**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.89,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "these printed neighborhoods,",
+        "blankSlot": "whose homes withstand earthquakes and extreme heat",
+        "rightAnchor": ", report lower",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ sở hữu (whose + N)"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"For generations, seeing a photograph or hearing a voice recording served as near-irrefutable proof that an event had truly occurred.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu ngay sau `[I]` bắt đầu bằng `Today, however, generative artificial intelligence can synthesize convincing video footage...` — từ tương phản `however` và mốc thời gian `Today` đòi hỏi ngay trước đó phải có một câu nói về quá khứ khi ảnh và bản ghi âm từng là bằng chứng gần như không thể chối cãi (`\"For generations, seeing a photograph or hearing a voice recording served as near-irrefutable proof that an event had truly occurred.\"`) → vị trí **[I]** hoàn",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [I]",
+        "blankSlot": "[I]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"By redesigning how cities illuminate the dark, communities can safeguard vital ecological corridors while creating healthier, more energy-efficient neighborhoods for themselves.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cities must sacrifice neighborhood energy efficiency if they want to protect ecological corridors for migratory birds.",
+        "B": "Ecological corridors can only survive if communities abolish all streetlamps and commercial lighting permanently.",
+        "C": "Rethinking urban nighttime lighting allows communities to protect crucial wildlife routes while simultaneously improving local health and energy savings.",
+        "D": "Healthier urban neighborhoods require brighter nighttime illumination to keep migratory wildlife away from residential corridors."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`redesigning how cities illuminate the dark` = `Rethinking urban nighttime lighting`; `safeguard vital ecological corridors` = `protect crucial wildlife routes`; `creating healthier, more energy-efficient neighborhoods` = `improving local health and energy savings` → khớp 100% với **C**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Rethinking urban nighttime lighting allows communities to protect crucial wildlife routes while simultaneously improving local health and energy savings.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Every spring and autumn, billions of songbirds migrate thousands of kilometers at night, guided by stars and Earth's magnetic field."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, brightly lit downtown skylines disorient these nocturnal travelers, drawing them into fatal collisions with glass office towers."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "To prevent this seasonal tragedy, conservationists have launched \"Lights Out\" campaigns urging building managers to dim non-essential illumination during peak migration weeks."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Remarkably, turning off decorative facade lights not only slashes bird mortality by up to 80 percent but also saves cities substantial electricity costs."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Simple changes in how we illuminate our night skies can therefore protect fragile wildlife while benefiting municipal budgets."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-a-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn giải pháp bảo tồn",
+      "explanationVi": "(a) Giới thiệu tập tính di cư ban đêm theo sao và từ trường của hàng tỷ loài chim → (b) \"However...\" nêu tác hại của ánh sáng đô thị khiến chim va vào tòa nhà kính → (c) \"To prevent this seasonal tragedy...\" giới thiệu chiến dịch \"Tắt Đèn\" → (d) \"Remarkably...\" nêu hiệu quả kép vừa giảm 80% tỷ lệ chim chết vừa tiết kiệm điện → (e) \"therefore...\" câu kết tổng quát. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn giải pháp bảo tồn"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________, automated printing enables architects to experiment with organic, rounded wall geometries that resist strong winds better than rigid rectangular corners.",
+      "utterances": [],
+      "options": {
+        "A": "Because traditional masons refuse to use digital blueprints",
+        "B": "Despite the complete ban on concrete in residential zones",
+        "C": "Beyond speeding up assembly and improving thermal comfort",
+        "D": "Although curved walls collapse quickly during mild storms"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Liên kết ý giữa các câu trong đoạn",
+      "explanationVi": "Đoạn trước đề cập tốc độ xây dựng (`speed`) và khả năng cách nhiệt giảm chi phí làm mát (`lower indoor cooling costs`), câu sau mở rộng sang thiết kế tường bo tròn chống gió mạnh → cụm chuyển tiếp **Beyond speeding up assembly and improving thermal comfort** (Không chỉ đẩy nhanh lắp ráp và cải thiện tiện nghi nhiệt) khớp mạch nhất.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Beyond speeding up assembly and improving thermal comfort",
+        "rightAnchor": ", automated printing",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Liên kết ý giữa các câu trong đoạn"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Proving that authentic media is genuine is becoming just as important as trying to detect fake media.",
+        "B": "The invention of photography completely eliminated public trust in all printed newspapers during the nineteenth century.",
+        "C": "Camera manufacturers refuse to cooperate with newsrooms on tamper-evident digital standards.",
+        "D": "Viewers can easily spot modern deepfakes with the naked eye if they watch videos in slow motion."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 giải thích vì công cụ tạo giả liên tục qua mặt bộ phát hiện (`generation tools constantly evolve to outsmart detectors`), liên minh báo chí và hãng máy ảnh đẩy mạnh `\"content credentials\"` để chứng thực tệp gốc ngay lúc chụp → suy ra việc chứng minh nội dung thật là nguyên bản đang trở nên quan trọng không kém việc phát hiện nội dung giả (**A**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Proving that authentic media is genuine is becoming just as important as trying to detect fake media.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "First, robotic gantry nozzles deposit layers of specialized concrete mortar rapidly, cutting wall-assembly times from weeks to just a few days."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Rising land prices and skilled labor shortages have placed decent housing out of reach for millions of working families worldwide."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Moreover, digital blueprints minimize material offcuts, reducing construction debris compared with conventional brick-and-mortar sites."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In response, housing nonprofits and engineering startups are testing large-scale 3D printing to build durable, affordable homes."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "While building codes and insulation standards are still evolving, 3D-printed neighborhoods offer a promising tool for tackling urban housing deficits."
+        }
+      ],
+      "options": {
+        "A": "b-a-d-c-e",
+        "B": "b-d-a-c-e",
+        "C": "d-b-a-c-e",
+        "D": "b-d-c-a-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề nêu vấn đề giá đất và thiếu nhân công khiến nhà ở ngoài tầm với → (d) \"In response...\" giới thiệu giải pháp in 3D quy mô lớn → (a) \"First...\" nêu ưu điểm tốc độ lắp tường nhanh → (c) \"Moreover...\" bổ sung ưu điểm giảm phế thải xây dựng → (e) \"While building codes...\" kết luận triển vọng. Thứ tự đúng: **b-d-a-c-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → d → a → c → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Deepfakes are dangerous only for banking security and have no measurable impact on political elections.",
+        "B": "Media scholars believe universal skepticism helps citizens easily distinguish genuine recordings from AI clips.",
+        "C": "Beyond enabling direct scams and election hoaxes, deepfakes fuel the \"liar's dividend,\" allowing wrongdoers to dismiss real evidence and eroding trust in verified facts.",
+        "D": "Financial scammers rely primarily on Hollywood visual-effects studios to produce fraudulent audio messages."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 trình bày hai mối nguy: lừa đảo trực tiếp (giả giọng lãnh đạo chuyển tiền, video giả bầu cử) và \"lợi tức của kẻ nói dối\" (`liar's dividend`) giúp kẻ xấu phủ nhận bằng chứng thật, làm xói mòn niềm tin vào sự thật đã kiểm chứng → **C** tóm tắt trọn vẹn nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Beyond enabling direct scams and election hoaxes, deepfakes fuel the \"liar's dividend,\" allowing wrongdoers to dismiss real evidence and eroding trust in verified facts.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 14 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "balance",
+      "word": "balance",
+      "meaningVi": "số dư (tài khoản), sự cân bằng; cân đối sổ sách"
+    },
+    {
+      "slug": "attendance",
+      "word": "attendance",
+      "meaningVi": "sự tham dự, số người tham dự"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "c4e13b51d90e646b7a2b09ffb43f96e5"
+}

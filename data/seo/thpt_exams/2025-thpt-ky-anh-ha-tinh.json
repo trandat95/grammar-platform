@@ -1,0 +1,797 @@
+{
+  "priorityRank": 73,
+  "seoSlug": "2025-thpt-ky-anh-ha-tinh",
+  "examSlug": "2025_thpt-ky-anh-ha-tinh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kỳ Anh - Hà Tĩnh",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Kỳ Anh - Hà Tĩnh (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kỳ Anh - Hà Tĩnh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ha-tinh",
+  "provinceName": "Hà Tĩnh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1133,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Discover New Travel Buddies With Travelmate",
+    "A Football Player",
+    "Vietnamese Cultural Identity",
+    "News"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kỳ Anh - Hà Tĩnh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1133 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Discover New Travel Buddies With Travelmate & A Football Player.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Will they share the same (1) ________ for adventure, or will they prefer a more relaxing trip?",
+      "utterances": [],
+      "options": {
+        "A": "enthusiastically",
+        "B": "enthusiast",
+        "C": "enthusiasm",
+        "D": "enthusiastic"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... share the same [ enthusiasm ] for adventure, or ...",
+      "explanationVi": "- **A.** enthusiastically\n- **B.** enthusiast\nly want (6)\n(Adapted from Global Travel)\n- **C.** enthusiasm\n- **D.** enthusiastic\nDICH BAI:\nDISCOVER NEW TRAVEL BUDDIES WITH | Kham Phá Ban Đông Hành Mới Cho Chuyến Du TRAVELMATE Lich Với TravelMate\n“Who will you explore your next destination with?\nWill they share the same enthusiasm for adventure. or will they prefer a more relaxing trip?\" If you often wonder about your travel companions before your next vaca",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.67,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "share the same",
+        "blankSlot": "enthusiasm",
+        "rightAnchor": "for adventure, or",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "This not only fills landfills but also (8) ________ aquatic ecosystems, harming marine wildlife.",
+      "utterances": [],
+      "options": {
+        "A": "devastates",
+        "B": "nourishes",
+        "C": "conserves",
+        "D": "enhances"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... landfills but also [ devastates ] aquatic ecosystems, harming ...",
+      "explanationVi": "- **A.** devastates\n- **A.** devastates: tan pha\n- **B.** nourishes: nuôi dưỡng\n- **C.** conserves: bao tôn\n- **D.** enhances: nang cao",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "landfills but also",
+        "blankSlot": "devastates",
+        "rightAnchor": "aquatic ecosystems, harming",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "(Adapted from Global Success)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "Oh, I'm sorry, but I can't. I have to visit my grandparents today."
+        },
+        {
+          "label": "b",
+          "speaker": "Lan",
+          "text": "Never mind. Another time. perhaps."
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "Nam, there's an art exhibition near my school. Let's go to see it this afternoon."
+        }
+      ],
+      "options": {
+        "A": "c-a-b",
+        "B": "b-c-a",
+        "C": "c-b-a",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "12\na. Nam: Oh, I'm sorry, but I can't. I have to visit my grandparents today.\nb. Lan: Never mind. Another time. perhaps.\nc. Lan: Nam, there's an art exhibition near my school. Let's go to see it this afternoon.\n(Adapted from Global Success)\n- **A.** c-a-b\n- **B.** b-c-a\n- **C.** c-b-a\n- **D.** a-c-b\nDICH BAI: -\nLan: Nam, there's an art exhibition near my school Let's | Lan: Nam nay, có một trién lãm nghé thuat gan go to see it this afternoon. trường minh. ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word indigenous in paragraph 1 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "local",
+        "B": "foreign",
+        "C": "native",
+        "D": "traditional"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word indigenous in paragraph 1 is OPPOSITE in meaning to\n- **A.** local\n- **B.** foreign\n- **C.** native\n- **D.** traditional\n19",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.29,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "foreign",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "ANTONYM",
+      "stem": "The word limited in paragraph 2 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "infinite",
+        "B": "restricted",
+        "C": "reliable",
+        "D": "harmonious"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word limited in paragraph\n- **A.** infinite\n- **B.** restricted D. harmonious\nDICH BAI:\nKeeping up with what is happening in the world is generally seen as an essential part of being a wellinformed and educated citizen. Watching. listening to or reading the news can satisfy our curiosity, make us think, help us make choices and even avoid danger.\nHowever, people are increasingly wondering if staying up to date with what is going on is good for us.\nViệc",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "infinite",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.67
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.14
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.75
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.66
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.89
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.5
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.18
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.71
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.29
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.59
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.19
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.88
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.93
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.22
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.75
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.69
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.71
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.66
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.96
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.12
+    },
+    {
+      "n": 29,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.43
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.16
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.65
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.58
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 6.84
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.15
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.95
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.66
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.57
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 3 does the following sentence best fit?\nThere is a concept known as \"negativity bias\".",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 3 does the following sentence best fit?\nThere is a concept known as \"negativity bias\".\nAl BI\nCâu sau đây phù hợp nhất ở đoạn nào trong đoạn 3?\nCó một khái niệm được gọi là \"thiên lệch tiêu cực\".\nAl\nBI\nc. 1\n- **C.** I\n- **D.** IV\n25\n- **D.** IV",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.16,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"Ao dai, a graceful traditional dress, exemplifies the fusion of elegance and modesty in Vietnamese fashion, symbolizing cultural pride and identity.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The ao dai, known for its elegance and modesty, represents a blend of Vietnamese fashion that embodies cultural identity and pride.",
+        "B": "As a traditional dress, the ao dai reflects the combination of sophistication and simplicity in Vietnamese fashion, representing the nation's cultural values.",
+        "C": "The graceful ao dai, a traditional Vietnamese attire. signifies the blend of elegance and restraint. illustrating the pride and identity of Vietnamese culture",
+        "D": "Known as a traditional dress. the ao dai beautifully combines elegance with symbol of Vietnam's cultural identity and pride."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** The ao dai, known for its elegance and modesty. represents a blend of Vietnamese fashion that embodies cultural identity and pride.\n- **B.** As a traditional dress. the ao dai reflects the combination of sophistication and simplicity in Vietnamese fashion, representing the nation's cultural values.\n- **C.** The graceful ao dai, a traditional Vietnamese attire. signifie",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The ao dai, known for its elegance and modesty, represents a blend of Vietnamese fashion that embodies cultural identity and pride.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The rise of 24-hour news channels has led to a significant increase in news consumption.",
+        "B": "People are generally more interested in positive news stories than negative ones.",
+        "C": "Exposure to bad news has no noticeable impact on people's mental or physical health.",
+        "D": "Modem technology has made it more difficult for people to avoid news altogether."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** The rise of 24-hour news channels has led to a significant increase in news consumption.\n- **B.** People are generally more interested in positive news stories than negative ones.\n- **C.** Exposure to bad news has no noticeable impact on people's mental or physical health.\n28\n- **D.** Modern technology has made it more difficult for people to avoid news altogether.\nCâu nao sau đây có thé đượ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The rise of 24-hour news channels has led to a significant increase in news consumption.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The news focuses mostly on positive events, which helps people feel better.",
+        "B": "Humans tend to pay more attention to negative news because it has helped us survive in the past.",
+        "C": "News reports today are less shocking and more focused on personal stories.",
+        "D": "The news today is about entertaining content rather than alarming or frightening events."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** The news focuses mostly on positive events, which helps people feel better.\n- **B.** Humans tend to pay more attention to negative news because it has helped us survive in the past.\n- **C.** News reports today are less shocking and more focused on personal stories.\n- **D.** The news today is about entertaining content rather than alarming or frightening events.\nCâu nao sau đây tóm tắt tốt nhất đo",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Humans tend to pay more attention to negative news because it has helped us survive in the past.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "People are generally unaffected by the news, and it has no significant impact on their emotional or physical well-being.",
+        "B": "Watching the news can harm our well-being, and it's better to stop watching it altogether to protect our health.",
+        "C": "Negative news contributes to stress and anxiety, but the problem lies in how it’s presented, not the news itself.",
+        "D": "Staying informed is important, but excessive negative news can harm our health, so we must choose carefully."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** People are generally unaffected by the news, and it has no significant impact on their emotional or physical well-being.\n- **B.** Watching the news can harm our well-being, and it's better to stop watching it altogether to protect our health.\n- **C.** Negative news contributes to stress and anxiety, but the problem lies in how it's presented, not the news itself.\n- **D.** Staying informed is impo",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Staying informed is important, but excessive negative news can harm our health, so we must choose carefully.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "We should stop watching the news entirely to avoid its harmful effects.",
+        "B": "The news should be controlled by the government to limit negative impacts.",
+        "C": "It is important to be mindful of both how much and what kind of news we consume.",
+        "D": "It doesn't matter what kind of news we watch as long as we stay informed."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 5?\n- **A.** We should stop watching the news entirely to avoid its harmful effects.\n- **B.** The news should be controlled by the government to limit negative impacts.\n- **C.** It is important to be mindful of both how much and what kind of news we consume.\n- **D.** It doesn't matter what kind of news we watch as long as we stay informed.\nCâu nào sau đây diễn đạt lai đúng nhất câu",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "It is important to be mindful of both how much and what kind of news we consume.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer state that Vietnamese cultural identity is influenced by both\ninternal and external factors?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer state that Vietnamese cultural identity is influenced by both\ninternal and external factors?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4\nTrong đoạn van nao tác gia để cập đến việc ban sắc van hóa Việt Nam bị anh hưởng bởi cả yếu tô bên trong và bên ngoài?\n- **A.** Đoạn 1\n- **B.** Doan 2\n- **C.** Doan 3\n- **D.** Doan 4\nThong tin:\nVietnamese cultural identity is a rich and intricate t",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 1",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "(Adapted from World Wildlife Fund and United Nations Environment Programme materials)",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Additionally, choosing eco-friendly products and supporting renewable energy sources. such as solar or wind power. contributes to a greener planet."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Planting trees helps reduce carbon dioxide levels and improves air quality."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Simple actions like reducing plastic use, recycling, and conserving water can make a significant difference."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "It's important for individuals. businesses, and governments to work together to preserve natural resources. reduce pollution, and combat climate change for future generations."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Protecting the environment is crucial for ensuring a healthy and sustainable future."
+        }
+      ],
+      "options": {
+        "A": "e-c-b-a-d",
+        "B": "e-a-c-d-b",
+        "C": "e-c-a-b-d",
+        "D": "d-e-a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Additionally, choosing eco-friendly products and supporting renewable energy sources. such as solar or wind power. contributes to a greener planet.\nb. Planting trees helps reduce carbon dioxide levels and improves air quality.\nc. Simple actions like reducing plastic use. recycling, and conserving water can make a significant difference.\nd. It's important for individuals, businesses. and governments to work together to preserve natural resources. reduce ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.19,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → c → b → a → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Kỳ Anh - Hà Tĩnh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "enthusiastic",
+      "word": "enthusiastic",
+      "meaningVi": "nhiệt tình, hào hứng"
+    },
+    {
+      "slug": "inquire",
+      "word": "inquire",
+      "meaningVi": "hỏi thăm, yêu cầu cung cấp thông tin"
+    },
+    {
+      "slug": "verify",
+      "word": "verify",
+      "meaningVi": "xác minh, kiểm tra tính xác thực"
+    },
+    {
+      "slug": "manage",
+      "word": "manage",
+      "meaningVi": "kiểm soát, xoay xở, quản lý (căng thẳng, bệnh mãn tính, công việc)"
+    },
+    {
+      "slug": "accumulate",
+      "word": "accumulate",
+      "meaningVi": "tích lũy, gom lại, dồn lại (lãi, tài sản, nợ)"
+    },
+    {
+      "slug": "distribute",
+      "word": "distribute",
+      "meaningVi": "phân phối, phát hành"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "b81abccebd26921344f6788c7837b69f"
+}

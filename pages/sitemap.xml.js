@@ -7,6 +7,7 @@ import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 import { getAllBlogPostsWithDynamic } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 import { getAllConfusablePairs } from "../lib/seo/confusable-loader";
+import { getThptSeoIndex } from "../lib/seo/thpt-loader";
 import { supabaseServer } from "../lib/supabase/server";
 
 /**
@@ -83,17 +84,25 @@ ${urls}
 }
 
 export async function getServerSideProps({ res }) {
-  // Read dynamic Gold Vocab drip-feed limit from Supabase (cached 24h at Vercel Edge)
+  // Read dynamic Gold Vocab & THPT drip-feed valves from Supabase (cached 24h at Vercel Edge)
   let dynamicVocabLimit = null;
+  let thptSitemapLimit = 0;
+  let thptDrillsEnabled = false;
+  let thptProvincesEnabled = false;
   try {
     const { data: cfg } = await supabaseServer
       .from("seo_agent_config")
-      .select("vocab_sitemap_limit")
+      .select("vocab_sitemap_limit, thpt_sitemap_limit, thpt_drills_enabled, thpt_provinces_enabled")
       .eq("id", "default")
       .maybeSingle();
     if (cfg && Number.isFinite(Number(cfg.vocab_sitemap_limit)) && Number(cfg.vocab_sitemap_limit) > 0) {
       dynamicVocabLimit = Math.min(1432, Number(cfg.vocab_sitemap_limit));
     }
+    if (cfg && Number.isFinite(Number(cfg.thpt_sitemap_limit)) && Number(cfg.thpt_sitemap_limit) > 0) {
+      thptSitemapLimit = Math.min(81, Math.max(0, Number(cfg.thpt_sitemap_limit)));
+    }
+    thptDrillsEnabled = Boolean(cfg?.thpt_drills_enabled);
+    thptProvincesEnabled = Boolean(cfg?.thpt_provinces_enabled);
   } catch {
     dynamicVocabLimit = null;
   }
@@ -187,12 +196,54 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
+  // THPT Drip-Feed Valve (defaults to 0 URLs until Dec 17 auto-unlock or Admin manual trigger)
+  const thptRoutes = [];
+  if (thptSitemapLimit > 0 || thptDrillsEnabled || thptProvincesEnabled) {
+    const thptIdx = getThptSeoIndex();
+    thptRoutes.push({ path: "/de-thi-thpt", changefreq: "weekly", priority: "0.9", lastmod: "2026-12-11" });
+    if (thptDrillsEnabled) {
+      for (const dr of thptIdx.drills || []) {
+        thptRoutes.push({
+          path: `/luyen-thi-thpt/${dr.seoSlug}`,
+          changefreq: "monthly",
+          priority: "0.8",
+          lastmod: dr.honestLastmod || "2026-12-11",
+        });
+      }
+    }
+    if (thptProvincesEnabled) {
+      for (const pr of thptIdx.provinces || []) {
+        thptRoutes.push({
+          path: `/de-thi-thpt/tinh/${pr.provinceSlug}`,
+          changefreq: "monthly",
+          priority: "0.8",
+          lastmod: pr.honestLastmod || "2026-12-11",
+        });
+      }
+    }
+    for (const ex of (thptIdx.exams || []).slice(0, thptSitemapLimit)) {
+      thptRoutes.push({
+        path: `/de-thi-thpt/${ex.seoSlug}`,
+        changefreq: "monthly",
+        priority: "0.8",
+        lastmod: ex.honestLastmod || "2026-12-11",
+      });
+      thptRoutes.push({
+        path: `/de-thi-thpt/${ex.seoSlug}/dap-an`,
+        changefreq: "monthly",
+        priority: "0.8",
+        lastmod: ex.honestLastmod || "2026-12-11",
+      });
+    }
+  }
+
   const xml = generateSitemapXml([
     ...coreRoutes,
     ...grammarRoutes,
     ...vocabRoutes,
     ...confusableRoutes,
     ...examRoutes,
+    ...thptRoutes,
     ...blogRoutes,
     ...arcadeRoutes,
   ]);

@@ -1,0 +1,820 @@
+{
+  "priorityRank": 60,
+  "seoSlug": "2025-thpt-chuyen-binh-long-binh-phuoc",
+  "examSlug": "2025_thpt-chuyen-binh-long-binh-phuoc",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Bình Long - Bình Phước",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Bình Long - (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Bình Long - Bình Phước chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "binh-phuoc",
+  "provinceName": "Bình Phước",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1364,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "The Urban Shift",
+    "A Ology"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 5,
+    "READING_10Q": 10,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "ADV_CLOZE": 12
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Bình Long - Bình Phước được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1364 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Urban Shift & A Ology.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Vera, one of the first fully autonomous vehicles, (1) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "that had its first activation in March 2021",
+        "B": "the activation of which took place in March 2021",
+        "C": "was first launched in March 2021",
+        "D": "having been initially activated in March 2021"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... fully autonomous vehicles, [ was first launched in March 2021 ] . ...",
+      "explanationVi": "- **A.** that had its first activation in March 2021\n- **B.** the activation of which took place in March 2021\n- **C.** was first launched in March 2021\n- **D.** having been initially activated in March 2021 Giải thích:\nDICH BAI:\nIn recent years, self-driving cars have emerged as | Trong những năm gan đây, xe tự lái đã nôi lên như\nological | một trong những đổi mới công nghệ quan trọng\none of the most significant At\ninnovations. Vera, one\nof the first full",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.1,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "fully autonomous vehicles,",
+        "blankSlot": "was first launched in March 2021",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nbecause this gas makes life on earth possible",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "dD",
+        "B": "@",
+        "C": "(IV)",
+        "D": "dl)"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nbecause this gas makes life on earth possible\n- **A.** dD\n- **B.** @\nC.(V)\n- **D.** (I)\nDICH BAI\nGlobal warming is a concern to all people throughout the world. And it should be a concern.\nNot only are people affected by global warming, but there is new evidence that shows people have caused most of the warming changes over recent years. The earth and the people who live on it need greenhouse gas b",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "dD",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "John",
+          "text": "That sounds amazing! Italy is such a beautiful country to visit."
+        },
+        {
+          "label": "b",
+          "speaker": "Mary",
+          "text": "Yes, I'm going to Italy next month, and I can't wait to explore the countryside."
+        },
+        {
+          "label": "c",
+          "speaker": "John",
+          "text": "Have you booked your holiday for this summer yet?"
+        }
+      ],
+      "options": {
+        "A": "a-c-b",
+        "B": "c-b-a",
+        "C": "b-c-a",
+        "D": "c-a-b"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. John: That sounds amazing! Italy is such a beautiful country to visit.\nb. Mary: Yes, I'm going to Italy next month, and I can't wait to explore the countryside.\nc. John: Have you booked your holiday for this summer yet?\n- **A.** a-c-b\n- **B.** c-b-a\n- **C.** b-c-a\n- **D.** c-a-b",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as an industry that benefits from AI?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Finance",
+        "B": "Medicine",
+        "C": "Entertainment",
+        "D": "Healthcare"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as an industry that benefits from AI?\n- **A.** Finance\n- **B.** Medicine\n- **C.** Entertainment\n- **D.** Healthcare\nDICH BAI:\nTechnology is evolving at an astonishing pace, transforming the way we live, work, and interact.\nOne of the most groundbreaking advancements is artificial intelligence (AI). AI allows machines to perform tasks that typically require human intelligence, such as recognizing speech, making decisi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Entertainment",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "e Join thousands of customers (37) ________ —swith ther purchases and enjoy unparalleled performance.",
+      "utterances": [],
+      "options": {
+        "A": "was satisfied",
+        "B": "who satisfied",
+        "C": "satisfying",
+        "D": "satisfied"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... thousands of customers [ satisfied ] —swith ther purchases ...",
+      "explanationVi": "- **A.** was satisfied\n- **B.** who satisfied\n- **C.** satisfying\n- **D.** satisfied Rút gon mệnh đề quan hệ: Mệnh đề quan hệ dang chủ đông rút gon bang cách lược bỏ dai từ quan hệ và tobe (nếu có), chuyên V sang V-ing. (who are satisfied satisfied)",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.1,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "thousands of customers",
+        "blankSlot": "satisfied",
+        "rightAnchor": "—swith ther purchases",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.1
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.71
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.64
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.89
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.6
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.32
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.24
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.36
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.04
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.96
+    },
+    {
+      "n": 18,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.78
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.11
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.35
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.7
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.38
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.51
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 6.86
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.35
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.19
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.3
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.19
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.89
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.25
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.79
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 8.42
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.1
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 5.29
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.98
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 10,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Although the underlying causes of global warming are well-established, the specific details offuture climate change, including regional impacts, remain elusive, necessitating continued research and monitoring.",
+        "B": "While the causes of global warming are understood, predicting the exact effects on specific",
+        "C": "The scientific community acknowledges the potential for severe weather events linked to global",
+        "D": "The potential impacts of global warming, such as increased hurricane intensity, are known, but the exact magnitude and timing of these effects remain unclear due to the complex nature of climate"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 4?\n- **A.** Although the underlying causes of global warming are well-established, the specific details offuture climate change, including regional impacts, remain elusive, necessitating continued research and monitoring.\n- **B.** While the causes of global warming are understood, predicting the exact effects on specific\nregions remains uncertain, hindering precise projections of future climate change.\n- **C",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính Đoạn 4",
+        "blankSlot": "While the causes of global warming are understood, predicting the exact effects on specific",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "The statement which best summarizes why global warming is a concern to all nations\n1S",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Expensive research projects can never eliminate the problem but at most can only help to alleviate it.",
+        "B": "When people are careless with fuel emissions, entire countries and future generations will suffer.",
+        "C": "Only expensive scientific research can eliminate the problem and poor nations are unable to fund such research efforts.",
+        "D": "The future impact can only be predicted with uncertainty while present consequences of global"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "The statement which best summarizes why global warming is a concern to all nations\n1S\n- **A.** Expensive research projects can never eliminate the problem but at most can only help to\nalleviate it.\n+\n- **B.** When people are careless 1w: A 1SSions, entire countries and future generations will suffer.\n- **C.** Only expensive scientific research can eliminate the problem and poor nations are unable to fund\nsuch research efforts.\n- **D.** The future impact ca",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The future impact can only be predicted with uncertainty while present consequences of global",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Global warming is caused 6; human activities, particularly the burning of fossil fuels.",
+        "B": "Greenhouse gases, such as dioxide, trap heat in the atmosphere, leading to an decrease in",
+        "C": "Individuals can take steps to reduce their carbon footprint and mitigate the effects of climatechange.",
+        "D": "The effects of global warming are the same and predictable, but may include rising sea levels, more extreme weather events, and changes in agricultural patterns."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Global warming is caused only by human activities, particularly the burning of fossil fuels.\n- **B.** Greenhouse gases, such as carbon dioxide, trap heat in the atmosphere, leading to an decrease in\nglobal temperatures.\n- **C.** Individuals can take steps to reduce their carbon footprint and mitigate the effects of climatechange.\n- **D.** The effects of global warming are the same and predic",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 12 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Individuals can take steps to reduce their carbon footprint and mitigate the effects of climatechange.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Vera is an example of how artificial intelligence and machine learning are changing the future of transportation, (2) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "which combined innovations in AI and engineering have led to the creation of self-driving cars",
+        "B": "successfully combined AI, engineering, and design to bring self-driving cars to life",
+        "C": "which has achieved success in creating self-driving cars through breakthroughs in AI,",
+        "D": "of which the joint efforts in Ais h, engineering, and design in building self-driving cars"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... future of transportation, [ which has achieved success in creating self-driving cars through breakthroughs in AI, ] . ...",
+      "explanationVi": "- **A.** which combined innovations in AI and engineering have led to the creation of self-driving cars\n- **B.** successfully combined AI, engineering, and design to bring self-driving cars to life\n- **C.** which has achieved success in creating self-driving cars through breakthroughs in AI, engineering, and design\n- **D.** of which the joint efforts in AI research, engineering, and design in building self-driving cars Câu đã có chủ ngữ “Vera” va vị ngữ “i",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "future of transportation,",
+        "blankSlot": "which has achieved success in creating self-driving cars through breakthroughs in AI,",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "The sentence which best summarizes the passage is",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Global warming exists and its negative future effects, while unknown and indeterminable, can",
+        "B": "Global warming is a concern to all people because it impacts the subsurface of the earth by releasing dangerous gases into the lowers of the earth through mining and reforestation and generates heat while limiting oxygenation of the areas.",
+        "C": "Global warming is a worldwide problem which can be resolved by effective atmospheric control by nation with the financial means to do so.",
+        "D": "Global warming is a concern to all people because it affects the earth's surface by warming it to temperatures greater than necessary while failing to absorb the harmful gases."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "The sentence which best summarizes the passage is\n- **A.** Global warming exists and its negative future effects, while unknown and indeterminable, can partially be eliminated by humans who are presently causing an increase in the warming trend.\n- **B.** Global warming is a concern to all people because it impacts the subsurface of the earth by releasing dangerous gases into the lowers of the earth through mining and reforestation and generates heat while ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.36,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Global warming exists and its negative future effects, while unknown and indeterminable, can",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "fostering genuine human connections becomes essential.\nenhances our daily experiences.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, it also presents challenges, such as the need for digital literacy and the importance of maintaining privacy."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "It has made information more accessible than ever, enabling us to learn and share knowledge across the globe in an instant."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "As we navigate this rapidly evolving landscape, finding a balance between embracing innovation and"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Technology has transformed the way we live, work, and connect with one another."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "From smartphones that keep us connected to advanced medical devices that save lives, technology"
+        }
+      ],
+      "options": {
+        "A": "d-e-b-a-c",
+        "B": "d-a-b-e-c",
+        "C": "d-a-e-b-c",
+        "D": "d-b-e-a-c"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, it also presents challenges, such as the need for digital literacy and the importance of\nmaintaining privacy.\nb. It has made information more accessible than ever, enabling us to learn and share knowledge across\nthe globe in an instant.\nc. As we navigate this rapidly evolving landscape, finding a balance between embracing innovation and\nfostering genuine human connections becomes essential.\nd. Technology has transformed the way we live, work, a",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → e → b → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 25,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "AI might cause people to lose jobs because machines can take over their tasks.",
+        "B": "AI is responsible for creating more job opportunities for humans.",
+        "C": "AI will not affect human jobs at all.",
+        "D": "Machines will replace all hi Imâyxt sks in the future."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** AI might cause people to lose jobs because machines can take over their tasks.\n- **B.** AI is responsible for creating more job opportunities for humans.\n- **C.** AI will not affect human jobs at all.\n- **D.** Machines will replace all human tasks in the future.\nCau nao sau day dién dat lai đúng nhất câu gạch chân trong đoạn 3?\n- **A.** AI có thé khiến con người mat vi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "AI might cause people to lose jobs because machines can take over their tasks.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "events for the local community.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "In addition to teaching, I participated in language exchange programs and helped organize cultural"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Recently, I completed a six-month internship in France, where I taught English to students of various ages."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Looking back, I realize how much I've grown both personally and professionally during my time abroad."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This experience not only improved my teaching skills but also deepened my understanding of different cultures."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "I've always been fascinated by languages, and my studies have taken me to several different countries."
+        }
+      ],
+      "options": {
+        "A": "e-b-d-a-c",
+        "B": "c-d-e-b-a",
+        "C": "d-c-a-b-e",
+        "D": "e-c-b-d-a"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. In addition to teaching, I participated in language exchange programs and helped organize cultural\nevents for the local community.\nb. Recently, I completed a six-month internship in France, where I taught English to students of various ages.\nc. Looking back, I realize how much I've grown both personally and professionally during my time abroad.\nd. This experience not only improved my teaching skills but also deepened my understanding of\ndifferent cultur",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.11,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → b → d → a → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Bình Long - Bình Phước có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (12 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 10
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 5
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "general",
+      "word": "general",
+      "meaningVi": "chung, tổng quát, đại chúng (general public)"
+    },
+    {
+      "slug": "particular",
+      "word": "particular",
+      "meaningVi": "cụ thể, đặc biệt"
+    },
+    {
+      "slug": "limit",
+      "word": "limit",
+      "meaningVi": "giới hạn, định mức tối đa; hạn chế"
+    },
+    {
+      "slug": "reduce",
+      "word": "reduce",
+      "meaningVi": "giảm bớt"
+    },
+    {
+      "slug": "leave",
+      "word": "leave",
+      "meaningVi": "kỳ nghỉ phép (được sự cho phép)"
+    },
+    {
+      "slug": "visit",
+      "word": "visit",
+      "meaningVi": "chuyến thăm, kỳ lưu trú"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "b8bf7e16f0f81f9dcf0f4768922d4902"
+}

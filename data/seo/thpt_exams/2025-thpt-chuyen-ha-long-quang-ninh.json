@@ -1,0 +1,780 @@
+{
+  "priorityRank": 63,
+  "seoSlug": "2025-thpt-chuyen-ha-long-quang-ninh",
+  "examSlug": "2025_thpt-chuyen-ha-long-quang-ninh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Hạ Long - Quảng Ninh",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Hạ Long - Quảng (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Hạ Long - Quảng Ninh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "quang-ninh",
+  "provinceName": "Quảng Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 984,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Sustainable Living: Every Action Matters!",
+    "Nomophobia",
+    "Soaring High With Space Tourism"
+  ],
+  "sectionBreakdown": {
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10,
+    "ADV_CLOZE": 6,
+    "ARRANGEMENT": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Hạ Long - Quảng Ninh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~984 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Sustainable Living: Every Action Matters! & Nomophobia.",
+  "sampleQuestions": [
+    {
+      "number": 2,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "This not only fills landfills but also (2) ________ aquatic ecosystems, harming marine wildlife.",
+      "utterances": [],
+      "options": {
+        "A": "devastates",
+        "B": "nourishes",
+        "C": "conserves",
+        "D": "enhances"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... landfills but also [ devastates ] aquatic ecosystems, harming ...",
+      "explanationVi": "- **A.** devastates\n- **B.** nourishes\n- **C.** conserves\n- **D.** enhances\nKiến thức về từ vựng:\n- **A.** devastate /' đevastert/ (v): tan phá\n- **B.** nourish /‘narif/ (v): nuôi đưỡng, chăm sóc\n- **C.** conserve /kan's3:v/ (v): bảo tôn\n- **D.** enhance /m'‘ha:ns/ (v): nâng cao, cải thiện\n- Cấu trúc: not only ... but also ...: không những ... ma còn",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "landfills but also",
+        "blankSlot": "devastates",
+        "rightAnchor": "aquatic ecosystems, harming",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Megacities, (7) ________ , are becoming more common, and",
+      "utterances": [],
+      "options": {
+        "A": "defined like cities with over 10 millions people",
+        "B": "defined as over 10 million people cities",
+        "C": "defined as cities with over 10 million people",
+        "D": "defining cities with more than 10 million people"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... Megacities, [ defined as cities with over 10 million people ] , are becoming ...",
+      "explanationVi": "- **A.** defined like cities with over 10 millions people\n- **B.** defined as over 10 million people cities\n- **C.** defined as cities with over 10 million people\n- **D.** defining cities with more than 10 million people Giải thích:\nDICH BAI\nExperts estimate that over 50% of the global | Các chuyên gia ước tính rang hơn 50% dan số toàn\npopulation currently lives in cities, and by | cầu hiện đang sống ở các thành phố, và đến năm 2050, this percentage is exp",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Megacities,",
+        "blankSlot": "defined as cities with over 10 million people",
+        "rightAnchor": ", are becoming",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word \"distress\" in paragraph 2 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "relief",
+        "B": "anxiety",
+        "C": "confusion",
+        "D": "sadness"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"distress\" in paragraph 2 is OPPOSITE in meaning to\n- **A.** relief\n- **B.** anxiety\n- **C.** confusion\n- **D.** sadness\nDỊCH BAI\nNomophobia, short for \"no-mobile-phone | Nomophobia, viết tat của \"nổi sợ không có điện\nphobia,\" is a modern phenome t affects | thoại di động\", là một hiện tượng hiện dai anh\nmany people in today's digital age.\nWhat is nomophobia? It is the irrational fear\nof being without one's mobile phone or being unable to use it. ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.12,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "distress",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\nRapid industrial-development and population growth have accelerated the accumulation of greenhouse gases.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\nRapid industrial-development and population growth have accelerated the accumulation of\ngreenhouse gases.\nA.(D\n- **B.** (II)\n- **C.** di)\n- **D.** (IV)\nDICH BAI\nClimate change is one of the most pressing challenges of our time, affecting ecosystems, biodiversity, and human communities across the globe. greenhouse gas emissions are significantly\nScientists warn that unless\nreduced, the Earth's clima",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "PREPOSITION",
+      "stem": "",
+      "contextSentence": "prepared to take (35) ________ —__—stthe challenges of space exploration.",
+      "utterances": [],
+      "options": {
+        "A": "on",
+        "B": "up",
+        "C": "to",
+        "D": "after"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... prepared to take [ on ] —__—stthe challenges of ...",
+      "explanationVi": "- **A.** on\n- **B.** up\n- **C.** to\n- **D.** after\nKiến thức về giới từ:\ntake on (phrasal verb): chấp nhận thử thách Tạm dịch: As you gear up for this extraordinary adventure, our team will make sure you are fully prepared to take on the challenges of space exploration. (Khi ban chuan bi cho cuéc hanh trinh phi thường này, đội ngũ của chúng tôi sẽ đảm bảo răng bạn được chuẩn bị đây đủ đề chấp nhận những thử thách của việc khám phá không gian.)",
+      "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+      "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+      "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+      "calibratedBand": 5.76,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "prepared to take",
+        "blankSlot": "on",
+        "rightAnchor": "—__—stthe challenges of",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Giới từ & Cụm giới từ (Prepositions)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.89
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.18
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.7
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.06
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.83
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.68
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.12
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.43
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.62
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.52
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.06
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.26
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.56
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.8
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.62
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 6.94
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.64
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.04
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.56
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.7
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.17
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.69
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.84
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.46
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.76
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.78
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.89
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.51
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.07
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.39
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Deforestation may be more impactful than fossil fuels in causing climate change.",
+        "B": "Without significant reductions in emissions, climate change consequences could become",
+        "C": "Coastal erosion primarily affects rural areas rather than urban areas.",
+        "D": "Fossil fuel use is the sole reason for the current global warming trend."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Deforestation may be more impactful than fossil fuels in causing climate change.\n- **B.** Without significant reductions in emissions, climate change consequences could become irreversible.\n- **C.** Coastal erosion primarily affects rural areas rather than urban areas.\n- **D.** Fossil fuel use is the sole reason for the current global warming trend.\nCó thé suy ra điều nao sau đây từ bai đọc?",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Without significant reductions in emissions, climate change consequences could become",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "These megacities often face challenges in accurately (8) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "determining their population due to unclear boundaries and the inclusion of surrounding areas",
+        "B": "determine their population due to the unclear boundaries and including surrounding areas",
+        "C": "determined their population unclear due to boundaries and surrounding inclusion areas",
+        "D": "determining their popula’ ion Preause unclear boundaries and the including of surrounding"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... challenges in accurately [ determining their population due to unclear boundaries and the inclusion of surrounding areas ] . ...",
+      "explanationVi": "- **A.** determining their population due to unclear boundaries and the inclusion of surrounding areas\n- **B.** determine their population due to the unclear boundaries and including surrounding areas\n- **C.** determined their population unclear due to boundaries and surrounding inclusion areas\n- **D.** determining their population because unclear boundaries and the including of surrounding areas\n- Sau giới từ ‘in’ ta dùng V-ing.\n- Cau trúc:\nbecause + S + ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "challenges in accurately",
+        "blankSlot": "determining their population due to unclear boundaries and the inclusion of surrounding areas",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The rising sea levels threaten coastlines and biodiversity.",
+        "B": "Climate change is creating both environmental and human health challenges.",
+        "C": "Increased CO, levels lead to more frequent weather disasters.",
+        "D": "Global warming affects agriculture, health, and living conditions."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** The rising sea levels threaten coastlines and biodiversity.\n- **B.** Climate change is creating both environmental and human health challenges.\n- **C.** Increased CO, levels lead to mo\nfrequent weather disasters.\n- **D.** Global warming affects agriculture, health, and living conditions.\nCâu nào sau đây tóm tat đúng nhất nội dung của đoạn 3?\n- **A.** Mực nước biến dang đe doa các vùng bờ biên và ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Climate change is creating both environmental and human health challenges.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Addressing climate change requires a collaborative global response.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "An effective solution to climate change must involve collective efforts.",
+        "B": "Limiting global warming will require individuals to take immediate action.",
+        "C": "All people should participate in international climate agreements.",
+        "D": "Each country must independently work on climate change solutions."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** An effective solution to climate change must involve collective efforts.\n- **B.** Limiting global warming will require individuals to take immediate action.\n- **C.** All people should participate in international climate agreements.\n- **D.** Each country must independently work on climate change solutions.\nCâu hoi nao đưới day dién dat lại tốt nhất cho câu được gạch ch",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "An effective solution to climate change must involve collective efforts.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3? (\"Nomophobia is not limited to any age group and\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Nomophobia is an issue that can affect anyone regardless of their background.",
+        "B": "Only younger individuals are prone to experiencing nomophobia.",
+        "C": "People who suffer from nomophobia tend to be from specific social groups.",
+        "D": "Nomophobia affects people in similar ways regardless of age."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n- **A.** Nomophobia is an issue that can affect anyone regardless of their background.\n- **B.** Only younger individuals are prone to experiencing nomophobia.\n- **C.** People who suffer from nomophobia tend to be from specific social groups.\n- **D.** Nomophobia affects people in similar ways regardless of age.\nCâu hoi nào đưới day diễn đạt lại tốt nhất cho câu được gạch chân tr",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Nomophobia is an issue that can affect anyone regardless of their background.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The increase in greenhouse gases, driven by industrial growth, is causing significant",
+        "B": "Fossil fuels and deforestation are key causes of climate change, which governments can only",
+        "C": "The Paris Agreement aims to limit global warming by encouraging businesses to switch to",
+        "D": "Climate change impacts are mostly related to the natural environment, with minimal effects on"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** The increase in greenhouse gases, driven by industrial growth, is causing significant\nenvironmental challenges, calling for a cooperative global response.\n- **B.** Fossil fuels and deforestation are key causes of climate change, which governments can only\naddress through international EỀ ents.\n+\n- **C.** The Paris Agreement aims to limit global warming by encouraging businesses to switch to renew",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "The increase in greenhouse gases, driven by industrial growth, is causing significant",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "societal changes, and increased accountability across all sectors.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Despite these efforts, challenges such as the gender pay gap. underrepresentation of women in leadership roles, and gender-based violence remain widespread."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In recent decades, significant progress has been made toward achieving gender equality, with advancements in women's education, political participation, and workplace inclusion."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This shift has been fueled by a growing recognition that gender equality is not only a matter of social justice but also a key driver of economic growth and social stability."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "International organizations, governments, and grassroots movements have increasingly advocated for the empowerment of women and the dismantling of patriarchal norms."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Nevertheless, achieving true gender parity requires continuous efforts, including policy reforms,"
+        }
+      ],
+      "options": {
+        "A": "b-a-d-c-e",
+        "B": "b-a-d-e-c",
+        "C": "b-d-a-e-c",
+        "D": "b-c-d-a-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Despite these efforts, challenges such as the gender pay gap. underrepresentation of women in\nleadership roles, and gender-based violence remain widespread.\nb. In recent decades, significant progress has been made toward achieving gender equality, with\nadvancements in women's education, political participation, and workplace inclusion.\nc. This shift has been fueled by a growing recognition that gender equality is not only a matter of\nsocial justice but ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → d → a → e",
+        "rightAnchor": "Chốt ý (e): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "e Choose fresh (5) ________ from local farmers' markets to support sustainable agriculture and reduce packaging waste.",
+      "utterances": [],
+      "options": {
+        "A": "product",
+        "B": "item",
+        "C": "produce",
+        "D": "outcome"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... e Choose fresh [ produce ] from local farmers' ...",
+      "explanationVi": "- **A.** product\n- **B.** item\n- **C.** produce\n- **D.** outcome\nKiến thức về từ vựng:\n- **A.** product /'prpdAkt/ (n): sản phẩm\n- **B.** item /'attam/ (n): đô vật\n- **C.** produce /‘praudju:s/ (n): nông san\n- **D.** outcome /‘autkam/ (n): kết quả\nTa thấy phía trước là tinh từ ‘fresh’ (tươi) nên đáp án phù hợp là ‘produce’.",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.06,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "e Choose fresh",
+        "blankSlot": "produce",
+        "rightAnchor": "from local farmers'",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Hạ Long - Quảng Ninh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "QUANT_MUCH_MANY",
+      "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "titleVi": "Much, Many, A great deal of, A lot of (nhiều)",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "conserve",
+      "word": "conserve",
+      "meaningVi": "tiết kiệm, bảo tồn (năng lượng, nước, tài nguyên thiên nhiên)"
+    },
+    {
+      "slug": "enhance",
+      "word": "enhance",
+      "meaningVi": "nâng cao, tăng cường, cải thiện (chất lượng, giá trị)"
+    },
+    {
+      "slug": "manage",
+      "word": "manage",
+      "meaningVi": "kiểm soát, xoay xở, quản lý (căng thẳng, bệnh mãn tính, công việc)"
+    },
+    {
+      "slug": "accumulate",
+      "word": "accumulate",
+      "meaningVi": "tích lũy, gom lại, dồn lại (lãi, tài sản, nợ)"
+    },
+    {
+      "slug": "distribute",
+      "word": "distribute",
+      "meaningVi": "phân phối, phát hành"
+    },
+    {
+      "slug": "utilize",
+      "word": "utilize",
+      "meaningVi": "tận dụng, sử dụng hiệu quả (công nghệ, phế liệu, mặt bằng)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "ee1bae6cba4d0bf15cb291d4ee015aaa"
+}

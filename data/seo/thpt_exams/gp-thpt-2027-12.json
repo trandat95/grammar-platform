@@ -1,0 +1,813 @@
+{
+  "priorityRank": 25,
+  "seoSlug": "gp-thpt-2027-12",
+  "examSlug": "gp-thpt-2027-12",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 12 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 12 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 12 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1143,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Taste Of Tradition: Culinary Heritage Workshop 2027",
+    "Smart Money Habits: Financial Literacy For Gen Z",
+    "Carbon Capture Innovations And The Net-Zero Transition",
+    "Preserving Endangered Languages In A Globalized World"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 12 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1143 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Taste Of Tradition: Culinary Heritage Workshop 2027 & Smart Money Habits: Financial Literacy For Gen Z.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Join our weekend Culinary Heritage Workshop, an interactive program (1) ________ by master chefs and food historians from across Vietnam.",
+      "utterances": [],
+      "options": {
+        "A": "hosting",
+        "B": "which hosted",
+        "C": "hosted",
+        "D": "was hosted"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính \"Join\", cụm danh từ `an interactive program` cần mệnh đề quan hệ rút gọn mang nghĩa bị động (\"được tổ chức bởi các đầu bếp bậc thầy\") → rút gọn `which is hosted` thành quá khứ phân từ **hosted**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.34,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an interactive program",
+        "blankSlot": "hosted",
+        "rightAnchor": "by master chefs",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Track every transaction: Free budgeting apps let you monitor how much money goes toward (7) ________ daily expenses like snacks, subscriptions, and ride-hailing.",
+      "utterances": [],
+      "options": {
+        "A": "little",
+        "B": "various",
+        "C": "each",
+        "D": "another"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Sau chỗ trống là danh từ đếm được số nhiều `daily expenses` → chọn **various** (nhiều, đa dạng). `little` đi với danh từ không đếm được; `each` và `another` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.07,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "money goes toward",
+        "blankSlot": "various",
+        "rightAnchor": "daily expenses like",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "I just started using a free expense-tracking app, and it really opened my eyes to how much I spent on iced tea!"
+        },
+        {
+          "label": "b",
+          "speaker": "Mai",
+          "text": "That's smart—maybe I should download it too so I can save up for my new headphones."
+        },
+        {
+          "label": "c",
+          "speaker": "Mai",
+          "text": "You've been so careful with your budget lately, Nam. What inspired the change?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "c-b-a",
+        "C": "c-a-b",
+        "D": "b-a-c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(c) Mai nhận xét Nam gần đây chi tiêu cẩn thận và hỏi động lực thay đổi → (a) Nam trả lời đã dùng ứng dụng theo dõi chi tiêu và giật mình vì tiền trà đá → (b) Mai khen thông minh và muốn tải về để tiết kiệm mua tai nghe. Thứ tự đúng: **c-a-b**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.03,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Once industrial exhaust gases pass through specialized chemical scrubbers, (18) ________, preventing it from escaping into the atmosphere.",
+      "utterances": [],
+      "options": {
+        "A": "the purified carbon dioxide compressing into a dense liquid",
+        "B": "the purified carbon dioxide is compressed into a dense liquid",
+        "C": "which compresses the purified carbon dioxide into a dense liquid",
+        "D": "compressing the purified carbon dioxide into a dense liquid"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh (Câu bị động)",
+      "explanationVi": "Sau mệnh đề phụ chỉ thời gian `Once industrial exhaust gases pass through specialized chemical scrubbers,`, câu cần một mệnh đề chính có Chủ ngữ và Động từ chia thì ở thể bị động → **the purified carbon dioxide is compressed into a dense liquid**. A, C, D đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "specialized chemical scrubbers,",
+        "blankSlot": "the purified carbon dioxide is compressed into a dense liquid",
+        "rightAnchor": ", preventing it",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh (Câu bị động)"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 2 as something encoded in endangered languages?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "precise botanical terms for medicinal plants",
+        "B": "subtle distinctions among seasonal weather patterns",
+        "C": "navigation methods passed down through songs and proverbs",
+        "D": "written legal codes governing international trade"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 2 liệt kê: `precise botanical terms for medicinal plants` (A), `subtle distinctions among seasonal weather patterns` (B), `navigation methods passed down through songs and proverbs` (C). Không đề cập đến `written legal codes governing international trade` (D).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "written legal codes governing international trade",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.34
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.24
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.41
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.04
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.19
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.07
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.09
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.22
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.66
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.03
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.24
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.97
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.54
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.64
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.76
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.89
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.4
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.34
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.71
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.76
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.72
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.22
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.74
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.83
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.05
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.02
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 9.4
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.06
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.69
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.68
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.29
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.83
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.46
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.55
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.33
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In fact, market analysts report that gamified learning platforms are now among the fastest-growing segments of educational technology.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu [I] nêu xu hướng các lớp học mượn cơ chế trò chơi trong thập kỷ qua. Câu cần chèn (`\"In fact, market analysts report that gamified learning platforms are now among the fastest-growing segments of educational technology.\"`) bổ sung số liệu/dẫn chứng thị trường ngay sau nhận định mở đầu ở [I], rồi câu sau [II] tiếp tục đưa ví dụ cụ thể (`From vocabulary apps... to history simulations...`) → đặt tại **[II]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Pilot plants in Iceland, (19) ________, inject dissolved carbon dioxide deep into volcanic basalt formations, where it mineralizes into solid stone within just two years.",
+      "utterances": [],
+      "options": {
+        "A": "that abundant geothermal energy powers the entire facility",
+        "B": "which abundant geothermal energy powers the entire facility",
+        "C": "whom abundant geothermal energy powers the entire facility",
+        "D": "where abundant geothermal energy powers the entire facility"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Mệnh đề quan hệ với trạng từ quan hệ (`where`)",
+      "explanationVi": "Bổ nghĩa cho địa điểm `Pilot plants in Iceland`, phía sau là một mệnh đề đầy đủ `abundant geothermal energy powers the entire facility` (nơi nguồn năng lượng địa nhiệt dồi dào vận hành toàn bộ nhà máy) → dùng **where**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.89,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "plants in Iceland,",
+        "blankSlot": "where abundant geothermal energy powers the entire facility",
+        "rightAnchor": ", inject dissolved",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ với trạng từ quan hệ (where)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Rather than forcing communities to choose between economic mobility and cultural roots, bilingual policies demonstrate that people can thrive in the modern economy while keeping their ancestral voices alive.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Bilingual policies require communities to sacrifice economic advancement in order to protect ancestral languages.",
+        "B": "Bilingual policies show that people do not have to give up their cultural heritage to succeed economically in the modern world.",
+        "C": "Modern economies function smoothly only when minority groups abandon their ancestral languages for a single national tongue.",
+        "D": "Cultural roots can only survive in isolated rural communities that remain separated from modern economic systems."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "Câu gốc khẳng định chính sách song ngữ không buộc cộng đồng phải đánh đổi giữa cơ hội kinh tế và cội nguồn văn hóa mà chứng minh họ có thể thành công kinh tế đồng thời giữ gìn tiếng nói tổ tiên → khớp chính xác với **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Bilingual policies show that people do not have to give up their cultural heritage to succeed economically in the modern world.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Deployed alongside aggressive renewable energy expansion, (22) ________.",
+      "utterances": [],
+      "options": {
+        "A": "carbon capture can play a decisive role in stabilizing global temperatures",
+        "B": "global temperatures will immediately drop without reducing coal consumption",
+        "C": "heavy industries no longer need to improve their energy efficiency",
+        "D": "clean electricity becomes unnecessary for running industrial scrubbers"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Mệnh đề phân từ đồng chủ ngữ (Dangling Participle)",
+      "explanationVi": "Cụm phân từ quá khứ đầu câu `Deployed alongside aggressive renewable energy expansion` (Được triển khai song song với việc mở rộng mạnh mẽ năng lượng tái tạo) mô tả đối tượng là **carbon capture** → chủ ngữ của mệnh đề chính phải là **carbon capture**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "renewable energy expansion,",
+        "blankSlot": "carbon capture can play a decisive role in stabilizing global temperatures",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề phân từ đồng chủ ngữ (Dangling Participle)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Consequently, schools should treat gamified platforms as engaging supplements rather than substitutes for deep conceptual instruction."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Educational software increasingly incorporates points, badges, and leaderboards to make daily practice more appealing to teenagers."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "When designed thoughtfully, these game-like elements can encourage consistent review and reduce anxiety around difficult subjects."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "However, psychologists warn that overemphasizing external rewards may gradually weaken a student's intrinsic curiosity to learn."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Maintaining this careful balance ensures that learners stay motivated while still building lasting analytical habits."
+        }
+      ],
+      "options": {
+        "A": "b-d-c-a-e",
+        "B": "c-b-d-a-e",
+        "C": "b-c-d-a-e",
+        "D": "b-c-a-d-e"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp đoạn văn trình bày quan điểm",
+      "explanationVi": "(b) Giới thiệu xu hướng phần mềm giáo dục tích hợp điểm số, huy hiệu, bảng xếp hạng → (c) Nêu lợi ích (\"these game-like elements\" quy chiếu về b) → (d) \"However...\" nêu cảnh báo từ các nhà tâm lý học → (a) \"Consequently...\" rút ra khuyến nghị cho nhà trường → (e) \"Maintaining this careful balance...\" câu kết nhấn mạnh sự cân bằng. Thứ tự đúng: **b-c-d-a-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → d → a → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn trình bày quan điểm"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cooperative quests require students to memorize vocabulary lists faster than their teammates.",
+        "B": "Secondary schools have completely abandoned digital badges due to negative research findings.",
+        "C": "Video game mechanics are effective only in history and archaeology classes.",
+        "D": "Simply adding game rewards to poorly designed lessons is unlikely to improve meaningful learning."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 chỉ trích kiểu `\"pointsification\"` chỉ gắn bảng xếp hạng lên phiếu bài tập lặp đi lặp lại mà không thiết kế lại trải nghiệm học cốt lõi, dẫn đến học đối phó → suy ra việc chỉ thêm phần thưởng trò chơi vào bài học thiết kế kém khó lòng nâng cao hiệu quả học thực chất (**D**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Simply adding game rewards to poorly designed lessons is unlikely to improve meaningful learning.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Global reliance on fossil fuels has pushed atmospheric carbon dioxide levels to historic highs, accelerating climate instability."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "In response, engineers are developing direct air capture facilities that chemically filter greenhouse gases straight out of the sky."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "First, these modular units can be installed on non-arable land, avoiding competition with food crops or forest ecosystems."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Furthermore, the captured carbon can either be stored permanently underground in basalt rock or converted into sustainable aviation fuel."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Although still expensive today, rapid technological scaling could soon make carbon removal an essential pillar of net-zero strategies."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-a-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(a) Nêu thực trạng khí CO2 tăng cao do nhiên liệu hóa thạch → (b) \"In response...\" giới thiệu công nghệ thu giữ carbon trực tiếp từ không khí → (c) \"First...\" nêu ưu điểm lắp đặt trên đất không canh tác → (d) \"Furthermore...\" bổ sung cách lưu trữ hoặc tái chế carbon → (e) \"Although still expensive...\" kết luận về triển vọng tương lai. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Leaderboards always improve teamwork and reduce stress among struggling secondary school students.",
+        "B": "\"Pointsification\" is an effective strategy for helping students master complex worksheets quickly.",
+        "C": "Students who play educational games consistently refuse to participate in collaborative classroom projects.",
+        "D": "Superficial gamification focused mainly on points and rankings can undermine deep understanding and increase anxiety."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 3 phân tích mặt trái của trò chơi hóa hời hợt (`pointsification`), khiến học sinh chạy theo điểm số thay vì hiểu sâu và làm tăng lo âu cho học sinh yếu khi bảng xếp hạng quá cạnh tranh → **D** tóm tắt chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Superficial gamification focused mainly on points and rankings can undermine deep understanding and increase anxiety.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 12 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "discipline",
+      "word": "discipline",
+      "meaningVi": "lĩnh vực chuyên môn, ngành học"
+    },
+    {
+      "slug": "revitalize",
+      "word": "revitalize",
+      "meaningVi": "làm hồi sinh, cải tạo, đổi mới"
+    },
+    {
+      "slug": "debt",
+      "word": "debt",
+      "meaningVi": "khoản nợ, tình trạng mắc nợ (chữ b câm)"
+    },
+    {
+      "slug": "appliance",
+      "word": "appliance",
+      "meaningVi": "thiết bị điện (gia dụng, văn phòng)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "67417b87cabf0e94350933aa8a5d026a"
+}

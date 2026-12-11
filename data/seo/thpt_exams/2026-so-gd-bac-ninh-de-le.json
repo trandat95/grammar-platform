@@ -1,0 +1,831 @@
+{
+  "priorityRank": 6,
+  "seoSlug": "2026-so-gd-bac-ninh-de-le",
+  "examSlug": "2026_so-gd-bac-ninh-de-le",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh - Đề Lẻ",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 Sở GD Bắc Ninh - Đề Lẻ (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh - Đề Lẻ chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1419,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Light Therapy",
+    "Global Communication Styles",
+    "Cancel Culture"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 11,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh - Đề Lẻ được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1419 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Light Therapy & Global Communication Styles.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "This therapy utilizes devices (1) ________ emit light approximately 20 times (2) ________ standard indoor lighting, measured at about 10,000 lux.",
+      "utterances": [],
+      "options": {
+        "A": "who",
+        "B": "where",
+        "C": "that",
+        "D": "when"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... therapy utilizes devices [ that ] emit light approximately ...",
+      "explanationVi": "- Đại từ quan hệ ‘that’ được dùng để thay thế danh từ chỉ vật ‘devices’ đóng vai trò làm chủ ngữ trong mệnh đề quan hệ.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.2,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "therapy utilizes devices",
+        "blankSlot": "that",
+        "rightAnchor": "emit light approximately",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "Create Your Own Adventure Are you ready for a/an (7) ________ trip but find that your friends just don’t have the time to join you?",
+      "utterances": [],
+      "options": {
+        "A": "forgettable",
+        "B": "forget",
+        "C": "forgetful",
+        "D": "unforgettable"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... ready for a/an [ unforgettable ] trip but find ...",
+      "explanationVi": "- **A.** forgettable /fəˈɡetəbl/ (adj): dễ bị quên\n- **B.** forget /fəˈɡet/ (v): quên\n- **C.** forgetful /fəˈɡetfl/ (adj): hay quên\n- **D.** unforgettable /ˌʌnfəˈɡetəbl/ (adj): không thể quên\n- Sau a/an và trước danh từ ‘trip’, ta cần một tính từ phù hợp về nghĩa, do vậy, ta chọn ‘unforgettable’.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.3,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "ready for a/an",
+        "blankSlot": "unforgettable",
+        "rightAnchor": "trip but find",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ loại"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Sarah",
+          "text": "Yes, there's one near my office that offers flexible hours."
+        },
+        {
+          "label": "b",
+          "speaker": "Mike",
+          "text": "That's a good idea. Staying active is important. Do you have a gym in mind?"
+        },
+        {
+          "label": "c",
+          "speaker": "Sarah",
+          "text": "I think I'm going to sign up for a gym membership. I really want to work out more regularly."
+        },
+        {
+          "label": "d",
+          "speaker": "Sarah",
+          "text": "Definitely. That way, I can go either before or after work, depending on my schedule."
+        },
+        {
+          "label": "e",
+          "speaker": "Mike",
+          "text": "Perfect! It's always great to have a gym in a convenient location, especially when you're busy."
+        }
+      ],
+      "options": {
+        "A": "a – e – c – b – d",
+        "B": "c – b – a – e – d",
+        "C": "a – b – d – e – c",
+        "D": "c – d – e – a – b"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.39,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → b → a → e → d",
+        "rightAnchor": "Chốt ý (d): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "SYNONYM",
+      "stem": "The word “adept” in paragraph 1 could best replaced by ________ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "amateur",
+        "B": "adjustable",
+        "C": "compatible",
+        "D": "skilled"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc",
+      "explanationVi": "Từ “” trong đoạn 1 có thể được thay thế tốt nhất bằng ________.\n- **A.** amateur /ˈæmətə(r)/ (adj/n): nghiệp dư\n- **B.** adjustable /əˈdʒʌstəbl/ (adj): có thể điều chỉnh được\n- **C.** compatible /kəmˈpætəbl/ (adj): tương thích, hợp nhau\n- **D.** skilled /skɪld/ (adj): có kỹ năng, thành thạo\n- adept /əˈdept/ (adj): giỏi, thành thạo, tinh thông = skilled (adj)",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.9,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "skilled",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Từ vựng đồng nghĩa theo ngữ cảnh bài đọc"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "REFERENCE",
+      "stem": "The word “it” in paragraph 1 refers to ________ .",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "debated phenomena",
+        "B": "cancel culture",
+        "C": "digital society",
+        "D": "shaming practice"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Từ quy chiếu",
+      "explanationVi": "Từ \"\" trong đoạn 1 đề cập đến _______.\n- **A.** hiện tượng đang tranh luận\n- **B.** văn hóa tẩy chay\n- **C.** xã hội kỹ thuật số\n- **D.** hành vi bêu xấu\nTừ \"\" trong đoạn 1 đề cập đến ‘cancel culture’.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "it",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Từ quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.2
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.67
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.81
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.01
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.09
+    },
+    {
+      "n": 7,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.3
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.94
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.74
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.82
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.78
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.46
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.39
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.79
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 9.41
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.12
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.2
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.95
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.59
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.5
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.72
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.9
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.54
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.32
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 9.08
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.99
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.17
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.58
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.61
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.62
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.68
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.16
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.41
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.9
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.67
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.66
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 15,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Moreover, many people argue that taxing fast food is not an effective solution, as consumption is influenced not only by sugar, salt and fat content, but also by other factors such as lack of exercise, poor portion control and individual eating habits."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "A growing number of people today suffer from health problems linked to the overconsumption of cheap, mass-produced food, leading many to argue that fast food should be heavily taxed in order to encourage healthier choices."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, fast food also plays an important role in people's social lives, as its affordability and convenience make it a popular choice for teenagers to socialise and provide low-income families with small but meaningful pleasures that help maintain their quality of life."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Despite these concerns, some believe that taxing fast food could push consumers toward healthier options and encourage producers to improve food quality, although resistance may arise from those who value a wider range of choices."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Overall, the impact of raising fast-food taxes remains uncertain, since any potential benefits may be outweighed by the drawbacks, especially if people feel that the tax is unfair or if taxation alone fails to promote a healthier society."
+        }
+      ],
+      "options": {
+        "A": "b – a – c – d – e",
+        "B": "b – c – d – a – e",
+        "C": "b – c – a – d – e",
+        "D": "b – d – a – c – e"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 9.41,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a → d → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nAs we navigate through the complexities of global communication, let’s remember that it’s not just about overcoming barriers; it’s about building bridges of understanding that can lead to greater success and innovation. (\"As we navigate through the complexities of global communication, let’s remember that it’s not just about overcoming barriers; it’s about building bridges of understanding that can lead to greater success and innovation.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Success and innovation in global workplaces depend on building cultural understanding rather than dealing with communication difficulties.",
+        "B": "Greater success and innovation are more likely to be achieved when all communication barriers in the global workplace have been completely removed.",
+        "C": "Successfully handling global communication focuses on eliminating barriers in order to promote understanding that results in success and innovation.",
+        "D": "The process of global communication is not merely about overcoming obstacles but about fostering mutual understanding that helps drive success and innovation."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn giải tốt nhất câu được gạch chân ở đoạn 4?\n- **A.** Sự thành công và đổi mới tại nơi làm việc toàn cầu phụ thuộc vào việc xây dựng sự hiểu biết về văn hóa thay vì giải quyết với những khó khăn trong giao tiếp. => Sai vì ‘rather than dealing with communication difficulties’ đã phủ nhận hoàn toàn ý ‘overcoming barriers’ trong câu gốc.\n- **B.** Sự thành công và đổi mới lớn hơn có khả năng đạt được cao hơn khi tất cả các rào cản giao tiếp ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 9.08,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The process of global communication is not merely about overcoming obstacles but about fostering mutual understanding that helps drive success and innovation.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 3,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Research indicates that most patients experiencing dramatic improvements often (3) ________ medication when exposed to this bright light for 30 minutes every morning.",
+      "utterances": [],
+      "options": {
+        "A": "get over",
+        "B": "work out",
+        "C": "do without",
+        "D": "take up"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... dramatic improvements often [ do without ] medication when exposed ...",
+      "explanationVi": "- **A.** get over: vượt qua, hồi phục\n- **B.** work out: tìm ra, giải quyết, tập thể dục\n- **C.** do without: xoay xở, chịu đựng, sống mà không cần đến một thứ gì đó\n- **D.** take up: bắt đầu (một hoạt động), chiếm (thời gian/không gian)",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.81,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "dramatic improvements often",
+        "blankSlot": "do without",
+        "rightAnchor": "medication when exposed",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm động từ"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As a result, the phrase is no longer limited to casual online humour but has entered mainstream discussions, including journalism and mental-health debates."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Originally coined in the nineteenth century by Henry David Thoreau, the term criticised society's preference for simplistic ideas over complex intellectual engagement."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In the digital era, however, \"brain rot\" has been revived to describe both the spread of low-quality online content and its perceived harmful effects on cognition."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "The growing popularity of short-form videos, memes, and repetitive viral trends has intensified concerns about \"brain rot\" and the long-term consequences of excessive screen consumption."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "\"Brain rot\" refers to the supposed deterioration of mental or intellectual ability caused by prolonged exposure to trivial and unchallenging material."
+        }
+      ],
+      "options": {
+        "A": "d – e – b – a – c",
+        "B": "e – b – c – d – a",
+        "C": "b – e – d – a – c",
+        "D": "e – c – b – d – a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.79,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (e): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "e → b → c → d → a",
+        "rightAnchor": "Chốt ý (a): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In one study, underperforming children on a Native American reservation practiced growth mindset techniques for a year, (21) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "which led to top regional test scores and less privileged peers surpassing",
+        "B": "achieving top regional test scores and surpassing more privileged peers",
+        "C": "involved surpassing more privileged peers and achieving regional test scores",
+        "D": "which resulted in regional test scores and surpassing more privileged peers"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... for a year, [ achieving top regional test scores and surpassing more privileged peers ] . ...",
+      "explanationVi": "Vị trí cần một cấu trúc phù hợp để chỉ ra kết quả của việc thực hiện các phương pháp tư duy phát triển trong một năm. Ta xét từng đáp án.\n- **A.** điều mà đã dẫn đến điểm kiểm tra khu vực đứng đầu và sự vượt qua của các bạn ít ưu thế hơn → Sai vì ngữ cảnh muốn nói nhóm trẻ em đang được nghiên cứu (vốn kém hơn) đã vượt qua các bạn có điều kiện hơn (privileged peers), chứ không phải ngược lại.\n- **B.** đạt được điểm số cao nhất trong khu vực và vượt qua nhữn",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "for a year,",
+        "blankSlot": "achieving top regional test scores and surpassing more privileged peers",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    },
+    {
+      "number": 33,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Digital platforms allow rapid collective action, with public figures shaping the impact of cancellations.",
+        "B": "Influencers use their popularity to distort traditional media narratives and reshape public discourse.",
+        "C": "Cancel culture originates from historical movements but shows limited effectiveness in digital environments.",
+        "D": "Online campaigns rely on petitions more than public opinion to pressure individuals involved."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đoạn 2 tốt nhất?\n- **A.** Các nền tảng số cho phép hành động tập thể diễn ra nhanh chóng, trong đó những nhân vật có ảnh hưởng định hình mức độ tác động của các cuộc tẩy chay.\n→ Đúng, phù hợp tóm tắt đoạn 2.\n- **B.** Những người có ảnh hưởng sử dụng sự nổi tiếng của mình để làm sai lệch các câu chuyện của truyền thông truyền thống và định hình lại diễn ngôn xã hội.\n→ Sai, đoạn 2 không đề cập những người có sức ảnh hưởng dùng sử nổi ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Digital platforms allow rapid collective action, with public figures shaping the impact of cancellations.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "This therapy utilizes devices (1) ________ emit light approximately 20 times (2) ________ standard indoor lighting, measured at about 10,000 lux.",
+      "utterances": [],
+      "options": {
+        "A": "as brighter than",
+        "B": "so bright as",
+        "C": "brighter than",
+        "D": "as brighter as"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... approximately 20 times [ brighter than ] standard indoor lighting, ...",
+      "explanationVi": "- Cấu trúc so sánh với bội số:\n+ S1 + to be + bội số + times as + tính từ + as + S2\n+ S1 + to be + bội số + times + adj-er/more adj + than + S2\n- Loại D vì sai ở ‘brighter’.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "approximately 20 times",
+        "blankSlot": "brighter than",
+        "rightAnchor": "standard indoor lighting",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấp so sánh"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The absence of procedural safeguards in online accountability increases the risk of unjust outcomes.",
+        "B": "Public reactions to online controversies are increasingly shaped by individual experiences.",
+        "C": "Online criticism has become more effective as digital platforms encourage careful evaluation of misconduct claims.",
+        "D": "The influence of digital communities on public judgement tends to diminish once investigations are initiated."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Suy luận",
+      "explanationVi": "Điều nào sau đây có thể được suy luận từ bài đọc?\n- **A.** Việc thiếu các biện pháp bảo vệ thủ tục trong trách nhiệm giải trình trực tuyến làm tăng nguy cơ dẫn đến kết quả bất công.\n- **B.** Phản ứng của công chúng đối với các tranh cãi trực tuyến ngày càng bị định hình bởi kinh nghiệm cá nhân.\n- **C.** Chỉ trích trực tuyến đã trở nên hiệu quả hơn khi các nền tảng kỹ thuật số khuyến khích việc đánh giá cẩn thận các cáo buộc về hành vi sai trái.\n- **D.** Ản",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.67,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The absence of procedural safeguards in online accountability increases the risk of unjust outcomes.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD Bắc Ninh - Đề Lẻ có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (11 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 23
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "manage",
+      "word": "manage",
+      "meaningVi": "kiểm soát, xoay xở, quản lý (căng thẳng, bệnh mãn tính, công việc)"
+    },
+    {
+      "slug": "increase",
+      "word": "increase",
+      "meaningVi": "tăng lên"
+    },
+    {
+      "slug": "neglect",
+      "word": "neglect",
+      "meaningVi": "sao lãng, bỏ quên"
+    },
+    {
+      "slug": "assistance",
+      "word": "assistance",
+      "meaningVi": "sự hỗ trợ, giúp đỡ"
+    },
+    {
+      "slug": "availability",
+      "word": "availability",
+      "meaningVi": "tình trạng có sẵn hàng"
+    },
+    {
+      "slug": "common",
+      "word": "common",
+      "meaningVi": "phổ biến, chung (không gian chung, sở thích chung)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "fe21f47285dc8ffa21b54dacc016422d"
+}

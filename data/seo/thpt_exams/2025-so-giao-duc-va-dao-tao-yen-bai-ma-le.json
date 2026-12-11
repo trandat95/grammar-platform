@@ -1,0 +1,753 @@
+{
+  "priorityRank": 57,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-yen-bai-ma-le",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-yen-bai-ma-le",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Yên Bái (Mã lẻ)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Sở GD Yên Bái (Mã lẻ) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Yên Bái (Mã lẻ) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "yen-bai",
+  "provinceName": "Yên Bái",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1217,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "The Green Energy",
+    "Fast Fashion",
+    "Crime Prediction Technology"
+  ],
+  "sectionBreakdown": {
+    "PASSAGE_CLOZE": 11,
+    "READING_10Q": 10,
+    "READING_8Q": 8,
+    "ADV_CLOZE": 6,
+    "ARRANGEMENT": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Yên Bái (Mã lẻ) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1217 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Green Energy & Fast Fashion.",
+  "sampleQuestions": [
+    {
+      "number": 2,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "We would like to create an online photo album of the area on the park (2) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "story",
+        "B": "blog",
+        "C": "website",
+        "D": "network"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... on the park [ website ] . ...",
+      "explanationVi": "- **A.** story\nKiến thức từ vựng:\n- story /'st2:r1 (n): câu chuyện\n- blog /blog/ (n): blog (nhật ky web)\n- website /‘websait/ (n): trang web\nB.blog\n- **C.** website\n- **D.** network\n- network /'netws:k/ (n): mạng lưới",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 7.55,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "on the park",
+        "blankSlot": "website",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 2 does the following sentence best fit?\nThis highly efficient form of energy produces zero emissions, so it can significantly reduce our carbon footprint.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "[I]",
+        "C": "@)",
+        "D": "(ll)"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 2 does the following sentence best fit?\nThis highly efficient form of energy produces carbon footprint.\n- **A.** (Iv)\n- **B.** dD)\nzero emissions, so it can significantly reduce our\n- **C.** @)\n- **D.** ai)\nDICH BAI:\nAs we continue to face the impacts of climate change. having a green environment has become increasingly important to the future of our society. To achieve this the world is shifting towards green energy, and two particular ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [I]",
+        "blankSlot": "[I]",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word trendiest in paragraph 1 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "stylish",
+        "B": "popular",
+        "C": "fashionable",
+        "D": "out-of-date"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word trendiest in paragraph 1 is OPPOSITE in meaning to\n- **A.** stylish\n- **B.** popular\n- **C.** fashionable\n- **D.** out-of-date\n15",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "out-of-date",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "1. Lisa: Hey, Sam. How's it going?\n2. Lisa: I'm fine. Hey, what's that?\n3. Sam: Hi, Lisa. I'm great. How are you doing?\n(Adapted from i-Learn Smart World)",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "1-3-2",
+        "B": "2-3-1",
+        "C": "3-2-1",
+        "D": "3-1-2"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "1. Lisa: Hey, Sam. How's it going?\n2. Lisa: I'm fine. Hey, what's that?\n3. Sam: Hi, Lisa. I'm great. How are you doing?\n(Adapted from i-Learn Smart Worid)\n- **A.** 1-3-2\n- **B.** 2?\n- **C.** 3-2-1\n- **D.** 3-1-2\n24",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.44,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (1): Lời chào mở đầu",
+        "blankSlot": "1 → 3 → 2",
+        "rightAnchor": "Chốt ý (2): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 3,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The photos will show eco-friendly activities such as (3) ________ litter, going on ecotours, planting trees, and activities that can harm the ecosystem in Cuc Phuong, e.",
+      "utterances": [],
+      "options": {
+        "A": "cuttingdown",
+        "B": "picking up",
+        "C": "throwing away",
+        "D": "putting out"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... activities such as [ picking up ] litter, going on ...",
+      "explanationVi": "- **A.** cuttingdown\n- **B.** picking up\n- **C.** throwing away\n- **D.** putting out\nKiến thức cụm động từ (Phrasal verbs):\n- cut down: đốn hạ\n- pick something up: nhặt cái gì lên\n- throw something away: vỨt cái gì\n- put something out: dập tắt cái gì (lửa, thuốc 14...)\nTam dịch: The photos will show eco-friendly activities such as picking up litter, going on ecotours, planting trees, and activ: ities that can harm the ecosystem in Cuc Phuong. e.g. cutting ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.44,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "activities such as",
+        "blankSlot": "picking up",
+        "rightAnchor": "litter, going on",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.4
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.55
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.44
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.45
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.05
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.95
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.6
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.71
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.22
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.7
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.98
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.61
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.17
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.71
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.76
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.7
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.71
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.31
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.23
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.12
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.88
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.9
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.51
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.29
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.29
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.27
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.43
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.41
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.92
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.14
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.86
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.44
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.57
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.72
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.82
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 7.83
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 11,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Wind power 1s eco-friendly but unsuitable for private use due to turbine maintenance needs.",
+        "B": "Wind power produces greenhouse gases and cannot supply cities on a large scale.",
+        "C": "Wind power requires private turbines to supply electricity continuously for cities and regions.",
+        "D": "Large wind farms could sustainably power entire cities with investment in wind technology."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Wind power is eco-friendly but unsuitable for private use due to turbine maintenance needs.\n- **B.** Wind power produces greenhouse gases and cannot supply cities on a large scale.\n- **C.** Wind power requires private turbines to supply electricity continuously for cities and regions.\n- **D.** Large wind farms could sustainably power entire cities with investment in wind technology.\nCâu nao sau đ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Large wind farms could sustainably power entire cities with investment in wind technology.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Fast fashion critics believe it reduces the amount of clothing waste.",
+        "B": "People argue that fast fashion has increased the amount of clothing waste.",
+        "C": "Some people believe fast fashion helps reduce unnecessary waste.",
+        "D": "Fast fashion supporters claim it doesn't lead to more waste production."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Fast fashion critics believe it reduces the amount of clothing waste.\n- **B.** People argue that fast fashion has increased the amount of clothing waste.\n- **C.** Some people believe fast fashion helps reduce unnecessary waste.\n- **D.** Fast fashion supporters claim it doesn't lead to more waste production.\nCâu nào sau đây diễn giải lai câu gạch chân trong đoạn 4 một c",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "People argue that fast fashion has increased the amount of clothing waste.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Solar and wind power reduce electricity costs and work best when installed together in every region.",
+        "B": "Solar and wind power have limited potential due to installation costs and inconsistent energygeneration.",
+        "C": "Wind power is a more efficient renewable energy source than solar power due to its continuous electricity production.",
+        "D": "Solar and wind power are green energy sources with distinct features and essential roles in fighting climate change."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Solar and wind power reduce electricity costs and work best when installed together in every region.\n- **B.** Solar and wind power have limited potential due to installation costs and inconsistent energygeneration.\n- **C.** Wind power is a more efficient renewable energy source than solar power due to its continuous electricity production.\n- **D.** Solar and wind power are green energy sources wi",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Solar and wind power are green energy sources with distinct features and essential roles in fighting climate change.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Green energy offers very few benefits compared to its disadvantages.",
+        "B": "The drawbacks are too significant to make green energy worthwhile.",
+        "C": "Although green energy has isadvantages, the positives far exceed them.",
+        "D": "The disadvantages of green energy will always outbalance the benefits."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 5?\n- **A.** Green energy offers very few benefits compared to its disadvantages.\n- **B.** The drawbacks are too significant to make green energy worthwhile.\n- **C.** Although green energy has some disadvantages. the positives far exceed them.\n- **D.** The disadvantages of green energy will always outbalance the benefits.\nCâu nao sau đây diễn giải lại câu gạch chân trong đoạn 5 một",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Although green energy has isadvantages, the positives far exceed them.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the environmental impact of clothing\nmanufacturing?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 1",
+        "C": "Paragraph 5",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the environmental impact of clothing\nmanufacturing?\n- **A.** Paragraph 4 C. Paragraph 5 D. Paragraph 2\n18\nTrong đoạn văn nào tác giả để cập dén tác động môi trường của sản xuất quan áo?\n- **A.** Đoạn 4\n- **B.** Doan 1\n- **C.** Doan 5\n- **D.** Doan 2",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.23,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 7 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 5",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the increase in clothing production since the start\nof fast fashion?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 4",
+        "B": "Paragraph 5",
+        "C": "Paragraph 3",
+        "D": "Paragraph 1"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the increase in clothing production since the start\nof fast fashion?\n- **A.** Paragraph 4\n- **B.** Paragraph 5\n- **C.** Paragraph 3\n- **D.** Paragraph 1 Trong đoạn văn nào tác gia để cập dén tác động môi trường của sản xuất quan áo?\n- **A.** Đoạn 4\n- **B.** Doan 5\n- **C.** Doan 3\n- **D.** Doan 1",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.12,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(6) ________ campaign will also help people identify any activity which can",
+      "utterances": [],
+      "options": {
+        "A": "A",
+        "B": "The",
+        "C": "An",
+        "D": "No article"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... [ The ] campaign will also ...",
+      "explanationVi": "- **A.** A\n- **B.** The\n- **C.** An\n- **D.** No article\nKiến thức mao từ:\nChiến dịch đã được đề cập trong đoạn văn — đối tượng đã được xác định, ta sử dụng mạo từ xác định “the”\nTam dịch: The campaign will also help people identify any activity which can damage the ecosystem and report it when they see it. (Chién dich nay cũng sẽ giúp mọi người xác định bat kỳ hoạt động nao có thé gay hại cho hệ sinh thai và báo cáo khi họ nhìn thay.)",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.05,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "The",
+        "rightAnchor": "campaign will also",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Solar power can be generated at any time of day or night.",
+        "B": "Solar energy cannot be used in homes because of high maintenance costs.",
+        "C": "Solar and wind energy reduce our reliance on fossil fuels.",
+        "D": "Wind power is suitable for private homes due to its low maintenance needs."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Solar power can be generated at any time of day or night.\n- **B.** Solar energy cannot be used in homes because of high maintenance costs.\n- **C.** Solar and wind energy reduce our reliance on fossil fuels.\n- **D.** Wind power is suitable for private homes due to its low maintenance needs.\nCau nao sau day dung theo doan van?\n- **A.** Năng lượng mặt trời có thé được tao ra bất cứ lúc nào tron",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.98,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Solar and wind energy reduce our reliance on fossil fuels.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Yên Bái (Mã lẻ) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (11 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 25
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "customer",
+      "word": "customer",
+      "meaningVi": "khách hàng (mua sản phẩm/hàng hóa)"
+    },
+    {
+      "slug": "consumer",
+      "word": "consumer",
+      "meaningVi": "người tiêu dùng"
+    },
+    {
+      "slug": "regularly",
+      "word": "regularly",
+      "meaningVi": "một cách đều đặn, thường xuyên theo định kỳ"
+    },
+    {
+      "slug": "briefly",
+      "word": "briefly",
+      "meaningVi": "ngắn gọn, sơ lược"
+    },
+    {
+      "slug": "minimize",
+      "word": "minimize",
+      "meaningVi": "giảm thiểu tối đa"
+    },
+    {
+      "slug": "limit",
+      "word": "limit",
+      "meaningVi": "giới hạn, định mức tối đa; hạn chế"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "73874b6ca9a71d365cf05570baac6296"
+}

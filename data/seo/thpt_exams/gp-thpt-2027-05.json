@@ -1,0 +1,777 @@
+{
+  "priorityRank": 18,
+  "seoSlug": "gp-thpt-2027-05",
+  "examSlug": "gp-thpt-2027-05",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 05 (Nền tảng 6.5–7.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 05 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 05 (Nền tảng 6.5–7.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1098,
+  "targetBand": "Nền tảng 6.5–7.5",
+  "readingThemes": [
+    "Pedal For The Planet: Green Cycling Challenge 2027",
+    "Love Food, Waste Less: Smart Kitchen Habits For Families",
+    "Finding Balance In The Age Of Remote Work",
+    "Protecting The Ocean'S Rainforests: Coral Reef Conservation"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 05 (Nền tảng 6.5–7.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1098 từ, dải điểm mục tiêu Nền tảng 6.5–7.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Pedal For The Planet: Green Cycling Challenge 2027 & Love Food, Waste Less: Smart Kitchen Habits For Families.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Sign up for the Green Cycling Challenge, an annual city-wide event (1) ________ to promote cleaner commuting and active lifestyles.",
+      "utterances": [],
+      "options": {
+        "A": "holding",
+        "B": "which held",
+        "C": "was held",
+        "D": "held"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính \"Sign up\", chỗ trống bổ nghĩa cho danh từ \"an annual city-wide event\" mang nghĩa bị động (được tổ chức để thúc đẩy) → rút gọn `which is held` thành quá khứ phân từ **held**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.09,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "annual city-wide event",
+        "blankSlot": "held",
+        "rightAnchor": "to promote cleaner",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Plan weekly menus: Check your fridge before heading to the market so you do not buy (7) ________ extra ingredients that spoil before you cook them.",
+      "utterances": [],
+      "options": {
+        "A": "too many",
+        "B": "too much",
+        "C": "another",
+        "D": "every"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Lượng từ (Quantifiers)",
+      "explanationVi": "Danh từ phía sau là danh từ đếm được số nhiều `extra ingredients` → chọn **too many** (quá nhiều). `too much` đi với danh từ không đếm được; `another` và `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.17,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "do not buy",
+        "blankSlot": "too many",
+        "rightAnchor": "extra ingredients that",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ (Quantifiers)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Khoa",
+          "text": "Excuse me, do you know if the school bookstore is still open?"
+        },
+        {
+          "label": "b",
+          "speaker": "Vy",
+          "text": "Yes, it stays open until 5:00 p.m. on weekdays, so you still have twenty minutes."
+        },
+        {
+          "label": "c",
+          "speaker": "Khoa",
+          "text": "Great! I'll head over right now to pick up a new lab notebook."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "c-a-b",
+        "D": "a-c-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(a) Khoa hỏi Vy xem hiệu sách trường còn mở cửa không → (b) Vy trả lời mở đến 5 giờ chiều ngày thường nên còn 20 phút → (c) Khoa cảm ơn và bảo sẽ qua mua sổ thực hành ngay. Thứ tự đúng: **a-b-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Lời chào mở đầu",
+        "blankSlot": "a → b → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Without spending two hours each day stuck in commuter traffic, (18) ________, giving them extra time for family meals, exercise, or personal hobbies.",
+      "utterances": [],
+      "options": {
+        "A": "saving energy and enjoying a calmer morning routine",
+        "B": "employees can save energy and enjoy a calmer morning routine",
+        "C": "which helps employees save energy and enjoy a calmer morning routine",
+        "D": "energy saved and a calmer morning routine for employees"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau cụm giới từ mở đầu `Without spending two hours each day stuck in commuter traffic,`, cần một mệnh đề chính đầy đủ Chủ ngữ + Động từ chia thì → **employees can save energy and enjoy a calmer morning routine**. A, C, D đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "in commuter traffic,",
+        "blankSlot": "employees can save energy and enjoy a calmer morning routine",
+        "rightAnchor": ", giving them",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a marine creature sheltered by coral reefs?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "fish",
+        "B": "polar bears",
+        "C": "sea turtles",
+        "D": "crabs"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê `fish` (A), `sea turtles` (C), `crabs` (D). Không hề nhắc đến `polar bears` (B).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "polar bears",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.09
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.3
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.22
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.66
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.94
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.14
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.17
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.28
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.52
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.94
+    },
+    {
+      "n": 13,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.87
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.27
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.18
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.4
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.32
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.63
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.08
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.61
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.07
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.33
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.53
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.13
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.61
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.46
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.83
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.67
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.06
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.24
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.09
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.67
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.58
+    },
+    {
+      "n": 35,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.46
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.88
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.23
+    },
+    {
+      "n": 39,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.26
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"This widespread experience reveals a deep connection between melody and the human brain.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[II]",
+        "B": "[I]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn có cụm quy chiếu `\"This widespread experience\"` (Trải nghiệm phổ biến này) — nối trực tiếp ngay sau câu hỏi mở đầu về việc nghe một bài hát quen và lập tức nhớ lại kỷ niệm xưa ở vị trí **[II]**, rồi dẫn sang câu các nhà thần kinh học nghiên cứu hiện tượng này.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.24,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Organizations (19) ________ often report higher employee satisfaction and lower staff turnover.",
+      "utterances": [],
+      "options": {
+        "A": "who trust workers to manage their own daily hours",
+        "B": "where trust workers to manage their own daily hours",
+        "C": "that trust workers to manage their own daily hours",
+        "D": "whose trust workers to manage their own daily hours"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề quan hệ xác định (that)",
+      "explanationVi": "Bổ nghĩa cho danh từ chỉ tổ chức/vật `Organizations`, làm chủ ngữ cho động từ `trust` → dùng đại từ quan hệ **that** (không dùng `who` cho tổ chức, không dùng `where/whose` làm chủ ngữ).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 9.08,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "Organizations",
+        "blankSlot": "that trust workers to manage their own daily hours",
+        "rightAnchor": "often report higher",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ xác định (that)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________, allowing teams to collaborate online enables employers to hire talented specialists from smaller towns rather than limiting recruitment to expensive metropolitan centers.",
+      "utterances": [],
+      "options": {
+        "A": "Beyond boosting morale among existing staff",
+        "B": "Despite the growing cost of office snacks",
+        "C": "Because daily commutes are always relaxing",
+        "D": "Although remote workers rarely use video calls"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Liên kết ý bổ sung giữa các câu",
+      "explanationVi": "Câu trước nói về sự hài lòng và gắn bó của nhân viên hiện tại (`higher employee satisfaction and lower staff turnover`), câu sau bổ sung lợi ích tuyển dụng nhân tài từ các thị trấn nhỏ → cụm nối **Beyond boosting morale among existing staff** (Không chỉ nâng cao tinh thần cho đội ngũ hiện tại) khớp mạch nhất.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.61,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Beyond boosting morale among existing staff",
+        "rightAnchor": ", allowing teams",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Liên kết ý bổ sung giữa các câu"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Instrumental music guarantees perfect exam scores without needing regular study.",
+        "B": "Pop songs from twenty years ago are scientifically superior to modern melodies.",
+        "C": "People who cannot play a musical instrument do not experience emotional memories.",
+        "D": "Familiar music can serve as a meaningful, non-medical tool to comfort older adults with memory decline."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 cho thấy bật các bài hát yêu thích thời trẻ giúp người cao tuổi bị suy giảm trí nhớ bớt kích động, cải thiện tâm trạng và trò chuyện ấm áp với gia đình → suy ra âm nhạc quen thuộc có thể là công cụ phi y tế ý nghĩa giúp xoa dịu người lớn tuổi bị suy giảm trí nhớ (**D**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.5,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Familiar music can serve as a meaningful, non-medical tool to comfort older adults with memory decline.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Safeguarding coral reefs ensures that future generations inherit oceans full of color, life, and natural resilience.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Protecting coral ecosystems guarantees that people in the future will still enjoy vibrant, biodiverse, and resilient seas.",
+        "B": "Future generations will need to build artificial reefs because natural corals cannot survive anywhere on Earth.",
+        "C": "Coastal fishing villages should relocate inland to preserve the natural color of ocean water.",
+        "D": "Coral reefs are resilient enough to recover on their own without any protection from humans."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Safeguarding coral reefs` = `Protecting coral ecosystems`; `ensures that future generations inherit oceans full of color, life, and natural resilience` = `guarantees that people in the future will still enjoy vibrant, biodiverse, and resilient seas` → khớp hoàn toàn với **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Protecting coral ecosystems guarantees that people in the future will still enjoy vibrant, biodiverse, and resilient seas.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Children should avoid singing the alphabet because it slows down their reading skills.",
+        "B": "Adults forget their daily meals because they listen to too much pop music.",
+        "C": "Spoken words are always easier to remember than rhyming melodies.",
+        "D": "Musical rhythm, rhyme, and melody organize information into structured chunks, making songs remarkably easy to remember for decades."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 giải thích cơ chế `musical chunking`: nhịp điệu, vần và giai điệu chia thông tin thành các cụm có cấu trúc giúp não ghi nhớ bài hát suốt hàng chục năm → **D** chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Musical rhythm, rhyme, and melody organize information into structured chunks, making songs remarkably easy to remember for decades.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Keeping a brief daily gratitude journal is a simple habit that can noticeably brighten a teenager's outlook."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Writing down just three small positive moments each evening trains the mind to notice everyday kindnesses rather than dwelling only on setbacks."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Over several weeks, students who practice this routine often report feeling calmer before exams and sleeping more peacefully."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Best of all, it requires nothing more than a plain notebook and five quiet minutes before bed."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "As a result, gratitude journaling has become a widely recommended tool for supporting everyday emotional wellbeing."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-a-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(a) Câu chủ đề giới thiệu thói quen viết nhật ký biết ơn giúp tinh thần tích cực → (b) Giải thích cách làm (viết 3 điều tích cực mỗi tối) → (c) Nêu kết quả sau vài tuần (bình tĩnh hơn trước kỳ thi, ngủ ngon hơn) → (d) Bổ sung ưu điểm đơn giản, không tốn kém (\"Best of all...\") → (e) \"As a result...\" kết luận. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.4,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Supported by healthy workplace boundaries and open communication, (22) ________.",
+      "utterances": [],
+      "options": {
+        "A": "long rush-hour commutes immediately disappear from every city",
+        "B": "remote professionals can stay productive without sacrificing their wellbeing",
+        "C": "laptop computers automatically shut down at five o'clock sharp",
+        "D": "traditional office buildings are turned into shopping malls overnight"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề phân từ đồng chủ ngữ (Dangling Participle)",
+      "explanationVi": "Cụm phân từ `Supported by healthy workplace boundaries and open communication` (Được hỗ trợ bởi ranh giới làm việc lành mạnh và giao tiếp cởi mở) bổ nghĩa cho đối tượng con người làm việc từ xa → chủ ngữ mệnh đề chính phải là **remote professionals**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.33,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and open communication,",
+        "blankSlot": "remote professionals can stay productive without sacrificing their wellbeing",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề phân từ đồng chủ ngữ (Dangling Participle)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 05 (Nền tảng 6.5–7.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Nền tảng 6.5–7.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "turnover",
+      "word": "turnover",
+      "meaningVi": "doanh thu thuần; tỷ lệ biến động/nghỉ việc của nhân sự"
+    },
+    {
+      "slug": "fragile",
+      "word": "fragile",
+      "meaningVi": "dễ vỡ, mỏng manh"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "228e9f591c344064c9c1a8dcd27fc1b1"
+}

@@ -1,0 +1,792 @@
+{
+  "priorityRank": 21,
+  "seoSlug": "gp-thpt-2027-08",
+  "examSlug": "gp-thpt-2027-08",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 08 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 08 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 08 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1147,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Global Youth Climate Forum 2027",
+    "Stay Sharp Online: Cybersecurity Basics For Teens",
+    "Reimagining Style Through The Circular Fashion Economy",
+    "Smart Agriculture: How Drones Are Reshaping Modern Farming"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 08 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1147 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Global Youth Climate Forum 2027 & Stay Sharp Online: Cybersecurity Basics For Teens.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Apply now for the Global Youth Climate Forum, an international summit (1) ________ to unite student leaders, environmental scientists, and civic innovators from over forty nations.",
+      "utterances": [],
+      "options": {
+        "A": "launching",
+        "B": "which launched",
+        "C": "was launched",
+        "D": "launched"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính `Apply`, chỗ trống bổ nghĩa cho `an international summit` mang nghĩa bị động (được khởi xướng để gắn kết) → rút gọn `which is launched` thành quá khứ phân từ **launched**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.65,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an international summit",
+        "blankSlot": "launched",
+        "rightAnchor": "to unite student",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Strengthen every password: Avoid reusing the same phrase across (7) ________ accounts; instead, generate unique passphrases with a trusted password manager.",
+      "utterances": [],
+      "options": {
+        "A": "multiple",
+        "B": "much",
+        "C": "another",
+        "D": "every"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Sau chỗ trống là danh từ đếm được số nhiều `accounts` → dùng **multiple** (nhiều). `much` đi với danh từ không đếm được; `another` và `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.12,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "same phrase across",
+        "blankSlot": "multiple",
+        "rightAnchor": "accounts",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Trang",
+          "text": "I started outlining my main arguments on paper for five minutes before writing a single paragraph."
+        },
+        {
+          "label": "b",
+          "speaker": "Duc",
+          "text": "That's a smart habit—I always jump straight into typing and end up losing my train of thought."
+        },
+        {
+          "label": "c",
+          "speaker": "Duc",
+          "text": "Your English essays have become so much clearer and better structured lately, Trang! What changed?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "c-b-a",
+        "C": "a-c-b",
+        "D": "c-a-b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(c) Duc khen bài luận tiếng Anh của Trang gần đây rõ ràng, chặt chẽ hơn và hỏi có gì thay đổi → (a) Trang chia sẻ thói quen lập dàn ý 5 phút trên giấy trước khi viết → (b) Duc khen thói quen thông minh và thừa nhận mình hay gõ ngay nên dễ mất mạch ý. Thứ tự đúng: **c-a-b**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.19,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Once a garment reaches the end of its wearable life, (18) ________, drastically reducing the demand for raw natural resources.",
+      "utterances": [],
+      "options": {
+        "A": "specialized mills can break down its fibers to weave fresh fabrics",
+        "B": "its fibers breaking down by specialized mills to weave fresh fabrics",
+        "C": "which specialized mills can break down to weave fresh fabrics",
+        "D": "breaking down its fibers in specialized mills to weave fresh fabrics"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau mệnh đề phụ chỉ thời gian `Once a garment reaches the end of its wearable life,` cần một mệnh đề chính đầy đủ Chủ ngữ + Động từ chia thì → **specialized mills can break down its fibers to weave fresh fabrics**. B, C, D đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "its wearable life,",
+        "blankSlot": "specialized mills can break down its fibers to weave fresh fabrics",
+        "rightAnchor": ", drastically reducing",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a piece of equipment fitted onto agricultural drones?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "automated harvesting blades",
+        "B": "multispectral cameras",
+        "C": "thermal sensors",
+        "D": "precision sprayers"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê thiết bị gắn trên drone nông nghiệp: `multispectral cameras` (B), `thermal sensors` (C), `precision sprayers` (D). Không nhắc đến `automated harvesting blades` (A).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "automated harvesting blades",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.65
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.34
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.55
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.53
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.13
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.29
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.12
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.11
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.73
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 11,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.7
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.23
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.19
+    },
+    {
+      "n": 14,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.29
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.85
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.57
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.6
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.58
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.01
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.36
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.36
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.84
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.6
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 26,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.19
+    },
+    {
+      "n": 27,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.63
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.91
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.16
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.87
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.13
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.75
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.73
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.54
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.4
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.88
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.48
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.37
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Blended fabrics containing both cotton and polyester, (19) ________, remain notoriously difficult to separate during recycling.",
+      "utterances": [],
+      "options": {
+        "A": "whom are widely used in low-cost fast fashion",
+        "B": "which are widely used in low-cost fast fashion",
+        "C": "that are widely used in low-cost fast fashion",
+        "D": "where low-cost fast fashion is widely used"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề quan hệ không xác định (Non-defining Relative Clause)",
+      "explanationVi": "Bổ nghĩa cho danh từ chỉ vật `Blended fabrics containing both cotton and polyester` đứng sau dấu phẩy → dùng **which** (`which are widely used in low-cost fast fashion`). Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 9.01,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "cotton and polyester,",
+        "blankSlot": "which are widely used in low-cost fast fashion",
+        "rightAnchor": ", remain notoriously",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ không xác định (Non-defining Relative Clause)"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Understanding why this happens is essential for ensuring that digital tools serve society fairly.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[IV]",
+        "B": "[I]",
+        "C": "[II]",
+        "D": "[III]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn `\"Understanding why this happens is essential for ensuring that digital tools serve society fairly.\"` có cụm quy chiếu `\"why this happens\"` (tại sao điều này xảy ra) — quy chiếu trực tiếp vào hiện tượng mô hình học máy kế thừa và khuếch đại định kiến lịch sử ở ngay trước vị trí **[IV]**, đồng thời mở dẫn sang đoạn 2 giải thích nguyên nhân.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.87,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"As sensors become more affordable and rural digital networks expand, drone-assisted precision farming promises to make food production both more productive and more environmentally responsible.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "With falling sensor prices and broader rural connectivity, precision agriculture supported by drones is poised to boost farm yields while reducing ecological harm.",
+        "B": "Agricultural drones will completely eliminate the need for rural digital networks once sensors become free for all farmers.",
+        "C": "Expanding rural internet networks makes food production more expensive and less environmentally friendly for smallholders.",
+        "D": "Farmers must build their own digital sensors before drone-assisted farming can increase crop productivity."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`As sensors become more affordable and rural digital networks expand` = `With falling sensor prices and broader rural connectivity`; `make food production both more productive and more environmentally responsible` = `boost farm yields while reducing ecological harm` → chọn **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "With falling sensor prices and broader rural connectivity, precision agriculture supported by drones is poised to boost farm yields while reducing ecological harm.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, constant exposure to idealized highlights of others' lives can quietly fuel social comparison and undermine self-esteem."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Photo-sharing platforms have transformed how young people document milestones and maintain friendships across long distances."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Used mindfully, these visual spaces can inspire artistic hobbies, connect niche interest groups, and celebrate everyday creativity."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Consequently, digital psychologists encourage teens to curate their feeds intentionally and evaluate online imagery with a critical eye."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Developing this media awareness enables young users to enjoy social connection without measuring their self-worth against curated filters."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "c-b-a-d-e",
+        "C": "b-c-d-a-e",
+        "D": "b-c-a-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn trình bày quan điểm",
+      "explanationVi": "(b) Giới thiệu nền tảng chia sẻ ảnh thay đổi cách giới trẻ lưu giữ khoảnh khắc → (c) Nêu mặt tích cực khi dùng có ý thức → (a) \"However...\" nêu mặt trái so sánh xã hội, giảm tự tin → (d) \"Consequently...\" lời khuyên của nhà tâm lý học số → (e) Kết luận lợi ích của nhận thức truyền thông. Thứ tự đúng: **b-c-a-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn trình bày quan điểm"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "First, upgrading aging water pipes with smart pressure sensors allows municipalities to detect underground leaks within hours rather than months."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Prolonged droughts and rapid urban expansion have placed unprecedented strain on freshwater reserves in many coastal cities."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Furthermore, collecting rainwater from public rooftops provides a reliable non-drinking supply for irrigating parks and street trees."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Ultimately, combining leak detection with alternative water harvesting is essential for securing urban water resilience."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Recognizing this urgency, forward-thinking city planners are investing in integrated water-conservation networks."
+        }
+      ],
+      "options": {
+        "A": "b-a-e-c-d",
+        "B": "e-b-a-c-d",
+        "C": "b-e-a-c-d",
+        "D": "b-e-c-a-d"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề nêu thực trạng hạn hán và đô thị hóa gây áp lực lên nguồn nước ngọt → (e) \"Recognizing this urgency...\" mở hướng giải pháp quy hoạch bảo tồn nước tích hợp → (a) \"First...\" nêu giải pháp cảm biến phát hiện rò rỉ → (c) \"Furthermore...\" bổ sung giải pháp thu gom nước mưa → (d) \"Ultimately...\" kết luận. Thứ tự đúng: **b-e-a-c-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → c → d",
+        "rightAnchor": "Chốt ý (d): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Machine-learning systems can reproduce unfair outcomes in hiring, facial recognition, and healthcare simply by learning from skewed historical data, even without explicit discriminatory rules.",
+        "B": "Developers intentionally insert discriminatory rules into every recruitment and healthcare program to favor elite university graduates.",
+        "C": "Facial-recognition software is completely accurate across all demographic groups when trained on past medical spending records.",
+        "D": "Historical resumes always provide unbiased benchmarks for predicting which candidates will succeed in engineering."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 chứng minh các hệ thống học máy có thể tái tạo kết quả bất công trong tuyển dụng, nhận diện khuôn mặt và y tế chỉ bằng cách học từ dữ liệu lịch sử thiên lệch mà không cần bất kỳ quy tắc phân biệt đối xử rõ ràng nào → **A** tóm tắt chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Machine-learning systems can reproduce unfair outcomes in hiring, facial recognition, and healthcare simply by learning from skewed historical data, even without explicit discriminatory rules.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Ultimately, algorithms are mirrors of human choices; building fairer technology begins with demanding rigorous oversight from the people who design and deploy it.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Because automated systems reflect human decisions, creating more equitable technology starts by holding its creators and operators to strict supervision.",
+        "B": "Algorithms make independent moral choices, so human designers cannot be held responsible for unfair software results.",
+        "C": "Fairer technology can only be achieved by replacing all human designers with self-auditing software mirrors.",
+        "D": "Rigorous oversight slows down software deployment and prevents companies from reflecting human preferences."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`algorithms are mirrors of human choices` = `automated systems reflect human decisions`; `building fairer technology begins with demanding rigorous oversight from the people who design and deploy it` = `creating more equitable technology starts by holding its creators and operators to strict supervision` → chọn **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Because automated systems reflect human decisions, creating more equitable technology starts by holding its creators and operators to strict supervision.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Using past healthcare spending to estimate illness is accurate regardless of a patient's income level.",
+        "B": "Greater transparency in high-stakes automated systems would help affected individuals identify and challenge unfair decisions.",
+        "C": "Proprietary \"black box\" models are required by law to publish every line of their source code to rejected applicants.",
+        "D": "Removing human emotions from software guarantees completely fair hiring outcomes without dataset audits."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 nêu mô hình \"hộp đen\" khiến ứng viên bị từ chối hiếm khi biết lý do nên khó khiếu nại sai sót, và đoạn 4 yêu cầu giải thích minh bạch trong các quyết định quan trọng → suy ra tính minh bạch cao hơn sẽ giúp người bị ảnh hưởng nhận diện và khiếu nại các quyết định bất công (**B**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.48,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Greater transparency in high-stakes automated systems would help affected individuals identify and challenge unfair decisions.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 08 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "a2c293c2de29d4db0472c6e741877c10"
+}

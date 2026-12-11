@@ -1,0 +1,781 @@
+{
+  "priorityRank": 8,
+  "seoSlug": "2026-so-gd-dt-bac-ninh-ma-de-chan",
+  "examSlug": "2026_so-gd-dt-bac-ninh-ma-de-chan",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD&ĐT Bắc Ninh – Mã Đề Chẵn",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 Sở GD&ĐT Bắc Ninh – Mã Đề (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD&ĐT Bắc Ninh – Mã Đề Chẵn chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "bac-ninh",
+  "provinceName": "Bắc Ninh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1175,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Stress",
+    "Endangered Birds",
+    "Are You Living Or Just Surviving?"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD&ĐT Bắc Ninh – Mã Đề Chẵn được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1175 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Stress & Endangered Birds.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "The pressure to succeed early and live a \"perfect life\" has created a silent (1) ________ , which is often overlooked.",
+      "utterances": [],
+      "options": {
+        "A": "health crisis mental",
+        "B": "health mental crisis",
+        "C": "mental health crisis",
+        "D": "mental crisis health"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... created a silent [ mental health crisis ] , which is ...",
+      "explanationVi": "- **A.** health crisis mental\n- **B.** health mental crisis\n- **C.** mental health crisis\n- **D.** mental crisis health\nmental (adj): thuộc về tâm lý, tinh thần\nhealth (n): sức khỏe\ncrisis (n): khủng hoảng\nTa có cụm danh từ thông dụng 'mental health' (sức khỏe tinh thần) đứng trước để bổ nghĩa cho danh từ chính “crisis” (khủng hoảng)\n- Trật tự từ đúng: mental health crisis.",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 7.07,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "created a silent",
+        "blankSlot": "mental health crisis",
+        "rightAnchor": ", which is",
+        "rightBadge": "MỆNH ĐỀ NỐI SAU",
+        "requiredRole": "Trật tự từ"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PREPOSITION",
+      "stem": "",
+      "contextSentence": "(7) ________ recent studies, the internet is now the most influential source of information for millions of people worldwide.",
+      "utterances": [],
+      "options": {
+        "A": "Regardless of",
+        "B": "According to",
+        "C": "On account of",
+        "D": "In addition to"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... [ According to ] recent studies, the ...",
+      "explanationVi": "- **A.** Regardless of\n- **B.** According to\n- **C.** On account of\n- **D.** In addition to\n- **A.** Regardless of: bất chấp\n- **B.** According to: theo, dựa theo\n- **C.** On account of: vì, do\n- **D.** In addition to: thêm vào đó, ngoài ra",
+      "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+      "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+      "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+      "calibratedBand": 6.16,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "According to",
+        "rightAnchor": "recent studies, the",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cụm giới từ"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The burning of wood for heating purposes is likely to produce little in the way of carbon emissions and is therefore considered to be friendly to the environment."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Wood and coal are both useful sources of energy, and both are constantly in use around the world."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Coal, on the other hand, is termed the \"enemy of the environment\" as it is the largest source of carbon emissions and is the greatest contributor to global warming."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This is because wood burning produces only as much carbon as if the tree were left alone to eventually rot in the ground."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "However, while they each have their merits as fuel, the problems and hazards associated with their use are very different."
+        }
+      ],
+      "options": {
+        "A": "e – a – b – d – c",
+        "B": "a – d – b – e – c",
+        "C": "b – e – a – d – c",
+        "D": "d – b – e – a – c"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The burning of wood for heating purposes is likely to produce little in the way of carbon emissions and is therefore considered to be friendly to the environment.\nb. Wood and coal are both useful sources of energy, and both are constantly in use around the world.\nc. Coal, on the other hand, is termed the \"enemy of the environment\" as it is the largest source of carbon emissions and is the greatest contributor to global warming.\nd. This is because wood b",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → e → a → d → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "The stress response, even in the modern world, (18) ________ during critical events such as sports activities, important meetings, or situations of actual danger.",
+      "utterances": [],
+      "options": {
+        "A": "can raise levels of performance",
+        "B": "have to greatly improve performance levels",
+        "C": "increasing levels of performance",
+        "D": "which can enhance performance levels"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... the modern world, [ can raise levels of performance ] during critical events ...",
+      "explanationVi": "- **A.** can raise levels of performance\n- **B.** have to greatly improve performance levels\n- **C.** increasing levels of performance\n- **D.** which can enhance performance levels\nTa thấy câu đã có chủ ngữ chính 'The stress response' nên ta cần một động từ chính có chia thì phù hợp.\n- Loại B vì cần chia động từ số ít ‘has to...’ sau chủ ngữ số ít \"The stress response' và ngữ nghĩa cũng không phù hợp.\n- Loại C vì là hiện tại phân từ ‘increasing’.\n- Loại D ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "the modern world,",
+        "blankSlot": "can raise levels of performance",
+        "rightAnchor": "during critical events",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n“The introduction of handwashing and sterilization in hospitals greatly reduced infection rates.” (\"The introduction of handwashing and sterilization in hospitals greatly reduced infection rates.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Promoting handwashing and sterilization in hospitals gradually decreased infection rates.",
+        "B": "Discouraging the use of handwashing and sterilization in hospitals slightly increased infection rates.",
+        "C": "Implementing handwashing and sterilization in hospitals significantly lowered infection rates.",
+        "D": "Imposing a ban on handwashing and sterilization in hospitals dramatically increased infection rates."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n“The introduction of handwashing and sterilization in hospitals greatly reduced infection rates.”\n- **A.** Promoting handwashing and sterilization in hospitals gradually decreased infection rates.\n- **B.** Discouraging the use of handwashing and sterilization in hospitals slightly increased infection rates.\n- **C.** Implementing handwashing and sterilization in hospitals signif",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.73,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Implementing handwashing and sterilization in hospitals significantly lowered infection rates.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.07
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.14
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.45
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.95
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.46
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.16
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.5
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.73
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.9
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.59
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.28
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.66
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.09
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.17
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.25
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.59
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.55
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.57
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.43
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.69
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.72
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.73
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.08
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.56
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.55
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 29,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.11
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.3
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.58
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.63
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.39
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.31
+    },
+    {
+      "n": 36,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.38
+    },
+    {
+      "n": 37,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.38
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.67
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.01
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.7
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n“This sense of repetitiveness is a common trap many people fall into, where they aren't really living, they're simply surviving.”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[II]",
+        "B": "[IV]",
+        "C": "[I]",
+        "D": "[III]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n“This sense of repetitiveness is a common trap many people fall into, where they aren't really living, they're simply surviving.”\n- **A.** [II]\n- **B.** [IV]\n- **C.** [I]\n- **D.** [III]\nCâu sau đây phù hợp nhất với vị trí nào trong đoạn 1?\nCảm giác lặp đi lặp lại này là một cái bẫy phố biến mà nhiều người mắc phải, khi họ không thực sự sống, mà chỉ đơn thuần là tồn tại.\n- **A.** (II)\n- **B.** (IV)\n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.31,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The lack of reflection on one 's purpose can contribute to the loss of motivation, making life feel routine and directionless.",
+        "B": "A passive life can stem from forgetting one's initial reasons for setting goals, causing decisions to be made without intention.",
+        "C": "As people continue along their paths, their motivations may not evolve over time, leading to a passive existence.",
+        "D": "People often tend to forget the reasons they set their goals, which results in a lack of motivation and fulfillment."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Which of the following best summarizes paragraph 2?\n- **A.** The lack of reflection on one 's purpose can contribute to the loss of motivation, making life feel routine and directionless.\n- **B.** A passive life can stem from forgetting one's initial reasons for setting goals, causing decisions to be made without intention.\n- **C.** As people continue along their paths, their motivations may not evolve over time, leading to a passive existence.\n- **D.** Pe",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.7,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "A passive life can stem from forgetting one's initial reasons for setting goals, causing decisions to be made without intention.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Some evidence suggests that repeated release of stress hormones disrupts normal levels of serotonin, the nerve chemical (21) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "that is critical for feelings of well-being",
+        "B": "what makes people feel that they are healthy",
+        "C": "when feelings of well-being become essential",
+        "D": "who is important for feelings of well-being"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... the nerve chemical [ that is critical for feelings of well-being ] . ...",
+      "explanationVi": "- **A.** that is critical for feelings of well-being\n- **B.** what makes people feel that they are healthy\n- **C.** when feelings of well-being become essential\n- **D.** who is important for feelings of well-being\nTa thấy câu đã có đầy đủ chủ ngữ chính và động từ chính nên ta có thể dùng mệnh đề quan hệ hoặc mệnh đề quan hệ rút gọn để bổ nghĩa cho cụm danh từ chỉ vật 'the nerve chemical'.\n- Loại B vì mệnh đề danh từ.\n- Loại C vì trạng từ quan hệ ‘when’ tha",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "the nerve chemical",
+        "blankSlot": "that is critical for feelings of well-being",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 32,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Research demonstrates the impact of living with purpose on lifespan.",
+        "B": "Small, consistent steps toward goals are more effective than taking large ones.",
+        "C": "It is impossible to regain motivation without taking small gradual steps.",
+        "D": "People should consciously choose actions that reflect their personal values."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Suy luận",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Research demonstrates the impact of living with purpose on lifespan.\n- **B.** Small, consistent steps toward goals are more effective than taking large ones.\n- **C.** It is impossible to regain motivation without taking small gradual steps.\n- **D.** People should consciously choose actions that reflect their personal values.\nCó thể suy ra điều nào sau đây từ bài đọc?\n- **A.** Nghiên cứu cho ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "People should consciously choose actions that reflect their personal values.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, despite the economic boom, environmental concerns about beach erosion and overdevelopment remain prominent."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Once quiet, undeveloped beach areas along the coast have been replaced by luxury resorts and condos, marking a shift towards tourism and real estate development."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "This boom in development has attracted international investors, leading to new hotels, restaurants and tourist attractions."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "The coastal city has undergone dramatic changes over the past few years."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "The population has exploded as more people move to the area to work in the tourism and construction industries."
+        }
+      ],
+      "options": {
+        "A": "d – c – a – b – e",
+        "B": "d – a – e – b – c",
+        "C": "e – d – b – c – a",
+        "D": "d – b – c – e – a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. However, despite the economic boom, environmental concerns about beach erosion and overdevelopment remain prominent.\nb. Once quiet, undeveloped beach areas along the coast have been replaced by luxury resorts and condos, marking a shift towards tourism and real estate development.\nc. This boom in development has attracted international investors, leading to new hotels, restaurants and tourist attractions.\nd. The coastal city has undergone dramatic chang",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → c → e → a",
+        "rightAnchor": "Chốt ý (a): Chuyển ý tương phản (However/But)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Studies suggest that (20) ________ is associated with depression or anxiety.",
+      "utterances": [],
+      "options": {
+        "A": "the inability to deal with stress",
+        "B": "it is impossible to deal with stress",
+        "C": "people are unable to handle stress",
+        "D": "to be able to handle stress"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... Studies suggest that [ the inability to deal with stress ] is associated with ...",
+      "explanationVi": "- **A.** the inability to deal with stress\n- **B.** it is impossible to deal with stress\n- **C.** people are unable to handle stress\n- **D.** to be able to handle stress\nVị trí đang cần một danh từ/cụm danh từ đóng vai trò làm chủ ngữ.\n– Loại B và C vì là mệnh đề độc lập.\n- Loại D vì là động từ nguyên mẫu có 'to'.\n- A đúng vì là một cụm danh từ.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.43,
+      "sentenceXray": {
+        "leftBadge": "MẠO TỪ / HẠN ĐỊNH",
+        "leftAnchor": "Studies suggest that",
+        "blankSlot": "the inability to deal with stress",
+        "rightAnchor": "is associated with",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Các loại mệnh đề"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n“By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully.” (\"By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Embracing bigger challenges doesn't mean that people can live with purpose.",
+        "B": "Focusing on short-term tasks helps people feel more connected to other people.",
+        "C": "The key to living lies in achieving goals helping people overcome survival mode.",
+        "D": "By setting achievable goals, people can escape the feeling of merely existing."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 3?\n“By embracing even the smallest goals, individuals can overcome the numbness of survival and experience life more fully.”\n- **A.** Embracing bigger challenges doesn't mean that people can live with purpose.\n- **B.** Focusing on short-term tasks helps people feel more connected to other people.\n- **C.** The key to living lies in achieving goals helping people overcome survival m",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "By setting achievable goals, people can escape the feeling of merely existing.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention a causal relationship that resulted in a decline in personal care habits?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 4",
+        "D": "Paragraph 3"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tìm đoạn chứa thông tin",
+      "explanationVi": "In which paragraph does the writer mention a causal relationship that resulted in a decline in personal care habits?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 4\n- **D.** Paragraph 3\nTrong đoạn nào, tác giả nói về mối quan hệ nhân quả dẫn đến sự suy giảm trong thói quen chăm sóc cá nhân?\n- **A.** Đoạn 1\n- **B.** Đoạn 2\n- **C.** Đoạn 4\n- **D.** Đoan 3",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.3,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tìm đoạn chứa thông tin"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Sở GD&ĐT Bắc Ninh – Mã Đề Chẵn có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "disappoint",
+      "word": "disappoint",
+      "meaningVi": "làm thất vọng"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "5200af2a6411ae031bdc8cf4cefa64ea"
+}

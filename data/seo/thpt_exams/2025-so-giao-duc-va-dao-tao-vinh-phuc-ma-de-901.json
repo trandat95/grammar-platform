@@ -1,0 +1,804 @@
+{
+  "priorityRank": 54,
+  "seoSlug": "2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-901",
+  "examSlug": "2025_so-giao-duc-va-dao-tao-vinh-phuc-ma-de-901",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 901)",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 Sở GD Vĩnh Phúc (Mã đề 901) (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 901) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "vinh-phuc",
+  "provinceName": "Vĩnh Phúc",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1034,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Technology In Heaithcare"
+  ],
+  "sectionBreakdown": {
+    "READING_8Q": 8,
+    "ARRANGEMENT": 5,
+    "ADV_CLOZE": 6,
+    "READING_10Q": 10,
+    "PASSAGE_CLOZE": 5,
+    "LEAFLET_CLOZE": 6
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 901) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1034 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Technology In Heaithcare.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word \"it\" in paragraph 1 refers to -",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "the heat",
+        "B": "Planet Earth",
+        "C": "things",
+        "D": "global warming"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"it\" in paragraph 1 refers to\n- **A.** the heat\n- **B.** Planet Earth\n- **C.** things\n- **D.** global warming Giải thích:\nDICH BAI\nFor many years, scientists have been arguing about global warming. While they don't all agree about what this might mean for Planet Earth, many think it is going on - and that we can do something about it. We need a few more years to gather facts before anyone can say for sure. But\npeople need to start now to do things",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "it",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "respect and understanding.\nchildren’s emotional and physical development.\nfamily bonds, but also contribute: ‘ne\nchildren.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Engaging in housework also enables men to better empathize with their wives, fostering mutual"
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Ultimately, sharing parenting and household duties is a cornerstone of a balanced and happy family dynamic."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "From my perspective, men should sometimes take on the responsibility of staying home to care for their children and manage household tasks."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This practice not only helps fathers foster deeper connections with their children, strengthening"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Consequently, such actions often)! fathers being held in higher regard by both their spouses and"
+        }
+      ],
+      "options": {
+        "A": "c-d-a-e-b",
+        "B": "c-a-e-b-d",
+        "C": "c-d-e-b-a",
+        "D": "c-a-e-d-b"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Engaging in housework also enables men to better empathize with their wives, fostering mutual respect and understanding.\nb. Ultimately, sharing parenting and household duties is a cornerstone of a balanced and happy family dynamic.\nc. From my perspective, men should sometimes take on the responsibility of staying home to care for\ntheir children and manage household tasks.\nd. This practice not only helps fathers foster deeper connections with their child",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.27,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → d → a → e → b",
+        "rightAnchor": "Chốt ý (b): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Make a Difference with Conservation Volunteers Australia Conservation Volunteers Australia (CVA) is a leading organization (14) ________ to preserving and restoring the environment through community-driven volunteer projects.",
+      "utterances": [],
+      "options": {
+        "A": "dedicate",
+        "B": "that dedicated",
+        "C": "was dedicated",
+        "D": "dedicated"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... a leading organization [ dedicated ] to preserving and ...",
+      "explanationVi": "- **A.** dedicate\n- **B.** that dedicated\n- **C.** was dedicated\n- **D.** dedicated Giải thích:\nDICH BAI\nMake a Difference with Conservation | Tạo Sự Khác Biệt Cùng Conservation Volunteers\nVolunteers Australia\nAustralia\nConservation Volunteers Australia (CVA) is a leading organization dedicated to preserving the through\ncommunity-driven volunteer projects. With a\nand restoring environment\nfocus on practical conservation efforts, CVA offers a variety of opp",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "a leading organization",
+        "blankSlot": "dedicated",
+        "rightAnchor": "to preserving and",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Noise pollution is increasingly being recognized as a critical issue for public health.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n\"Noise pollution is increasingly being recognized as a critical issue for public health.\"\n- **A.** [I]\n- **B.** [II]\n- **C.** [III]\n- **D.** [IV]\nDICH BAI\nNoise pollution is increasingly being recognized as a critical issue for public health. The authors noted that while other forms of pollution are decreasing, noise pollution has been increasing.\nThis conclusion is reinforced by the fact that ther",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.2,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "ANTONYM",
+      "stem": "The word \"absorb\" in paragraph 2 is OPPOSITE in meaning to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "release",
+        "B": "consume",
+        "C": "include",
+        "D": "acquire"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"absorb\" in paragraph 2 is OPPOSITE in meaning to\n- **A.** release\n- **B.** consume\n- **C.** include\n- **D.** acquire Từ \"absorb\" trong đoạn 2 có nghĩa TRAI LAI với\n- **A.** release /r1 li:s/ (vín): giải phóng, phát hành\n- **B.** consume /ken sJu:m/ (v): tiêu thụ\n- **C.** include /1n'klu:d/ (v): bao gôm.\n- **D.** acquire /a’kwater/ (v): đạt được, thu được absorb (v): hấp thụ >< release (v)",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.17,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ TRÁI NGHĨA trong ngữ cảnh",
+        "blankSlot": "absorb",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.58
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.17
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.37
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.72
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.27
+    },
+    {
+      "n": 10,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.54
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.58
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 5.89
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.92
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.49
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.54
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 8.21
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.56
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.84
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8.52
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 9.2
+    },
+    {
+      "n": 21,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.02
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.68
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.64
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.6
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 6.97
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.67
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.6
+    },
+    {
+      "n": 28,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.78
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.05
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.95
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.75
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.61
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.42
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.6
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.52
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.39
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.79
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 4,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following sentences best paraphrases the underlined sentence in paragraph 4?\nIf the climate changes rapidly and severely, it can cause significant harm to some plants and animals. (\"If the climate changes rapidly and severely, it can cause significant harm to some plants and animals.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "A fast and big change in climate might hurt some plants and animals a lot.",
+        "B": "Abrupt and extreme climate changes might enable plants and animals to adapt fast.",
+        "C": "Climate change occurring at a moderate pace could help plants and animals develop.",
+        "D": "If the climate changes too slowly, plants and animals could benefit."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following sentences best paraphrases the underlined sentence in paragraph 4?\nIf the climate changes rapidly and severely, it can cause significant harm to some plants and animals.\n- **A.** A fast and big change in climate might hurt some plants and animals a lot.\n- **B.** Abrupt and extreme climate changes might enable plants and animals to adapt fast.\n- **C.** Climate change occurring at a moderate pace could help plants and animals develop.\n",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.72,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "A fast and big change in climate might hurt some plants and animals a lot.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"Traffic noise is currently ranked second among environmental threats to public health.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Public health is most affected by traffic noise, which ranks second among all environmental",
+        "B": "Traffic noise is considered one of the top environmental factors affecting human health.",
+        "C": "Environmental threats to health are dominated by traffic noise, which is listed as number one.",
+        "D": "Among all environmental risks, traffic noise is regarded as the second most dangerous for public health."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "the underlined sentence in paragraph 2?\nWhich of the following best para hạ\nTraffic noise is currently ranked second among environmental threats to public health.\n- **A.** Public health is most affected by traffic noise, which ranks second among all environmental\nissues.\n- **B.** Traffic noise is considered one of the top environmental factors affecting human health.\n- **C.** Environmental threats to health are dominated by traffic noise, which is listed a",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.68,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Among all environmental risks, traffic noise is regarded as the second most dangerous for public health.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Noise can disturb sleep and cause stress, which may lead to serious health problems.",
+        "B": "The human ear remains active even during sleep, leading to significant health risks due to our brains’ activities.",
+        "C": "The European Environment Agency estimates that noise pollution causes a lot of premature",
+        "D": "Noise pollution poses a greater threat to public health during the day compared to nighttime."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Noise can disturb sleep and cause stress, which may lead to serious health problems.\n- **B.** The human ear remains active even during sleep, leading to significant health risks due to our brains’ activities.\n- **C.** The European Environment Agency estimates that noise pollution causes a lot of premature deaths each year.\n- **D.** Noise pollution poses a greater threat to public health during th",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "The human ear remains active even during sleep, leading to significant health risks due to our brains’ activities.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred from the passage about noise pollution?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Noise pollution primarily affects older adults.",
+        "B": "Urbanization has completely eliminated other forms of pollution, leaving noise pollution as the",
+        "C": "The number of premature deaths from noise pollution is likely higher than reported.",
+        "D": "People living in rural areas are unaffected by traffic noise."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What can be inferred from the passage about noise pollution?\n- **A.** Noise pollution primarily affects older adults.\n- **B.** Urbanization has completely eliminated other forms of pollution, leaving noise pollution as the only issue.\n- **C.** The number of premature deaths from noise pollution is likely higher than reported.\n- **D.** People living in rural areas are unaffected by traffic noise.\nCó thé suy ra điều gi từ bài viết về 6 nhiễm tiếng ồn?\n- **A.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "The number of premature deaths from noise pollution is likely higher than reported.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Planting trees is another effective measure, as it lowers carbon dioxide in the atmosphere and enhances air quality."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Small steps like cutting down on plastic use, practicing recycling, and using water wisely can have a meaningful impact."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In conclusion, achieving these objectives requires the joint efforts of individuals, organizations, and governments to conserve resources, minimize pollution, and tackle climate change for the benefit of future generations."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Ensuring a sustainable and healthy future depends on our efforts to protect the environment."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Furthermore, opting for environmentally friendly products and embracing renewable energy sources, such as solar and wind power, plays a vital role in creating a greener planet."
+        }
+      ],
+      "options": {
+        "A": "b-a-e-c-d",
+        "B": "c-a-e-d-b",
+        "C": "a-d-e-c-b",
+        "D": "d-b-a-e-c"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Planting trees is another effective measure, as it lowers carbon dioxide in the atmosphere and\nenhances air quality.\nb. Small steps like cutting down on plastic use, practicing recycling, and using water wisely can have a\nmeaningful impact.\nc. In conclusion, achieving these objectives requires the joint efforts of individuals, organizations, and\ngovernments to conserve resources, minimize pollution, and tackle climate change for the benefit of\nfuture ge",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → a → e → c",
+        "rightAnchor": "Chốt ý (c): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "With a focus (15) ________ practical conservation efforts, CVA offers a variety of opportunities for individuals (16) ________ a positive impact, whether it’s through habitat restoration, tree planting, or wildlife conservation.",
+      "utterances": [],
+      "options": {
+        "A": "make",
+        "B": "making",
+        "C": "to make",
+        "D": "made"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... opportunities for individuals [ to make ] a positive impact, ...",
+      "explanationVi": "- **A.** make\n- **B.** making\n- **C.** to make\n- **D.** made Dang thức của động từ: an opportunity for somebody to do something: cơ hội cho ai đó làm gi Tạm dịch:\nWith a focus on practical conservation efforts, CVA offers a variety of opportunities for individuals to make a positive impact, whether it’s through habitat restoration, tree planting, or wildlife conservation.\n(Với trong tâm vào các nỗ lực bảo tồn thực tiễn, CVA mang đến nhiều cơ hội đề cá nhân",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 8.21,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "opportunities for individuals",
+        "blankSlot": "to make",
+        "rightAnchor": "a positive impact",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Data on noise pollution’s health effects are complete and accurate.",
+        "B": "The human ear becomes less sensitive while sleeping.",
+        "C": "Noise pollution is the leading environmental threat to health in Western Europe.",
+        "D": "Noise exposure during sleep can lead to increased blood pressure and heart rate."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Data on noise pollution’s health effects are complete and accurate.\n- **B.** The human ear becomes less sensitive while sleeping.\n- **C.** Noise pollution is the leading environmental threat to health in Western Europe.\n- **D.** Noise exposure during sleep can lead to increased blood pressure and heart rate.\nTheo đoạn van, câu nào sau đây là DUNG?\n- **A.** Dữ liệu về tác động của ô nhiễm tiế",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Noise exposure during sleep can lead to increased blood pressure and heart rate.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "What is the main idea of the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Noise pollution is primarily caused by traffic and is limited to urban areas.",
+        "B": "Noise pollution is only dangerous when people are asleep.",
+        "C": "Noise pollution has serious effects on public health, including stress, cardiovascular diseases, and premature deaths.",
+        "D": "Noise pollution is the least recognized environmental threat but has severe impacts on health."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "What is the main idea of the passage?\n- **A.** Noise pollution is primarily caused by traffic and is limited to urban areas.\n- **B.** Noise pollution is only dangerous when people are asleep.\n- **C.** Noise pollution has serious effects on public health, including stress, cardiovascular diseases, and\npremature deaths.\n- **D.** Noise pollution is the least recognized environmental threat but has severe impacts on health.\nÝ chính của bai đọc là gì?\n- **A.** ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Noise pollution has serious effects on public health, including stress, cardiovascular diseases, and premature deaths.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Sở giáo dục và đào tạo Vĩnh Phúc (Mã đề 901) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 20
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "POS_PREPOSITIONS",
+      "slug": "gioi-tu",
+      "titleVi": "Giới từ",
+      "questionCountInExam": 1
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "consume",
+      "word": "consume",
+      "meaningVi": "tiêu thụ, tiêu dùng, tốn (thời gian/năng lượng)"
+    },
+    {
+      "slug": "include",
+      "word": "include",
+      "meaningVi": "bao gồm, đưa vào"
+    },
+    {
+      "slug": "acquire",
+      "word": "acquire",
+      "meaningVi": "sưu tầm, mua được (tác phẩm nghệ thuật, công ty), tiếp thu (kỹ năng)"
+    },
+    {
+      "slug": "severe",
+      "word": "severe",
+      "meaningVi": "dữ dội, khắc nghiệt"
+    },
+    {
+      "slug": "conservative",
+      "word": "conservative",
+      "meaningVi": "thận trọng, bảo thủ, dè dặt (ước tính, đầu tư)"
+    },
+    {
+      "slug": "conserve",
+      "word": "conserve",
+      "meaningVi": "tiết kiệm, bảo tồn (năng lượng, nước, tài nguyên thiên nhiên)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "b8a651218f2e0650cc424f439da09578"
+}

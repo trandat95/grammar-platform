@@ -31,9 +31,19 @@ const nextConfig = {
         "./data/ui/preview_data.json",
         "./data/toeic/flashcards_lite.json",
         "./data/seo/blog_posts.json",
+        "./data/seo/thpt_seo_index.json",
       ],
       "/tu-vung-toeic/[slug]": [
         "./data/toeic/flashcards_lite.json",
+        "./data/seo/unified_vocab_thpt_bridge.json",
+      ],
+      "/de-thi-thpt/[slug]": [
+        "./data/seo/thpt_seo_index.json",
+        "./data/seo/thpt_exams/*.json",
+      ],
+      "/de-thi-thpt/[slug]/dap-an": [
+        "./data/seo/thpt_seo_index.json",
+        "./data/seo/thpt_exams/*.json",
       ],
     },
     outputFileTracingExcludes: {

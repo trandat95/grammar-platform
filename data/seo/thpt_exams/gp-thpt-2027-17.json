@@ -1,0 +1,803 @@
+{
+  "priorityRank": 30,
+  "seoSlug": "gp-thpt-2027-17",
+  "examSlug": "gp-thpt-2027-17",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 17 (Tinh hoa 8.5–10.0)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 17 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 17 (Tinh hoa 8.5–10.0) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1143,
+  "targetBand": "Tinh hoa 8.5–10.0",
+  "readingThemes": [
+    "Asia-Pacific Biotech Innovation Summit 2027",
+    "Protecting Your Digital Footprint: Data Privacy Essentials",
+    "Synthetic Biology And The Future Of Food",
+    "Post-Growth Urban Planning: Designing For Sufficiency"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 17 (Tinh hoa 8.5–10.0) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1143 từ, dải điểm mục tiêu Tinh hoa 8.5–10.0), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Asia-Pacific Biotech Innovation Summit 2027 & Protecting Your Digital Footprint: Data Privacy Essentials.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Held in Singapore this December, the Asia-Pacific Biotech Innovation Summit is a flagship gathering (1) ________ leading molecular biologists, clinical regulators, and venture founders under one roof.",
+      "utterances": [],
+      "options": {
+        "A": "united",
+        "B": "which united",
+        "C": "is uniting",
+        "D": "uniting"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Rút gọn mệnh đề quan hệ chủ động",
+      "explanationVi": "Câu đã có động từ chính `is`, chỗ trống bổ nghĩa cho `a flagship gathering` mang nghĩa chủ động (một sự kiện quy tụ các nhà sinh học phân tử hàng đầu...) → rút gọn `which unites` thành hiện tại phân từ **uniting**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.72,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "a flagship gathering",
+        "blankSlot": "uniting",
+        "rightAnchor": "leading molecular biologists",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Rút gọn mệnh đề quan hệ chủ động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Audit application permissions: Revoke background location and microphone access for utilities that have (7) ________ legitimate reason to track your daily movements.",
+      "utterances": [],
+      "options": {
+        "A": "few",
+        "B": "many",
+        "C": "no",
+        "D": "several"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Từ hạn định đi với danh từ đếm được số ít (Determiners)",
+      "explanationVi": "Danh từ phía sau là `legitimate reason` (số ít) nên loại `few`, `many`, `several` (đều đi với danh từ số nhiều) → chọn **no** (`have no legitimate reason` = không có lý do chính đáng nào).",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.29,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "utilities that have",
+        "blankSlot": "no",
+        "rightAnchor": "legitimate reason to",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ hạn định đi với danh từ đếm được số ít (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Priya",
+          "text": "Absolutely—once our robotics lab switched to open-source sensor boards, repair costs dropped by half and students actually understood the circuitry."
+        },
+        {
+          "label": "b",
+          "speaker": "Marco",
+          "text": "That's the best part: proprietary black boxes teach students how to press buttons, whereas open schematics teach them how to engineer."
+        },
+        {
+          "label": "c",
+          "speaker": "Marco",
+          "text": "Have you noticed how many university labs are replacing proprietary test instruments with open-source hardware lately?"
+        }
+      ],
+      "options": {
+        "A": "a-c-b",
+        "B": "c-b-a",
+        "C": "c-a-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(c) Marco hỏi Priya có để ý nhiều phòng thí nghiệm đại học chuyển sang phần cứng mã nguồn mở không → (a) Priya xác nhận chi phí sửa chữa giảm một nửa và sinh viên hiểu mạch điện hơn → (b) Marco đồng tình đối chiếu hộp đen độc quyền với sơ đồ mở. Thứ tự đúng: **c-a-b**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.6,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → a → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Confronting the twin pressures of population growth and climate volatility, food scientists are turning to precision fermentation—a branch of synthetic biology (18) ________.",
+      "utterances": [],
+      "options": {
+        "A": "what reprograms microorganisms to synthesize targeted food proteins",
+        "B": "reprogrammed microorganisms to synthesize targeted food proteins",
+        "C": "that reprograms microorganisms to synthesize targeted food proteins",
+        "D": "where it reprograms microorganisms to synthesize targeted food proteins"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề quan hệ xác định chủ động",
+      "explanationVi": "Bổ nghĩa cho `a branch of synthetic biology` (một nhánh sinh học tổng hợp lập trình lại vi sinh vật để tổng hợp protein thực phẩm...) → chọn **that reprograms microorganisms to synthesize targeted food proteins**. Loại A (`what` không có tiền ngữ), B (bị động sai nghĩa), D (`where it` sai cấu trúc).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 9.04,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "of synthetic biology",
+        "blankSlot": "that reprograms microorganisms to synthesize targeted food proteins",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ xác định chủ động"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 2 as a feature of \"adaptive consolidation\"?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "turning vacant commercial lots into flood-absorbing pocket parks",
+        "B": "expanding suburban highway rings to attract speculative developers",
+        "C": "converting underused office towers into cooperative housing",
+        "D": "redirecting transit funds toward dense, walkable neighborhood corridors"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 2 liệt kê các đặc trưng của \"adaptive consolidation\": biến bãi thương mại bỏ trống thành công viên bỏ túi chống ngập (A), cải tạo tháp văn phòng ít dùng thành nhà ở hợp tác xã (C), chuyển đầu tư từ đường cao tốc lớn sang hành lang đi bộ dày đặc (D). Ngược lại, bài phê phán việc trợ cấp mở rộng đô thị lan tràn và vành đai cao tốc (**B**).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.8,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "expanding suburban highway rings to attract speculative developers",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.72
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.67
+    },
+    {
+      "n": 3,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.4
+    },
+    {
+      "n": 6,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.29
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.25
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.65
+    },
+    {
+      "n": 10,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.63
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.19
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.38
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.6
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.66
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.02
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.78
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.77
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.04
+    },
+    {
+      "n": 19,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.86
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.55
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.48
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.58
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.8
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.32
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.33
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.58
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.83
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.26
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 31,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.26
+    },
+    {
+      "n": 32,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.37
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.75
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.82
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.5
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.8
+    },
+    {
+      "n": 38,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.81
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.4
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In that analog landscape, the survival of a single diary or tax roll often depended as much on sheer accident as on deliberate curation.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[II]",
+        "B": "[I]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu đầu `[I]` nói về thế giới khan hiếm vật lý (hỏa hoạn, ẩm mốc, biến động chính trị xóa sổ bản thảo). Câu cần chèn mở đầu bằng `In that analog landscape...` (Trong bối cảnh tương tự/vật lý đó, sự sống sót của một cuốn nhật ký thường phụ thuộc vào may mắn tình cờ) — nối trực tiếp ngay sau câu 1 và trước câu 2 (`Today's researchers inhabit the opposite extreme...`) tại vị trí **[II]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.26,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Once fed simple plant sugars, these engineered microbes secrete nature-identical dairy proteins, fats, or heme molecules with a fraction of the land and water footprint, (19) ________.",
+      "utterances": [],
+      "options": {
+        "A": "that eliminates the need for antibiotics and vast grazing pastures",
+        "B": "which eliminates the need for antibiotics and vast grazing pastures",
+        "C": "eliminated the need for antibiotics and vast grazing pastures",
+        "D": "eliminating to need antibiotics and vast grazing pastures"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Mệnh đề quan hệ nối tiếp (dùng `which` thay cho cả mệnh đề trước)",
+      "explanationVi": "Sau dấu phẩy, dùng `which` thay thế cho toàn bộ mệnh đề trước (vi sinh vật tiết ra protein sữa giống hệt tự nhiên với lượng đất và nước rất nhỏ), điều này loại bỏ nhu cầu kháng sinh và đồng cỏ chăn thả rộng lớn → **which eliminates...**. Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.86,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "and water footprint,",
+        "blankSlot": "which eliminates the need for antibiotics and vast grazing pastures",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Mệnh đề quan hệ nối tiếp (dùng which thay cho cả mệnh đề trước)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Still, preservationists emphasize that technical redundancy must be matched by critical archival literacy: historians of the digital age must interrogate not only what appears on screen, but also the vanished links, suppressed platforms, and algorithmic rankings that silently shaped the surviving record.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Preservationists believe that once redundant backups are created, digital historians no longer need to examine missing links or platform policies.",
+        "B": "Algorithmic rankings have made critical archival literacy obsolete by automatically highlighting every suppressed historical platform.",
+        "C": "Nevertheless, archivists stress that multiple backups must be paired with analytical awareness, requiring modern historians to examine both visible records and the missing links, deleted platforms, and ranking systems that quietly filtered them.",
+        "D": "Digital historians should focus exclusively on vanished links while ignoring the surviving records displayed on modern screens."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`technical redundancy must be matched by critical archival literacy` = `multiple backups must be paired with analytical awareness`; `interrogate not only what appears on screen, but also the vanished links, suppressed platforms, and algorithmic rankings that silently shaped the surviving record` = `examine both visible records and the missing links, deleted platforms, and ranking systems that quietly filtered them` → **C**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Nevertheless, archivists stress that multiple backups must be paired with analytical awareness, requiring modern historians to examine both visible records and the missing links, deleted platforms, and ranking systems that quietly filtered them.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Conventional remediation of industrially contaminated urban lots typically involves excavating thousands of tons of toxic soil and trucking it to hazardous landfills at immense public expense."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Mycoremediation offers a quieter biological alternative by inoculating polluted ground with saprophytic fungi whose extracellular enzymes break down stubborn petroleum hydrocarbons."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Over several growing seasons, these dense underground mycelial networks not only neutralize organic toxins but also rebuild soil porosity and microbial diversity."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Although fungal treatment works more slowly than mechanical excavation and cannot degrade heavy metals directly, it drastically lowers carbon emissions and restoration budgets."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "As cash-strapped municipalities look to convert former brownfields into community parks, biological soil recovery is emerging as a pragmatic complement to traditional engineering."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-a-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn khoa học môi trường",
+      "explanationVi": "(a) Nêu phương pháp xử lý đất ô nhiễm truyền thống tốn kém (đào xúc chở đi chôn lấp) → (b) Giới thiệu giải pháp thay thế sinh học bằng nấm (mycoremediation) → (c) Mô tả cơ chế mạng sợi nấm phân hủy độc chất và phục hồi độ xốp đất → (d) \"Although...\" nêu giới hạn (chậm hơn, không phân hủy kim loại nặng) nhưng giảm phát thải và chi phí → (e) Kết luận vai trò thực tế của công nghệ này với các đô thị. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.78,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn khoa học môi trường"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "During severe typhoons or heatwaves, a single downed transmission tower can plunge millions of households into prolonged blackouts."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To build localized resilience, energy planners are increasingly pairing community solar arrays with battery-backed microgrids capable of \"islanding\" autonomously during grid failures."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Centralized power grids achieved remarkable economies of scale throughout the twentieth century, yet their hub-and-spoke topology leaves them vulnerable to cascading outages."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "When disconnected from the strained regional network, these neighborhood clusters keep hospitals, water pumps, and emergency cooling centers running without interruption."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Integrating microgrids into national utility tariffs therefore transforms passive electricity consumers into active contributors to climate adaptation."
+        }
+      ],
+      "options": {
+        "A": "a-c-b-d-e",
+        "B": "c-b-a-d-e",
+        "C": "c-a-d-b-e",
+        "D": "c-a-b-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn kỹ thuật – chính sách",
+      "explanationVi": "(c) Câu chủ đề nêu điểm yếu dễ sụp đổ dây chuyền của lưới điện tập trung → (a) Minh họa cụ thể trong bão lớn hay nắng nóng, một cột điện đổ gây mất điện diện rộng → (b) \"To build localized resilience...\" nêu giải pháp lưới điện siêu nhỏ (microgrid) có khả năng tách đảo → (d) Giải thích cơ chế duy trì bệnh viện, trạm bơm nước khi tách khỏi lưới chính → (e) \"therefore...\" kết luận tác động chuyển người dùng thụ động thành chủ thể thích ứng khí hậu. Thứ tự đú",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.77,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → b → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn kỹ thuật – chính sách"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "If consumer trust is earned through transparent labeling rather than opaque marketing, microbial agriculture may evolve not as a sterile replacement for culinary tradition, (22) ________.",
+      "utterances": [],
+      "options": {
+        "A": "nor as a viable method for reducing agricultural water footprints",
+        "B": "but as a resilient complementary pillar within a diversified global food system",
+        "C": "or as an affordable alternative to sterile laboratory infrastructure",
+        "D": "so that farmers can abandon plant-based crops altogether"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Cấu trúc song song (`not as ... but as ...`)",
+      "explanationVi": "Vế trước có `not as a sterile replacement for culinary tradition` → vế sau đối xứng bằng **but as a resilient complementary pillar within a diversified global food system**.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "for culinary tradition,",
+        "blankSlot": "but as a resilient complementary pillar within a diversified global food system",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Cấu trúc song song (not as ... but as ...)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 3 (\"Municipalities heavily reliant on real-estate transaction taxes and developer impact fees often feel trapped into approving new construction even when existing housing sits empty.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Cities that abolish real-estate taxes are legally forced to demolish empty housing before approving new projects.",
+        "B": "Local governments that depend largely on property-sale taxes and builder fees frequently feel pressured to greenlight fresh developments despite existing vacancies.",
+        "C": "Real-estate developers routinely refuse to pay impact fees unless municipalities leave existing neighborhoods empty.",
+        "D": "Municipalities with rising populations rarely collect enough transaction taxes to maintain schools and transit networks."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`heavily reliant on real-estate transaction taxes and developer impact fees` = `depend largely on property-sale taxes and builder fees`; `feel trapped into approving new construction even when existing housing sits empty` = `feel pressured to greenlight fresh developments despite existing vacancies` → **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Local governments that depend largely on property-sale taxes and builder fees frequently feel pressured to greenlight fresh developments despite existing vacancies.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(20) ________, scaling precision fermentation from pilot vats to supermarket affordability poses steep engineering hurdles.",
+      "utterances": [],
+      "options": {
+        "A": "As a direct consequence of abundant grazing land",
+        "B": "In strict accordance with traditional dairy tariffs",
+        "C": "Prior to the invention of stainless-steel tanks",
+        "D": "Despite these compelling ecological gains"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Liên kết tương phản giữa các câu",
+      "explanationVi": "Câu trước nêu lợi ích sinh thái vượt trội (ít đất, nước, không kháng sinh), câu sau chuyển sang các rào cản kỹ thuật và chi phí cao khi mở rộng quy mô → chọn **Despite these compelling ecological gains** (Bất chấp những lợi ích sinh thái thuyết phục này).",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "Despite these compelling ecological gains",
+        "rightAnchor": ", scaling precision",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Liên kết tương phản giữa các câu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 17 (Tinh hoa 8.5–10.0) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Tinh hoa 8.5–10.0/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 17
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "correspondence",
+      "word": "correspondence",
+      "meaningVi": "thư từ giao dịch, trao đổi thư tín"
+    },
+    {
+      "slug": "compliance",
+      "word": "compliance",
+      "meaningVi": "sự tuân thủ"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "ceff24006b489b4d5d65052f7e701c97"
+}

@@ -1,0 +1,803 @@
+{
+  "priorityRank": 3,
+  "seoSlug": "2026-kscl-so-gd-hung-yen-ma-de-le-1109",
+  "examSlug": "2026_kscl-so-gd-hung-yen-ma-de-le-1109",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên – Mã Đề Lẻ (1109)",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 KSCL Sở GD Hưng Yên – Mã Đề (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên – Mã Đề Lẻ (1109) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hung-yen",
+  "provinceName": "Hưng Yên",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1210,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Chủ đề Đọc hiểu Học thuật & Đời sống GDPT 2018"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10,
+    "LEAFLET_CLOZE": 12,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên – Mã Đề Lẻ (1109) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1210 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Chủ đề Đọc hiểu Học thuật & Đời sống GDPT 2018.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Consequently, students' academic performance and engagement in classroom activities have been boosted noticeably."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "These changes have encouraged teachers to adopt more interactive teaching methods and integrate digital tools into daily lessons."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In recent years, the education system in Greenwood Province has faced growing pressure to adapt to the demands of a rapidly changing society."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "To support this shift, schools have invested heavily in modern classrooms, online learning platforms and teacher training programs."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Recognizing the need for educational reform, local authorities have revised the curriculum to focus more on practical skills and critical thinking."
+        }
+      ],
+      "options": {
+        "A": "d – e – c – a – b",
+        "B": "a – b – d – e – c",
+        "C": "c – e – d – b – a",
+        "D": "e – c – d – b – a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → e → d → b → a",
+        "rightAnchor": "Chốt ý (a): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as an environmental impact of AI use in Vietnam?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Greater demand on water resources",
+        "B": "Increased pressure on the national power grid",
+        "C": "Greater production of electronic waste",
+        "D": "Increased pressure on electricity supplies"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tìm thông tin không có trong đoạn",
+      "explanationVi": "Điều nào sau đây KHÔNG được đề cập trong đoạn 1 như một tác động môi trường của việc sử dụng AI tại Việt Nam?\n- **A.** Nhu cầu sử dụng tài nguyên nước tăng cao\n- **B.** Áp lực gia tăng lên lưới điện quốc gia\n- **C.** Sản sinh ra nhiều rác thải điện tử hơn\n- **D.** Áp lực gia tăng lên nguồn cung cấp điện\n→ A, B, D được đề cập→ C không được đề cập",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.88,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Greater production of electronic waste",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tìm thông tin không có trong đoạn"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4?\nHigher wages incentivize firms to invest in technology to make labor more productive. (\"Higher wages incentivize firms to invest in technology to make labor more productive.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "No sooner had technological investment expanded than rising wages rendered productivity gains increasingly unsustainable.",
+        "B": "Rising labor costs encourage firms to invest in technological solutions as a means of improving workforce productivity.",
+        "C": "Not until firms prioritize technological investment can wage growth be maintained without undermining productivity levels.",
+        "D": "Were labor costs to increase, firms would avoid technological investment and seek alternative ways to manage productivity."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn giải tốt nhất câu được gạch chân ở đoạn 4?\n- **A.** Ngay khi sự đầu tư công nghệ được mở rộng thì việc tiền lương tăng lên đã khiến cho những thành quả về năng suất ngày càng trở nên không bền vững. => Sai hoàn toàn về ngữ nghĩa so với câu gốc.\n- **B.** Chi phí lao động tăng lên khuyến khích các doanh nghiệp đầu tư vào các giải pháp công nghệ như một phương tiện để cải thiện năng suất lao động. => Đúng vì diễn giải tốt nhất ngữ nghĩa c",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Rising labor costs encourage firms to invest in technological solutions as a means of improving workforce productivity.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 24,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Italy's cuisine wins UNESCO recognition UNESCO has officially recognized Italian cooking as a cultural beacon, an endorsement hailed by the prime minister, Giorgia Meloni, (24) ________ government has put the country's food at the heart of its nationalistic expression of identity.",
+      "utterances": [],
+      "options": {
+        "A": "which",
+        "B": "whom",
+        "C": "who",
+        "D": "whose"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... minister, Giorgia Meloni, [ whose ] government has put ...",
+      "explanationVi": "- Ta dùng đại từ quan hệ chỉ sự sở hữu ‘whose’ để ám chỉ ‘government’ là của ‘Giorgia Meloni’.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.44,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "minister, Giorgia Meloni,",
+        "blankSlot": "whose",
+        "rightAnchor": "government has put",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 36,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "In response to public pressure, several large retailers have committed to reducing plastic waste by reusing, recycling or composting packaging, (36) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "but supermarkets still focus mainly on profit",
+        "B": "while also setting deadlines for long-term environmental targets",
+        "C": "which shows supermarkets are responsible for the environment",
+        "D": "and pledge to eliminate plastic waste at the same time"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... or composting packaging, [ while also setting deadlines for long-term environmental targets ] . ...",
+      "explanationVi": "- Vì câu đã có mệnh đề chính ‘several large retailers have committed to reducing plastic waste by reusing, recycling or composting packaging’, ta xét từng lựa chọn để bổ sung thông tin phù hợp:\n- **A.** nhưng các siêu thị vẫn chủ yếu tập trung vào lợi nhuận\n→ Sai về ngữ nghĩa vì câu đang đề cập đến những cam kết vì môi trường, không phải các siêu thị chỉ tập trung vào lợi nhuận\n- **B.** đồng thời đặt ra thời hạn cho các mục tiêu môi trường dài hạn\n→ Đúng, ",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.35,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "or composting packaging,",
+        "blankSlot": "while also setting deadlines for long-term environmental targets",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Rút gọn 2 mệnh đề có cùng chủ ngữ"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.62
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.27
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.01
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.36
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.39
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.88
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 6.89
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 5.9
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.35
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.55
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 12,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.11
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.03
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.56
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.03
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.65
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.93
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 5.94
+    },
+    {
+      "n": 20,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.19
+    },
+    {
+      "n": 23,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 9.47
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.44
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.79
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.23
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.76
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.88
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.38
+    },
+    {
+      "n": 30,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.42
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.43
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.81
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.51
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.12
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.67
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.35
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.35
+    },
+    {
+      "n": 38,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.35
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.8
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.2
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where does the following sentence best fit?\nHowever, this demographic shift also presents several challenges.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[IV]",
+        "D": "[III]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất ở đâu trong bài đọc?\nTuy nhiên, sự thay đổi nhân khẩu học này cũng đặt ra một số thách thức.\n- **A.** (I)\n- **B.** (II)\n- **C.** (IV)\n- **D.** (III)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Although the ageing population increases demand in several sectors, the shrinking labor force is likely to undermine economic growth.",
+        "B": "The rapid growth of the elderly population is likely to strain labor markets and slow overall economic growth despite increased consumer demand.",
+        "C": "Population ageing brings rising senior consumption and economic opportunities, while productivity challenges can be mitigated through technology and supportive policies.",
+        "D": "Population ageing poses a significant economic threat, forcing governments to prioritize welfare spending over long-term growth and innovation."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Điều nào sau đây tóm tắt tốt nhất bài đọc?\n- **A.** Mặc dù dân số già làm tăng nhu cầu trong một số lĩnh vực, lực lượng lao động thu hẹp có thể sẽ làm suy yếu tăng trưởng kinh tế. => Sai vì ‘undermine economic growth’ là tiêu cực nên trái với bài đọc thừa nhận thách thức về lực lượng lao động thu hẹp nhưng tăng năng suất nhờ công nghệ sẽ bù đắp cho sự suy giảm tăng trưởng kinh tế.\n- **B.** Sự tăng trưởng nhanh chóng của dân số già có thể gây áp lực cho thị",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Although the ageing population increases demand in several sectors, the shrinking labor force is likely to undermine economic growth.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "As societies age, the expansion of the silver economy will inevitably reduce economic growth due to long-term declines in labor force participation.",
+        "B": "The development of the silver economy relies primarily on government intervention to compensate for shrinking labor supply and rising welfare demands.",
+        "C": "Demographic ageing may encourage firms to adopt technological solutions as a response to labor shortages and rising wage pressures.",
+        "D": "Older consumers tend to concentrate their spending on traditional sectors, limiting the scope of innovation within the silver economy."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Suy luận",
+      "explanationVi": "Điều nào sau đây có thể được suy ra từ bài đọc?\n- **A.** Khi các xã hội già hoá, việc mở rộng nền kinh tế bạc chắc chắn sẽ làm giảm sự tăng trưởng kinh tế do sự suy giảm lâu dài trong tỷ lệ tham gia lực lượng lao động.\n- **B.** Sự phát triển của nền kinh tế bạc chủ yếu dựa vào sự can thiệp của chính phủ để bù đắp cho nguồn cung lao động thu hẹp và nhu cầu phúc lợi ngày càng tăng.\n- **C.** Già hóa dân số có thể khuyến khích các doanh nghiệp áp dụng các giải",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Demographic ageing may encourage firms to adopt technological solutions as a response to labor shortages and rising wage pressures.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 10,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?\nAlthough the impact of one request seems minimal, the cumulative effect of millions of users is substantial. (\"Although the impact of one request seems minimal, the cumulative effect of millions of users is substantial.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The widespread adoption of digital tools can gradually intensify environmental pressure as usage becomes more frequent.",
+        "B": "Individual AI requests may appear insignificant, but their combined impact becomes considerable when used on a large scale.",
+        "C": "Environmental consequences tend to emerge when large numbers of people engage with energy-intensive technologies.",
+        "D": "AI requests usually have a noticeable impact only when users deliberately rely on them for complex tasks."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 2 một cách chính xác nhất?\n- **A.** Việc sử dụng rộng rãi các công cụ kỹ thuật số có thể dần dần làm gia tăng áp lực lên môi trường khi tần suất sử dụng ngày càng cao.\n→ Sai, câu gạch chân không đề cập đến việc sử dụng rộng rãi và tần số sử dụng ngày càng cao.\n- **B.** Các yêu cầu AI riêng lẻ có vẻ không đáng kể, nhưng tác động tổng hợp của chúng trở nên đáng kể khi được sử dụng trên quy mô lớn.\n→ ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.55,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Individual AI requests may appear insignificant, but their combined impact becomes considerable when used on a large scale.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best describes the main idea of paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Income inequality is widening among older people.",
+        "B": "The silver generation will dominate global economic growth.",
+        "C": "Older consumers represent growing purchasing power worldwide.",
+        "D": "Europe remains the center of the ageing population."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Điều nào sau đây tóm tắt tốt nhất đoạn 2?\n- **A.** Sự bất bình đẳng về thu nhập ngày càng gia tăng ở người lớn tuổi. => Sai vì đoạn 2 không đề cập đến ‘sự bất bình đẳng về thu nhập’.\n- **B.** Thế hệ bạc sẽ thống trị tăng trưởng kinh tế toàn cầu. => Sai vì đoạn 2 chỉ nói thế hệ bạc có sức mua lớn, không nói ‘thống trị tăng trưởng kinh tế toàn cầu’.\n- **C.** Người tiêu dùng lớn tuổi thể hiện sức mua ngày càng tăng trên toàn thế giới. => Đúng vì tóm tắt tốt n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Older consumers represent growing purchasing power worldwide.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "PHRASAL_VERB",
+      "stem": "",
+      "contextSentence": "Such traditions play a vital role in (28) ________ national identity and cultural values, allowing knowledge and customs to be (29) ________ from one generation to the next.",
+      "utterances": [],
+      "options": {
+        "A": "passed on",
+        "B": "passed away",
+        "C": "passed down",
+        "D": "passed out"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... customs to be [ passed down ] from one generation ...",
+      "explanationVi": "- **A.** pass on: truyền lại (thông tin, thông điệp)\n- **B.** pass away: qua đời, mất\n- **C.** pass down: truyền lại cho đời sau (kiến thức, truyền thống, tài sản)\n- **D.** pass out: ngất xỉu, bất tỉnh",
+      "topicNameVi": "Cụm động từ & Cụm từ cố định (Phrasal Verbs & Collocations)",
+      "microRuleFormulaVi": "Collocation (make friends, take place, put pressure on) | Phrasal Verb (carry out, turn up, put off)",
+      "commonTrapWarningVi": "Dịch nghĩa đen từng từ riêng lẻ khiến chọn sai động từ đi kèm (VD: dùng 'do' thay vì 'make').",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "TRỢ ĐỘNG TỪ / BE",
+        "leftAnchor": "customs to be",
+        "blankSlot": "passed down",
+        "rightAnchor": "from one generation",
+        "rightBadge": "CỤM GIỚI TỪ SAU",
+        "requiredRole": "Cụm động từ"
+      }
+    },
+    {
+      "number": 4,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As a result, the experience strengthened my independence and taught me how to solve problems on my own."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "I had never imagined that travelling alone would require so much planning and self-discipline."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "I had to organize accommodation, manage my expenses, and deal with unexpected situations without assistance."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Travelling to another city on my own for the first time was both exciting and overwhelming."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Facing these challenges daily made the journey far more meaningful than I had expected."
+        }
+      ],
+      "options": {
+        "A": "c – d – b – e – a",
+        "B": "d – b – c – e – a",
+        "C": "d – a – b – e – c",
+        "D": "b – d – c – a – e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.36,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → c → e → a",
+        "rightAnchor": "Chốt ý (a): Kết quả / Suy ra (Therefore/As a result)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 40,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Ultimately, meaningful change will depend not only on corporate commitments (40) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "although sustainability is unpopular",
+        "B": "because supermarkets control the market",
+        "C": "despite the lack of public support",
+        "D": "but also on changes in consumer behavior"
+      },
+      "correctAnswer": "D",
+      "keyClue": "... on corporate commitments [ but also on changes in consumer behavior ] . ...",
+      "explanationVi": "- Ta cần một cụm giới từ có ngữ nghĩa phù hợp để liên kết với cụm giới từ ‘only on corporate commitments’ và hoàn thành cấu trúc ‘not only…but also…’, ta xét từng lựa chọn:\n- **A.** mặc dù tính bền vững không được ưa chuộng\n→ Sai ngữ pháp vì là một mệnh đề và sai về ngữ nghĩa\n- **B.** bởi vì các siêu thị kiểm soát thị trường\n→ Sai ngữ pháp vì là một mệnh đề và sai về ngữ nghĩa\n- **C.** bất chấp việc thiếu sự ủng hộ từ công chúng\n→ Sai ngữ pháp vì không hoà",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.2,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "on corporate commitments",
+        "blankSlot": "but also on changes in consumer behavior",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Phép song hành"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – KSCL Sở GD Hưng Yên – Mã Đề Lẻ (1109) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (12 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "deal-with",
+      "word": "deal with",
+      "meaningVi": "xử lý, giải quyết, đối phó với"
+    },
+    {
+      "slug": "disruption",
+      "word": "disruption",
+      "meaningVi": "sự gián đoạn, sự xáo trộn"
+    },
+    {
+      "slug": "damage",
+      "word": "damage",
+      "meaningVi": "thiệt hại"
+    },
+    {
+      "slug": "shortage",
+      "word": "shortage",
+      "meaningVi": "sự thiếu hụt, sự khan hiếm"
+    },
+    {
+      "slug": "contract",
+      "word": "contract",
+      "meaningVi": "hợp đồng"
+    },
+    {
+      "slug": "increase",
+      "word": "increase",
+      "meaningVi": "tăng lên"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "drillId": "sentence-insertion"
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "drillId": "paraphrase-inference"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "f566469a1464c9bb37f6670cd2489c96"
+}

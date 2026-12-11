@@ -1,0 +1,804 @@
+{
+  "priorityRank": 5,
+  "seoSlug": "2026-lien-truong-hai-phong",
+  "examSlug": "2026_lien-truong-hai-phong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2026 – Liên Trường Hải Phòng",
+  "seoTitle": "Đề Tiếng Anh THPT 2026 Liên Trường Hải Phòng (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2026 – Liên Trường Hải Phòng chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2026,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-phong",
+  "provinceName": "Hải Phòng",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1060,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Are you tired of wasting time in traffic every day"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "LEAFLET_CLOZE": 6,
+    "READING_10Q": 10,
+    "PASSAGE_CLOZE": 5,
+    "ARRANGEMENT": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2026 – Liên Trường Hải Phòng được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1060 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Are you tired of wasting time in traffic every day.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "WORD_ORDER",
+      "stem": "",
+      "contextSentence": "The SmartMove Electric Scooter is the ideal choice for (1) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "city modern life",
+        "B": "modern city life",
+        "C": "life city modern",
+        "D": "life modern city"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... ideal choice for [ modern city life ] . ...",
+      "explanationVi": "+ modern /ˈmɒdn/ (adj): hiện đại\n+ city life /ˈsɪti laɪf/ (n): cuộc sống thành phố\n- Theo quy tắc trật tự từ, ta dùng tính từ trước cụm danh từ để bổ sung ý nghĩa. Vì vậy, ‘modern city life’ là đáp án đúng.",
+      "topicNameVi": "Trật tự từ & Cụm danh từ (Word Order)",
+      "microRuleFormulaVi": "Det + Adv + Adj (OSASCOMP) + N_phụ + N_chính",
+      "commonTrapWarningVi": "Đảo ngược danh từ chính ra trước tính từ theo thói quen dịch tiếng Việt.",
+      "calibratedBand": 6.66,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "ideal choice for",
+        "blankSlot": "modern city life",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Trật tự từ"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a purpose of the railway project?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Strengthening transport connectivity",
+        "B": "Expanding education exchange",
+        "C": "Developing logistics networks",
+        "D": "Supporting regional cooperation"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tìm thông tin không có trong đoạn",
+      "explanationVi": "Mục đích nào sau đây KHÔNG được đề cập trong dự án đường sắt?\n- **A.** Tăng cường kết nối giao thông\n- **B.** Mở rộng trao đổi giáo dục\n- **C.** Phát triển mạng lưới logistics\n- **D.** Hỗ trợ hợp tác khu vực\n→ A và D được đề cập.\n+ Bài đọc không đề cập đến việc ‘Mở rộng trao đổi giáo dục’.\n→ B không được đề cập.\n+ The rail link will integrate logistics networks, improve access to markets, and support the urbanisation of peripheral regions by providing bett",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.58,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Expanding education exchange",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tìm thông tin không có trong đoạn"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Here are simple ways to start: 💥Travel wisely: Walk, cycle, or use public transport, (15) ________ reduces air pollution.",
+      "utterances": [],
+      "options": {
+        "A": "that",
+        "B": "where",
+        "C": "which",
+        "D": "whom"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... use public transport, [ which ] reduces air pollution. ...",
+      "explanationVi": "- Ta dùng đại từ quan hệ chỉ vật ‘which’ kết hợp với dấu phẩy để thay thế cho cả ý trước đó (Đi bộ, đi xe đạp hoặc sử dụng phương tiện giao thông công cộng).",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 6.66,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "use public transport,",
+        "blankSlot": "which",
+        "rightAnchor": "reduces air pollution",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Mệnh đề quan hệ"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "DETAIL_FACT",
+      "stem": "According to paragraph 1, Christine Ha is known for how she _______.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "trained with many chefs in professional French kitchens",
+        "B": "turned personal adversity into professional success",
+        "C": "refused to cook after she became visually impaired",
+        "D": "became wealthy by selling traditional Vietnamese meals"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu thông tin chi tiết",
+      "explanationVi": "Theo đoạn 1, Christine Hà được biết đến với cách cô ấy __________.\n- **A.** được đào tạo bởi nhiều đầu bếp trong các nhà bếp chuyên nghiệp của Pháp\n- **B.** biến nghịch cảnh cá nhân thành thành công nghề nghiệp\n- **C.** từ chối nấu ăn sau khi bị suy giảm thị lực\n- **D.** trở nên giàu có nhờ bán các món ăn truyền thống Việt Nam",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.03,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "turned personal adversity into professional success",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu thông tin chi tiết"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "For instance, while Westerners value directness, many Asian cultures prefer indirect expressions, (31) ________ .",
+      "utterances": [],
+      "options": {
+        "A": "if communication occurs among people of the same background",
+        "B": "since direct speech always ensures mutual understanding",
+        "C": "which may confuse people from other cultures",
+        "D": "though both sides try to avoid expressing disagreement"
+      },
+      "correctAnswer": "C",
+      "keyClue": "... prefer indirect expressions, [ which may confuse people from other cultures ] . ...",
+      "explanationVi": "Câu này đang so sánh hai phong cách giao tiếp đối lập: trực tiếp (Westerners) và gián tiếp (Asian cultures). Đoạn văn trước đó đã đề cập rằng sự đa dạng văn hóa có thể dẫn đến hiểu lầm (misunderstanding). Vì vậy, chỗ trống cần một mệnh đề chỉ ra hệ quả hoặc tác động của sự khác biệt này đối với người khác. Ta xét từng đáp án.\n- **A.** nếu sự giao tiếp diễn ra giữa những người có cùng nền tảng văn hóa → Sai vì đoạn văn đang nói về sự tương tác giữa các nền ",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "prefer indirect expressions,",
+        "blankSlot": "which may confuse people from other cultures",
+        "rightAnchor": ".",
+        "rightBadge": "KẾT THÚC CÂU",
+        "requiredRole": "Ngữ cảnh trong bài đọc điền khuyết thông tin"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.66
+    },
+    {
+      "n": 2,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.93
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.57
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 8.01
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.26
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.58
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 5.63
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.18
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.14
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.45
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.92
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.66
+    },
+    {
+      "n": 16,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.58
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.2
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.82
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.54
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 21,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.03
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.76
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.25
+    },
+    {
+      "n": 24,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.75
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 5.49
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.76
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.48
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.56
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.35
+    },
+    {
+      "n": 30,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.57
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.52
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.99
+    },
+    {
+      "n": 33,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.44
+    },
+    {
+      "n": 34,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.41
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.17
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.94
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.95
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 6.28
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 8.63
+    },
+    {
+      "n": 40,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.25
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 29,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in the passage does the following sentence best fit?\n“Moreover, she co-hosted the show Four Senses, which was designed to be more accessible to viewers with visual impairments”",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[III]",
+        "B": "[IV]",
+        "C": "[I]",
+        "D": "[II]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Chèn câu",
+      "explanationVi": "Câu sau đây phù hợp nhất ở vị trí nào trong bài đọc?\n‘Hơn nữa, cô đồng dẫn chương trình Four Senses, được thiết kế để dễ tiếp cận hơn với người xem bị khiếm thị.’\n- **A.** (III)\n- **B.** (IV)\n- **C.** (I)\n- **D.** (II)\n- Vị trí (III) phù hợp nhất vì câu cần chèn liên kết mạch lạc ý trước và ý sau.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.35,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As millions of people migrate from rural areas to cities in search of better living conditions, the urban labour market becomes oversaturated, leading to fierce competition for limited jobs."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To address these challenges, governments must promote balanced regional development and provide vocational training to ensure that urbanisation contributes to sustainable economic growth rather than rising unemployment."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "The rapid pace of urbanisation has intensified unemployment problems in many developing countries."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This mismatch between labour supply and demand forces many individuals into informal work or long-term joblessness, which in turn worsens poverty and social inequality."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Although urban growth often brings industrial expansion, it rarely creates enough employment opportunities to match the speed of population increase."
+        }
+      ],
+      "options": {
+        "A": "e – d – c – a – b",
+        "B": "c – e – a – b – d",
+        "C": "e – c – b – a – d",
+        "D": "c – a – e – d – b"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.95,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → a → e → d → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Christine Ha joined MasterChef with the aim of becoming a celebrity rather than promoting her cultural heritage or cooking style.",
+        "B": "Christine Ha's MasterChef journey revealed how she used emotional storytelling and bold Vietnamese dishes to earn national admiration.",
+        "C": "Christine Ha's early appearances on cooking shows mostly failed until she began cooking a wide range of food coming from Italy, Vietnam, and France.",
+        "D": "Christine Ha's MasterChef victory was primarily due to her personal story rather than her culinary expertise or food presentation skills."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt nội dung đoạn trong bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt đoạn 2 một cách chính xác nhất?\n- **A.** Christine Hà tham gia Vua Đầu Bếp với mục đích trở thành người nổi tiếng hơn là quảng bá di sản văn hóa hay phong cách nấu ăn của mình. → Sai vì đoạn văn không hề nói cô muốn làm người nổi tiếng (celebrity). Ngược lại, dẫn chứng cho thấy cô rất chú trọng văn hóa: ‘bringing Vietnamese flavors to the forefront’ (đưa hương vị Việt lên hàng đầu).\n- **B.** Hành trình Vua Đầu Bếp của Christine Hà c",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Christine Ha's MasterChef journey revealed how she used emotional storytelling and bold Vietnamese dishes to earn national admiration.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt nội dung đoạn trong bài đọc"
+      }
+    },
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? Although the restaurant initially faced challenges, she remained committed to refining her service and improving customer satisfaction. (\"Although the restaurant initially faced challenges, she remained committed to refining her service and improving customer satisfaction.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Due to the great success of her restaurant, she expanded quickly to some other countries without any hesitation.",
+        "B": "While many of her business partners disagreed with her choices, she rarely refused to change anything in her restaurant.",
+        "C": "Even though her restaurant failed, she decided to abandon cooking and became a famous culinary book writers in Vietnam.",
+        "D": "Despite experiencing early setbacks, she stayed determined to enhance her restaurant's quality and keep guests happy."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 4 một cách chính xác nhất?\n- **A.** Do sự thành công vang dội của nhà hàng, cô ấy đã mở rộng nhanh chóng sang một số quốc gia khác mà không chút do dự. → Sai vì câu gốc không đề cập thông tin này.\n- **B.** Trong khi nhiều đối tác kinh doanh không đồng ý với lựa chọn của cô, cô hiếm khi từ chối thay đổi bất cứ điều gì trong nhà hàng của mình. → Sai vì câu gốc không đề cập thông tin này.\n- **C.** Mặc",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.76,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Despite experiencing early setbacks, she stayed determined to enhance her restaurant's quality and keep guests happy.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "As a result, commuters often spend hours stuck in traffic, which leads to frustration, stress, and a significant loss of productivity."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "To address these issues, city authorities should invest in efficient public transport systems and promote flexible working hours to reduce the pressure on roads during peak times."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Rush hour in urban areas is a serious challenge that affects both individuals and the environment."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In addition, the large number of vehicles on the road increases fuel consumption and air pollution, making city life less healthy and less sustainable."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "During this period, thousands of people travel to and from work, causing traffic congestion on nearly every main road."
+        }
+      ],
+      "options": {
+        "A": "c – d – a – e – b",
+        "B": "c – e – d – a – b",
+        "C": "c – e – a – d – b",
+        "D": "c – d – e – a – b"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "Áp dụng Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "c → e → a → d → b",
+        "rightAnchor": "Chốt ý (b): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The passage focuses on Christine Ha's struggles with illness and her decision to leave her previous job to change her destiny by participating in a renowned cooking show.",
+        "B": "Christine Ha's life story is a testament to how resilience, cultural identity, and creative expression can break barriers and inspire people worldwide.",
+        "C": "Christine Ha's fame as a celebrity chef primarily results from public sympathy, genuine culinary talent, and her impressive culinary innovation.",
+        "D": "Christine Ha's story focuses primarily on her journey to master Western cooking techniques and her decision to open multiple American restaurants."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tóm tắt bài đọc",
+      "explanationVi": "Câu nào sau đây tóm tắt bài đọc một cách chính xác nhất?\n- **A.** Bài đọc tập trung vào những khó khăn của Christine Hà với bệnh tật và quyết định bỏ công việc cũ để thay đổi số phận bằng cách tham gia một chương trình nấu ăn nổi tiếng. → Sai ở ‘leave her previous job’ vì bài đọc không hề nhắc đến việc cô ấy ‘bỏ công việc cũ’. Trọng tâm của bài là quá trình cô ấy nỗ lực sau khi mất thị giác, chứ không phải chuyện nhảy việc.\n- **B.** Câu chuyện cuộc đời của",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Christine Ha's life story is a testament to how resilience, cultural identity, and creative expression can break barriers and inspire people worldwide.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt bài đọc"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "What can be inferred about Christine Ha and her career journey?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Some people believe that Christine Ha's achievements were short-lived and did not create a significant or lasting cultural influence.",
+        "B": "Christine Ha consistently transformed personal challenges into opportunities that advanced her career and inspired others.",
+        "C": "Christine Ha faced many barriers and rose to success quickly after she had attended the show called MasterChef USA.",
+        "D": "Christine Ha refused to rely mainly on public sympathy rather than talent to achieve lasting recognition and success."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Suy luận",
+      "explanationVi": "Có thể suy luận được gì về Christine Hà và hành trình sự nghiệp của cô ấy?\n- **A.** Một số người tin rằng những thành tựu của Christine Ha chỉ ngắn ngủi và không tạo ra tầm ảnh hưởng văn hóa đáng kể hay lâu dài.\n- **B.** Christine Hà đã liên tục biến những thử thách cá nhân thành các cơ hội để phát triển sự nghiệp và truyền cảm hứng cho người khác.\n- **C.** Christine Hà đã đối mặt với nhiều rào cản và vươn tới thành công nhanh chóng sau khi tham dự chương ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Christine Ha consistently transformed personal challenges into opportunities that advanced her career and inspired others.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận"
+      }
+    },
+    {
+      "number": 11,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2?\nThe line is expected to handle exports from Russia's Tuva region, Mongolia and southern China",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The train will move passengers across many regions.",
+        "B": "The project will replace shipping by sea routes.",
+        "C": "The railway will control trade between some ports.",
+        "D": "The railway will transport goods from several areas."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Paraphrasing",
+      "explanationVi": "Câu nào sau đây diễn đạt lại câu được gạch chân trong đoạn 2 một cách chính xác nhất?\n- **A.** Con tàu sẽ di chuyển hành khách qua nhiều vùng miền. → Sai ở ‘passengers’ vì mặc dù tàu hỏa có thể chở người, nhưng câu gốc đang nhấn mạnh vào chức năng thương mại/vận tải hàng hóa.\n- **B.** Dự án sẽ thay thế việc vận chuyển bằng các tuyến đường biển. → Sai vì câu gốc không đề cập thông tin này.\n- **C.** Tuyến đường sắt sẽ kiểm soát thương mại giữa một số cảng bi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.45,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "The railway will transport goods from several areas.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Paraphrasing"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2026 – Liên Trường Hải Phòng có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "accomplishment",
+      "word": "accomplishment",
+      "meaningVi": "thành tựu, thành tích đạt được"
+    },
+    {
+      "slug": "comfort",
+      "word": "comfort",
+      "meaningVi": "sự thoải mái, tiện nghi; an ủi"
+    },
+    {
+      "slug": "component",
+      "word": "component",
+      "meaningVi": "linh kiện, thành phần, bộ phận cấu thành"
+    },
+    {
+      "slug": "coordinate",
+      "word": "coordinate",
+      "meaningVi": "điều phối, phối hợp nhịp nhàng"
+    },
+    {
+      "slug": "demonstrate",
+      "word": "demonstrate",
+      "meaningVi": "chứng minh, thuyết minh, trình diễn"
+    },
+    {
+      "slug": "enterprise",
+      "word": "enterprise",
+      "meaningVi": "doanh nghiệp, tổ chức kinh doanh, dự án lớn"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "79e72fb1df1d74ab095d535e90e3860f"
+}

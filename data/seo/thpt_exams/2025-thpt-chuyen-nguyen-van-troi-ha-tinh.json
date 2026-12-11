@@ -1,0 +1,807 @@
+{
+  "priorityRank": 67,
+  "seoSlug": "2025-thpt-chuyen-nguyen-van-troi-ha-tinh",
+  "examSlug": "2025_thpt-chuyen-nguyen-van-troi-ha-tinh",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Văn Trỗi - Hà Tĩnh",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Nguyễn Văn Trỗi (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Văn Trỗi - Hà Tĩnh chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "ha-tinh",
+  "provinceName": "Hà Tĩnh",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1103,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "Skulls",
+    "Activity Breaks At Brooke'S Leisure Centre",
+    "Nurturing Your Mind And Spirit",
+    "Tooth Decay"
+  ],
+  "sectionBreakdown": {
+    "READING_8Q": 8,
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "READING_10Q": 10,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Văn Trỗi - Hà Tĩnh được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1103 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Skulls & Activity Breaks At Brooke'S Leisure Centre.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned as a group that experiences skull spikes?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Adults",
+        "B": "Young adults",
+        "C": "Elderly people",
+        "D": "Teenagers"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is NOT mentioned as a group that experiences skull spikes?\n- **A.** Adults\n- **B.** Young adults\n- **C.** Elderly people\n- **D.** Teenagers Giải thích:",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.61,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "Elderly people",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "A+",
+      "contextSentence": "Brook's Leisure Centre is excited (9) ________ that we are running activity weeks for groups of 11-13 year-olds.",
+      "utterances": [],
+      "options": {
+        "A": "announced",
+        "B": "to anneur",
+        "C": "announcing",
+        "D": "announce"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... Centre is excited [ to anneur ] that we are ...",
+      "explanationVi": "- **A.** announced\n- **B.** to announce\n- **C.** announcing\n- **D.** announce Giải thích:\nDICH BAI:\nACTIVITY BREAKS AT BROOKE'S LEISURE KHOANG THOI GIAN GIAI TRI TAI\nCENTRE TRUNG TÂM GIẢI TRÍ BROOKE\nIf you are looking for a fun and rewarding job to do | Nếu bạn đang tìm kiếm một công việc thú vị và over the summer holidays, then we have just the | bé ích để làm trong kỳ nghỉ hè, thi chúng tôi có answer! Brook's Leisure Centre is excited to | câu trả lời dà",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.52,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "Centre is excited",
+        "blankSlot": "to anneur",
+        "rightAnchor": "that we are",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "VOCAB_IN_CONTEXT",
+      "stem": "",
+      "contextSentence": "Taking care of our mental health is just as important as our physical health, which helps us (15) ________ stress, build resilience, and lead fulfilling lives.",
+      "utterances": [],
+      "options": {
+        "A": "begin with",
+        "B": "cope with",
+        "C": "agree with",
+        "D": "go with"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... which helps us [ cope with ] stress, build resilience, ...",
+      "explanationVi": "- **A.** begin with\n- **B.** cope with\n- **C.** agree with\n- **D.** go with Giải thích:\nDICH BAI:\nNURTURING YOUR MIND AND SPIRIT NUOI DUONG TRÍ ÓC VÀ TINH THAN\nTaking care of our mental health is just as important | Chăm sóc sức khỏe tinh than cũng quan trong as our physical health, which helps us cope with | như sức khỏe thé chat, điều này giúp chúng ta stress, build resilience, and lead fulfilling lives. đối phó với căng thang, xây dung sự kiên cường\nvà ",
+      "topicNameVi": "Từ vựng theo ngữ cảnh (Vocabulary in Context)",
+      "microRuleFormulaVi": "Đọc câu chứa chỗ trống + câu liền kề để xác định trường nghĩa & sắc thái (tích cực/tiêu cực)",
+      "commonTrapWarningVi": "Chọn từ gần nghĩa tiếng Việt nhưng sai ngữ cảnh kết hợp (collocation) trong tiếng Anh.",
+      "calibratedBand": 7.97,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "which helps us",
+        "blankSlot": "cope with",
+        "rightAnchor": "stress, build resilience",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Từ vựng theo ngữ cảnh (Vocabulary in Context)"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragrap the following sentence best fit?\n\"The acid removes minerals fi namel, allowing tooth decay to begin.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[IV]",
+        "C": "qm)",
+        "D": "(@)"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following sentence best fit?\n\"The acid removes minerals from tooth enamel, allowing tooth decay to begin.\"\n- **A.** (ID)\n- **B.** (IV)\n- **C.** (ID\n- **D.** @)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [I]",
+        "blankSlot": "[I]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 31,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "afford living in the area.\nand entertainment options.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "The town's shopping district has also expanded, with new stores and cafes along Main Street."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Over the past few years, Hillcrest has changed drastically, with rapid growth and new businesses setting up."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "However, the expansion has led to rising property prices, making it harder for longtime residents to"
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "This economic boom has attracted young professionals, leading to an increase in demand for housing"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Despite these improvements, Hillcrest still lacks basic facilities like a community center or hospital, which residents have long requested."
+        }
+      ],
+      "options": {
+        "A": "b-a-e-c-d",
+        "B": "b-d-a-c-e",
+        "C": "a-b-e-c-d",
+        "D": "đ-b-a-e-c"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. The town's shopping district has also expanded, with new stores and cafes along Main Street.\nb. Over the past few years, Hillcrest has changed drastically, with rapid growth and new businesses setting up.\nc. However, the expansion has led to rising property prices, making it harder for longtime residents to afford living in the area.\nd. This economic boom has attracted young professionals, leading to an increase in demand for housing and entertainment o",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 7.81,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → d → a → c → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.61
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.56
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.67
+    },
+    {
+      "n": 4,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.13
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.73
+    },
+    {
+      "n": 7,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.9
+    },
+    {
+      "n": 8,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.49
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.52
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.5
+    },
+    {
+      "n": 11,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.25
+    },
+    {
+      "n": 12,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.85
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.38
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.74
+    },
+    {
+      "n": 15,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.97
+    },
+    {
+      "n": 16,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.63
+    },
+    {
+      "n": 17,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.35
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.02
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.91
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.91
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.75
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.54
+    },
+    {
+      "n": 23,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.62
+    },
+    {
+      "n": 24,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.11
+    },
+    {
+      "n": 25,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.17
+    },
+    {
+      "n": 26,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.86
+    },
+    {
+      "n": 27,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.1
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.55
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 6.65
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.59
+    },
+    {
+      "n": 31,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 7.81
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 5.91
+    },
+    {
+      "n": 33,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.58
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.66
+    },
+    {
+      "n": 35,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.8
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.19
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.13
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.22
+    },
+    {
+      "n": 39,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.84
+    },
+    {
+      "n": 40,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 7.73
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Eating more sweets with meals, avoiding sticky ones, and brushing can prevent cavities effectively.",
+        "B": "Reducing sweets, avoiding sticky ones, and maintaining oral hygiene can lower tooth decay risk.",
+        "C": "A balanced diet and fiber-rich foods can remove plaque and prevent decay better than oral hygiene.",
+        "D": "Fiber-rich foods, increased sweets, and rinsing can help maintain oral health and prevent cavities."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 3?\n- **A.** Eating more sweets with meals, avoiding sticky ones, and brushing can prevent cavities effectively.\n- **B.** Reducing sweets, avoiding sticky ones, and maintaining oral hygiene can lower tooth decay risk.\n- **C.** A balanced diet and fiber-rich foods can remove plaque and prevent decay better than oral hygiene.\n- **D.** Fiber-rich foods, increased sweets, and rinsing can help maintain oral health",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.86,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Reducing sweets, avoiding sticky ones, and maintaining oral hygiene can lower tooth decay risk.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 34,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "marketing.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "My background in graphic design has been invaluable in my current role."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "I have always had a deep interest in art and technology, which led me to pursue a career in digital"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Over the last two years, I have grown tremendously, developing my skills and contributing to various projects."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Although working in a fast-paced environment can be demanding, I find it incredibly rewarding."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In summary, I am thrilled with my journey so far and excited about the opportunities ahead."
+        }
+      ],
+      "options": {
+        "A": "a-c-b-d-e",
+        "B": "c-d-a-b-e",
+        "C": "d-b-a-c-e",
+        "D": "b-c-d-a-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. My background in graphic design has been invaluable in my current role.\nb. I have always had a deep interest in art and technology, which led me to pursue a career in digital\nmarketing.\nc. Over the last two years, I have grown tremendously, developing my skills and contributing to various\nprojects.\nd. Although working in a fast-paced environment can be demanding, I find it incredibly rewarding.\ne. In summary, I am thrilled with my journey so far and exc",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → d → a → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 2? (\"Removing plaque with a toothbrush and dental floss temporarily reduces the numbers of\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Toothbrushes and dental floss remove bacteria and plaque from the mouth, but in fact they do not",
+        "B": "The risk of tooth decay temporarily increases when plaque is not removed by dental floss and a toothbrush.",
+        "C": "Cleaning teeth using a toothbrush and dental floss can help remove plaque and temporarily",
+        "D": "Using dental floss and a toothbrush permanently eliminates all harmful bacteria present in the"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 2?\n- **A.** Toothbrushes and dental floss remove bacteria and plaque from the mouth, but in fact they do not\nreduce the risk of tooth decay.\n- **B.** The risk of tooth decay temporarily increases when plaque is not removed by dental floss and a toothbrush.\nAt\n- **C.** Cleaning teeth using a topthbmstPand dental floss can help remove plaque and temporarily\ndecrease the bacteria tha",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.62,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Cleaning teeth using a toothbrush and dental floss can help remove plaque and temporarily",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 30,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Fluoride use is a sufficient way for people to prevent tooth from decaying, without the need for brushing",
+        "B": "The key to healthy teeth is avoiding all sweets and only using fluoride toothpaste to prevent",
+        "C": "Eating sweets with meals and brushing immediately after helps reduce the risk of cavities without fluoride.",
+        "D": "Regular dental hygiene and a diet low in sugar help prevent tooth decay and promote healthy teeth."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** Fluoride use is a sufficient way for people to prevent tooth from decaying, without the need for brushing\n- **B.** The key to healthy teeth is avoiding all sweets and only using fluoride toothpaste to prevent decay.\n- **C.** Eating sweets with meals and brushing immediately after helps reduce the risk of cavities without\nfluoride.\n- **D.** Regular dental hygiene and a diet low in sugar help preve",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Regular dental hygiene and a diet low in sugar help prevent tooth decay and promote healthy teeth.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 8,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"\"But if you are experiencing discomfort, maybe you should try improving your posture.\"\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Discomfort caused by posture issues cannot be resolved easily.",
+        "B": "Improving your posture could help reduce any discomfort you feel.",
+        "C": "Only by avoiding devices can discomfort be completely eliminated.",
+        "D": "Experiencing discomfort is unavoidable when using handheld devices."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Discomfort caused by posture issues cannot be resolved easily.\n- **B.** Improving your posture could help reduce any discomfort you feel.\n- **C.** Only by avoiding devices can discomfort be completely eliminated.\n- **D.** Experiencing discomfort is unavoidable when using handheld devices.\nCau nao sau day dién đạt lại tốt nhất câu được gach đưới trong đoạn 4?\n- **A.** S",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Improving your posture could help reduce any discomfort you feel.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 37,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "(37) ________ , it takes us to different worlds and situations we might not experience in real life.",
+      "utterances": [],
+      "options": {
+        "A": "When we read interesting stories",
+        "B": "To read interesting stories",
+        "C": "Reads interesting stories",
+        "D": "Having read interesting stories"
+      },
+      "correctAnswer": "A",
+      "keyClue": "... [ When we read interesting stories ] , it takes ...",
+      "explanationVi": "- **A.** When we read interesting stories\n- **B.** To read interesting stories\n- **C.** Reads interesting stories\n- **D.** Having read interesting stories\n- **A.** Khi chúng ta doc những câu chuyện thú vị — Đúng vì phù hop về ngữ pháp và ngữ nghĩa\n- **B.** Để đọc những câu chuyện thú vị — Sai vì không phù hợp về ngữ nghĩa\n- **C.** Đọc những câu chuyện thú vị > Sai về ngữ pháp câu\n- **D.** Đã đọc những câu chuyện thú vị > Sai vì chủ ngữ chung ‘it’ không thê",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.13,
+      "sentenceXray": {
+        "leftBadge": "MỞ ĐẦU CÂU",
+        "leftAnchor": "",
+        "blankSlot": "When we read interesting stories",
+        "rightAnchor": ", it takes",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "According to the passage, which of the following is NOT mentioned as a factor affecting\nthe production of acid by bacteria in the mouth?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The frequency of sugar consumption",
+        "B": "The amount of plaque on the teeth",
+        "C": "The composition of the microbial flora",
+        "D": "The amount of water consu: wat"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "According to the passage, which of the following is NOT mentioned as a factor affecting\nthe production of acid by bacteria in the mouth?\n- **A.** The frequency of sugar consumption\n- **B.** The amount of plaque on the teeth\n- **C.** The composition of the microbial flora\n- **D.** The amount of water consumed daily Theo bai đọc, điều nào sau đây KHÔNG được đề cập như một yếu tố ảnh hưởng đến việc sản xuất axit của vi khuẩn trong miệng?\n- **A.** Tân suất tiê",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.1,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "The amount of water consu: wat",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 5,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Male patients tend to have larger spikes compared to females.",
+        "B": "Skull spikes are most common among elderly individuals.",
+        "C": "Skull spikes have caused severe medical issues for most patients.",
+        "D": "50% of young adults examined had spikes measuring over 20 mm."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Male patients tend to have larger spikes compared to females.\n- **B.** Skull spikes are most common among elderly individuals.\n- **C.** Skull spikes have caused se ;eÊt-+n| dical issues for most patients.\n- **D.** 50% of young adults examined had spikes measuring over 20 mm.\nĐiều nào sau đây DUNG theo đoạn văn?\n- **A.** Bệnh nhân nam có xu hướng có gai xương lớn hơn so với nữ giới.\n- **B.** ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Male patients tend to have larger spikes compared to females.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Nguyễn Văn Trỗi - Hà Tĩnh có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 20
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 8
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "WORD_FORMATIONS",
+      "slug": "cach-thanh-lap-tu",
+      "titleVi": "Cách thành lập từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "develop",
+      "word": "develop",
+      "meaningVi": "phát triển, xây dựng (kế hoạch, sản phẩm)"
+    },
+    {
+      "slug": "reduced",
+      "word": "reduced",
+      "meaningVi": "được giảm giá"
+    },
+    {
+      "slug": "prominent",
+      "word": "prominent",
+      "meaningVi": "nổi bật, quan trọng"
+    },
+    {
+      "slug": "flexible",
+      "word": "flexible",
+      "meaningVi": "linh hoạt, mềm dẻo"
+    },
+    {
+      "slug": "availability",
+      "word": "availability",
+      "meaningVi": "tình trạng có sẵn hàng"
+    },
+    {
+      "slug": "available",
+      "word": "available",
+      "meaningVi": "có sẵn"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "875d377ada55cbb6d45ce5b1a790e605"
+}

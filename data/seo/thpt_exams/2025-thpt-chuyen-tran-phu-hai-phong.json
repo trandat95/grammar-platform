@@ -1,0 +1,779 @@
+{
+  "priorityRank": 68,
+  "seoSlug": "2025-thpt-chuyen-tran-phu-hai-phong",
+  "examSlug": "2025_thpt-chuyen-tran-phu-hai-phong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Trần Phú - Hải Phòng",
+  "seoTitle": "Đề Tiếng Anh THPT 2025 THPT Chuyên Trần Phú - Hải (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Trần Phú - Hải Phòng chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-phong",
+  "provinceName": "Hải Phòng",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1074,
+  "targetBand": "Vận dụng cao 8.5–9.5",
+  "readingThemes": [
+    "Endangered Languages",
+    "Explore The Vibrant World Of Culture!",
+    "Identity Theft"
+  ],
+  "sectionBreakdown": {
+    "READING_8Q": 8,
+    "ARRANGEMENT": 5,
+    "READING_10Q": 10,
+    "ADV_CLOZE": 12,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Trần Phú - Hải Phòng được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1074 từ, dải điểm mục tiêu Vận dụng cao 8.5–9.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Endangered Languages & Explore The Vibrant World Of Culture!.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Reintroduction of species has never been successful.",
+        "B": "Education campaigns foster cyan nity involvement.",
+        "C": "Technological advancements are irrelevant to conservation.",
+        "D": "Only national parks can protect endangered species."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the followi\n- **A.** Reintroduction of species h ser been successful. loi\nis TRUE according to the passage?\n- **B.** Education campaigns foster community involvement.\n- **C.** Technological advancements are irrelevant to conservation.\n- **D.** Only national parks can protect endangered species.\nDICH BAI\nWildlife conservation is a crucial endeavor that aims to protect animal species and their habitats.\nThis effort is essential for maintaining biodi",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.94,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 8 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Education campaigns foster cyan nity involvement.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 9,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "misunderstandings.\ndaily basis.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "While education fosters a sense of empathy and tolerance, media outlets can facilitate positive intercultural exchange by presenting narratives that promote understanding."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "However, the process of integration is not always smooth, as it can give rise to cultural clashes and"
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "In doing so, society can move towards a more inclusive and cohesive future where diversity is seen as a strength rather than a challenge."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "As the world becomes more i efver ected. cultures that once existed in isolation now interact on a"
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "Governments and policymakers must also ensure that legislation supports multicultural harmony while safeguarding the rights of minority groups."
+        }
+      ],
+      "options": {
+        "A": "d-e-a-b-c",
+        "B": "d-b-a-e-c",
+        "C": "d-b-a-c-e",
+        "D": "d-e-b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. While education fosters a sense of empathy and tolerance, media outlets can facilitate positive\nintercultural exchange by presenting narratives that promote understanding.\nb. However, the process of integration is not always smooth, as it can give rise to cultural clashes and\nmisunderstandings.\nc. In doing so, society can move towards a more inclusive and cohesive future where diversity is seen\nas a strength rather than a challenge.\nd. As the world beco",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (d): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "d → b → a → e → c",
+        "rightAnchor": "Chốt ý (c): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SYNONYM",
+      "stem": "The phrase \"fear of missing out\" in paragraph 2 could be best replaced by -",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "desire to know",
+        "B": "longing to interact",
+        "C": "aim of satisfaction",
+        "D": "worry of exclusion"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The phrase \"fear of missing out\" in paragraph 2 could be best replaced by -\n- **A.** desire to know\n- **B.** longing to interact\n- **C.** aim of satisfaction\n- **D.** worry of exclusion\nAt DICH BAI\nIn recent years, social media platforms have become a central part of daily life, offering users share,\ncommunicate. While these platforms offer many\ncountless ways to connect, and\nadvantages, experts have noted rising concerns about their effects on mental heal",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.99,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm từ ĐỒNG NGHĨA trong ngữ cảnh",
+        "blankSlot": "fear of missing out",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "REFERENCE",
+      "stem": "The word \"their\" in paragraph 3 refers to",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "reintroduced populations",
+        "B": "conservationists",
+        "C": "species",
+        "D": "natural habitats"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The word \"their\" in paragraph 3 refers to\n- **A.** reintroduced populations\n- **B.** conservationists\n- **C.** species\n- **D.** natural habitats\nTừ \"their\" trong đoạn 3 ám chi đến\n- **A.** quân thê được tái du nhập\n- **B.** nhà bảo tồn\n- **C.** loài\n- **D.** môi trường sống tự nhiên",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 5.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Quy chiếu đại từ về danh từ phía trước",
+        "blankSlot": "their",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 3,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer explore modern methods for maintaining endangered\nspecies?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 2",
+        "B": "Paragraph 5",
+        "C": "Paragraph 3",
+        "D": "Paragraph 1"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph dể># the writer explore modern methods for maintaining endangered\nspecies?\n- **A.** Paragraph 2\n- **B.** Paragraph 5\n- **C.** Paragraph 3\n- **D.** Paragraph 1 Trong đoạn văn nào, tác giả khám pha các phương pháp hiện dai đề duy tri các loài có nguy cơ tuyệt chủng?\n- **A.** Đoạn 2\n- **B.** Doan 5\n- **C.** Doan 3\n- **D.** Doan 1\nTác giả khám pha các phương pháp hiện đại để duy trì các loài có nguy co tuyệt chủng ở đoạn 5.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 5",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.94
+    },
+    {
+      "n": 2,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.49
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.04
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.21
+    },
+    {
+      "n": 5,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.5
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 8.63
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.09
+    },
+    {
+      "n": 9,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.66
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.9
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.39
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 7.87
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 14,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 6.99
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 5.57
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.02
+    },
+    {
+      "n": 18,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.3
+    },
+    {
+      "n": 20,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.86
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.74
+    },
+    {
+      "n": 22,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.56
+    },
+    {
+      "n": 23,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.13
+    },
+    {
+      "n": 24,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.73
+    },
+    {
+      "n": 25,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.71
+    },
+    {
+      "n": 26,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 5.37
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.7
+    },
+    {
+      "n": 28,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.87
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.55
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.67
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 9
+    },
+    {
+      "n": 32,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.33
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.18
+    },
+    {
+      "n": 34,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.85
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.99
+    },
+    {
+      "n": 36,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.57
+    },
+    {
+      "n": 37,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 8.01
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 8
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.57
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.97
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph I does the following sentence best fit?\nYoung people are particularly affected due to their high engagement with these platforms.",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "@",
+        "C": "[IV]",
+        "D": "[II]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph I does the following sentence best fit?\ndue to their high engagement with these platforms.\nŒ.qv) D. (I)\nCâu sau đây phù hợp nhất ở đâu trong đoạn 1?\nNgười trẻ đặc biệt bị anh hưởng do họ tham gia nhiều vào các nên tang này.\n- **A.** (II)\nB.()\nC.(V)\n- **D.** (Il)\nVi tri (II) phù hợp nhất vì câu liên trước thảo luận về những lo ngại ngày càng tăng liên quan đến tác động của mạng xã hội đến sức khỏe tinh thân, đặc biệt là tác động đối với n",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.86,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Điền câu vào vị trí [II]",
+        "blankSlot": "[II]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 21,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes paragraph 3?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Frequent notifications on social media can decrease users' attention spans and productivity.",
+        "B": "Distractions from social media only affect students’ performance negatively.",
+        "C": "Social media contributes to ¢0nCcentration issues that affect users' academic achievements.",
+        "D": "Notifications and app-switc A h"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes paragraph 3?\n- **A.** Frequent notifications on social media can decrease users' attention spans and productivity.\n- **B.** Distractions from social media only affect students’ performance negatively.\n- **C.** Social media contributes to concentration issues that affect users' academic achievements.\n- **D.** Notifications and app-switching harm the focus needed in professional environments.\nCâu nào sau đây tóm tat tốt",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Tóm tắt ý chính Đoạn 3",
+        "blankSlot": "Frequent notifications on social media can decrease users' attention spans and productivity.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Balanced social media usage, along with offline activities, can reduce stress.",
+        "B": "Social media-related anxiety is often temporary and not very impactful.",
+        "C": "FOMO and lack of attention are uncommon issues among young users.",
+        "D": "Social media platforms generally have a positive influence on young users."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Balanced social media usage, along with offline activities, can reduce stress.\n- **B.** Social media-related anxiety is often temporary and not very impactful.\n- **C.** FOMO and lack of attention are uncommon issues among young users.\n- **D.** Social media platforms generally have a positive influence on young users.\nCó thé suy ra điều nào sau đây từ đoạn van?\n- **A.** Sử dụng phương tiện tr",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Balanced social media usage, along with offline activities, can reduce stress.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 5? (\"DNA analysis, and drone surveillance help researchers gather critical data and monitor wildlife populations more effectively.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Technology could be another way to aid conservation efforts.",
+        "B": "Technology should be the only focus in wildlife conservation.",
+        "C": "Technological advancements hinder conservation efforts.",
+        "D": "There is no alternative to technology in saving wildlife."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following bes aphrases the underlined sentence in paragraph 5?\n- **A.** Technology could be another way to aid conservation efforts.\n- **B.** Technology should be the only focus in wildlife conservation.\n- **C.** Technological advancements hinder conservation efforts.\n- **D.** There is no alternative to technology in saving wildlife.\nCau nao sau day dién giải lại câu được gach chân trong đoạn 5 một cách hay nhất?\n- **A.** Công nghệ có thé là m",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.63,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Technology could be another way to aid conservation efforts.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 22,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarizes the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The use of social media helps improve relationships and communication but reduces the attention spans of its users.",
+        "B": "Platforms like Instagram and Facebook serve as effective tools for social bonding, minimizing the effects of anxiety and low self-esteem.",
+        "C": "Social media, despite its benefits, presents mental health risks like anxiety and distraction,",
+        "D": "Social media is harmful to all users, causing loneliness and detachment, and must be restricted in"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarizes the passage?\n- **A.** The use of social media helps improve relationships and communication but reduces the attention spans of its users.\n- **B.** Platforms like Instagram and Facebook serve as effective tools for social bonding, minimizing the\neffects of anxiety and low self-esteem.\n- **C.** Social media, despite its benefits, presents mental health risks like anxiety and distraction,\nparticularly among young users, ",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.56,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Social media, despite its benefits, presents mental health risks like anxiety and distraction,",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 15,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 4? (\"Addressing these challenges requires a multi-faceted approach.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Mental health professionals are solely responsible for regulating social media use.",
+        "B": "Dependence on social media requires a combination of therapeutic techniques.",
+        "C": "With consistent screen time, individuals can build healthier online habits.",
+        "D": "A balanced approach is required to mitigate the harmful impacts of social media."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 4?\n- **A.** Mental health professionals are solely responsible for regulating social media use.\n- **B.** Dependence on social media requires a combination of therapeutic techniques.\n- **C.** With consistent screen time_i\n- **D.** A balanced approach is req mitigate the\nividuals can build healthier online habits.\nharmful impacts of social media.\nCâu nào sau đây dién giải lại câu đư",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "A balanced approach is required to mitigate the harmful impacts of social media.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Notifications have a minor impact on users' attention spans.",
+        "B": "Social media's primary effect is fostering productivity and interaction.",
+        "C": "Offline activities can help improve mental health by limiting social media use.",
+        "D": "Screen time restrictions are not necessary for mental health."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** Notifications have a minor impatton users' attention spans.\n- **B.** Social media's primary effect iS fostering productivity and interaction.\n- **C.** Offline activities can help improve mental health by limiting social media use.\n- **D.** Screen time restrictions are not necessary for mental health.\nTheo đoạn van, câu nào sau đây là DUNG?\n- **A.** Thông báo có tác động nhỏ đến khả năng tập ",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.02,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Offline activities can help improve mental health by limiting social media use.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention a present causal relationship?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 5",
+        "B": "Paragraph 3",
+        "C": "Paragraph 4",
+        "D": "Paragraph 2"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention a present causal relationship?\n- **A.** Paragraph 5\n- **B.** Paragraph 3\n- **C.** Paragraph 4\n- **D.** Paragraph 2 Trong đoạn van nao tác giả đề cập đến mối quan hệ nhân quả hiện tai?\n- **A.** Đoạn 5\n- **B.** Doan 3\n- **C.** Doan 4\n- **D.** Doan 2\nTác giả để cập đến mối quan hệ nhân quả hiện tại ở đoạn 4.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.96,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 4",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – THPT Chuyên Trần Phú - Hải Phòng có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (12 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Vận dụng cao 8.5–9.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 7
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "advantage",
+      "word": "advantage",
+      "meaningVi": "lợi thế, thuận lợi"
+    },
+    {
+      "slug": "reinforce",
+      "word": "reinforce",
+      "meaningVi": "củng cố, tăng cường"
+    },
+    {
+      "slug": "appreciate",
+      "word": "appreciate",
+      "meaningVi": "đánh giá cao, cảm kích; tăng giá trị"
+    },
+    {
+      "slug": "variety",
+      "word": "variety",
+      "meaningVi": "sự đa dạng, nhiều loại khác nhau"
+    },
+    {
+      "slug": "strong",
+      "word": "strong",
+      "meaningVi": "mạnh mẽ, vững chắc, khả quan"
+    },
+    {
+      "slug": "development",
+      "word": "development",
+      "meaningVi": "sự phát triển"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "b51eecfbe45e35784382b21f6a0aa779"
+}

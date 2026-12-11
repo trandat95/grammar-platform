@@ -1,0 +1,808 @@
+{
+  "priorityRank": 19,
+  "seoSlug": "gp-thpt-2027-06",
+  "examSlug": "gp-thpt-2027-06",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 06 (Nền tảng 6.5–7.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 06 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 06 (Nền tảng 6.5–7.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1150,
+  "targetBand": "Nền tảng 6.5–7.5",
+  "readingThemes": [
+    "National Student Innovation Fair 2027",
+    "Mental Health First Aid: Supporting A Friend In Need",
+    "Smart Home Energy Systems For Everyday Families",
+    "Cultural Festivals Across Asean"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 06 (Nền tảng 6.5–7.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1150 từ, dải điểm mục tiêu Nền tảng 6.5–7.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề National Student Innovation Fair 2027 & Mental Health First Aid: Supporting A Friend In Need.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Come to the National Student Innovation Fair, an exciting exhibition (1) ________ to showcase practical inventions made by high school students across the country.",
+      "utterances": [],
+      "options": {
+        "A": "organizing",
+        "B": "which organized",
+        "C": "organized",
+        "D": "was organized"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính `Come`, chỗ trống bổ nghĩa cho danh từ `an exciting exhibition` mang nghĩa bị động (được tổ chức để trưng bày) → rút gọn `which is organized` thành quá khứ phân từ **organized**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.51,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an exciting exhibition",
+        "blankSlot": "organized",
+        "rightAnchor": "to showcase practical",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Notice early warning signs: Pay attention when a friend suddenly loses interest in (7) ________ favorite hobbies or withdraws from group conversations.",
+      "utterances": [],
+      "options": {
+        "A": "much",
+        "B": "many",
+        "C": "another",
+        "D": "every"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Sau chỗ trống là danh từ đếm được số nhiều `favorite hobbies` → chọn **many** (nhiều). `much` đi với danh từ không đếm được; `another` và `every` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 6.11,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "loses interest in",
+        "blankSlot": "many",
+        "rightAnchor": "favorite hobbies or",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Nam",
+          "text": "I'm planning to join the robotics club because I want to learn basic coding."
+        },
+        {
+          "label": "b",
+          "speaker": "Lan",
+          "text": "Which after-school club are you thinking of joining this semester, Nam?"
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "That sounds awesome! My brother was in that club last year and loved it."
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-a-c",
+        "C": "c-a-b",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "(b) Lan hỏi Nam dự định tham gia câu lạc bộ nào học kỳ này → (a) Nam trả lời muốn vào câu lạc bộ robot để học lập trình cơ bản → (c) Lan khen tuyệt vời và kể anh trai mình từng tham gia. Thứ tự đúng: **b-a-c**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.02,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "b → a → c",
+        "rightAnchor": "Chốt ý (c): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Whenever an air conditioner or water heater is left running unnecessarily, (18) ________, helping families stop waste right away.",
+      "utterances": [],
+      "options": {
+        "A": "alerts immediately sending to the homeowner's smartphone",
+        "B": "which sends an instant alert to the homeowner's smartphone",
+        "C": "the system sends an instant alert to the homeowner's smartphone",
+        "D": "sending an instant alert to the homeowner's smartphone"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau mệnh đề phụ `Whenever an air conditioner or water heater is left running unnecessarily,` cần một mệnh đề chính đầy đủ Chủ ngữ + Động từ chia thì → **the system sends an instant alert to the homeowner's smartphone**. A, B, D đều thiếu động từ chính chia thì.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.82,
+      "sentenceXray": {
+        "leftBadge": "TRẠNG TỪ",
+        "leftAnchor": "left running unnecessarily,",
+        "blankSlot": "the system sends an instant alert to the homeowner's smartphone",
+        "rightAnchor": ", helping families",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as an example of an ASEAN cultural celebration?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "lantern-lit river nights in Thailand",
+        "B": "harvest horse races in Indonesia",
+        "C": "colorful boat races in Cambodia",
+        "D": "traditional drum dances in Vietnam"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 nhắc đến `lantern-lit river nights in Thailand` (A), `colorful boat races in Cambodia` (C), `traditional drum dances in Vietnam` (D). Không nhắc đến `harvest horse races in Indonesia` (B).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.89,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "harvest horse races in Indonesia",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.51
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.2
+    },
+    {
+      "n": 3,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 6.02
+    },
+    {
+      "n": 4,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.18
+    },
+    {
+      "n": 5,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.98
+    },
+    {
+      "n": 6,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 6.55
+    },
+    {
+      "n": 7,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.11
+    },
+    {
+      "n": 8,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.9
+    },
+    {
+      "n": 9,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.98
+    },
+    {
+      "n": 10,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.08
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.84
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.21
+    },
+    {
+      "n": 13,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.02
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6
+    },
+    {
+      "n": 15,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.97
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.33
+    },
+    {
+      "n": 17,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.38
+    },
+    {
+      "n": 18,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.82
+    },
+    {
+      "n": 19,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.64
+    },
+    {
+      "n": 20,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.26
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.28
+    },
+    {
+      "n": 22,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.22
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.89
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.25
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.68
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.18
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.46
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.87
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.78
+    },
+    {
+      "n": 30,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 8.03
+    },
+    {
+      "n": 31,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.71
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.26
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.8
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.74
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.37
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.87
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.49
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.52
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.29
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"In fact, today's scientists view bilingualism as one of the most effective natural ways to keep the brain healthy.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[IV]",
+        "D": "[III]"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn bắt đầu bằng `\"In fact, today's scientists view bilingualism as one of the most effective natural ways to keep the brain healthy.\"` — đóng vai trò củng cố và tổng kết ngay sau phát hiện của ảnh chụp não rằng dùng hai ngôn ngữ củng cố đường dẫn thần kinh → hợp lý nhất ở vị trí **[IV]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.71,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Appliances such as washing machines and dishwashers, (19) ________, can be programmed to operate late at night when electricity rates are lower.",
+      "utterances": [],
+      "options": {
+        "A": "whom use a large amount of electricity daily",
+        "B": "where a large amount of electricity is used daily",
+        "C": "that use a large amount of electricity daily",
+        "D": "which use a large amount of electricity daily"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Mệnh đề quan hệ không xác định (Non-defining Relative Clause)",
+      "explanationVi": "Bổ nghĩa cho vật (`Appliances such as washing machines and dishwashers`) và đứng sau dấu phẩy → dùng **which** làm chủ ngữ (`which use a large amount of electricity daily`). Không dùng `that` sau dấu phẩy.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.64,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "machines and dishwashers,",
+        "blankSlot": "which use a large amount of electricity daily",
+        "rightAnchor": ", can be",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Mệnh đề quan hệ không xác định (Non-defining Relative Clause)"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Monolingual speakers are unable to develop any executive functions during their school years.",
+        "B": "Early twentieth-century educators based their fears about bilingualism on modern brain-imaging scans.",
+        "C": "Consistent practice matters more than starting in early childhood for gaining cognitive benefits from a new language.",
+        "D": "Bilingual students always receive higher grades in every school subject than monolingual classmates."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 3 nêu rõ bạn không cần phải lớn lên song ngữ từ nhỏ mới nhận được lợi ích cho não bộ mà thanh thiếu niên và người lớn học đều đặn vẫn tăng mật độ chất xám → suy ra sự luyện tập đều đặn quan trọng hơn việc bắt đầu từ thời thơ ấu (**C**).",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.52,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 3 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Consistent practice matters more than starting in early childhood for gaining cognitive benefits from a new language.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Bilingual speakers can only keep one language active in their brain at any given moment.",
+        "B": "Speaking two languages makes it difficult for students to focus in noisy classrooms.",
+        "C": "Constantly selecting between two active languages trains executive functions like focus, task-switching, and flexible problem-solving.",
+        "D": "The prefrontal cortex is only used when people solve math puzzles unrelated to language."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 giải thích cả hai ngôn ngữ luôn hoạt động cùng lúc và việc liên tục chọn đúng từ giúp rèn luyện chức năng điều hành (tập trung, chuyển đổi nhiệm vụ, giải quyết vấn đề linh hoạt) → **C** tóm tắt chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Constantly selecting between two active languages trains executive functions like focus, task-switching, and flexible problem-solving.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"In an interconnected world, learning another language does much more than open doors to travel and international careers; it acts as a daily exercise routine that keeps the human brain agile, adaptable, and sharp.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Studying a second language is mainly useful for international tourists who want to work abroad.",
+        "B": "People who exercise physically every day learn foreign languages much faster than inactive adults.",
+        "C": "Modern global careers require workers to speak at least three languages to stay competitive.",
+        "D": "Beyond creating opportunities for global travel and jobs, acquiring a second language serves as an everyday mental workout that maintains a flexible and sharp mind."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`does much more than open doors to travel and international careers` = `Beyond creating opportunities for global travel and jobs`; `acts as a daily exercise routine that keeps the human brain agile, adaptable, and sharp` = `serves as an everyday mental workout that maintains a flexible and sharp mind` → chọn **D**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Beyond creating opportunities for global travel and jobs, acquiring a second language serves as an everyday mental workout that maintains a flexible and sharp mind.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"Rather than treating heritage as a museum piece locked in the past, communities across ASEAN are keeping their festivals alive for future generations.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "ASEAN communities prefer displaying festival costumes inside quiet museums rather than holding street events.",
+        "B": "Instead of viewing traditions as frozen relics of history, people across ASEAN are actively preserving their festivals so future generations can enjoy them.",
+        "C": "Future generations in ASEAN will only learn about regional festivals by visiting historical museums.",
+        "D": "Keeping festivals alive requires ASEAN cities to replace all traditional rituals with modern museum exhibitions."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`Rather than treating heritage as a museum piece locked in the past` = `Instead of viewing traditions as frozen relics of history`; `keeping their festivals alive for future generations` = `actively preserving their festivals so future generations can enjoy them` → chọn **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.46,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Instead of viewing traditions as frozen relics of history, people across ASEAN are actively preserving their festivals so future generations can enjoy them.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, relying only on digital flashcards without reading full sentences can limit how naturally learners use new words."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Mobile language apps have made daily vocabulary practice far more convenient for busy high school students."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "With short five-minute quizzes and friendly reminders, these tools help beginners review essential words on the bus or during breaks."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Therefore, teachers recommend combining quick app exercises with reading short stories and having real conversations."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "When learners balance both approaches, they remember vocabulary longer and express their ideas more confidently."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "b-c-a-d-e",
+        "C": "c-b-a-d-e",
+        "D": "b-c-d-a-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Sắp xếp đoạn văn trình bày quan điểm",
+      "explanationVi": "(b) Giới thiệu ứng dụng học ngôn ngữ giúp luyện từ vựng tiện lợi → (c) Giải thích lợi ích của \"these tools\" → (a) \"However...\" nêu hạn chế nếu chỉ dùng thẻ ghi nhớ số → (d) \"Therefore...\" đưa ra lời khuyên kết hợp đọc truyện và giao tiếp → (e) Kết luận lợi ích khi cân bằng hai cách học. Thứ tự đúng: **b-c-a-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.38,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn trình bày quan điểm"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "First, cycling to school instead of riding a motorbike helps students stay physically active every morning."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Encouraging teenagers to use bicycles is a practical way to improve both personal health and urban air quality."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Furthermore, fewer motor vehicles near school gates make local streets quieter and much safer for pedestrians."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "In conclusion, building dedicated bike lanes around schools brings lasting benefits to the entire community."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "To support this healthy habit, many city councils are now adding shaded bike racks and clearly marked cycling paths."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-e-d",
+        "B": "a-b-c-e-d",
+        "C": "b-e-a-c-d",
+        "D": "b-a-e-c-d"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(b) Câu chủ đề nêu lợi ích của việc khuyến khích học sinh đi xe đạp → (a) \"First...\" nêu lợi ích sức khỏe → (c) \"Furthermore...\" bổ sung lợi ích giảm xe máy, an toàn cho người đi bộ → (e) Nêu giải pháp chính quyền hỗ trợ thói quen này → (d) \"In conclusion...\" kết luận. Thứ tự đúng: **b-a-c-e-d**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.33,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → a → c → e → d",
+        "rightAnchor": "Chốt ý (d): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 06 (Nền tảng 6.5–7.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Nền tảng 6.5–7.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 4
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "prototype",
+      "word": "prototype",
+      "meaningVi": "nguyên mẫu, mẫu thử nghiệm đầu tiên"
+    },
+    {
+      "slug": "distinct",
+      "word": "distinct",
+      "meaningVi": "riêng biệt, khác nhau"
+    },
+    {
+      "slug": "authentic",
+      "word": "authentic",
+      "meaningVi": "đích thực, nguyên bản, thật (không phải đồ giả)"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "drillId": "arrangement"
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "drillId": "grammar-cloze"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "919fbfd30c5bf35a1031a45e6afa3d97"
+}

@@ -1,0 +1,821 @@
+{
+  "priorityRank": 44,
+  "seoSlug": "2025-lien-truong-thpt-hai-phong",
+  "examSlug": "2025_lien-truong-thpt-hai-phong",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Hải Phòng",
+  "seoTitle": "Đề Thi Thử Tiếng Anh THPT 2025 Liên THPT Hải Phòng (Đáp Án)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Hải Phòng chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2025,
+  "isExclusiveOriginal": false,
+  "hasBilingual": false,
+  "provinceSlug": "hai-phong",
+  "provinceName": "Hải Phòng",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1158,
+  "targetBand": "Chuẩn 7.5–8.5",
+  "readingThemes": [
+    "The Exploring The Universe",
+    "Join Our Community Gardening Program"
+  ],
+  "sectionBreakdown": {
+    "ARRANGEMENT": 5,
+    "ADV_CLOZE": 6,
+    "READING_8Q": 8,
+    "READING_10Q": 10,
+    "LEAFLET_CLOZE": 6,
+    "PASSAGE_CLOZE": 5
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Hải Phòng được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1158 từ, dải điểm mục tiêu Chuẩn 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề The Exploring The Universe & Join Our Community Gardening Program.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Alex",
+          "text": "Same here! I've been trying to balance everything, but it's tough."
+        },
+        {
+          "label": "b",
+          "speaker": "Jamie",
+          "text": "Hi Alex! I've been good, just busy with work. How about you?"
+        },
+        {
+          "label": "c",
+          "speaker": "Alex",
+          "text": "Hey Jamie! How have you been lately?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "a-c-b",
+        "C": "c-b-a",
+        "D": "b-c-a"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Alex: Same here! I've been trying to balance everything, but it's tough.\nb. Jamie: Hi Alex! I've been good, just busy with work. How about you?\nc. Alex: Hey Jamie! How have you been lately?\n- **A.** a-b-c\n- **B.** a-c-b\n- **C.** c-b-a\n- **D.** b-c-a\nDICH BAI\nAlex: Hey Jamie! How have you been lately? Alex: Chao Jamie! Dao này cậu thé nào?\nJamie: Hi Alex! I've been good, just busy with | Jamie: Chao Alex! Tớ van khỏe, chi là bận rộn với work. How about y",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.75,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Lời chào mở đầu",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 6,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "PREPOSITION",
+      "stem": "",
+      "contextSentence": "Last weekend, I embarked (6) ________ a long trip to Quang Ninh with my friends.",
+      "utterances": [],
+      "options": {
+        "A": "to",
+        "B": "on",
+        "C": "at",
+        "D": "in"
+      },
+      "correctAnswer": "B",
+      "keyClue": "... weekend, I embarked [ on ] a long trip ...",
+      "explanationVi": "- **A.** to\n- **B.** on\n- **C.** at\nby the beautiful Ha Long\nto ensure our best\nin the famous dishes that Quang Ninh is known for. It was\ntime visiting popular tourist spots as well.\nnew memories and strengthen our\n- **D.** in\nDICH BAI\nLast weekend, I embarked on a long trip to Quang Ninh with my friends. We started our journey early in the morning, and the scenic views along the way were simply breathtaking. After several hours of traveling, we finally ar",
+      "topicNameVi": "Giới từ & Cụm giới từ (Prepositions)",
+      "microRuleFormulaVi": "Adj/V/N + Prep (e.g., dissatisfied with, contribute to, focus on, succeed in)",
+      "commonTrapWarningVi": "Dịch từng giới từ theo nghĩa tiếng Việt thay vì học theo cụm đi kèm với động từ/tính từ đứng trước.",
+      "calibratedBand": 5.51,
+      "sentenceXray": {
+        "leftBadge": "ĐỘNG TỪ / PHÂN TỪ",
+        "leftAnchor": "weekend, I embarked",
+        "blankSlot": "on",
+        "rightAnchor": "a long trip",
+        "rightBadge": "CỤM DANH TỪ SAU",
+        "requiredRole": "Giới từ & Cụm giới từ (Prepositions)"
+      }
+    },
+    {
+      "number": 12,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "DETAIL_FACT",
+      "stem": "The opposite of \"obsolete\" as used in the first paragraph would be:",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "outdated",
+        "B": "unnecessary",
+        "C": "ancient",
+        "D": "advanced"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "The opposite of \"obsolete\" as used in the first paragraph would be:\n- **A.** outdated\n- **B.** unnecessary\n- **C.** ancient\n- **D.** advanced Giải thích:\nDICH BAI\nFUTURE CAREER SU NGHIEP TUONG LAI\nAs technology rapidly advances and global challenges evolve, the landscape of future careers is undergoing significant transformation. Today's students must prepare for jobs that may not yet exist, requiring a blend of adaptability, creativity, and continuous lea",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 6.98,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "advanced",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 20,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following phrase best fit?\nenabling advancements that improve our daily lives",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[III]",
+        "B": "(@)",
+        "C": "[IV]",
+        "D": "[II]"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Where in paragraph 1 does the following phrase best fit?\nenabling advancements that improve our daily lives\n- **A.** (III)\n- **B.** (@)\n- **C.** (IV)\n- **D.** (ŒI)",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 9.34,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [III]",
+        "blankSlot": "[III]",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 2,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Sarah",
+          "text": "Not as much as I'd like. I've been trying to get outside more, though. How about you?"
+        },
+        {
+          "label": "b",
+          "speaker": "Sarah",
+          "text": "Hey Tom! What a beautiful day, isn't it?"
+        },
+        {
+          "label": "c",
+          "speaker": "Tom",
+          "text": "I come here almost every weekend. It helps me relax and clear my mind."
+        },
+        {
+          "label": "d",
+          "speaker": "Tom",
+          "text": "It really is! Perfect weather for a walk. Have you been out here often?"
+        },
+        {
+          "label": "e",
+          "speaker": "Sarah",
+          "text": "That sounds nice! Do you have a favorite spot in the park?"
+        }
+      ],
+      "options": {
+        "A": "b-d-a-c-e",
+        "B": "d-c-e-a-b",
+        "C": "a-b-e-d-c",
+        "D": "a-d-c-b-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Sarah: Not as much as I'd like. I've been trying to get outside more, though. How about you?\nb. Sarah: Hey Tom! What a beautiful day, isn't it?\nc. Tom: I come here almost every weekend. It helps me relax and clear my mind.\nd. Tom: It really is! Perfect weather for a walk. Have you been out here often?\ne. Sarah: That sounds nice! Do you have a favorite spot in the park?\n- **A.** b-d-a-c-e\n- **B.** d-c-e-a-b\n- **C.** a-b-e-d-c\n- **D.** a-d-c-b-e\nDICH BAI ",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 5.82,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Lời chào mở đầu",
+        "blankSlot": "b → d → a → c → e",
+        "rightAnchor": "Chốt ý (e): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 5.75
+    },
+    {
+      "n": 2,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 5.82
+    },
+    {
+      "n": 3,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.61
+    },
+    {
+      "n": 4,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 8.04
+    },
+    {
+      "n": 5,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 7.78
+    },
+    {
+      "n": 6,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 5.51
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 7.16
+    },
+    {
+      "n": 8,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.63
+    },
+    {
+      "n": 9,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.82
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.28
+    },
+    {
+      "n": 11,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.93
+    },
+    {
+      "n": 12,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 6.98
+    },
+    {
+      "n": 13,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.82
+    },
+    {
+      "n": 14,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 8.16
+    },
+    {
+      "n": 15,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 6.99
+    },
+    {
+      "n": 16,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 5.72
+    },
+    {
+      "n": 17,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.99
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.07
+    },
+    {
+      "n": 19,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.98
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 9.34
+    },
+    {
+      "n": 21,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.02
+    },
+    {
+      "n": 22,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.66
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.42
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 7.21
+    },
+    {
+      "n": 25,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.94
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.69
+    },
+    {
+      "n": 27,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.51
+    },
+    {
+      "n": 28,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.65
+    },
+    {
+      "n": 29,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.39
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.7
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.77
+    },
+    {
+      "n": 32,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.91
+    },
+    {
+      "n": 33,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.18
+    },
+    {
+      "n": 34,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.11
+    },
+    {
+      "n": 35,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.39
+    },
+    {
+      "n": 36,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.22
+    },
+    {
+      "n": 37,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.57
+    },
+    {
+      "n": 38,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.5
+    },
+    {
+      "n": 39,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.25
+    },
+    {
+      "n": 40,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 9.03
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 26,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 5?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Scientists are focused solely on space exploration and ignore Earth's problems.",
+        "B": "Public awareness is not important for addressing environmental challenges.",
+        "C": "Researchers are primarily concerned with developing climate models without considering public education.",
+        "D": "Climate change is a pressin, igyue and scientists are working to predict trends and find solutions."
+      },
+      "correctAnswer": "D",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises paragraph 5?\n- **A.** Scientists are focused solely on space exploration and ignore Earth's problems.\n- **B.** Public awareness is not important for addressing environmental challenges.\n- **C.** Researchers are primarily concerned with developing climate models without considering public\neducation.\n- **D.** Climate change is a pressing issue, and scientists are working to predict trends and find solutions.\nCâu nào sau",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.69,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 5 · Tóm tắt ý chính Đoạn 5",
+        "blankSlot": "Climate change is a pressin, igyue and scientists are working to predict trends and find solutions.",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 28,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Science has little impact on daily life and decision-making.",
+        "B": "Public education and awareness are vital for addressing environmental issues",
+        "C": "Ethical considerations are unimportant in the context of space exploration.",
+        "D": "Space exploration will completely solve Earth's problems."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following can be inferred from the passage?\n- **A.** Science has little impact on daily life and decision-making.\n- **B.** Public education and awareness are vital for addressing environmental issues\n- **C.** Ethical considerations are unimportant in the context of space exploration.\n- **D.** Space exploration will completely solve Earth's problems.\nCó thé suy ra điều nào sau đây từ đoạn van?\n- **A.** Khoa học it tác đông đến cuộc sông hàng ng",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.65,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 11 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Public education and awareness are vital for addressing environmental issues",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the underlined sentence in paragraph 6? (\"Science empowers us ío make informed decisions about our health, environment and future.\")",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Science helps us gain knowledge about health and the environment.",
+        "B": "Science is only about understanding health and the environment.",
+        "C": "Science allows us to choose wisely regarding health, environmental issues, and our future.",
+        "D": "Science limits our ability to make choices about health and the future."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the underlined sentence in paragraph 6?\n- **A.** Science helps us gain knowledge about health and the environment.\n- **B.** Science is only about understanding health and the environment.\n- **C.** Science allows us to choose wisely regarding health, environmental issues, and our future.\n- **D.** Science limits our ability to make choices about health and the future.\nCâu nào sau đây diễn giải lai câu được gạch chân tr",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.51,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 6 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Science allows us to choose wisely regarding health, environmental issues, and our future.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 29,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Scientific research contributes to our understanding of the universe and addresses important issues on Earth, enhancing our lives and decision-making.",
+        "B": "Science is solely focused on space exploration and has little relevance to everyday life.",
+        "C": "The advancement of technology in space exploration guarantees the colonization of other planets.",
+        "D": "Climate change is the only challenge that science can help address in the modern world."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "explanationVi": "Which of the following best summarises the passage?\n- **A.** Scientific research contributes to our understanding of the universe and addresses important issues on Earth, enhancing our lives and decision-making.\n- **B.** Science is solely focused on space exploration and has little relevance to everyday life.\n- **C.** The advancement of technology in space exploration guarantees the colonization of other planets.\n- **D.** Climate change is the only challen",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.39,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 10 · Tóm tắt ý chính toàn bài",
+        "blankSlot": "Scientific research contributes to our understanding of the universe and addresses important issues on Earth, enhancing our lives and decision-making.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]"
+      }
+    },
+    {
+      "number": 14,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the last sentence of the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Students should focus solely on technological skills to succeed in the future job market",
+        "B": "The future job market is too uncertain to prepare for effectively",
+        "C": "Success in careers requires a combination of adaptability, tech-savviness, and varied abilities",
+        "D": "Personal growth is more important than professional development in future careers"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following best paraphrases the last sentence of the passage?\n- **A.** Students should focus solely on technological skills to succeed in the future job market\n- **B.** The future job market is too uncertain to prepare for effectively\n- **C.** Success in careers requires a combination of adaptability, tech-savviness, and varied abilities\n- **D.** Personal growth is more important than professional development in future careers Câu nao sau đây d",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.16,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Success in careers requires a combination of adaptability, tech-savviness, and varied abilities",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAGRAPH_LOCATION",
+      "stem": "In which paragraph does the writer mention the factors that influence future job creation?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Paragraph 1",
+        "B": "Paragraph 2",
+        "C": "Paragraph 3",
+        "D": "Paragraph 4"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "In which paragraph does the writer mention the factors that influence future job creation?\n- **A.** Paragraph 1\n- **B.** Paragraph 2\n- **C.** Paragraph 3\n- **D.** Paragraph 4\nDoan văn nào tác giả để cập đến các yếu tô anh hưởng đến việc tao ra việc làm trong tương lai?\n- **A.** Đoạn 1\n- **B.** Đoạn 2\n- **C.** Doan 3\n- **D.** Doan 4\nTác giả đề cập đến các yêu tô ảnh hưởng đến việc tạo ra việc làm trong tương lai ở đoạn 2.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.07,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Paragraph 2",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    },
+    {
+      "number": 4,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "consumption have serious long-term health consequences.",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Regular consumption of Coke can lead to several severe health concerns, which are linked to obesity and various health issues."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Studies have shown that individuals who consume soft drinks frequently are more likely to develop type 2 diabetes and heart disease."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Additionally, the acidity in Coke can erode tooth enamel, leading to dental problems over time."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "The high caffeine content in Coke can also contribute to anxiety and disrupt sleep patterns, affecting overall well-being."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In conclusion, while Coke may be a popular beverage, the dangers associated with its regular"
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "a-b-d-c-e",
+        "C": "d-a-c-b-e",
+        "D": "a-d-c-b-e"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "explanationVi": "a. Regular consumption of Coke can lead to several severe health concerns, which are linked to obesity\nand various health issues.\nb. Studies have shown that individuals who consume soft drinks frequently are more likely to develop\ntype 2 diabetes and heart disease.\nc. Additionally, the acidity in Coke can erode tooth enamel, leading to dental problems over time.\nd. The high caffeine content in\noverall well-being.\nalso contribute to anxiety and disrupt slee",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.04,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → d → c → e",
+        "rightAnchor": "Chốt ý (e): Chốt ý kết đoạn (Finally/In conclusion)",
+        "rightBadge": "",
+        "requiredRole": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "TRUE_STATEMENT",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "The concept of a linear career path is becoming more relevant in modern times.",
+        "B": "Emotional intelligence and oR",
+        "C": "Lifelong learning is essential ig stayfeompetitive in the evolving job market.",
+        "D": "Automation and AI are reducing the need for uniquely human skills like creativity"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "explanationVi": "Which of the following is TRUE according to the passage?\n- **A.** The concept of a linear career path is becoming more relevant in modern times.\n- **B.** Emotional intelligence and communication are less important in the gig economy.\n- **C.** Lifelong learning is essential to stay competitive in the evolving job market.\n- **D.** Automation and AI are reducing the need for uniquely human skills like creativity Theo đoạn van, câu nao sau đây là DUNG?\n- **A.*",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.99,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 9 · Tìm bằng chứng trực tiếp",
+        "blankSlot": "Lifelong learning is essential ig stayfeompetitive in the evolving job market.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh 2025 – Liên trường THPT Hải Phòng có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 19
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_FORMS",
+      "slug": "hinh-thuc-cua-tu",
+      "titleVi": "Hình thức của từ",
+      "questionCountInExam": 6
+    },
+    {
+      "code": "POS_CONJUNCTIONS",
+      "slug": "lien-tu",
+      "titleVi": "Liên từ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "interest",
+      "word": "interest",
+      "meaningVi": "tiền lãi, lãi suất; sự quan tâm, quyền lợi"
+    },
+    {
+      "slug": "outdated",
+      "word": "outdated",
+      "meaningVi": "lạc hậu, lỗi thời, cũ kỹ"
+    },
+    {
+      "slug": "optional",
+      "word": "optional",
+      "meaningVi": "tùy chọn, không bắt buộc"
+    },
+    {
+      "slug": "experience",
+      "word": "experience",
+      "meaningVi": "trải nghiệm, kinh nghiệm; trải qua, tận hưởng"
+    },
+    {
+      "slug": "project",
+      "word": "project",
+      "meaningVi": "dự phóng, ước tính (số liệu tương lai); dự án (/ˈprɑː.dʒekt/)"
+    },
+    {
+      "slug": "quality",
+      "word": "quality",
+      "meaningVi": "chất lượng; có chất lượng cao"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "f1a020c6606c36c06b56ae2b180f45d8"
+}

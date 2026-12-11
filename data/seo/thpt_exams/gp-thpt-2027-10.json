@@ -1,0 +1,808 @@
+{
+  "priorityRank": 23,
+  "seoSlug": "gp-thpt-2027-10",
+  "examSlug": "gp-thpt-2027-10",
+  "displayTitle": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 10 (Chuẩn 7.5–8.5)",
+  "seoTitle": "Đề Thi Thử THPT Tiếng Anh 2027 Đề 10 (Đáp Án X-Ray)",
+  "metaDescription": "Làm Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 10 (Chuẩn 7.5–8.5) chuẩn GDPT 2018 (40 câu/50 phút): chấm điểm thang 10, bảng đáp án và giải chi tiết X-Ray 5 tầng.",
+  "ctrTitleScore": 70,
+  "year": 2027,
+  "isExclusiveOriginal": true,
+  "hasBilingual": true,
+  "provinceSlug": "grammarpro-doc-quyen",
+  "provinceName": "Độc quyền GrammarPro",
+  "totalQuestions": 40,
+  "durationMinutes": 50,
+  "readingWords": 1159,
+  "targetBand": "Chuẩn Bộ 7.5–8.5",
+  "readingThemes": [
+    "Stride For Pure Water: Annual Charity Run 2027",
+    "Scroll With Purpose: Mindful Social Media Habits",
+    "Telemedicine: Bridging Healthcare Gaps In Rural Areas",
+    "Reforestation Technologies: Restoring Forests At Scale"
+  ],
+  "sectionBreakdown": {
+    "ADV_CLOZE": 6,
+    "LEAFLET_CLOZE": 6,
+    "ARRANGEMENT": 5,
+    "PASSAGE_CLOZE": 5,
+    "READING_8Q": 8,
+    "READING_10Q": 10
+  },
+  "answerFirstVi": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 10 (Chuẩn 7.5–8.5) được thiết kế đúng cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018) gồm 40 câu trắc nghiệm làm trong 50 phút (độ dài văn bản ~1159 từ, dải điểm mục tiêu Chuẩn Bộ 7.5–8.5), phủ trọn 6 phần từ Đọc điền Tờ rơi, Sắp xếp Hội thoại đến Đọc hiểu 10 câu chủ đề Stride For Pure Water: Annual Charity Run 2027 & Scroll With Purpose: Mindful Social Media Habits.",
+  "sampleQuestions": [
+    {
+      "number": 1,
+      "sectionType": "ADV_CLOZE",
+      "sectionLabelVi": "Đọc điền Quảng cáo / Thông báo (6 câu)",
+      "subtype": "REDUCED_RELATIVE",
+      "stem": "",
+      "contextSentence": "Join thousands of community members this Sunday at Riverside Park for Stride for Pure Water, an uplifting race (1) ________ to fund solar-powered filtration stations for highland villages.",
+      "utterances": [],
+      "options": {
+        "A": "organizing",
+        "B": "organized",
+        "C": "which organized",
+        "D": "was organized"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Rút gọn mệnh đề quan hệ bị động",
+      "explanationVi": "Câu đã có động từ chính `Join`, chỗ trống bổ nghĩa cho danh từ `an uplifting race` mang nghĩa bị động (được tổ chức để gây quỹ) → rút gọn `which is organized` thành quá khứ phân từ **organized**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 7.49,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "an uplifting race",
+        "blankSlot": "organized",
+        "rightAnchor": "to fund solar-powered",
+        "rightBadge": "THEO SAU \"TO\"",
+        "requiredRole": "Rút gọn mệnh đề quan hệ bị động"
+      }
+    },
+    {
+      "number": 7,
+      "sectionType": "LEAFLET_CLOZE",
+      "sectionLabelVi": "Đọc điền Tờ rơi / Hướng dẫn (6 câu)",
+      "subtype": "WORD_FORM",
+      "stem": "",
+      "contextSentence": "- Mute non-essential alerts: Turn off pop-up banners from (7) ________ apps so your phone only interrupts you for urgent calls or messages.",
+      "utterances": [],
+      "options": {
+        "A": "many",
+        "B": "much",
+        "C": "every",
+        "D": "another"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Lượng từ & Từ hạn định (Determiners)",
+      "explanationVi": "Danh từ phía sau là danh từ đếm được số nhiều `apps` → chọn **many**. `much` đi với danh từ không đếm được; `every` và `another` đi với danh từ số ít.",
+      "topicNameVi": "Cấu tạo từ & Từ loại (Word Form)",
+      "microRuleFormulaVi": "Adj + N | Adv + Adj/V | V + Adv | mạo từ/tính từ sở hữu + N",
+      "commonTrapWarningVi": "Nhầm đuôi tính từ (-ing/-ed, -ive/-al) với danh từ (-tion/-ment/-ity) hoặc trạng từ (-ly).",
+      "calibratedBand": 5.84,
+      "sentenceXray": {
+        "leftBadge": "GIỚI TỪ CHỐT",
+        "leftAnchor": "pop-up banners from",
+        "blankSlot": "many",
+        "rightAnchor": "apps so your",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Lượng từ & Từ hạn định (Determiners)"
+      }
+    },
+    {
+      "number": 13,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "DIALOGUE_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "Lan",
+          "text": "That sounds peaceful! I've been meaning to visit a quieter spot to finish my literature essay."
+        },
+        {
+          "label": "b",
+          "speaker": "Minh",
+          "text": "I found a tiny second-floor bookshop cafe near the river that has great natural light and almost no background noise."
+        },
+        {
+          "label": "c",
+          "speaker": "Lan",
+          "text": "You always seem to get so much reading done on weekends, Minh. Where do you usually study?"
+        }
+      ],
+      "options": {
+        "A": "a-b-c",
+        "B": "b-c-a",
+        "C": "c-a-b",
+        "D": "c-b-a"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp hội thoại 3 lượt",
+      "explanationVi": "Thứ tự logic: (c) Lan khen Minh đọc được nhiều sách vào cuối tuần và hỏi chỗ học → (b) Minh giới thiệu tiệm cà phê sách nhỏ yên tĩnh trên tầng hai gần sông → (a) Lan thấy thật yên bình và muốn ghé để hoàn thành bài luận văn học. Thứ tự đúng: **c-b-a**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 6.13,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (c): Câu hỏi / Lời khen mở đầu hội thoại",
+        "blankSlot": "c → b → a",
+        "rightAnchor": "Chốt ý (a): Phản hồi trực tiếp lượt trước",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp hội thoại 3 lượt"
+      }
+    },
+    {
+      "number": 18,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "When a local nurse uploads a patient's vital signs and symptoms, (18) ________, recommending timely tests or adjusted prescriptions without requiring an exhausting journey.",
+      "utterances": [],
+      "options": {
+        "A": "specialists reviewing the case remotely within minutes",
+        "B": "a city specialist can review the case within minutes",
+        "C": "which allows a city specialist to review the case promptly",
+        "D": "the rapid review of the case by a city specialist"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Cấu trúc mệnh đề chính hoàn chỉnh",
+      "explanationVi": "Sau mệnh đề trạng ngữ chỉ thời gian `When a local nurse uploads a patient's vital signs and symptoms,` cần một mệnh đề chính có đủ Chủ ngữ + Động từ chia thì → **a city specialist can review the case within minutes**. Các phương án A, C, D đều thiếu động từ chính.",
+      "topicNameVi": "Câu bị động & Cấu trúc mệnh đề (Passive & Clause Structure)",
+      "microRuleFormulaVi": "S + be + V3/ed (+ by O) | Mệnh đề hoàn chỉnh phải có đủ Chủ ngữ + Động từ chính chia thì",
+      "commonTrapWarningVi": "Chọn cụm thiếu động từ chính (chỉ có V-ing hoặc MĐQH) làm cho câu bị cụt vị ngữ.",
+      "calibratedBand": 8.74,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "signs and symptoms,",
+        "blankSlot": "a city specialist can review the case within minutes",
+        "rightAnchor": ", recommending timely",
+        "rightBadge": "CHỐT NGỮ CẢNH SAU",
+        "requiredRole": "Cấu trúc mệnh đề chính hoàn chỉnh"
+      }
+    },
+    {
+      "number": 23,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "NOT_MENTIONED",
+      "stem": "Which of the following is NOT mentioned in paragraph 1 as a difficult terrain for traditional hand-planting?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "steep mountain slopes",
+        "B": "flooded coastal marshes",
+        "C": "wildfire scars",
+        "D": "remote watersheds"
+      },
+      "correctAnswer": "B",
+      "keyClue": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)",
+      "explanationVi": "Đoạn 1 liệt kê 3 địa hình khó trồng cây thủ công: `steep mountain slopes` (A), `wildfire scars` (C), `remote watersheds` (D). Không nhắc đến `flooded coastal marshes` (B — đầm lầy ven biển ngập nước).",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 7.66,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Loại trừ 3 chi tiết ĐÚNG có trong bài",
+        "blankSlot": "flooded coastal marshes",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Đọc hiểu chi tiết — Phủ định (NOT mentioned)"
+      }
+    }
+  ],
+  "answerKey": [
+    {
+      "n": 1,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.49
+    },
+    {
+      "n": 2,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 7.26
+    },
+    {
+      "n": 3,
+      "a": "A",
+      "s": "ADV_CLOZE",
+      "band": 6.47
+    },
+    {
+      "n": 4,
+      "a": "C",
+      "s": "ADV_CLOZE",
+      "band": 7.12
+    },
+    {
+      "n": 5,
+      "a": "B",
+      "s": "ADV_CLOZE",
+      "band": 7.31
+    },
+    {
+      "n": 6,
+      "a": "D",
+      "s": "ADV_CLOZE",
+      "band": 6.24
+    },
+    {
+      "n": 7,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 5.84
+    },
+    {
+      "n": 8,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.02
+    },
+    {
+      "n": 9,
+      "a": "D",
+      "s": "LEAFLET_CLOZE",
+      "band": 6.3
+    },
+    {
+      "n": 10,
+      "a": "B",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.03
+    },
+    {
+      "n": 11,
+      "a": "C",
+      "s": "LEAFLET_CLOZE",
+      "band": 7.85
+    },
+    {
+      "n": 12,
+      "a": "A",
+      "s": "LEAFLET_CLOZE",
+      "band": 8.17
+    },
+    {
+      "n": 13,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 6.13
+    },
+    {
+      "n": 14,
+      "a": "B",
+      "s": "ARRANGEMENT",
+      "band": 6.39
+    },
+    {
+      "n": 15,
+      "a": "C",
+      "s": "ARRANGEMENT",
+      "band": 6.97
+    },
+    {
+      "n": 16,
+      "a": "A",
+      "s": "ARRANGEMENT",
+      "band": 8.54
+    },
+    {
+      "n": 17,
+      "a": "D",
+      "s": "ARRANGEMENT",
+      "band": 8.49
+    },
+    {
+      "n": 18,
+      "a": "B",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.74
+    },
+    {
+      "n": 19,
+      "a": "C",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.59
+    },
+    {
+      "n": 20,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.34
+    },
+    {
+      "n": 21,
+      "a": "D",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.14
+    },
+    {
+      "n": 22,
+      "a": "A",
+      "s": "PASSAGE_CLOZE",
+      "band": 8.45
+    },
+    {
+      "n": 23,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 7.66
+    },
+    {
+      "n": 24,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.29
+    },
+    {
+      "n": 25,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 5.68
+    },
+    {
+      "n": 26,
+      "a": "D",
+      "s": "READING_8Q",
+      "band": 7.09
+    },
+    {
+      "n": 27,
+      "a": "B",
+      "s": "READING_8Q",
+      "band": 8.57
+    },
+    {
+      "n": 28,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.95
+    },
+    {
+      "n": 29,
+      "a": "C",
+      "s": "READING_8Q",
+      "band": 7.82
+    },
+    {
+      "n": 30,
+      "a": "A",
+      "s": "READING_8Q",
+      "band": 7.96
+    },
+    {
+      "n": 31,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 8.85
+    },
+    {
+      "n": 32,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 7.11
+    },
+    {
+      "n": 33,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 5.75
+    },
+    {
+      "n": 34,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.74
+    },
+    {
+      "n": 35,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.53
+    },
+    {
+      "n": 36,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 7.53
+    },
+    {
+      "n": 37,
+      "a": "D",
+      "s": "READING_10Q",
+      "band": 7.86
+    },
+    {
+      "n": 38,
+      "a": "A",
+      "s": "READING_10Q",
+      "band": 8.59
+    },
+    {
+      "n": 39,
+      "a": "C",
+      "s": "READING_10Q",
+      "band": 8.47
+    },
+    {
+      "n": 40,
+      "a": "B",
+      "s": "READING_10Q",
+      "band": 8.34
+    }
+  ],
+  "hardestSolutions": [
+    {
+      "number": 31,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "SENTENCE_INSERTION",
+      "stem": "Where in paragraph 1 does the following sentence best fit?\n\"Without thoughtful leadership, these subtle mismatches can quietly erode trust and slow down collective performance.\"",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "[I]",
+        "B": "[II]",
+        "C": "[III]",
+        "D": "[IV]"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Chèn câu vào đoạn văn (`[I–IV]`)",
+      "explanationVi": "Câu cần chèn có cụm quy chiếu `\"these subtle mismatches\"` (những sự lệch pha tinh tế này) — quy chiếu trực tiếp về `\"unspoken differences in communication styles, workplace expectations, and attitudes toward hierarchy\"` ở câu ngay trước vị trí **[IV]**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.85,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 1 · Điền câu vào vị trí [IV]",
+        "blankSlot": "[IV]",
+        "rightAnchor": "Đáp án (D)",
+        "rightBadge": "",
+        "requiredRole": "Chèn câu vào đoạn văn ([I–IV])"
+      }
+    },
+    {
+      "number": 19,
+      "sectionType": "PASSAGE_CLOZE",
+      "sectionLabelVi": "Đọc điền Khuyết Mệnh đề & Câu (5 câu)",
+      "subtype": "CLAUSE_INSERTION",
+      "stem": "",
+      "contextSentence": "Elderly patients with diabetes or hypertension, (19) ________, can now attend routine video check-ins from their own living rooms.",
+      "utterances": [],
+      "options": {
+        "A": "whom mobility issues often make long-distance travel exhausting",
+        "B": "which mobility issues often make long-distance travel exhausting",
+        "C": "whose mobility issues often make long-distance travel exhausting",
+        "D": "where mobility issues often make long-distance travel exhausting"
+      },
+      "correctAnswer": "C",
+      "keyClue": "Mệnh đề quan hệ sở hữu (whose + N)",
+      "explanationVi": "Bổ nghĩa cho `Elderly patients with diabetes or hypertension` với ý \"các vấn đề vận động của họ khiến việc đi xa mệt mỏi\" → chọn **whose mobility issues often make long-distance travel exhausting**.",
+      "topicNameVi": "Mệnh đề quan hệ & Rút gọn mệnh đề quan hệ",
+      "microRuleFormulaVi": "N + who/which/that + V | Rút gọn: V-ing (chủ động), V3/ed (bị động), to V (so sánh nhất/first)",
+      "commonTrapWarningVi": "Chọn động từ chia thì (is/was + V3) khi câu đã có động từ chính, gây lỗi 2 động từ chính trong 1 câu.",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "CHỐT NGỮ CẢNH TRƯỚC",
+        "leftAnchor": "diabetes or hypertension,",
+        "blankSlot": "whose mobility issues often make long-distance travel exhausting",
+        "rightAnchor": ", can now",
+        "rightBadge": "ĐỘNG TỪ CHÍNH SAU",
+        "requiredRole": "Mệnh đề quan hệ sở hữu (whose + N)"
+      }
+    },
+    {
+      "number": 38,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"When workplaces reward curiosity over stereotypes, generational diversity stops being a source of friction and becomes a decisive competitive advantage.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Companies that encourage open-minded learning rather than age-based assumptions turn generational differences from a point of conflict into a major strategic asset.",
+        "B": "Workplaces can only eliminate conflict by separating employees into departments based strictly on their age group.",
+        "C": "Generational diversity remains a permanent source of tension even when managers actively discourage workplace stereotypes.",
+        "D": "Rewarding curiosity in the office guarantees that younger employees will always be promoted faster than veteran colleagues."
+      },
+      "correctAnswer": "A",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`reward curiosity over stereotypes` = `encourage open-minded learning rather than age-based assumptions`; `stops being a source of friction and becomes a decisive competitive advantage` = `turn generational differences from a point of conflict into a major strategic asset` → **A**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.59,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Companies that encourage open-minded learning rather than age-based assumptions turn generational differences from a point of conflict into a major strategic asset.",
+        "rightAnchor": "Đáp án (A)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 27,
+      "sectionType": "READING_8Q",
+      "sectionLabelVi": "Đọc hiểu Đoạn văn 8 câu (Paraphrase & Thông tin chi tiết)",
+      "subtype": "PARAPHRASE",
+      "stem": "Which of the following best paraphrases the sentence in paragraph 4 (\"When aerial mapping and drone seeding are paired with indigenous land management and fair wages for rural forest guardians, restoration efforts become faster, smarter, and far more durable for generations to come.\")?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Aerial mapping and drone seeding should completely replace indigenous land practices so that rural rangers no longer need to be paid.",
+        "B": "Combining drone-based mapping and planting with traditional local stewardship and fair compensation for rural caretakers makes forest restoration quicker, more intelligent, and longer-lasting.",
+        "C": "Rural forest guardians oppose drone seeding because they believe satellite imaging lowers their monthly wages.",
+        "D": "Forest restoration can only succeed when governments ban modern drones and rely exclusively on hand-planting across remote watersheds."
+      },
+      "correctAnswer": "B",
+      "keyClue": "Diễn đạt lại câu (Paraphrase)",
+      "explanationVi": "`aerial mapping and drone seeding are paired with indigenous land management and fair wages for rural forest guardians` = `Combining drone-based mapping and planting with traditional local stewardship and fair compensation for rural caretakers`; `faster, smarter, and far more durable` = `quicker, more intelligent, and longer-lasting` → **B**.",
+      "topicNameVi": "Đọc hiểu chi tiết, Từ vựng & Quy chiếu",
+      "microRuleFormulaVi": "Scan từ khóa -> Khoanh vùng câu dẫn chứng -> Đối chiếu đồng nghĩa (paraphrase)",
+      "commonTrapWarningVi": "Chọn đáp án lặp lại y hệt từ vựng trong bài nhưng bị bẻ ngược nghĩa hoặc thiếu/thừa phạm vi (always, only).",
+      "calibratedBand": 8.57,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Đối chiếu câu diễn đạt tương đương (Paraphrase)",
+        "blankSlot": "Combining drone-based mapping and planting with traditional local stewardship and fair compensation for rural caretakers makes forest restoration quicker, more intelligent, and longer-lasting.",
+        "rightAnchor": "Đáp án (B)",
+        "rightBadge": "",
+        "requiredRole": "Diễn đạt lại câu (Paraphrase)"
+      }
+    },
+    {
+      "number": 16,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "Community repair cafes are gaining popularity across neighborhoods as residents look for practical ways to curb electronic waste."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "On designated weekends, volunteer technicians help neighbors fix broken toasters, mend torn jackets, and replace worn-out smartphone batteries free of charge."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "Rather than discarding an appliance over a minor fault, participants learn simple troubleshooting skills that extend the lifespan of everyday goods."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Beyond keeping usable items out of landfills, these gatherings foster warm conversations among people of different ages who might otherwise never meet."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "In a throwaway culture driven by constant upgrades, repair cafes offer both environmental relief and a renewed sense of local solidarity."
+        }
+      ],
+      "options": {
+        "A": "a-b-c-d-e",
+        "B": "b-a-c-d-e",
+        "C": "a-c-b-d-e",
+        "D": "a-b-d-c-e"
+      },
+      "correctAnswer": "A",
+      "keyClue": "Sắp xếp đoạn văn nghị luận",
+      "explanationVi": "(a) Câu chủ đề giới thiệu mô hình quán cà phê sửa chữa cộng đồng giảm rác thải điện tử → (b) Mô tả hoạt động cụ thể cuối tuần → (c) Lợi ích về kỹ năng kéo dài tuổi thọ đồ dùng → (d) \"Beyond keeping usable items...\" bổ sung lợi ích gắn kết cộng đồng nhiều thế hệ → (e) Câu kết tổng hợp giá trị môi trường và tinh thần đoàn kết. Thứ tự đúng: **a-b-c-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.54,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (a): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "a → b → c → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn nghị luận"
+      }
+    },
+    {
+      "number": 35,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "MAIN_IDEA_SUMMARY",
+      "stem": "Which of the following best summarises paragraph 2?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Formal emails should be banned in modern offices because they slow down project approvals for every generation.",
+        "B": "Younger employees refuse to communicate with senior managers unless companies allow casual chat platforms.",
+        "C": "Differing communication habits and unfair stereotypes frequently trigger misunderstandings between older and younger colleagues.",
+        "D": "Veteran workers are generally incapable of learning modern software tools or adapting to flexible hours."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Tóm tắt đoạn văn (Paragraph Summary)",
+      "explanationVi": "Đoạn 2 phân tích cách các thói quen giao tiếp khác nhau (email trang trọng vs tin nhắn ngắn/emoji) cùng định kiến thế hệ thường xuyên gây hiểu lầm giữa nhân viên lớn tuổi và trẻ tuổi → **C** tóm tắt chính xác nhất.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.53,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 2 · Tóm tắt ý chính Đoạn 2",
+        "blankSlot": "Differing communication habits and unfair stereotypes frequently trigger misunderstandings between older and younger colleagues.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Tóm tắt đoạn văn (Paragraph Summary)"
+      }
+    },
+    {
+      "number": 17,
+      "sectionType": "ARRANGEMENT",
+      "sectionLabelVi": "Sắp xếp Hội thoại / Lá thư / Đoạn văn (5 câu)",
+      "subtype": "PARAGRAPH_ARRANGEMENT",
+      "stem": "",
+      "contextSentence": "",
+      "utterances": [
+        {
+          "label": "a",
+          "speaker": "",
+          "text": "However, urban researchers warn that without safe pedestrian crossings and dedicated lanes, high-speed e-scooters can pose serious risks to walkers."
+        },
+        {
+          "label": "b",
+          "speaker": "",
+          "text": "Shared electric scooters have quickly become a convenient option for covering the short distance between train stations and office buildings."
+        },
+        {
+          "label": "c",
+          "speaker": "",
+          "text": "By replacing short car trips during rush hour, these compact vehicles can ease downtown traffic congestion and cut tailpipe emissions."
+        },
+        {
+          "label": "d",
+          "speaker": "",
+          "text": "Consequently, several city councils have introduced speed caps, designated parking zones, and mandatory safety briefings inside rental apps."
+        },
+        {
+          "label": "e",
+          "speaker": "",
+          "text": "When supported by thoughtful regulation, micro-mobility services can complement public transit rather than compete with pedestrians for sidewalk space."
+        }
+      ],
+      "options": {
+        "A": "b-a-c-d-e",
+        "B": "c-b-a-d-e",
+        "C": "b-c-d-a-e",
+        "D": "b-c-a-d-e"
+      },
+      "correctAnswer": "D",
+      "keyClue": "Sắp xếp đoạn văn trình bày quan điểm",
+      "explanationVi": "(b) Câu chủ đề giới thiệu xe trượt điện chia sẻ cho chặng ngắn → (c) Nêu mặt tích cực giảm ùn tắc và khí thải → (a) \"However...\" nêu rủi ro mất an toàn cho người đi bộ → (d) \"Consequently...\" nêu giải pháp quản lý của chính quyền thành phố → (e) Câu kết nhấn mạnh quy định hợp lý giúp bổ trợ giao thông công cộng. Thứ tự đúng: **b-c-a-d-e**.",
+      "topicNameVi": "Tư duy mạch lạc & Sắp xếp hội thoại / đoạn văn",
+      "microRuleFormulaVi": "Mở bài/Chào hỏi -> Phát triển ý (First, Moreover, Đại từ quy chiếu) -> Kết luận (Finally, Overall)",
+      "commonTrapWarningVi": "Đọc toàn bộ từng câu rời rạc mà không ghép cặp câu hỏi–đáp hoặc từ nối quy chiếu (this, they, however).",
+      "calibratedBand": 8.49,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Mở đầu (b): Câu mở đầu giới thiệu chủ đề",
+        "blankSlot": "b → c → a → d → e",
+        "rightAnchor": "Chốt ý (e): Câu kết chốt ý / phản hồi cuối",
+        "rightBadge": "",
+        "requiredRole": "Sắp xếp đoạn văn trình bày quan điểm"
+      }
+    },
+    {
+      "number": 39,
+      "sectionType": "READING_10Q",
+      "sectionLabelVi": "Đọc hiểu Chuyên sâu 10 câu (Điền câu [I]-[IV] & Suy luận)",
+      "subtype": "INFERENCE",
+      "stem": "Which of the following can be inferred from the passage?",
+      "contextSentence": "",
+      "utterances": [],
+      "options": {
+        "A": "Most communication clashes in multigenerational offices happen because employees intentionally want to offend one another.",
+        "B": "Textbooks cover every recurring industry cycle thoroughly enough that veteran experience is rarely needed.",
+        "C": "Mutual skill-sharing programs like reverse mentoring work best when both senior and junior colleagues are treated as valuable contributors.",
+        "D": "Within ten years, all companies will employ only two generations because life expectancy is rapidly declining."
+      },
+      "correctAnswer": "C",
+      "keyClue": "Suy luận (Inference)",
+      "explanationVi": "Đoạn 4 mô tả `\"reverse mentoring\"` ghép đôi lãnh đạo cấp cao với chuyên viên trẻ để trao đổi kỹ năng trên tinh thần bình đẳng (`on equal footing`) → suy ra các chương trình chia sẻ kỹ năng lẫn nhau hiệu quả nhất khi cả nhân viên kỳ cựu lẫn nhân viên trẻ đều được trân trọng như những người đóng góp giá trị → **C**.",
+      "topicNameVi": "Đọc hiểu suy luận, Ý chính & Chèn câu [I–IV]",
+      "microRuleFormulaVi": "Chèn câu [I–IV]: Xét đại từ quy chiếu (This/They/Such) + mạch chuyển ý trước & sau vị trí chèn",
+      "commonTrapWarningVi": "Suy diễn vượt quá thông tin bài đọc hoặc chọn ý quá hẹp (chỉ đúng cho 1 đoạn) làm ý chính cả bài.",
+      "calibratedBand": 8.47,
+      "sentenceXray": {
+        "leftBadge": "",
+        "leftAnchor": "Đoạn 4 · Suy luận logic từ dữ kiện bài đọc",
+        "blankSlot": "Mutual skill-sharing programs like reverse mentoring work best when both senior and junior colleagues are treated as valuable contributors.",
+        "rightAnchor": "Đáp án (C)",
+        "rightBadge": "",
+        "requiredRole": "Suy luận (Inference)"
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Đề thi thử TN THPT Tiếng Anh Độc quyền GrammarPro 2027 – Đề số 10 (Chuẩn 7.5–8.5) có cấu trúc gồm những phần nào?",
+      "answer": "Đề gồm 40 câu / 50 phút theo đúng ma trận GDPT 2018: Đọc điền Quảng cáo (6 câu), Tờ rơi (6 câu), Sắp xếp đoạn hội thoại/văn bản (5 câu), Đọc điền mệnh đề (5 câu) và 2 bài Đọc hiểu (18 câu)."
+    },
+    {
+      "question": "Đề thi này phù hợp với học sinh mục tiêu bao nhiêu điểm?",
+      "answer": "Đề được cân chỉnh độ khó IRT thực tế ở ngưỡng Chuẩn Bộ 7.5–8.5/10, giúp học sinh nắm chắc 7.0 điểm nền tảng và rèn phản xạ xử lý nhóm câu phân loại 8.5–9.5+ (Điền câu [I]–[IV], Paraphrase & Suy luận)."
+    },
+    {
+      "question": "Làm sao xem bảng đáp án 40 câu và lời giải chi tiết từng bẫy?",
+      "answer": "Bạn có thể bấm vào trang Bảng đáp án của đề để tra nhanh 40 câu kèm 8 câu bẫy khó nhất, hoặc vào Phòng thi bấm giờ 50 phút trên GrammarPro để chấm điểm tự động và mở giải thích X-Ray 5 tầng."
+    }
+  ],
+  "relatedGrammarLessons": [
+    {
+      "code": "SENT_CLASSIFICATION_KINDS",
+      "slug": "phan-loai-cau-va-cac-loai-cau",
+      "titleVi": "Phân loại câu và Các loại câu",
+      "questionCountInExam": 18
+    },
+    {
+      "code": "STYLE_PATTERNS",
+      "slug": "cac-cach-dien-dat-cau-van",
+      "titleVi": "Các cách diễn đạt câu văn",
+      "questionCountInExam": 9
+    },
+    {
+      "code": "WORD_IDIOMS",
+      "slug": "thanh-ngu",
+      "titleVi": "Thành ngữ",
+      "questionCountInExam": 3
+    },
+    {
+      "code": "CLAUSE_RELATIVE",
+      "slug": "menh-de-quan-he",
+      "titleVi": "Mệnh đề quan hệ",
+      "questionCountInExam": 2
+    }
+  ],
+  "relatedVocabWords": [
+    {
+      "slug": "durable",
+      "word": "durable",
+      "meaningVi": "bền bỉ, lâu hỏng"
+    },
+    {
+      "slug": "hospitality",
+      "word": "hospitality",
+      "meaningVi": "lòng hiếu khách, ngành công nghiệp khách sạn - nhà hàng"
+    },
+    {
+      "slug": "departure",
+      "word": "departure",
+      "meaningVi": "sự khởi hành, giờ khởi hành; sự khác biệt/rời bỏ"
+    }
+  ],
+  "relatedDrills": [
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "drillId": "collocation-phrasal"
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "drillId": "clause-insertion"
+    }
+  ],
+  "honestLastmod": "2026-12-11",
+  "contentSha256": "eb50e6cbf359df2f99b59e89c5f140b5"
+}
