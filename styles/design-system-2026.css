@@ -795,8 +795,13 @@ h1, h2, h3, h4, h5, h6 {
     right: 0;
     height: calc(60px + env(safe-area-inset-bottom, 0px));
     box-sizing: border-box;
-    overflow: hidden;
-    z-index: 90;
+    overflow: visible;
+    z-index: 500;
+    isolation: isolate;
+    transform: translate3d(0, 0, 0);
+    -webkit-transform: translate3d(0, 0, 0);
+    pointer-events: auto;
+    touch-action: manipulation;
     display: flex;
     align-items: stretch;
     justify-content: space-between;
@@ -804,7 +809,7 @@ h1, h2, h3, h4, h5, h6 {
     backdrop-filter: blur(14px);
     -webkit-backdrop-filter: blur(14px);
     border-top: 1px solid var(--ds-card-border);
-    padding: 4px 2px env(safe-area-inset-bottom, 0px);
+    padding: 4px 4px env(safe-area-inset-bottom, 0px);
   }
   .ge-mobile-nav-item {
     flex: 1 1 0;
@@ -815,13 +820,20 @@ h1, h2, h3, h4, h5, h6 {
     gap: 2px;
     min-height: 44px;
     min-width: 0 !important;
-    font-size: 0.62rem;
-    font-weight: 600;
+    font-size: 0.65rem;
+    font-weight: 700;
     color: var(--ds-text-muted);
     background: transparent;
     border: none;
     cursor: pointer;
-    padding: 2px 1px;
+    padding: 2px 2px;
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+    user-select: none;
+    pointer-events: auto;
+  }
+  .ge-mobile-nav-item > * {
+    pointer-events: none;
   }
   .ge-mobile-nav-item span {
     max-width: 100%;

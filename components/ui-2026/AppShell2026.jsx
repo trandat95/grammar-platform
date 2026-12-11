@@ -119,6 +119,11 @@ export default function AppShell2026({
     }
     if (onSelectView) {
       onSelectView(hubId);
+    } else {
+      const target = hubId === "dashboard" ? "/" : `/?view=${encodeURIComponent(hubId)}`;
+      if (router.asPath !== target) {
+        router.push(target);
+      }
     }
   };
 
@@ -153,6 +158,7 @@ export default function AppShell2026({
   };
 
   return (
+    <>
     <div
       className={`ge-app-root ${isLight ? "theme-light" : "theme-dark"}`}
       data-theme={isLight ? "light" : "dark"}
@@ -820,44 +826,6 @@ export default function AppShell2026({
         </div>
       </footer>
 
-      {/* 5. Mobile Bottom Navigation Bar (6 Cognitive Hubs, Touch Target >= 44x44px) */}
-      <nav className="ge-mobile-bottom-nav" aria-label="Điều hướng di động" data-no-dict="true">
-        {HUB_ITEMS.filter((hub) => hub.id !== "gamification").map((hub) => {
-          const isActive =
-            activeView === hub.id || (hub.subViews && hub.subViews.includes(activeView));
-          return (
-            <button
-              key={hub.id}
-              type="button"
-              className={`ge-mobile-nav-item ds-focusable ${isActive ? "is-active" : ""}`}
-              aria-current={isActive ? "page" : undefined}
-              onClick={() => handleSelectHub(hub.id)}
-              style={{ position: "relative" }}
-            >
-              <KitIcon name={hub.icon} size={19} />
-              <span>{hub.mobileLabel}</span>
-              {hub.id === "quiz" && effectiveSavedMistakes > 0 && (
-                <span
-                  style={{
-                    position: "absolute",
-                    top: "4px",
-                    right: "18%",
-                    backgroundColor: "var(--ds-btn-danger)",
-                    color: "var(--ds-text-on-accent)",
-                    fontSize: "0.6rem",
-                    fontWeight: 800,
-                    padding: "1px 4px",
-                    borderRadius: "999px",
-                  }}
-                >
-                  {effectiveSavedMistakes}
-                </span>
-              )}
-            </button>
-          );
-        })}
-      </nav>
-
       {dictToastMsg && (
         <div
           role="status"
@@ -902,5 +870,52 @@ export default function AppShell2026({
         />
       )}
     </div>
+
+    {/* 5. Mobile Bottom Navigation Bar — rendered outside .ge-app-root (overflow-x: clip) so iOS Safari fixed-layer touch hit-testing always works! (6 clean hubs, Game removed) */}
+    <nav
+      className={`ge-mobile-bottom-nav ${isLight ? "theme-light" : "theme-dark"}`}
+      data-theme={isLight ? "light" : "dark"}
+      aria-label="Điều hướng di động"
+      data-no-dict="true"
+    >
+      {HUB_ITEMS.filter((hub) => hub.id !== "gamification" && hub.id !== "game").map((hub) => {
+        const isActive =
+          activeView === hub.id || (hub.subViews && hub.subViews.includes(activeView));
+        return (
+          <button
+            key={hub.id}
+            type="button"
+            className={`ge-mobile-nav-item ds-focusable ${isActive ? "is-active" : ""}`}
+            aria-current={isActive ? "page" : undefined}
+            onClick={(e) => {
+              e.stopPropagation();
+              handleSelectHub(hub.id);
+            }}
+            style={{ position: "relative" }}
+          >
+            <KitIcon name={hub.icon} size={19} />
+            <span>{hub.mobileLabel}</span>
+            {hub.id === "quiz" && effectiveSavedMistakes > 0 && (
+              <span
+                style={{
+                  position: "absolute",
+                  top: "4px",
+                  right: "18%",
+                  backgroundColor: "var(--ds-btn-danger)",
+                  color: "var(--ds-text-on-accent)",
+                  fontSize: "0.6rem",
+                  fontWeight: 800,
+                  padding: "1px 4px",
+                  borderRadius: "999px",
+                }}
+              >
+                {effectiveSavedMistakes}
+              </span>
+            )}
+          </button>
+        );
+      })}
+    </nav>
+    </>
   );
 }
