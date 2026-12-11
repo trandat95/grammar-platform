@@ -15,19 +15,37 @@ import { supabaseServer } from "../lib/supabase/server";
  * - Zero Supabase queries for crawlers (24h Vercel Edge Cache).
  */
 
+const MIN_HONEST_LASTMOD = "2025-01-01";
+
 function getFileLastmod(relPath, fallbackDate) {
   try {
     const full = path.join(process.cwd(), relPath);
     if (fs.existsSync(full)) {
-      return fs.statSync(full).mtime.toISOString().slice(0, 10);
+      const mtimeDate = fs.statSync(full).mtime.toISOString().slice(0, 10);
+      // Vercel Serverless bundles freeze packaged file mtime to 2018-10-20;
+      // ignore synthetic pre-2025 timestamps so Googlebot only sees honest dates.
+      if (mtimeDate >= MIN_HONEST_LASTMOD) {
+        return mtimeDate;
+      }
     }
   } catch {}
   return fallbackDate;
 }
 
+function getLatestDate(dates, fallbackDate) {
+  let latest = fallbackDate;
+  for (const d of dates) {
+    const norm = String(d || "").slice(0, 10);
+    if (/^\d{4}-\d{2}-\d{2}$/.test(norm) && norm >= MIN_HONEST_LASTMOD && norm > latest) {
+      latest = norm;
+    }
+  }
+  return latest;
+}
+
 const CLUSTER_LASTMOD = {
   core: "2026-12-08",
-  grammar: getFileLastmod("data/ui/preview_data.json", "2026-12-02"),
+  grammar: getFileLastmod("data/ui/preview_data.json", "2026-12-03"),
   vocab: getFileLastmod("data/seo/vocab_xray_enrichment.json", "2026-12-08"),
   confusable: getFileLastmod("data/seo/confusable_pairs.json", "2026-12-08"),
   exam: getFileLastmod("lib/seo/exam-loader.js", "2026-12-08"),
@@ -130,8 +148,12 @@ export async function getServerSideProps({ res }) {
   ];
 
   const blogPosts = await getAllBlogPostsWithDynamic();
+  const blogHubLastmod = getLatestDate(
+    blogPosts.map((post) => post.updatedAt || post.publishedAt),
+    CLUSTER_LASTMOD.blog
+  );
   const blogRoutes = [
-    { path: "/bai-viet", changefreq: "weekly", priority: "0.8", lastmod: CLUSTER_LASTMOD.blog },
+    { path: "/bai-viet", changefreq: "weekly", priority: "0.8", lastmod: blogHubLastmod },
     ...blogPosts.map((post) => ({
       path: `/bai-viet/${post.slug}`,
       changefreq: "monthly",
@@ -151,8 +173,12 @@ export async function getServerSideProps({ res }) {
   ];
 
   const confusablePairs = typeof getAllConfusablePairs === "function" ? getAllConfusablePairs() : [];
+  const confusableHubLastmod = getLatestDate(
+    confusablePairs.map((pair) => pair.updatedAt),
+    CLUSTER_LASTMOD.confusable
+  );
   const confusableRoutes = [
-    { path: "/phan-biet", changefreq: "weekly", priority: "0.9", lastmod: CLUSTER_LASTMOD.confusable },
+    { path: "/phan-biet", changefreq: "weekly", priority: "0.9", lastmod: confusableHubLastmod },
     ...confusablePairs.map((pair) => ({
       path: `/phan-biet/${pair.slug}`,
       changefreq: "monthly",

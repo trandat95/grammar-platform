@@ -48,7 +48,7 @@ const nextConfig = {
   },
   async redirects() {
     return [
-      { source: "/bang-gia", destination: "/?view=vip", permanent: false },
+      { source: "/bang-gia", destination: "/", permanent: true },
       { source: "/chinh-sach-thanh-toan", destination: "/dieu-khoan", permanent: true },
       { source: "/chinh-sach-hoan-tien", destination: "/dieu-khoan", permanent: true },
       { source: "/chinh-sach-cung-cap-dich-vu", destination: "/dieu-khoan", permanent: true },
