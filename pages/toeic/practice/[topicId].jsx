@@ -34,7 +34,21 @@ export default function TopicPracticePage() {
   const [isAiTutorOpen, setIsAiTutorOpen] = useState(false);
   const [aiTutorContext, setAiTutorContext] = useState({ question: null, selectedOption: null });
   const [srsToast, setSrsToast] = useState('');
+  const [sessionAnswers, setSessionAnswers] = useState({});
+  const [reloadBatchTick, setReloadBatchTick] = useState(0);
   const questionCardRef = useRef(null);
+
+  const sessionStorageKey = useMemo(
+    () => (topicId ? `gp_toeic_topic_drill_v1_${uid}_${topicId}` : ''),
+    [uid, topicId]
+  );
+
+  const clearCachedDrillSession = () => {
+    if (typeof window === 'undefined' || !sessionStorageKey) return;
+    try {
+      window.sessionStorage.removeItem(sessionStorageKey);
+    } catch {}
+  };
 
   const scrollToQuestionCard = () => {
     if (typeof window === 'undefined') return;
@@ -48,6 +62,47 @@ export default function TopicPracticePage() {
   useEffect(() => {
     if (!topicId || globalAuth.isLoading) return;
     let isMounted = true;
+
+    // 1. Restore active session on Back/Refresh so learner never loses the exact question being solved
+    if (typeof window !== 'undefined' && sessionStorageKey && reloadBatchTick === 0) {
+      try {
+        const raw = window.sessionStorage.getItem(sessionStorageKey);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          const ageMs = Date.now() - Number(parsed?.savedAt || 0);
+          if (
+            Array.isArray(parsed?.questions) &&
+            parsed.questions.length > 0 &&
+            ageMs >= 0 &&
+            ageMs < 6 * 60 * 60 * 1000
+          ) {
+            if (parsed.topicInfo) setTopicInfo(parsed.topicInfo);
+            if (Array.isArray(parsed.allTopics)) setAllTopics(parsed.allTopics);
+            setQuestions(parsed.questions);
+            setIsPreviewMode(Boolean(parsed.isPreviewMode));
+            setCurrentIndex(
+              Math.min(
+                Math.max(0, Number(parsed.currentIndex || 0)),
+                parsed.questions.length - 1
+              )
+            );
+            setCorrectCount(Number(parsed.correctCount || 0));
+            setIsCompleted(Boolean(parsed.isCompleted));
+            setSessionAnswers(
+              parsed.sessionAnswers && typeof parsed.sessionAnswers === 'object'
+                ? parsed.sessionAnswers
+                : {}
+            );
+            setErrorMsg(null);
+            setIsLoading(false);
+            return () => {
+              isMounted = false;
+            };
+          }
+        }
+      } catch {}
+    }
+
     setIsLoading(true);
     setErrorMsg(null);
     setIsCompleted(false);
@@ -72,6 +127,7 @@ export default function TopicPracticePage() {
           setIsPreviewMode(Boolean(data.isPreviewMode));
           setCurrentIndex(0);
           setCorrectCount(0);
+          setSessionAnswers({});
           setIsCompleted(false);
         } else if (data.locked || data.isVipRequired) {
           setQuestions([]);
@@ -88,7 +144,41 @@ export default function TopicPracticePage() {
       });
 
     return () => { isMounted = false; };
-  }, [topicId, globalAuth.isLoading, globalAuth.activeAuthToken]);
+  }, [topicId, globalAuth.isLoading, globalAuth.activeAuthToken, sessionStorageKey, reloadBatchTick]);
+
+  // Keep active question & answered state synced to sessionStorage
+  useEffect(() => {
+    if (typeof window === 'undefined' || !sessionStorageKey || isLoading || questions.length === 0) {
+      return;
+    }
+    try {
+      window.sessionStorage.setItem(
+        sessionStorageKey,
+        JSON.stringify({
+          topicInfo,
+          allTopics,
+          questions,
+          isPreviewMode,
+          currentIndex,
+          correctCount,
+          isCompleted,
+          sessionAnswers,
+          savedAt: Date.now(),
+        })
+      );
+    } catch {}
+  }, [
+    sessionStorageKey,
+    isLoading,
+    topicInfo,
+    allTopics,
+    questions,
+    isPreviewMode,
+    currentIndex,
+    correctCount,
+    isCompleted,
+    sessionAnswers,
+  ]);
 
   const currentQ = questions[currentIndex] || null;
   const isLockedForFree = !isLoading && questions.length === 0 && topicInfo && parseInt(topicInfo.target_score_band || 450, 10) >= 550 && !isVip;
@@ -179,6 +269,35 @@ export default function TopicPracticePage() {
                   <span className="ge-hide-mobile" style={{ whiteSpace: 'nowrap' }}>Band {topicInfo.target_score_band}+</span>
                   <span className="ge-hide-mobile">•</span>
                   <span className="ge-hide-mobile" style={{ whiteSpace: 'nowrap' }}>Trọng số {topicInfo.weight_in_toeic}%</span>
+                  {questions.length > 0 && !isLoading && (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        clearCachedDrillSession();
+                        setSessionAnswers({});
+                        setCurrentIndex(0);
+                        setCorrectCount(0);
+                        setIsCompleted(false);
+                        setSessionNonce((n) => n + 1);
+                        setReloadBatchTick((t) => t + 1);
+                      }}
+                      style={{
+                        marginLeft: '0.25rem',
+                        padding: '0.18rem 0.55rem',
+                        borderRadius: '999px',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-text-secondary)',
+                        fontSize: '0.73rem',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                        whiteSpace: 'nowrap',
+                      }}
+                      title="Đổi bộ 15 câu luyện mới"
+                    >
+                      ↻ Bộ câu mới
+                    </button>
+                  )}
                 </div>
               )}
             </div>
@@ -411,11 +530,28 @@ export default function TopicPracticePage() {
                           setIsCompleted(false);
                           setCurrentIndex(0);
                           setCorrectCount(0);
+                          setSessionAnswers({});
                           setSessionNonce((n) => n + 1);
                           scrollToQuestionCard();
                         }}
                       >
                         Làm lại bài này
+                      </button>
+                      <button
+                        type="button"
+                        className="toeic-btn toeic-btn-outline"
+                        onClick={() => {
+                          clearCachedDrillSession();
+                          setSessionAnswers({});
+                          setIsCompleted(false);
+                          setCurrentIndex(0);
+                          setCorrectCount(0);
+                          setSessionNonce((n) => n + 1);
+                          setReloadBatchTick((t) => t + 1);
+                          scrollToQuestionCard();
+                        }}
+                      >
+                        Đổi 15 câu mới
                       </button>
                       <Link
                         href="/toeic/practice"
@@ -512,19 +648,29 @@ export default function TopicPracticePage() {
                           <KitIcon name="check-circle" size={15} />
                           <span>{srsToast}</span>
                         </span>
-                        <Link
+                        <a
                           href="/toeic/mistakes-srs?tab=due"
+                          target="_blank"
+                          rel="noopener noreferrer"
                           style={{ color: 'var(--ds-accent)', fontWeight: 800, textDecoration: 'underline' }}
                         >
-                          Ôn ngay &rarr;
-                        </Link>
+                          Mở Sổ từ ↗
+                        </a>
                       </div>
                     )}
                     <SentenceXRayCard
                       key={`${currentQ.id}-${sessionNonce}`}
                       question={currentQ}
+                      initialSelectedOption={sessionAnswers[currentQ.id]?.selectedOption || null}
                       onAnswerSubmit={async ({ isCorrect, selectedOption }) => {
-                        if (isCorrect) setCorrectCount(prev => prev + 1);
+                        setSessionAnswers((prev) => {
+                          if (prev[currentQ.id]) return prev;
+                          if (isCorrect) setCorrectCount((c) => c + 1);
+                          return {
+                            ...prev,
+                            [currentQ.id]: { selectedOption, isCorrect, timestamp: Date.now() },
+                          };
+                        });
                         if (typeof window !== 'undefined') {
                           try {
                             const stored = JSON.parse(localStorage.getItem(`toeic_responses_${uid}`) || '{}');
@@ -548,7 +694,7 @@ export default function TopicPracticePage() {
                               sourceContext: 'MISTAKE_AUTO_QUEUE',
                             });
                             if (res?.queued?.length > 0) {
-                              setSrsToast(`Đã tự động đưa ${res.queued.length} thẻ Flashcard từ câu sai vào lịch ôn FSRS-4.5!`);
+                              setSrsToast(`Đã tự động lưu ${res.queued.length} từ quan trọng từ câu sai vào Sổ từ vựng!`);
                               setTimeout(() => setSrsToast(''), 4000);
                             }
                           }
@@ -570,8 +716,8 @@ export default function TopicPracticePage() {
                         }
                         setSrsToast(
                           res?.queued?.length > 0
-                            ? `Đã lưu "${word}" vào Sổ Tay Flashcard FSRS-4.5!`
-                            : `Đã ghi nhận "${word}" — mở Sổ Tay Flashcard để ôn tập.`
+                            ? `Đã lưu "${word}" vào Sổ từ vựng!`
+                            : `Đã có "${word}" trong Sổ từ vựng của bạn.`
                         );
                         setTimeout(() => setSrsToast(''), 3500);
                       }}

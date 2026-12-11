@@ -23,6 +23,30 @@ export const XRAY_STATES = {
   TWIN_REMEDIATION: 'STATE_TWIN_REMEDIATION'
 };
 
+function shortenPosTag(rawPos) {
+  const s = String(rawPos || '').trim().toLowerCase();
+  if (!s) return '';
+  if (s === 'adjective' || s === 'adj.') return 'adj';
+  if (s === 'adverb' || s === 'adv.') return 'adv';
+  if (s === 'noun' || s === 'n.') return 'n';
+  if (s === 'verb' || s === 'v.') return 'v';
+  if (s === 'preposition' || s === 'prep.') return 'prep';
+  if (s === 'conjunction' || s === 'conj.') return 'conj';
+  if (s === 'pronoun' || s === 'pron.') return 'pron';
+  return String(rawPos).trim().replace(/\.$/, '');
+}
+
+function speakWordUs(text) {
+  if (typeof window === 'undefined' || !text || !window.speechSynthesis) return;
+  try {
+    window.speechSynthesis.cancel();
+    const utter = new SpeechSynthesisUtterance(String(text));
+    utter.lang = 'en-US';
+    utter.rate = 0.94;
+    window.speechSynthesis.speak(utter);
+  } catch {}
+}
+
 function shortenPosRole(posOrRole) {
   if (!posOrRole) return 'N/A';
   const s = String(posOrRole).trim();
@@ -420,10 +444,105 @@ export default function SentenceXRayCard({
   );
   const [isLoadingTranslation, setIsLoadingTranslation] = useState(false);
   const [showFullAnalysis, setShowFullAnalysis] = useState(Boolean(forceReview));
+  const [showQuickQuestPanel, setShowQuickQuestPanel] = useState(false);
+  const [previewVocabKey, setPreviewVocabKey] = useState(null);
 
   const aiAnalysis = question.ai_analysis || {};
   const xray = aiAnalysis.sentence_xray || null;
   const recommendedTime = question.recommended_time_sec || 12;
+
+  // Unified, deduplicated vocabulary & collocation items (eliminates duplicate boxes & +SRS/+FSRS confusion)
+  const unifiedVocabItems = useMemo(() => {
+    const map = new Map();
+
+    // 1. Seed from linked_vocabulary (concise context-specific POS & meaning)
+    for (const voc of aiAnalysis.linked_vocabulary || []) {
+      const rawWord = typeof voc === 'string' ? voc : voc?.word;
+      const cleanWord = String(rawWord || '').trim();
+      if (!cleanWord) continue;
+      const normKey = cleanWord.toLowerCase();
+      map.set(normKey, {
+        normKey,
+        word: cleanWord,
+        pos: shortenPosTag(voc?.pos || ''),
+        ipaUs: voc?.ipa_us || voc?.ipa || '',
+        shortMeaningVi: voc?.meaning_vi || '',
+        fullMeaningVi: voc?.meaning_vi || '',
+        collocation: '',
+        exampleEn: '',
+        exampleVi: '',
+        flashcardId: null,
+        flashcardCode: null,
+        kind: 'VOCABULARY',
+        autoQueuedOnWrong: true,
+      });
+    }
+
+    // 2. Merge rich TOEIC Flashcard metadata into matching words (or append new ones)
+    for (const fc of question.matched_flashcards || []) {
+      const cleanWord = String(fc?.word || '').trim();
+      if (!cleanWord) continue;
+      const normKey = cleanWord.toLowerCase();
+      const existing = map.get(normKey);
+      const fcPos = shortenPosTag(fc.part_of_speech || '');
+      if (existing) {
+        map.set(normKey, {
+          ...existing,
+          pos: fcPos || existing.pos,
+          ipaUs: fc.ipa_us || existing.ipaUs,
+          shortMeaningVi: existing.shortMeaningVi || fc.meaning_vi || '',
+          fullMeaningVi: fc.meaning_vi || existing.fullMeaningVi || '',
+          collocation: fc.collocation || existing.collocation,
+          exampleEn: fc.example_en || existing.exampleEn,
+          exampleVi: fc.example_vi || existing.exampleVi,
+          flashcardId: fc.id || existing.flashcardId,
+          flashcardCode: fc.code || existing.flashcardCode,
+          autoQueuedOnWrong: true,
+        });
+      } else {
+        map.set(normKey, {
+          normKey,
+          word: cleanWord,
+          pos: fcPos,
+          ipaUs: fc.ipa_us || '',
+          shortMeaningVi: fc.meaning_vi || '',
+          fullMeaningVi: fc.meaning_vi || '',
+          collocation: fc.collocation || '',
+          exampleEn: fc.example_en || '',
+          exampleVi: fc.example_vi || '',
+          flashcardId: fc.id || null,
+          flashcardCode: fc.code || null,
+          kind: 'FLASHCARD',
+          autoQueuedOnWrong: true,
+        });
+      }
+    }
+
+    // 3. Append distinct collocation_highlights that aren't already covered above
+    for (const col of aiAnalysis.collocation_highlights || []) {
+      const cleanCol = String(col || '').trim();
+      if (!cleanCol) continue;
+      const normKey = cleanCol.toLowerCase();
+      if (map.has(normKey)) continue;
+      map.set(normKey, {
+        normKey,
+        word: cleanCol,
+        pos: 'cụm từ',
+        ipaUs: '',
+        shortMeaningVi: '',
+        fullMeaningVi: '',
+        collocation: cleanCol,
+        exampleEn: '',
+        exampleVi: '',
+        flashcardId: null,
+        flashcardCode: null,
+        kind: 'COLLOCATION',
+        autoQueuedOnWrong: false,
+      });
+    }
+
+    return Array.from(map.values());
+  }, [question.id, question.matched_flashcards, aiAnalysis.linked_vocabulary, aiAnalysis.collocation_highlights]);
 
   // Reset / sync state when question or review mode changes
   useEffect(() => {
@@ -436,6 +555,8 @@ export default function SentenceXRayCard({
       setState(XRAY_STATES.SOLVING);
     }
     setShowFullAnalysis(Boolean(forceReview));
+    setShowQuickQuestPanel(false);
+    setPreviewVocabKey(null);
     setActiveTab('breakdown');
     setTimeSpentSec(0);
     setUsedHint(false);
@@ -455,8 +576,11 @@ export default function SentenceXRayCard({
     if (initialSelectedOption !== undefined) {
       setSelectedOption(initialSelectedOption || null);
       setInspectedOption(initialSelectedOption || null);
+      if (examMode === 'practice' && initialSelectedOption) {
+        setState(XRAY_STATES.SUBMITTED);
+      }
     }
-  }, [initialSelectedOption]);
+  }, [initialSelectedOption, examMode]);
 
   // Pacing Timer in SOLVING state
   useEffect(() => {
@@ -1277,15 +1401,10 @@ export default function SentenceXRayCard({
               <span>{showFullAnalysis ? 'Thu gọn phân tích' : 'Phân tích X-Ray'}</span>
             </button>
 
-                      {!isCorrect && (
-            <a
-              href={
-                resolveToeicToGrammarQuest({
-                  topicId: question.primary_grammar_topic_id || aiAnalysis.primary_topic_id,
-                  errorCode: inspectedFeedback?.error_pattern_code || null,
-                  topicNameVi: aiAnalysis.primary_topic_name_vi || '',
-                }).questHref
-              }
+          {!isCorrect && (
+            <button
+              type="button"
+              onClick={() => setShowQuickQuestPanel((prev) => !prev)}
               className="toeic-btn toeic-btn-sm"
               style={{
                 display: 'inline-flex',
@@ -1294,17 +1413,18 @@ export default function SentenceXRayCard({
                 padding: '0.42rem 0.75rem',
                 borderRadius: '0.55rem',
                 border: '1.5px solid var(--ds-warning)',
-                backgroundColor: 'var(--ds-card)',
+                backgroundColor: showQuickQuestPanel ? 'var(--ds-warning-bg)' : 'var(--ds-card)',
                 color: 'var(--ds-warning)',
                 fontSize: '0.76rem',
                 fontWeight: 800,
-                textDecoration: 'none',
+                cursor: 'pointer',
                 whiteSpace: 'nowrap',
               }}
+              title="Xem nhanh quy tắc cốt lõi ngay tại đây mà không rời khỏi câu đang làm"
             >
               <KitIcon name="bolt" size={13} />
-              <span>Vá lỗ hổng bằng Quest 3p →</span>
-            </a>
+              <span>{showQuickQuestPanel ? 'Đóng ôn nhanh 3p' : 'Ôn nhanh 3p'}</span>
+            </button>
           )}
 
           {onNextQuestion && (
@@ -1329,6 +1449,144 @@ export default function SentenceXRayCard({
           </div>
         </div>
       )}
+
+      {/* 5.5. INLINE 3-MINUTE QUICK REVIEW DRAWER (Zero Tab Hijacking — Stays right on current question!) */}
+      {isSubmitted && !isCorrect && showQuickQuestPanel && (() => {
+        const resolvedQuest = resolveToeicToGrammarQuest({
+          topicId: question.primary_grammar_topic_id || aiAnalysis.primary_topic_id,
+          errorCode: inspectedFeedback?.error_pattern_code || null,
+          topicNameVi: aiAnalysis.primary_topic_name_vi || '',
+        });
+        const currentReturnPath =
+          typeof window !== 'undefined'
+            ? `${window.location.pathname}${window.location.search || ''}`
+            : '';
+        const questNewTabHref =
+          currentReturnPath &&
+          (currentReturnPath.startsWith('/toeic/') || currentReturnPath.startsWith('/thpt/'))
+            ? `${resolvedQuest.questHref}&returnTo=${encodeURIComponent(currentReturnPath)}`
+            : resolvedQuest.questHref;
+
+        return (
+          <div
+            style={{
+              marginBottom: '1.1rem',
+              padding: '1rem 1.1rem',
+              borderRadius: '0.85rem',
+              border: '1.5px solid var(--ds-warning)',
+              backgroundColor: 'var(--ds-bg-elevated)',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '0.65rem',
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', flexWrap: 'wrap' }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', fontSize: '0.82rem', fontWeight: 800, color: 'var(--ds-warning)' }}>
+                <KitIcon name="bolt" size={15} />
+                <span>Ôn Nhanh 3 Phút Tại Chỗ • Chương {resolvedQuest.chapterNumber}: {resolvedQuest.grammarTitleVi}</span>
+              </div>
+              <button
+                type="button"
+                onClick={() => setShowQuickQuestPanel(false)}
+                style={{
+                  border: 'none',
+                  background: 'transparent',
+                  color: 'var(--ds-text-muted)',
+                  fontSize: '0.76rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                Thu gọn ✕
+              </button>
+            </div>
+
+            <div
+              style={{
+                padding: '0.7rem 0.85rem',
+                borderRadius: '0.65rem',
+                backgroundColor: 'var(--ds-card)',
+                border: '1px solid var(--ds-border)',
+                fontSize: '0.83rem',
+                lineHeight: 1.55,
+                color: 'var(--ds-text)',
+              }}
+            >
+              <div>
+                <strong style={{ color: 'var(--ds-accent)' }}>Quy tắc chốt đáp án 10s:</strong>{' '}
+                {resolvedQuest.quickRuleVi}
+              </div>
+              {aiAnalysis.micro_rule_formula_vi && (
+                <div style={{ marginTop: '0.35rem' }}>
+                  <strong style={{ color: 'var(--ds-success)' }}>Công thức câu này:</strong>{' '}
+                  <span>{aiAnalysis.micro_rule_formula_vi}</span>
+                </div>
+              )}
+              {aiAnalysis.common_trap_warning_vi && (
+                <div style={{ marginTop: '0.35rem', color: 'var(--ds-text-secondary)' }}>
+                  <strong style={{ color: 'var(--ds-danger)' }}>Bẫy cần tránh:</strong>{' '}
+                  {aiAnalysis.common_trap_warning_vi}
+                </div>
+              )}
+            </div>
+
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.55rem' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setShowQuickQuestPanel(false);
+                    setShowFullAnalysis(true);
+                    handleOpenTwinRemediation();
+                  }}
+                  className="toeic-btn toeic-btn-primary"
+                  style={{
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.35rem',
+                    padding: '0.4rem 0.8rem',
+                    fontSize: '0.77rem',
+                    fontWeight: 800,
+                  }}
+                >
+                  <KitIcon name="target" size={13} />
+                  <span>Làm ngay Câu Sinh Đôi gỡ điểm tại đây</span>
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setShowQuickQuestPanel(false)}
+                  className="toeic-btn toeic-btn-secondary"
+                  style={{
+                    padding: '0.4rem 0.75rem',
+                    fontSize: '0.76rem',
+                    fontWeight: 700,
+                  }}
+                >
+                  Đã hiểu, làm tiếp
+                </button>
+              </div>
+
+              <a
+                href={questNewTabHref}
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.3rem',
+                  fontSize: '0.76rem',
+                  fontWeight: 800,
+                  color: 'var(--ds-accent)',
+                  textDecoration: 'underline',
+                }}
+                title="Mở bài Quest 3 phút ở tab mới để giữ nguyên câu bạn đang luyện tập"
+              >
+                <span>Mở bài Quest 3 phút đầy đủ (Tab mới ↗)</span>
+              </a>
+            </div>
+          </div>
+        );
+      })()}
 
       {/* 6. POST-SUBMISSION 4-STATE PEDAGOGICAL WORKSPACE (Expanded only when user clicks "Phân tích X-Ray") */}
       {isSubmitted && showFullAnalysis && (
@@ -1516,203 +1774,346 @@ export default function SentenceXRayCard({
                 </div>
               )}
 
-              {/* MX2.3: UNLOCK COLLOCATION HIGHLIGHTS & LINKED VOCABULARY STRIP (+1-Click SRS Save) */}
-              {(aiAnalysis.collocation_highlights?.length > 0 || aiAnalysis.linked_vocabulary?.length > 0) && (
-                <div style={{ padding: '0.9rem 1rem', borderRadius: '0.75rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
-                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)' }}>
-                    <KitIcon name="bulb" size={14} />
-                    <span>Cụm Từ Thương Mại Ăn Điểm (Collocations) &amp; Từ Vựng Học Thuật:</span>
-                  </div>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                    {(aiAnalysis.collocation_highlights || []).map((col, cIdx) => {
-                      const colKey = `col_${cIdx}_${col}`;
-                      return (
-                        <div
-                          key={colKey}
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '0.45rem',
-                            padding: '0.35rem 0.65rem',
-                            borderRadius: '0.5rem',
-                            backgroundColor: 'var(--ds-card)',
-                            border: '1px solid var(--ds-border)',
-                            fontSize: '0.8rem'
-                          }}
-                        >
-                          <span style={{ fontWeight: 700, color: 'var(--ds-text)' }}>{col}</span>
-                          {onSaveToSrs && (
-                            <button
-                              type="button"
-                              disabled={!!srsSavedWords[colKey]}
-                              onClick={() => {
-                                setSrsSavedWords(prev => ({ ...prev, [colKey]: true }));
-                                onSaveToSrs({ type: 'COLLOCATION', word: col, data: { collocation: col, questionId: question.id } });
-                              }}
-                              style={{
-                                border: 'none',
-                                background: 'var(--ds-accent-bg)',
-                                color: 'var(--ds-accent)',
-                                borderRadius: '0.3rem',
-                                padding: '0.12rem 0.4rem',
-                                fontSize: '0.7rem',
-                                fontWeight: 800,
-                                cursor: 'pointer'
-                              }}
-                            >
-                              {srsSavedWords[colKey] ? '✓ Đã lưu' : '+ SRS'}
-                            </button>
-                          )}
-                        </div>
-                      );
-                    })}
-                    {(aiAnalysis.linked_vocabulary || []).map((voc, vIdx) => {
-                      const vocKey = `voc_${vIdx}_${voc.word}`;
-                      return (
-                        <div
-                          key={vocKey}
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '0.45rem',
-                            padding: '0.35rem 0.65rem',
-                            borderRadius: '0.5rem',
-                            backgroundColor: 'var(--ds-card)',
-                            border: '1px solid var(--ds-border)',
-                            fontSize: '0.8rem'
-                          }}
-                        >
-                          <span>
-                            <strong style={{ color: 'var(--ds-text)' }}>{voc.word}</strong>{' '}
-                            <span style={{ color: 'var(--ds-text-muted)' }}>({voc.pos})</span>: {voc.meaning_vi}
-                          </span>
-                          {onSaveToSrs && (
-                            <button
-                              type="button"
-                              disabled={!!srsSavedWords[vocKey]}
-                              onClick={() => {
-                                setSrsSavedWords(prev => ({ ...prev, [vocKey]: true }));
-                                onSaveToSrs({ type: 'VOCABULARY', word: voc.word, data: voc });
-                              }}
-                              style={{
-                                border: 'none',
-                                background: 'var(--ds-accent-bg)',
-                                color: 'var(--ds-accent)',
-                                borderRadius: '0.3rem',
-                                padding: '0.12rem 0.4rem',
-                                fontSize: '0.7rem',
-                                fontWeight: 800,
-                                cursor: 'pointer'
-                              }}
-                            >
-                              {srsSavedWords[vocKey] ? '✓ Đã lưu' : '+ SRS'}
-                            </button>
-                          )}
-                        </div>
-                      );
-                    })}
-                  </div>
-                </div>
-              )}
+              {/* UNIFIED VOCABULARY & COLLOCATIONS BOX (Single deduplicated source, crystal-clear "+ Lưu từ" / "✓ Đã lưu", inline preview) */}
+              {unifiedVocabItems.length > 0 && (() => {
+                const isItemAutoSaved = (item) =>
+                  Boolean(
+                    onSaveToSrs &&
+                      examMode === 'practice' &&
+                      isSubmitted &&
+                      !isCorrect &&
+                      item.autoQueuedOnWrong
+                  );
+                const isItemSaved = (item) =>
+                  Boolean(srsSavedWords[item.normKey]) || isItemAutoSaved(item);
+                const unsavedItems = unifiedVocabItems.filter((it) => !isItemSaved(it));
+                const previewItem =
+                  unifiedVocabItems.find((it) => it.normKey === previewVocabKey) || null;
 
-              {/* Step 4 Cross-Link: Matched New TOEIC 1,000 Flashcards */}
-              {Array.isArray(question.matched_flashcards) && question.matched_flashcards.length > 0 && (
-                <div
-                  style={{
-                    padding: '0.9rem 1rem',
-                    borderRadius: '0.75rem',
-                    border: '1px solid var(--ds-accent-border)',
-                    backgroundColor: 'var(--ds-accent-bg)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '0.6rem',
-                  }}
-                >
-                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.4rem' }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontSize: '0.78rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--ds-accent)' }}>
-                      <KitIcon name="books" size={14} />
-                      <span>
-                        Thẻ Flashcard 1.919 TOEIC Liên Kết
-                        {isSubmitted && !isCorrect ? ' (Đã gợi ý vào hàng đợi FSRS)' : ''}
-                      </span>
-                    </div>
-                    <a
-                      href="/toeic/mistakes-srs?tab=due"
-                      style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'underline' }}
+                const handleSaveItem = (item) => {
+                  if (!onSaveToSrs || isItemSaved(item)) return;
+                  setSrsSavedWords((prev) => ({ ...prev, [item.normKey]: true }));
+                  onSaveToSrs({
+                    type: item.flashcardId ? 'FLASHCARD' : item.kind,
+                    word: item.word,
+                    data: {
+                      flashcardId: item.flashcardId || undefined,
+                      code: item.flashcardCode || undefined,
+                      pos: item.pos,
+                      meaning_vi: item.fullMeaningVi || item.shortMeaningVi,
+                      collocation: item.collocation || undefined,
+                      questionId: question.id,
+                    },
+                  });
+                };
+
+                return (
+                  <div
+                    style={{
+                      padding: '0.95rem 1.05rem',
+                      borderRadius: '0.75rem',
+                      border: '1px solid var(--ds-accent-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      display: 'flex',
+                      flexDirection: 'column',
+                      gap: '0.65rem',
+                    }}
+                  >
+                    <div
+                      style={{
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'space-between',
+                        flexWrap: 'wrap',
+                        gap: '0.45rem',
+                      }}
                     >
-                      Mở Sổ Tay FSRS &rarr;
-                    </a>
-                  </div>
-
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                    {question.matched_flashcards.map((fc) => {
-                      const fcKey = `fc_${fc.id}`;
-                      const isSaved = Boolean(srsSavedWords[fcKey]) || (isSubmitted && !isCorrect);
-                      return (
-                        <div
-                          key={fcKey}
-                          style={{
-                            display: 'inline-flex',
-                            alignItems: 'center',
-                            gap: '0.5rem',
-                            padding: '0.4rem 0.7rem',
-                            borderRadius: '0.55rem',
-                            backgroundColor: 'var(--ds-card)',
-                            border: '1px solid var(--ds-border)',
-                            fontSize: '0.8rem',
-                          }}
-                        >
-                          <span>
-                            <strong style={{ color: 'var(--ds-text)' }}>{fc.word}</strong>{' '}
-                            <span style={{ color: 'var(--ds-text-muted)', fontSize: '0.74rem' }}>
-                              ({fc.part_of_speech})
-                            </span>
-                            {': '}
-                            <span style={{ color: 'var(--ds-text-secondary)' }}>{fc.meaning_vi}</span>
-                          </span>
-                          {onSaveToSrs && (
-                            <button
-                              type="button"
-                              disabled={isSaved}
-                              onClick={() => {
-                                setSrsSavedWords(prev => ({ ...prev, [fcKey]: true }));
-                                onSaveToSrs({
-                                  type: 'FLASHCARD',
-                                  word: fc.word,
-                                  data: { flashcardId: fc.id, code: fc.code, questionId: question.id },
-                                });
-                              }}
-                              style={{
-                                border: 'none',
-                                background: isSaved ? 'var(--ds-success-bg)' : 'var(--ds-accent-bg)',
-                                color: isSaved ? 'var(--ds-success)' : 'var(--ds-accent)',
-                                borderRadius: '0.35rem',
-                                padding: '0.15rem 0.45rem',
-                                fontSize: '0.7rem',
-                                fontWeight: 800,
-                                cursor: isSaved ? 'default' : 'pointer',
-                              }}
-                            >
-                              {isSaved ? '✓ FSRS' : '+ FSRS'}
-                            </button>
-                          )}
-                          <a
-                            href={`/toeic/mistakes-srs?card=${encodeURIComponent(fc.code)}`}
+                      <div
+                        style={{
+                          display: 'flex',
+                          alignItems: 'center',
+                          gap: '0.4rem',
+                          flexWrap: 'wrap',
+                          fontSize: '0.78rem',
+                          fontWeight: 800,
+                          textTransform: 'uppercase',
+                          color: 'var(--ds-accent)',
+                        }}
+                      >
+                        <KitIcon name="books" size={14} />
+                        <span>Từ vựng &amp; Cụm từ quan trọng trong câu ({unifiedVocabItems.length})</span>
+                        {onSaveToSrs && isSubmitted && !isCorrect && unifiedVocabItems.some((it) => it.autoQueuedOnWrong) && (
+                          <span
                             style={{
+                              textTransform: 'none',
                               fontSize: '0.72rem',
-                              fontWeight: 800,
-                              color: 'var(--ds-accent)',
-                              textDecoration: 'none',
+                              fontWeight: 700,
+                              padding: '0.1rem 0.48rem',
+                              borderRadius: '999px',
+                              backgroundColor: 'var(--ds-success-bg)',
+                              color: 'var(--ds-success)',
                             }}
                           >
-                            Học thẻ &rarr;
-                          </a>
+                            Đã tự lưu vào Sổ từ để ôn lại
+                          </span>
+                        )}
+                      </div>
+
+                      <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                        {onSaveToSrs && unsavedItems.length >= 2 && (
+                          <button
+                            type="button"
+                            onClick={() => unsavedItems.forEach((it) => handleSaveItem(it))}
+                            style={{
+                              border: '1px solid var(--ds-accent-border)',
+                              backgroundColor: 'var(--ds-accent-bg)',
+                              color: 'var(--ds-accent)',
+                              borderRadius: '999px',
+                              padding: '0.18rem 0.6rem',
+                              fontSize: '0.72rem',
+                              fontWeight: 800,
+                              cursor: 'pointer',
+                            }}
+                          >
+                            + Lưu tất cả ({unsavedItems.length})
+                          </button>
+                        )}
+                        <a
+                          href="/toeic/mistakes-srs?tab=due"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            fontSize: '0.74rem',
+                            fontWeight: 800,
+                            color: 'var(--ds-accent)',
+                            textDecoration: 'underline',
+                          }}
+                          title="Mở Sổ từ vựng đã lưu ở tab mới (giữ nguyên câu đang làm)"
+                        >
+                          Mở Sổ từ đã lưu ↗
+                        </a>
+                      </div>
+                    </div>
+
+                    <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                      {unifiedVocabItems.map((item) => {
+                        const saved = isItemSaved(item);
+                        const autoSaved = !srsSavedWords[item.normKey] && isItemAutoSaved(item);
+                        const isPreviewOpen = previewVocabKey === item.normKey;
+                        const hasDetail = Boolean(
+                          item.ipaUs ||
+                            item.collocation ||
+                            item.exampleEn ||
+                            (item.fullMeaningVi && item.fullMeaningVi !== item.shortMeaningVi)
+                        );
+
+                        return (
+                          <div
+                            key={item.normKey}
+                            style={{
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              flexWrap: 'wrap',
+                              gap: '0.45rem',
+                              padding: '0.4rem 0.7rem',
+                              borderRadius: '0.55rem',
+                              backgroundColor: 'var(--ds-card)',
+                              border: `1px solid ${isPreviewOpen ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                              fontSize: '0.8rem',
+                            }}
+                          >
+                            <button
+                              type="button"
+                              onClick={() => speakWordUs(item.word)}
+                              title={`Nghe phát âm "${item.word}"`}
+                              style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                justifyContent: 'center',
+                                width: '22px',
+                                height: '22px',
+                                borderRadius: '50%',
+                                border: '1px solid var(--ds-border)',
+                                backgroundColor: 'var(--ds-bg-elevated)',
+                                color: 'var(--ds-accent)',
+                                cursor: 'pointer',
+                                padding: 0,
+                              }}
+                            >
+                              <KitIcon name="tool-audio" size={12} />
+                            </button>
+
+                            <span
+                              onClick={() => {
+                                if (hasDetail) {
+                                  setPreviewVocabKey(isPreviewOpen ? null : item.normKey);
+                                }
+                              }}
+                              style={{ cursor: hasDetail ? 'pointer' : 'default' }}
+                              title={hasDetail ? 'Bấm để xem phiên âm & ví dụ ngay tại đây' : undefined}
+                            >
+                              <strong style={{ color: 'var(--ds-text)' }}>{item.word}</strong>
+                              {item.pos && (
+                                <span style={{ color: 'var(--ds-text-muted)', fontSize: '0.74rem' }}>
+                                  {' '}({item.pos})
+                                </span>
+                              )}
+                              {item.shortMeaningVi && (
+                                <>
+                                  {': '}
+                                  <span style={{ color: 'var(--ds-text-secondary)' }}>
+                                    {item.shortMeaningVi}
+                                  </span>
+                                </>
+                              )}
+                            </span>
+
+                            {hasDetail && (
+                              <button
+                                type="button"
+                                onClick={() => setPreviewVocabKey(isPreviewOpen ? null : item.normKey)}
+                                style={{
+                                  border: 'none',
+                                  background: 'transparent',
+                                  color: 'var(--ds-accent)',
+                                  fontSize: '0.72rem',
+                                  fontWeight: 700,
+                                  cursor: 'pointer',
+                                  padding: '0.05rem 0.2rem',
+                                  textDecoration: 'underline',
+                                }}
+                              >
+                                {isPreviewOpen ? 'Ẩn thẻ' : 'Xem thẻ'}
+                              </button>
+                            )}
+
+                            {onSaveToSrs && (
+                              <button
+                                type="button"
+                                disabled={saved}
+                                onClick={() => handleSaveItem(item)}
+                                style={{
+                                  border: 'none',
+                                  background: saved ? 'var(--ds-success-bg)' : 'var(--ds-accent-bg)',
+                                  color: saved ? 'var(--ds-success)' : 'var(--ds-accent)',
+                                  borderRadius: '0.35rem',
+                                  padding: '0.16rem 0.5rem',
+                                  fontSize: '0.71rem',
+                                  fontWeight: 800,
+                                  cursor: saved ? 'default' : 'pointer',
+                                  whiteSpace: 'nowrap',
+                                }}
+                              >
+                                {saved ? (autoSaved ? '✓ Đã tự lưu' : '✓ Đã lưu') : '+ Lưu từ'}
+                              </button>
+                            )}
+                          </div>
+                        );
+                      })}
+                    </div>
+
+                    {/* INLINE FLASHCARD PREVIEW (No page navigation needed!) */}
+                    {previewItem && (
+                      <div
+                        style={{
+                          padding: '0.75rem 0.9rem',
+                          borderRadius: '0.65rem',
+                          backgroundColor: 'var(--ds-card)',
+                          border: '1px solid var(--ds-accent-border)',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: '0.35rem',
+                          fontSize: '0.8rem',
+                        }}
+                      >
+                        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.4rem' }}>
+                          <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                            <strong style={{ fontSize: '0.92rem', color: 'var(--ds-text)' }}>{previewItem.word}</strong>
+                            {previewItem.pos && (
+                              <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)' }}>({previewItem.pos})</span>
+                            )}
+                            {previewItem.ipaUs && (
+                              <span style={{ fontFamily: 'monospace', fontSize: '0.78rem', color: 'var(--ds-accent)', fontWeight: 700 }}>
+                                {previewItem.ipaUs}
+                              </span>
+                            )}
+                            <button
+                              type="button"
+                              onClick={() => speakWordUs(previewItem.word)}
+                              style={{
+                                display: 'inline-flex',
+                                alignItems: 'center',
+                                gap: '0.25rem',
+                                border: '1px solid var(--ds-border)',
+                                backgroundColor: 'var(--ds-bg-elevated)',
+                                color: 'var(--ds-accent)',
+                                borderRadius: '999px',
+                                padding: '0.12rem 0.5rem',
+                                fontSize: '0.71rem',
+                                fontWeight: 700,
+                                cursor: 'pointer',
+                              }}
+                            >
+                              <KitIcon name="tool-audio" size={11} />
+                              <span>Nghe US</span>
+                            </button>
+                          </div>
+
+                          <button
+                            type="button"
+                            onClick={() => setPreviewVocabKey(null)}
+                            style={{
+                              border: 'none',
+                              background: 'transparent',
+                              color: 'var(--ds-text-muted)',
+                              fontSize: '0.74rem',
+                              fontWeight: 700,
+                              cursor: 'pointer',
+                            }}
+                          >
+                            Đóng ✕
+                          </button>
                         </div>
-                      );
-                    })}
+
+                        {(previewItem.fullMeaningVi || previewItem.shortMeaningVi) && (
+                          <div style={{ color: 'var(--ds-text)' }}>
+                            <strong>Nghĩa chuẩn:</strong> {previewItem.fullMeaningVi || previewItem.shortMeaningVi}
+                          </div>
+                        )}
+                        {previewItem.collocation && (
+                          <div style={{ color: 'var(--ds-text-secondary)' }}>
+                            <strong>Cụm từ hay gặp:</strong>{' '}
+                            <span style={{ color: 'var(--ds-accent)', fontWeight: 700 }}>{previewItem.collocation}</span>
+                          </div>
+                        )}
+                        {previewItem.exampleEn && (
+                          <div style={{ color: 'var(--ds-text-secondary)', lineHeight: 1.45 }}>
+                            <strong>Ví dụ:</strong> <em>{previewItem.exampleEn}</em>
+                            {previewItem.exampleVi ? ` — ${previewItem.exampleVi}` : ''}
+                          </div>
+                        )}
+                        {previewItem.flashcardCode && (
+                          <div style={{ marginTop: '0.15rem' }}>
+                            <a
+                              href={`/toeic/mistakes-srs?card=${encodeURIComponent(previewItem.flashcardCode)}`}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              style={{
+                                fontSize: '0.73rem',
+                                fontWeight: 800,
+                                color: 'var(--ds-accent)',
+                                textDecoration: 'underline',
+                              }}
+                            >
+                              Luyện thẻ này trong Sổ từ vựng (Tab mới ↗)
+                            </a>
+                          </div>
+                        )}
+                      </div>
+                    )}
                   </div>
-                </div>
-              )}
+                );
+              })()}
             </div>
           )}
 

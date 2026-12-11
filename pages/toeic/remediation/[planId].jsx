@@ -24,6 +24,35 @@ export default function RemediationPlanPage() {
   const [errorMsg, setErrorMsg] = useState('');
   const [planData, setPlanData] = useState(null);
   const [activeIdx, setActiveIdx] = useState(0);
+  const [sessionAnswers, setSessionAnswers] = useState({});
+
+  const remediationStorageKey = planId ? `gp_toeic_remediation_v1_${planId}` : '';
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !remediationStorageKey) return;
+    try {
+      const raw = window.sessionStorage.getItem(remediationStorageKey);
+      if (raw) {
+        const parsed = JSON.parse(raw);
+        if (typeof parsed?.activeIdx === 'number' && parsed.activeIdx >= 0) {
+          setActiveIdx(parsed.activeIdx);
+        }
+        if (parsed?.sessionAnswers && typeof parsed.sessionAnswers === 'object') {
+          setSessionAnswers(parsed.sessionAnswers);
+        }
+      }
+    } catch {}
+  }, [remediationStorageKey]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !remediationStorageKey || !planData) return;
+    try {
+      window.sessionStorage.setItem(
+        remediationStorageKey,
+        JSON.stringify({ activeIdx, sessionAnswers, savedAt: Date.now() })
+      );
+    } catch {}
+  }, [remediationStorageKey, planData, activeIdx, sessionAnswers]);
 
   useEffect(() => {
     if (!planId || !globalAuth.activeAuthToken) {
@@ -249,7 +278,12 @@ export default function RemediationPlanPage() {
                       key={currentQuestion.id}
                       question={currentQuestion}
                       examMode="practice"
-                      onAnswerSubmit={async ({ isCorrect }) => {
+                      initialSelectedOption={sessionAnswers[currentQuestion.id] || null}
+                      onAnswerSubmit={async ({ isCorrect, selectedOption }) => {
+                        setSessionAnswers((prev) => ({
+                          ...prev,
+                          [currentQuestion.id]: selectedOption,
+                        }));
                         handleMarkCompleted(currentQuestion.id);
                         if (!isCorrect && (currentQuestion.matched_flashcards?.length || currentQuestion.ai_analysis?.linked_vocabulary?.length)) {
                           await queueLinkedFlashcards({

@@ -285,12 +285,20 @@ export default function Home() {
 
   // --- Theme State (Dark vs Light / White Mode + OS MatchMedia Fallback) ---
   const [themeMode, setThemeMode] = useState("dark");
+  const [returnToPracticeHref, setReturnToPracticeHref] = useState("");
 
   useEffect(() => {
     try {
       if (typeof window !== "undefined") {
         const params = new URLSearchParams(window.location.search);
-                const viewParam = params.get("view");
+        const returnToParam = params.get("returnTo") || "";
+        if (
+          returnToParam.startsWith("/toeic/") ||
+          returnToParam.startsWith("/thpt/")
+        ) {
+          setReturnToPracticeHref(returnToParam);
+        }
+        const viewParam = params.get("view");
         if (viewParam && ["dashboard", "study", "diagnostic", "quiz", "mistakes", "game", "gamification", "vip", "admin"].includes(viewParam)) {
           setCurrentView(viewParam);
         }
@@ -6373,7 +6381,53 @@ export default function Home() {
         {/* ============================================================== */}
         {currentView === "study" && (
           <>
-              
+            {returnToPracticeHref && (
+              <div
+                style={{
+                  marginBottom: "0.85rem",
+                  padding: "0.65rem 1rem",
+                  borderRadius: "12px",
+                  border: "1.5px solid var(--ds-accent-border)",
+                  backgroundColor: "var(--ds-accent-bg)",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "space-between",
+                  flexWrap: "wrap",
+                  gap: "0.6rem",
+                }}
+              >
+                <span style={{ display: "inline-flex", alignItems: "center", gap: "0.4rem", fontSize: "0.82rem", fontWeight: 700, color: "var(--ds-text)" }}>
+                  <KitIcon name="bolt" size={14} color="var(--ds-accent)" />
+                  <span>Bạn đang ôn nhanh công thức 3 phút từ bài luyện tập — tiến độ câu đang làm đã được giữ nguyên.</span>
+                </span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    if (typeof window !== "undefined") {
+                      if (window.opener && !window.opener.closed) {
+                        window.close();
+                        return;
+                      }
+                      window.location.href = returnToPracticeHref;
+                    }
+                  }}
+                  style={{
+                    padding: "0.38rem 0.85rem",
+                    borderRadius: "999px",
+                    border: "none",
+                    backgroundColor: "var(--ds-accent)",
+                    color: "#ffffff",
+                    fontSize: "0.78rem",
+                    fontWeight: 800,
+                    cursor: "pointer",
+                    whiteSpace: "nowrap",
+                  }}
+                >
+                  &larr; Quay lại câu đang làm
+                </button>
+              </div>
+            )}
+
               {/* Breadcrumbs & Pastel Glass Lesson Hero */}
               <div
                 className="ge-hero-banner-card"

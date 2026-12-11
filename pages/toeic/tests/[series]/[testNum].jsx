@@ -84,6 +84,21 @@ export default function TestSimulationPage() {
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;
 
+  const testSessionStorageKey = useMemo(
+    () =>
+      publicSeriesSlug && testNum
+        ? `gp_toeic_test_session_v1_${publicSeriesSlug}_${testNum}_${normalizedMode}`
+        : '',
+    [publicSeriesSlug, testNum, normalizedMode]
+  );
+
+  const clearCachedTestSession = () => {
+    if (typeof window === 'undefined' || !testSessionStorageKey) return;
+    try {
+      window.sessionStorage.removeItem(testSessionStorageKey);
+    } catch {}
+  };
+
   useEffect(() => {
     if (typeof window !== 'undefined' && window.innerWidth < 768) {
       setShowQuestionGrid(false);
@@ -107,7 +122,51 @@ export default function TestSimulationPage() {
         if (!isMounted) return;
         if (data.success) {
           setTestData(data);
-          if (data.questions?.length > 0) {
+          let restoredActiveId = null;
+          if (typeof window !== 'undefined' && testSessionStorageKey) {
+            try {
+              const raw = window.sessionStorage.getItem(testSessionStorageKey);
+              if (raw) {
+                const cached = JSON.parse(raw);
+                const ageMs = Date.now() - Number(cached?.savedAt || 0);
+                if (
+                  cached &&
+                  (cached.examSessionMode === 'practice' || cached.examSessionMode === 'exam') &&
+                  ageMs >= 0 &&
+                  ageMs < 6 * 60 * 60 * 1000
+                ) {
+                  setExamSessionMode(cached.examSessionMode);
+                  if (cached.activePart) setActivePart(cached.activePart);
+                  if (cached.userAnswers && typeof cached.userAnswers === 'object') {
+                    setUserAnswers(cached.userAnswers);
+                  }
+                  if (Array.isArray(cached.flaggedIds)) setFlaggedIds(cached.flaggedIds);
+                  setIsReviewMode(Boolean(cached.isReviewMode));
+                  setExamSubmitted(Boolean(cached.examSubmitted));
+                  if (typeof cached.examTimeLeftSec === 'number' && cached.examTimeLeftSec > 0) {
+                    setExamTimeLeftSec(cached.examTimeLeftSec);
+                  }
+                  if (typeof cached.examElapsedSec === 'number') {
+                    setExamElapsedSec(cached.examElapsedSec);
+                  }
+                  if (cached.questionTimings && typeof cached.questionTimings === 'object') {
+                    setQuestionTimings(cached.questionTimings);
+                  }
+                  if (cached.clientAttemptId) setClientAttemptId(cached.clientAttemptId);
+                  if (
+                    cached.activeQuestionId &&
+                    Array.isArray(data.questions) &&
+                    data.questions.some((q) => q.id === cached.activeQuestionId)
+                  ) {
+                    restoredActiveId = cached.activeQuestionId;
+                  }
+                }
+              }
+            } catch {}
+          }
+          if (restoredActiveId) {
+            setActiveQuestionId(restoredActiveId);
+          } else if (data.questions?.length > 0) {
             setActiveQuestionId(data.questions[0].id);
           }
         } else if (data.isVipRequired || data.error === 'VIP_UPGRADE_REQUIRED') {
@@ -125,7 +184,47 @@ export default function TestSimulationPage() {
       });
 
     return () => { isMounted = false; };
-  }, [series, testNum, mode, globalAuth.activeAuthToken, globalAuth.currentUser?.role]);
+  }, [series, testNum, mode, publicSeriesSlug, testSessionStorageKey, globalAuth.activeAuthToken, globalAuth.currentUser?.role]);
+
+  // Persist active practice/exam session so Browser Back returns to the exact mode, part & question
+  useEffect(() => {
+    if (typeof window === 'undefined' || !testSessionStorageKey || !examSessionMode || isLoading) {
+      return;
+    }
+    try {
+      window.sessionStorage.setItem(
+        testSessionStorageKey,
+        JSON.stringify({
+          examSessionMode,
+          activePart,
+          activeQuestionId,
+          userAnswers,
+          flaggedIds,
+          isReviewMode,
+          examSubmitted,
+          examTimeLeftSec,
+          examElapsedSec,
+          questionTimings,
+          clientAttemptId,
+          savedAt: Date.now(),
+        })
+      );
+    } catch {}
+  }, [
+    testSessionStorageKey,
+    examSessionMode,
+    isLoading,
+    activePart,
+    activeQuestionId,
+    userAnswers,
+    flaggedIds,
+    isReviewMode,
+    examSubmitted,
+    examTimeLeftSec,
+    examElapsedSec,
+    questionTimings,
+    clientAttemptId,
+  ]);
 
   const questions = testData?.questions || [];
   const passages = testData?.passages || [];
@@ -520,6 +619,7 @@ export default function TestSimulationPage() {
                         });
                         return;
                       }
+                      clearCachedTestSession();
                       setExamSessionMode(null);
                       setUserAnswers({});
                       setExamSubmitted(false);
@@ -929,9 +1029,11 @@ export default function TestSimulationPage() {
                       </div>
                       <a
                         href="/toeic/mistakes-srs?tab=due"
+                        target="_blank"
+                        rel="noopener noreferrer"
                         style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-accent)', textDecoration: 'underline' }}
                       >
-                        Ôn ngay trong Flashcard Studio &rarr;
+                        Ôn ngay trong Sổ từ vựng ↗
                       </a>
                     </div>
                     <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem' }}>
@@ -939,6 +1041,8 @@ export default function TestSimulationPage() {
                         <a
                           key={fc.id}
                           href={`/toeic/mistakes-srs?card=${encodeURIComponent(fc.code)}`}
+                          target="_blank"
+                          rel="noopener noreferrer"
                           style={{
                             display: 'inline-flex',
                             alignItems: 'center',
@@ -1242,15 +1346,22 @@ export default function TestSimulationPage() {
                           forceReview={isReviewMode || examSubmitted}
                           onAnswerSubmit={({ selectedOption, isCorrect }) => {
                             handleSelectOption(activePart5Question.id, selectedOption);
-                            if (examSessionMode === 'practice' && !isCorrect && activePart5Question.matched_flashcards?.length) {
-                              queueLinkedFlashcards({
-                                userId: globalAuth.currentUser?.id || 'guest',
-                                authToken: globalAuth.activeAuthToken,
-                                role: globalAuth.currentUser?.role || 'FREE',
-                                flashcardIds: activePart5Question.matched_flashcards.map((f) => f.id),
-                                questionId: activePart5Question.id,
-                                sourceContext: 'MISTAKE_AUTO_QUEUE',
-                              }).catch(() => {});
+                            if (examSessionMode === 'practice' && !isCorrect) {
+                              const fcIds = (activePart5Question.matched_flashcards || []).map((f) => f.id);
+                              const linkedWords = (activePart5Question.ai_analysis?.linked_vocabulary || [])
+                                .map((v) => (typeof v === 'string' ? v : v?.word))
+                                .filter(Boolean);
+                              if (fcIds.length > 0 || linkedWords.length > 0) {
+                                queueLinkedFlashcards({
+                                  userId: globalAuth.currentUser?.id || 'guest',
+                                  authToken: globalAuth.activeAuthToken,
+                                  role: globalAuth.currentUser?.role || 'FREE',
+                                  flashcardIds: fcIds,
+                                  words: linkedWords,
+                                  questionId: activePart5Question.id,
+                                  sourceContext: 'MISTAKE_AUTO_QUEUE',
+                                }).catch(() => {});
+                              }
                             }
                           }}
                           onSaveToSrs={async ({ word, data }) => {
@@ -1460,6 +1571,7 @@ export default function TestSimulationPage() {
                     if (actionType === 'submit') {
                       finalizeExamSubmission();
                     } else if (actionType === 'switch_mode') {
+                      clearCachedTestSession();
                       setExamSessionMode(null);
                       setUserAnswers({});
                       setExamSubmitted(false);

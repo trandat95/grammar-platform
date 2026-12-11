@@ -150,6 +150,8 @@ export default function ToeicGrammarBridgeCard({
 
             <a
               href={item.questHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="toeic-btn toeic-btn-primary"
               style={{
                 display: "inline-flex",
@@ -161,9 +163,10 @@ export default function ToeicGrammarBridgeCard({
                 padding: "0.5rem 0.9rem",
                 textDecoration: "none",
               }}
+              title="Mở bài Quest 3 phút ở tab mới để giữ nguyên tiến độ trang hiện tại"
             >
               <KitIcon name="bolt" size={14} />
-              <span>Vá lỗ hổng bằng Quest 3 phút →</span>
+              <span>Vá lỗ hổng bằng Quest 3 phút ↗</span>
             </a>
           </div>
         ))}
