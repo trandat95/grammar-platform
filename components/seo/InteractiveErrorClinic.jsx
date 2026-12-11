@@ -188,6 +188,7 @@ export default function InteractiveErrorClinic() {
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", justifyContent: "center", marginTop: "0.3rem" }}>
             <Link
               href={`/?view=study&track=${recommendedTrack}`}
+              rel="nofollow"
               className="ds-focusable"
               style={{
                 minHeight: "44px",

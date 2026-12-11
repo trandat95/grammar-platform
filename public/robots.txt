@@ -7,7 +7,6 @@ Allow: /de-thi-toeic
 Allow: /tro-choi-tieng-anh
 Allow: /cong-cu
 Allow: /ve-chung-toi
-Allow: /bang-gia
 Allow: /lien-he
 Allow: /dieu-khoan
 Allow: /bao-mat
@@ -17,5 +16,7 @@ Allow: /bai-viet
 Disallow: /api/
 Disallow: /admin
 Disallow: /checkout
+Disallow: /*?view=
+Disallow: /*&view=
 
 Sitemap: https://grammarpro.io.vn/sitemap.xml

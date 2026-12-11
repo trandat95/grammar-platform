@@ -91,6 +91,7 @@ export default function GrammarLessonSeoPage({
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link
               href={`/?view=study&lessonId=${encodeURIComponent(lesson.id)}`}
+              rel="nofollow"
               className="ds-focusable"
               style={primaryCtaStyle}
             >

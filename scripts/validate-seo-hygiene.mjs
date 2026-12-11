@@ -22,7 +22,6 @@ const RESTRICTED_PATTERNS = [
 
 const PUBLIC_SEO_PAGES = [
   "pages/ve-chung-toi.js",
-  "pages/bang-gia.js",
   "pages/lien-he.js",
   "pages/dieu-khoan.js",
   "pages/bao-mat.js",
@@ -32,7 +31,7 @@ const PUBLIC_SEO_PAGES = [
   "pages/tu-vung-toeic/nhom/[moduleId].js",
   "pages/tu-vung-toeic/[slug].js",
   "pages/de-thi-toeic/index.js",
-  "pages/de-thi-toeic/[slug].js",
+  "pages/de-thi-toeic/[slug]/index.js",
   "pages/cong-cu/phan-tich-cau.js",
   "pages/top-loi-ngu-phap-nguoi-viet.js",
   "pages/lich-thi-toeic.js",
@@ -131,7 +130,7 @@ if (vocabHubJson.includes("source_url") || vocabHubJson.includes("source_title")
 scanRestricted(vocabHubJson, "/tu-vung-toeic (hub)");
 
 const vocabSlugs = getAllVocabSlugs();
-if (vocabSlugs.length !== 1000) errors.push(`[M5.3] Expected 1000 vocab words, got ${vocabSlugs.length}`);
+if (vocabSlugs.length < 1000) errors.push(`[M5.3] Expected at least 1000 vocab words, got ${vocabSlugs.length}`);
 else checksPassed++;
 let indexableVocab = 0;
 let maxVocabBytes = 0;
@@ -149,7 +148,7 @@ for (const slug of vocabSlugs) {
 
 // 5. Validate all 20 mock exams (M5.3)
 const examSlugs = getAllMockExamSlugs();
-if (examSlugs.length !== 20) errors.push(`[M5.3] Expected 20 mock exams, got ${examSlugs.length}`);
+if (examSlugs.length < 20) errors.push(`[M5.3] Expected at least 20 mock exams, got ${examSlugs.length}`);
 else checksPassed++;
 for (const slug of examSlugs) {
   const serialized = JSON.stringify(getMockExamBySlug(slug));

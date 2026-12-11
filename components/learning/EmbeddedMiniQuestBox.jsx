@@ -253,6 +253,7 @@ export default function EmbeddedMiniQuestBox({
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", justifyContent: "center", marginTop: "0.25rem" }}>
             <a
               href={handoffHref}
+              rel="nofollow"
               onClick={() => emitPublicSeoEvent("seo_handoff_clicked", { lesson_id: lessonId, lesson_slug: lessonSlug })}
               className="ds-focusable"
               style={{
