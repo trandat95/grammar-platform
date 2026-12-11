@@ -35,7 +35,7 @@ export default function VeChungToiPage() {
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href="/?view=diagnostic" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/diagnostic" className="ds-focusable" style={primaryCtaStyle}>
               Làm bài chẩn đoán trình độ miễn phí
             </Link>
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>

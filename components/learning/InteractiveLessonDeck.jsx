@@ -790,6 +790,7 @@ export default function InteractiveLessonDeck({
             />
             <a
               href="/?view=game&game=pvp_buzzer"
+              rel="nofollow"
               className="ds-focusable gp-study-keycap"
               style={{
                 minHeight: "44px",

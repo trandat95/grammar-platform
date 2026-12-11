@@ -8907,7 +8907,7 @@ export default function Home() {
               <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Top 15 Bẫy Ngữ pháp</a>
               <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Lịch thi TOEIC</a>
               <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bài viết</a>
-              <a href="/?view=vip" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Mở khóa VIP</a>
+              <a href="/?view=vip" rel="nofollow" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Mở khóa VIP</a>
               <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Về chúng tôi</a>
               <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật (Zero-PII)</a>
               <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Điều khoản</a>

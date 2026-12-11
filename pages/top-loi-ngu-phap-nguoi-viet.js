@@ -75,7 +75,7 @@ export default function TopLoiNguPhapPage({ patterns }) {
             Đây là {patterns.length} khuôn mẫu lỗi nhận thức lặp lại nhiều nhất khi người Việt làm bài ngữ pháp và luyện thi TOEIC. Hiểu rõ nguyên nhân gốc rễ của từng bẫy giúp bạn tránh mất điểm oan ngay từ hôm nay.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href="/?view=diagnostic" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/diagnostic" className="ds-focusable" style={primaryCtaStyle}>
               Chẩn đoán Error DNA của bạn miễn phí
             </Link>
             <Link href="/cong-cu/phan-tich-cau" className="ds-focusable" style={secondaryCtaStyle}>

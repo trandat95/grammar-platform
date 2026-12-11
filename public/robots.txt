@@ -15,6 +15,7 @@ Allow: /top-loi-ngu-phap-nguoi-viet
 Allow: /bai-viet
 Disallow: /api/
 Disallow: /admin
+Disallow: /auth/
 Disallow: /checkout
 Disallow: /*?view=
 Disallow: /*&view=

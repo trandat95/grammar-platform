@@ -76,6 +76,15 @@ export default function TroChoiTiengAnhHubPage({ games = [] }) {
       />
 
       <div style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
+        <header style={{ ...cardStyle, padding: "1.15rem 1.5rem" }}>
+          <h1 style={{ margin: "0 0 0.35rem", fontSize: "1.45rem", fontWeight: 900, color: "var(--ds-text-heading)" }}>
+            Đấu Trường 5 Trò Chơi Học Tiếng Anh &amp; Luyện Phản Xạ TOEIC Miễn Phí
+          </h1>
+          <p style={pStyle}>
+            Rèn phản xạ ngữ pháp, từ loại và cụm Collocation thực chiến qua 5 chế độ game tương tác — chơi ngay không cần đăng nhập.
+          </p>
+        </header>
+
         {/* ABOVE THE FOLD: PLAY IMMEDIATELY */}
         <GrammarGameArcadeHub isLight={true} />
 

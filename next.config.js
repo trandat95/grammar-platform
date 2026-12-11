@@ -52,6 +52,11 @@ const nextConfig = {
       { source: "/chinh-sach-thanh-toan", destination: "/dieu-khoan", permanent: true },
       { source: "/chinh-sach-hoan-tien", destination: "/dieu-khoan", permanent: true },
       { source: "/chinh-sach-cung-cap-dich-vu", destination: "/dieu-khoan", permanent: true },
+      {
+        source: "/tu-vung-toeic/:word([a-z0-9-]+)-:num([2-9])",
+        destination: "/tu-vung-toeic/:word",
+        permanent: true,
+      },
     ];
   },
   async headers() {
@@ -94,11 +99,29 @@ const nextConfig = {
         ],
       },
       {
-        source: "/toeic/(remediation|milestones|mistakes-srs)(.*)",
+        source: "/toeic/(remediation|milestones|mistakes-srs|flashcards|dictation|tests|practice|new-2027)(.*)",
         headers: [
           {
             key: "X-Robots-Tag",
             value: "noindex, follow",
+          },
+        ],
+      },
+      {
+        source: "/thpt/(mistakes|tests|practice|flashcards)(.*)",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, follow",
+          },
+        ],
+      },
+      {
+        source: "/auth/:path*",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: "noindex, nofollow",
           },
         ],
       },

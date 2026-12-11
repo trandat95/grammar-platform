@@ -12,8 +12,9 @@ export default function SeoLessonRichBlocks({ enrichment }) {
   const hasMatrix = Boolean(enrichment.confusionMatrix?.rows?.length);
   const hasWorkplace = Boolean(enrichment.workplaceExamples?.length);
   const hasTraps = Boolean(enrichment.vietnameseTraps?.length);
+  const hasExamQs = Boolean(enrichment.linkedToeicQuestions?.length);
 
-  if (!hasMental && !hasMatrix && !hasWorkplace && !hasTraps) return null;
+  if (!hasMental && !hasMatrix && !hasWorkplace && !hasTraps && !hasExamQs) return null;
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem", marginTop: "1.25rem" }}>
@@ -92,6 +93,46 @@ export default function SeoLessonRichBlocks({ enrichment }) {
                 <div style={{ fontSize: "0.84rem", color: "var(--ds-text-secondary)", marginTop: "0.25rem", lineHeight: 1.55 }}>
                   {tr.whyVi}
                 </div>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* 5. Real Exam Questions Applying This Grammar Topic */}
+      {hasExamQs && (
+        <section style={cardStyle}>
+          <span style={pillStyle}>THỰC CHIẾN ĐỀ THI THẬT (SENTENCE X-RAY)</span>
+          <h2 style={{ ...h2Style, marginTop: "0.45rem" }}>
+            🎯 Câu Hỏi Đề Thi Áp Dụng Chuyên Đề Này ({enrichment.linkedToeicQuestions.length} câu mẫu)
+          </h2>
+          <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
+            {enrichment.linkedToeicQuestions.map((q, idx) => (
+              <div key={q.id || idx} style={subBoxStyle}>
+                <div style={{ fontSize: "0.94rem", fontWeight: 700, color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                  Câu {idx + 1}: {q.stem}
+                </div>
+                {q.options && (
+                  <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "0.4rem", marginTop: "0.55rem", fontSize: "0.86rem" }}>
+                    {["A", "B", "C", "D"].map((optKey) => (
+                      <div key={optKey} style={{ color: "var(--ds-text-secondary)" }}>
+                        <strong>({optKey})</strong> {q.options[optKey]}
+                      </div>
+                    ))}
+                  </div>
+                )}
+                <details style={{ marginTop: "0.6rem", fontSize: "0.85rem", color: "var(--ds-text-secondary)" }}>
+                  <summary style={{ cursor: "pointer", fontWeight: 800, color: "var(--ds-accent)" }}>
+                    Xem đáp án &amp; dấu hiệu X-Ray
+                  </summary>
+                  <div style={{ marginTop: "0.45rem", lineHeight: 1.6 }}>
+                    <div>
+                      <strong>Đáp án đúng: ({q.correctAnswer})</strong>
+                      {q.keyClue ? ` · Dấu hiệu chốt: "${q.keyClue}"` : ""}
+                    </div>
+                    {q.explanationVi && <div style={{ marginTop: "0.25rem" }}>{q.explanationVi}</div>}
+                  </div>
+                </details>
               </div>
             ))}
           </div>

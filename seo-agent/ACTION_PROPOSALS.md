@@ -6,7 +6,7 @@
 
 ## 🔴 Ưu tiên Cao (Làm ngay tuần này — ~10 phút)
 
-- [ ] **PROP-001 · Bật Redirect `www.grammarpro.io.vn` → `grammarpro.io.vn` (308)**
+- [x] **PROP-001 · Bật Redirect `www.grammarpro.io.vn` → `grammarpro.io.vn` (308)**
   - **Lý do:** Hiện `https://www.grammarpro.io.vn/` không phản hồi; nếu người dùng hoặc bài báo dẫn link có `www.`, link sẽ bị lỗi thay vì truyền sức mạnh SEO về domain chính.
   - **Cách làm:** Vercel Dashboard → Project `grammar-platform` → Domains → Add `www.grammarpro.io.vn` → chọn *Redirect to `grammarpro.io.vn`* + thêm CNAME tại nhà cung cấp tên miền.
 

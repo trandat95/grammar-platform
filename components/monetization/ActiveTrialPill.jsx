@@ -426,6 +426,7 @@ export default function ActiveTrialPill() {
           <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
             <Link
               href="/?view=vip"
+              rel="nofollow"
               onClick={() => setExpanded(false)}
               className="ds-focusable"
               style={{

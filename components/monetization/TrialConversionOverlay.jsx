@@ -133,6 +133,7 @@ export default function TrialConversionOverlay({
           <div style={{ display: 'flex', gap: '0.45rem' }}>
             <Link
               href="/?view=vip&source=warn_5m"
+              rel="nofollow"
               onClick={onDismissWarn}
               style={{
                 flex: 1,
@@ -331,6 +332,7 @@ export default function TrialConversionOverlay({
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.55rem' }}>
               <Link
                 href="/?view=vip&source=daily_cap"
+                rel="nofollow"
                 onClick={onCloseCapModal}
                 style={{
                   display: 'inline-flex',

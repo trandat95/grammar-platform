@@ -100,7 +100,7 @@ export default function ThptExamDetailPage() {
                   Đề thi này thuộc bộ đặc quyền VIP. Đăng ký tài khoản mới để nhận ngay <strong>200 phút dùng thử VIP miễn phí</strong>, hoặc kích hoạt mã VIP để mở khóa toàn bộ 81 đề THPT, 40 đề TOEIC &amp; xuất PDF khổ A4.
                 </p>
                 <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
-                  <Link href="/?view=vip&source=thpt_exam">
+                  <Link href="/?view=vip&source=thpt_exam" rel="nofollow">
                     <ToeicButton variant="primary">Mở khóa VIP / Dùng thử 200p &rarr;</ToeicButton>
                   </Link>
                   <Link href="/thpt">

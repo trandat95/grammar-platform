@@ -273,6 +273,37 @@ export default function VocabWordSeoPage({
                 </div>
               </div>
             )}
+
+            {Array.isArray(card.additionalContexts) && card.additionalContexts.length > 0 && (
+              <div style={{ marginTop: "0.9rem", display: "flex", flexDirection: "column", gap: "0.65rem" }}>
+                <div style={{ fontSize: "0.86rem", fontWeight: 800, color: "var(--ds-accent)" }}>
+                  Ngữ cảnh mở rộng theo chủ đề công sở ({card.additionalContexts.length}):
+                </div>
+                {card.additionalContexts.map((ctx, cIdx) => (
+                  <div
+                    key={cIdx}
+                    style={{
+                      padding: "0.85rem 1rem",
+                      borderRadius: "var(--ds-radius-lg, 12px)",
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
+                    }}
+                  >
+                    <div style={{ fontSize: "0.8rem", fontWeight: 700, color: "var(--ds-text-secondary)", marginBottom: "0.25rem" }}>
+                      {ctx.topicNameVi || ctx.moduleNameVi} · ({ctx.partOfSpeech || card.partOfSpeech}) — {ctx.meaningVi}
+                    </div>
+                    <div style={{ fontWeight: 700, fontSize: "0.95rem", color: "var(--ds-text-heading)", lineHeight: 1.5 }}>
+                      {ctx.exampleEn}
+                    </div>
+                    {ctx.exampleVi && (
+                      <div style={{ fontSize: "0.88rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                        → {ctx.exampleVi}
+                      </div>
+                    )}
+                  </div>
+                ))}
+              </div>
+            )}
           </section>
         )}
 

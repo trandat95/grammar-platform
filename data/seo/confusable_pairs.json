@@ -3,89 +3,184 @@
   "pairs": [
     {
       "slug": "affect-va-effect",
-      "title": "Phân biệt Affect và Effect trong 3 giây (Công thức TOEIC Part 5)",
+      "title": "Phân biệt Affect và Effect trong 3 giây (Công thức TOEIC)",
       "targetKeyword": "phân biệt affect và effect",
       "category": "Từ loại & Nghĩa dễ nhầm",
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Affect là ĐỘNG TỪ (Verb) mang nghĩa 'ảnh hưởng đến, tác động đến' (Affect = Action), còn Effect là DANH TỪ (Noun) mang nghĩa 'hiệu ứng, tác động, kết quả' (Effect = End result). Trong TOEIC Part 5, sau mạo từ a/an/the hoặc tính từ luôn chọn Effect; sau chủ ngữ hoặc trợ động từ (will/may/can) chọn Affect.",
-      "items": ["Affect (v)", "Effect (n)"],
+      "items": [
+        "Affect (v)",
+        "Effect (n)"
+      ],
       "comparisonTable": [
-        { "criterion": "Từ loại chính", "values": ["Động từ (Verb)", "Danh từ (Noun)"] },
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Tác động, làm ảnh hưởng đến", "Tác động, hiệu lực, kết quả"] },
-        { "criterion": "Mẹo nhớ 3 giây", "values": ["A = Action (Hành động)", "E = End result (Kết quả)"] },
-        { "criterion": "Cấu trúc hay gặp", "values": ["affect + N (trực tiếp, không có 'on')", "have an effect on + N / take effect (có hiệu lực)"] }
+        {
+          "criterion": "Từ loại chính",
+          "values": [
+            "Động từ (Verb)",
+            "Danh từ (Noun)"
+          ]
+        },
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Tác động, làm ảnh hưởng đến",
+            "Tác động, hiệu lực, kết quả"
+          ]
+        },
+        {
+          "criterion": "Mẹo nhớ 3 giây",
+          "values": [
+            "A = Action (Hành động)",
+            "E = End result (Kết quả)"
+          ]
+        },
+        {
+          "criterion": "Cấu trúc hay gặp",
+          "values": [
+            "affect + N (trực tiếp, không có 'on')",
+            "have an effect on + N / take effect (có hiệu lực)"
+          ]
+        }
       ],
       "trapsVi": [
         "Thêm giới từ 'on' sau động từ affect (SAI: affect on sales → ĐÚNG: affect sales).",
         "Quên cụm thành ngữ kinh điển trong TOEIC: 'take effect' (bắt đầu có hiệu lực) và 'in effect' (đang có hiệu lực)."
       ],
       "examples": [
-        { "en": "The new tax policy will directly affect small businesses.", "vi": "Chính sách thuế mới sẽ tác động trực tiếp đến các doanh nghiệp nhỏ." },
-        { "en": "The revised safety regulations will take effect next Monday.", "vi": "Các quy định an toàn sửa đổi sẽ bắt đầu có hiệu lực vào thứ Hai tới." }
+        {
+          "en": "The new tax policy will directly affect small businesses.",
+          "vi": "Chính sách thuế mới sẽ tác động trực tiếp đến các doanh nghiệp nhỏ."
+        },
+        {
+          "en": "The revised safety regulations will take effect next Monday.",
+          "vi": "Các quy định an toàn sửa đổi sẽ bắt đầu có hiệu lực vào thứ Hai tới."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Severe weather conditions may negatively ------- flight schedules across the region.",
-          "options": { "A": "effect", "B": "affect", "C": "effective", "D": "effectively" },
+          "options": {
+            "A": "effect",
+            "B": "affect",
+            "C": "effective",
+            "D": "effectively"
+          },
           "answer": "B",
           "explanationVi": "Sau động từ khuyết thiếu 'may' và trạng từ 'negatively' cần một ĐỘNG TỪ nguyên mẫu → chọn (B) affect."
         },
         {
           "stem": "The new remote-work policy will go into ------- on the first day of next quarter.",
-          "options": { "A": "affect", "B": "affected", "C": "effect", "D": "affecting" },
+          "options": {
+            "A": "affect",
+            "B": "affected",
+            "C": "effect",
+            "D": "affecting"
+          },
           "answer": "C",
           "explanationVi": "Cụm cố định trong TOEIC: 'go into effect' = 'take effect' (bắt đầu có hiệu lực) → chọn (C) effect."
         }
       ],
       "faqs": [
-        { "question": "Affect có bao giờ là danh từ và Effect có bao giờ là động từ không?", "answer": "Có nhưng rất hiếm trong TOEIC: 'effect' (v) nghĩa là 'thực hiện/tạo ra' (VD: effect a change), còn 'affect' (n) là thuật ngữ tâm lý học. 98% câu hỏi TOEIC kiểm tra Affect (v) và Effect (n)." },
-        { "question": "Sau 'affect' có dùng giới từ 'on' không?", "answer": "KHÔNG. 'Affect' là ngoại động từ nên đi thẳng với tân ngữ (affect productivity). Chỉ dùng 'on' với danh từ 'effect' (have an effect on productivity)." }
+        {
+          "question": "Affect có bao giờ là danh từ và Effect có bao giờ là động từ không?",
+          "answer": "Có nhưng rất hiếm trong TOEIC: 'effect' (v) nghĩa là 'thực hiện/tạo ra' (VD: effect a change), còn 'affect' (n) là thuật ngữ tâm lý học. 98% câu hỏi TOEIC kiểm tra Affect (v) và Effect (n)."
+        },
+        {
+          "question": "Sau 'affect' có dùng giới từ 'on' không?",
+          "answer": "KHÔNG. 'Affect' là ngoại động từ nên đi thẳng với tân ngữ (affect productivity). Chỉ dùng 'on' với danh từ 'effect' (have an effect on productivity)."
+        }
       ],
       "relatedGrammarSlug": "danh-tu",
-      "relatedVocabSlugs": ["effective", "efficient"]
+      "relatedVocabSlugs": [
+        "effective",
+        "efficient"
+      ]
     },
     {
       "slug": "economic-va-economical",
-      "title": "Phân biệt Economic và Economical (Bẫy tính từ đuôi -ic / -ical)",
+      "title": "Phân biệt Economic và Economical (Bẫy đuôi -ic & -ical)",
       "targetKeyword": "phân biệt economic và economical",
       "category": "Tính từ đuôi -ic / -ical",
       "toeicBand": "600–850",
       "updatedAt": "2026-12-08",
       "answerFirst": "Economic nghĩa là 'thuộc về kinh tế, nền kinh tế' (economic growth, economic crisis), còn Economical nghĩa là 'tiết kiệm, kinh tế, không lãng phí tiền bạc/nhiên liệu' (an economical car). Đây là cặp tính từ bẫy kinh điển ở TOEIC Part 5 mốc 650+.",
-      "items": ["Economic (adj)", "Economical (adj)"],
+      "items": [
+        "Economic (adj)",
+        "Economical (adj)"
+      ],
       "comparisonTable": [
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Thuộc về nền kinh tế, tài chính", "Tiết kiệm (tiền, nhiên liệu, thời gian)"] },
-        { "criterion": "Collocation TOEIC", "values": ["economic growth / policy / downturn", "an economical car / method / solution"] },
-        { "criterion": "Mẹo nhớ nhanh", "values": ["Ngắn gọn → Kinh tế vĩ mô", "Có đuôi -al → Tiết kiệm chi phí (budget-friendly)"] }
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Thuộc về nền kinh tế, tài chính",
+            "Tiết kiệm (tiền, nhiên liệu, thời gian)"
+          ]
+        },
+        {
+          "criterion": "Collocation TOEIC",
+          "values": [
+            "economic growth / policy / downturn",
+            "an economical car / method / solution"
+          ]
+        },
+        {
+          "criterion": "Mẹo nhớ nhanh",
+          "values": [
+            "Ngắn gọn → Kinh tế vĩ mô",
+            "Có đuôi -al → Tiết kiệm chi phí (budget-friendly)"
+          ]
+        }
       ],
       "trapsVi": [
         "Dịch tiếng Việt cả hai đều nghe giống 'kinh tế' nên hay chọn nhầm 'economic car' thay vì 'economical car' (xe tiết kiệm xăng).",
         "Nhầm với danh từ 'economy' (nền kinh tế) và 'economics' (môn kinh tế học)."
       ],
       "examples": [
-        { "en": "Analysts predict steady economic growth in the second half of the year.", "vi": "Các nhà phân tích dự đoán tăng trưởng kinh tế ổn định trong nửa cuối năm." },
-        { "en": "Switching to LED lighting is a much more economical choice for large offices.", "vi": "Chuyển sang đèn LED là lựa chọn tiết kiệm hơn nhiều cho các văn phòng lớn." }
+        {
+          "en": "Analysts predict steady economic growth in the second half of the year.",
+          "vi": "Các nhà phân tích dự đoán tăng trưởng kinh tế ổn định trong nửa cuối năm."
+        },
+        {
+          "en": "Switching to LED lighting is a much more economical choice for large offices.",
+          "vi": "Chuyển sang đèn LED là lựa chọn tiết kiệm hơn nhiều cho các văn phòng lớn."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "The logistics team is looking for a more ------- way to ship fragile items overseas.",
-          "options": { "A": "economy", "B": "economics", "C": "economic", "D": "economical" },
+          "options": {
+            "A": "economy",
+            "B": "economics",
+            "C": "economic",
+            "D": "economical"
+          },
           "answer": "D",
           "explanationVi": "Ngữ cảnh tìm cách vận chuyển 'tiết kiệm chi phí hơn' → chọn (D) economical."
         },
         {
           "stem": "The central bank released its quarterly ------- forecast earlier this morning.",
-          "options": { "A": "economical", "B": "economic", "C": "economize", "D": "economically" },
+          "options": {
+            "A": "economical",
+            "B": "economic",
+            "C": "economize",
+            "D": "economically"
+          },
           "answer": "B",
           "explanationVi": "'economic forecast' (dự báo kinh tế) thuộc về nền kinh tế → chọn (B) economic."
         }
       ],
       "faqs": [
-        { "question": "Khi nào dùng Economy thay vì Economic?", "answer": "Economy là danh từ (the local economy, economy class - hạng phổ thông), còn Economic là tính từ bổ nghĩa cho danh từ phía sau (economic reform)." }
+        {
+          "question": "Khi nào dùng Economy thay vì Economic?",
+          "answer": "Economy là danh từ (the local economy, economy class - hạng phổ thông), còn Economic là tính từ bổ nghĩa cho danh từ phía sau (economic reform)."
+        }
       ],
       "relatedGrammarSlug": "tinh-tu",
-      "relatedVocabSlugs": ["economy", "budget"]
+      "relatedVocabSlugs": [
+        "economical",
+        "budget"
+      ]
     },
     {
       "slug": "rise-va-raise",
@@ -95,40 +190,89 @@
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Rise là NỘI ĐỘNG TỪ (tự tăng lên, không có tân ngữ phía sau; quá khứ: rose – risen). Raise là NGOẠI ĐỘNG TỪ (nâng cái gì đó lên, bắt buộc có tân ngữ phía sau; quá khứ: raised – raised). Nhìn ngay sau chỗ trống: có danh từ tân ngữ → chọn Raise; không có tân ngữ → chọn Rise.",
-      "items": ["Rise (vi)", "Raise (vt)"],
+      "items": [
+        "Rise (vi)",
+        "Raise (vt)"
+      ],
       "comparisonTable": [
-        { "criterion": "Loại động từ", "values": ["Nội động từ (KHÔNG có tân ngữ)", "Ngoại động từ (BẮT BUỘC có tân ngữ)"] },
-        { "criterion": "3 cột động từ", "values": ["rise – rose – risen", "raise – raised – raised"] },
-        { "criterion": "Ví dụ chuẩn", "values": ["Prices rose by 5%.", "The company raised prices by 5%."] },
-        { "criterion": "Dạng bị động", "values": ["Không chia bị động", "Chia bị động được (Prices were raised)"] }
+        {
+          "criterion": "Loại động từ",
+          "values": [
+            "Nội động từ (KHÔNG có tân ngữ)",
+            "Ngoại động từ (BẮT BUỘC có tân ngữ)"
+          ]
+        },
+        {
+          "criterion": "3 cột động từ",
+          "values": [
+            "rise – rose – risen",
+            "raise – raised – raised"
+          ]
+        },
+        {
+          "criterion": "Ví dụ chuẩn",
+          "values": [
+            "Prices rose by 5%.",
+            "The company raised prices by 5%."
+          ]
+        },
+        {
+          "criterion": "Dạng bị động",
+          "values": [
+            "Không chia bị động",
+            "Chia bị động được (Prices were raised)"
+          ]
+        }
       ],
       "trapsVi": [
         "Thấy nghĩa 'tăng lương' nên dùng 'rise salary' (SAI) — phải là 'raise salary' (tăng lương cho ai) hoặc danh từ 'a pay raise / a salary rise'.",
         "Quên rằng 'rise' không bao giờ đứng ở dạng bị động 'be risen'."
       ],
       "examples": [
-        { "en": "Raw material costs have risen sharply since January.", "vi": "Chi phí nguyên vật liệu đã tự tăng mạnh kể từ tháng Một." },
-        { "en": "The charity event raised over $50,000 for local schools.", "vi": "Sự kiện từ thiện đã quyên góp được hơn 50.000 đô la cho các trường địa phương." }
+        {
+          "en": "Raw material costs have risen sharply since January.",
+          "vi": "Chi phí nguyên vật liệu đã tự tăng mạnh kể từ tháng Một."
+        },
+        {
+          "en": "The charity event raised over $50,000 for local schools.",
+          "vi": "Sự kiện từ thiện đã quyên góp được hơn 50.000 đô la cho các trường địa phương."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Due to inflation, electricity prices are expected to ------- by 8 percent next month.",
-          "options": { "A": "raise", "B": "rise", "C": "arouse", "D": "arise" },
+          "options": {
+            "A": "raise",
+            "B": "rise",
+            "C": "arouse",
+            "D": "arise"
+          },
           "answer": "B",
           "explanationVi": "Sau chỗ trống là giới từ 'by 8 percent' (không có tân ngữ trực tiếp) → chọn nội động từ (B) rise."
         },
         {
           "stem": "Management decided to ------- awareness of cybersecurity among all employees.",
-          "options": { "A": "rise", "B": "arise", "C": "raise", "D": "risen" },
+          "options": {
+            "A": "rise",
+            "B": "arise",
+            "C": "raise",
+            "D": "risen"
+          },
           "answer": "C",
           "explanationVi": "Sau chỗ trống có tân ngữ 'awareness' → chọn ngoại động từ (C) raise (raise awareness = nâng cao nhận thức)."
         }
       ],
       "faqs": [
-        { "question": "Arise khác gì với Rise?", "answer": "Arise cũng là nội động từ (arise – arose – arisen) nhưng mang nghĩa 'phát sinh, nảy sinh' (thường đi với problems, issues, questions: Problems may arise)." }
+        {
+          "question": "Arise khác gì với Rise?",
+          "answer": "Arise cũng là nội động từ (arise – arose – arisen) nhưng mang nghĩa 'phát sinh, nảy sinh' (thường đi với problems, issues, questions: Problems may arise)."
+        }
       ],
       "relatedGrammarSlug": "dong-tu",
-      "relatedVocabSlugs": ["increase", "revenue"]
+      "relatedVocabSlugs": [
+        "increase",
+        "revenue"
+      ]
     },
     {
       "slug": "other-another-the-other",
@@ -138,39 +282,90 @@
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Another + Danh từ số ít (một cái khác bất kỳ). Other + Danh từ số nhiều / không đếm được (những cái khác). The other = cái còn lại duy nhất trong 2 cái (hoặc phần còn lại xác định). Others = Other + N số nhiều (đứng một mình làm đại từ, không thêm danh từ sau nó).",
-      "items": ["Another", "Other", "The other", "Others"],
+      "items": [
+        "Another",
+        "Other",
+        "The other",
+        "Others"
+      ],
       "comparisonTable": [
-        { "criterion": "Theo sau là gì?", "values": ["N số ít (hoặc đứng 1 mình)", "N số nhiều / N không đếm được", "N số ít hoặc số nhiều (đã xác định)", "KHÔNG có danh từ phía sau"] },
-        { "criterion": "Ý nghĩa", "values": ["Một cái nữa / một cái khác", "Những cái khác (chưa hết)", "Cái còn lại cuối cùng", "Những người/cái khác"] },
-        { "criterion": "Ví dụ", "values": ["another cup of coffee", "other employees", "the other branch (trong 2 chi nhánh)", "Some agreed, while others objected."] }
+        {
+          "criterion": "Theo sau là gì?",
+          "values": [
+            "N số ít (hoặc đứng 1 mình)",
+            "N số nhiều / N không đếm được",
+            "N số ít hoặc số nhiều (đã xác định)",
+            "KHÔNG có danh từ phía sau"
+          ]
+        },
+        {
+          "criterion": "Ý nghĩa",
+          "values": [
+            "Một cái nữa / một cái khác",
+            "Những cái khác (chưa hết)",
+            "Cái còn lại cuối cùng",
+            "Những người/cái khác"
+          ]
+        },
+        {
+          "criterion": "Ví dụ",
+          "values": [
+            "another cup of coffee",
+            "other employees",
+            "the other branch (trong 2 chi nhánh)",
+            "Some agreed, while others objected."
+          ]
+        }
       ],
       "trapsVi": [
         "Viết 'others people' (SAI) — vì 'others' đã là đại từ số nhiều, không bao giờ có danh từ theo sau. Đúng là 'other people' hoặc chỉ 'others'.",
         "Dùng 'another' với danh từ số nhiều không có con số phía trước (SAI: another books → ĐÚNG: other books, nhưng 'another 3 days' thì ĐÚNG vì xem '3 days' như 1 khoảng thời gian)."
       ],
       "examples": [
-        { "en": "We need another week to finalize the architectural drawings.", "vi": "Chúng tôi cần thêm một tuần nữa để hoàn thiện bản vẽ kiến trúc." },
-        { "en": "One factory is in Hanoi, and the other is located in Da Nang.", "vi": "Một nhà máy ở Hà Nội, còn nhà máy kia nằm ở Đà Nẵng." }
+        {
+          "en": "We need another week to finalize the architectural drawings.",
+          "vi": "Chúng tôi cần thêm một tuần nữa để hoàn thiện bản vẽ kiến trúc."
+        },
+        {
+          "en": "One factory is in Hanoi, and the other is located in Da Nang.",
+          "vi": "Một nhà máy ở Hà Nội, còn nhà máy kia nằm ở Đà Nẵng."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Please review this draft and compare it with ------- proposals submitted yesterday.",
-          "options": { "A": "another", "B": "others", "C": "other", "D": "the others" },
+          "options": {
+            "A": "another",
+            "B": "others",
+            "C": "other",
+            "D": "the others"
+          },
           "answer": "C",
           "explanationVi": "Phía sau chỗ trống là danh từ số nhiều 'proposals' → dùng tính từ hạn định (C) other."
         },
         {
           "stem": "Some attendees preferred the morning workshop, whereas ------- chose the afternoon session.",
-          "options": { "A": "other", "B": "another", "C": "others", "D": "each other" },
+          "options": {
+            "A": "other",
+            "B": "another",
+            "C": "others",
+            "D": "each other"
+          },
           "answer": "C",
           "explanationVi": "Sau chỗ trống là động từ 'chose' (không có danh từ) và đối lập với 'Some attendees' (số nhiều) → chọn đại từ (C) others."
         }
       ],
       "faqs": [
-        { "question": "Tại sao 'another 5 minutes' lại đúng ngữ pháp?", "answer": "Khi đi với số lượng (another + số đếm + N số nhiều), cụm đó được coi là một đơn vị tổng thể mang nghĩa 'thêm ... nữa' (thêm 5 phút nữa)." }
+        {
+          "question": "Tại sao 'another 5 minutes' lại đúng ngữ pháp?",
+          "answer": "Khi đi với số lượng (another + số đếm + N số nhiều), cụm đó được coi là một đơn vị tổng thể mang nghĩa 'thêm ... nữa' (thêm 5 phút nữa)."
+        }
       ],
       "relatedGrammarSlug": "dai-tu",
-      "relatedVocabSlugs": ["alternative", "proposal"]
+      "relatedVocabSlugs": [
+        "alternative",
+        "proposal"
+      ]
     },
     {
       "slug": "since-va-for",
@@ -180,39 +375,82 @@
       "toeicBand": "450–650",
       "updatedAt": "2026-12-08",
       "answerFirst": "Since + MỐC thời gian bắt đầu (since 2020, since Monday, since she joined) — trả lời câu hỏi 'từ lúc nào?'. For + KHOẢNG thời gian (for 3 years, for two weeks, for a long time) — trả lời câu hỏi 'trong bao lâu?'. Ngoài ra, Since còn là liên từ mang nghĩa 'bởi vì'.",
-      "items": ["Since", "For"],
+      "items": [
+        "Since",
+        "For"
+      ],
       "comparisonTable": [
-        { "criterion": "Đi cùng thời gian", "values": ["MỐC thời gian (2019, May, yesterday)", "KHOẢNG thời gian (5 years, 2 months)"] },
-        { "criterion": "Đi với mệnh đề (S+V)", "values": ["Có (Since + S + V quá khứ đơn)", "Không (trong cấu trúc hoàn thành)"] },
-        { "criterion": "Nghĩa mở rộng", "values": ["Bởi vì (= because)", "Cho, dành cho / đối với"] }
+        {
+          "criterion": "Đi cùng thời gian",
+          "values": [
+            "MỐC thời gian (2019, May, yesterday)",
+            "KHOẢNG thời gian (5 years, 2 months)"
+          ]
+        },
+        {
+          "criterion": "Đi với mệnh đề (S+V)",
+          "values": [
+            "Có (Since + S + V quá khứ đơn)",
+            "Không (trong cấu trúc hoàn thành)"
+          ]
+        },
+        {
+          "criterion": "Nghĩa mở rộng",
+          "values": [
+            "Bởi vì (= because)",
+            "Cho, dành cho / đối với"
+          ]
+        }
       ],
       "trapsVi": [
         "Nhầm 'since 3 years' (SAI) — '3 years' là khoảng thời gian nên phải dùng 'for 3 years'; chỉ dùng 'since' khi có 'ago' không? KHÔNG, 'since 3 years ago' vẫn hiếm gặp trong TOEIC, chuẩn nhất là 'for 3 years' hoặc 'since 2023'.",
         "Quên chia động từ mệnh đề sau 'since' ở Quá khứ đơn (VD: He has worked here since he graduated)."
       ],
       "examples": [
-        { "en": "Ms. Tran has led the marketing department since 2021.", "vi": "Cô Trần đã dẫn dắt phòng marketing từ năm 2021." },
-        { "en": "Our software has been used by over 500 firms for nearly a decade.", "vi": "Phần mềm của chúng tôi đã được hơn 500 công ty sử dụng suốt gần một thập kỷ." }
+        {
+          "en": "Ms. Tran has led the marketing department since 2021.",
+          "vi": "Cô Trần đã dẫn dắt phòng marketing từ năm 2021."
+        },
+        {
+          "en": "Our software has been used by over 500 firms for nearly a decade.",
+          "vi": "Phần mềm của chúng tôi đã được hơn 500 công ty sử dụng suốt gần một thập kỷ."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "The downtown branch has remained closed for renovations ------- last November.",
-          "options": { "A": "for", "B": "since", "C": "during", "D": "while" },
+          "options": {
+            "A": "for",
+            "B": "since",
+            "C": "during",
+            "D": "while"
+          },
           "answer": "B",
           "explanationVi": "'last November' là MỐC thời gian bắt đầu + mệnh đề chính dùng Hiện tại hoàn thành 'has remained' → chọn (B) since."
         },
         {
           "stem": "Mr. Kim has served as the chief financial officer ------- more than twelve years.",
-          "options": { "A": "since", "B": "from", "C": "for", "D": "until" },
+          "options": {
+            "A": "since",
+            "B": "from",
+            "C": "for",
+            "D": "until"
+          },
           "answer": "C",
           "explanationVi": "'more than twelve years' là KHOẢNG thời gian → chọn (C) for."
         }
       ],
       "faqs": [
-        { "question": "Trong TOEIC, During khác gì với For?", "answer": "'For' đi với con số đếm khoảng thời gian (for 2 weeks), còn 'During' đi với danh từ chỉ sự kiện/giai đoạn không đếm bằng số (during the meeting, during the summer)." }
+        {
+          "question": "Trong TOEIC, During khác gì với For?",
+          "answer": "'For' đi với con số đếm khoảng thời gian (for 2 weeks), còn 'During' đi với danh từ chỉ sự kiện/giai đoạn không đếm bằng số (during the meeting, during the summer)."
+        }
       ],
       "relatedGrammarSlug": "thi-hien-tai-hoan-thanh",
-      "relatedVocabSlugs": ["decade", "renovation"]
+      "relatedVocabSlugs": [
+        "decade",
+        "renovation"
+      ]
     },
     {
       "slug": "say-tell-speak-talk",
@@ -222,39 +460,90 @@
       "toeicBand": "450–650",
       "updatedAt": "2026-12-08",
       "answerFirst": "Tell luôn cần người nghe ngay sau nó (tell someone something). Say tập trung vào nội dung lời nói (say something to someone). Speak dùng cho ngôn ngữ (speak English) hoặc phát biểu trang trọng (speak at a conference). Talk mang sắc thái trò chuyện hai chiều thân mật (talk to/with someone about something).",
-      "items": ["Say", "Tell", "Speak", "Talk"],
+      "items": [
+        "Say",
+        "Tell",
+        "Speak",
+        "Talk"
+      ],
       "comparisonTable": [
-        { "criterion": "Tân ngữ người nghe", "values": ["say TO someone", "tell someone (KHÔNG có 'to')", "speak TO/WITH someone", "talk TO/WITH someone"] },
-        { "criterion": "Trọng tâm", "values": ["Nội dung câu nói", "Truyền đạt thông tin/mệnh lệnh cho ai", "Ngôn ngữ / diễn thuyết trang trọng", "Trò chuyện qua lại"] },
-        { "criterion": "Cụm cố định", "values": ["say hello / say that...", "tell the truth / tell a story", "speak fluently / speak on the phone", "talk business / small talk"] }
+        {
+          "criterion": "Tân ngữ người nghe",
+          "values": [
+            "say TO someone",
+            "tell someone (KHÔNG có 'to')",
+            "speak TO/WITH someone",
+            "talk TO/WITH someone"
+          ]
+        },
+        {
+          "criterion": "Trọng tâm",
+          "values": [
+            "Nội dung câu nói",
+            "Truyền đạt thông tin/mệnh lệnh cho ai",
+            "Ngôn ngữ / diễn thuyết trang trọng",
+            "Trò chuyện qua lại"
+          ]
+        },
+        {
+          "criterion": "Cụm cố định",
+          "values": [
+            "say hello / say that...",
+            "tell the truth / tell a story",
+            "speak fluently / speak on the phone",
+            "talk business / small talk"
+          ]
+        }
       ],
       "trapsVi": [
         "Viết 'tell to me' hoặc 'say me' (CẢ HAI ĐỀU SAI). Chuẩn: 'tell me' và 'say to me'.",
         "Dùng 'talk English' thay vì 'speak English'."
       ],
       "examples": [
-        { "en": "The supervisor told us to submit the expense reports by Friday.", "vi": "Người giám sát bảo chúng tôi nộp báo cáo chi phí trước thứ Sáu." },
-        { "en": "Dr. Lee will speak at the annual biotechnology symposium.", "vi": "Tiến sĩ Lee sẽ phát biểu tại hội thảo công nghệ sinh học thường niên." }
+        {
+          "en": "The supervisor told us to submit the expense reports by Friday.",
+          "vi": "Người giám sát bảo chúng tôi nộp báo cáo chi phí trước thứ Sáu."
+        },
+        {
+          "en": "Dr. Lee will speak at the annual biotechnology symposium.",
+          "vi": "Tiến sĩ Lee sẽ phát biểu tại hội thảo công nghệ sinh học thường niên."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "The HR manager ------- all new hires that orientation starts at 9:00 A.M.",
-          "options": { "A": "said", "B": "spoke", "C": "told", "D": "talked" },
+          "options": {
+            "A": "said",
+            "B": "spoke",
+            "C": "told",
+            "D": "talked"
+          },
           "answer": "C",
           "explanationVi": "Ngay sau chỗ trống có tân ngữ chỉ người 'all new hires' (không có giới từ 'to') → bắt buộc chọn (C) told."
         },
         {
           "stem": "Applicants for this role must be able to ------- both Japanese and English fluently.",
-          "options": { "A": "say", "B": "tell", "C": "talk", "D": "speak" },
+          "options": {
+            "A": "say",
+            "B": "tell",
+            "C": "talk",
+            "D": "speak"
+          },
           "answer": "D",
           "explanationVi": "Nói một ngôn ngữ (Japanese and English) luôn dùng động từ (D) speak."
         }
       ],
       "faqs": [
-        { "question": "Trong câu tường thuật nên dùng Say hay Tell?", "answer": "Nếu có người nghe ngay sau động từ (she told me that...), dùng Tell. Nếu không nêu người nghe (she said that...), dùng Say." }
+        {
+          "question": "Trong câu tường thuật nên dùng Say hay Tell?",
+          "answer": "Nếu có người nghe ngay sau động từ (she told me that...), dùng Tell. Nếu không nêu người nghe (she said that...), dùng Say."
+        }
       ],
-      "relatedGrammarSlug": "cau-tuong-thuat",
-      "relatedVocabSlugs": ["conference", "fluent"]
+      "relatedGrammarSlug": "cach-doi-cau-truc-tiep-sang-cau-gian-tiep",
+      "relatedVocabSlugs": [
+        "agenda",
+        "negotiate"
+      ]
     },
     {
       "slug": "make-va-do",
@@ -264,79 +553,159 @@
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Make nhấn mạnh vào việc TẠO RA một sản phẩm, quyết định, kế hoạch hay kết quả mới (make a decision, make a reservation, make progress). Do nhấn mạnh vào việc THỰC HIỆN một nhiệm vụ, công việc, nghiên cứu hay hành động lặp lại (do business, do research, do a favor).",
-      "items": ["Make", "Do"],
+      "items": [
+        "Make",
+        "Do"
+      ],
       "comparisonTable": [
-        { "criterion": "Bản chất", "values": ["Tạo ra cái mới / ra quyết định", "Thực hiện nhiệm vụ / công việc"] },
-        { "criterion": "Cụm TOEIC hay thi nhất", "values": ["make a reservation / decision / profit / mistake / effort", "do business / research / a survey / a favor / one's best"] }
+        {
+          "criterion": "Bản chất",
+          "values": [
+            "Tạo ra cái mới / ra quyết định",
+            "Thực hiện nhiệm vụ / công việc"
+          ]
+        },
+        {
+          "criterion": "Cụm TOEIC hay thi nhất",
+          "values": [
+            "make a reservation / decision / profit / mistake / effort",
+            "do business / research / a survey / a favor / one's best"
+          ]
+        }
       ],
       "trapsVi": [
         "Dịch từng chữ 'làm nghiên cứu' thành 'make research' (SAI → do research) hoặc 'làm bài tập/công việc' thành 'make homework' (SAI → do homework).",
         "Ngược lại: 'đặt chỗ' phải là 'make a reservation', 'gây ra lỗi' là 'make a mistake', 'đạt tiến bộ' là 'make progress'."
       ],
       "examples": [
-        { "en": "Before expanding overseas, the firm conducted extensive market research (did research).", "vi": "Trước khi mở rộng ra nước ngoài, công ty đã tiến hành nghiên cứu thị trường sâu rộng." },
-        { "en": "Please call the front desk to make a reservation for the conference room.", "vi": "Vui lòng gọi lễ tân để đặt trước phòng họp." }
+        {
+          "en": "Before expanding overseas, the firm conducted extensive market research (did research).",
+          "vi": "Trước khi mở rộng ra nước ngoài, công ty đã tiến hành nghiên cứu thị trường sâu rộng."
+        },
+        {
+          "en": "Please call the front desk to make a reservation for the conference room.",
+          "vi": "Vui lòng gọi lễ tân để đặt trước phòng họp."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Our accounting team worked overtime to ensure we did not ------- any calculation mistakes.",
-          "options": { "A": "do", "B": "make", "C": "take", "D": "perform" },
+          "options": {
+            "A": "do",
+            "B": "make",
+            "C": "take",
+            "D": "perform"
+          },
           "answer": "B",
           "explanationVi": "Collocation cố định: 'make a mistake' (mắc lỗi) → chọn (B) make."
         },
         {
           "stem": "We have been ------- business with suppliers in Southeast Asia for over ten years.",
-          "options": { "A": "making", "B": "creating", "C": "doing", "D": "building" },
+          "options": {
+            "A": "making",
+            "B": "creating",
+            "C": "doing",
+            "D": "building"
+          },
           "answer": "C",
           "explanationVi": "Collocation cố định: 'do business with' (làm ăn kinh doanh với ai) → chọn (C) doing."
         }
       ],
       "faqs": [
-        { "question": "Có mẹo nhanh nào để không nhầm Make và Do?", "answer": "Nếu kết quả để lại một thứ mới (kế hoạch, tiền lời, cuộc hẹn, quyết định, tiếng ồn) → Make. Nếu là đầu việc/nhiệm vụ chung chung (việc nhà, kinh doanh, nghiên cứu, thiện chí) → Do." }
+        {
+          "question": "Có mẹo nhanh nào để không nhầm Make và Do?",
+          "answer": "Nếu kết quả để lại một thứ mới (kế hoạch, tiền lời, cuộc hẹn, quyết định, tiếng ồn) → Make. Nếu là đầu việc/nhiệm vụ chung chung (việc nhà, kinh doanh, nghiên cứu, thiện chí) → Do."
+        }
       ],
       "relatedGrammarSlug": "dong-tu",
-      "relatedVocabSlugs": ["reservation", "profit"]
+      "relatedVocabSlugs": [
+        "reservation",
+        "profitable"
+      ]
     },
     {
       "slug": "beside-va-besides",
-      "title": "Phân biệt Beside và Besides (Khác 1 chữ 's', khác hoàn toàn nghĩa)",
+      "title": "Phân biệt Beside và Besides chuẩn nhất (Mẹo nhớ 3 giây)",
       "targetKeyword": "phân biệt beside và besides",
       "category": "Giới từ & Trạng từ liên kết",
       "toeicBand": "550–800",
       "updatedAt": "2026-12-08",
       "answerFirst": "Beside (KHÔNG có 's') là giới từ chỉ vị trí nghĩa là 'bên cạnh' (= next to). Besides (CÓ 's') mang nghĩa 'ngoài ra, bên cạnh đó' (= in addition to / furthermore), dùng được cả làm giới từ lẫn trạng từ nối câu.",
-      "items": ["Beside", "Besides"],
+      "items": [
+        "Beside",
+        "Besides"
+      ],
       "comparisonTable": [
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Ở bên cạnh (vị trí vật lý)", "Ngoài ... ra / Hơn nữa (bổ sung ý)"] },
-        { "criterion": "Từ đồng nghĩa", "values": ["next to / by", "in addition to / apart from / moreover"] },
-        { "criterion": "Ví dụ", "values": ["Sit beside me.", "Besides English, she speaks French."] }
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Ở bên cạnh (vị trí vật lý)",
+            "Ngoài ... ra / Hơn nữa (bổ sung ý)"
+          ]
+        },
+        {
+          "criterion": "Từ đồng nghĩa",
+          "values": [
+            "next to / by",
+            "in addition to / apart from / moreover"
+          ]
+        },
+        {
+          "criterion": "Ví dụ",
+          "values": [
+            "Sit beside me.",
+            "Besides English, she speaks French."
+          ]
+        }
       ],
       "trapsVi": [
         "Thấy đứng đầu câu kèm dấu phẩy '-------, the software is free' nhưng chọn 'Beside' (SAI) — trạng từ nối câu bổ sung ý bắt buộc có 's': 'Besides,'."
       ],
       "examples": [
-        { "en": "The visitor parking lot is located right beside the main entrance.", "vi": "Bãi đỗ xe cho khách nằm ngay bên cạnh cổng chính." },
-        { "en": "Besides offering competitive salaries, the company provides full health insurance.", "vi": "Ngoài việc trả lương cạnh tranh, công ty còn cung cấp bảo hiểm y tế đầy đủ." }
+        {
+          "en": "The visitor parking lot is located right beside the main entrance.",
+          "vi": "Bãi đỗ xe cho khách nằm ngay bên cạnh cổng chính."
+        },
+        {
+          "en": "Besides offering competitive salaries, the company provides full health insurance.",
+          "vi": "Ngoài việc trả lương cạnh tranh, công ty còn cung cấp bảo hiểm y tế đầy đủ."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "------- reducing energy bills, solar panels also increase the property's market value.",
-          "options": { "A": "Beside", "B": "Besides", "C": "Next to", "D": "Near" },
+          "options": {
+            "A": "Beside",
+            "B": "Besides",
+            "C": "Next to",
+            "D": "Near"
+          },
           "answer": "B",
           "explanationVi": "Câu mang nghĩa bổ sung 'Ngoài việc giảm hóa đơn điện...' → chọn (B) Besides."
         },
         {
           "stem": "Please place the signed contract in the blue folder ------- the printer.",
-          "options": { "A": "besides", "B": "moreover", "C": "beside", "D": "in addition" },
+          "options": {
+            "A": "besides",
+            "B": "moreover",
+            "C": "beside",
+            "D": "in addition"
+          },
           "answer": "C",
           "explanationVi": "Chỉ vị trí vật lý 'bên cạnh máy in' → chọn (C) beside."
         }
       ],
       "faqs": [
-        { "question": "Besides có dùng giống Except không?", "answer": "Ngược nghĩa nhau! 'Besides' mang nghĩa CỘNG THÊM (bao gồm cả thứ đó), còn 'Except' mang nghĩa TRỪ RA (loại bỏ thứ đó)." }
+        {
+          "question": "Besides có dùng giống Except không?",
+          "answer": "Ngược nghĩa nhau! 'Besides' mang nghĩa CỘNG THÊM (bao gồm cả thứ đó), còn 'Except' mang nghĩa TRỪ RA (loại bỏ thứ đó)."
+        }
       ],
       "relatedGrammarSlug": "gioi-tu",
-      "relatedVocabSlugs": ["entrance", "insurance"]
+      "relatedVocabSlugs": [
+        "entrance",
+        "insurance"
+      ]
     },
     {
       "slug": "hard-va-hardly",
@@ -346,39 +715,82 @@
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Hard vừa là tính từ vừa là trạng từ mang nghĩa 'chăm chỉ, vất vả, cứng, khó' (work hard = làm việc chăm chỉ). Hardly là trạng từ mang nghĩa PHỦ ĐỊNH 'hầu như không' (= almost not / barely). Viết 'work hardly' nghĩa là 'hầu như không làm việc' — ngược hoàn toàn ý định!",
-      "items": ["Hard (adj/adv)", "Hardly (adv)"],
+      "items": [
+        "Hard (adj/adv)",
+        "Hardly (adv)"
+      ],
       "comparisonTable": [
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Chăm chỉ, nỗ lực / khó / cứng", "Hầu như không (mang nghĩa phủ định)"] },
-        { "criterion": "Vị trí trong câu", "values": ["Đứng SAU động từ (work hard)", "Đứng TRƯỚC động từ thường / SAU 'be' (hardly ever)"] },
-        { "criterion": "Cặp từ tương tự", "values": ["late (muộn) / near (gần)", "lately (gần đây) / nearly (gần như)"] }
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Chăm chỉ, nỗ lực / khó / cứng",
+            "Hầu như không (mang nghĩa phủ định)"
+          ]
+        },
+        {
+          "criterion": "Vị trí trong câu",
+          "values": [
+            "Đứng SAU động từ (work hard)",
+            "Đứng TRƯỚC động từ thường / SAU 'be' (hardly ever)"
+          ]
+        },
+        {
+          "criterion": "Cặp từ tương tự",
+          "values": [
+            "late (muộn) / near (gần)",
+            "lately (gần đây) / nearly (gần như)"
+          ]
+        }
       ],
       "trapsVi": [
         "Thấy cần trạng từ bổ nghĩa cho 'work' nên tự động thêm '-ly' thành 'work hardly' (SAI hoàn toàn về nghĩa!).",
         "Dùng thêm 'not' với 'hardly' (SAI: I can't hardly hear → ĐÚNG: I can hardly hear)."
       ],
       "examples": [
-        { "en": "The engineering team worked hard to meet the tight launch deadline.", "vi": "Đội ngũ kỹ sư đã làm việc chăm chỉ để kịp hạn chót ra mắt gấp rút." },
-        { "en": "There was hardly any time left to review the final slides.", "vi": "Hầu như không còn chút thời gian nào để xem lại các slide cuối." }
+        {
+          "en": "The engineering team worked hard to meet the tight launch deadline.",
+          "vi": "Đội ngũ kỹ sư đã làm việc chăm chỉ để kịp hạn chót ra mắt gấp rút."
+        },
+        {
+          "en": "There was hardly any time left to review the final slides.",
+          "vi": "Hầu như không còn chút thời gian nào để xem lại các slide cuối."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Because the speaker's microphone malfunctioned, attendees in the back row could ------- hear him.",
-          "options": { "A": "hard", "B": "hardly", "C": "harder", "D": "hardness" },
+          "options": {
+            "A": "hard",
+            "B": "hardly",
+            "C": "harder",
+            "D": "hardness"
+          },
           "answer": "B",
           "explanationVi": "Micro bị hỏng nên hàng ghế sau 'hầu như không thể' nghe thấy → chọn (B) hardly."
         },
         {
           "stem": "Ms. Lin worked exceptionally ------- throughout the fiscal year to exceed her sales quota.",
-          "options": { "A": "hardly", "B": "hard", "C": "hardship", "D": "harden" },
+          "options": {
+            "A": "hardly",
+            "B": "hard",
+            "C": "hardship",
+            "D": "harden"
+          },
           "answer": "B",
           "explanationVi": "Làm việc 'vô cùng chăm chỉ' để vượt chỉ tiêu → chọn trạng từ (B) hard."
         }
       ],
       "faqs": [
-        { "question": "Ngoài Hard/Hardly còn cặp trạng từ nào tương tự trong TOEIC?", "answer": "Bộ 4 kinh điển: hard (chăm chỉ) vs hardly (hầu như không); late (muộn) vs lately (gần đây); near (gần) vs nearly (gần như); high (cao) vs highly (rất, cực kỳ)." }
+        {
+          "question": "Ngoài Hard/Hardly còn cặp trạng từ nào tương tự trong TOEIC?",
+          "answer": "Bộ 4 kinh điển: hard (chăm chỉ) vs hardly (hầu như không); late (muộn) vs lately (gần đây); near (gần) vs nearly (gần như); high (cao) vs highly (rất, cực kỳ)."
+        }
       ],
       "relatedGrammarSlug": "trang-tu",
-      "relatedVocabSlugs": ["deadline", "exceed"]
+      "relatedVocabSlugs": [
+        "deadline",
+        "exceed"
+      ]
     },
     {
       "slug": "few-a-few-little-a-little",
@@ -388,39 +800,90 @@
       "toeicBand": "450–700",
       "updatedAt": "2026-12-08",
       "answerFirst": "Few / A few đi với Danh từ ĐẾM ĐƯỢC số nhiều (books, employees). Little / A little đi với Danh từ KHÔNG ĐẾM ĐƯỢC (time, money, information). Có 'a' (a few / a little) mang nghĩa TÍCH CỰC 'có một ít, đủ dùng'; không có 'a' (few / little) mang nghĩa TIÊU CỰC 'rất ít, hầu như không đủ'.",
-      "items": ["A few", "Few", "A little", "Little"],
+      "items": [
+        "A few",
+        "Few",
+        "A little",
+        "Little"
+      ],
       "comparisonTable": [
-        { "criterion": "Loại danh từ", "values": ["Đếm được số nhiều", "Đếm được số nhiều", "Không đếm được", "Không đếm được"] },
-        { "criterion": "Sắc thái nghĩa", "values": ["Một vài (tích cực, đủ)", "Rất ít (tiêu cực, thiếu)", "Một chút (tích cực, đủ)", "Rất ít (tiêu cực, hầu như không)"] },
-        { "criterion": "Ví dụ", "values": ["a few questions", "few applicants met the standard", "a little patience", "little progress was made"] }
+        {
+          "criterion": "Loại danh từ",
+          "values": [
+            "Đếm được số nhiều",
+            "Đếm được số nhiều",
+            "Không đếm được",
+            "Không đếm được"
+          ]
+        },
+        {
+          "criterion": "Sắc thái nghĩa",
+          "values": [
+            "Một vài (tích cực, đủ)",
+            "Rất ít (tiêu cực, thiếu)",
+            "Một chút (tích cực, đủ)",
+            "Rất ít (tiêu cực, hầu như không)"
+          ]
+        },
+        {
+          "criterion": "Ví dụ",
+          "values": [
+            "a few questions",
+            "few applicants met the standard",
+            "a little patience",
+            "little progress was made"
+          ]
+        }
       ],
       "trapsVi": [
         "Dùng 'a few' với danh từ không đếm được hay bẫy trong TOEIC như 'information, equipment, advice, furniture' (SAI: a few information → ĐÚNG: a little information).",
         "Không đọc ngữ cảnh câu để phân biệt sắc thái tích cực (a few) vs tiêu cực (few)."
       ],
       "examples": [
-        { "en": "We still have a few seats available for tomorrow's seminar.", "vi": "Chúng tôi vẫn còn một vài chỗ trống cho hội thảo ngày mai." },
-        { "en": "There is little chance that the merger will be approved before June.", "vi": "Có rất ít cơ hội thương vụ sáp nhập sẽ được phê duyệt trước tháng Sáu." }
+        {
+          "en": "We still have a few seats available for tomorrow's seminar.",
+          "vi": "Chúng tôi vẫn còn một vài chỗ trống cho hội thảo ngày mai."
+        },
+        {
+          "en": "There is little chance that the merger will be approved before June.",
+          "vi": "Có rất ít cơ hội thương vụ sáp nhập sẽ được phê duyệt trước tháng Sáu."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Only a ------- changes are needed before we send the brochure to the printer.",
-          "options": { "A": "little", "B": "few", "C": "much", "D": "less" },
+          "options": {
+            "A": "little",
+            "B": "few",
+            "C": "much",
+            "D": "less"
+          },
           "answer": "B",
           "explanationVi": "'changes' là danh từ đếm được số nhiều và có sẵn 'a' phía trước → chọn (B) few (a few changes)."
         },
         {
           "stem": "With ------- funding remaining in this quarter's budget, the team postponed the upgrade.",
-          "options": { "A": "few", "B": "many", "C": "little", "D": "several" },
+          "options": {
+            "A": "few",
+            "B": "many",
+            "C": "little",
+            "D": "several"
+          },
           "answer": "C",
           "explanationVi": "'funding' (nguồn vốn) là danh từ không đếm được và mang nghĩa tiêu cực (quá ít nên phải hoãn) → chọn (C) little."
         }
       ],
       "faqs": [
-        { "question": "'Only a few' và 'Very few' khác nhau thế nào?", "answer": "Cả hai đều nhấn mạnh số lượng nhỏ, nhưng 'only a few' nhấn mạnh sự giới hạn trung tính (chỉ vài cái), còn 'very few' nhấn mạnh sự khan hiếm tiêu cực (rất hiếm)." }
+        {
+          "question": "'Only a few' và 'Very few' khác nhau thế nào?",
+          "answer": "Cả hai đều nhấn mạnh số lượng nhỏ, nhưng 'only a few' nhấn mạnh sự giới hạn trung tính (chỉ vài cái), còn 'very few' nhấn mạnh sự khan hiếm tiêu cực (rất hiếm)."
+        }
       ],
       "relatedGrammarSlug": "danh-tu",
-      "relatedVocabSlugs": ["equipment", "budget"]
+      "relatedVocabSlugs": [
+        "equipment",
+        "budget"
+      ]
     },
     {
       "slug": "borrow-va-lend",
@@ -430,80 +893,170 @@
       "toeicBand": "450–650",
       "updatedAt": "2026-12-08",
       "answerFirst": "Borrow nghĩa là 'MƯỢN' (nhận đồ từ người khác về phía mình: borrow something FROM someone). Lend nghĩa là 'CHO MƯỢN' (đưa đồ của mình cho người khác: lend someone something / lend something TO someone). Nhìn giới từ: thấy FROM → Borrow; thấy TO → Lend.",
-      "items": ["Borrow", "Lend"],
+      "items": [
+        "Borrow",
+        "Lend"
+      ],
       "comparisonTable": [
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Đi mượn (nhận vào)", "Cho mượn (đưa ra)"] },
-        { "criterion": "Giới từ đi kèm", "values": ["borrow + N + FROM + ai", "lend + N + TO + ai (hoặc lend + ai + N)"] },
-        { "criterion": "Quá khứ & Phân từ", "values": ["borrow – borrowed – borrowed", "lend – lent – lent"] }
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Đi mượn (nhận vào)",
+            "Cho mượn (đưa ra)"
+          ]
+        },
+        {
+          "criterion": "Giới từ đi kèm",
+          "values": [
+            "borrow + N + FROM + ai",
+            "lend + N + TO + ai (hoặc lend + ai + N)"
+          ]
+        },
+        {
+          "criterion": "Quá khứ & Phân từ",
+          "values": [
+            "borrow – borrowed – borrowed",
+            "lend – lent – lent"
+          ]
+        }
       ],
       "trapsVi": [
         "Nói 'Can you borrow me your pen?' (SAI kinh điển của người Việt!). Đúng phải là 'Can you lend me your pen?' hoặc 'Can I borrow your pen?'."
       ],
       "examples": [
-        { "en": "Employees can borrow reference books from the company library for two weeks.", "vi": "Nhân viên có thể mượn sách tham khảo từ thư viện công ty trong hai tuần." },
-        { "en": "Could you lend me your HDMI adapter for the client presentation?", "vi": "Bạn có thể cho tôi mượn đầu chuyển HDMI cho buổi thuyết trình với khách hàng không?" }
+        {
+          "en": "Employees can borrow reference books from the company library for two weeks.",
+          "vi": "Nhân viên có thể mượn sách tham khảo từ thư viện công ty trong hai tuần."
+        },
+        {
+          "en": "Could you lend me your HDMI adapter for the client presentation?",
+          "vi": "Bạn có thể cho tôi mượn đầu chuyển HDMI cho buổi thuyết trình với khách hàng không?"
+        }
       ],
       "miniQuiz": [
         {
           "stem": "Small startups often ------- capital from commercial banks to expand operations.",
-          "options": { "A": "lend", "B": "borrow", "C": "lent", "D": "loan" },
+          "options": {
+            "A": "lend",
+            "B": "borrow",
+            "C": "lent",
+            "D": "loan"
+          },
           "answer": "B",
           "explanationVi": "Phía sau có giới từ 'from commercial banks' (vay/mượn vốn từ ngân hàng) → chọn (B) borrow."
         },
         {
           "stem": "The IT desk will gladly ------- a backup laptop to any staff member traveling abroad.",
-          "options": { "A": "borrow", "B": "borrowing", "C": "lend", "D": "rent from" },
+          "options": {
+            "A": "borrow",
+            "B": "borrowing",
+            "C": "lend",
+            "D": "rent from"
+          },
           "answer": "C",
           "explanationVi": "Cấu trúc 'lend something TO someone' (cho nhân viên mượn laptop dự phòng) → chọn (C) lend."
         }
       ],
       "faqs": [
-        { "question": "Borrow khác gì với Rent và Hire?", "answer": "'Borrow' là mượn miễn phí không trả tiền; 'Rent' (nhà, xe, thiết bị) và 'Hire' (thuê nhân sự / thuê đồ ở Anh-Anh) đều phải trả phí." }
+        {
+          "question": "Borrow khác gì với Rent và Hire?",
+          "answer": "'Borrow' là mượn miễn phí không trả tiền; 'Rent' (nhà, xe, thiết bị) và 'Hire' (thuê nhân sự / thuê đồ ở Anh-Anh) đều phải trả phí."
+        }
       ],
       "relatedGrammarSlug": "dong-tu",
-      "relatedVocabSlugs": ["capital", "presentation"]
+      "relatedVocabSlugs": [
+        "budget",
+        "presentation"
+      ]
     },
     {
       "slug": "used-to-be-used-to-get-used-to",
-      "title": "Phân biệt Used to, Be used to và Get used to (Công thức V-bare vs V-ing)",
+      "title": "Phân biệt Used to, Be used to và Get used to dễ nhớ",
       "targetKeyword": "phân biệt used to be used to get used to",
       "category": "Cấu trúc động từ hay thi",
       "toeicBand": "500–750",
       "updatedAt": "2026-12-08",
       "answerFirst": "Used to + V nguyên mẫu diễn tả thói quen TRONG QUÁ KHỨ nay đã bỏ ('đã từng'). Be used to + V-ing / N diễn tả trạng thái ĐÃ QUEN VỚI việc gì ở hiện tại. Get used to + V-ing / N diễn tả quá trình ĐANG TẬP LÀM QUEN với việc gì.",
-      "items": ["Used to + V", "Be used to + V-ing/N", "Get used to + V-ing/N"],
+      "items": [
+        "Used to + V",
+        "Be used to + V-ing/N",
+        "Get used to + V-ing/N"
+      ],
       "comparisonTable": [
-        { "criterion": "Sau 'to' là gì?", "values": ["V nguyên mẫu (bare infinitive)", "V-ing hoặc Danh từ", "V-ing hoặc Danh từ"] },
-        { "criterion": "Nghĩa tiếng Việt", "values": ["Đã từng (quá khứ, giờ không còn)", "Đã quen với (trạng thái)", "Đang làm quen với (quá trình)"] },
-        { "criterion": "Ví dụ", "values": ["I used to commute by bus.", "She is used to working remotely.", "He is getting used to the new CRM."] }
+        {
+          "criterion": "Sau 'to' là gì?",
+          "values": [
+            "V nguyên mẫu (bare infinitive)",
+            "V-ing hoặc Danh từ",
+            "V-ing hoặc Danh từ"
+          ]
+        },
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Đã từng (quá khứ, giờ không còn)",
+            "Đã quen với (trạng thái)",
+            "Đang làm quen với (quá trình)"
+          ]
+        },
+        {
+          "criterion": "Ví dụ",
+          "values": [
+            "I used to commute by bus.",
+            "She is used to working remotely.",
+            "He is getting used to the new CRM."
+          ]
+        }
       ],
       "trapsVi": [
         "Thấy chữ 'to' trong 'be used to' nên chọn V nguyên mẫu (SAI: I am used to wake up early → ĐÚNG: I am used to waking up early).",
         "Nhầm với câu bị động 'be used to + V' mang nghĩa 'được dùng để làm gì' (VD: This software is used to track inventory — chủ ngữ là VẬT!)."
       ],
       "examples": [
-        { "en": "This building used to house the city's central post office.", "vi": "Tòa nhà này từng là trụ sở bưu điện trung tâm của thành phố." },
-        { "en": "Our support team is used to handling high call volumes during holiday sales.", "vi": "Đội hỗ trợ của chúng tôi đã quen xử lý lượng cuộc gọi lớn vào dịp sale lễ." }
+        {
+          "en": "This building used to house the city's central post office.",
+          "vi": "Tòa nhà này từng là trụ sở bưu điện trung tâm của thành phố."
+        },
+        {
+          "en": "Our support team is used to handling high call volumes during holiday sales.",
+          "vi": "Đội hỗ trợ của chúng tôi đã quen xử lý lượng cuộc gọi lớn vào dịp sale lễ."
+        }
       ],
       "miniQuiz": [
         {
           "stem": "After three months in Tokyo, David is finally getting used to ------- on crowded trains.",
-          "options": { "A": "commute", "B": "commuting", "C": "commuted", "D": "commuter" },
+          "options": {
+            "A": "commute",
+            "B": "commuting",
+            "C": "commuted",
+            "D": "commuter"
+          },
           "answer": "B",
           "explanationVi": "Cấu trúc 'get used to + V-ing' (đang quen dần với việc đi làm bằng tàu đông) → chọn (B) commuting."
         },
         {
           "stem": "Before adopting cloud accounting, the company ------- all invoices manually on paper.",
-          "options": { "A": "is used to process", "B": "used to process", "C": "used to processing", "D": "got used to process" },
+          "options": {
+            "A": "is used to process",
+            "B": "used to process",
+            "C": "used to processing",
+            "D": "got used to process"
+          },
           "answer": "B",
           "explanationVi": "Diễn tả thói quen trong quá khứ trước khi đổi sang phần mềm cloud ('đã từng xử lý thủ công') → chọn (B) used to process."
         }
       ],
       "faqs": [
-        { "question": "Khi nào 'be used to' đi với V nguyên mẫu?", "answer": "Khi chủ ngữ là VẬT / CÔNG CỤ và câu mang nghĩa bị động 'được sử dụng để làm gì' (VD: A thermometer is used to measure temperature). Khi chủ ngữ là NGƯỜI mang nghĩa 'quen với', luôn dùng V-ing / Danh từ." }
+        {
+          "question": "Khi nào 'be used to' đi với V nguyên mẫu?",
+          "answer": "Khi chủ ngữ là VẬT / CÔNG CỤ và câu mang nghĩa bị động 'được sử dụng để làm gì' (VD: A thermometer is used to measure temperature). Khi chủ ngữ là NGƯỜI mang nghĩa 'quen với', luôn dùng V-ing / Danh từ."
+        }
       ],
-      "relatedGrammarSlug": "danh-dong-tu-va-dong-tu-nguyen-mau",
-      "relatedVocabSlugs": ["invoice", "inventory"]
+      "relatedGrammarSlug": "dong-tu",
+      "relatedVocabSlugs": [
+        "invoice",
+        "inventory"
+      ]
     }
   ]
 }

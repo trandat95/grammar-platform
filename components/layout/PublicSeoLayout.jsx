@@ -299,7 +299,7 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 </Link>
               </li>
               <li>
-                <Link href="/?view=diagnostic" style={footerLinkStyle}>
+                <Link href="/toeic/diagnostic" style={footerLinkStyle}>
                   Chẩn đoán trình độ AI
                 </Link>
               </li>
@@ -345,7 +345,7 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
                 </Link>
               </li>
               <li>
-                <Link href="/?view=vip" style={footerLinkStyle}>
+                <Link href="/?view=vip" rel="nofollow" style={footerLinkStyle}>
                   Mở khóa VIP
                 </Link>
               </li>

@@ -83,7 +83,7 @@ export default function NguPhapHubPage({ hub }) {
                 fontSize: "0.95rem",
               }}
             />
-            <Link href="/?view=diagnostic" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/diagnostic" className="ds-focusable" style={primaryCtaStyle}>
               Chẩn đoán trình độ miễn phí
             </Link>
           </div>

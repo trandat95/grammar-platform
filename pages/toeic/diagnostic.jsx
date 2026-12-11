@@ -84,6 +84,10 @@ export default function ToeicDiagnosticPage() {
               </a>
             </div>
 
+            <h1 style={{ margin: '0 0 0.75rem', fontSize: '1.35rem', fontWeight: 900, color: 'var(--ds-text-heading)' }}>
+              Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Thích Ứng Miễn Phí (AI IRT 3PL)
+            </h1>
+
             <ToeicDiagnosticSession
               userId={uid}
               targetScore={650}

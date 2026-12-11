@@ -22,7 +22,14 @@ export default function SeoHead({
   jsonLd = null,
 }) {
   const safeTitle = sanitizePublicText(title || `${SITE_NAME} — Tự học Ngữ pháp Tiếng Anh & Luyện thi TOEIC`);
-  const fullTitle = safeTitle.includes(SITE_NAME) ? safeTitle : `${safeTitle} | ${SITE_DISPLAY_NAME}`;
+  let fullTitle = safeTitle;
+  if (!/grammarpro/i.test(safeTitle)) {
+    if (safeTitle.length <= 44) {
+      fullTitle = `${safeTitle} | ${SITE_DISPLAY_NAME}`;
+    } else if (safeTitle.length <= 49) {
+      fullTitle = `${safeTitle} | ${SITE_NAME}`;
+    }
+  }
   const safeDescription = sanitizePublicText(description || "");
   const canonicalUrl = buildCanonicalUrl(path);
   const resolvedOgImage = ogImage && ogImage.startsWith("http") ? ogImage : DEFAULT_OG_IMAGE;
@@ -34,6 +41,8 @@ export default function SeoHead({
       <title key="title">{fullTitle}</title>
       {safeDescription && <meta key="description" name="description" content={safeDescription} />}
       <link key="canonical" rel="canonical" href={canonicalUrl} />
+      <link key="hreflang-vi" rel="alternate" hrefLang="vi-VN" href={canonicalUrl} />
+      <link key="hreflang-default" rel="alternate" hrefLang="x-default" href={canonicalUrl} />
       <meta
         key="robots"
         name="robots"

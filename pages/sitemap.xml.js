@@ -44,12 +44,12 @@ function getLatestDate(dates, fallbackDate) {
 }
 
 const CLUSTER_LASTMOD = {
-  core: "2026-12-08",
-  grammar: getFileLastmod("data/ui/preview_data.json", "2026-12-03"),
-  vocab: getFileLastmod("data/seo/vocab_xray_enrichment.json", "2026-12-08"),
-  confusable: getFileLastmod("data/seo/confusable_pairs.json", "2026-12-08"),
-  exam: getFileLastmod("lib/seo/exam-loader.js", "2026-12-08"),
-  arcade: "2026-12-06",
+  core: "2026-12-11",
+  grammar: getFileLastmod("data/ui/preview_data.json", "2026-12-11"),
+  vocab: getFileLastmod("data/seo/vocab_xray_enrichment.json", "2026-12-11"),
+  confusable: getFileLastmod("data/seo/confusable_pairs.json", "2026-12-11"),
+  exam: getFileLastmod("lib/seo/exam-loader.js", "2026-12-11"),
+  arcade: "2026-12-11",
   blog: getFileLastmod("data/seo/blog_posts.json", "2026-12-06"),
 };
 
