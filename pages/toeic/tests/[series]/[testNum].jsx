@@ -16,6 +16,10 @@ import { queueLinkedFlashcards } from '../../../../lib/toeic/flashcard-client-st
 import { getSeriesMeta, toPublicSeriesSlug } from '../../../../lib/toeic/series-slugs';
 import { createItemTelemetryTracker } from '../../../../lib/ds/telemetry-tracker';
 import DsStaminaDecayCard from '../../../../components/ds/DsStaminaDecayCard';
+import {
+  recordQuestionAttemptOutcome,
+  recordBatchQuestionAttemptOutcomes,
+} from '../../../../lib/learning/question-mistake-tracker';
 
 export default function TestSimulationPage() {
   const router = useRouter();
@@ -301,6 +305,21 @@ export default function TestSimulationPage() {
   };
 
   const finalizeExamSubmission = async () => {
+    if (examSessionMode === 'exam') {
+      const answeredBatch = readingQuestions
+        .filter((q) => Boolean(q?.id && userAnswers[q.id]))
+        .map((q) => ({
+          questionId: q.id,
+          isCorrect: userAnswers[q.id] === q.correct_answer,
+          selectedChoice: userAnswers[q.id],
+        }));
+      if (answeredBatch.length > 0) {
+        recordBatchQuestionAttemptOutcomes(answeredBatch, {
+          userId: globalAuth.currentUser?.id,
+          batchToken: clientAttemptId || `exam_${publicSeriesSlug}_${testNum}`,
+        });
+      }
+    }
     setExamSubmitted(true);
     setIsReviewMode(true);
     setShowUnansweredDrawer(false);
@@ -541,6 +560,14 @@ export default function TestSimulationPage() {
       telemetryRef.current = createItemTelemetryTracker({ sourceMode: 'toeic_exam' });
     }
     const q = readingQuestions.find((item) => item.id === qId);
+    if (examSessionMode === 'practice' && !userAnswers[qId] && q && q.part !== 5) {
+      recordQuestionAttemptOutcome({
+        questionId: qId,
+        isCorrect: q.correct_answer ? optKey === q.correct_answer : false,
+        selectedChoice: optKey,
+        userId: globalAuth.currentUser?.id,
+      });
+    }
     telemetryRef.current.recordAnswer(qId, {
       selectedOption: optKey,
       isCorrect: q?.correct_answer ? optKey === q.correct_answer : false,

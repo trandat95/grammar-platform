@@ -4,6 +4,11 @@ import { ToeicBadge } from './ui';
 import DsQuestionComplexityBadge from '../ds/DsQuestionComplexityBadge';
 import DsMinimalPairDrillCard from '../ds/DsMinimalPairDrillCard';
 import { recordToeicWeakGap, resolveToeicToGrammarQuest } from '../../lib/toeic/toeic-grammar-bridge';
+import QuestionMistakeStreakBadge from '../learning/QuestionMistakeStreakBadge';
+import {
+  getQuestionAttemptOutcome,
+  recordQuestionAttemptOutcome,
+} from '../../lib/learning/question-mistake-tracker';
 
 /**
  * SentenceXRayCard Component (X-Ray 2.0 — Milestones MX1 to MX4)
@@ -446,6 +451,7 @@ export default function SentenceXRayCard({
   const [showFullAnalysis, setShowFullAnalysis] = useState(Boolean(forceReview));
   const [showQuickQuestPanel, setShowQuickQuestPanel] = useState(false);
   const [previewVocabKey, setPreviewVocabKey] = useState(null);
+  const [attemptOutcome, setAttemptOutcome] = useState(null);
 
   const aiAnalysis = question.ai_analysis || {};
   const xray = aiAnalysis.sentence_xray || null;
@@ -551,8 +557,10 @@ export default function SentenceXRayCard({
     setEliminatedOptions({});
     if (forceReview || (examMode === 'practice' && initialSelectedOption)) {
       setState(XRAY_STATES.SUBMITTED);
+      setAttemptOutcome(getQuestionAttemptOutcome(question.id));
     } else {
       setState(XRAY_STATES.SOLVING);
+      setAttemptOutcome(null);
     }
     setShowFullAnalysis(Boolean(forceReview));
     setShowQuickQuestPanel(false);
@@ -578,9 +586,10 @@ export default function SentenceXRayCard({
       setInspectedOption(initialSelectedOption || null);
       if (examMode === 'practice' && initialSelectedOption) {
         setState(XRAY_STATES.SUBMITTED);
+        setAttemptOutcome((prev) => prev || getQuestionAttemptOutcome(question.id));
       }
     }
-  }, [initialSelectedOption, examMode]);
+  }, [initialSelectedOption, examMode, question.id]);
 
   // Pacing Timer in SOLVING state
   useEffect(() => {
@@ -611,7 +620,15 @@ export default function SentenceXRayCard({
       setShowFullAnalysis(false);
     }
 
-        const isCorrect = optionKey === question.correct_answer;
+    const isCorrect = optionKey === question.correct_answer;
+    if (examMode === 'practice') {
+      const nextOutcome = recordQuestionAttemptOutcome({
+        questionId: question.id,
+        isCorrect,
+        selectedChoice: optionKey,
+      });
+      setAttemptOutcome(nextOutcome);
+    }
     if (!isCorrect) {
       recordToeicWeakGap({
         topicId: question.primary_grammar_topic_id || aiAnalysis.primary_topic_id,
@@ -1368,13 +1385,14 @@ export default function SentenceXRayCard({
             flexWrap: 'wrap'
           }}
         >
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', minWidth: 0, flexWrap: 'wrap' }}>
             <span style={{ display: 'inline-flex', color: isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)', flexShrink: 0 }}>
               <KitIcon name={isCorrect ? 'check-circle' : 'warning'} size={17} />
             </span>
             <span style={{ fontSize: '0.84rem', fontWeight: 800, color: 'var(--ds-text)' }}>
               {isCorrect ? 'Chính xác!' : `Chưa đúng • Đáp án (${question.correct_answer})`}
             </span>
+            <QuestionMistakeStreakBadge outcome={attemptOutcome} isCorrect={isCorrect} />
           </div>
 
           <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', marginLeft: 'auto', flexWrap: 'wrap' }}>
@@ -2250,9 +2268,16 @@ export default function SentenceXRayCard({
                           key={tOpt}
                           type="button"
                           disabled={!!currentTwinAnswer}
-                          onClick={() =>
-                            setTwinAnswersByIdx(prev => ({ ...prev, [activeTwinIdx]: tOpt }))
-                          }
+                          onClick={() => {
+                            if (currentTwin?.id) {
+                              recordQuestionAttemptOutcome({
+                                questionId: currentTwin.id,
+                                isCorrect: tOpt === currentTwin.correct_answer,
+                                selectedChoice: tOpt,
+                              });
+                            }
+                            setTwinAnswersByIdx(prev => ({ ...prev, [activeTwinIdx]: tOpt }));
+                          }}
                           style={{
                             display: 'flex',
                             alignItems: 'center',
@@ -2292,19 +2317,28 @@ export default function SentenceXRayCard({
                       }}
                     >
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '0.5rem', flexWrap: 'wrap' }}>
-                        <span
-                          style={{
-                            fontWeight: 800,
-                            color:
-                              currentTwinAnswer === currentTwin.correct_answer
-                                ? 'var(--ds-success)'
-                                : 'var(--ds-danger)'
-                          }}
-                        >
-                          {currentTwinAnswer === currentTwin.correct_answer
-                            ? '✓ Xuất sắc! Bạn đã gỡ điểm thành công ở câu sinh đôi này!'
-                            : `✗ Đáp án đúng là (${currentTwin.correct_answer}) "${currentTwin.options?.[currentTwin.correct_answer]}".`}
-                        </span>
+                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
+                          <span
+                            style={{
+                              fontWeight: 800,
+                              color:
+                                currentTwinAnswer === currentTwin.correct_answer
+                                  ? 'var(--ds-success)'
+                                  : 'var(--ds-danger)'
+                            }}
+                          >
+                            {currentTwinAnswer === currentTwin.correct_answer
+                              ? '✓ Xuất sắc! Bạn đã gỡ điểm thành công ở câu sinh đôi này!'
+                              : `✗ Đáp án đúng là (${currentTwin.correct_answer}) "${currentTwin.options?.[currentTwin.correct_answer]}".`}
+                          </span>
+                          {currentTwin?.id && (
+                            <QuestionMistakeStreakBadge
+                              outcome={getQuestionAttemptOutcome(currentTwin.id)}
+                              isCorrect={currentTwinAnswer === currentTwin.correct_answer}
+                              compact
+                            />
+                          )}
+                        </div>
 
                         {activeTwinIdx + 1 < twinQuestions.length && (
                           <button

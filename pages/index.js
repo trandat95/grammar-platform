@@ -81,6 +81,11 @@ import { BANNER_PATHS, CHAPTER_ICON_MAP, MASCOT_PATHS, OBJECT_3D_PATHS } from ".
 import { emitLearningAnalyticsEvent, M47_ANALYTICS_EVENTS } from "../lib/learning/behavioral-engine";
 import { migrateQuestionExplanation } from "../lib/explanation/explanation.migrator";
 import { generateRemedialRecommendation } from "../lib/explanation/remedial-engine";
+import QuestionMistakeStreakBadge from "../components/learning/QuestionMistakeStreakBadge";
+import {
+  getQuestionAttemptOutcome,
+  recordQuestionAttemptOutcome,
+} from "../lib/learning/question-mistake-tracker";
 const QuestionRenderer = dynamic(() => import("../components/question-engine/QuestionRenderer"), { ssr: false });
 import { resolveQuestionPresentation, QUESTION_MODES } from "../components/question-engine/resolver/QuestionTypeResolver";
 
@@ -2497,12 +2502,19 @@ export default function Home() {
 
     const answersList = q.answers.map((a) => a.correct);
     const isCorrect = isAnswerMatching(userInput, answersList);
+    const attemptOutcome = recordQuestionAttemptOutcome({
+      questionId: q.id,
+      isCorrect,
+      selectedChoice: userInput,
+      userId: currentUser?.id,
+    });
 
     setResults((prev) => ({
       ...prev,
       [q.id]: {
         checked: true,
         isCorrect: isCorrect,
+        attemptOutcome,
         feedback: isCorrect ? "Chính xác! Đáp án hoàn toàn đúng." : "Chưa chính xác. Xem đáp án mẫu bên dưới.",
       },
     }));
@@ -2825,11 +2837,18 @@ export default function Home() {
     }
 
     const isCorrect = isAnswerMatching(userAns, q.answers);
+    const attemptOutcome = recordQuestionAttemptOutcome({
+      questionId: q.id,
+      isCorrect,
+      selectedChoice: userAns,
+      userId: currentUser?.id,
+    });
     setQuizSingleChecks((prev) => ({
       ...prev,
       [q.id]: {
         checked: true,
         isCorrect: isCorrect,
+        attemptOutcome,
         feedback: isCorrect ? "Chính xác! Đáp án hoàn toàn đúng." : "Chưa chính xác. Xem gợi ý hoặc đối chiếu đáp án.",
       },
     }));
@@ -2911,6 +2930,14 @@ export default function Home() {
       }
 
       const isCorrect = isAnswerMatching(userAns, q.answers);
+      const attemptOutcome = quizSingleChecks[q.id]?.checked
+        ? quizSingleChecks[q.id]?.attemptOutcome
+        : recordQuestionAttemptOutcome({
+            questionId: q.id,
+            isCorrect,
+            selectedChoice: userAns,
+            userId: currentUser?.id,
+          });
 
       if (isCorrect) {
         correctCount += 1;
@@ -2934,6 +2961,7 @@ export default function Home() {
         question: q,
         userAnswer: userAns,
         isCorrect: isCorrect,
+        attemptOutcome,
       });
     });
 
@@ -3041,12 +3069,19 @@ export default function Home() {
   const checkSingleMistake = (item) => {
     const input = mistakeInputs[item.id] || "";
     const isCorrect = isAnswerMatching(input, item.answers);
+    const attemptOutcome = recordQuestionAttemptOutcome({
+      questionId: item.id,
+      isCorrect,
+      selectedChoice: input,
+      userId: currentUser?.id,
+    });
 
     setMistakeResults((prev) => ({
       ...prev,
       [item.id]: {
         checked: true,
         isCorrect: isCorrect,
+        attemptOutcome,
         feedback: isCorrect ? "Rất tốt! Bạn đã trả lời đúng câu này." : "Vẫn chưa đúng. Hãy đối chiếu đáp án mẫu bên dưới.",
       },
     }));
@@ -8173,6 +8208,7 @@ export default function Home() {
                       ? {
                           checked: true,
                           isCorrect: Boolean(detail.isCorrect),
+                          attemptOutcome: detail.attemptOutcome || null,
                           feedback: detail.isCorrect ? "✓ Chính xác" : "✕ Chưa đúng",
                         }
                       : singleCheck;
@@ -8753,9 +8789,16 @@ export default function Home() {
                           boxShadow: T.shadow,
                         }}
                       >
-                        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", marginBottom: "0.75rem" }}>
-                          <span style={{ fontSize: "0.75rem", fontFamily: "var(--font-sans)", color: T.textMuted, fontWeight: "600" }}>
-                            CÂU {idx + 1} • {item.topic_name}
+                        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem", marginBottom: "0.75rem" }}>
+                          <span style={{ display: "inline-flex", alignItems: "center", gap: "0.45rem", flexWrap: "wrap", fontSize: "0.75rem", fontFamily: "var(--font-sans)", color: T.textMuted, fontWeight: "600" }}>
+                            <span>CÂU {idx + 1} • {item.topic_name}</span>
+                            {!res?.checked && (
+                              <QuestionMistakeStreakBadge
+                                outcome={getQuestionAttemptOutcome(item.id, currentUser?.id)}
+                                isCorrect={false}
+                                compact
+                              />
+                            )}
                           </span>
                           <div style={{ display: "flex", alignItems: "center", gap: "0.55rem", flexWrap: "wrap" }}>
                             <button
@@ -8895,12 +8938,20 @@ export default function Home() {
                           <div
                             style={{
                               marginTop: "0.55rem",
+                              display: "flex",
+                              alignItems: "center",
+                              flexWrap: "wrap",
+                              gap: "0.45rem",
                               fontSize: "0.8rem",
-                              fontWeight: "500",
+                              fontWeight: "600",
                               color: res.isCorrect ? "var(--ds-success)" : "var(--ds-danger)",
                             }}
                           >
-                            {res.feedback}
+                            <span>{res.feedback}</span>
+                            <QuestionMistakeStreakBadge
+                              outcome={res.attemptOutcome}
+                              isCorrect={res.isCorrect}
+                            />
                           </div>
                         )}
 

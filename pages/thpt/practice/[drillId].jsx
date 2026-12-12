@@ -8,6 +8,7 @@ import ThptStructuredExplanation from '../../../components/thpt/ThptStructuredEx
 import useGlobalAuth from '../../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../../hooks/usePersistentTheme';
 import { recordThptMistakes, recordThptDailyActivity } from '../../../lib/thpt/thpt-client-store';
+import { recordQuestionAttemptOutcome } from '../../../lib/learning/question-mistake-tracker';
 import drillsIndex from '../../../data/thpt/drills_index.json';
 
 const SPRINT_SIZE = 10;
@@ -315,6 +316,13 @@ export default function ThptMicroDrillPage() {
                                 [{ ...currentQ, sourceTitle: pack?.title_vi || 'Luyện dạng bài THPT', userChoice: k }],
                                 userId
                               );
+                            } else {
+                              recordQuestionAttemptOutcome({
+                                questionId: currentQ.id,
+                                isCorrect: true,
+                                selectedChoice: k,
+                                userId,
+                              });
                             }
                           }
                         }}

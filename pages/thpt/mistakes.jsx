@@ -10,6 +10,7 @@ import useGlobalAuth from '../../hooks/useGlobalAuth';
 import usePersistentTheme from '../../hooks/usePersistentTheme';
 import {
   getThptMistakes,
+  recordThptMistakes,
   resolveThptMistake,
   THPT_RADAR_META,
 } from '../../lib/thpt/thpt-client-store';
@@ -46,6 +47,9 @@ export default function ThptMistakesPage() {
     setRetryChoices((prev) => ({ ...prev, [item.id]: letter }));
     if (letter === item.correct_answer) {
       const updated = resolveThptMistake(item.id, userId);
+      setMistakes(updated);
+    } else {
+      const updated = recordThptMistakes([{ ...item, userChoice: letter }], userId);
       setMistakes(updated);
     }
   };

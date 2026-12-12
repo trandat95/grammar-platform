@@ -1,5 +1,7 @@
 import React from "react";
 import { extractAnswerStrings } from "../resolver/AnswerCompatibility";
+import QuestionMistakeStreakBadge from "../../learning/QuestionMistakeStreakBadge";
+import { getQuestionAttemptOutcome } from "../../../lib/learning/question-mistake-tracker";
 
 /**
  * Extracts factual pedagogical fallback details strictly from existing question metadata.
@@ -87,9 +89,18 @@ export default function QuestionFeedback({
             fontWeight: "600",
             lineHeight: "1.5",
             overflowWrap: "anywhere",
+            display: "flex",
+            alignItems: "center",
+            justifyContent: "space-between",
+            flexWrap: "wrap",
+            gap: "0.45rem",
           }}
         >
-          {checkResult.feedback}
+          <span>{checkResult.feedback}</span>
+          <QuestionMistakeStreakBadge
+            outcome={checkResult.attemptOutcome || getQuestionAttemptOutcome(question.id)}
+            isCorrect={isCorrect}
+          />
         </div>
       )}
 

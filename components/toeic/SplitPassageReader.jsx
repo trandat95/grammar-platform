@@ -1,6 +1,8 @@
 import React, { useState, useRef, useEffect, useMemo } from 'react';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { ToeicBadge } from './ui';
+import QuestionMistakeStreakBadge from '../learning/QuestionMistakeStreakBadge';
+import { getQuestionAttemptOutcome } from '../../lib/learning/question-mistake-tracker';
 import { formatPassageSetToSemanticDocs } from '../../lib/toeic/passage-formatter';
 import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
 import { addCustomSavedVocab } from '../../lib/toeic/daily-goal-store';
@@ -1703,19 +1705,26 @@ export default function SplitPassageReader({
                   </div>
 
                   {showFeedback && (
-                    <span
-                      style={{
-                        fontSize: '0.75rem',
-                        fontWeight: 700,
-                        padding: '0.2rem 0.5rem',
-                        borderRadius: 'var(--ds-radius-sm)',
-                        backgroundColor: isCorrectAnswer ? 'var(--ds-success-bg)' : 'var(--ds-danger-bg)',
-                        color: isCorrectAnswer ? 'var(--ds-success)' : 'var(--ds-danger)',
-                        flexShrink: 0
-                      }}
-                    >
-                      {isCorrectAnswer ? '✓ Đúng' : `✗ Sai (Đáp án: ${q.correct_answer})`}
-                    </span>
+                    <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.4rem', flexWrap: 'wrap', justifyContent: 'flex-end' }}>
+                      <span
+                        style={{
+                          fontSize: '0.75rem',
+                          fontWeight: 700,
+                          padding: '0.2rem 0.5rem',
+                          borderRadius: 'var(--ds-radius-sm)',
+                          backgroundColor: isCorrectAnswer ? 'var(--ds-success-bg)' : 'var(--ds-danger-bg)',
+                          color: isCorrectAnswer ? 'var(--ds-success)' : 'var(--ds-danger)',
+                          flexShrink: 0
+                        }}
+                      >
+                        {isCorrectAnswer ? '✓ Đúng' : `✗ Sai (Đáp án: ${q.correct_answer})`}
+                      </span>
+                      <QuestionMistakeStreakBadge
+                        outcome={getQuestionAttemptOutcome(q.id)}
+                        isCorrect={isCorrectAnswer}
+                        compact
+                      />
+                    </div>
                   )}
                 </div>
 

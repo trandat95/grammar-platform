@@ -674,7 +674,13 @@ export default function TopicPracticePage() {
                         if (typeof window !== 'undefined') {
                           try {
                             const stored = JSON.parse(localStorage.getItem(`toeic_responses_${uid}`) || '{}');
-                            stored[currentQ.id] = { selectedOption, isCorrect, timestamp: Date.now() };
+                            const prevWrong = Number(stored[currentQ.id]?.wrongCount || (stored[currentQ.id]?.isCorrect === false ? 1 : 0));
+                            stored[currentQ.id] = {
+                              selectedOption,
+                              isCorrect,
+                              wrongCount: isCorrect ? prevWrong : prevWrong + 1,
+                              timestamp: Date.now(),
+                            };
                             localStorage.setItem(`toeic_responses_${uid}`, JSON.stringify(stored));
                           } catch (e) {}
                         }

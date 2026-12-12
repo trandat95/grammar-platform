@@ -15,6 +15,7 @@ import {
   THPT_RADAR_META,
   THPT_SECTION_GROUPS,
 } from '../../lib/thpt/thpt-client-store';
+import { recordQuestionAttemptOutcome } from '../../lib/learning/question-mistake-tracker';
 import { downloadThptScoreCardPng } from '../../lib/thpt/share-card-generator';
 import { speakEnglish } from '../../lib/thpt/speech-audio';
 import { printThptExamPdf } from '../../lib/thpt/thpt-pdf-printer';
@@ -487,7 +488,7 @@ export default function ThptExamStudio({
         userId
       );
 
-      // Auto-collect wrong answers into Sổ Tay Câu Sai
+      // Auto-collect wrong answers into Sổ Tay Câu Sai & record correct redemptions
       const wrongList = [];
       for (const q of questions) {
         const ans = userAnswers[q.number];
@@ -498,6 +499,13 @@ export default function ThptExamStudio({
             sourceTitle: examData.title,
             userChoice: ans || '',
             passage_excerpt: p?.text ? String(p.text).slice(0, 750) : '',
+          });
+        } else if (sessionMode === 'exam' && q.id) {
+          recordQuestionAttemptOutcome({
+            questionId: q.id,
+            isCorrect: true,
+            selectedChoice: ans,
+            userId,
           });
         }
       }
@@ -607,19 +615,28 @@ export default function ThptExamStudio({
       if (sessionMode === 'practice') {
         recordThptDailyActivity(1, userId);
         const qObj = questions.find((item) => item.number === qNum);
-        if (qObj && letter !== qObj.correct_answer) {
-          const p = passages.find((item) => item.id === qObj.passage_id);
-          recordThptMistakes(
-            [
-              {
-                ...qObj,
-                sourceTitle: examData?.title || 'Luyện tập THPT',
-                userChoice: letter,
-                passage_excerpt: p?.text ? String(p.text).slice(0, 750) : '',
-              },
-            ],
-            userId
-          );
+        if (qObj) {
+          if (letter !== qObj.correct_answer) {
+            const p = passages.find((item) => item.id === qObj.passage_id);
+            recordThptMistakes(
+              [
+                {
+                  ...qObj,
+                  sourceTitle: examData?.title || 'Luyện tập THPT',
+                  userChoice: letter,
+                  passage_excerpt: p?.text ? String(p.text).slice(0, 750) : '',
+                },
+              ],
+              userId
+            );
+          } else {
+            recordQuestionAttemptOutcome({
+              questionId: qObj.id,
+              isCorrect: true,
+              selectedChoice: letter,
+              userId,
+            });
+          }
         }
       }
     },

@@ -13,6 +13,8 @@ import TrackSelectorHeader from "./quest-cards/TrackSelectorHeader";
 import SpeedBlitzTimer from "./quest-cards/SpeedBlitzTimer";
 import QuestThumbActionBar from "./quest-cards/QuestThumbActionBar";
 import ViralMasteryShareButton from "./quest-cards/ViralMasteryShareButton";
+import QuestionMistakeStreakBadge from "./QuestionMistakeStreakBadge";
+import { recordQuestionAttemptOutcome } from "../../lib/learning/question-mistake-tracker";
 
 const GrammarVisualization = dynamic(
   () => import("../grammar-visualization/GrammarVisualization"),
@@ -223,6 +225,14 @@ export default function InteractiveLessonDeck({
 
       const q = activeCard.question;
       const isCorrect = isAnswerMatch(rawVal, q.answers || [q.primaryAnswer]);
+      const attemptOutcome =
+        activeCard.type !== CARD_TYPES.HOOK_POLL && q?.id
+          ? recordQuestionAttemptOutcome({
+              questionId: q.id,
+              isCorrect,
+              selectedChoice: String(rawVal || ""),
+            })
+          : null;
       setSelectedValue(rawVal);
       setAnsweredTotal((n) => n + 1);
 
@@ -249,8 +259,9 @@ export default function InteractiveLessonDeck({
           checked: true,
           isCorrect: true,
           speedBonus: earnedSpeedBonus,
+          attemptOutcome,
           message: earnedSpeedBonus
-            ? `⚡ Phản xạ siêu tốc (${Math.ceil(blitzRemainingRef.current)}s còn lại)! Combo x${nextCombo}!`
+            ? `Phản xạ siêu tốc (${Math.ceil(blitzRemainingRef.current)}s còn lại)! Combo x${nextCombo}!`
             : nextCombo >= 3
             ? `Xuất sắc! Chuỗi Combo x${nextCombo}!`
             : "Chính xác! Tiếp tục phát huy nhé.",
@@ -261,6 +272,7 @@ export default function InteractiveLessonDeck({
         setCardResult({
           checked: true,
           isCorrect: false,
+          attemptOutcome,
           message: `Đáp án chuẩn là "${q.primaryAnswer}". Đã đưa câu này về cuối chặng để bạn phục thù!`,
         });
         if (activeCard.isPreCheck && activeCard.remedialBite) {
@@ -1433,13 +1445,24 @@ export default function InteractiveLessonDeck({
                 >
                   <div
                     style={{
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "space-between",
+                      flexWrap: "wrap",
+                      gap: "0.45rem",
                       fontSize: "0.88rem",
                       fontWeight: 800,
                       color: cardResult.isCorrect ? T.success : T.danger,
                     }}
                   >
-                    {cardResult.isCorrect ? "✓ " : "✕ "}
-                    {cardResult.message}
+                    <span>
+                      {cardResult.isCorrect ? "✓ " : "✕ "}
+                      {cardResult.message}
+                    </span>
+                    <QuestionMistakeStreakBadge
+                      outcome={cardResult.attemptOutcome}
+                      isCorrect={cardResult.isCorrect}
+                    />
                   </div>
                   {activeCard.shortFeedback && (
                     <div style={{ fontSize: "0.8rem", color: T.textSecondary, lineHeight: 1.5 }}>

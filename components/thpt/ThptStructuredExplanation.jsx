@@ -4,6 +4,8 @@ import { KitIcon, StatusDot } from '../ui-2026/KitIcon';
 import ThptTwinDrillModal from './ThptTwinDrillModal';
 import ThptSentenceXRayPanel from './ThptSentenceXRayPanel';
 import { useToeicEntitlement } from '../../hooks/useToeicEntitlement';
+import QuestionMistakeStreakBadge from '../learning/QuestionMistakeStreakBadge';
+import { getQuestionAttemptOutcome } from '../../lib/learning/question-mistake-tracker';
 
 function safeText(val) {
   if (val === null || val === undefined) return '';
@@ -131,6 +133,7 @@ export default function ThptStructuredExplanation({
           style={{
             display: 'flex',
             alignItems: 'center',
+            flexWrap: 'wrap',
             gap: '0.45rem',
             fontWeight: 800,
             fontSize: '0.86rem',
@@ -143,6 +146,12 @@ export default function ThptStructuredExplanation({
               ? `Chính xác! Đáp án (${question.correct_answer})${correctOptText && correctOptText.length <= 36 ? ` · ${correctOptText}` : ''}`
               : `Chưa đúng · Đáp án đúng (${question.correct_answer})${selectedOption ? ` · Bạn chọn ${selectedOption}` : ''}`}
           </span>
+          {selectedOption && question?.id && (
+            <QuestionMistakeStreakBadge
+              outcome={getQuestionAttemptOutcome(question.id)}
+              isCorrect={isCorrect}
+            />
+          )}
         </div>
 
         <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', marginLeft: 'auto', flexWrap: 'wrap' }}>
