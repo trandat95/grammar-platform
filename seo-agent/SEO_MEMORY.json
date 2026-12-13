@@ -10,49 +10,70 @@
     ],
     "signature_pillars": [
       "X-Quang Câu (Sentence X-Ray)",
-      "Bản đồ Lỗi sai (Error DNA)",
-      "200 phút Học chủ động + FSRS-4.5"
+      "Bản đồ Lỗi sai (Error DNA) & Bộ đếm Sập bẫy Lặp lại",
+      "100 phút Trải nghiệm VIP chủ động (30p/ngày) + FSRS-4.5"
     ],
     "competitive_benchmark_doc": "docs/research/COMPETITOR_SEO_GAP_ANALYSIS.md"
   },
-  "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) chuyển đổi sang 200 phút VIP và thanh toán VietQR.",
+  "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) trên 3 phân khu (Ngữ pháp · TOEIC AI · Thi THPT Quốc Gia) chuyển đổi sang 100 phút trải nghiệm VIP và gói VIP.",
   "created_at": "2026-12-03",
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-13",
   "site_inventory": {
-    "sitemap_urls_wave1": 303,
-    "total_reachable_seo_urls": 1093,
+    "sitemap_urls_wave1": 404,
+    "total_reachable_seo_urls": 2222,
     "clusters": [
       {
         "id": "grammar",
-        "label": "53 Bài Ngữ pháp (SSG + Mini-Quiz)",
+        "label": "53 Bài Ngữ pháp (SSG + Confusion Matrix + Câu thi thật)",
         "path": "/ngu-phap",
         "sitemapCount": 54,
         "totalCount": 54
       },
       {
         "id": "vocab",
-        "label": "1.000 Từ vựng TOEIC (10 Silo + ISR)",
+        "label": "1.859 Từ vựng TOEIC + 682 từ giao THPT (100% US IPA + ISR)",
         "path": "/tu-vung-toeic",
-        "sitemapCount": 211,
-        "totalCount": 1011
+        "sitemapCount": 233,
+        "totalCount": 1872
       },
       {
-        "id": "exams",
-        "label": "20 Đề Mô phỏng (3 câu mẫu Part 5)",
+        "id": "exams_toeic",
+        "label": "40 Đề Mô phỏng TOEIC + 40 Trang Đáp án",
         "path": "/de-thi-toeic",
-        "sitemapCount": 21,
-        "totalCount": 21
+        "sitemapCount": 81,
+        "totalCount": 81
+      },
+      {
+        "id": "thpt_silo",
+        "label": "81 Đề THPT + 81 Đáp án + 10 Tỉnh + 6 Dạng bài (Mở khóa Drip 17/12)",
+        "path": "/de-thi-thpt",
+        "sitemapCount": 0,
+        "totalCount": 179
+      },
+      {
+        "id": "phan_biet",
+        "label": "12 Cặp từ dễ nhầm lẫn (Minimal Pairs)",
+        "path": "/phan-biet",
+        "sitemapCount": 13,
+        "totalCount": 13
       },
       {
         "id": "blog",
         "label": "Pillar Blog Cẩm nang tự học",
         "path": "/bai-viet",
+        "sitemapCount": 7,
+        "totalCount": 7
+      },
+      {
+        "id": "games",
+        "label": "5 Trò chơi Tiếng Anh tương tác",
+        "path": "/tro-choi-tieng-anh",
         "sitemapCount": 6,
         "totalCount": 6
       },
       {
         "id": "tools_trust",
-        "label": "Công cụ miễn phí & Trust/Pháp lý",
+        "label": "Công cụ miễn phí (X-Ray, Tính điểm TOEIC, Diagnostic) & Pháp lý",
         "path": "/cong-cu/phan-tich-cau",
         "sitemapCount": 10,
         "totalCount": 10
@@ -87,32 +108,58 @@
       "date": "2026-12-03",
       "id": "Phase 6 (M6.1-M6.5)",
       "summary": "Thêm html lang='vi', canonical & footer SEO trên /, tách 10 Silo từ vựng (-81% HTML), 3 câu Part 5 mẫu/đề, IndexNow & 5 bài Pillar Blog (301 URL)."
+    },
+    {
+      "date": "2026-12-03",
+      "id": "Phase 7 (M7.1-M7.4)",
+      "summary": "Tối ưu hiệu năng Trang chủ /: lazy-load quiz_bank.json & preview_data.json (-83,3% Page Size: 525 kB -> 87,7 kB), code-split có chọn lọc, Font _document.js & Cache 7 ngày."
+    },
+    {
+      "date": "2026-12-07",
+      "id": "Phase 8-9 + Pháp lý NĐ 52/85",
+      "summary": "Hoàn thiện trải nghiệm người dùng mới & Mobile 390x844 (0 overflowX, 0 console errors), Dictation Studio 2.0, Flashcard SRS 2.0, tuân thủ Bộ Công Thương & AI transparency badge, đảo chuẩn 308 www -> apex."
+    },
+    {
+      "date": "2026-12-10",
+      "id": "Phase 11 (T11.1-T11.6)",
+      "summary": "Ra mắt phân khu Thi THPT Quốc Gia GDPT 2026: 81 đề chuẩn hóa (20 đề 2027 độc quyền song ngữ), 6 gói Drill (739 câu), 703 Flashcards FSRS-4.5, Cloud Sync Supabase + BXH Tuần/Tỉnh + Xuất PDF A4 + X-Ray 100% 99 đề."
+    },
+    {
+      "date": "2026-12-11",
+      "id": "Phase 12 (M12.0-M12.5)",
+      "summary": "Kho dữ liệu SEO hợp nhất 3 phân khu: 100% US IPA trên 2.622 thẻ, gộp 60 từ lặp + 308, khóa ?view= trên robots.txt, Silo THPT 4 tầng (179 URL, auto drip-feed 17/12/2026), 12/12 Warehouse Gates PASS."
+    },
+    {
+      "date": "2026-12-12",
+      "id": "UX-PRACTICE-V2 + UX-MISTAKE-STREAK-V1",
+      "summary": "Lưu trạng thái câu đang làm, Ôn nhanh 3 phút tại chỗ, gộp 1 hộp Lưu từ vựng duy nhất, bộ đếm lịch sử sai từng câu + cảnh báo sập bẫy lặp lại & huy hiệu phục thù xuyên suốt TOEIC, THPT & Ngữ pháp."
     }
   ],
   "last_audit": {
-    "timestamp": "2026-12-03T03:29:25.138Z",
+    "timestamp": "2026-12-13T05:25:58.395Z",
     "health_score": 100,
-    "hygiene_checks_passed": 3433,
+    "hygiene_checks_passed": 6063,
     "hygiene_violations": 0,
-    "sitemap_urls_live": 301,
+    "warehouse_gates_passed": "12/12 PASS (81 THPT exams, 10 provinces, 6 drills, 682 bridged words, max Jaccard 0.1723)",
+    "sitemap_urls_live": 404,
     "pages": [
       {
         "route": "/",
         "status": 200,
-        "ms": 346,
-        "htmlKB": 120.3,
+        "ms": 1673,
+        "htmlKB": 128.9,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 56,
-        "descLen": 141,
+        "descLen": 136,
         "jsonLdCount": 2,
         "passed": true
       },
       {
         "route": "/ngu-phap",
         "status": 200,
-        "ms": 426,
-        "htmlKB": 154.9,
+        "ms": 1615,
+        "htmlKB": 166.9,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 67,
@@ -123,8 +170,8 @@
       {
         "route": "/ngu-phap/thi-hien-tai-don",
         "status": 200,
-        "ms": 392,
-        "htmlKB": 127.8,
+        "ms": 263,
+        "htmlKB": 157.9,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 66,
@@ -135,20 +182,20 @@
       {
         "route": "/tu-vung-toeic",
         "status": 200,
-        "ms": 76,
-        "htmlKB": 136.2,
+        "ms": 241,
+        "htmlKB": 163.6,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 54,
-        "descLen": 145,
+        "descLen": 169,
         "jsonLdCount": 2,
         "passed": true
       },
       {
         "route": "/tu-vung-toeic/nhom/m01",
         "status": 200,
-        "ms": 64,
-        "htmlKB": 167.9,
+        "ms": 229,
+        "htmlKB": 186,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 63,
@@ -159,32 +206,32 @@
       {
         "route": "/tu-vung-toeic/abide-by",
         "status": 200,
-        "ms": 212,
-        "htmlKB": 100.5,
+        "ms": 1824,
+        "htmlKB": 118.2,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 63,
-        "descLen": 153,
-        "jsonLdCount": 2,
+        "descLen": 116,
+        "jsonLdCount": 3,
         "passed": true
       },
       {
         "route": "/de-thi-toeic/de-mo-phong-01",
         "status": 200,
-        "ms": 63,
-        "htmlKB": 107.1,
+        "ms": 474,
+        "htmlKB": 121.2,
         "hasLangVi": true,
         "hasCanonical": true,
-        "titleLen": 54,
-        "descLen": 146,
+        "titleLen": 59,
+        "descLen": 239,
         "jsonLdCount": 3,
         "passed": true
       },
       {
         "route": "/cong-cu/phan-tich-cau",
         "status": 200,
-        "ms": 317,
-        "htmlKB": 100.6,
+        "ms": 401,
+        "htmlKB": 112.6,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 44,
@@ -195,8 +242,8 @@
       {
         "route": "/bai-viet",
         "status": 200,
-        "ms": 74,
-        "htmlKB": 96.3,
+        "ms": 779,
+        "htmlKB": 110.1,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 63,
@@ -207,12 +254,12 @@
       {
         "route": "/bang-gia",
         "status": 200,
-        "ms": 296,
-        "htmlKB": 100.8,
+        "ms": 195,
+        "htmlKB": 128.9,
         "hasLangVi": true,
         "hasCanonical": true,
-        "titleLen": 53,
-        "descLen": 128,
+        "titleLen": 56,
+        "descLen": 136,
         "jsonLdCount": 2,
         "passed": true
       }
@@ -236,11 +283,18 @@
       "health_score": 100,
       "sitemap_urls": 301,
       "note": "Live audit: 10/10 trang đạt chuẩn, 301 URL trong sitemap"
+    },
+    {
+      "date": "2026-12-13",
+      "health_score": 100,
+      "sitemap_urls": 404,
+      "note": "Live audit: 10/10 trang đạt chuẩn, 404 URL trong sitemap"
     }
   ],
   "next_scheduled_review": "2026-12-17",
   "strategic_notes": [
-    "Đợi 14 ngày theo dõi Google Search Console Index Coverage cho 301 URL Đợt 1 trước khi nâng SEO_VOCAB_SITEMAP_LIMIT từ 200 lên 500 -> 1.000.",
-    "Ưu tiên theo dõi cột first_touch_landing_path trong user_growth_preferences để biết bài nào chuyển đổi tốt nhất sang 200 phút VIP và VietQR."
+    "Mốc tự động mở Van Drip-Feed THPT Wave 1: 17/12/2026 (thpt_auto_unlock_date = '2026-12-17') — theo dõi GSC Index Coverage trước khi mở rộng thêm Wave 2.",
+    "Ưu tiên theo dõi chuyển đổi từ 3 phân khu (Ngữ pháp · TOEIC · THPT) sang 100 phút VIP trải nghiệm (30p/ngày) và lớp phủ chuyển đổi 5p/30p Zalo.",
+    "Robots.txt đã chặn /*?view= & /*&view= và 308 Redirect www -> non-www đã chuẩn 100%; theo dõi GSC hoàn tất xác thực 42 trang redirect cũ."
   ]
 }
