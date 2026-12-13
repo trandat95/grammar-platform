@@ -19,7 +19,7 @@ const AUDIT_ROUTES = [
   "/ngu-phap/thi-hien-tai-don",
   "/tu-vung-toeic",
   "/tu-vung-toeic/nhom/m01",
-  "/tu-vung-toeic/abide-by",
+  "/tu-vung-toeic/agreement",
   "/de-thi-toeic/de-mo-phong-01",
   "/de-thi-thpt",
   "/cong-cu/phan-tich-cau",
