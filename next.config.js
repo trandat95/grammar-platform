@@ -31,6 +31,8 @@ const nextConfig = {
         "./data/ui/preview_data.json",
         "./data/toeic/flashcards_lite.json",
         "./data/seo/blog_posts.json",
+        "./data/seo/confusable_pairs.json",
+        "./data/seo/vocab_xray_enrichment.json",
         "./data/seo/thpt_seo_index.json",
       ],
       "/tu-vung-toeic/[slug]": [
