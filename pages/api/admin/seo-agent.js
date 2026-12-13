@@ -35,6 +35,8 @@ const AUDIT_ROUTES = [
   "/phan-biet/affect-va-effect",
   "/de-thi-toeic/de-mo-phong-01",
   "/de-thi-toeic/de-mo-phong-01/dap-an",
+  "/de-thi-thpt",
+  "/luyen-thi-thpt/sap-xep-cau-hoi-thoai",
   "/cong-cu/phan-tich-cau",
   "/bai-viet",
   "/lien-he",
@@ -536,6 +538,8 @@ export default async function handler(req, res) {
             ? "vocab"
             : targetPath.startsWith("/phan-biet")
             ? "confusable"
+            : targetPath.startsWith("/de-thi-thpt") || targetPath.startsWith("/luyen-thi-thpt")
+            ? "thpt"
             : targetPath.startsWith("/de-thi-toeic")
             ? "exam"
             : "blog";

@@ -68,7 +68,7 @@ export default async function handler(req, res) {
       .update({ active_runner: "CLOUD_STANDBY", updated_at: new Date().toISOString() })
       .eq("id", "default");
 
-    const checkRoutes = ["/", "/ngu-phap", "/tu-vung-toeic", "/de-thi-toeic/de-mo-phong-01", "/bai-viet"];
+    const checkRoutes = ["/", "/ngu-phap", "/tu-vung-toeic", "/de-thi-toeic/de-mo-phong-01", "/de-thi-thpt", "/bai-viet"];
     let liveErrors = 0;
     for (const r of checkRoutes) {
       try {
@@ -166,18 +166,42 @@ export default async function handler(req, res) {
       queuedItem = inserted;
     }
 
+    // Cloud Standby Failover for THPT Wave-1 Auto-Unlock (on/after thpt_auto_unlock_date 2026-12-17)
+    let thptAutoUnlocked = null;
+    const todayVn = new Date(Date.now() + 7 * 60 * 60 * 1000).toISOString().slice(0, 10);
+    const thptUnlockDate = String(cfg.thpt_auto_unlock_date || "2026-12-17");
+    if (
+      cfg.mode === "FULL_AUTO" &&
+      todayVn >= thptUnlockDate &&
+      Number(cfg.thpt_sitemap_limit || 0) === 0
+    ) {
+      await serverClient
+        .from("seo_agent_config")
+        .update({
+          thpt_sitemap_limit: 13,
+          thpt_drills_enabled: true,
+          thpt_provinces_enabled: true,
+          updated_at: new Date().toISOString(),
+        })
+        .eq("id", "default");
+      thptAutoUnlocked = { from: 0, to: 13, unlockDate: thptUnlockDate };
+    }
+
     await serverClient.from("seo_agent_runs").insert({
       run_type: "daily_cycle",
       mode_at_run: `${cfg.mode} [CLOUD_STANDBY]`,
       status: "completed",
       summary_vi: queuedItem
-        ? `[Cloud Standby Takeover] PC offline -> Cloud đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ)`
-        : `[Cloud Standby Takeover] PC offline -> Cloud hoàn tất kiểm tra sức khỏe 100%.`,
-      actions_taken_json: queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : [],
+        ? `[Cloud Standby Takeover] PC offline -> Cloud đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ)${thptAutoUnlocked ? " + Mở Van THPT Wave 1 (13/81 đề)" : ""}`
+        : `[Cloud Standby Takeover] PC offline -> Cloud hoàn tất kiểm tra sức khỏe 100%${thptAutoUnlocked ? " + Mở Van THPT Wave 1 (13/81 đề)" : ""}.`,
+      actions_taken_json: [
+        ...(queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : []),
+        ...(thptAutoUnlocked ? [{ action: "thpt_wave1_auto_unlock", ...thptAutoUnlocked }] : []),
+      ],
       duration_ms: Date.now() - t0,
     });
 
-    return res.status(200).json({ ok: true, runner: "CLOUD_STANDBY", queuedItem });
+    return res.status(200).json({ ok: true, runner: "CLOUD_STANDBY", queuedItem, thptAutoUnlocked });
   } catch (err) {
     return res.status(500).json({ ok: false, error: err?.message || "Cloud Standby error" });
   }

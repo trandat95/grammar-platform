@@ -8,7 +8,8 @@
 - 1.432 Từ vựng TOEIC Gold kèm câu hỏi thi thật & giải thích X-Ray: https://grammarpro.io.vn/tu-vung-toeic
 - Phân biệt 12+ cặp từ & cấu trúc tiếng Anh dễ nhầm nhất (Bảng 3 giây + Quiz X-Ray): https://grammarpro.io.vn/phan-biet
 - 40 Đề thi thử TOEIC New Format & New TOEIC 2027 (200 câu/đề): https://grammarpro.io.vn/de-thi-toeic
-- 81 Đề thi thử Tốt nghiệp THPT Tiếng Anh chuẩn GDPT 2018 (40 câu/50 phút, 20 đề độc quyền song ngữ 2027 & 61 đề Sở GD/Trường Chuyên có giải X-Ray 5 tầng): https://grammarpro.io.vn/thpt
+- 81 Đề thi thử Tốt nghiệp THPT Tiếng Anh chuẩn GDPT 2018 (40 câu/50 phút, 20 đề độc quyền song ngữ 2027 & 61 đề Sở GD/Trường Chuyên có giải X-Ray 5 tầng): https://grammarpro.io.vn/de-thi-thpt
+- Luyện 6 Dạng bài mới TN THPT GDPT 2018 (739 câu thực chiến): https://grammarpro.io.vn/luyen-thi-thpt/sap-xep-cau-hoi-thoai
 - Bảng đáp án nhanh & phân tích 5 câu bẫy khó nhất mỗi đề: https://grammarpro.io.vn/de-thi-toeic/de-mo-phong-01/dap-an
 - Bài viết chuyên sâu & Lộ trình tự học TOEIC: https://grammarpro.io.vn/bai-viet
 - Top lỗi ngữ pháp người Việt hay mắc nhất: https://grammarpro.io.vn/top-loi-ngu-phap-nguoi-viet
@@ -16,6 +17,7 @@
 
 ## Công cụ tương tác miễn phí
 - Test chẩn đoán lỗ hổng ngữ pháp & TOEIC 30 câu: https://grammarpro.io.vn/toeic/diagnostic
+- Test đo trình độ Tiếng Anh TN THPT 15 phút (20 câu thang điểm 10): https://grammarpro.io.vn/thpt/diagnostic
 - Công cụ bóc tách cấu trúc câu tiếng Anh (Sentence X-Ray): https://grammarpro.io.vn/cong-cu/phan-tich-cau
 - Công cụ tính & quy đổi điểm TOEIC 990: https://grammarpro.io.vn/cong-cu/tinh-diem-toeic
 - Lịch thi TOEIC cập nhật tại Việt Nam: https://grammarpro.io.vn/lich-thi-toeic

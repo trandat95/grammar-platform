@@ -21,9 +21,9 @@ const AUDIT_ROUTES = [
   "/tu-vung-toeic/nhom/m01",
   "/tu-vung-toeic/abide-by",
   "/de-thi-toeic/de-mo-phong-01",
+  "/de-thi-thpt",
   "/cong-cu/phan-tich-cau",
   "/bai-viet",
-  "/bang-gia",
 ];
 
 async function auditUrl(route) {
