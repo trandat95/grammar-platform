@@ -229,7 +229,7 @@ async function runDailyCycleOnPc() {
     }
 
     // Live Googlebot quick health audit
-    const checkRoutes = ["/", "/ngu-phap", "/tu-vung-toeic", "/de-thi-toeic/de-mo-phong-01", "/bai-viet"];
+    const checkRoutes = ["/", "/ngu-phap", "/tu-vung-toeic", "/de-thi-toeic/de-mo-phong-01", "/de-thi-thpt", "/bai-viet"];
     let liveErrors = 0;
     for (const r of checkRoutes) {
       const resp = await fetch(`${SITE_URL}${r}`, { headers: { "User-Agent": GOOGLEBOT_UA } });
