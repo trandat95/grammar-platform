@@ -26,16 +26,35 @@ const HUB_FAQS = [
   },
 ];
 
+function projectExamCard(e) {
+  return {
+    seoSlug: e.seoSlug,
+    provinceName: e.provinceName || "",
+    targetBand: e.targetBand || "",
+    displayTitle: e.displayTitle || "",
+  };
+}
+
 export async function getStaticProps() {
   const index = getThptSeoIndex();
+  const exams = index.exams || [];
   return {
     props: {
       totalExams: index.totalExams || 81,
-      provinces: index.provinces || [],
-      drills: index.drills || [],
-      exams2026: (index.exams || []).filter((e) => e.year === 2026),
-      exams2027: (index.exams || []).filter((e) => e.isExclusiveOriginal || e.year === 2027),
-      exams2025: (index.exams || []).filter((e) => e.year === 2025),
+      provinces: (index.provinces || []).map((p) => ({
+        provinceSlug: p.provinceSlug,
+        provinceName: p.provinceName,
+        examCount: p.examCount || 0,
+      })),
+      drills: (index.drills || []).map((d) => ({
+        seoSlug: d.seoSlug,
+        totalQuestionsInPack: d.totalQuestionsInPack || 0,
+        shortLabel: d.shortLabel || "",
+        examWeightVi: d.examWeightVi || "",
+      })),
+      exams2026: exams.filter((e) => e.year === 2026).map(projectExamCard),
+      exams2027: exams.filter((e) => e.isExclusiveOriginal || e.year === 2027).map(projectExamCard),
+      exams2025: exams.filter((e) => e.year === 2025).map(projectExamCard),
     },
   };
 }

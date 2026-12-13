@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import dynamic from "next/dynamic";
 import { useRouter } from "next/router";
-import TrialConversionOverlay from "./TrialConversionOverlay";
+
+const TrialConversionOverlay = dynamic(() => import("./TrialConversionOverlay"), { ssr: false });
 
 const GUEST_USED_KEY = "gp_guest_active_minutes_v2";
 const GUEST_DATE_KEY = "gp_guest_active_date_v2";

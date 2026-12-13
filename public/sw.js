@@ -4,11 +4,9 @@
  * - Never traps HTML navigation behind stale HTTP cache (cache: "no-store" Network-First)
  */
 
-const CACHE_VERSION = "grammar-engine-v3.1-fc";
+const CACHE_VERSION = "grammar-engine-v3.2-perf";
 const STATIC_SHELL = [
   "/manifest.json",
-  "/data/toeic-flashcards/manifest.json",
-  "/data/toeic-flashcards/crosslinks.json",
 ];
 
 self.addEventListener("install", (event) => {
@@ -50,10 +48,10 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // HTML page navigations: Always fetch fresh from Vercel Network-First (avoid stale UI handlers)
+  // HTML page navigations: Network-First respecting standard HTTP ETag/Cache-Control headers
   if (request.mode === "navigate" || url.pathname === "/") {
     event.respondWith(
-      fetch(new Request(request, { cache: "no-store" }))
+      fetch(request)
         .then((res) => {
           if (res && res.status === 200) {
             const clone = res.clone();

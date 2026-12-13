@@ -5,6 +5,7 @@ import DsQuestionComplexityBadge from '../ds/DsQuestionComplexityBadge';
 import DsMinimalPairDrillCard from '../ds/DsMinimalPairDrillCard';
 import { recordToeicWeakGap, resolveToeicToGrammarQuest } from '../../lib/toeic/toeic-grammar-bridge';
 import QuestionMistakeStreakBadge from '../learning/QuestionMistakeStreakBadge';
+import { normalizeSentenceXRay } from '../../lib/toeic/xray-role-normalizer';
 import {
   getQuestionAttemptOutcome,
   recordQuestionAttemptOutcome,
@@ -454,7 +455,10 @@ export default function SentenceXRayCard({
   const [attemptOutcome, setAttemptOutcome] = useState(null);
 
   const aiAnalysis = question.ai_analysis || {};
-  const xray = aiAnalysis.sentence_xray || null;
+  const xray = useMemo(
+    () => normalizeSentenceXRay(aiAnalysis.sentence_xray, question),
+    [aiAnalysis.sentence_xray, question]
+  );
   const recommendedTime = question.recommended_time_sec || 12;
 
   // Unified, deduplicated vocabulary & collocation items (eliminates duplicate boxes & +SRS/+FSRS confusion)
