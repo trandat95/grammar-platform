@@ -1399,17 +1399,19 @@ export default function TestSimulationPage() {
                             onClick={() => setActiveQuestionId(q.id)}
                             className="toeic-part5-palette-btn"
                             style={{
-                              minWidth: '34px',
-                              height: '30px',
-                              padding: '0 0.35rem',
+                              width: '38px',
+                              height: '32px',
+                              padding: 0,
                               display: 'inline-flex',
                               alignItems: 'center',
                               justifyContent: 'center',
+                              textAlign: 'center',
                               boxSizing: 'border-box',
+                              flexShrink: 0,
                               lineHeight: 1,
                               fontVariantNumeric: 'tabular-nums',
                               borderRadius: '8px',
-                              fontSize: '0.74rem',
+                              fontSize: '0.75rem',
                               fontWeight: 800,
                               border: isCur ? '2px solid var(--ds-accent)' : '1px solid var(--ds-border)',
                               backgroundColor: isCur

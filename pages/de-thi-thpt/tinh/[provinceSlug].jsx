@@ -32,7 +32,7 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
   const faqs = [
     {
       question: `Bộ đề thi thử Tiếng Anh THPT ${province.provinceName} trên GrammarPro gồm bao nhiêu đề?`,
-      answer: `Hiện có ${province.examCount} đề khảo sát chất lượng của Sở GD & các trường THPT tại ${province.provinceName} theo đúng cấu trúc 40 câu / 50 phút mới (GDPT 2018), đầy đủ bảng đáp án và phân tích bẫy X-Ray.`,
+      answer: `Hiện có ${province.examCount} đề khảo sát chất lượng của Sở GD & các trường THPT tại ${province.provinceName} theo đúng cấu trúc 40 câu / 50 phút mới (GDPT 2026–2027), đầy đủ bảng đáp án và phân tích bẫy X-Ray.`,
     },
     {
       question: `Độ khó đề thi thử Tiếng Anh của ${province.provinceName} như thế nào so với đề chính thức?`,
@@ -64,7 +64,7 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
         <header style={cardStyle}>
           <span style={pillStyle}>TUYỂN TẬP ĐỀ SỞ GD &amp; TRƯỜNG THPT {province.provinceName.toUpperCase()}</span>
           <h1 style={{ margin: "0.5rem 0 0.6rem", fontSize: "1.55rem", fontWeight: 900, color: "var(--ds-text-heading)" }}>
-            {province.seoTitle} (Chuẩn GDPT 2018)
+            {province.seoTitle} (Chuẩn GDPT 2026–2027)
           </h1>
           <p style={{ margin: 0, fontSize: "0.95rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
             Tổng hợp <strong>{province.examCount} đề thi thử môn Tiếng Anh</strong> chính thức từ Sở GD&amp;ĐT và các trường THPT tại{" "}
@@ -105,7 +105,7 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
           <section style={cardStyle}>
             <h2 style={h2Style}>Đặc Điểm Ma Trận Đề Khảo Sát Tại {province.provinceName} &amp; Lộ Trình Đạt 8.5+</h2>
             <p style={{ margin: "0 0 0.75rem", fontSize: "0.92rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-              Các đề khảo sát chất lượng lớp 12 tại <strong>{province.provinceName}</strong> tuân thủ chặt chẽ cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018): <strong>12 câu Đọc điền Tờ rơi &amp; Quảng cáo</strong> (kiểm tra từ loại, trật tự từ OSASCOMP, rút gọn mệnh đề, collocations), <strong>5 câu Sắp xếp Hội thoại/Đoạn văn</strong>, <strong>5 câu Đọc điền Mệnh đề</strong> và <strong>18 câu Đọc hiểu học thuật</strong> (có câu chèn vị trí [I]–[IV] và Paraphrase).
+              Các đề khảo sát chất lượng lớp 12 tại <strong>{province.provinceName}</strong> tuân thủ chặt chẽ cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2026–2027): <strong>12 câu Đọc điền Tờ rơi &amp; Quảng cáo</strong> (kiểm tra từ loại, trật tự từ OSASCOMP, rút gọn mệnh đề, collocations), <strong>5 câu Sắp xếp Hội thoại/Đoạn văn</strong>, <strong>5 câu Đọc điền Mệnh đề</strong> và <strong>18 câu Đọc hiểu học thuật</strong> (có câu chèn vị trí [I]–[IV] và Paraphrase).
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", marginBottom: "1.1rem" }}>
               <Link href="/thpt/diagnostic" style={btnPrimaryStyle}>

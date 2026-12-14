@@ -44,7 +44,7 @@ export default function ThptDrillGuideSeoPage({ drill, otherDrills = [], thptArt
       name: drill.title,
       description: drill.metaDescription,
       path: pagePath,
-      educationalLevel: "Lớp 12 / Tốt nghiệp THPT (GDPT 2018)",
+      educationalLevel: "Lớp 12 / Tốt nghiệp THPT (GDPT 2026–2027)",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(drill.faqs || []),
@@ -56,7 +56,7 @@ export default function ThptDrillGuideSeoPage({ drill, otherDrills = [], thptArt
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.6rem" }}>
         <header style={cardStyle}>
-          <span style={pillStyle}>CHUYÊN ĐỀ DẠNG BÀI MỚI GDPT 2018 · {drill.totalQuestionsInPack} CÂU</span>
+          <span style={pillStyle}>CHUYÊN ĐỀ DẠNG BÀI MỚI GDPT 2026–2027 · {drill.totalQuestionsInPack} CÂU</span>
           <h1 style={{ margin: "0.5rem 0 0.65rem", fontSize: "1.55rem", fontWeight: 900, color: "var(--ds-text-heading)", lineHeight: 1.32 }}>
             {drill.title}
           </h1>
