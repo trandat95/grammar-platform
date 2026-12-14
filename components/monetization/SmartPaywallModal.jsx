@@ -1,8 +1,9 @@
-import React from "react";
+import React, { useState, useEffect } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import { Alert, Badge, Button, Modal } from "../design-system";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
 import { SITE_OWNER } from "../../lib/legal/site-owner";
+import { getCachedMonetizationOverview, prefetchMonetizationData } from "./MonetizationHub";
 
 /**
  * Zero-PII & Compliance-First VIP Access Modal
@@ -22,6 +23,18 @@ export default function SmartPaywallModal({
   onRequireRegister,
   isLight = false,
 }) {
+  const [flags, setFlags] = useState(
+    () => getCachedMonetizationOverview()?.displayFlags || { showPricingBanner: false, enableAutoPayment: false }
+  );
+
+  useEffect(() => {
+    if (!isOpen) return;
+    prefetchMonetizationData().then(() => {
+      const latest = getCachedMonetizationOverview()?.displayFlags;
+      if (latest) setFlags(latest);
+    });
+  }, [isOpen]);
+
   if (!isOpen) return null;
   const T = getThemeTokens(isLight);
   const cfg = paywallContext?.config || {};
@@ -117,7 +130,16 @@ export default function SmartPaywallModal({
             lineHeight: 1.55,
           }}
         >
-          <strong>Hướng dẫn mở khóa VIP:</strong> Bạn có thể nhập <strong>Mã kích hoạt VIP (VIP Key)</strong> ngay trong trung tâm VIP hoặc nhắn trực tiếp{" "}
+          <strong>Hướng dẫn mở khóa VIP:</strong>{" "}
+          {flags.enableAutoPayment ? (
+            <>
+              Bạn có thể <strong>quét mã VietQR tự động kích hoạt 24/7</strong>, nhập <strong>Mã VIP Key</strong> ngay trong trung tâm VIP hoặc nhắn trực tiếp{" "}
+            </>
+          ) : (
+            <>
+              Bạn có thể nhập <strong>Mã kích hoạt VIP (VIP Key)</strong> ngay trong trung tâm VIP hoặc nhắn trực tiếp{" "}
+            </>
+          )}
           <a href={SITE_OWNER.zaloHref} target="_blank" rel="noopener noreferrer" style={{ color: T.accent, fontWeight: 700, textDecoration: "underline" }}>
             Zalo Admin
           </a>{" "}
@@ -169,7 +191,11 @@ export default function SmartPaywallModal({
               if (onClose) onClose();
             }}
           >
-            Nhập VIP Key &amp; Chi tiết →
+            {flags.enableAutoPayment
+              ? "Mở khóa VIP (VietQR / VIP Key) →"
+              : flags.showPricingBanner
+              ? "Xem Bảng giá & Nhập VIP Key →"
+              : "Nhập VIP Key & Chi tiết →"}
           </Button>
         </div>
       </div>

@@ -1,8 +1,9 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { KitIcon } from '../../ui-2026/KitIcon';
 import { PAYWALL_TRIGGERS, recordPaywallImpression } from '../../../lib/toeic/subscription/paywall-trigger-manager';
 import { ToeicBadge } from '../ui';
 import { SITE_OWNER } from '../../../lib/legal/site-owner';
+import { getCachedMonetizationOverview, prefetchMonetizationData } from '../../monetization/MonetizationHub';
 
 const VIP_HIGHLIGHTS = [
   'Mở khóa toàn bộ kho đề TOEIC 2026 & New TOEIC 2027 (Parts 1–7)',
@@ -21,9 +22,17 @@ export default function ToeicSmartPaywallModal({
   onClose,
   triggerId = 'TRG_01_MILESTONE_LOCKED',
 }) {
+  const [flags, setFlags] = useState(
+    () => getCachedMonetizationOverview()?.displayFlags || { showPricingBanner: false, enableAutoPayment: false }
+  );
+
   useEffect(() => {
     if (!isOpen) return;
     recordPaywallImpression(triggerId);
+    prefetchMonetizationData().then(() => {
+      const latest = getCachedMonetizationOverview()?.displayFlags;
+      if (latest) setFlags(latest);
+    });
   }, [isOpen, triggerId]);
 
   if (!isOpen) return null;
@@ -126,7 +135,10 @@ export default function ToeicSmartPaywallModal({
             marginBottom: '1.25rem',
           }}
         >
-          <strong>Cách mở khóa VIP:</strong> Nhắn tin trực tiếp cho <strong>Zalo Admin</strong> (kèm Username của bạn) để được hướng dẫn kích hoạt hoặc nhận <strong>Mã VIP Key</strong> nhập trực tiếp trên web.
+          <strong>Cách mở khóa VIP:</strong>{' '}
+          {flags.enableAutoPayment
+            ? 'Quét mã VietQR tự động mở khóa 24/7 trong 5–15 giây, nhập Mã VIP Key hoặc nhắn trực tiếp Zalo Admin để được hỗ trợ.'
+            : 'Nhắn tin trực tiếp cho Zalo Admin (kèm Username của bạn) để được hướng dẫn kích hoạt hoặc nhận Mã VIP Key nhập trực tiếp trên web.'}
         </div>
 
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', justifyContent: 'flex-end' }}>
@@ -171,13 +183,17 @@ export default function ToeicSmartPaywallModal({
               padding: '0.65rem 1.15rem',
               borderRadius: '0.75rem',
               border: '1px solid var(--ds-accent-border)',
-              backgroundColor: 'var(--ds-bg-elevated)',
-              color: 'var(--ds-accent)',
+              backgroundColor: flags.enableAutoPayment ? 'var(--ds-btn-primary)' : 'var(--ds-bg-elevated)',
+              color: flags.enableAutoPayment ? 'var(--ds-text-on-accent)' : 'var(--ds-accent)',
               fontWeight: 700,
               cursor: 'pointer',
             }}
           >
-            Nhập VIP Key →
+            {flags.enableAutoPayment
+              ? 'Mở khóa VIP (VietQR / VIP Key) →'
+              : flags.showPricingBanner
+              ? 'Xem Bảng giá & Nhập VIP Key →'
+              : 'Nhập VIP Key →'}
           </button>
         </div>
       </div>

@@ -42,7 +42,8 @@ export default async function handler(req, res) {
     const requestedUserId = authUser?.id || null;
     res.setHeader("Cache-Control", "no-store, max-age=0, must-revalidate");
 
-    const displayFlags = await getMonetizationDisplayFlags(serverClient);
+    // Always read fresh displayFlags (single PK row < 5ms) so Admin toggles take effect in 0.0s across all Vercel containers
+    const displayFlags = await getMonetizationDisplayFlags(serverClient, { bypassCache: true });
     let activePlans = [];
     if (displayFlags.showPricingBanner || displayFlags.enableAutoPayment) {
       const { data: planRows } = await serverClient

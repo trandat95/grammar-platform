@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useRef } from "react";
 import { getThemeTokens } from "../../lib/tokens/design-tokens";
 import { Alert, Badge, Button, Input, Skeleton } from "../design-system";
 import { MASCOT_PATHS } from "../ui-2026/assetMap";
@@ -13,8 +13,8 @@ const VIP_BENEFITS = [
   },
   {
     icon: "target",
-    title: "40 Đề TOEIC 2026 & New TOEIC 2027",
-    desc: "Làm bài chế độ Thực hành & Thi thật, phân tích Sentence X-Ray và ma trận Tốc độ × Độ chính xác.",
+    title: "81 Đề TN THPT 2026–2027 & 40 Đề TOEIC",
+    desc: "Làm bài chế độ Luyện tập & Thi thật bấm giờ, phân tích Sentence X-Ray 5 tầng và xuất báo cáo tiến độ.",
   },
   {
     icon: "bot",
@@ -88,6 +88,21 @@ function getCycleLabel(cycle) {
   }
 }
 
+function getPlanSubHint(plan) {
+  const price = Number(plan?.price_vnd || 0);
+  const cyc = String(plan?.billing_cycle || "").toLowerCase();
+  if (cyc === "yearly" && price > 0) {
+    return `Chỉ ~${Math.round(price / 12).toLocaleString("vi-VN")}đ/tháng · Tiết kiệm nhất`;
+  }
+  if (cyc === "quarterly" && price > 0) {
+    return `~${Math.round(price / 3).toLocaleString("vi-VN")}đ/tháng · Lý tưởng nước rút mùa thi`;
+  }
+  if (cyc === "lifetime") {
+    return "Thanh toán 1 lần · Mở khóa vĩnh viễn mọi cập nhật";
+  }
+  return "Mở khóa toàn bộ TOEIC + THPT + Ngữ pháp trong 30 ngày";
+}
+
 /**
  * Dynamic VIP Unlock Hub
  * - Always keeps: (1) Anonymous VIP Key Redemption & (2) Direct Zalo Admin Manual Activation
@@ -117,6 +132,10 @@ export default function MonetizationHub({
   const [sepayOrder, setSepayOrder] = useState(null);
   const [sepayPaidMessage, setSepayPaidMessage] = useState("");
   const [copiedField, setCopiedField] = useState("");
+  const [showCouponBox, setShowCouponBox] = useState(false);
+  const [couponInput, setCouponInput] = useState("");
+  const [manualCheckBusy, setManualCheckBusy] = useState(false);
+  const qrBoxRef = useRef(null);
 
   const isGuest = !userId || userId === "guest";
 
@@ -151,34 +170,66 @@ export default function MonetizationHub({
     fetchOverview(false);
   }, [fetchOverview]);
 
+  // Refresh flags smoothly when user switches back to this tab (instant Admin toggle reflection)
+  useEffect(() => {
+    if (typeof document === "undefined") return undefined;
+    const onVis = () => {
+      if (document.visibilityState === "visible") {
+        fetchOverview(true);
+      }
+    };
+    document.addEventListener("visibilitychange", onVis);
+    return () => document.removeEventListener("visibilitychange", onVis);
+  }, [fetchOverview]);
+
+  // If Admin turns OFF auto-payment while a QR box is open, close it cleanly
+  useEffect(() => {
+    if (data?.displayFlags && !data.displayFlags.enableAutoPayment && sepayOrder) {
+      setSepayOrder(null);
+    }
+  }, [data?.displayFlags, sepayOrder]);
+
+  const checkSepayStatusOnce = useCallback(async () => {
+    if (!sepayOrder?.order_code || !authToken) return false;
+    try {
+      const res = await fetch(
+        `/api/monetization/sepay-status?order_code=${encodeURIComponent(sepayOrder.order_code)}`,
+        { headers: { Authorization: `Bearer ${authToken}` } }
+      );
+      const json = await res.json();
+      if (res.ok && json?.paid) {
+        setSepayOrder(null);
+        setSepayPaidMessage(
+          "Thanh toán VietQR thành công! Tài khoản của bạn đã được nâng cấp VIP tự động."
+        );
+        await fetchOverview(true);
+        return true;
+      }
+    } catch {}
+    return false;
+  }, [sepayOrder, authToken, fetchOverview]);
+
   // Poll SePay VietQR order status every 3.5s while an active QR order is open
   useEffect(() => {
     if (!sepayOrder?.order_code || !authToken) return undefined;
-    let cancelled = false;
-    const poll = async () => {
-      try {
-        const res = await fetch(
-          `/api/monetization/sepay-status?order_code=${encodeURIComponent(sepayOrder.order_code)}`,
-          { headers: { Authorization: `Bearer ${authToken}` } }
-        );
-        const json = await res.json();
-        if (!cancelled && res.ok && json?.paid) {
-          setSepayOrder(null);
-          setSepayPaidMessage(
-            "Thanh toán VietQR thành công! Tài khoản của bạn đã được nâng cấp VIP tự động."
-          );
-          await fetchOverview(true);
-        }
-      } catch {
-        // Retry on next interval
+    const timer = setInterval(() => {
+      checkSepayStatusOnce();
+    }, 3500);
+    return () => clearInterval(timer);
+  }, [sepayOrder, authToken, checkSepayStatusOnce]);
+
+  const handleManualVerifyClick = async () => {
+    setManualCheckBusy(true);
+    try {
+      const paid = await checkSepayStatusOnce();
+      if (!paid) {
+        setCopiedField("not_yet");
+        setTimeout(() => setCopiedField(""), 2500);
       }
-    };
-    const timer = setInterval(poll, 3500);
-    return () => {
-      cancelled = true;
-      clearInterval(timer);
-    };
-  }, [sepayOrder, authToken, fetchOverview]);
+    } finally {
+      setManualCheckBusy(false);
+    }
+  };
 
   const handleCopyText = async (label, value) => {
     try {
@@ -208,6 +259,7 @@ export default function MonetizationHub({
           action: "create_sepay_order",
           plan_code: plan.code,
           provider: "sepay",
+          coupon_code: couponInput.trim() ? couponInput.trim().toUpperCase() : null,
         }),
       });
       const json = await res.json();
@@ -221,6 +273,9 @@ export default function MonetizationHub({
         transaction: json.transaction || {},
         gateway: json.gateway || {},
       });
+      setTimeout(() => {
+        qrBoxRef.current?.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }, 80);
     } catch {
       setCheckoutError("Lỗi kết nối máy chủ thanh toán. Vui lòng thử lại hoặc nhắn Zalo Admin.");
     } finally {
@@ -307,7 +362,9 @@ export default function MonetizationHub({
           </h1>
           <p style={{ margin: 0, fontSize: "0.92rem", color: T.textSecondary, lineHeight: 1.65 }}>
             {hasVip
-              ? `Bạn đang sở hữu quyền truy cập đầy đủ vào toàn bộ bài học, đề TOEIC, Sentence X-Ray và AI Coach. Hiệu lực đến: ${formatViDate(expiresAt)}.`
+              ? `Bạn đang sở hữu quyền truy cập đầy đủ vào 53 bài học, 81 đề THPT, 40 đề TOEIC, Sentence X-Ray và AI Coach. Hiệu lực đến: ${formatViDate(expiresAt)}.`
+              : displayFlags.enableAutoPayment
+              ? "Quét mã VietQR tự động kích hoạt VIP 24/7 trong 5–15 giây, hoặc nhập Mã VIP Key / liên hệ trực tiếp Zalo Admin bên dưới."
               : "Nhập Mã kích hoạt VIP (VIP Key) hoặc liên hệ trực tiếp Zalo Admin để được hướng dẫn mở khóa nhanh cho tài khoản của bạn."}
           </p>
         </div>
@@ -337,7 +394,7 @@ export default function MonetizationHub({
                 gap: "1rem",
               }}
             >
-              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem" }}>
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-start", flexWrap: "wrap", gap: "0.75rem" }}>
                 <div>
                   <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", marginBottom: "0.3rem" }}>
                     <Badge tone="accent" isLight={isLight}>
@@ -353,6 +410,43 @@ export default function MonetizationHub({
                       : "Chọn gói phù hợp rồi nhắn Zalo Admin để nhận mã kích hoạt VIP nhanh trong 1 phút."}
                   </p>
                 </div>
+
+                {displayFlags.enableAutoPayment && (
+                  <div style={{ display: "flex", flexDirection: "column", alignItems: "flex-end", gap: "0.4rem" }}>
+                    <button
+                      type="button"
+                      onClick={() => setShowCouponBox((prev) => !prev)}
+                      style={{
+                        background: "transparent",
+                        border: `1px dashed ${T.accentBorder}`,
+                        color: T.accent,
+                        borderRadius: "8px",
+                        padding: "0.35rem 0.65rem",
+                        fontSize: "0.78rem",
+                        fontWeight: 700,
+                        cursor: "pointer",
+                      }}
+                    >
+                      {couponInput.trim() ? `Mã ưu đãi: ${couponInput.trim().toUpperCase()}` : "🎟️ Có mã giảm giá?"}
+                    </button>
+                    {showCouponBox && (
+                      <div style={{ display: "flex", gap: "0.4rem", alignItems: "center" }}>
+                        <Input
+                          value={couponInput}
+                          onChange={(e) => setCouponInput(e.target.value.toUpperCase())}
+                          placeholder="Nhập mã giảm giá..."
+                          aria-label="Mã giảm giá"
+                          isLight={isLight}
+                        />
+                        {couponInput && (
+                          <Button size="sm" variant="secondary" isLight={isLight} onClick={() => setCouponInput("")}>
+                            Xóa
+                          </Button>
+                        )}
+                      </div>
+                    )}
+                  </div>
+                )}
               </div>
 
               {sepayPaidMessage && (
@@ -369,6 +463,7 @@ export default function MonetizationHub({
               {/* ACTIVE VIETQR CHECKOUT BOX */}
               {sepayOrder && displayFlags.enableAutoPayment && (
                 <div
+                  ref={qrBoxRef}
                   style={{
                     backgroundColor: T.bgElevated,
                     border: `1.5px solid ${T.accent}`,
@@ -380,32 +475,47 @@ export default function MonetizationHub({
                     alignItems: "center",
                   }}
                 >
-                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5rem" }}>
-                    <img
-                      src={`https://qr.sepay.vn/img?acc=${encodeURIComponent(
-                        sepayOrder.gateway?.account_number || ""
-                      )}&bank=${encodeURIComponent(
-                        sepayOrder.gateway?.bank_code || "MBBank"
-                      )}&amount=${encodeURIComponent(
-                        sepayOrder.transaction?.final_amount_vnd || sepayOrder.plan?.price_vnd || 0
-                      )}&des=${encodeURIComponent(
-                        sepayOrder.order_code || ""
-                      )}&template=${encodeURIComponent(sepayOrder.gateway?.qr_template || "compact")}`}
-                      alt="Mã thanh toán VietQR SePay"
-                      style={{
-                        width: "210px",
-                        height: "210px",
-                        objectFit: "contain",
-                        backgroundColor: "#ffffff",
-                        borderRadius: "12px",
-                        padding: "0.45rem",
-                        border: `1px solid ${T.border}`,
-                      }}
-                    />
-                    <span style={{ fontSize: "0.75rem", color: T.textMuted }}>
-                      Đang tự động kiểm tra giao dịch mỗi 3.5 giây...
-                    </span>
-                  </div>
+                  {(() => {
+                    const qrImgUrl = `https://qr.sepay.vn/img?acc=${encodeURIComponent(
+                      sepayOrder.gateway?.account_number || ""
+                    )}&bank=${encodeURIComponent(
+                      sepayOrder.gateway?.bank_code || "MBBank"
+                    )}&amount=${encodeURIComponent(
+                      sepayOrder.transaction?.final_amount_vnd || sepayOrder.plan?.price_vnd || 0
+                    )}&des=${encodeURIComponent(
+                      sepayOrder.order_code || ""
+                    )}&template=${encodeURIComponent(sepayOrder.gateway?.qr_template || "compact")}`;
+                    return (
+                      <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5rem" }}>
+                        <img
+                          src={qrImgUrl}
+                          alt="Mã thanh toán VietQR SePay"
+                          style={{
+                            width: "210px",
+                            height: "210px",
+                            objectFit: "contain",
+                            backgroundColor: "#ffffff",
+                            borderRadius: "12px",
+                            padding: "0.45rem",
+                            border: `1px solid ${T.border}`,
+                          }}
+                        />
+                        <a
+                          href={qrImgUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{ fontSize: "0.76rem", fontWeight: 700, color: T.accent, textDecoration: "underline" }}
+                        >
+                          Mở / Lưu ảnh QR cho điện thoại ↗
+                        </a>
+                        <span style={{ fontSize: "0.74rem", color: T.textMuted, textAlign: "center" }}>
+                          {copiedField === "not_yet"
+                            ? "Chưa ghi nhận giao dịch mới — hệ thống vẫn đang chờ ngân hàng..."
+                            : "Tự động kiểm tra giao dịch mỗi 3.5 giây..."}
+                        </span>
+                      </div>
+                    );
+                  })()}
 
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.86rem", color: T.textPrimary }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
@@ -444,6 +554,11 @@ export default function MonetizationHub({
                       <strong style={{ color: T.accent, fontSize: "1rem" }}>
                         {formatVnd(sepayOrder.transaction?.final_amount_vnd || sepayOrder.plan?.price_vnd)}
                       </strong>
+                      {sepayOrder.transaction?.coupon_code && (
+                        <span style={{ marginLeft: "0.45rem", fontSize: "0.76rem", color: T.success, fontWeight: 700 }}>
+                          (Đã áp mã {sepayOrder.transaction.coupon_code})
+                        </span>
+                      )}
                     </div>
                     <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
                       <span>
@@ -458,7 +573,18 @@ export default function MonetizationHub({
                         {copiedField === "code" ? "Đã chép" : "Chép nội dung"}
                       </Button>
                     </div>
-                    <p style={{ margin: "0.25rem 0 0", fontSize: "0.78rem", color: T.textMuted, lineHeight: 1.5 }}>
+                    <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap", marginTop: "0.2rem" }}>
+                      <Button
+                        size="sm"
+                        variant="primary"
+                        isLight={isLight}
+                        disabled={manualCheckBusy}
+                        onClick={handleManualVerifyClick}
+                      >
+                        {manualCheckBusy ? "Đang kiểm tra..." : "✓ Đã chuyển khoản — Kiểm tra ngay"}
+                      </Button>
+                    </div>
+                    <p style={{ margin: "0.15rem 0 0", fontSize: "0.78rem", color: T.textMuted, lineHeight: 1.5 }}>
                       Giữ nguyên đúng nội dung chuyển khoản để hệ thống SePay tự động mở khóa VIP ngay sau khi nhận tiền.
                     </p>
                   </div>
@@ -471,13 +597,19 @@ export default function MonetizationHub({
                   const isRecommended =
                     Boolean(plan.is_recommended) ||
                     String(plan.code || "").toUpperCase() === "VIP_YEARLY";
+                  const isSelectedQr = sepayOrder?.plan?.code === plan.code;
                   const hasDiscount = Number(plan.compare_at_vnd || 0) > Number(plan.price_vnd || 0);
                   return (
                     <div
                       key={plan.code}
                       style={{
                         backgroundColor: T.bgElevated,
-                        border: isRecommended ? `1.5px solid ${T.accent}` : `1px solid ${T.borderSubtle}`,
+                        border:
+                          isSelectedQr
+                            ? `2px solid ${T.success || T.accent}`
+                            : isRecommended
+                            ? `1.5px solid ${T.accent}`
+                            : `1px solid ${T.borderSubtle}`,
                         borderRadius: "14px",
                         padding: "1rem",
                         display: "flex",
@@ -510,16 +642,23 @@ export default function MonetizationHub({
                             {formatVnd(plan.compare_at_vnd)}
                           </div>
                         )}
+                        <div style={{ fontSize: "0.76rem", color: T.textSecondary, marginTop: "0.4rem", lineHeight: 1.45 }}>
+                          {getPlanSubHint(plan)}
+                        </div>
                       </div>
 
                       {displayFlags.enableAutoPayment ? (
                         <Button
-                          variant={isRecommended ? "primary" : "secondary"}
+                          variant={isRecommended || isSelectedQr ? "primary" : "secondary"}
                           isLight={isLight}
                           disabled={checkoutBusyPlan === plan.code}
                           onClick={() => handleStartVietQrCheckout(plan)}
                         >
-                          {checkoutBusyPlan === plan.code ? "Đang tạo QR..." : "Thanh toán VietQR"}
+                          {checkoutBusyPlan === plan.code
+                            ? "Đang tạo QR..."
+                            : isSelectedQr
+                            ? "✓ Đang hiển thị mã QR"
+                            : "Thanh toán VietQR"}
                         </Button>
                       ) : (
                         <a

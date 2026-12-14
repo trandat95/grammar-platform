@@ -2,6 +2,7 @@ import React, { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { KitIcon } from '../ui-2026/KitIcon';
 import { SITE_OWNER } from '../../lib/legal/site-owner';
+import { getCachedMonetizationOverview, prefetchMonetizationData } from './MonetizationHub';
 
 function readLocalStudySummary() {
   if (typeof window === 'undefined') {
@@ -40,10 +41,17 @@ export default function TrialConversionOverlay({
 }) {
   const [copied, setCopied] = useState(false);
   const [summary, setSummary] = useState({ username: '', thptAttempts: 0, thptMistakes: 0 });
+  const [flags, setFlags] = useState(
+    () => getCachedMonetizationOverview()?.displayFlags || { showPricingBanner: false, enableAutoPayment: false }
+  );
 
   useEffect(() => {
     if (showCapModal || showWarnToast) {
       setSummary(readLocalStudySummary());
+      prefetchMonetizationData().then(() => {
+        const latest = getCachedMonetizationOverview()?.displayFlags;
+        if (latest) setFlags(latest);
+      });
     }
   }, [showCapModal, showWarnToast]);
 
@@ -348,7 +356,11 @@ export default function TrialConversionOverlay({
                   textDecoration: 'none',
                 }}
               >
-                Nhập Mã Kích Hoạt VIP Không Giới Hạn &rarr;
+                {flags.enableAutoPayment
+                  ? 'Nâng Cấp VIP Tự Động (VietQR / VIP Key) →'
+                  : flags.showPricingBanner
+                  ? 'Xem Bảng Giá VIP & Nhập Mã Kích Hoạt →'
+                  : 'Nhập Mã Kích Hoạt VIP Không Giới Hạn →'}
               </Link>
 
               <button

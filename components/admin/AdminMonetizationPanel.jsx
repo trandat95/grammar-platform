@@ -80,10 +80,22 @@ export default function AdminMonetizationPanel({ authToken = null, isLight = fal
 
   const handleToggleDisplayFlag = async (field, nextValue) => {
     const current = data?.displayFlags || { showPricingBanner: false, enableAutoPayment: false };
+    let nextBanner = field === "showPricingBanner" ? nextValue : Boolean(current.showPricingBanner);
+    let nextAuto = field === "enableAutoPayment" ? nextValue : Boolean(current.enableAutoPayment);
+
+    // Intuitive coupled switch UX:
+    // - Enabling Auto-Payment automatically enables Pricing Banner (so plan cards are visible)
+    // - Disabling Pricing Banner automatically disables Auto-Payment (1-click hides all pricing & QR)
+    if (field === "enableAutoPayment" && nextValue === true) {
+      nextBanner = true;
+    } else if (field === "showPricingBanner" && nextValue === false) {
+      nextAuto = false;
+    }
+
     const payload = {
       action: "update_display_flags",
-      show_pricing_banner: field === "showPricingBanner" ? nextValue : Boolean(current.showPricingBanner),
-      enable_auto_payment: field === "enableAutoPayment" ? nextValue : Boolean(current.enableAutoPayment),
+      show_pricing_banner: nextBanner,
+      enable_auto_payment: nextAuto,
     };
     setSavingDisplayFlags(true);
     setNotice("");
