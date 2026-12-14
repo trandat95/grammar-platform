@@ -21,5 +21,6 @@ Disallow: /auth/
 Disallow: /checkout
 Disallow: /*?view=
 Disallow: /*&view=
+Disallow: /*lessonId=
 
 Sitemap: https://grammarpro.io.vn/sitemap.xml
