@@ -1361,14 +1361,14 @@ export default function TestSimulationPage() {
                 {/* 1. PART 5 SECTION */}
                 {(activePart === 5 || activePart === 'all') && part5Questions.length > 0 && (
                   <div>
-                    <div className="toeic-flex-between" style={{ paddingBottom: '0.5rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '1rem' }}>
-                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                    <div className="toeic-flex-between" style={{ paddingBottom: '0.5rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
                         <ToeicBadge variant="primary">Part 5</ToeicBadge>
                         <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: 0, color: 'var(--ds-text)' }}>
                           Incomplete Sentences (Câu 101 – 130)
                         </h2>
                       </div>
-                      <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                      <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', fontWeight: 700, whiteSpace: 'nowrap' }}>
                         {part5Questions.filter(q => userAnswers[q.id]).length} / {part5Questions.length} câu đã chọn
                       </span>
                     </div>
@@ -1381,11 +1381,11 @@ export default function TestSimulationPage() {
                         marginBottom: '1.25rem',
                         display: 'flex',
                         alignItems: 'center',
-                        gap: '0.35rem',
+                        gap: '0.4rem',
                         flexWrap: 'wrap'
                       }}
                     >
-                      <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-muted)', marginRight: '0.25rem' }}>
+                      <span style={{ fontSize: '0.78rem', fontWeight: 700, color: 'var(--ds-text-muted)', marginRight: '0.25rem' }}>
                         Câu:
                       </span>
                       {part5Questions.map((q, i) => {
@@ -1399,10 +1399,17 @@ export default function TestSimulationPage() {
                             onClick={() => setActiveQuestionId(q.id)}
                             className="toeic-part5-palette-btn"
                             style={{
-                              width: '28px',
-                              height: '28px',
-                              borderRadius: 'var(--ds-radius-sm)',
-                              fontSize: '0.72rem',
+                              minWidth: '34px',
+                              height: '30px',
+                              padding: '0 0.35rem',
+                              display: 'inline-flex',
+                              alignItems: 'center',
+                              justifyContent: 'center',
+                              boxSizing: 'border-box',
+                              lineHeight: 1,
+                              fontVariantNumeric: 'tabular-nums',
+                              borderRadius: '8px',
+                              fontSize: '0.74rem',
                               fontWeight: 800,
                               border: isCur ? '2px solid var(--ds-accent)' : '1px solid var(--ds-border)',
                               backgroundColor: isCur
@@ -1415,7 +1422,8 @@ export default function TestSimulationPage() {
                                 : isAns
                                 ? 'var(--ds-success)'
                                 : 'var(--ds-text)',
-                              cursor: 'pointer'
+                              cursor: 'pointer',
+                              transition: 'all 0.15s ease'
                             }}
                           >
                             {q.number || 101 + i}
