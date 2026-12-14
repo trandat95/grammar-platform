@@ -1,7 +1,11 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../../components/layout/PublicSeoLayout";
 import SeoHead from "../../../components/seo/SeoHead";
-import { getAllThptExamSeoSlugs, getThptExamShardBySeoSlug } from "../../../lib/seo/thpt-loader";
+import {
+  getAllThptExamSeoSlugs,
+  getThptExamShardBySeoSlug,
+  getUnlockedThptSitemapLimit,
+} from "../../../lib/seo/thpt-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -20,13 +24,18 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const data = getThptExamShardBySeoSlug(params.slug);
   if (!data) return { notFound: true };
+  const unlockedLimit = await getUnlockedThptSitemapLimit();
+  const isUnlockedInSitemap = data.examRankIndex >= 0 && data.examRankIndex < unlockedLimit;
   return {
-    props: data,
-    revalidate: 86400,
+    props: {
+      ...data,
+      isUnlockedInSitemap,
+    },
+    revalidate: 3600,
   };
 }
 
-export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) {
+export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam, isUnlockedInSitemap = true }) {
   const examPath = `/de-thi-thpt/${shard.seoSlug}`;
   const pagePath = `${examPath}/dap-an`;
   const breadcrumbs = [
@@ -62,7 +71,13 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) 
 
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
-      <SeoHead title={seoTitle} description={description} path={pagePath} jsonLd={jsonLd} />
+      <SeoHead
+        title={seoTitle}
+        description={description}
+        path={pagePath}
+        noIndex={!isUnlockedInSitemap}
+        jsonLd={jsonLd}
+      />
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.6rem" }}>
         <header style={cardStyle}>
@@ -138,7 +153,7 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) 
                   </div>
                 )}
                 {q.explanationVi && (
-                  <p style={{ margin: 0, fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.6 }}>
+                  <p style={{ margin: 0, fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.65, whiteSpace: "pre-line" }}>
                     {q.explanationVi}
                   </p>
                 )}

@@ -103,7 +103,24 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
 
         {otherProvinces.length > 0 && (
           <section style={cardStyle}>
-            <h2 style={h2Style}>Khám Phá Đề Thi Thử Các Tỉnh Thành Khác</h2>
+            <h2 style={h2Style}>Đặc Điểm Ma Trận Đề Khảo Sát Tại {province.provinceName} &amp; Lộ Trình Đạt 8.5+</h2>
+            <p style={{ margin: "0 0 0.75rem", fontSize: "0.92rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+              Các đề khảo sát chất lượng lớp 12 tại <strong>{province.provinceName}</strong> tuân thủ chặt chẽ cấu trúc đề minh họa Tốt nghiệp THPT mới (GDPT 2018): <strong>12 câu Đọc điền Tờ rơi &amp; Quảng cáo</strong> (kiểm tra từ loại, trật tự từ OSASCOMP, rút gọn mệnh đề, collocations), <strong>5 câu Sắp xếp Hội thoại/Đoạn văn</strong>, <strong>5 câu Đọc điền Mệnh đề</strong> và <strong>18 câu Đọc hiểu học thuật</strong> (có câu chèn vị trí [I]–[IV] và Paraphrase).
+            </p>
+            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", marginBottom: "1.1rem" }}>
+              <Link href="/thpt/diagnostic" style={btnPrimaryStyle}>
+                Đo trình độ THPT 15 phút miễn phí →
+              </Link>
+              <Link href="/luyen-thi-thpt/sap-xep-cau-hoi-thoai" style={btnOutlineStyle}>
+                Luyện 120 câu Sắp xếp Hội thoại
+              </Link>
+              <Link href="/luyen-thi-thpt/doc-dien-ngu-phap-to-roi-thong-bao" style={btnOutlineStyle}>
+                Luyện 150 câu Quảng cáo &amp; Tờ rơi
+              </Link>
+            </div>
+            <h3 style={{ margin: "0 0 0.65rem", fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+              Khám Phá Đề Thi Thử Các Tỉnh Thành Khác
+            </h3>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.55rem" }}>
               {otherProvinces.map((op) => (
                 <Link key={op.provinceSlug} href={`/de-thi-thpt/tinh/${op.provinceSlug}`} style={btnOutlineStyle}>

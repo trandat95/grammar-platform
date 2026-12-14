@@ -3,6 +3,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import { getAllThptDrillSlugs, getThptDrillBySlug } from "../../lib/seo/thpt-loader";
+import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -20,10 +21,17 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const data = getThptDrillBySlug(params.slug);
   if (!data) return { notFound: true };
-  return { props: data };
+  const thptArticles = await getClusterBlogArticles("thpt_exam_hub", 3);
+  return {
+    props: {
+      ...data,
+      thptArticles,
+    },
+    revalidate: 3600,
+  };
 }
 
-export default function ThptDrillGuideSeoPage({ drill, otherDrills = [] }) {
+export default function ThptDrillGuideSeoPage({ drill, otherDrills = [], thptArticles = [] }) {
   const [picked, setPicked] = useState({});
   const pagePath = `/luyen-thi-thpt/${drill.seoSlug}`;
   const breadcrumbs = [
@@ -155,6 +163,23 @@ export default function ThptDrillGuideSeoPage({ drill, otherDrills = [] }) {
             })}
           </div>
         </section>
+
+        {/* 2-Way Reverse Silo: Related THPT Pillar Guides */}
+        {thptArticles.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Bài Viết Chiến Thuật Ôn Thi THPT Liên Quan</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))", gap: "0.75rem" }}>
+              {thptArticles.map((art) => (
+                <Link key={art.slug} href={`/bai-viet/${art.slug}`} style={{ ...boxStyle, textDecoration: "none", display: "block" }}>
+                  <div style={{ fontSize: "0.74rem", fontWeight: 800, color: "var(--ds-accent)" }}>{art.category}</div>
+                  <div style={{ fontSize: "0.93rem", fontWeight: 800, color: "var(--ds-text-heading)", marginTop: "0.2rem", lineHeight: 1.45 }}>
+                    {art.title}
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* OTHER DRILLS */}
         <section style={cardStyle}>

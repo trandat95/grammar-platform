@@ -2,6 +2,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import { getThptSeoIndex } from "../../lib/seo/thpt-loader";
+import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -38,9 +39,11 @@ function projectExamCard(e) {
 export async function getStaticProps() {
   const index = getThptSeoIndex();
   const exams = index.exams || [];
+  const thptArticles = await getClusterBlogArticles("thpt_exam_hub", 4);
   return {
     props: {
       totalExams: index.totalExams || 81,
+      thptArticles,
       provinces: (index.provinces || []).map((p) => ({
         provinceSlug: p.provinceSlug,
         provinceName: p.provinceName,
@@ -56,11 +59,13 @@ export async function getStaticProps() {
       exams2027: exams.filter((e) => e.isExclusiveOriginal || e.year === 2027).map(projectExamCard),
       exams2025: exams.filter((e) => e.year === 2025).map(projectExamCard),
     },
+    revalidate: 3600,
   };
 }
 
 export default function DeThiThptHubPage({
   totalExams = 81,
+  thptArticles = [],
   provinces = [],
   drills = [],
   exams2026 = [],
@@ -161,6 +166,30 @@ export default function DeThiThptHubPage({
           title={`Tuyển Tập Đề Sở GD & Trường THPT Chuyên 2025 (${exams2025.length} đề)`}
           exams={exams2025}
         />
+
+        {/* 2-Way Reverse Silo: Latest Published THPT Strategy Articles */}
+        {thptArticles.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Chiến Thuật &amp; Bài Viết Chuyên Sâu Ôn Thi THPT Mới Nhất</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(275px, 1fr))", gap: "0.85rem" }}>
+              {thptArticles.map((art) => (
+                <Link key={art.slug} href={`/bai-viet/${art.slug}`} style={itemCardStyle}>
+                  <div style={{ fontSize: "0.74rem", fontWeight: 800, color: "var(--ds-accent)" }}>
+                    {art.category} · {art.readMinutes} PHÚT ĐỌC
+                  </div>
+                  <div style={{ fontSize: "0.96rem", fontWeight: 800, color: "var(--ds-text-heading)", marginTop: "0.25rem", lineHeight: 1.45 }}>
+                    {art.title}
+                  </div>
+                  {art.description && (
+                    <div style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", marginTop: "0.3rem", lineHeight: 1.5 }}>
+                      {art.description}
+                    </div>
+                  )}
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* FAQs */}
         <section style={cardStyle}>

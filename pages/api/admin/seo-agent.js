@@ -12,7 +12,8 @@ import {
   getStagePacingLimits,
 } from "../../../lib/seo-agent/guardrails-engine";
 import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../../lib/seo-agent/ai-pillar-writer";
-import { runTursoFeedbackLoop } from "../../../lib/seo-agent/turso-feedback-loop";
+import { runTursoFeedbackLoop, computeSeoRevenueAttribution } from "../../../lib/seo-agent/turso-feedback-loop";
+import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../../lib/seo-agent/corpus-loader";
 import { getGeminiPoolStatus } from "../../../lib/seo-agent/gemini-key-pool";
 import { fetchGscStrikingDistanceOpportunities } from "../../../lib/seo-agent/gsc-optimizer";
 import {
@@ -417,84 +418,17 @@ export default async function handler(req, res) {
           return res.status(200).json({ ok: true, action, circuitBreakerTriggered: true, reasons: cb.reasons });
         }
 
-        // Evaluate next planned backlog item through ALL 12 Hard Guardrails
-        const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
-        const nextItem = (backlog.items || []).find((i) => i.status === "planned") || null;
-        let queuedItem = null;
-
-        if (nextItem) {
-          const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
-          const pub7d = (recentQueue || []).filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
-          const candidateDraft = {
-            taskType: "NEW_PILLAR",
-            targetPath: nextItem.target_path || `/bai-viet/${nextItem.id.toLowerCase()}`,
-            title: nextItem.title,
-            targetKeyword: nextItem.target_keyword || nextItem.title,
-            wordCount: 950,
-            realToeicQuestionsCount: 2,
-            hasWordFamilyOrTable: true,
-            hasVietnamMistakeInsight: true,
-            hasInteractiveCtaOrQuiz: true,
-            answerFirstSummary: `Hướng dẫn chi tiết ${nextItem.title} dành cho người học tiếng Anh tại Việt Nam, gồm công thức cốt lõi, dấu hiệu nhận diện nhanh và bài tập áp dụng ngay.`,
-            authorReviewer: "Đội ngũ Học thuật GrammarPro",
-            faqCount: 3,
-            internalLinksCount: 6,
-            inboundLinksCount: 2,
-            brokenInternalLinksCount: 0,
-            estimatedHtmlKB: 105,
-            bodyText: `${nextItem.title} ${nextItem.notes || ""} ${nextItem.target_keyword || ""}`,
-          };
-
-          const gateEval = evaluateAllTwelveGuardrails({
-            draft: candidateDraft,
-            config: cfg || {},
-            publishedLast7Days: {
-              pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
-              vocab: pub7d.filter((q) => q.task_type === "ENRICH_VOCAB_BATCH").length,
-            },
-            circuitBreakerState: cb,
-          });
-
-          const batchId = `batch_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
-          const nextStatus = !gateEval.allPassed
-            ? "blocked_by_gate"
-            : cfg?.mode === "FULL_AUTO"
-            ? "approved"
-            : "pending_approval";
-
-          const { data: inserted } = await serverClient
-            .from("seo_content_queue")
-            .insert({
-              batch_id: batchId,
-              task_type: "NEW_PILLAR",
-              target_path: candidateDraft.targetPath,
-              title: candidateDraft.title,
-              target_keyword: candidateDraft.targetKeyword,
-              payload_json: { backlogId: nextItem.id, season: getCurrentVnSeasonalityPlaybook().season },
-              quality_report_json: gateEval,
-              quality_score: gateEval.qualityScore,
-              all_gates_passed: gateEval.allPassed,
-              status: nextStatus,
-              scheduled_for: gateEval.gates.G6.scheduledFor,
-            })
-            .select("*")
-            .single();
-          queuedItem = inserted;
-        }
-
         await serverClient.from("seo_agent_runs").insert({
           run_type: "daily_cycle",
           mode_at_run: cfg?.mode || "APPROVAL",
-          status: queuedItem?.all_gates_passed === false ? "blocked" : "completed",
-          summary_vi: queuedItem
-            ? `Daily Cycle: Health ${liveAudit.health_score}/100 · Đề xuất "${queuedItem.title}" (${queuedItem.quality_score}/100đ · ${queuedItem.status})`
-            : `Daily Cycle: Health ${liveAudit.health_score}/100 · Không có mục backlog mới cần tạo.`,
-          actions_taken_json: queuedItem ? [{ queueId: queuedItem.id, status: queuedItem.status }] : [],
-          gates_checked_json: queuedItem?.quality_report_json || {},
+          status: "completed",
+          summary_vi: `Daily Cycle: Health ${liveAudit.health_score}/100 · Sitemap ${liveAudit.sitemap_urls_live} URL · Circuit Breaker XANH (0 lỗi).`,
+          actions_taken_json: [{ healthScore: liveAudit.health_score, sitemapUrls: liveAudit.sitemap_urls_live }],
+          gates_checked_json: { G10: cb },
           duration_ms: Date.now() - t0,
         });
 
-        return res.status(200).json({ ok: true, action, liveAudit, queuedItem });
+        return res.status(200).json({ ok: true, action, liveAudit, queuedItem: null });
       }
       if (action === "review_queue_item") {
         const { queueId, decision } = req.body || {};
@@ -638,34 +572,32 @@ export default async function handler(req, res) {
         }
         const { data: existingQueue } = await serverClient
           .from("seo_content_queue")
-          .select("target_path, target_keyword, task_type, status, created_at")
+          .select("target_path, title, target_keyword, task_type, status, created_at")
           .order("created_at", { ascending: false })
-          .limit(50);
+          .limit(80);
 
+        const corpus = await loadFullSiteSeoCorpus({
+          serverClient,
+          recentQueueRows: existingQueue || [],
+        });
         const backlog = readJsonSafe("seo-agent/CONTENT_BACKLOG.json", { items: [] });
-        const queuedPaths = new Set((existingQueue || []).map((q) => q.target_path));
-        const nextItem = (backlog.items || []).find(
-          (i) =>
-            i.status === "planned" &&
-            (!i.type || i.type === "pillar_article") &&
-            !queuedPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
-        );
+        const nextItem = selectNextSmartBacklogItem({
+          backlogItems: backlog.items || [],
+          existingPathsSet: corpus.existingPathsSet,
+          recentQueueRows: existingQueue || [],
+          seasonality: getCurrentVnSeasonalityPlaybook(),
+        });
         if (!nextItem) {
           return res.status(200).json({ ok: true, message: "Toàn bộ mục trong CONTENT_BACKLOG đã được xử lý hoặc đang chờ duyệt." });
         }
 
-        const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
-        const pub7d = (existingQueue || []).filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
-
         const gen = await generatePillarArticleWithGemini({
           backlogItem: nextItem,
           config: cfg || {},
-          existingPaths: Array.from(queuedPaths),
-          existingKeywords: (existingQueue || []).map((q) => q.target_keyword).filter(Boolean),
-          publishedLast7Days: {
-            pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
-            vocab: pub7d.filter((q) => q.task_type === "VOCAB_RELEASE").length,
-          },
+          existingPaths: corpus.existingPaths,
+          existingKeywords: corpus.existingKeywords,
+          existingBodies: corpus.existingBodies,
+          publishedLast7Days: corpus.publishedLast7Days,
         });
 
         if (!gen.ok) {
@@ -1005,6 +937,8 @@ export default async function handler(req, res) {
       .sort((a, b) => b.paidVip - a.paidVip || b.signups - a.signups)
       .slice(0, 10);
 
+    const tursoRevenueAttribution = await computeSeoRevenueAttribution({ serverClient });
+
     return res.status(200).json({
       ok: true,
       memory,
@@ -1018,6 +952,7 @@ export default async function handler(req, res) {
       competitorSnapshots: competitorSnapshots || [],
       recentRuns: recentRuns || [],
       tursoOrganic,
+      tursoRevenueAttribution,
       geminiPool: getGeminiPoolStatus(),
       phase4: {
         hygiene404,

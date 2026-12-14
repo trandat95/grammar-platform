@@ -1,230 +1,450 @@
 [
   {
     "slug": "lo-trinh-tu-hoc-toeic-0-len-650-trong-90-ngay",
-    "title": "Lộ trình tự học TOEIC 0 lên 650+ trong 90 ngày",
-    "description": "Kế hoạch tự học TOEIC 3 giai đoạn trong 90 ngày cho người mất gốc: củng cố ngữ pháp lõi, nạp 1.000 từ vựng FSRS-4.5 và luyện đề kiểm soát tốc độ.",
+    "title": "Lộ Trình Tự Học TOEIC Từ 0 Lên 650+ Trong 90 Ngày Tại Nhà",
+    "description": "Kế hoạch tự học TOEIC 3 giai đoạn trong 90 ngày cho người mất gốc: củng cố 12 chuyên đề ngữ pháp lõi, nạp 1.000 từ vựng FSRS-4.5 và phân bổ 75 phút Reading.",
     "category": "Lộ trình tự học",
     "publishedAt": "2026-12-03",
-    "readMinutes": 6,
-    "summary": "Hầu hết người tự học TOEIC bị chững ở mốc 450–500 không phải vì thiếu thời gian, mà vì nhảy thẳng vào cày đề khi chưa vá lỗ hổng ngữ pháp nền và chưa có cơ chế ôn từ vựng giãn cách.",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 9,
+    "summary": "Cách tự học TOEIC từ 0 lên 650+ chắc chắn nhất trong 90 ngày là chia lộ trình thành 3 chặng 30 ngày rõ rệt: (1) Xây nền 6 chuyên đề ngữ pháp lõi & 400 từ vựng công sở, (2) Rèn phản xạ bóc tách câu Sentence X-Ray dưới 18 giây cho Part 5–6, và (3) Thực chiến 10–15 đề bấm giờ 120 phút kèm ôn tập giãn cách FSRS-4.5 mỗi ngày.",
     "sections": [
       {
-        "heading": "Giai đoạn 1 (Ngày 1 – 30): Vá gốc Ngữ pháp & Nạp 400 từ lõi",
+        "heading": "Vì sao 80% người tự học TOEIC bị chững điểm ở mốc 450–500?",
         "paragraphs": [
-          "Đừng làm đề full 120 phút ngay tuần đầu. Hãy làm 1 bài chẩn đoán trình độ để biết chính xác bạn đang hổng chuyên đề nào trong 12 chuyên đề ngữ pháp cơ bản.",
-          "Tập trung tuyệt đối vào 4 trụ cột xuất hiện nhiều nhất ở Part 5: Từ loại (Danh – Động – Tính – Trạng), 6 thì cơ bản, Hòa hợp chủ ngữ – động từ và Câu bị động."
+          "Sai lầm tốn thời gian nhất của người mất gốc và người đi làm bận rộn là tải hàng chục bộ đề PDF về làm ngay từ tuần đầu tiên. Khi chưa phân biệt được Danh từ đứng ở đâu, Động từ chia thì khác V-ing rút gọn chỗ nào, việc giải đề chỉ biến thành đoán mò theo cảm tính và tra từ điển từng chữ.",
+          "Để vượt mốc 650+ (tương đương ~345 điểm Listening và ~310 điểm Reading), bạn không cần biết những cấu trúc đánh đố hiếm gặp. Bạn chỉ cần ăn trọn điểm nhóm câu cơ bản – trung bình chiếm 70% đề thi và tuyệt đối không để thiếu giờ ở 25 câu cuối Part 7."
+        ],
+        "table": {
+          "headers": ["Giai đoạn", "Mục tiêu điểm", "Trọng tâm mỗi ngày (45–60 phút)", "Chỉ số hoàn thành (KPI)"],
+          "rows": [
+            ["Chặng 1 (Ngày 1–30)", "0 → 450+", "20p Ngữ pháp lõi + 15p Từ vựng FSRS + 15p Nghe Part 1–2", "Nắm chắc 6 chuyên đề cốt lõi & 450 từ công sở"],
+            ["Chặng 2 (Ngày 31–60)", "450 → 570+", "25p Bóc tách X-Ray Part 5–6 + 20p Dictation Part 2–3 + 10p FSRS", "Giải Part 5 trung bình < 18 giây/câu, đạt 1.000 từ"],
+            ["Chặng 3 (Ngày 61–90)", "570 → 650+", "2 đề full 200 câu/tuần + chữa sâu Sổ Lỗi Sai + giữ chuỗi FSRS", "Xong Part 5–6 trong 22 phút, dành trọn 53 phút cho Part 7"]
+          ]
+        }
+      },
+      {
+        "heading": "Giai đoạn 1 (Ngày 1 – 30): Vá 6 trụ cột Ngữ pháp chiếm 80% Part 5",
+        "paragraphs": [
+          "Trước khi mở bài học đầu tiên, hãy dành 15 phút làm bài Test Chẩn Đoán 30 câu để biết chính xác bạn đang hổng trụ cột nào. Đừng học dàn trải 53 bài cùng lúc — hãy khóa chặt 6 chuyên đề xuất hiện dày đặc nhất trong đề thi TOEIC thực tế.",
+          "Song song với ngữ pháp, hãy nạp đều đặn 15 từ vựng tiếng Anh công sở mỗi sáng theo cụm từ cố định (collocation) như 'meet the deadline', 'submit a proposal', 'reach an agreement' thay vì học từng từ đơn lẻ."
         ],
         "bullets": [
-          "Mỗi ngày học 1 bài ngữ pháp ngắn (15 phút) + làm 10 câu thực hành ngay.",
-          "Học 15 từ vựng công sở mỗi ngày theo chủ đề và ôn lại đúng lịch FSRS-4.5 (chỉ mất 5 phút)."
+          "Trụ cột 1 — Từ loại (POS): Nhìn hậu tố (-tion, -ment, -ive, -ous, -al, -ly) quanh mạo từ a/an/the và tính từ sở hữu để khoanh đáp án trong 8 giây không cần dịch.",
+          "Trụ cột 2 — 6 Thì cốt lõi: Hiện tại đơn, Hiện tại tiếp diễn, Hiện tại hoàn thành, Quá khứ đơn, Quá khứ hoàn thành và Tương lai hoàn thành (by the time).",
+          "Trụ cột 3 — Hòa hợp Chủ ngữ – Động từ (SVA): Gạch bỏ cụm giới từ chen giữa (of, in, with, along with) để tìm đúng chủ ngữ thật số ít hay số nhiều.",
+          "Trụ cột 4 — Câu bị động (be + V3/ed): Nếu sau động từ ngoại động từ KHÔNG có tân ngữ danh từ (mà gặp ngay by/in/on/to hoặc dấu chấm) → ưu tiên bị động.",
+          "Trụ cột 5 — Mệnh đề quan hệ & Rút gọn: Chủ động rút thành V-ing, bị động rút thành V3/ed, sau số thứ tự (the first/only/last) rút thành to-V.",
+          "Trụ cột 6 — Liên từ vs Giới từ: Sau chỗ trống có S + V chia thì chọn Liên từ (Although/Because/While); chỉ có Cụm danh từ/V-ing chọn Giới từ (Despite/During/Due to)."
         ]
       },
       {
-        "heading": "Giai đoạn 2 (Ngày 31 – 60): Luyện Sentence X-Ray & Đạt mốc 550+",
+        "heading": "Giai đoạn 2 (Ngày 31 – 60): Luyện Sentence X-Ray & Nghe chép Dictation",
         "paragraphs": [
-          "Ở giai đoạn này, mục tiêu là nhìn câu Part 5 và nhận diện ngay cấu trúc trong dưới 20 giây thay vì dịch từng chữ. Hãy rèn kỹ năng bóc tách trục Chủ ngữ – Động từ – Tân ngữ.",
-          "Với Listening, bắt đầu luyện nghe chép chính tả (Dictation) cho Part 1 và Part 2 để tai quen với tốc độ nối âm của giọng Anh – Mỹ – Úc."
+          "Bước sang tháng thứ hai, mục tiêu là chuyển từ 'hiểu lý thuyết' sang 'phản xạ tốc độ'. Với mỗi câu Part 5, hãy tập thói quen quét mỏ neo bên trái và bên phải chỗ trống (Sentence X-Ray) trước khi đọc nghĩa toàn câu.",
+          "Ở phần Listening, điểm số tăng nhanh nhất khi bạn luyện Nghe chép chính tả (Dictation) cho Part 2 (Hỏi – Đáp) và Part 3. Part 2 ngày nay có tới 35–40% câu trả lời gián tiếp (ví dụ hỏi When nhưng trả lời 'Let me check the schedule'), nên bạn cần bắt được ý định giao tiếp thay vì chỉ chờ từ khóa lặp lại."
         ],
         "bullets": [
-          "Hoàn thành 1.000 từ vựng tiếng Anh công sở cốt lõi.",
-          "Giải quyết dứt điểm Top 15 bẫy ngữ pháp người Việt hay sai nhất (đặc biệt là bẫy giới từ vs liên từ)."
+          "Luyện 20 câu Part 5 chuyên đề mỗi tối với đồng hồ đếm ngược 6 phút (trung bình 18 giây/câu).",
+          "Với Part 6 (16 câu điền đoạn văn), áp dụng quy tắc đọc câu trước + câu sau chỗ trống để xử lý 4 câu điền nguyên câu (Sentence Insertion) không mất điểm oan.",
+          "Hoàn tất mốc 1.000 từ vựng TOEIC cốt lõi trên hệ thống Flashcard FSRS-4.5; mọi từ gặp trong câu làm sai đều phải đưa vào hàng đợi ôn tập tự động."
         ]
       },
       {
-        "heading": "Giai đoạn 3 (Ngày 61 – 90): Cày đề Mô phỏng 120 phút & Tối ưu tốc độ",
+        "heading": "Giai đoạn 3 (Ngày 61 – 90): Thực chiến Đề mô phỏng 120 phút & Vá Error DNA",
         "paragraphs": [
-          "Làm 2 đề mô phỏng trọn vẹn 200 câu mỗi tuần trong điều kiện bấm giờ nghiêm ngặt. Sau mỗi đề, dành gấp đôi thời gian làm bài để phân tích lại toàn bộ câu sai.",
-          "Phân loại câu sai theo 4 góc phần tư: Sai do hổng kiến thức, Sai do dính bẫy, Đúng nhưng quá chậm, và Đã thành thạo — chỉ luyện sâu vào 2 nhóm đầu tiên."
+          "Trong 30 ngày cuối, bạn chỉ cần làm 2 đề full 200 câu mỗi tuần (Thứ 4 và Chủ Nhật), nhưng phải dành gấp đôi thời gian để mổ xẻ từng câu sai trong ngày hôm sau. Làm 30 đề mà không chữa kỹ sẽ không tăng nổi 30 điểm; làm 10 đề và triệt tiêu từng bẫy sai lặp lại sẽ giúp bạn tăng 120–150 điểm vững chắc.",
+          "Hãy chia toàn bộ câu sai sau mỗi đề vào 3 nhóm để xử lý đúng thuốc: (1) Sai do quên từ/công thức → đẩy vào FSRS ôn ngay; (2) Sai do sập bẫy ngữ pháp → làm tiếp 5 câu sinh đôi cùng bẫy; (3) Đúng nhưng mất hơn 60 giây → rèn lại kỹ năng đọc lướt câu hỏi trước khi quét đoạn văn Part 7."
         ],
         "bullets": [
-          "Part 5 tối đa 12 phút · Part 6 tối đa 10 phút · Part 7 dành trọn 53 phút.",
-          "Giữ vững chuỗi ôn tập FSRS-4.5 mỗi ngày cho tới sát ngày thi."
+          "Kỷ luật đồng hồ phòng thi Reading 75 phút: Câu 101–130 (Part 5) chốt xong ở phút thứ 12; Câu 131–146 (Part 6) chốt xong ở phút thứ 22; dành trọn 53 phút cho 54 câu Part 7.",
+          "Trong Part 7, ưu tiên xử lý các đoạn đơn ngắn (email, thông báo, tin nhắn chat) trước; ở 3 cụm đoạn đôi/đoạn ba cuối đề, luôn làm các câu hỏi chi tiết rõ tên riêng/ngày tháng trước câu suy luận tổng hợp.",
+          "3 ngày cuối trước khi thi: ngừng học đề mới quá khó, chỉ ôn nhẹ Sổ Lỗi Sai, nghe lại audio tốc độ 1.0x để giữ cảm giác tai và ngủ đủ giấc."
+        ]
+      },
+      {
+        "heading": "3 Câu thực chiến kiểm tra nhanh phản xạ 650+ (Kèm giải X-Ray)",
+        "paragraphs": [
+          "Thử bấm giờ tối đa 45 giây cho cả 3 câu chuẩn cấu trúc Part 5 dưới đây để kiểm tra xem bạn đã nắm vững tư duy nhìn mỏ neo X-Ray chưa:"
+        ],
+        "bullets": [
+          "Câu 1: All reimbursement requests must be submitted ____ Friday afternoon to be processed in this billing cycle. (A) until (B) by (C) during (D) within → Đáp án: (B) by. Phân tích X-Ray: Động từ 'submitted' chỉ hành động hoàn tất trước một hạn chót thời điểm ('Friday afternoon') → dùng 'by' (muộn nhất là). Bẫy người Việt hay chọn 'until' (kéo dài liên tục tới khi).",
+          "Câu 2: Despite ____ competitive pricing from overseas rivals, VietTech maintained its leading market share. (A) face (B) faced (C) facing (D) faces → Đáp án: (C) facing. Phân tích X-Ray: Sau giới từ 'Despite' không được dùng động từ chia thì (loại A, B, D), cần V-ing ('facing') đóng vai trò danh động từ đi kèm tân ngữ 'competitive pricing'.",
+          "Câu 3: Ms. Lan asked that every technician ____ the updated safety checklist before entering the laboratory. (A) review (B) reviews (C) reviewed (D) reviewing → Đáp án: (A) review. Phân tích X-Ray: Cấu trúc giả định cách 'asked that + S + (should) + V_nguyên_thể' — dù chủ ngữ 'every technician' là số ít nhưng động từ giữ nguyên thể 'review'."
         ]
       }
     ],
     "ctaLinks": [
-      { "label": "Bắt đầu 53 Bài Ngữ pháp", "href": "/ngu-phap" },
-      { "label": "Học 1.000 Từ vựng TOEIC", "href": "/tu-vung-toeic" },
-      { "label": "Thi thử 20 Đề Mô phỏng", "href": "/de-thi-toeic" }
+      { "label": "Test chẩn đoán TOEIC 30 câu miễn phí", "href": "/toeic/diagnostic" },
+      { "label": "Học 53 Bài Ngữ pháp chuẩn hóa", "href": "/ngu-phap" },
+      { "label": "Kho 1.432 Từ vựng TOEIC Gold", "href": "/tu-vung-toeic" },
+      { "label": "Thi thử 40 Đề Mô phỏng TOEIC", "href": "/de-thi-toeic" }
     ],
     "faqs": [
       {
-        "question": "Mỗi ngày cần học bao nhiêu phút để đạt 650+ trong 90 ngày?",
-        "answer": "Chỉ cần đều đặn 45–60 phút mỗi ngày (chia thành 2 phiên nhỏ: 15 phút ôn từ vựng FSRS buổi sáng và 30–45 phút học ngữ pháp/luyện đề buổi tối) là đủ đạt mốc 650+."
+        "question": "Mỗi ngày cần học bao nhiêu phút để đạt TOEIC 650+ trong 90 ngày?",
+        "answer": "Chỉ cần đều đặn 45–60 phút tập trung mỗi ngày: 15 phút buổi sáng ôn thẻ từ vựng FSRS-4.5 đến hạn và 30–45 phút buổi tối học ngữ pháp X-Ray hoặc luyện đề theo phần."
+      },
+      {
+        "question": "Người đi làm mất gốc tiếng Anh lâu năm có theo kịp lộ trình 90 ngày không?",
+        "answer": "Hoàn toàn kịp nếu bạn đi đúng thứ tự Chặng 1 (vá 6 chuyên đề ngữ pháp lõi trước) thay vì nhảy vào làm đề 200 câu quá sớm. Hệ thống 200 phút học thử VIP trên GrammarPro chỉ tính thời gian khi bạn thực sự thao tác làm bài."
+      },
+      {
+        "question": "Đạt 650+ TOEIC cần đúng bao nhiêu câu Listening và Reading?",
+        "answer": "An toàn nhất là đạt khoảng 68–72/100 câu Listening (~355–375 điểm) và 60–65/100 câu Reading (~295–320 điểm). Listening thường dễ kéo điểm nhanh hơn Reading từ 40–60 điểm."
+      },
+      {
+        "question": "Nên luyện đề TOEIC trên giấy hay trên máy tính?",
+        "answer": "Hiện nay kỳ thi TOEIC tại Việt Nam tổ chức phổ biến trên máy tính (không được gạch chân trực tiếp lên đề giấy). Vì vậy bạn nên luyện trực tiếp trên giao diện chia đôi màn hình máy tính từ tháng thứ 2 để quen mắt và thao tác chuột."
       }
     ]
   },
   {
     "slug": "phan-biet-although-despite-va-because-because-of",
-    "title": "Phân biệt Although/Despite và Because/Because of",
-    "description": "Mẹo nhận diện trong 5 giây cặp bẫy kinh điển Although vs Despite và Because vs Because of: chỉ cần nhìn sau chỗ trống là Mệnh đề hay Cụm danh từ.",
+    "title": "Phân Biệt Although / Despite Và Because / Because Of (5s)",
+    "description": "Công thức phân biệt Although, Despite, In spite of và Because, Because of, Due to trong 5 giây không cần dịch cả câu, kèm bảng đối chiếu và bài tập bẫy TOEIC/THPT.",
     "category": "Bẫy Ngữ pháp",
     "publishedAt": "2026-12-03",
-    "readMinutes": 4,
-    "summary": "Đây là một trong những bẫy khiến người Việt mất điểm nhiều nhất vì khi dịch sang tiếng Việt, cả hai cặp từ đều mang nghĩa giống hệt nhau ('mặc dù' và 'bởi vì').",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 8,
+    "summary": "Cách phân biệt nhanh nhất trong 5 giây là KHÔNG dịch nghĩa sang tiếng Việt mà chỉ nhìn cấu trúc ngay sau chỗ trống: nếu có Chủ ngữ + Động từ chia thì (S + V) thì bắt buộc chọn Liên từ (Although, Though, Because, Since); nếu chỉ có Cụm danh từ hoặc V-ing thì bắt buộc chọn Giới từ (Despite, In spite of, Because of, Due to).",
     "sections": [
       {
-        "heading": "Quy tắc vàng 5 giây: Đừng dịch nghĩa, hãy tìm Động từ chia thì",
+        "heading": "Bảng đối chiếu công thức Liên từ vs Cụm giới từ (Nhìn 1 lần nhớ mãi)",
         "paragraphs": [
-          "Thay vì dịch cả câu, hãy nhìn ngay phần đứng phía sau chỗ trống cho tới dấu phẩy (hoặc hết mệnh đề):",
-          "Nếu có cấu trúc Chủ ngữ + Động từ chia thì (S + V) → bắt buộc chọn LIÊN TỪ (Although, Though, Even though, Because, Since, As). Nếu chỉ có Cụm danh từ hoặc V-ing (không có động từ chia thì) → bắt buộc chọn GIỚI TỪ (Despite, In spite of, Because of, Due to, Owing to)."
+          "Khi dịch sang tiếng Việt, Although và Despite đều có nghĩa là 'mặc dù', còn Because và Because of đều có nghĩa là 'bởi vì'. Chính thói quen dịch nghĩa từng chữ khiến hơn 65% thí sinh Việt Nam sập bẫy khi 4 đáp án A, B, C, D xuất hiện cùng lúc trong đề TOEIC Part 5 và đề thi Tốt nghiệp THPT.",
+          "Trong ngữ pháp tiếng Anh, ranh giới giữa hai nhóm này là ranh giới cứng về loại từ: Liên từ dùng để nối một Mệnh đề hoàn chỉnh (có động từ chia theo thì), trong khi Giới từ chỉ được phép đứng trước Danh từ, Cụm danh từ hoặc Danh động từ (V-ing)."
+        ],
+        "table": {
+          "headers": ["Ý nghĩa", "Nhóm LIÊN TỪ (+ S + V chia thì)", "Nhóm GIỚI TỪ (+ Cụm danh từ / V-ing)", "Bẫy tuyệt đối tránh"],
+          "rows": [
+            ["Mặc dù (Nhượng bộ)", "Although / Though / Even though + S + V", "Despite / In spite of + Noun Phrase / V-ing", "Không bao giờ viết 'Despite of' và không dùng 'but' ở vế sau"],
+            ["Bởi vì (Nguyên nhân)", "Because / Since / As / Now that + S + V", "Because of / Due to / Owing to + Noun Phrase / V-ing", "Không dùng 'so' ở vế sau; cẩn thận V-ed là tính từ trong cụm danh từ"],
+            ["Mở rộng mệnh đề", "—", "Despite / Because of + the fact that + S + V", "'the fact' là danh từ nên phía trước bắt buộc dùng Giới từ"]
+          ]
+        }
+      },
+      {
+        "heading": "Quy trình 3 bước X-Ray khoanh đáp án trong 5 giây không cần dịch",
+        "paragraphs": [
+          "Để không bao giờ bị lừa bởi những cụm danh từ dài 7–10 chữ chứa mệnh đề quan hệ rút gọn, bạn hãy áp dụng đúng 3 bước quét cấu trúc từ chỗ trống cho đến dấu phẩy ngăn cách hai vế câu:",
+          "Điểm mấu chốt nằm ở việc phân biệt 'Động từ chia thì' (works, worked, has worked, was delayed) với 'Phân từ bổ nghĩa' (working, delayed đứng sau danh từ không có trợ động từ to be)."
         ],
         "bullets": [
-          "Although it rained heavily, we went out. (Có 'it rained' = S + V → chọn Although)",
-          "Despite the heavy rain, we went out. ('the heavy rain' = Cụm danh từ → chọn Despite)",
-          "Because the manager was absent, the meeting was postponed. (S + V → chọn Because)",
-          "Because of / Due to the manager's absence, the meeting was postponed. (Cụm danh từ → chọn Because of / Due to)"
+          "Bước 1 — Khóa phạm vi vế chứa chỗ trống: Chỉ nhìn từ ngay sau chỗ trống đến dấu phẩy ',' (nếu chỗ trống đứng đầu câu) hoặc đến hết câu (nếu chỗ trống đứng giữa câu).",
+          "Bước 2 — Truy tìm Động từ chia thì (Finite Verb): Nếu tìm thấy cặp S + V chia thì rõ ràng → loại ngay Despite, In spite of, Because of, Due to.",
+          "Bước 3 — Kiểm tra sắc thái Tương phản hay Nhân quả: Nếu hai vế ngược chiều nhau (mưa to ↔ vẫn đi làm; giá cao ↔ bán chạy) chọn Although/Despite; nếu thuận chiều nguyên nhân – kết quả (bão lớn → hủy chuyến bay) chọn Because/Because of."
         ]
       },
       {
-        "heading": "Bẫy nâng cao: Cụm 'the fact that'",
+        "heading": "4 Bẫy nâng cao khiến thí sinh 700+ TOEIC và 8.5+ THPT vẫn mất điểm",
         "paragraphs": [
-          "Nếu sau chỗ trống có cụm 'the fact that + S + V', bản chất 'the fact' là một Danh từ nên phía trước vẫn phải dùng GIỚI TỪ: Despite the fact that / Because of the fact that."
+          "Đề thi hiện đại hiếm khi cho cụm ngắn gọn như 'the rain' mà thường cài thêm mệnh đề quan hệ hoặc rút gọn chủ ngữ để đánh lừa mắt nhìn nhanh của thí sinh:"
         ],
         "bullets": [
-          "Sai: Although the fact that sales dropped...",
-          "Đúng: Despite the fact that sales dropped..."
+          "Bẫy 1 — Cụm 'the fact that + S + V': Thấy có S + V phía sau nên vội khoanh Although/Because là SAI. Vì ngay sau chỗ trống là danh từ 'the fact' → phải dùng 'Despite the fact that...' hoặc 'Due to the fact that...'.",
+          "Bẫy 2 — Danh từ kèm Mệnh đề quan hệ phụ: Ví dụ '____ the software update that was released yesterday, the server crashed.' Động từ 'was released' nằm trong mệnh đề phụ 'that...', còn hạt nhân chính sau chỗ trống chỉ là cụm danh từ 'the software update' → phải chọn 'Because of / Due to'!",
+          "Bẫy 3 — Rút gọn Although/Though + Tính từ/V3-ed: Tiếng Anh cho phép rút gọn 'Although (it is) compact in size, the device is powerful.' Khi ngay sau chỗ trống là 1 Tính từ trần hoặc Phân từ rút gọn đồng chủ ngữ (không phải danh từ) → chọn Although/Though chứ KHÔNG chọn Despite!",
+          "Bẫy 4 — Chữ 'Though' đứng cuối câu làm trạng từ: 'The hotel was pricey; the view was spectacular, though.' Ở cuối câu sau dấu phẩy chỉ có 'though' (mang nghĩa 'tuy nhiên') được phép đứng, Although và Despite không đứng vị trí này."
+        ]
+      },
+      {
+        "heading": "3 Câu hỏi thực chiến chuẩn đề thi kèm phân tích mỏ neo X-Ray",
+        "paragraphs": [
+          "Áp dụng quy trình 3 bước trên để giải nhanh 3 câu hỏi thường gặp nhất dưới đây:"
+        ],
+        "bullets": [
+          "Câu 1: ____ the budget constraints announced last quarter, the R&D division successfully launched two prototypes. (A) Although (B) Despite (C) Because (D) Even though → Đáp án: (B) Despite. Phân tích X-Ray: Chữ 'announced' ở đây là V3 rút gọn của 'which were announced' bổ nghĩa cho cụm danh từ 'the budget constraints' (không có to be đứng trước) → cả cụm trước dấu phẩy là Cụm danh từ + nghĩa tương phản → chọn Despite.",
+          "Câu 2: All outbound flights from Da Nang were temporarily suspended ____ visibility dropped below safety standards. (A) due to (B) because of (C) owing to (D) since → Đáp án: (D) since. Phân tích X-Ray: Sau chỗ trống có chủ ngữ 'visibility' + động từ chia thì quá khứ đơn 'dropped' (S + V) chỉ nguyên nhân → chọn liên từ 'since' (= because).",
+          "Câu 3: ____ highly experienced in logistics, Mr. Kiet still attended the advanced supply-chain workshop. (A) Despite (B) Although (C) Because of (D) In spite → Đáp án: (B) Although. Phân tích X-Ray: Sau chỗ trống là cụm tính từ 'highly experienced' (rút gọn của 'Although he was highly experienced') → bắt buộc dùng liên từ Although; phương án (D) thiếu 'of', phương án (A) Despite không cộng trực tiếp với tính từ."
         ]
       }
     ],
     "ctaLinks": [
-      { "label": "Xem Top 15 Bẫy Ngữ pháp", "href": "/top-loi-ngu-phap-nguoi-viet" },
-      { "label": "Thử Bóc tách câu miễn phí", "href": "/cong-cu/phan-tich-cau" }
+      { "label": "Xem Top 15 Bẫy Ngữ pháp người Việt", "href": "/top-loi-ngu-phap-nguoi-viet" },
+      { "label": "Học chuyên sâu bài Liên từ", "href": "/ngu-phap/lien-tu" },
+      { "label": "Thử công cụ Bóc tách câu X-Ray", "href": "/cong-cu/phan-tich-cau" },
+      { "label": "Test chẩn đoán lỗ hổng ngữ pháp", "href": "/toeic/diagnostic" }
     ],
     "faqs": [
       {
         "question": "Khi nào dùng 'In spite of' thay vì 'Despite'?",
-        "answer": "Hai cấu trúc này hoàn toàn tương đương về nghĩa và ngữ pháp (đều cộng Cụm danh từ hoặc V-ing). Lưu ý không bao giờ viết 'Despite of'."
+        "answer": "Hai cấu trúc này đồng nghĩa và giống nhau 100% về ngữ pháp (đều cộng Cụm danh từ hoặc V-ing). Điểm duy nhất cần nhớ là 'Despite' viết 1 từ không có 'of', còn 'In spite of' gồm 3 từ; viết 'Despite of' luôn luôn sai."
+      },
+      {
+        "question": "Due to, Because of và Owing to có khác nhau trong bài thi TOEIC/THPT không?",
+        "answer": "Trong 99% câu trắc nghiệm đứng đầu hoặc giữa câu (trước cụm danh từ), ba cụm này thay thế được cho nhau. Ngoại lệ nhỏ trong ngữ pháp cổ điển: sau động từ to be ('The delay was due to bad weather') ưu tiên dùng 'due to'."
+      },
+      {
+        "question": "Đã dùng Although ở đầu câu thì vế sau có được thêm 'but' không?",
+        "answer": "Tuyệt đối KHÔNG. Người Việt dịch 'Mặc dù... nhưng...' nên rất hay viết thừa 'but'. Trong tiếng Anh chỉ được dùng một trong hai: hoặc 'Although S1 + V1, S2 + V2', hoặc 'S1 + V1, but S2 + V2'."
+      },
+      {
+        "question": "Làm sao biến đổi câu từ Although sang Despite nhanh nhất?",
+        "answer": "Nếu hai vế cùng chủ ngữ, đổi động từ thành V-ing (Although she felt tired → Despite feeling tired). Nếu chủ ngữ là 'the + N + be + Adj' hoặc 'S + V + Adv', gom thành cụm 'possessive/the + Adj + Noun' (Although it rained heavily → Despite the heavy rain)."
       }
     ]
   },
   {
     "slug": "cach-nho-1000-tu-vung-toeic-bang-fsrs",
-    "title": "Cách nhớ 1.000 từ vựng TOEIC không quên bằng FSRS",
-    "description": "Vì sao chép từ ra vở dễ quên sau 3 ngày và cách thuật toán lặp lại giãn cách FSRS-4.5 giúp bạn nhớ 1.000 từ vựng công sở với chỉ 10 phút mỗi ngày.",
+    "title": "Cách Nhớ 1.000 Từ Vựng TOEIC Không Quên Bằng FSRS-4.5",
+    "description": "Giải mã vì sao chép từ vựng ra giấy làm bạn quên 70% sau 48 giờ và cách áp dụng thuật toán lặp lại giãn cách FSRS-4.5 để thuộc sâu 1.000 từ TOEIC chỉ 10 phút/ngày.",
     "category": "Phương pháp học",
     "publishedAt": "2026-12-03",
-    "readMinutes": 5,
-    "summary": "Theo đường cong quên lãng (Forgetting Curve), bạn sẽ quên tới 70% từ mới sau 48 giờ nếu chỉ đọc lướt. Bí quyết không nằm ở việc học nhiều hơn, mà là ôn lại đúng giây phút não sắp quên.",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 8,
+    "summary": "Cách nhớ trọn 1.000 từ vựng TOEIC bền vững nhất là ngừng chép từ đơn lẻ ra vở và chuyển sang học theo cụm Collocation công sở kết hợp thuật toán lặp lại giãn cách FSRS-4.5: hệ thống tự tính độ bền trí nhớ từng từ để nhắc ôn đúng thời điểm não sắp quên, giảm 40% số lượt phải ôn thừa so với cách học truyền thống.",
     "sections": [
       {
-        "heading": "3 sai lầm khiến bạn học từ vựng mãi không vào đầu",
+        "heading": "Đường cong quên lãng Ebbinghaus & 3 sai lầm khi học từ vựng truyền thống",
         "paragraphs": [
-          "Sai lầm phổ biến nhất là học danh sách từ rời rạc không có ngữ cảnh và cụm từ đi kèm (collocation). Trong đề thi và giao tiếp công sở, từ vựng luôn đi theo cụm cố định như 'abide by the terms', 'reach an agreement', 'meet the deadline'.",
-          "Sai lầm thứ hai là ôn tất cả các từ với tần suất như nhau, dẫn đến tốn thời gian vào từ đã thuộc trong khi từ khó lại không được nhắc đủ."
+          "Nghiên cứu tâm lý học nhận thức của Hermann Ebbinghaus chỉ ra rằng não người sẽ tự động xóa khoảng 50% thông tin mới sau 24 giờ và tới 70–80% sau 48 giờ nếu thông tin đó không được truy xuất lại chủ động (Active Recall). Việc bạn ngồi chép một từ tiếng Anh 20 dòng trên giấy chỉ đưa từ vào trí nhớ ngắn hạn, nên tuần sau gặp lại trong bài đọc Part 7 vẫn thấy 'quen quen mà không nhớ nghĩa'.",
+          "Hơn nữa, đề thi TOEIC và tiếng Anh thực tế không kiểm tra nghĩa từ đơn rời rạc mà kiểm tra sắc thái kết hợp từ (Collocations) và gia đình từ (Word Family)."
+        ],
+        "table": {
+          "headers": ["Tiêu chí so sánh", "Ghi chép sổ tay truyền thống", "SM-2 cũ (Flashcard đời đầu)", "FSRS-4.5 + Câu X-Ray trên GrammarPro"],
+          "rows": [
+            ["Thời điểm nhắc ôn", "Ngẫu nhiên, nhớ lúc nào mở lúc đó", "Hệ số nhân cố định, dễ dồn cục thẻ tồn", "Mô hình hóa 3 biến Độ khó – Độ bền – Khả năng nhớ cá nhân"],
+            ["Khối lượng ôn mỗi ngày", "Phải đọc lại cả trang dù có từ đã thuộc", "100% thẻ mới chịu chung công thức cứng", "Giảm ~30–40% lượt ôn thừa cho từ dễ, tập trung xoáy từ hay sai"],
+            ["Ngữ cảnh đề thi thật", "Từ đơn + 1 nghĩa tiếng Việt khô khan", "Phải tự gõ tay từng thẻ mất hàng giờ", "Có sẵn IPA, Word Family, Collocation & câu đề thi TOEIC thật"],
+            ["Liên kết với lỗi sai khi làm đề", "Tách rời hoàn toàn khỏi bài luyện đề", "Không tự biết bạn vừa sai câu nào", "Làm sai câu nào trong đề → từ khóa tự bay vào sổ FSRS"]
+          ]
+        }
+      },
+      {
+        "heading": "Thuật toán FSRS-4.5 tối ưu hóa trí nhớ dài hạn như thế nào?",
+        "paragraphs": [
+          "FSRS-4.5 (Free Spaced Repetition Scheduler thế hệ 4.5) dựa trên mô hình DSR (Difficulty – Stability – Retrievability). Mỗi khi bạn lật một thẻ từ vựng và tự chấm một trong 4 mức: Again (Quên), Hard (Nhớ mang máng), Good (Nhớ chuẩn) hoặc Easy (Phản xạ tức thì), thuật toán sẽ cập nhật lại 'Độ bền trí nhớ S' tính theo số ngày.",
+          "Nếu một từ như 'reimbursement' (hoàn chi phí) bạn bấm Good lần 1, hệ thống hẹn 3 ngày sau gặp lại; lần 2 bấm Good sẽ giãn ra 11 ngày; lần 3 giãn ra 34 ngày. Ngược lại, từ hay nhầm như 'complimentary' (miễn phí) với 'complementary' (bổ sung) khi bạn bấm Again sẽ được kéo về ôn ngay trong phiên và nhắc lại vào sáng hôm sau."
         ],
         "bullets": [
-          "Luôn học theo 3 lớp: Phát âm (IPA) → Collocation chuẩn → Câu ví dụ điền từ (Cloze).",
-          "Chia 1.000 từ thành 10 nhóm chủ đề công sở để não tạo liên kết ngữ nghĩa tự nhiên."
+          "Quy tắc trung thực khi tự chấm thẻ: Nếu mất quá 5 giây mới rặn ra nghĩa tiếng Việt, hãy dũng cảm bấm 'Hard' thay vì 'Good' để não được gia cố thêm 1 nhịp ngắn.",
+          "Không học quá 20 từ mới/ngày: Nạp 15–20 từ mới mỗi ngày là ngưỡng vàng để tổng số thẻ cần ôn (Review Queue) các tuần sau luôn giữ ổn định ở mức 40–60 thẻ (~10 phút).",
+          "Kết hợp Active Recall bằng câu khuyết từ (Cloze): Đọc câu ví dụ tiếng Anh bị che khuyết từ khóa và đoán lại từ đó trước khi lật mặt sau."
         ]
       },
       {
-        "heading": "FSRS-4.5 hoạt động thế nào trên GrammarPro?",
+        "heading": "Phương pháp 4 lớp 'Từ – Cụm – Gia đình từ – Câu X-Ray' cho từ vựng công sở",
         "paragraphs": [
-          "FSRS-4.5 (Free Spaced Repetition Scheduler) tính toán riêng độ bền trí nhớ cho từng từ của từng người học dựa trên 4 mức đánh giá (Again / Hard / Good / Easy).",
-          "Đặc biệt, trên GrammarPro, mỗi khi bạn làm sai câu hỏi ngữ pháp hoặc đề thi thử, các từ vựng liên quan sẽ tự động được đẩy vào hàng đợi ôn tập FSRS — và phiên ôn tập luôn miễn phí không trừ phút học."
+          "Để 1 từ mới vừa giúp bạn nghe được ở Listening Part 3–4, vừa khoanh nhanh được ở Reading Part 5–7, mỗi từ vựng trong kho 1.432 từ Gold của GrammarPro được thiết kế theo 4 lớp liên kết chặt chẽ:"
         ],
         "bullets": [
-          "Chỉ cần 10–15 phút mỗi ngày để duy trì toàn bộ kho 1.000 từ.",
-          "Kết hợp đọc nhanh theo từng nhóm 100 từ để nắm bức tranh tổng thể."
+          "Lớp 1 — Âm thanh IPA chuẩn US/UK: Bắt buộc bấm nghe và nhẩm to theo ít nhất 2 lần ngay khi gặp từ mới. Nếu mắt nhớ mặt chữ mà tai không biết trọng âm rơi vào đâu (ví dụ 'negotiate' /nɪˈɡəʊʃieɪt/), bạn sẽ mất trắng điểm khi từ đó vang lên ở Part 3.",
+          "Lớp 2 — Cụm Collocation ăn điểm ngay: Không học 'proposal = đề xuất', hãy học nguyên cụm 'submit/approve/reject a proposal' và 'tentative schedule' (lịch trình dự kiến).",
+          "Lớp 3 — Gia đình từ (Word Family): Ghi nhớ luôn bộ 4 dạng Danh – Động – Tính – Trạng (ví dụ: compliance [n] – comply with [v] – compliant [adj]) để ăn trọn câu từ loại Part 5.",
+          "Lớp 4 — Nhúng thẳng vào câu hỏi TOEIC thực chiến: Làm ngay 1 câu trắc nghiệm A/B/C/D chứa chính từ đó để não khắc sâu cách người ra đề cài bẫy phương án nhiễu."
+        ]
+      },
+      {
+        "heading": "Lịch trình 10 phút mỗi ngày duy trì 1.000+ từ vựng cho người bận rộn",
+        "paragraphs": [
+          "Bạn không cần ngồi vào bàn học 2 tiếng liên tục mới học được từ vựng. Việc chia nhỏ thành 2 khung thời gian ngắn trong ngày còn tạo hiệu ứng củng cố giấc ngủ (Sleep Consolidation) tốt hơn nhiều:"
+        ],
+        "bullets": [
+          "Buổi sáng (6–7 phút trước giờ làm/học): Mở hàng đợi 'Thẻ đến hạn hôm nay' (Due Cards) trên điện thoại và xử lý sạch 100% thẻ cũ. Tuyệt đối ưu tiên dọn sạch thẻ cũ trước khi nạp từ mới.",
+          "Buổi tối (5–8 phút sau khi luyện ngữ pháp/đề): Nạp 15 từ mới theo cùng 1 nhóm chủ đề công sở (Hợp đồng, Nhân sự, Tài chính, Chuỗi cung ứng, Du lịch công tác).",
+          "Chủ Nhật hàng tuần: Không nạp thêm từ mới — chỉ ôn sạch hàng đợi FSRS và đọc lướt lại danh sách các từ bạn đã bấm 'Again' trên 2 lần trong tuần."
         ]
       }
     ],
     "ctaLinks": [
-      { "label": "Khám phá 10 Nhóm Từ vựng TOEIC", "href": "/tu-vung-toeic" },
-      { "label": "Mở Flashcard FSRS-4.5", "href": "/toeic/flashcards" }
+      { "label": "Tra cứu 1.432 Từ vựng TOEIC Gold", "href": "/tu-vung-toeic" },
+      { "label": "Mở Sổ Flashcard FSRS-4.5", "href": "/toeic/flashcards" },
+      { "label": "Học theo 10 Nhóm Chủ đề (M01–M10)", "href": "/tu-vung-toeic/nhom/m01" },
+      { "label": "Test vốn từ & trình độ đầu vào", "href": "/toeic/diagnostic" }
     ],
     "faqs": [
       {
-        "question": "Mỗi ngày nên nạp bao nhiêu từ mới là hợp lý nhất?",
-        "answer": "Con số bền vững nhất cho người đi làm là 15–20 từ mới/ngày kết hợp ôn hết hàng đợi FSRS đến hạn. Sau 50–60 ngày bạn sẽ làm chủ trọn bộ 1.000 từ."
+        "question": "Mỗi ngày nên học bao nhiêu từ vựng TOEIC mới là tối ưu nhất?",
+        "answer": "Mức 15–20 từ mới/ngày là bền vững nhất. Ở tốc độ này, bạn chỉ mất 55–65 ngày để hoàn thành trọn bộ 1.000 từ cốt lõi mà lượng thẻ nhắc ôn hàng ngày vẫn nhẹ nhàng trong khoảng 10–12 phút."
+      },
+      {
+        "question": "Nếu bận nghỉ mất 3–4 ngày làm thẻ FSRS bị dồn lại thì xử lý thế nào?",
+        "answer": "Tuyệt đối đừng bấm nạp thêm từ mới. Hãy tạm dừng từ mới trong 2 ngày và chia số thẻ tồn thành 2–3 phiên ngắn (mỗi phiên 25 thẻ) để dọn sạch hàng đợi đến hạn rồi mới học tiếp như bình thường."
+      },
+      {
+        "question": "Ôn Flashcard FSRS-4.5 trên GrammarPro có bị trừ vào 200 phút học thử không?",
+        "answer": "Không. Hệ thống ôn tập thẻ từ vựng FSRS-4.5 để duy trì trí nhớ hàng ngày được mở miễn phí để khuyến khích người học giữ chuỗi Streak không đứt quãng."
+      },
+      {
+        "question": "1.000 từ vựng TOEIC cốt lõi đã đủ để thi đạt 650–750+ chưa?",
+        "answer": "Đủ cho mục tiêu 650–700+ nếu bạn nắm chắc cả Word Family và Collocations của 1.000 từ đó. Nếu nhắm mốc 800–900+, bạn nên mở rộng tiếp lên trọn bộ 1.432 từ Gold kèm từ đồng nghĩa Paraphrase trong Part 7."
       }
     ]
   },
   {
     "slug": "5-buoc-chan-doan-lo-hong-ngu-phap-tieng-anh",
-    "title": "5 Bước tự chẩn đoán lỗ hổng Ngữ pháp tiếng Anh",
-    "description": "Đừng học lại từ đầu một cách mù quáng: hướng dẫn 5 bước tự khoanh vùng đúng điểm yếu ngữ pháp cốt lõi để rút ngắn một nửa thời gian ôn luyện.",
+    "title": "5 Bước Tự Chẩn Đoán Lỗ Hổng Ngữ Pháp Tiếng Anh Chuẩn Xác",
+    "description": "Hướng dẫn 5 bước tự kiểm tra và khoanh vùng đúng lỗ hổng ngữ pháp tiếng Anh cốt lõi trong 15 phút giúp người mất gốc rút ngắn 50% thời gian tự học.",
     "category": "Chẩn đoán năng lực",
     "publishedAt": "2026-12-03",
-    "readMinutes": 5,
-    "summary": "Học lại toàn bộ giáo trình từ trang đầu tiên là cách nhanh nhất khiến người lớn tự học bỏ cuộc. Hãy chẩn đoán đúng trụ cột đang gãy trước khi mở sách.",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 8,
+    "summary": "Để tự chẩn đoán đúng lỗ hổng ngữ pháp tiếng Anh mà không phải học lại lan man từ trang đầu, hãy thực hiện quy trình 5 bước: (1) Kiểm tra khả năng tìm trục S–V chính trong câu dài, (2) Đo phản xạ nhận diện 4 từ loại quanh danh từ, (3) Đối chiếu 6 cặp thì dễ nhầm, (4) Làm bài Test chuẩn hóa 20–30 câu theo ma trận IRT, và (5) Chỉ khóa mục tiêu vá Top 3 chủ điểm sai nhiều nhất trong 14 ngày đầu.",
     "sections": [
       {
-        "heading": "Bước 1 – 3: Kiểm tra trục câu, Từ loại và Hệ thống Thì",
+        "heading": "Vì sao học lại ngữ pháp từ Bài 1 khiến 90% người lớn bỏ cuộc giữa chừng?",
         "paragraphs": [
-          "Mọi câu tiếng Anh phức tạp đều xây trên 3 lớp nền: nhận diện được Chủ ngữ – Động từ chính (tránh nhầm V-ing thành động từ chia thì), đặt đúng Từ loại quanh danh từ, và chia đúng Thì theo trạng từ thời gian.",
-          "Nếu bạn thường xuyên lúng túng khi nhìn câu dài trên 15 từ, vấn đề không nằm ở từ vựng mà ở kỹ năng bóc tách cấu trúc câu."
+          "Khi cảm thấy mình 'mất gốc tiếng Anh', phản xạ quen thuộc của hầu hết người học là mua một cuốn sách ngữ pháp dày 400 trang và bắt đầu đọc lại từ danh từ số ít/số nhiều, mạo từ a/an/the... Đến khoảng trang 60, cảm giác nhàm chán và quá tải ập đến vì bạn tốn sức cho những phần thực ra đã biết, trong khi lỗ hổng thật sự làm bạn không đọc hiểu được câu dài lại nằm ở Mệnh đề quan hệ rút gọn và Phân từ!",
+          "Ngữ pháp tiếng Anh giống như một đồ thị mắt xích (Knowledge Graph): bạn chỉ cần xác định đúng mắt xích nào đang đứt để nối lại, toàn bộ khả năng đọc hiểu và làm bài thi TOEIC/THPT sẽ thông suốt."
+        ],
+        "table": {
+          "headers": ["Triệu chứng bạn hay gặp khi làm bài", "Lỗ hổng thực sự nằm ở đâu (Error DNA)", "Chuyên đề cần vá ngay (Chỉ mất 2–3 buổi)"],
+          "rows": [
+            ["Nhìn câu dài 20–25 từ thấy rối tinh, dịch xuôi không hiểu ai làm gì", "Không tách được Cụm giới từ & Mệnh đề phụ khỏi trục S – V chính", "Cấu trúc câu cơ bản, Mệnh đề quan hệ & Rút gọn V-ing/V3-ed"],
+            ["Biết nghĩa từ gốc nhưng luôn phân vân giữa 4 đuôi -tion / -ive / -ly / -ate", "Hổng quy tắc vị trí Từ loại (POS) và Trật tự cụm danh từ", "Danh từ, Tính từ, Trạng từ & Cách thành lập từ"],
+            ["Hay khoanh nhầm giữa has worked, worked và had worked", "Học vẹt công thức rời rạc, thiếu tư duy Mốc thời gian quy chiếu", "Hệ thống Thì trên Trục thời gian & Phân biệt Since/For"],
+            ["Câu đơn giản vẫn sai số ít/số nhiều hoặc chọn chủ động thay vì bị động", "Quên kiểm tra Hòa hợp S–V và Tân ngữ phía sau ngoại động từ", "Sự hòa hợp Chủ ngữ – Động từ (SVA) & Thể Bị động"]
+          ]
+        }
+      },
+      {
+        "heading": "Bước 1 & Bước 2: Phép thử 60 giây tìm Trục câu S–V và Vị trí Từ loại",
+        "paragraphs": [
+          "Hãy lấy ngẫu nhiên 5 câu tiếng Anh dài khoảng 2 dòng trong một email công việc hoặc bài đọc hiểu. Đừng tra từ điển vội — hãy thử gạch chân đúng 1 Chủ ngữ chính và 1 Động từ chia thì chính của mỗi câu.",
+          "Nếu bạn nhầm động từ V-ing đứng đầu câu hoặc động từ nằm sau 'which/that/who' thành động từ chính của câu, đó là dấu hiệu số 1 cho thấy bạn cần ôn ngay bài Cấu trúc câu & Mệnh đề phân từ."
         ],
         "bullets": [
-          "Bước 1: Dùng công cụ Bóc tách câu kiểm tra xem bạn có tự xác định được S–V–O của 5 câu bất kỳ không.",
-          "Bước 2: Kiểm tra tốc độ nhận diện hậu tố danh/tính/trạng (-tion, -ive, -ly).",
-          "Bước 3: Đối chiếu 6 thì trọng tâm trên sơ đồ trục thời gian."
+          "Mẹo lọc nhiễu tức thì: Đặt ngoặc tròn (...) quanh mọi cụm bắt đầu bằng giới từ (in, on, at, of, for, with, from, by, during). Chủ ngữ chính KHÔNG BAO GIỜ nằm trong ngoặc giới từ này!",
+          "Phép thử Từ loại: Che một từ đứng trước danh từ hoặc sau động từ to be/linking verb (become, remain, seem, find O + Adj) xem bạn có gọi tên ngay được chỗ đó cần Tính từ hay Trạng từ trong dưới 5 giây không."
         ]
       },
       {
-        "heading": "Bước 4 – 5: Soi Error DNA và lập lộ trình bù đắp 4 tuần",
+        "heading": "Bước 3 & Bước 4: Làm bài Test Chẩn đoán thích ứng (Adaptive Diagnostic)",
         "paragraphs": [
-          "Hãy làm 1 bài kiểm tra chẩn đoán chuẩn hóa (20–30 câu phủ đều các chuyên đề). Ghi lại không chỉ câu sai, mà cả lý do sai (nhầm công thức, dính bẫy, hay hết giờ).",
-          "Từ danh sách Top 3 chủ điểm sai nhiều nhất, chỉ tập trung sửa dứt điểm 3 chủ điểm đó trong 2 tuần đầu — điểm số của bạn sẽ nhảy vọt nhanh hơn nhiều so với việc học dàn trải."
+          "Tự đoán cảm tính thường dễ bỏ sót các bẫy ngữ pháp tinh vi (như đảo ngữ điều kiện 'Had it not been for...', giả định cách 'recommend that S + V_bare', hay cặp phân từ chỉ cảm xúc V-ing vs V-ed).",
+          "Cách khoa học nhất là làm một bài Test Chẩn đoán chuẩn hóa 15–20 phút phủ đều 12 chuyên đề cốt lõi. Hệ thống chấm điểm theo lý thuyết đáp ứng câu hỏi (IRT) sẽ không chỉ đếm số câu đúng mà còn đo chính xác mức độ chắc chắn và tốc độ phản xạ của bạn trên từng mảng."
         ],
         "bullets": [
-          "Ưu tiên các bài tiên quyết trên đồ thị kiến thức (Knowledge Graph) trước khi học bài nâng cao.",
-          "Kiểm chứng lại bằng 1 bài test mới sau 14 ngày để đo chính xác độ tăng trưởng."
+          "Làm bài không tra cứu tài liệu hay từ điển để bản đồ năng lực phản ánh trung thực 100% điểm xuất phát.",
+          "Chú ý cả những câu 'Đúng nhưng mất trên 45 giây': đó là vùng kiến thức chưa thành phản xạ, vào phòng thi áp lực thời gian rất dễ chuyển thành câu sai.",
+          "Phân biệt rõ mục tiêu kỳ thi của bạn: nếu thi TOEIC hãy dùng bài Test Chẩn đoán TOEIC (30 câu); nếu là học sinh lớp 12 hãy dùng bài Đo trình độ THPT (20 câu chuẩn GDPT 2018)."
+        ]
+      },
+      {
+        "heading": "Bước 5: Quy tắc 'Khóa 3 Điểm Yếu' trong 14 ngày đầu tiên",
+        "paragraphs": [
+          "Sau khi có kết quả chẩn đoán, sai lầm tiếp theo cần tránh là mở cả 10 chuyên đề ra học cùng lúc. Não bộ học sâu nhất khi bạn dồn hỏa lực dứt điểm từng cụm nhỏ có tính liên kết với nhau.",
+          "Hãy chọn đúng Top 3 chuyên đề có tỷ lệ sai cao nhất (và xuất hiện nhiều nhất trong đề thi), dành trọn 14 ngày đầu tiên học lý thuyết sơ đồ hóa kết hợp làm 25–30 câu bài tập chuyên sâu cho mỗi chuyên đề."
+        ],
+        "bullets": [
+          "Tuần 1–2: Xử lý dứt điểm Top 3 lỗ hổng lớn nhất → kiểm chứng bằng việc độ chính xác bài tập chuyên đề đạt >= 85%.",
+          "Tuần 3–4: Làm lại bài Test Chẩn đoán lần 2 để đo mức tăng điểm thực tế và mở khóa nhóm chuyên đề nâng cao tiếp theo.",
+          "Dùng công cụ Bóc tách câu (Sentence X-Ray) mỗi khi gặp một câu dài khó hiểu để biến mọi câu sai thành bài học trực quan."
         ]
       }
     ],
     "ctaLinks": [
-      { "label": "Làm bài Chẩn đoán miễn phí", "href": "/?view=diagnostic" },
-      { "label": "Xem 53 Bài Ngữ pháp chuẩn hóa", "href": "/ngu-phap" }
+      { "label": "Test chẩn đoán TOEIC 30 câu miễn phí", "href": "/toeic/diagnostic" },
+      { "label": "Đo trình độ THPT 15 phút miễn phí", "href": "/thpt/diagnostic" },
+      { "label": "Công cụ Bóc tách câu Sentence X-Ray", "href": "/cong-cu/phan-tich-cau" },
+      { "label": "Lộ trình 53 Bài Ngữ pháp Tiếng Anh", "href": "/ngu-phap" }
     ],
     "faqs": [
       {
-        "question": "Mất gốc hoàn toàn có nên làm bài chẩn đoán không?",
-        "answer": "Có. Bài chẩn đoán giúp hệ thống xác định chính xác điểm xuất phát để xếp đúng 4–5 bài nền tảng nhất cho tuần đầu tiên, tránh bị quá tải."
+        "question": "Mất gốc hoàn toàn có nên làm bài test chẩn đoán đầu vào không?",
+        "answer": "Rất nên làm. Kể cả khi bạn chỉ đạt 25–30%, bài chẩn đoán vẫn giúp hệ thống biết chính xác phần cơ bản nào bạn còn nhớ để xếp lộ trình 4–5 bài nền tảng vừa sức nhất, không gây ngợp."
+      },
+      {
+        "question": "Bài Test Chẩn đoán trên GrammarPro có mất phí không?",
+        "answer": "Hoàn toàn miễn phí 100% cho cả phân hệ TOEIC và THPT Quốc Gia. Ngay sau khi nộp bài bạn nhận được ngay bản đồ điểm mạnh/yếu và gợi ý bài học bù đắp tương ứng."
+      },
+      {
+        "question": "Bao lâu nên làm lại bài kiểm tra chẩn đoán một lần?",
+        "answer": "Chu kỳ lý tưởng là mỗi 14 đến 21 ngày (sau khi bạn đã học xong ít nhất 4–6 chuyên đề ngữ pháp và làm 200–300 câu luyện tập) để thấy rõ sự dịch chuyển điểm số."
+      },
+      {
+        "question": "Nên học hết toàn bộ 53 bài ngữ pháp rồi mới học từ vựng hay học song song?",
+        "answer": "Luôn nên học song song theo tỷ lệ 70% thời gian cho Ngữ pháp/Bài tập và 30% thời gian (10–15 phút/ngày) cho Từ vựng FSRS. Có vốn từ cơ bản sẽ giúp bạn hiểu ngay các câu ví dụ ngữ pháp."
       }
     ]
   },
   {
     "slug": "chien-thuat-lam-reading-part-5-6-7-khong-thieu-gio",
-    "title": "Chiến thuật làm Reading Part 5–7 không thiếu giờ",
-    "description": "Hướng dẫn phân bổ 75 phút phòng thi Reading trên máy tính: giải Part 5 dưới 20 giây/câu, quy tắc 2 câu liền kề ở Part 6 và xử lý đa văn bản Part 7.",
+    "title": "Chiến Thuật Làm TOEIC Reading Part 5–6–7 Kịp Giờ 75 Phút",
+    "description": "Chiến thuật phân bổ chuẩn từng phút cho 100 câu TOEIC Reading trong 75 phút: giải Part 5 dưới 15 giây, mẹo 4 câu điền câu Part 6 và quét đa đoạn văn Part 7.",
     "category": "Chiến thuật phòng thi",
     "publishedAt": "2026-12-03",
-    "readMinutes": 5,
-    "summary": "Hơn 60% thí sinh thi TOEIC lần đầu phải khoanh lụi 15–20 câu cuối Part 7. Nguyên nhân chính là sa đà quá lâu ở Part 5–6 và chưa quen đọc lướt trên màn hình máy tính.",
+    "updatedAt": "2026-12-14",
+    "readMinutes": 9,
+    "summary": "Bí quyết hoàn thành trọn 100 câu TOEIC Reading trong 75 phút mà không phải khoanh lụi cuối giờ là tuân thủ kỷ luật đồng hồ '12 – 10 – 53': chốt xong 30 câu Part 5 trong tối đa 12 phút (nhờ giải câu từ loại/ngữ pháp dưới 12 giây không dịch), xử lý 16 câu Part 6 trong 10 phút, và bảo toàn ít nhất 53 phút cho 54 câu đọc hiểu Part 7.",
     "sections": [
       {
-        "heading": "Part 5 (30 câu trong 10 – 12 phút): Phân loại 2 nhóm câu hỏi",
+        "heading": "Bảng kỷ luật đồng hồ 75 phút TOEIC Reading theo từng mục tiêu điểm",
         "paragraphs": [
-          "Khoảng 65% câu Part 5 là câu ngữ pháp/từ loại — bạn không cần dịch cả câu, chỉ cần nhìn 2 từ trước và sau chỗ trống là chọn xong trong 10–15 giây.",
-          "35% còn lại là câu từ vựng theo ngữ cảnh. Nếu sau 30 giây vẫn phân vân giữa 2 đáp án, hãy đánh dấu cờ (Flag) và đi tiếp ngay để bảo vệ quỹ thời gian cho Part 7."
+          "Trong phòng thi TOEIC thực tế, hơn 65% thí sinh dưới mốc 650 điểm không kịp đọc 15 câu cuối của Part 7 (Câu 186–200). Lý do không phải vì Part 7 quá khó — nhiều câu tìm chi tiết ở bài đọc ba cuối đề thực chất còn dễ ăn điểm hơn một câu từ vựng lắt léo ở Part 5 — mà vì thí sinh đã tiêu tốn tới 35 phút cho Part 5 và Part 6!",
+          "Khi làm bài trên máy tính, đồng hồ đếm ngược từ 75:00 về 00:00 nằm ngay góc màn hình. Bạn cần thuộc lòng các mốc đồng hồ bắt buộc phải sang phần mới dưới đây:"
+        ],
+        "table": {
+          "headers": ["Phần thi", "Số câu", "Quỹ thời gian chuẩn", "Mốc đồng hồ đếm ngược phải xong", "Nguyên tắc cắt lỗ (Stop-Loss)"],
+          "rows": [
+            ["Part 5 (Điền câu ngắn)", "30 câu (101–130)", "10 – 12 phút", "Đồng hồ còn ≥ 63:00", "Câu ngữ pháp ≤ 12s; câu từ vựng quá 30s chưa ra → chọn đáp án nghi nhất + gắn Cờ đi tiếp"],
+            ["Part 6 (Điền đoạn văn)", "16 câu (131–146)", "9 – 10 phút", "Đồng hồ còn ≥ 53:00", "Làm luôn theo mạch đoạn từ trên xuống, không nhảy cóc; tối đa 2.5 phút/đoạn"],
+            ["Part 7 Đơn (1 đoạn)", "29 câu (147–175)", "25 – 27 phút", "Đồng hồ còn ≥ 26:00", "Ưu tiên tin nhắn chat, thông báo ngắn, biểu mẫu trước; bài báo dài để sau"],
+            ["Part 7 Đôi & Ba (2–3 đoạn)", "25 câu (176–200)", "25 – 26 phút", "Chốt toàn đề lúc còn 01:00", " ~5 phút cho mỗi cụm 5 câu; luôn kiếm câu đối chiếu bảng giá/mã đơn hàng trước"]
+          ]
+        }
+      },
+      {
+        "heading": "Chiến thuật Part 5 (12 phút): Tách câu Không Cần Dịch và câu Phải Dịch",
+        "paragraphs": [
+          "Tuyệt đối đừng đọc từ chữ đầu tiên của câu 101 mỗi khi chuyển câu mới! Bước đầu tiên luôn là liếc thẳng xuống 4 phương án (A), (B), (C), (D) mất đúng 1 giây để định danh loại câu hỏi:",
+          "Nếu 4 đáp án có chung một gốc từ chỉ khác đuôi (ví dụ: reliable / reliably / reliability / rely) hoặc là đại từ/chia động từ → đây là nhóm 'Không cần dịch cả câu' (chiếm ~55–60% Part 5)."
         ],
         "bullets": [
-          "Mục tiêu mốc đồng hồ: Xong câu 130 khi đồng hồ còn ít nhất 63 phút.",
-          "Xong câu 146 (Part 6) khi đồng hồ còn ít nhất 53 phút."
+          "Nhóm 8–12 giây (Từ loại, Đại từ, Chia dạng động từ): Chỉ nhìn 2 từ bên trái và 2 từ bên phải chỗ trống (mạo từ, tính từ sở hữu, giới từ, to be, trợ động từ modal) để khóa đáp án ngay.",
+          "Nhóm 15–20 giây (Liên từ, Giới từ thời gian/nơi chốn, Mệnh đề quan hệ): Xác định nhanh vế sau chỗ trống là S + V hay Cụm danh từ, rồi kiểm tra cặp sắc thái đối lập hay nhân quả.",
+          "Nhóm 25–30 giây (4 từ vựng hoàn toàn khác nhau): Dịch nhanh trục Chủ ngữ – Động từ – Tân ngữ đi trực tiếp với chỗ trống để bắt Collocation công sở (ví dụ: 'waive the fee' = miễn phí, 'comply with regulations' = tuân thủ quy định)."
         ]
       },
       {
-        "heading": "Part 6 & Part 7: Quy tắc đọc mục tiêu & Chống mỏi mắt cuối đề",
+        "heading": "Chiến thuật Part 6 (10 phút): Xử lý 4 câu Điền Nguyên Câu không bẫy",
         "paragraphs": [
-          "Với câu điền cả câu ở Part 6, luôn đọc trọn vẹn 1 câu phía trước và 1 câu phía sau chỗ trống để bắt các từ nối (however, therefore) và đại từ quy chiếu (this, they, such).",
-          "Với Part 7 trên máy tính, hãy đọc câu hỏi trước để nhặt từ khóa (tên riêng, ngày tháng, con số, tiêu đề email), sau đó quét thẳng sang đoạn văn bên trái thay vì đọc dịch từng dòng từ đầu đến cuối."
+          "Khác với Part 5, ở Part 6 cả 4 chỗ trống nằm trong một bức email hoặc thông báo hoàn chỉnh. Sai lầm lớn nhất là chỉ đọc đúng dòng có chỗ trống rồi khoanh ngay — rất dễ sai câu chia thì (vì mốc thời gian nằm ở câu mở đầu email!) và câu điền nguyên câu (Sentence Insertion).",
+          "Hãy đọc lướt tiêu đề email + câu đầu tiên mất 5 giây để nắm bối cảnh, sau đó đọc tuần tự và giải từng chỗ trống theo mạch văn:"
         ],
         "bullets": [
-          "Luyện ít nhất 3 đề full 120 phút liên tục trước ngày thi để quen nhịp độ.",
-          "Rèn thói quen đối chiếu thông tin chéo giữa 2–3 đoạn văn ở 15 câu cuối."
+          "Với 4 câu Điền Nguyên Câu (mỗi đoạn có đúng 1 câu): Bám chặt vào 2 mỏ neo trong 4 đáp án là Đại từ quy chiếu (This workshop, They, Such changes, Those applicants) và Từ nối chuyển mạch (However, For this reason, In addition, Otherwise).",
+          "Nếu đáp án chứa 'This policy...', câu đứng ngay trước chỗ trống BẮT BUỘC phải vừa nhắc tới một chính sách cụ thể. Nếu chưa nhắc → loại ngay trong 3 giây!",
+          "Cảnh giác bẫy Thì xuyên câu ở Part 6: Đoạn đầu nói về sự kiện 'last month' (quá khứ), nhưng đoạn cuối bắt đầu bằng 'Starting next Monday...' thì động từ ở chỗ trống đoạn cuối phải chuyển sang Tương lai!"
+        ]
+      },
+      {
+        "heading": "Chiến thuật Part 7 trên máy tính (53 phút): Đọc câu hỏi trước & Bắt Paraphrase",
+        "paragraphs": [
+          "Khi thi TOEIC trên máy tính, màn hình được chia làm đôi (bên trái là văn bản, bên phải là câu hỏi — giống hệt giao diện Split-Passage Reader trên GrammarPro). Vì không được cầm bút khoanh lên giấy, mắt bạn phải phối hợp theo quy trình 'Đọc 1–2 câu hỏi trước → Quét mỏ neo bên trái → Chốt ngay':",
+          "Trong các cụm Đoạn đôi (Double Passages) và Đoạn ba (Triple Passages) từ câu 176–200, luôn có 1–2 câu yêu cầu kết nối chéo thông tin (Cross-Referencing) — ví dụ nhìn Mã sản phẩm trong Email số 2 rồi tra ngược lên Bảng báo giá ở Quảng cáo số 1. Đây lại là những câu cực kỳ rõ ràng, không hề trừu tượng!"
+        ],
+        "bullets": [
+          "Thứ tự ưu tiên câu hỏi trong 1 bài Part 7: Làm câu tìm thông tin cụ thể (tên người, ngày giờ, địa điểm, con số, điều kiện khuyến mãi) trước → câu từ đồng nghĩa 'closest in meaning' (luôn thế thử cả 4 đáp án vào ngữ cảnh câu gốc, đừng chọn nghĩa phổ biến nhất!) → câu tổng quát 'purpose / NOT mentioned' làm cuối cùng sau khi bạn đã nắm hết nội dung đoạn.",
+          "Kỹ thuật săn Paraphrase ăn điểm 750–850+: Đáp án đúng ở Part 7 hiếm khi chép y nguyên từ trong bài mà luôn đổi cách diễn đạt (ví dụ trong bài ghi 'free of charge for members' → đáp án ghi 'complimentary'; bài ghi 'every three months' → đáp án ghi 'quarterly'; bài ghi 'postpone until next Friday' → đáp án ghi 'reschedule').",
+          "Chống suy giảm thể lực (Stamina Decay) ở 25 câu cuối: Ngồi thẳng lưng, chớp mắt sâu 3 giây khi chuyển từ câu 175 sang câu 176, và tuyệt đối không bỏ trống bất kỳ ô nào khi đồng hồ báo còn 60 giây cuối (không trừ điểm câu sai)."
         ]
       }
     ],
     "ctaLinks": [
-      { "label": "Xem Cẩm nang Lịch thi TOEIC", "href": "/lich-thi-toeic" },
-      { "label": "Luyện 20 Đề Mô phỏng 120 phút", "href": "/de-thi-toeic" }
+      { "label": "Thi thử 40 Đề TOEIC Split-Screen", "href": "/de-thi-toeic" },
+      { "label": "Công cụ Tính điểm Quy đổi TOEIC", "href": "/cong-cu/tinh-diem-toeic" },
+      { "label": "Xem Cẩm nang & Lịch thi TOEIC", "href": "/lich-thi-toeic" },
+      { "label": "Test chẩn đoán tốc độ Reading", "href": "/toeic/diagnostic" }
     ],
     "faqs": [
       {
-        "question": "Có nên làm ngược từ Part 7 về Part 5 không?",
-        "answer": "Chỉ nên thử nếu bạn đã quen nhịp độ trên 750+. Với đa số người học mục tiêu 500–700+, làm xuôi Part 5 → 6 → 7 theo đúng mốc thời gian (12p – 10p – 53p) vẫn an toàn và ít bị rối tâm lý hơn."
+        "question": "Có nên làm ngược từ câu 200 (Part 7) về câu 101 (Part 5) không?",
+        "answer": "Chỉ phù hợp với thí sinh đã vững mức 750+ và kiểm soát tâm lý rất tốt. Với đa số thí sinh mục tiêu 550–700+, làm xuôi Part 5 → Part 6 → Part 7 theo đúng chốt chặn đồng hồ 63:00 và 53:00 an toàn hơn nhiều vì bạn gom chắc điểm câu ngắn dễ trước khi não mệt."
+      },
+      {
+        "question": "Khi thi TOEIC trên máy tính có được chuyển qua lại giữa Part 5, 6, 7 không?",
+        "answer": "Trong suốt 75 phút của phần thi Reading, bạn hoàn toàn được tự do chuyển qua lại giữa toàn bộ 100 câu (101–200), gắn cờ đánh dấu (Mark for Review) và đổi đáp án bất kỳ lúc nào trước khi hết giờ."
+      },
+      {
+        "question": "Làm sao cải thiện tốc độ đọc Part 7 khi vốn từ vựng mới ở mức trung bình?",
+        "answer": "Hãy dừng thói quen đọc thầm từng từ trong đầu (subvocalization) và luyện đọc theo cụm nghĩa (Subject + Verb + Object), kết hợp nạp các cặp từ đồng nghĩa Paraphrase hay xuất hiện nhất trong email, hóa đơn, tuyển dụng và thông báo nội bộ."
+      },
+      {
+        "question": "Nếu còn 5 phút cuối mà vẫn còn 10 câu Part 7 chưa đọc kịp thì xử lý thế nào?",
+        "answer": "Hãy lướt cực nhanh 10 câu hỏi đó để nhặt ra 3–4 câu hỏi có từ khóa riêng biệt dễ quét nhất (tên người viết hoa, mã đơn hàng, số tiền, câu từ đồng nghĩa trong ngoặc kép) làm ăn chắc điểm trước; 6 câu suy luận dài còn lại chọn đồng nhất 1 phương án trong 30 giây cuối."
       }
     ]
   }

@@ -7,6 +7,9 @@ import {
   evaluateCircuitBreaker,
   getCurrentVnSeasonalityPlaybook,
 } from "../../../lib/seo-agent/guardrails-engine";
+import { generatePillarArticleWithGemini } from "../../../lib/seo-agent/ai-pillar-writer";
+import { getGeminiPoolStatus } from "../../../lib/seo-agent/gemini-key-pool";
+import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../../lib/seo-agent/corpus-loader";
 
 const PC_HEARTBEAT_TTL_MS = 5 * 60 * 1000; // 5 minutes: if PC offline >= 5m, Cloud takes over!
 const SITE_URL = "https://grammarpro.io.vn";
@@ -98,72 +101,94 @@ export default async function handler(req, res) {
 
     const { data: recentQueue } = await serverClient
       .from("seo_content_queue")
-      .select("target_path, status, task_type, created_at")
+      .select("target_path, title, target_keyword, status, task_type, created_at")
       .order("created_at", { ascending: false })
-      .limit(30);
+      .limit(60);
+
+    const corpus = await loadFullSiteSeoCorpus({
+      serverClient,
+      recentQueueRows: recentQueue || [],
+    });
 
     const backlogPath = path.join(process.cwd(), "seo-agent", "CONTENT_BACKLOG.json");
     const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
-    const existingTargets = new Set((recentQueue || []).map((q) => q.target_path));
-    const nextItem = (backlog.items || []).find(
-      (i) => i.status === "planned" && !existingTargets.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
-    );
+    const seasonality = getCurrentVnSeasonalityPlaybook();
+    const nextItem = selectNextSmartBacklogItem({
+      backlogItems: backlog.items || [],
+      existingPathsSet: corpus.existingPathsSet,
+      recentQueueRows: recentQueue || [],
+      seasonality,
+    });
 
     let queuedItem = null;
-    if (nextItem) {
-      const weekAgoIso = new Date(Date.now() - 7 * 86400000).toISOString();
-      const pub7d = (recentQueue || []).filter((q) => q.status === "published" && q.created_at >= weekAgoIso);
-      const draft = {
-        taskType: "NEW_PILLAR",
-        targetPath: nextItem.target_path || `/bai-viet/${nextItem.id.toLowerCase()}`,
-        title: nextItem.title,
-        targetKeyword: nextItem.target_keyword || nextItem.title,
-        wordCount: 950,
-        realToeicQuestionsCount: 2,
-        hasWordFamilyOrTable: true,
-        hasVietnamMistakeInsight: true,
-        hasInteractiveCtaOrQuiz: true,
-        answerFirstSummary: `Hướng dẫn chi tiết ${nextItem.title} dành cho người học tiếng Anh tại Việt Nam, gồm công thức cốt lõi, dấu hiệu nhận diện nhanh và bài tập áp dụng ngay.`,
-        authorReviewer: "Đội ngũ Học thuật GrammarPro",
-        faqCount: 3,
-        internalLinksCount: 6,
-        inboundLinksCount: 2,
-        brokenInternalLinksCount: 0,
-        estimatedHtmlKB: 105,
-        bodyText: `${nextItem.title} ${nextItem.notes || ""} ${nextItem.target_keyword || ""}`,
-      };
-
-      const gateEval = evaluateAllTwelveGuardrails({
-        draft,
+    // STRICT NO-EMPTY-DRAFT RULE: Cloud Standby ONLY writes a real Gemini article if Gemini keys exist on Cloud!
+    if (nextItem && getGeminiPoolStatus().totalKeys > 0) {
+      const gen = await generatePillarArticleWithGemini({
+        backlogItem: nextItem,
         config: cfg,
-        publishedLast7Days: {
-          pillars: pub7d.filter((q) => q.task_type === "NEW_PILLAR").length,
-          vocab: pub7d.filter((q) => q.task_type === "ENRICH_VOCAB_BATCH").length,
-        },
+        existingPaths: corpus.existingPaths,
+        existingKeywords: corpus.existingKeywords,
+        existingBodies: corpus.existingBodies,
+        publishedLast7Days: corpus.publishedLast7Days,
         circuitBreakerState: cb,
       });
 
-      const batchId = `cloud_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
-      const nextStatus = !gateEval.allPassed ? "blocked_by_gate" : cfg.mode === "FULL_AUTO" ? "approved" : "pending_approval";
+      if (gen.ok) {
+        const batchId = `cloud_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+        const isAuto = gen.gateEval.allPassed && gen.editorialPassed !== false && cfg.mode === "FULL_AUTO";
+        const nextStatus = !gen.gateEval.allPassed ? "blocked_by_gate" : isAuto ? "published" : "pending_approval";
 
-      const { data: inserted } = await serverClient
-        .from("seo_content_queue")
-        .insert({
-          batch_id: batchId,
-          task_type: "NEW_PILLAR",
-          target_path: draft.targetPath,
-          title: draft.title,
-          target_keyword: draft.targetKeyword,
-          payload_json: { runner: "CLOUD_STANDBY", backlogId: nextItem.id, season: getCurrentVnSeasonalityPlaybook().season },
-          quality_report_json: gateEval,
-          quality_score: gateEval.qualityScore,
-          all_gates_passed: gateEval.allPassed,
-          status: nextStatus,
-          scheduled_for: gateEval.gates.G6.scheduledFor,
-        })
-        .select("*")
-        .single();
-      queuedItem = inserted;
+        const { data: inserted } = await serverClient
+          .from("seo_content_queue")
+          .insert({
+            batch_id: batchId,
+            task_type: "NEW_PILLAR",
+            target_path: gen.article.targetPath,
+            title: gen.article.title,
+            target_keyword: gen.article.targetKeyword,
+            payload_json: {
+              runner: "CLOUD_STANDBY",
+              backlogId: nextItem.id,
+              season: seasonality.season,
+              model: gen.model,
+              wordCount: gen.wordCount,
+              editorialScore: gen.editorialScore,
+              article: gen.article,
+            },
+            quality_report_json: gen.gateEval,
+            quality_score: gen.gateEval.qualityScore,
+            all_gates_passed: gen.gateEval.allPassed,
+            status: nextStatus,
+            scheduled_for: gen.gateEval.gates.G6.scheduledFor,
+          })
+          .select("*")
+          .single();
+        queuedItem = inserted;
+
+        if (isAuto) {
+          const nowIso = new Date().toISOString();
+          await serverClient.from("seo_published_pillars").upsert(
+            {
+              slug: gen.article.slug,
+              title: gen.article.title,
+              description: gen.article.description,
+              category: gen.article.category,
+              target_keyword: gen.article.targetKeyword,
+              read_minutes: gen.article.readMinutes,
+              answer_first: gen.article.answerFirst,
+              sections_json: gen.article.sections,
+              faqs_json: gen.article.faqs,
+              related_links_json: gen.article.relatedLinks,
+              quality_score: gen.gateEval.qualityScore,
+              content_sha256: gen.gateEval.gates.G5.contentSha256,
+              status: "published",
+              published_at: nowIso,
+              updated_at: nowIso,
+            },
+            { onConflict: "slug" }
+          );
+        }
+      }
     }
 
     // Cloud Standby Failover for THPT Wave-1 Auto-Unlock (on/after thpt_auto_unlock_date 2026-12-17)

@@ -2,7 +2,11 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../../components/layout/PublicSeoLayout";
 import SeoHead from "../../../components/seo/SeoHead";
-import { getAllThptExamSeoSlugs, getThptExamShardBySeoSlug } from "../../../lib/seo/thpt-loader";
+import {
+  getAllThptExamSeoSlugs,
+  getThptExamShardBySeoSlug,
+  getUnlockedThptSitemapLimit,
+} from "../../../lib/seo/thpt-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -21,9 +25,14 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const data = getThptExamShardBySeoSlug(params.slug);
   if (!data) return { notFound: true };
+  const unlockedLimit = await getUnlockedThptSitemapLimit();
+  const isUnlockedInSitemap = data.examRankIndex >= 0 && data.examRankIndex < unlockedLimit;
   return {
-    props: data,
-    revalidate: 86400,
+    props: {
+      ...data,
+      isUnlockedInSitemap,
+    },
+    revalidate: 3600,
   };
 }
 
@@ -33,6 +42,7 @@ export default function ThptExamSeoDetailPage({
   nextExam,
   siblingExams = [],
   hasProvinceSilo = false,
+  isUnlockedInSitemap = true,
 }) {
   const [picked, setPicked] = useState({});
   const pagePath = `/de-thi-thpt/${shard.seoSlug}`;
@@ -61,6 +71,7 @@ export default function ThptExamSeoDetailPage({
         title={shard.seoTitle}
         description={shard.metaDescription}
         path={pagePath}
+        noIndex={!isUnlockedInSitemap}
         jsonLd={jsonLd}
       />
 
@@ -230,7 +241,9 @@ export default function ThptExamSeoDetailPage({
                           <strong>⚠️ Cảnh báo bẫy hay sai:</strong> {q.commonTrapWarningVi}
                         </div>
                       )}
-                      {q.explanationVi && <div>{q.explanationVi}</div>}
+                      {q.explanationVi && (
+                        <div style={{ whiteSpace: "pre-line", lineHeight: 1.65 }}>{q.explanationVi}</div>
+                      )}
                     </div>
                   </details>
                 </div>

@@ -23,8 +23,10 @@ import {
   getStagePacingLimits,
 } from "../../lib/seo-agent/guardrails-engine.js";
 import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
-import { getGeminiPoolStatus } from "../../lib/seo-agent/gemini-key-pool.js";
+import { getGeminiPoolStatus, callGeminiWithKeyPool } from "../../lib/seo-agent/gemini-key-pool.js";
 import { audit404RedirectHygiene } from "../../lib/seo-agent/phase4-intelligence.js";
+import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../lib/seo-agent/corpus-loader.js";
+import { sanitizePublicText } from "../../lib/seo/constants.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
 const CLOUDFLARED_BIN = "D:\\fb-growth-agent\\bin\\cloudflared.exe";
@@ -70,6 +72,49 @@ function addLog(msg, level = "INFO") {
   state.logs.unshift(entry);
   if (state.logs.length > 80) state.logs.length = 80;
   console.log(entry);
+}
+
+async function pingIndexNowBatchOnPc(relativePaths = []) {
+  const urlList = (relativePaths || [])
+    .filter(Boolean)
+    .map((p) => (p.startsWith("http") ? p : `${SITE_URL}${p.startsWith("/") ? p : "/" + p}`))
+    .slice(0, 100);
+  if (urlList.length === 0) return { ok: false, count: 0 };
+  try {
+    const r = await fetch("https://api.indexnow.org/indexnow", {
+      method: "POST",
+      headers: { "Content-Type": "application/json; charset=utf-8" },
+      body: JSON.stringify({
+        host: "grammarpro.io.vn",
+        key: "indexnow-grammarpro-2026",
+        keyLocation: `${SITE_URL}/indexnow-grammarpro-2026.txt`,
+        urlList,
+      }),
+    });
+    addLog(`IndexNow Batch Ping: ${urlList.length} URL -> HTTP ${r.status}`);
+    return { ok: r.ok || r.status === 202, status: r.status, count: urlList.length };
+  } catch (e) {
+    return { ok: false, error: e.message, count: 0 };
+  }
+}
+
+function writeShortVideoSocialBridge(article) {
+  try {
+    const outDir = path.join(process.cwd(), "seo-agent", "social-scripts");
+    if (!fs.existsSync(outDir)) fs.mkdirSync(outDir, { recursive: true });
+    const firstBullets = (article.sections || []).flatMap((s) => s.bullets || []).slice(0, 3);
+    const scriptPayload = {
+      generatedAt: new Date().toISOString(),
+      slug: article.slug,
+      targetUrl: `${SITE_URL}${article.targetPath}`,
+      durationSec: 45,
+      hook3sVi: `90% người Việt mất điểm oan ở "${article.targetKeyword}" chỉ vì bỏ qua dấu hiệu 5 giây này!`,
+      coreRule25sVi: article.answerFirst,
+      examples12s: firstBullets,
+      cta5sVi: `Xem bảng công thức đầy đủ và làm bài test miễn phí tại GrammarPro.io.vn (${article.targetPath})!`,
+    };
+    fs.writeFileSync(path.join(outDir, `${article.slug}.json`), JSON.stringify(scriptPayload, null, 2), "utf8");
+  } catch {}
 }
 
 async function sbRest(endpoint, { method = "GET", body, prefer } = {}) {
@@ -565,28 +610,59 @@ const server = http.createServer(async (req, res) => {
   }
   if (req.method === "POST" && url.pathname === "/api/generate-pillar") {
     try {
-      const [cfgs, recentQueue] = await Promise.all([
+      const [cfgs, recentQueue, publishedPillars] = await Promise.all([
         sbRest("seo_agent_config?id=eq.default&select=*"),
-        sbRest("seo_content_queue?order=created_at.desc&limit=50"),
+        sbRest("seo_content_queue?order=created_at.desc&limit=80"),
+        sbRest("seo_published_pillars?status=eq.published&select=slug,title,target_keyword,answer_first,sections_json,faqs_json,status&limit=150").catch(() => []),
       ]);
       const cfg = cfgs?.[0] || {};
+      const corpus = await loadFullSiteSeoCorpus({
+        publishedPillarsRows: publishedPillars || [],
+        recentQueueRows: recentQueue || [],
+      });
+
       const backlogPath = path.join(process.cwd(), "seo-agent", "CONTENT_BACKLOG.json");
       const backlog = fs.existsSync(backlogPath) ? JSON.parse(fs.readFileSync(backlogPath, "utf8")) : { items: [] };
-      const existingPaths = new Set((recentQueue || []).map((q) => q.target_path));
-      const nextItem = (backlog.items || []).find(
-        (i) =>
-          i.status === "planned" &&
-          (!i.type || i.type === "pillar_article") &&
-          !existingPaths.has(i.target_path || `/bai-viet/${i.id.toLowerCase()}`)
-      );
+      const seasonality = getCurrentVnSeasonalityPlaybook();
+
+      let nextItem = selectNextSmartBacklogItem({
+        backlogItems: backlog.items || [],
+        existingPathsSet: corpus.existingPathsSet,
+        recentQueueRows: recentQueue || [],
+        seasonality,
+      });
+
+      // Phase 7 (M7.1): Auto-Backlog Refill when planned topics run out!
+      if (!nextItem) {
+        addLog("Backlog đã hết chủ đề planned -> Kích hoạt Auto-Backlog Refill (THPT + TOEIC)...");
+        const refill = await generateBacklogIdeasWithGemini({
+          existingTitles: corpus.existingKeywords.map((k) => k.title),
+          existingKeywords: corpus.existingKeywords,
+        });
+        if (refill.ok && refill.ideas.length > 0) {
+          backlog.items = [...(backlog.items || []), ...refill.ideas];
+          backlog.updated_at = new Date().toISOString().slice(0, 10);
+          fs.writeFileSync(backlogPath, JSON.stringify(backlog, null, 2), "utf8");
+          addLog(`Auto-Backlog đã nạp thêm ${refill.ideas.length} chủ đề mới không trùng lặp.`);
+          nextItem = selectNextSmartBacklogItem({
+            backlogItems: backlog.items,
+            existingPathsSet: corpus.existingPathsSet,
+            recentQueueRows: recentQueue || [],
+            seasonality,
+          });
+        }
+      }
+
       if (!nextItem) return sendJson(200, { ok: true, message: "Hết mục backlog mới." });
 
-      addLog(`Gemini đang viết bài Pillar: "${nextItem.title}"...`);
+      addLog(`Gemini đang viết bài Pillar [${nextItem.cluster || "general"}]: "${nextItem.title}"...`);
       const gen = await generatePillarArticleWithGemini({
         backlogItem: nextItem,
         config: cfg,
-        existingPaths: Array.from(existingPaths),
-        existingKeywords: (recentQueue || []).map((q) => q.target_keyword).filter(Boolean),
+        existingPaths: corpus.existingPaths,
+        existingKeywords: corpus.existingKeywords,
+        existingBodies: corpus.existingBodies,
+        publishedLast7Days: corpus.publishedLast7Days,
       });
       if (!gen.ok) {
         addLog(`AI Pillar Writer lỗi: ${gen.error}`, "ERROR");
@@ -658,16 +734,10 @@ const server = http.createServer(async (req, res) => {
             published_at: nowIso,
           },
         }).catch(() => {});
-        await fetch("https://api.indexnow.org/indexnow", {
-          method: "POST",
-          headers: { "Content-Type": "application/json; charset=utf-8" },
-          body: JSON.stringify({
-            host: "grammarpro.io.vn",
-            key: "indexnow-grammarpro-2026",
-            keyLocation: `${SITE_URL}/indexnow-grammarpro-2026.txt`,
-            urlList: [`${SITE_URL}${gen.article.targetPath}`],
-          }),
-        }).catch(() => {});
+        await pingIndexNowBatchOnPc([gen.article.targetPath]);
+        if (Number(gen.editorialScore || 0) >= 95) {
+          writeShortVideoSocialBridge(gen.article);
+        }
       }
       await sbRest("seo_agent_runs", {
         method: "POST",
@@ -700,6 +770,16 @@ const server = http.createServer(async (req, res) => {
         prefer: "return=minimal",
         body: { vocab_sitemap_limit: nextLimit },
       });
+      // Ping newly unlocked Gold Vocab URLs to IndexNow
+      try {
+        const enrichPath = path.join(process.cwd(), "data", "seo", "vocab_xray_enrichment.json");
+        if (fs.existsSync(enrichPath) && nextLimit > current) {
+          const enrich = JSON.parse(fs.readFileSync(enrichPath, "utf8"));
+          const allGoldSlugs = Object.keys(enrich.bySlug || {});
+          const newlyOpened = allGoldSlugs.slice(current, nextLimit).map((s) => `/tu-vung-toeic/${s}`);
+          await pingIndexNowBatchOnPc(newlyOpened);
+        }
+      } catch {}
       addLog(`Mở khóa Gold Vocab Sitemap: ${current} -> ${nextLimit} từ`);
       return sendJson(200, { ok: true, prevLimit: current, nextLimit });
     } catch (e) {
@@ -718,7 +798,25 @@ const server = http.createServer(async (req, res) => {
         prefer: "return=minimal",
         body: { thpt_sitemap_limit: nextLimit, thpt_drills_enabled: true, thpt_provinces_enabled: true },
       });
-      addLog(`Mở van Đề THPT Sitemap: ${current} -> ${nextLimit}/81 đề (kèm 6 Dạng bài & 10 Tỉnh)`);
+      // Ping newly unlocked THPT Exam + Answer-Key URLs to IndexNow
+      try {
+        const thptIdxPath = path.join(process.cwd(), "data", "seo", "thpt_seo_index.json");
+        if (fs.existsSync(thptIdxPath) && nextLimit > current) {
+          const thptIdx = JSON.parse(fs.readFileSync(thptIdxPath, "utf8"));
+          const newlyExams = (thptIdx.exams || []).slice(current, nextLimit);
+          const pingPaths = newlyExams.flatMap((ex) => [
+            `/de-thi-thpt/${ex.seoSlug}`,
+            `/de-thi-thpt/${ex.seoSlug}/dap-an`,
+          ]);
+          if (current === 0) {
+            pingPaths.push("/de-thi-thpt");
+            for (const dr of thptIdx.drills || []) pingPaths.push(`/luyen-thi-thpt/${dr.seoSlug}`);
+            for (const pr of thptIdx.provinces || []) pingPaths.push(`/de-thi-thpt/tinh/${pr.provinceSlug}`);
+          }
+          await pingIndexNowBatchOnPc(pingPaths);
+        }
+      } catch {}
+      addLog(`Mở van Đề THPT Sitemap: ${current} -> ${nextLimit}/81 đề (kèm 6 Dạng bài & 18 Tỉnh)`);
       return sendJson(200, { ok: true, prevLimit: current, nextLimit });
     } catch (e) {
       return sendJson(500, { ok: false, error: e.message });
@@ -863,15 +961,51 @@ server.listen(PORT, "127.0.0.1", async () => {
         const hyg = await audit404RedirectHygiene();
         addLog(`[Phase 4 Chủ Nhật] ${hyg.summaryVi}`);
 
-        // Auto-Healing Refresher: check for oldest published pillar > 60 days old
+        // Phase 7 (M7.1): Real Auto-Healing Refresher execution for oldest published pillar > 60 days old
         const cutoff60d = new Date(Date.now() - 60 * 86400000).toISOString();
         const staleRows = await sbRest(
           `seo_published_pillars?status=eq.published&updated_at=lte.${encodeURIComponent(cutoff60d)}&order=updated_at.asc&limit=1`
         ).catch(() => []);
         let healNote = "Chưa có bài Pillar nào quá 60 ngày cần làm mới.";
         if (Array.isArray(staleRows) && staleRows[0]?.slug) {
-          healNote = `Đánh dấu bài cũ cần AI Refresh: /bai-viet/${staleRows[0].slug} (cập nhật cuối: ${staleRows[0].updated_at}).`;
-          addLog(`[Phase 4 Auto-Healing] ${healNote}`);
+          const row = staleRows[0];
+          const refreshPrompt = `Bạn là Tổng Biên Tập Học Thuật của GrammarPro.io.vn. Hãy làm mới sâu sắc hơn cho bài viết "${row.title}" (từ khóa: "${row.target_keyword}") bằng cách bổ sung 1 mục bẫy mới thực tế và 1 câu FAQ mới (tuyệt đối không nhắc tác giả/NXB bên thứ 3). Trả về JSON: {"answerFirst":"50-65 từ sắc nét hơn","bonusSection":{"heading":"string","paragraphs":["string"],"bullets":["string","string"]},"bonusFaq":{"question":"string","answer":"string"}}`;
+          const gemRefresh = await callGeminiWithKeyPool({ prompt: refreshPrompt, temperature: 0.4, maxOutputTokens: 1800, responseMimeType: "application/json" });
+          if (gemRefresh.ok) {
+            try {
+              const parsedR = JSON.parse(gemRefresh.text || "{}");
+              const nextSections = [
+                ...(Array.isArray(row.sections_json) ? row.sections_json.slice(0, 6) : []),
+                ...(parsedR.bonusSection?.heading
+                  ? [{
+                      heading: sanitizePublicText(parsedR.bonusSection.heading),
+                      paragraphs: (parsedR.bonusSection.paragraphs || []).map((p) => sanitizePublicText(String(p))),
+                      bullets: (parsedR.bonusSection.bullets || []).map((b) => sanitizePublicText(String(b))),
+                    }]
+                  : []),
+              ];
+              const nextFaqs = [
+                ...(Array.isArray(row.faqs_json) ? row.faqs_json : []),
+                ...(parsedR.bonusFaq?.question ? [{ question: sanitizePublicText(parsedR.bonusFaq.question), answer: sanitizePublicText(parsedR.bonusFaq.answer || "") }] : []),
+              ].slice(0, 5);
+              const nowIso = new Date().toISOString();
+              await sbRest(`seo_published_pillars?slug=eq.${encodeURIComponent(row.slug)}`, {
+                method: "PATCH",
+                prefer: "return=minimal",
+                body: {
+                  answer_first: sanitizePublicText(parsedR.answerFirst || row.answer_first),
+                  sections_json: nextSections,
+                  faqs_json: nextFaqs,
+                  updated_at: nowIso,
+                },
+              });
+              await pingIndexNowBatchOnPc([`/bai-viet/${row.slug}`]);
+              healNote = `Đã AI Refresh thực chất bài cũ: /bai-viet/${row.slug} (+1 mục bẫy mới & cập nhật dateModified).`;
+            } catch {
+              healNote = `Thử AI Refresh /bai-viet/${row.slug} nhưng JSON không hợp lệ -> giữ nguyên bản an toàn.`;
+            }
+          }
+          addLog(`[Phase 7 Auto-Healing] ${healNote}`);
         }
 
         const tgToken = process.env.TELEGRAM_BOT_TOKEN || "";

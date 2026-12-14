@@ -39,13 +39,14 @@ export default function BlogArticlePage({ post, related = [] }) {
     { name: post.title, path: pagePath },
   ];
 
+  const effectiveModifiedDate = post.updatedAt || post.publishedAt;
   const articleJsonLd = {
     "@context": "https://schema.org",
     "@type": "Article",
     headline: post.title,
     description: post.description,
     datePublished: `${post.publishedAt}T00:00:00+07:00`,
-    dateModified: `${post.publishedAt}T00:00:00+07:00`,
+    dateModified: `${effectiveModifiedDate}T00:00:00+07:00`,
     inLanguage: "vi",
     mainEntityOfPage: buildCanonicalUrl(pagePath),
     author: { "@type": "Organization", name: SITE_NAME, url: `${SITE_URL}/` },
@@ -65,7 +66,7 @@ export default function BlogArticlePage({ post, related = [] }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title={`${post.title} | GrammarPro`}
+        title={post.title}
         description={post.description}
         path={pagePath}
         ogType="article"
@@ -77,9 +78,9 @@ export default function BlogArticlePage({ post, related = [] }) {
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center", marginBottom: "0.65rem" }}>
             <span style={badgeStyle}>{post.category}</span>
             <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-              Cập nhật {post.publishedAt} · {post.readMinutes} phút đọc
+              Cập nhật {effectiveModifiedDate} · {post.readMinutes} phút đọc
             </span>
-            <AiContentBadge label="Bài viết tổng hợp tạo bởi AI" compact />
+            <AiContentBadge label="Biên soạn & Kiểm duyệt Học thuật GrammarPro" compact />
           </div>
           <h1 style={h1Style}>{post.title}</h1>
           <p style={leadStyle}>{post.summary}</p>
@@ -94,6 +95,54 @@ export default function BlogArticlePage({ post, related = [] }) {
                   {p}
                 </p>
               ))}
+              {sec.table && Array.isArray(sec.table.headers) && Array.isArray(sec.table.rows) && sec.table.rows.length > 0 && (
+                <div style={{ overflowX: "auto", margin: "0.9rem 0", borderRadius: "12px", border: "1px solid var(--ds-border)" }}>
+                  <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.9rem", lineHeight: 1.55 }}>
+                    <thead>
+                      <tr style={{ backgroundColor: "var(--ds-bg-elevated)", textAlign: "left" }}>
+                        {sec.table.headers.map((th, thIdx) => (
+                          <th
+                            key={thIdx}
+                            style={{
+                              padding: "0.7rem 0.9rem",
+                              fontWeight: 800,
+                              color: "var(--ds-text-heading)",
+                              borderBottom: "1.5px solid var(--ds-border)",
+                              whiteSpace: "nowrap",
+                            }}
+                          >
+                            {th}
+                          </th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {sec.table.rows.map((row, rIdx) => (
+                        <tr
+                          key={rIdx}
+                          style={{
+                            borderBottom: rIdx < sec.table.rows.length - 1 ? "1px solid var(--ds-border)" : "none",
+                          }}
+                        >
+                          {(Array.isArray(row) ? row : []).map((cell, cIdx) => (
+                            <td
+                              key={cIdx}
+                              style={{
+                                padding: "0.65rem 0.9rem",
+                                color: cIdx === 0 ? "var(--ds-text-heading)" : "var(--ds-text-secondary)",
+                                fontWeight: cIdx === 0 ? 700 : 400,
+                                verticalAlign: "top",
+                              }}
+                            >
+                              {cell}
+                            </td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
               {sec.bullets && sec.bullets.length > 0 && (
                 <ul style={{ margin: "0.5rem 0 0", paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
                   {sec.bullets.map((b, bIdx) => (
