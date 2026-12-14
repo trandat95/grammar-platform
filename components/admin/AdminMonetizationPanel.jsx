@@ -35,6 +35,7 @@ export default function AdminMonetizationPanel({ authToken = null, isLight = fal
   });
   const [savingSepay, setSavingSepay] = useState(false);
   const [copiedWebhookField, setCopiedWebhookField] = useState("");
+  const [savingDisplayFlags, setSavingDisplayFlags] = useState(false);
 
   const loadMetrics = useCallback(async () => {
     setLoading(true);
@@ -76,6 +77,46 @@ export default function AdminMonetizationPanel({ authToken = null, isLight = fal
   useEffect(() => {
     loadMetrics();
   }, [loadMetrics]);
+
+  const handleToggleDisplayFlag = async (field, nextValue) => {
+    const current = data?.displayFlags || { showPricingBanner: false, enableAutoPayment: false };
+    const payload = {
+      action: "update_display_flags",
+      show_pricing_banner: field === "showPricingBanner" ? nextValue : Boolean(current.showPricingBanner),
+      enable_auto_payment: field === "enableAutoPayment" ? nextValue : Boolean(current.enableAutoPayment),
+    };
+    setSavingDisplayFlags(true);
+    setNotice("");
+    try {
+      const res = await fetch("/api/admin/monetization", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          ...(authToken ? { Authorization: `Bearer ${authToken}` } : {}),
+        },
+        body: JSON.stringify(payload),
+      });
+      const json = await res.json();
+      if (res.ok && json.success) {
+        invalidateMonetizationClientCache();
+        setData((prev) => (prev ? { ...prev, displayFlags: json.displayFlags } : prev));
+        setNoticeTone("success");
+        const label =
+          field === "showPricingBanner"
+            ? "Banner & Bảng giá VIP"
+            : "Thanh toán tự động VietQR / SePay";
+        setNotice(`Đã ${nextValue ? "BẬT" : "TẮT"} "${label}" — áp dụng ngay lập tức trên toàn web!`);
+      } else {
+        setNoticeTone("danger");
+        setNotice(`Lỗi cập nhật công tắc hiển thị: ${json.error || "Không rõ"}`);
+      }
+    } catch (err) {
+      setNoticeTone("danger");
+      setNotice(`Lỗi kết nối: ${err.message}`);
+    } finally {
+      setSavingDisplayFlags(false);
+    }
+  };
 
   const handleTogglePaywall = async (triggerKey, nextActive) => {
     setNotice("");
@@ -334,11 +375,106 @@ export default function AdminMonetizationPanel({ authToken = null, isLight = fal
     coupons = [],
     sepayConfig = {},
     sepayTransactions = [],
+    displayFlags = { showPricingBanner: false, enableAutoPayment: false },
   } = data;
   const maxFunnel = Math.max(1, ...funnel.map((f) => f.users));
 
   return (
     <div style={{ display: "flex", flexDirection: "column", gap: "1rem", marginTop: "1rem" }}>
+      {/* DYNAMIC DISPLAY & AUTO-PAYMENT SWITCHES */}
+      <div
+        style={{
+          backgroundColor: T.card,
+          border: `1.5px solid ${T.accentBorder}`,
+          borderRadius: "14px",
+          padding: "1.15rem 1.25rem",
+          boxShadow: T.shadow,
+        }}
+      >
+        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem", marginBottom: "0.85rem" }}>
+          <div>
+            <h3 style={{ display: "flex", alignItems: "center", gap: "0.45rem", margin: 0, fontSize: "1rem", fontWeight: 800, color: T.textHeading }}>
+              <KitIcon name="bolt" size={18} color={T.accent} />
+              <span>Công tắc Bật/Tắt Bảng giá &amp; Thanh toán Tự động (Live)</span>
+            </h3>
+            <p style={{ margin: "0.2rem 0 0", fontSize: "0.78rem", color: T.textMuted }}>
+              Bật/tắt bất cứ lúc nào (có hiệu lực ngay, 0% ảnh hưởng SEO). Khi bật thanh toán tự động, web <strong>luôn giữ song song</strong> Nhập mã VIP Key &amp; Liên hệ Zalo Admin.
+            </p>
+          </div>
+          <Badge tone={displayFlags.enableAutoPayment || displayFlags.showPricingBanner ? "success" : "neutral"} isLight={isLight}>
+            {displayFlags.enableAutoPayment
+              ? "VietQR Tự động: ĐANG BẬT"
+              : displayFlags.showPricingBanner
+              ? "Chỉ hiện Bảng giá"
+              : "Chế độ Ẩn bảng giá (Zalo + Key)"}
+          </Badge>
+        </div>
+
+        <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(280px, 1fr))", gap: "0.75rem" }}>
+          <div
+            style={{
+              backgroundColor: T.bgElevated,
+              border: `1px solid ${displayFlags.showPricingBanner ? T.accentBorder : T.borderSubtle}`,
+              borderRadius: "12px",
+              padding: "0.9rem 1rem",
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              gap: "0.75rem",
+            }}
+          >
+            <div>
+              <div style={{ fontSize: "0.88rem", fontWeight: 800, color: T.textHeading }}>
+                1. Hiện Banner &amp; Bảng giá VIP
+              </div>
+              <div style={{ fontSize: "0.76rem", color: T.textMuted, marginTop: "0.2rem", lineHeight: 1.45 }}>
+                Hiển thị banner &amp; bảng gói VIP (49k / 129k / 249k / 499k) trong trang Nâng cấp VIP.
+              </div>
+            </div>
+            <Button
+              size="sm"
+              variant={displayFlags.showPricingBanner ? "primary" : "secondary"}
+              isLight={isLight}
+              disabled={savingDisplayFlags}
+              onClick={() => handleToggleDisplayFlag("showPricingBanner", !displayFlags.showPricingBanner)}
+            >
+              {displayFlags.showPricingBanner ? "ĐANG BẬT" : "ĐANG TẮT"}
+            </Button>
+          </div>
+
+          <div
+            style={{
+              backgroundColor: T.bgElevated,
+              border: `1px solid ${displayFlags.enableAutoPayment ? T.accentBorder : T.borderSubtle}`,
+              borderRadius: "12px",
+              padding: "0.9rem 1rem",
+              display: "flex",
+              justifyContent: "space-between",
+              alignItems: "center",
+              gap: "0.75rem",
+            }}
+          >
+            <div>
+              <div style={{ fontSize: "0.88rem", fontWeight: 800, color: T.textHeading }}>
+                2. Thanh toán Tự động (VietQR / SePay)
+              </div>
+              <div style={{ fontSize: "0.76rem", color: T.textMuted, marginTop: "0.2rem", lineHeight: 1.45 }}>
+                Cho phép tạo mã VietQR &amp; kích hoạt VIP tự động 24/7 (vẫn giữ Nhập mã VIP &amp; Zalo Admin).
+              </div>
+            </div>
+            <Button
+              size="sm"
+              variant={displayFlags.enableAutoPayment ? "primary" : "secondary"}
+              isLight={isLight}
+              disabled={savingDisplayFlags}
+              onClick={() => handleToggleDisplayFlag("enableAutoPayment", !displayFlags.enableAutoPayment)}
+            >
+              {displayFlags.enableAutoPayment ? "ĐANG BẬT" : "ĐANG TẮT"}
+            </Button>
+          </div>
+        </div>
+      </div>
+
       <div
         style={{
           backgroundColor: T.card,

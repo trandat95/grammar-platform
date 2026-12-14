@@ -67,10 +67,33 @@ function formatViDate(iso) {
   return d.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digit", year: "numeric" });
 }
 
+function formatVnd(val) {
+  const n = Number(val || 0);
+  if (!Number.isFinite(n) || n <= 0) return "0đ";
+  return `${n.toLocaleString("vi-VN")}đ`;
+}
+
+function getCycleLabel(cycle) {
+  switch (String(cycle || "").toLowerCase()) {
+    case "monthly":
+      return "/ tháng";
+    case "quarterly":
+      return "/ 3 tháng";
+    case "yearly":
+      return "/ năm";
+    case "lifetime":
+      return "trọn đời";
+    default:
+      return "";
+  }
+}
+
 /**
- * Zero-PII & Non-E-Commerce VIP Unlock Hub
- * - Zero pricing tables, zero currency amounts, zero online payment gateways
- * - Supports: (1) Anonymous VIP Key Redemption & (2) Direct Zalo Admin Manual Activation
+ * Dynamic VIP Unlock Hub
+ * - Always keeps: (1) Anonymous VIP Key Redemption & (2) Direct Zalo Admin Manual Activation
+ * - Dynamically controlled from Admin switches:
+ *   - showPricingBanner: displays VIP Pricing Banner & Plan Grid
+ *   - enableAutoPayment: enables SePay VietQR automatic checkout & live status polling
  */
 export default function MonetizationHub({
   userId = null,
@@ -89,6 +112,11 @@ export default function MonetizationHub({
   const [redeemBusy, setRedeemBusy] = useState(false);
   const [redeemError, setRedeemError] = useState("");
   const [redeemSuccess, setRedeemSuccess] = useState("");
+  const [checkoutBusyPlan, setCheckoutBusyPlan] = useState(null);
+  const [checkoutError, setCheckoutError] = useState("");
+  const [sepayOrder, setSepayOrder] = useState(null);
+  const [sepayPaidMessage, setSepayPaidMessage] = useState("");
+  const [copiedField, setCopiedField] = useState("");
 
   const isGuest = !userId || userId === "guest";
 
@@ -122,6 +150,83 @@ export default function MonetizationHub({
   useEffect(() => {
     fetchOverview(false);
   }, [fetchOverview]);
+
+  // Poll SePay VietQR order status every 3.5s while an active QR order is open
+  useEffect(() => {
+    if (!sepayOrder?.order_code || !authToken) return undefined;
+    let cancelled = false;
+    const poll = async () => {
+      try {
+        const res = await fetch(
+          `/api/monetization/sepay-status?order_code=${encodeURIComponent(sepayOrder.order_code)}`,
+          { headers: { Authorization: `Bearer ${authToken}` } }
+        );
+        const json = await res.json();
+        if (!cancelled && res.ok && json?.paid) {
+          setSepayOrder(null);
+          setSepayPaidMessage(
+            "Thanh toán VietQR thành công! Tài khoản của bạn đã được nâng cấp VIP tự động."
+          );
+          await fetchOverview(true);
+        }
+      } catch {
+        // Retry on next interval
+      }
+    };
+    const timer = setInterval(poll, 3500);
+    return () => {
+      cancelled = true;
+      clearInterval(timer);
+    };
+  }, [sepayOrder, authToken, fetchOverview]);
+
+  const handleCopyText = async (label, value) => {
+    try {
+      await navigator.clipboard.writeText(String(value || ""));
+      setCopiedField(label);
+      setTimeout(() => setCopiedField(""), 1800);
+    } catch {}
+  };
+
+  const handleStartVietQrCheckout = async (plan) => {
+    setCheckoutError("");
+    setSepayPaidMessage("");
+    if (isGuest || !authToken) {
+      setCheckoutError("Vui lòng đăng nhập hoặc tạo tài khoản trước khi thanh toán VietQR tự động.");
+      if (onRequireLogin) onRequireLogin();
+      return;
+    }
+    setCheckoutBusyPlan(plan.code);
+    try {
+      const res = await fetch("/api/monetization/checkout", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+          Authorization: `Bearer ${authToken}`,
+        },
+        body: JSON.stringify({
+          action: "create_sepay_order",
+          plan_code: plan.code,
+          provider: "sepay",
+        }),
+      });
+      const json = await res.json();
+      if (!res.ok || !json?.success) {
+        setCheckoutError(json?.error || "Không thể khởi tạo mã VietQR lúc này. Bạn vẫn có thể liên hệ Zalo Admin.");
+        return;
+      }
+      setSepayOrder({
+        plan,
+        order_code: json.order_code,
+        transaction: json.transaction || {},
+        gateway: json.gateway || {},
+      });
+    } catch {
+      setCheckoutError("Lỗi kết nối máy chủ thanh toán. Vui lòng thử lại hoặc nhắn Zalo Admin.");
+    } finally {
+      setCheckoutBusyPlan(null);
+    }
+  };
 
   const handleRedeemKey = async (e) => {
     e.preventDefault();
@@ -167,6 +272,9 @@ export default function MonetizationHub({
   };
 
   const entitlement = data?.entitlement || {};
+  const displayFlags = data?.displayFlags || { showPricingBanner: false, enableAutoPayment: false };
+  const plans = Array.isArray(data?.plans) ? data.plans : [];
+  const showPricingSection = (displayFlags.showPricingBanner || displayFlags.enableAutoPayment) && plans.length > 0;
   const hasVip = Boolean(
     entitlement.hasVipAccess || entitlement.effectiveRole === "VIP" || entitlement.effectiveRole === "ADMIN"
   );
@@ -216,7 +324,234 @@ export default function MonetizationHub({
         <Skeleton height="160px" isLight={isLight} />
       ) : (
         <>
-          {/* ACTIVATION GRID: 2 WAYS TO UNLOCK VIP */}
+          {/* DYNAMIC VIP PRICING BANNER & AUTO VIETQR CHECKOUT (Controlled from Admin switches) */}
+          {showPricingSection && (
+            <div
+              style={{
+                backgroundColor: T.card,
+                border: `1.5px solid ${T.accentBorder}`,
+                borderRadius: "18px",
+                padding: "1.4rem",
+                display: "flex",
+                flexDirection: "column",
+                gap: "1rem",
+              }}
+            >
+              <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem" }}>
+                <div>
+                  <div style={{ display: "flex", alignItems: "center", gap: "0.45rem", marginBottom: "0.3rem" }}>
+                    <Badge tone="accent" isLight={isLight}>
+                      {displayFlags.enableAutoPayment ? "THANH TOÁN VIETQR TỰ ĐỘNG 24/7" : "BẢNG GIÁ GÓI VIP"}
+                    </Badge>
+                  </div>
+                  <h2 style={{ margin: 0, fontSize: "1.15rem", fontWeight: 800, color: T.textHeading }}>
+                    Chọn gói VIP phù hợp với lộ trình luyện thi của bạn
+                  </h2>
+                  <p style={{ margin: "0.2rem 0 0", fontSize: "0.84rem", color: T.textSecondary }}>
+                    {displayFlags.enableAutoPayment
+                      ? "Quét mã VietQR để hệ thống tự động mở khóa VIP trong 5–15 giây, hoặc dùng Mã VIP Key / Zalo Admin bên dưới."
+                      : "Chọn gói phù hợp rồi nhắn Zalo Admin để nhận mã kích hoạt VIP nhanh trong 1 phút."}
+                  </p>
+                </div>
+              </div>
+
+              {sepayPaidMessage && (
+                <Alert tone="success" isLight={isLight}>
+                  {sepayPaidMessage}
+                </Alert>
+              )}
+              {checkoutError && (
+                <Alert tone="danger" isLight={isLight}>
+                  {checkoutError}
+                </Alert>
+              )}
+
+              {/* ACTIVE VIETQR CHECKOUT BOX */}
+              {sepayOrder && displayFlags.enableAutoPayment && (
+                <div
+                  style={{
+                    backgroundColor: T.bgElevated,
+                    border: `1.5px solid ${T.accent}`,
+                    borderRadius: "14px",
+                    padding: "1.15rem",
+                    display: "grid",
+                    gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))",
+                    gap: "1rem",
+                    alignItems: "center",
+                  }}
+                >
+                  <div style={{ display: "flex", flexDirection: "column", alignItems: "center", gap: "0.5rem" }}>
+                    <img
+                      src={`https://qr.sepay.vn/img?acc=${encodeURIComponent(
+                        sepayOrder.gateway?.account_number || ""
+                      )}&bank=${encodeURIComponent(
+                        sepayOrder.gateway?.bank_code || "MBBank"
+                      )}&amount=${encodeURIComponent(
+                        sepayOrder.transaction?.final_amount_vnd || sepayOrder.plan?.price_vnd || 0
+                      )}&des=${encodeURIComponent(
+                        sepayOrder.order_code || ""
+                      )}&template=${encodeURIComponent(sepayOrder.gateway?.qr_template || "compact")}`}
+                      alt="Mã thanh toán VietQR SePay"
+                      style={{
+                        width: "210px",
+                        height: "210px",
+                        objectFit: "contain",
+                        backgroundColor: "#ffffff",
+                        borderRadius: "12px",
+                        padding: "0.45rem",
+                        border: `1px solid ${T.border}`,
+                      }}
+                    />
+                    <span style={{ fontSize: "0.75rem", color: T.textMuted }}>
+                      Đang tự động kiểm tra giao dịch mỗi 3.5 giây...
+                    </span>
+                  </div>
+
+                  <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.86rem", color: T.textPrimary }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
+                      <strong style={{ fontSize: "0.98rem", color: T.textHeading }}>
+                        Gói: {sepayOrder.plan?.name || sepayOrder.plan?.code}
+                      </strong>
+                      <Button size="sm" variant="secondary" isLight={isLight} onClick={() => setSepayOrder(null)}>
+                        Đóng QR
+                      </Button>
+                    </div>
+                    <div>
+                      Ngân hàng: <strong>{sepayOrder.gateway?.bank_code || "MBBank"}</strong>
+                    </div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+                      <span>
+                        Số tài khoản: <strong>{sepayOrder.gateway?.account_number || "—"}</strong>
+                      </span>
+                      {sepayOrder.gateway?.account_number && (
+                        <Button
+                          size="sm"
+                          variant="secondary"
+                          isLight={isLight}
+                          onClick={() => handleCopyText("acc", sepayOrder.gateway.account_number)}
+                        >
+                          {copiedField === "acc" ? "Đã chép" : "Chép STK"}
+                        </Button>
+                      )}
+                    </div>
+                    {sepayOrder.gateway?.account_name && (
+                      <div>
+                        Chủ tài khoản: <strong>{sepayOrder.gateway.account_name}</strong>
+                      </div>
+                    )}
+                    <div>
+                      Số tiền:{" "}
+                      <strong style={{ color: T.accent, fontSize: "1rem" }}>
+                        {formatVnd(sepayOrder.transaction?.final_amount_vnd || sepayOrder.plan?.price_vnd)}
+                      </strong>
+                    </div>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.5rem", flexWrap: "wrap" }}>
+                      <span>
+                        Nội dung CK: <code style={{ fontWeight: 800 }}>{sepayOrder.order_code}</code>
+                      </span>
+                      <Button
+                        size="sm"
+                        variant="secondary"
+                        isLight={isLight}
+                        onClick={() => handleCopyText("code", sepayOrder.order_code)}
+                      >
+                        {copiedField === "code" ? "Đã chép" : "Chép nội dung"}
+                      </Button>
+                    </div>
+                    <p style={{ margin: "0.25rem 0 0", fontSize: "0.78rem", color: T.textMuted, lineHeight: 1.5 }}>
+                      Giữ nguyên đúng nội dung chuyển khoản để hệ thống SePay tự động mở khóa VIP ngay sau khi nhận tiền.
+                    </p>
+                  </div>
+                </div>
+              )}
+
+              {/* PLAN CARDS GRID */}
+              <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(195px, 1fr))", gap: "0.85rem" }}>
+                {plans.map((plan) => {
+                  const isRecommended =
+                    String(plan.code || "").toUpperCase() === "VIP_YEARLY" ||
+                    Boolean(plan.badge_text);
+                  const hasDiscount = Number(plan.compare_at_vnd || 0) > Number(plan.price_vnd || 0);
+                  return (
+                    <div
+                      key={plan.code}
+                      style={{
+                        backgroundColor: T.bgElevated,
+                        border: isRecommended ? `1.5px solid ${T.accent}` : `1px solid ${T.borderSubtle}`,
+                        borderRadius: "14px",
+                        padding: "1rem",
+                        display: "flex",
+                        flexDirection: "column",
+                        justifyContent: "space-between",
+                        gap: "0.75rem",
+                      }}
+                    >
+                      <div>
+                        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.35rem", marginBottom: "0.35rem", minHeight: "22px" }}>
+                          <span style={{ fontSize: "0.9rem", fontWeight: 800, color: T.textHeading }}>
+                            {plan.name}
+                          </span>
+                          {plan.badge_text && (
+                            <Badge tone="accent" isLight={isLight}>
+                              {plan.badge_text}
+                            </Badge>
+                          )}
+                        </div>
+                        <div style={{ display: "flex", alignItems: "baseline", gap: "0.35rem", flexWrap: "wrap" }}>
+                          <span style={{ fontSize: "1.35rem", fontWeight: 900, color: T.accent }}>
+                            {formatVnd(plan.price_vnd)}
+                          </span>
+                          <span style={{ fontSize: "0.78rem", color: T.textMuted }}>
+                            {getCycleLabel(plan.billing_cycle)}
+                          </span>
+                        </div>
+                        {hasDiscount && (
+                          <div style={{ fontSize: "0.76rem", color: T.textMuted, textDecoration: "line-through", marginTop: "0.1rem" }}>
+                            {formatVnd(plan.compare_at_vnd)}
+                          </div>
+                        )}
+                      </div>
+
+                      {displayFlags.enableAutoPayment ? (
+                        <Button
+                          variant={isRecommended ? "primary" : "secondary"}
+                          isLight={isLight}
+                          disabled={checkoutBusyPlan === plan.code}
+                          onClick={() => handleStartVietQrCheckout(plan)}
+                        >
+                          {checkoutBusyPlan === plan.code ? "Đang tạo QR..." : "Thanh toán VietQR"}
+                        </Button>
+                      ) : (
+                        <a
+                          href={SITE_OWNER.zaloHref}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          style={{
+                            display: "inline-flex",
+                            alignItems: "center",
+                            justifyContent: "center",
+                            minHeight: "38px",
+                            padding: "0.45rem 0.75rem",
+                            borderRadius: "10px",
+                            backgroundColor: isRecommended ? T.btnPrimary || T.accent : T.card,
+                            border: isRecommended ? "none" : `1px solid ${T.border}`,
+                            color: isRecommended ? T.textOnAccent || "#ffffff" : T.textHeading,
+                            fontWeight: 700,
+                            fontSize: "0.82rem",
+                            textDecoration: "none",
+                          }}
+                        >
+                          Đăng ký qua Zalo
+                        </a>
+                      )}
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+
+          {/* ACTIVATION GRID: ALWAYS KEEP VIP KEY REDEMPTION + ZALO ADMIN */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(290px, 1fr))", gap: "1rem" }}>
             {/* OPTION 1: VIP KEY REDEMPTION */}
             <div

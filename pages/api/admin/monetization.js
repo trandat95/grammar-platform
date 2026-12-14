@@ -3,6 +3,10 @@ import { verifyAdminWithGuard } from "../../../lib/admin/admin-guard";
 import { FUNNEL_STAGES } from "../../../lib/monetization/behavioral-engine";
 import { computeAbSignificance } from "../../../lib/monetization/paywall-ab-engine";
 import { invalidateMonetizationCatalogCache } from "../monetization/overview";
+import {
+  getMonetizationDisplayFlags,
+  invalidateMonetizationFlagsCache,
+} from "../../../lib/monetization/display-flags";
 import { attachCorrelationId, sendSafeServerError } from "../../../lib/api/security-guard";
 
 /**
@@ -30,6 +34,7 @@ export default async function handler(req, res) {
         { data: profiles },
         { data: sepayGateway },
         { data: sepaySecret },
+        displayFlags,
       ] = await Promise.all([
         serverClient.from("subscription_plans").select("*").order("sort_order", { ascending: true }),
         serverClient.from("user_subscriptions").select("*, plan:subscription_plans(code, billing_cycle, price_vnd)"),
@@ -42,6 +47,7 @@ export default async function handler(req, res) {
         serverClient.from("profiles").select("id, role"),
         serverClient.from("payment_gateway_configs").select("*").eq("provider", "sepay").maybeSingle(),
         serverClient.from("payment_gateway_secrets").select("provider, webhook_api_key, updated_at").eq("provider", "sepay").maybeSingle(),
+        getMonetizationDisplayFlags(serverClient, { bypassCache: true }),
       ]);
 
       const succeededTxs = (txs || []).filter((t) => t.status === "succeeded");
@@ -122,6 +128,10 @@ export default async function handler(req, res) {
         plans: plans || [],
         coupons: coupons || [],
         paywallConfigs: paywallConfigs || [],
+        displayFlags: {
+          showPricingBanner: Boolean(displayFlags?.showPricingBanner),
+          enableAutoPayment: Boolean(displayFlags?.enableAutoPayment),
+        },
         sepayConfig: {
           bank_code: sepayGateway?.bank_code || "MBBank",
           account_number: sepayGateway?.account_number || "",
@@ -159,9 +169,41 @@ export default async function handler(req, res) {
       min_amount_vnd,
       max_uses,
       expires_in_days,
+      show_pricing_banner,
+      enable_auto_payment,
     } = req.body || {};
 
     try {
+      if (action === "update_display_flags") {
+        const currentFlags = await getMonetizationDisplayFlags(serverClient, { bypassCache: true });
+        const nextShowBanner =
+          typeof show_pricing_banner === "boolean" ? show_pricing_banner : currentFlags.showPricingBanner;
+        const nextAutoPayment =
+          typeof enable_auto_payment === "boolean" ? enable_auto_payment : currentFlags.enableAutoPayment;
+
+        const { data: updatedPolicy, error } = await serverClient
+          .from("system_policies")
+          .update({
+            show_pricing_banner: nextShowBanner,
+            enable_auto_payment: nextAutoPayment,
+            updated_at: new Date().toISOString(),
+          })
+          .eq("key", "default")
+          .select("show_pricing_banner, enable_auto_payment")
+          .maybeSingle();
+
+        if (error) throw error;
+        invalidateMonetizationFlagsCache();
+        invalidateMonetizationCatalogCache();
+        return res.status(200).json({
+          success: true,
+          displayFlags: {
+            showPricingBanner: Boolean(updatedPolicy?.show_pricing_banner ?? nextShowBanner),
+            enableAutoPayment: Boolean(updatedPolicy?.enable_auto_payment ?? nextAutoPayment),
+          },
+        });
+      }
+
       if (action === "update_plan_price" && plan_code) {
         const updatePayload = { updated_at: new Date().toISOString() };
         if (price_vnd !== undefined && price_vnd !== null && !Number.isNaN(Number(price_vnd))) {

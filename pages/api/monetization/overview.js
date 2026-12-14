@@ -1,12 +1,16 @@
 import { getAdminClient } from "../../../lib/supabase/server";
 import { verifyServerSession } from "../../../lib/supabase/middleware";
 import { resolveUserEntitlement } from "../../../lib/monetization/entitlement-engine";
+import {
+  getMonetizationDisplayFlags,
+  invalidateMonetizationFlagsCache,
+} from "../../../lib/monetization/display-flags";
 import { attachCorrelationId, checkApiRateLimit, sendSafeServerError } from "../../../lib/api/security-guard";
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
 export function invalidateMonetizationCatalogCache() {
-  // No-op in Zero-Pricing VIP Key mode
+  invalidateMonetizationFlagsCache();
 }
 
 /**
@@ -38,10 +42,22 @@ export default async function handler(req, res) {
     const requestedUserId = authUser?.id || null;
     res.setHeader("Cache-Control", "no-store, max-age=0, must-revalidate");
 
+    const displayFlags = await getMonetizationDisplayFlags(serverClient);
+    let activePlans = [];
+    if (displayFlags.showPricingBanner || displayFlags.enableAutoPayment) {
+      const { data: planRows } = await serverClient
+        .from("subscription_plans")
+        .select("id, code, name, billing_cycle, price_vnd, compare_at_vnd, trial_days, badge_text, features, sort_order, is_active")
+        .eq("is_active", true)
+        .order("sort_order", { ascending: true });
+      activePlans = planRows || [];
+    }
+
     if (!requestedUserId || !UUID_REGEX.test(requestedUserId)) {
       return res.status(200).json({
         success: true,
         guestMode: true,
+        displayFlags,
         entitlement: {
           effectiveRole: "FREE",
           hasVipAccess: false,
@@ -49,7 +65,7 @@ export default async function handler(req, res) {
           subscription: null,
           features: {},
         },
-        plans: [],
+        plans: activePlans,
         transactions: [],
       });
     }
@@ -82,6 +98,7 @@ export default async function handler(req, res) {
     return res.status(200).json({
       success: true,
       guestMode: false,
+      displayFlags,
       entitlement: {
         ...entitlement,
         effectiveRole,
@@ -90,7 +107,7 @@ export default async function handler(req, res) {
         isTrialVip,
         vipExpiresAt: profileRow?.vip_expires_at || entitlement?.subscription?.current_period_end || null,
       },
-      plans: [],
+      plans: activePlans,
       transactions: [],
     });
   } catch (err) {
