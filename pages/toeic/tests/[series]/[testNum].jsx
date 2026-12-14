@@ -73,6 +73,8 @@ export default function TestSimulationPage() {
   }, []);
 
   const normalizedMode = String(mode || 'full').toLowerCase();
+  const defaultPartForMode =
+    normalizedMode === 'part6' ? 6 : normalizedMode === 'part7' ? 7 : 5;
   const examDurationMinutes =
     normalizedMode === 'part5' ? 15 : normalizedMode === 'part6' ? 10 : normalizedMode === 'part7' ? 50 : 75;
   const questionRangeLabel =
@@ -172,6 +174,11 @@ export default function TestSimulationPage() {
             setActiveQuestionId(restoredActiveId);
           } else if (data.questions?.length > 0) {
             setActiveQuestionId(data.questions[0].id);
+            const firstAvailablePart =
+              data.questions.some((q) => q.part === defaultPartForMode)
+                ? defaultPartForMode
+                : data.questions[0].part || 5;
+            setActivePart(firstAvailablePart);
           }
         } else if (data.isVipRequired || data.error === 'VIP_UPGRADE_REQUIRED') {
           setIsVipLocked(true);
@@ -241,6 +248,36 @@ export default function TestSimulationPage() {
     [part5Questions, part6Questions, part7Questions]
   );
 
+  // Guard: never stay stuck on an empty part (e.g. Part 5 (0) when practicing Part 6 or Part 7)
+  useEffect(() => {
+    if (readingQuestions.length === 0) return;
+    const partHasQuestions =
+      (activePart === 5 && part5Questions.length > 0) ||
+      (activePart === 6 && part6Questions.length > 0) ||
+      (activePart === 7 && part7Questions.length > 0) ||
+      activePart === 'all';
+    if (!partHasQuestions) {
+      const nextPart =
+        part5Questions.length > 0
+          ? 5
+          : part6Questions.length > 0
+          ? 6
+          : part7Questions.length > 0
+          ? 7
+          : 'all';
+      setActivePart(nextPart);
+      const firstQ =
+        nextPart === 5
+          ? part5Questions[0]
+          : nextPart === 6
+          ? part6Questions[0]
+          : nextPart === 7
+          ? part7Questions[0]
+          : readingQuestions[0];
+      if (firstQ) setActiveQuestionId(firstQ.id);
+    }
+  }, [activePart, part5Questions, part6Questions, part7Questions, readingQuestions]);
+
   // Countdown Timer & Per-Question Telemetry Timing for Mock Exam Mode (75 mins = 4500s)
   useEffect(() => {
     if (examSessionMode !== 'exam' || examSubmitted || isLoading || isVipLocked || errorMsg) return;
@@ -300,8 +337,28 @@ export default function TestSimulationPage() {
     setExamTimeLeftSec(examDurationMinutes * 60);
     setExamElapsedSec(0);
     setShowUnansweredDrawer(false);
-    setActivePart(5);
-    if (part5Questions[0]) setActiveQuestionId(part5Questions[0].id);
+    const initialPart =
+      defaultPartForMode === 6 && part6Questions.length > 0
+        ? 6
+        : defaultPartForMode === 7 && part7Questions.length > 0
+        ? 7
+        : part5Questions.length > 0
+        ? 5
+        : part6Questions.length > 0
+        ? 6
+        : part7Questions.length > 0
+        ? 7
+        : 'all';
+    setActivePart(initialPart);
+    const firstInitialQ =
+      initialPart === 5
+        ? part5Questions[0]
+        : initialPart === 6
+        ? part6Questions[0]
+        : initialPart === 7
+        ? part7Questions[0]
+        : readingQuestions[0];
+    if (firstInitialQ) setActiveQuestionId(firstInitialQ.id);
   };
 
   const finalizeExamSubmission = async () => {
@@ -679,25 +736,30 @@ export default function TestSimulationPage() {
                   </span>
 
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.3rem', flexWrap: 'wrap' }}>
-                    {[
-                      { key: 5, label: `Part 5 (${part5Questions.length})`, first: part5Questions[0] },
-                      { key: 6, label: `Part 6 (${part6Questions.length})`, first: part6Questions[0] },
-                      { key: 7, label: `Part 7 (${part7Questions.length})`, first: part7Questions[0] },
-                      { key: 'all', label: 'Toàn Đề', first: null },
-                    ].map((pt) => (
-                      <button
-                        key={String(pt.key)}
-                        type="button"
-                        onClick={() => {
-                          setActivePart(pt.key);
-                          if (pt.first) setActiveQuestionId(pt.first.id);
-                        }}
-                        className={`toeic-target-chip ${activePart === pt.key ? 'active' : ''}`}
-                        style={{ fontSize: '0.74rem', padding: '0.26rem 0.6rem', minHeight: '30px', whiteSpace: 'nowrap' }}
-                      >
-                        {pt.label}
-                      </button>
-                    ))}
+                    {(() => {
+                      const availablePartTabs = [
+                        { key: 5, count: part5Questions.length, label: `Part 5 (${part5Questions.length})`, first: part5Questions[0] },
+                        { key: 6, count: part6Questions.length, label: `Part 6 (${part6Questions.length})`, first: part6Questions[0] },
+                        { key: 7, count: part7Questions.length, label: `Part 7 (${part7Questions.length})`, first: part7Questions[0] },
+                      ].filter((pt) => pt.count > 0);
+                      if (availablePartTabs.length > 1) {
+                        availablePartTabs.push({ key: 'all', count: readingQuestions.length, label: 'Toàn Đề', first: readingQuestions[0] });
+                      }
+                      return availablePartTabs.map((pt) => (
+                        <button
+                          key={String(pt.key)}
+                          type="button"
+                          onClick={() => {
+                            setActivePart(pt.key);
+                            if (pt.first) setActiveQuestionId(pt.first.id);
+                          }}
+                          className={`toeic-target-chip ${activePart === pt.key ? 'active' : ''}`}
+                          style={{ fontSize: '0.74rem', padding: '0.26rem 0.6rem', minHeight: '30px', whiteSpace: 'nowrap' }}
+                        >
+                          {pt.label}
+                        </button>
+                      ));
+                    })()}
                   </div>
 
                   {examSessionMode === 'exam' && (
@@ -834,7 +896,7 @@ export default function TestSimulationPage() {
                     { label: 'Part 5 (Điền câu)', stat: examSummary.p5, part: 5 },
                     { label: 'Part 6 (Điền đoạn văn)', stat: examSummary.p6, part: 6 },
                     { label: 'Part 7 (Đọc hiểu)', stat: examSummary.p7, part: 7 },
-                  ].map(item => (
+                  ].filter(item => item.stat.total > 0).map(item => (
                     <button
                       key={item.part}
                       type="button"
