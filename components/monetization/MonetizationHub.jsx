@@ -410,7 +410,7 @@ export default function MonetizationHub({
                   <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.86rem", color: T.textPrimary }}>
                     <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.5rem" }}>
                       <strong style={{ fontSize: "0.98rem", color: T.textHeading }}>
-                        Gói: {sepayOrder.plan?.name || sepayOrder.plan?.code}
+                        Gói: {sepayOrder.plan?.name_vi || sepayOrder.plan?.name || sepayOrder.plan?.code}
                       </strong>
                       <Button size="sm" variant="secondary" isLight={isLight} onClick={() => setSepayOrder(null)}>
                         Đóng QR
@@ -469,8 +469,8 @@ export default function MonetizationHub({
               <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(195px, 1fr))", gap: "0.85rem" }}>
                 {plans.map((plan) => {
                   const isRecommended =
-                    String(plan.code || "").toUpperCase() === "VIP_YEARLY" ||
-                    Boolean(plan.badge_text);
+                    Boolean(plan.is_recommended) ||
+                    String(plan.code || "").toUpperCase() === "VIP_YEARLY";
                   const hasDiscount = Number(plan.compare_at_vnd || 0) > Number(plan.price_vnd || 0);
                   return (
                     <div
@@ -487,9 +487,9 @@ export default function MonetizationHub({
                       }}
                     >
                       <div>
-                        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.35rem", marginBottom: "0.35rem", minHeight: "22px" }}>
+                        <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", gap: "0.35rem", marginBottom: "0.35rem", minHeight: "22px", flexWrap: "wrap" }}>
                           <span style={{ fontSize: "0.9rem", fontWeight: 800, color: T.textHeading }}>
-                            {plan.name}
+                            {plan.name_vi || plan.name || plan.code}
                           </span>
                           {plan.badge_text && (
                             <Badge tone="accent" isLight={isLight}>

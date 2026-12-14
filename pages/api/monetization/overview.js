@@ -47,10 +47,13 @@ export default async function handler(req, res) {
     if (displayFlags.showPricingBanner || displayFlags.enableAutoPayment) {
       const { data: planRows } = await serverClient
         .from("subscription_plans")
-        .select("id, code, name, billing_cycle, price_vnd, compare_at_vnd, trial_days, badge_text, features, sort_order, is_active")
+        .select("id, code, name_vi, billing_cycle, price_vnd, compare_at_vnd, trial_days, badge_text, is_recommended, sort_order, is_active")
         .eq("is_active", true)
         .order("sort_order", { ascending: true });
-      activePlans = planRows || [];
+      activePlans = (planRows || []).map((p) => ({
+        ...p,
+        name: p.name_vi || p.code,
+      }));
     }
 
     if (!requestedUserId || !UUID_REGEX.test(requestedUserId)) {
