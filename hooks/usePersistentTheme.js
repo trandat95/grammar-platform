@@ -29,6 +29,7 @@ export default function usePersistentTheme(defaultLight = true) {
     const mode = resolveInitialThemeMode(defaultLight);
     setIsLight(mode === "light");
     document.documentElement.setAttribute("data-theme", mode);
+    document.documentElement.style.backgroundColor = mode === "dark" ? "#090d16" : "#f3f6fb";
   }, [defaultLight]);
 
   useEffect(() => {
@@ -50,6 +51,7 @@ export default function usePersistentTheme(defaultLight = true) {
       try {
         window.localStorage.setItem(STORAGE_KEY, mode);
         document.documentElement.setAttribute("data-theme", mode);
+        document.documentElement.style.backgroundColor = mode === "dark" ? "#090d16" : "#f3f6fb";
       } catch {}
       return next;
     });

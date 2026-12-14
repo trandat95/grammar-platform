@@ -1,6 +1,7 @@
 import Head from "next/head";
 import dynamic from "next/dynamic";
 import { useState, useEffect, useMemo, useRef } from "react";
+import usePersistentTheme from "../hooks/usePersistentTheme";
 import previewIndex from "../data/ui/preview_index.json";
 import quizTopicsMeta from "../data/ui/quiz_topics_meta.json";
 
@@ -289,7 +290,7 @@ export default function Home() {
   }, []);
 
   // --- Theme State (Dark vs Light / White Mode + OS MatchMedia Fallback) ---
-  const [themeMode, setThemeMode] = useState("dark");
+  const { isLight, toggleTheme } = usePersistentTheme(true);
   const [returnToPracticeHref, setReturnToPracticeHref] = useState("");
 
   useEffect(() => {
@@ -369,39 +370,6 @@ export default function Home() {
   const navigateToView = (nextView) => {
     setCurrentView(nextView);
   };
-
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem("grammar_theme");
-      if (saved === "light" || saved === "dark") {
-        setThemeMode(saved);
-        document.documentElement.setAttribute("data-theme", saved);
-      } else if (typeof window !== "undefined" && window.matchMedia) {
-        const osTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
-        setThemeMode(osTheme);
-        document.documentElement.setAttribute("data-theme", osTheme);
-      }
-    } catch (e) {}
-  }, []);
-
-  const toggleTheme = () => {
-    setThemeMode((prev) => {
-      const next = prev === "dark" ? "light" : "dark";
-      try {
-        localStorage.setItem("grammar_theme", next);
-        document.documentElement.setAttribute("data-theme", next);
-      } catch (e) {}
-      return next;
-    });
-  };
-
-  const isLight = themeMode === "light";
-
-  useEffect(() => {
-    try {
-      document.documentElement.setAttribute("data-theme", isLight ? "light" : "dark");
-    } catch (e) {}
-  }, [isLight]);
 
   const T = useMemo(() => {
     return getThemeTokens(isLight);

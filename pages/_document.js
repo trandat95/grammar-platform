@@ -16,6 +16,21 @@ export default function Document() {
         />
       </Head>
       <body>
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `
+              (function() {
+                try {
+                  var saved = localStorage.getItem('grammar_theme');
+                  var isDark = saved ? saved === 'dark' : false;
+                  var mode = isDark ? 'dark' : 'light';
+                  document.documentElement.setAttribute('data-theme', mode);
+                  document.documentElement.style.backgroundColor = isDark ? '#090d16' : '#f3f6fb';
+                } catch (e) {}
+              })();
+            `,
+          }}
+        />
         <Main />
         <NextScript />
       </body>

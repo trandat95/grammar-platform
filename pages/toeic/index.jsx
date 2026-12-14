@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
 import Link from 'next/link';
+import { useRouter } from 'next/router';
 import AppShell2026 from '../../components/ui-2026/AppShell2026';
 import { KitIcon } from '../../components/ui-2026/KitIcon';
 import { SectionCardWatermark } from '../../components/ui-2026/EditorialArtwork';
@@ -15,6 +16,7 @@ import useToeicEntitlement from '../../hooks/useToeicEntitlement';
 import ToeicSmartPaywallModal from '../../components/toeic/premium/ToeicSmartPaywallModal';
 
 export default function ToeicHubPage() {
+  const router = useRouter();
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement();
   const isVip = entitlement.isVip;
@@ -71,14 +73,12 @@ export default function ToeicHubPage() {
 
   const handleSelectView = (v) => {
     if (v === 'toeic') {
-      if (typeof window !== 'undefined' && window.location.pathname !== '/toeic') {
-        window.location.href = '/toeic';
+      if (router.pathname !== '/toeic') {
+        router.push('/toeic');
       }
       return;
     }
-    if (typeof window !== 'undefined') {
-      window.location.href = v === 'dashboard' ? '/' : `/?view=${v}`;
-    }
+    router.push(v === 'dashboard' ? '/' : `/?view=${v}`);
   };
 
   const featureCards = [

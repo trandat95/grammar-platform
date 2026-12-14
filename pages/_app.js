@@ -48,22 +48,6 @@ export default function MyApp({ Component, pageProps }) {
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <link rel="manifest" href="/manifest.json" />
         <link rel="preconnect" href="https://bhlhmhvzqcwqenlhioxr.supabase.co" crossOrigin="anonymous" />
-        {/* Anti-Flicker theme script */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              (function() {
-                try {
-                  var saved = localStorage.getItem('grammar_theme');
-                  var prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-                  var isLight = saved ? saved === 'light' : prefersLight;
-                  document.documentElement.setAttribute('data-theme', isLight ? 'light' : 'dark');
-                  document.documentElement.style.backgroundColor = isLight ? '#f3f6fb' : '#090d16';
-                } catch (e) {}
-              })();
-            `,
-          }}
-        />
       </Head>
       <InAppHandoffBanner />
       <Component {...pageProps} />
