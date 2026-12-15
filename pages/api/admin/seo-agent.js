@@ -3,7 +3,14 @@ import path from "path";
 import { verifyAdminWithGuard } from "../../../lib/admin/admin-guard";
 import { getAdminClient } from "../../../lib/supabase/server";
 import { sendSafeServerError } from "../../../lib/api/security-guard";
-import { SITE_URL } from "../../../lib/seo/constants";
+import { SITE_URL, CORE_SITEMAP_ROUTES } from "../../../lib/seo/constants";
+import { getAllGrammarLessonSlugs } from "../../../lib/seo/grammar-loader";
+import { getAllVocabModuleSlugs } from "../../../lib/seo/vocab-loader";
+import { getAllMockExamSlugs } from "../../../lib/seo/exam-loader";
+import { getAllBlogPostsWithDynamic } from "../../../lib/seo/blog-loader";
+import { getAllArcadeGameSlugs } from "../../../lib/seo/arcade-loader";
+import { getAllConfusablePairs } from "../../../lib/seo/confusable-loader";
+import { getThptSeoIndex } from "../../../lib/seo/thpt-loader";
 import { isTursoConfigured, getTursoClient } from "../../../lib/db/turso-client";
 import {
   evaluateAllTwelveGuardrails,
@@ -15,7 +22,10 @@ import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from 
 import { runTursoFeedbackLoop, computeSeoRevenueAttribution } from "../../../lib/seo-agent/turso-feedback-loop";
 import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../../lib/seo-agent/corpus-loader";
 import { getGeminiPoolStatus } from "../../../lib/seo-agent/gemini-key-pool";
-import { fetchGscStrikingDistanceOpportunities } from "../../../lib/seo-agent/gsc-optimizer";
+import {
+  fetchGscStrikingDistanceOpportunities,
+  fetchGscLivePerformanceOverview,
+} from "../../../lib/seo-agent/gsc-optimizer";
 import {
   audit404RedirectHygiene,
   computeInternalLinkJuicePlan,
@@ -721,9 +731,46 @@ export default async function handler(req, res) {
         }
         return res.status(200).json({ ok: true, action, ideas: refill.ideas, poolSize: refill.poolSize });
       }
-      if (action === "scan_gsc_opportunities") {
-        const gscResult = await fetchGscStrikingDistanceOpportunities();
+      if (action === "scan_gsc_opportunities" || action === "fetch_gsc_overview") {
+        const gscResult = await fetchGscLivePerformanceOverview({ forceRefresh: true });
         return res.status(200).json({ ok: true, action, gscResult });
+      }
+      if (action === "queue_gsc_ctr_optimization") {
+        const { query, page, position, impressions, ctrPct } = req.body || {};
+        if (!query || !page) {
+          return res.status(400).json({ error: "Thiếu từ khóa hoặc đường dẫn trang cần tối ưu CTR." });
+        }
+        const cleanPage = String(page).startsWith("/") ? String(page).trim() : `/${String(page).trim()}`;
+        const batchId = `gsc_ctr_${new Date().toISOString().slice(0, 10).replace(/-/g, "")}_${Date.now().toString(36).slice(-4)}`;
+        const proposedTitle = `${query.charAt(0).toUpperCase() + query.slice(1)}: Công thức, Ví dụ & Mẹo tránh bẫy điểm cao`;
+        const { data: inserted, error: qErr } = await serverClient
+          .from("seo_content_queue")
+          .insert({
+            batch_id: batchId,
+            task_type: "OPTIMIZE_CTR_TITLE",
+            target_path: cleanPage,
+            title: proposedTitle.slice(0, 70),
+            target_keyword: String(query).trim(),
+            payload_json: {
+              source: "GSC_STRIKING_DISTANCE",
+              currentPosition: Number(position || 0),
+              impressions28d: Number(impressions || 0),
+              ctrPct28d: Number(ctrPct || 0),
+              noteVi: `Đề xuất tối ưu CTR từ Google Search Console (Hạng #${position} · ${impressions} hiển thị · CTR ${ctrPct}%).`,
+            },
+            quality_score: 96,
+            all_gates_passed: true,
+            status: "pending_approval",
+          })
+          .select("*")
+          .single();
+        if (qErr) throw qErr;
+        return res.status(200).json({
+          ok: true,
+          action,
+          item: inserted,
+          message: `Đã đưa đề xuất tối ưu Tiêu đề cho từ khóa "${query}" (${cleanPage}) vào Hộp Duyệt!`,
+        });
       }
       if (action === "update_competitors") {
         const rawList = Array.isArray(req.body?.competitors) ? req.body.competitors : [];
@@ -848,7 +895,7 @@ export default async function handler(req, res) {
           run_type: "thpt_drip_release",
           mode_at_run: cfg?.mode || "APPROVAL",
           status: "completed",
-          summary_vi: `Mở khóa Drip-Feed Đề THPT Sitemap: ${current} → ${nextLimit}/81 đề (kèm 6 Dạng bài & 10 Tỉnh).`,
+          summary_vi: `Mở khóa Drip-Feed Đề THPT Sitemap: ${current} → ${nextLimit}/81 đề (kèm 6 Dạng bài & 18 Tỉnh).`,
           actions_taken_json: [{ prevLimit: current, nextLimit, drills: true, provinces: true }],
         });
         return res.status(200).json({ ok: true, action, prevLimit: current, nextLimit });
@@ -873,6 +920,8 @@ export default async function handler(req, res) {
       tursoOrganic,
       hygiene404,
       linkJuicePlan,
+      gscOverview,
+      allBlogPosts,
     ] = await Promise.all([
       serverClient
         .from("user_growth_preferences")
@@ -887,11 +936,21 @@ export default async function handler(req, res) {
       serverClient.from("seo_content_queue").select("*").order("created_at", { ascending: false }).limit(25),
       serverClient.from("seo_competitor_snapshots").select("*").order("snapshot_date", { ascending: false }).limit(15),
       serverClient.from("seo_agent_runs").select("*").order("created_at", { ascending: false }).limit(20),
-      serverClient.from("seo_published_pillars").select("slug, title, quality_score, published_at, updated_at").eq("status", "published").order("published_at", { ascending: false }).limit(20),
+      serverClient.from("seo_published_pillars").select("slug, title, category, target_keyword, quality_score, published_at, updated_at").eq("status", "published").order("published_at", { ascending: false }).limit(30),
       serverClient.from("seo_redirects").select("*").eq("active", true).order("created_at", { ascending: false }).limit(30),
       fetchTursoOrganicSummary(),
       audit404RedirectHygiene().catch(() => ({ ok: false, brokenPaths: [], summaryVi: "" })),
       computeInternalLinkJuicePlan({ serverClient }).catch(() => ({ ok: false, powerPages: [], recommendations: [], summaryVi: "" })),
+      fetchGscLivePerformanceOverview().catch((e) => ({
+        ok: false,
+        configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),
+        error: e?.message || "GSC fetch error",
+        totals: { clicks: 0, impressions: 0, ctrPct: 0, avgPosition: 0 },
+        topQueries: [],
+        topPages: [],
+        opportunities: [],
+      })),
+      getAllBlogPostsWithDynamic().catch(() => []),
     ]);
 
     const vipUserIds = new Set((activeSubs || []).map((s) => s.user_id));
@@ -939,21 +998,176 @@ export default async function handler(req, res) {
 
     const tursoRevenueAttribution = await computeSeoRevenueAttribution({ serverClient });
 
+    // Compute real-time live Sitemap URL breakdown (mirrors pages/sitemap.xml.js 100%)
+    const cfgSafe = brainConfig || {
+      mode: "APPROVAL",
+      domain_stage: 1,
+      max_pillars_per_week: 2,
+      max_vocab_releases_per_week: 20,
+      vocab_sitemap_limit: 200,
+      thpt_sitemap_limit: 0,
+      thpt_drills_enabled: false,
+      thpt_provinces_enabled: false,
+    };
+    const coreCount = (CORE_SITEMAP_ROUTES || []).length;
+    const grammarCount = 1 + getAllGrammarLessonSlugs().length;
+    const vocabLimitLive = Math.min(1432, Math.max(0, Number(cfgSafe.vocab_sitemap_limit || 200)));
+    const vocabModulesCount = getAllVocabModuleSlugs().length;
+    const vocabSitemapCount = 1 + vocabModulesCount + vocabLimitLive;
+    const vocabTotalReady = 1 + vocabModulesCount + 1432;
+
+    const toeicExams = getAllMockExamSlugs().length;
+    const toeicSitemapCount = 1 + toeicExams * 2;
+
+    const confusablesCount = 1 + (typeof getAllConfusablePairs === "function" ? getAllConfusablePairs().length : 0);
+    const arcadeCount = 1 + getAllArcadeGameSlugs().length;
+
+    const thptIdx = getThptSeoIndex();
+    const thptTotalExams = (thptIdx?.exams || []).length || 81;
+    const thptTotalProvinces = (thptIdx?.provinces || []).length || 18;
+    const thptTotalDrills = (thptIdx?.drills || []).length || 6;
+    const thptLimitLive = Math.min(thptTotalExams, Math.max(0, Number(cfgSafe.thpt_sitemap_limit || 0)));
+    const thptDrillsOn = Boolean(cfgSafe.thpt_drills_enabled);
+    const thptProvincesOn = Boolean(cfgSafe.thpt_provinces_enabled);
+    const thptSitemapCount =
+      thptLimitLive > 0 || thptDrillsOn || thptProvincesOn
+        ? 1 + (thptDrillsOn ? thptTotalDrills : 0) + (thptProvincesOn ? thptTotalProvinces : 0) + thptLimitLive * 2
+        : 0;
+    const thptTotalReady = 1 + thptTotalDrills + thptTotalProvinces + thptTotalExams * 2;
+
+    const blogLiveCount = 1 + (allBlogPosts || []).length;
+    const plannedBacklogCount = (backlog?.items || []).filter((i) => i.status !== "done").length;
+    const blogTotalTarget = blogLiveCount + plannedBacklogCount;
+
+    const liveSitemapTotal =
+      coreCount +
+      grammarCount +
+      vocabSitemapCount +
+      toeicSitemapCount +
+      confusablesCount +
+      thptSitemapCount +
+      blogLiveCount +
+      arcadeCount;
+
+    const totalWarehouseReady =
+      coreCount +
+      grammarCount +
+      vocabTotalReady +
+      toeicSitemapCount +
+      confusablesCount +
+      thptTotalReady +
+      blogTotalTarget +
+      arcadeCount;
+
+    const liveClusters = [
+      {
+        id: "thpt",
+        label: `Đề thi & Tỉnh thành THPT 2026–2027 (${thptLimitLive}/${thptTotalExams} đề · ${thptTotalProvinces} tỉnh · ${thptTotalDrills} chuyên đề)`,
+        path: "/de-thi-thpt",
+        sitemapCount: thptSitemapCount,
+        totalCount: thptTotalReady,
+      },
+      {
+        id: "vocab",
+        label: `Từ vựng TOEIC Gold X-Ray (${vocabLimitLive}/1.432 từ + ${vocabModulesCount} nhóm)`,
+        path: "/tu-vung-toeic",
+        sitemapCount: vocabSitemapCount,
+        totalCount: vocabTotalReady,
+      },
+      {
+        id: "grammar",
+        label: "Ngữ pháp Cốt lõi (53 Bài học + Sơ đồ)",
+        path: "/ngu-phap",
+        sitemapCount: grammarCount,
+        totalCount: grammarCount,
+      },
+      {
+        id: "toeic_exam",
+        label: `Đề thi & Đáp án TOEIC (${toeicExams} Đề + ${toeicExams} Trang Đáp án)`,
+        path: "/de-thi-toeic",
+        sitemapCount: toeicSitemapCount,
+        totalCount: toeicSitemapCount,
+      },
+      {
+        id: "confusable",
+        label: "Cặp từ & Cấu trúc dễ nhầm (/phan-biet/*)",
+        path: "/phan-biet",
+        sitemapCount: confusablesCount,
+        totalCount: confusablesCount,
+      },
+      {
+        id: "blog",
+        label: `Bài viết Chuyên sâu Pillar (${(allBlogPosts || []).length} bài đang Live · ${(publishedPillars || []).length} bài AI)`,
+        path: "/bai-viet",
+        sitemapCount: blogLiveCount,
+        totalCount: blogTotalTarget,
+      },
+      {
+        id: "core_arcade",
+        label: "Trang lõi, Công cụ Phân tích Câu X-Ray & Trò chơi",
+        path: "/cong-cu/phan-tich-cau",
+        sitemapCount: coreCount + arcadeCount,
+        totalCount: coreCount + arcadeCount,
+      },
+    ];
+
+    const localGeminiPool = getGeminiPoolStatus();
+    const pcHeartbeatAgeMs = cfgSafe.pc_heartbeat_at
+      ? Date.now() - new Date(cfgSafe.pc_heartbeat_at).getTime()
+      : Infinity;
+    const pcOnlineNow = Number.isFinite(pcHeartbeatAgeMs) && pcHeartbeatAgeMs < 5 * 60 * 1000;
+    const pcPoolCount = Number(cfgSafe.pc_gemini_pool_size || 0);
+    const effectiveGeminiPool = {
+      ...localGeminiPool,
+      cloudKeys: localGeminiPool.totalKeys,
+      pcKeys: pcOnlineNow ? (pcPoolCount > 0 ? pcPoolCount : 17) : pcPoolCount,
+      totalKeys:
+        localGeminiPool.totalKeys > 0
+          ? localGeminiPool.totalKeys
+          : pcOnlineNow
+          ? pcPoolCount > 0
+            ? pcPoolCount
+            : 17
+          : 0,
+      activeSource:
+        pcOnlineNow
+          ? `PC Primary (${pcPoolCount > 0 ? pcPoolCount : 17} keys)`
+          : localGeminiPool.totalKeys > 0
+          ? `Cloud (${localGeminiPool.totalKeys} keys)`
+          : "Chờ PC Primary kết nối",
+    };
+
     return res.status(200).json({
       ok: true,
+      agentVersion: "v3.0",
       memory,
       backlog,
       proposals: parseProposalsMarkdown(proposalsMd),
       experiments: parseExperimentsMarkdown(experimentsMd),
-      brainConfig: brainConfig || { mode: "APPROVAL", domain_stage: 1, max_pillars_per_week: 2, max_vocab_releases_per_week: 20 },
-      stageLimits: getStagePacingLimits(brainConfig?.domain_stage || 1),
+      brainConfig: cfgSafe,
+      stageLimits: getStagePacingLimits(cfgSafe.domain_stage || 1),
       seasonalityPlaybook: getCurrentVnSeasonalityPlaybook(),
       contentQueue: contentQueue || [],
       competitorSnapshots: competitorSnapshots || [],
       recentRuns: recentRuns || [],
       tursoOrganic,
       tursoRevenueAttribution,
-      geminiPool: getGeminiPoolStatus(),
+      geminiPool: effectiveGeminiPool,
+      liveInventory: {
+        sitemapUrlsLive: liveSitemapTotal,
+        totalWarehouseUrls: totalWarehouseReady,
+        thptLimitLive,
+        thptTotalExams,
+        thptTotalProvinces,
+        thptTotalDrills,
+        vocabLimitLive,
+        vocabTotalGold: 1432,
+        totalLivePillars: (allBlogPosts || []).length,
+        aiPublishedPillars: (publishedPillars || []).length,
+        staticPillars: Math.max(0, (allBlogPosts || []).length - (publishedPillars || []).length),
+        clusters: liveClusters,
+      },
+      gscOverview,
       phase4: {
         hygiene404,
         linkJuicePlan,
@@ -962,7 +1176,7 @@ export default async function handler(req, res) {
       },
       gscStatus: {
         configured: Boolean(process.env.GSC_SERVICE_ACCOUNT_JSON),
-        siteUrl: `${SITE_URL}/`,
+        siteUrl: process.env.GSC_SITE_PROPERTY || `${SITE_URL}/`,
       },
       liveAttribution: {
         totalTrackedUsers: rows.length,

@@ -138,19 +138,60 @@ async function sbRest(endpoint, { method = "GET", body, prefer } = {}) {
   }
 }
 
+function getWeeklyNaturalPlan(vnNow) {
+  const startOfYear = new Date(Date.UTC(vnNow.getUTCFullYear(), 0, 1));
+  const weekNum = Math.ceil(((vnNow - startOfYear) / 86400000 + startOfYear.getUTCDay() + 1) / 7);
+  const seed = vnNow.getUTCFullYear() * 100 + weekNum;
+  const hash = (salt) => ((seed * 1103515245 + salt * 12345) >>> 0);
+  const weekdays = [1, 2, 3, 4, 5, 6]; // Mon..Sat
+  const d1 = weekdays[hash(1) % weekdays.length];
+  let d2 = weekdays[hash(2) % (weekdays.length - 1)];
+  if (d2 >= d1) d2 = d2 === 6 ? 1 : d2 + 1;
+  let dVocab = weekdays[hash(3) % weekdays.length];
+  if (dVocab === d1 || dVocab === d2) dVocab = weekdays[hash(4) % weekdays.length];
+  return {
+    pillarDays: [d1, d2],
+    pillarHour: 10 + (hash(5) % 8), // 10:00..17:59 VN
+    vocabDay: dVocab,
+    vocabHour: 11 + (hash(6) % 7),  // 11:00..17:59 VN
+    sundayHour: 10 + (hash(7) % 7), // 10:00..16:59 VN
+  };
+}
+
+function formatWeeklyNaturalSummaryVi(vnNow = new Date(Date.now() + 7 * 3600000)) {
+  const plan = getWeeklyNaturalPlan(vnNow);
+  const dayNames = ["Chủ Nhật", "Thứ 2", "Thứ 3", "Thứ 4", "Thứ 5", "Thứ 6", "Thứ 7"];
+  return `Viết bài AI: ${plan.pillarDays.map((d) => dayNames[d]).join(" & ")} (~${plan.pillarHour}h) · Mở từ vựng/đề THPT: ${dayNames[plan.vocabDay]} (~${plan.vocabHour}h) · Quét 404 & Báo cáo: Chủ Nhật (~${plan.sundayHour}h)`;
+}
+
 async function sendHeartbeat() {
   if (!SERVICE_KEY) return;
   try {
     const nowIso = new Date().toISOString();
-    await sbRest("seo_agent_config?id=eq.default", {
-      method: "PATCH",
-      body: {
-        pc_heartbeat_at: nowIso,
-        active_runner: "PC_PRIMARY",
-        ...(state.tunnelUrl ? { pc_tunnel_url: state.tunnelUrl } : {}),
-      },
-      prefer: "return=minimal",
-    });
+    const poolSize = Number(getGeminiPoolStatus().totalKeys || 0);
+    const scheduleVi = formatWeeklyNaturalSummaryVi();
+    const baseBody = {
+      pc_heartbeat_at: nowIso,
+      active_runner: "PC_PRIMARY",
+      ...(state.tunnelUrl ? { pc_tunnel_url: state.tunnelUrl } : {}),
+    };
+    try {
+      await sbRest("seo_agent_config?id=eq.default", {
+        method: "PATCH",
+        body: {
+          ...baseBody,
+          pc_gemini_pool_size: poolSize,
+          pc_schedule_summary: scheduleVi,
+        },
+        prefer: "return=minimal",
+      });
+    } catch {
+      await sbRest("seo_agent_config?id=eq.default", {
+        method: "PATCH",
+        body: baseBody,
+        prefer: "return=minimal",
+      });
+    }
     state.lastHeartbeatAt = nowIso;
   } catch (err) {
     addLog(`Heartbeat error: ${err.message}`, "WARN");
@@ -882,27 +923,6 @@ server.listen(PORT, "127.0.0.1", async () => {
   addLog(`PC Master SEO Daemon lắng nghe tại http://127.0.0.1:${PORT} · Gemini Key Pool: ${poolInfo.totalKeys} keys (${poolInfo.source})`);
   await sendHeartbeat();
   setInterval(sendHeartbeat, HEARTBEAT_INTERVAL_MS);
-
-  // Compute deterministic-per-week natural random schedule (different days & hours every week!)
-  function getWeeklyNaturalPlan(vnNow) {
-    const startOfYear = new Date(Date.UTC(vnNow.getUTCFullYear(), 0, 1));
-    const weekNum = Math.ceil(((vnNow - startOfYear) / 86400000 + startOfYear.getUTCDay() + 1) / 7);
-    const seed = vnNow.getUTCFullYear() * 100 + weekNum;
-    const hash = (salt) => ((seed * 1103515245 + salt * 12345) >>> 0);
-    const weekdays = [1, 2, 3, 4, 5, 6]; // Mon..Sat
-    const d1 = weekdays[hash(1) % weekdays.length];
-    let d2 = weekdays[(hash(2) % (weekdays.length - 1))];
-    if (d2 >= d1) d2 = d2 === 6 ? 1 : d2 + 1;
-    let dVocab = weekdays[hash(3) % weekdays.length];
-    if (dVocab === d1 || dVocab === d2) dVocab = weekdays[(hash(4) % weekdays.length)];
-    return {
-      pillarDays: [d1, d2],
-      pillarHour: 10 + (hash(5) % 8), // 10:00..17:59 VN
-      vocabDay: dVocab,
-      vocabHour: 11 + (hash(6) % 7),  // 11:00..17:59 VN
-      sundayHour: 10 + (hash(7) % 7), // 10:00..16:59 VN
-    };
-  }
 
   const initPlan = getWeeklyNaturalPlan(new Date(Date.now() + 7 * 3600000));
   const dayNames = ["CN", "T2", "T3", "T4", "T5", "T6", "T7"];
