@@ -11,7 +11,7 @@ import {
 
 const HUB_FAQS = [
   {
-    question: "Cấu trúc đề thi Tốt nghiệp THPT môn Tiếng Anh mới (GDPT 2026–2027) gồm mấy phần?",
+    question: "Cấu trúc đề thi Tốt nghiệp THPT môn Tiếng Anh mới 2027 gồm mấy phần?",
     answer:
       "Đề thi gồm 40 câu trắc nghiệm làm trong 50 phút (thang điểm 10.0), chia thành 6 phần: Đọc điền Quảng cáo (6 câu), Đọc điền Tờ rơi (6 câu), Sắp xếp Hội thoại/Đoạn văn (5 câu), Đọc điền Khuyết mệnh đề (5 câu), Đọc hiểu 8 câu và Đọc hiểu chuyên sâu 10 câu.",
   },
@@ -73,11 +73,11 @@ export default function DeThiThptHubPage({
   exams2025 = [],
 }) {
   const breadcrumbs = [{ name: "Đề thi thử TN THPT Tiếng Anh", path: "/de-thi-thpt" }];
-  const description = `Tuyển tập ${totalExams} đề thi thử Tốt nghiệp THPT môn Tiếng Anh chuẩn cấu trúc mới GDPT 2026–2027 (40 câu/50 phút): đề Sở GD 2026, 20 đề Độc quyền Song ngữ 2027, bảng đáp án và giải X-Ray 5 tầng.`;
+  const description = `Tuyển tập ${totalExams} đề thi thử Tốt nghiệp THPT môn Tiếng Anh chuẩn cấu trúc mới 2027 (40 câu/50 phút): đề Sở GD 2026, 20 đề Độc quyền Song ngữ 2027, bảng đáp án và giải X-Ray 5 tầng.`;
 
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: `Kho ${totalExams} Đề Thi Thử TN THPT Tiếng Anh Chuẩn Mới GDPT 2026–2027 Có Đáp Án`,
+      name: `Kho ${totalExams} Đề Thi Thử TN THPT Tiếng Anh Chuẩn Mới 2027 Có Đáp Án`,
       description,
       path: "/de-thi-thpt",
       educationalLevel: "Lớp 12 / Ôn thi Tốt nghiệp THPT",
@@ -97,7 +97,7 @@ export default function DeThiThptHubPage({
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.75rem" }}>
         <header style={cardStyle}>
-          <span style={pillStyle}>CHUẨN ĐỀ MINH HỌA GDPT 2026–2027 · 40 CÂU / 50 PHÚT</span>
+          <span style={pillStyle}>CHUẨN ĐỀ MINH HỌA Cấu trúc mới 2027 · 40 CÂU / 50 PHÚT</span>
           <h1 style={{ margin: "0.55rem 0 0.65rem", fontSize: "1.65rem", fontWeight: 900, color: "var(--ds-text-heading)", lineHeight: 1.3 }}>
             Kho {totalExams} Đề Thi Thử Tốt Nghiệp THPT Tiếng Anh 2026–2027 Có Đáp Án &amp; Giải Chi Tiết
           </h1>
@@ -117,7 +117,7 @@ export default function DeThiThptHubPage({
 
         {/* 6 New Question Type Guides */}
         <section style={cardStyle}>
-          <h2 style={h2Style}>Chuyên Đề 6 Dạng Bài Mới Trong Đề Thi THPT (GDPT 2026–2027)</h2>
+          <h2 style={h2Style}>Chuyên Đề 6 Dạng Bài Mới Trong Đề Thi THPT (Cấu trúc mới 2027)</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(275px, 1fr))", gap: "0.85rem" }}>
             {drills.map((d) => (
               <Link key={d.seoSlug} href={`/luyen-thi-thpt/${d.seoSlug}`} style={itemCardStyle}>

@@ -45,7 +45,7 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam, is
   ];
 
   const seoTitle = `Đáp Án ${shard.seoTitle.replace(/\s*\(Đáp Án.*?\)/i, "")}`.slice(0, 60);
-  const description = `Tra cứu nhanh bảng đáp án 40 câu ${shard.displayTitle} chuẩn GDPT 2026–2027 kèm phân tích X-Ray 8 câu phân loại khó nhất (mức điểm 8.0–9.5+).`;
+  const description = `Tra cứu nhanh bảng đáp án 40 câu ${shard.displayTitle} chuẩn cấu trúc mới 2027 kèm phân tích X-Ray 8 câu phân loại khó nhất (mức điểm 8.0–9.5+).`;
 
   const faqs = [
     {
