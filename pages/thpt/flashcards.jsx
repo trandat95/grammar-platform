@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from 'react';
+import React, { useState, useEffect, useMemo, useCallback } from 'react';
 import Head from 'next/head';
 import { useRouter } from 'next/router';
 import AppShell2026 from '../../components/ui-2026/AppShell2026';
@@ -12,6 +12,23 @@ import {
 } from '../../lib/thpt/thpt-client-store';
 import { speakEnglish } from '../../lib/thpt/speech-audio';
 
+function getCardStatusMeta(progressEntry, nowMs) {
+  if (!progressEntry || !progressEntry.lastReviewedAt) {
+    return { key: 'new', label: 'Từ mới', variant: 'neutral' };
+  }
+  if (progressEntry.mastered) {
+    return { key: 'mastered', label: 'Đã thuộc vững', variant: 'success' };
+  }
+  if (progressEntry.dueAt && progressEntry.dueAt <= nowMs) {
+    return { key: 'due', label: 'Cần ôn ngay', variant: 'warning' };
+  }
+  return {
+    key: 'learning',
+    label: `Đang học (Lần ${Math.max(1, Number(progressEntry.reps || 1))})`,
+    variant: 'primary',
+  };
+}
+
 export default function ThptFlashcardsPage() {
   const router = useRouter();
   const { isLight, toggleTheme } = usePersistentTheme(true);
@@ -21,16 +38,38 @@ export default function ThptFlashcardsPage() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [selectedModule, setSelectedModule] = useState('ALL');
+  const [statusFilter, setStatusFilter] = useState('ALL'); // ALL | new | due | learning | mastered
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [progressMap, setProgressMap] = useState({});
   const [studyMode, setStudyMode] = useState('flip'); // 'flip' | 'listen'
   const [typedWord, setTypedWord] = useState('');
   const [listenChecked, setListenChecked] = useState(null); // null | 'correct' | 'wrong'
+  const [showWordList, setShowWordList] = useState(false);
+
+  const resumeKey = `gp_thpt_fc_resume_${userId}`;
 
   useEffect(() => {
     setProgressMap(getThptFlashcardProgress(userId));
-  }, [userId]);
+    try {
+      const saved = JSON.parse(localStorage.getItem(resumeKey) || 'null');
+      if (saved && typeof saved === 'object') {
+        if (saved.selectedModule) setSelectedModule(saved.selectedModule);
+        if (Number.isInteger(saved.cardIndex) && saved.cardIndex >= 0) {
+          setCardIndex(saved.cardIndex);
+        }
+      }
+    } catch {}
+  }, [userId, resumeKey]);
+
+  useEffect(() => {
+    try {
+      localStorage.setItem(
+        resumeKey,
+        JSON.stringify({ selectedModule, cardIndex })
+      );
+    } catch {}
+  }, [resumeKey, selectedModule, cardIndex]);
 
   useEffect(() => {
     let active = true;
@@ -48,17 +87,98 @@ export default function ThptFlashcardsPage() {
     };
   }, []);
 
-  const cards = useMemo(() => {
+  const moduleCards = useMemo(() => {
     const all = data?.items || [];
     if (selectedModule === 'ALL') return all;
     return all.filter((c) => c.module_id === selectedModule);
   }, [data, selectedModule]);
 
+  const nowMs = Date.now();
+
+  const stats = useMemo(() => {
+    const total = moduleCards.length;
+    let learned = 0;
+    let mastered = 0;
+    let due = 0;
+    let unlearned = 0;
+    for (const c of moduleCards) {
+      const p = progressMap[c.code];
+      if (!p || !p.lastReviewedAt) {
+        unlearned += 1;
+      } else {
+        learned += 1;
+        if (p.mastered) mastered += 1;
+        if (p.dueAt && p.dueAt <= nowMs) due += 1;
+      }
+    }
+    const pct = total > 0 ? Math.round((learned / total) * 100) : 0;
+    return { total, learned, mastered, due, unlearned, pct };
+  }, [moduleCards, progressMap, nowMs]);
+
+  const cards = useMemo(() => {
+    if (statusFilter === 'ALL') return moduleCards;
+    return moduleCards.filter((c) => {
+      const meta = getCardStatusMeta(progressMap[c.code], nowMs);
+      if (statusFilter === 'learned') return meta.key !== 'new';
+      return meta.key === statusFilter;
+    });
+  }, [moduleCards, statusFilter, progressMap, nowMs]);
+
+  useEffect(() => {
+    if (cards.length > 0 && cardIndex >= cards.length) {
+      setCardIndex(0);
+    }
+  }, [cards.length, cardIndex]);
+
   const currentCard = cards[cardIndex] || null;
-  const masteredCount = useMemo(
-    () => Object.values(progressMap).filter((p) => p?.mastered).length,
-    [progressMap]
-  );
+  const currentCardMeta = currentCard
+    ? getCardStatusMeta(progressMap[currentCard.code], nowMs)
+    : null;
+
+  const goPrevCard = useCallback(() => {
+    if (cards.length === 0) return;
+    setFlipped(false);
+    setTypedWord('');
+    setListenChecked(null);
+    setCardIndex((prev) => (prev - 1 < 0 ? cards.length - 1 : prev - 1));
+  }, [cards.length]);
+
+  const goNextCard = useCallback(() => {
+    if (cards.length === 0) return;
+    setFlipped(false);
+    setTypedWord('');
+    setListenChecked(null);
+    setCardIndex((prev) => (prev + 1 >= cards.length ? 0 : prev + 1));
+  }, [cards.length]);
+
+  const handleFlipToggle = useCallback(() => {
+    if (!currentCard) return;
+    setFlipped((prev) => {
+      const next = !prev;
+      if (next) speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+      return next;
+    });
+  }, [currentCard]);
+
+  // Keyboard shortcuts: Left / Right arrow to navigate, Space to flip (when not typing)
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      const tag = (e.target?.tagName || '').toLowerCase();
+      if (tag === 'input' || tag === 'textarea') return;
+      if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        goPrevCard();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        goNextCard();
+      } else if (e.key === ' ' && studyMode === 'flip') {
+        e.preventDefault();
+        handleFlipToggle();
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [goPrevCard, goNextCard, handleFlipToggle, studyMode]);
 
   const handleRate = (rating) => {
     if (!currentCard) return;
@@ -107,8 +227,9 @@ export default function ThptFlashcardsPage() {
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: '880px' }}>
+            {/* Top Deck Header & Progress Tracker */}
             <div className="toeic-card" style={{ padding: '1.25rem', marginBottom: '1rem' }}>
-              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.85rem' }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.8rem' }}>
                 <div>
                   <ToeicBadge variant="primary">Nhắc Ôn Đúng Lúc Sắp Quên · Thẻ Lật Nhớ Lâu</ToeicBadge>
                   <h1 style={{ fontSize: '1.28rem', fontWeight: 900, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
@@ -159,12 +280,35 @@ export default function ThptFlashcardsPage() {
                       Nghe – Điền Từ
                     </button>
                   </div>
-                  <ToeicBadge variant="success">Đã thuộc: {masteredCount}</ToeicBadge>
                 </div>
               </div>
 
-              {/* 10 Thematic Module Chips (Horizontal touch scroll on mobile) */}
-              <div className="thpt-hscroll-strip" style={{ gap: '0.4rem' }}>
+              {/* Real Progress Bar + 4 Metrics */}
+              <div style={{ padding: '0.8rem 0.95rem', borderRadius: '12px', backgroundColor: 'var(--ds-bg-elevated)', border: '1px solid var(--ds-border)', marginBottom: '0.85rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.4rem', fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                  <span>
+                    Tiến độ học {selectedModule === 'ALL' ? 'toàn bộ kho' : 'chủ đề đang chọn'}: {stats.learned} / {stats.total} từ ({stats.pct}%)
+                  </span>
+                  <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
+                    <ToeicBadge variant="primary">Đã học: {stats.learned}</ToeicBadge>
+                    <ToeicBadge variant="warning">Cần ôn: {stats.due}</ToeicBadge>
+                    <ToeicBadge variant="success">Thuộc vững: {stats.mastered}</ToeicBadge>
+                  </div>
+                </div>
+                <div style={{ height: '8px', borderRadius: '999px', backgroundColor: 'var(--ds-border)', marginTop: '0.5rem', overflow: 'hidden' }}>
+                  <div
+                    style={{
+                      width: `${stats.pct}%`,
+                      height: '100%',
+                      backgroundColor: 'var(--ds-accent)',
+                      transition: 'width 0.25s ease',
+                    }}
+                  />
+                </div>
+              </div>
+
+              {/* 10 Thematic Module Chips */}
+              <div className="thpt-hscroll-strip" style={{ gap: '0.4rem', marginBottom: '0.6rem' }}>
                 <button
                   type="button"
                   onClick={() => {
@@ -213,6 +357,59 @@ export default function ThptFlashcardsPage() {
                   </button>
                 ))}
               </div>
+
+              {/* Progress Status Filter Bar */}
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '0.4rem' }}>
+                <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
+                  {[
+                    { id: 'ALL', label: `Tất cả (${stats.total})` },
+                    { id: 'new', label: `Chưa học (${stats.unlearned})` },
+                    { id: 'due', label: `Cần ôn ngay (${stats.due})` },
+                    { id: 'learned', label: `Đã học (${stats.learned})` },
+                    { id: 'mastered', label: `Thuộc vững (${stats.mastered})` },
+                  ].map((f) => (
+                    <button
+                      key={f.id}
+                      type="button"
+                      onClick={() => {
+                        setStatusFilter(f.id);
+                        setCardIndex(0);
+                        setFlipped(false);
+                      }}
+                      style={{
+                        minHeight: '30px',
+                        padding: '3px 10px',
+                        borderRadius: '8px',
+                        fontSize: '0.73rem',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                        border: `1px solid ${statusFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                        backgroundColor: statusFilter === f.id ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+                        color: statusFilter === f.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      }}
+                    >
+                      {f.label}
+                    </button>
+                  ))}
+                </div>
+                <button
+                  type="button"
+                  onClick={() => setShowWordList((v) => !v)}
+                  style={{
+                    minHeight: '30px',
+                    padding: '3px 10px',
+                    borderRadius: '8px',
+                    fontSize: '0.73rem',
+                    fontWeight: 700,
+                    cursor: 'pointer',
+                    border: '1px solid var(--ds-border)',
+                    backgroundColor: 'var(--ds-bg-elevated)',
+                    color: 'var(--ds-text-heading)',
+                  }}
+                >
+                  {showWordList ? 'Ẩn danh sách từ' : `Xem danh sách từ (${cards.length})`}
+                </button>
+              </div>
             </div>
 
             {loading ? (
@@ -221,14 +418,19 @@ export default function ThptFlashcardsPage() {
               </div>
             ) : !currentCard ? (
               <div className="toeic-card" style={{ padding: '2rem', textAlign: 'center', color: 'var(--ds-text-muted)' }}>
-                Không có thẻ nào trong chủ đề này.
+                Không có từ nào trong bộ lọc này. Hãy chọn <strong>Tất cả</strong> để tiếp tục học!
               </div>
             ) : (
-              <div className="toeic-card" style={{ padding: '1.65rem', textAlign: 'center' }}>
+              <div className="toeic-card" style={{ padding: '1.5rem', textAlign: 'center' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
-                  <ToeicBadge variant="neutral">
-                    Thẻ {cardIndex + 1} / {cards.length} · {currentCard.module_name_vi}
-                  </ToeicBadge>
+                  <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', alignItems: 'center' }}>
+                    <ToeicBadge variant="neutral">
+                      Thẻ {cardIndex + 1} / {cards.length} · {currentCard.module_name_vi}
+                    </ToeicBadge>
+                    {currentCardMeta && (
+                      <ToeicBadge variant={currentCardMeta.variant}>{currentCardMeta.label}</ToeicBadge>
+                    )}
+                  </div>
                   <div style={{ display: 'flex', gap: '0.4rem' }}>
                     {currentCard.cefr_level && <ToeicBadge variant="primary">Mức {currentCard.cefr_level}</ToeicBadge>}
                     {currentCard.thpt_score_band && <ToeicBadge variant="warning">Mục tiêu {currentCard.thpt_score_band}đ</ToeicBadge>}
@@ -305,9 +507,7 @@ export default function ThptFlashcardsPage() {
                 <div
                   onClick={() => {
                     if (studyMode === 'flip') {
-                      const nextFlip = !flipped;
-                      setFlipped(nextFlip);
-                      if (nextFlip) speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+                      handleFlipToggle();
                     }
                   }}
                   style={{
@@ -316,7 +516,7 @@ export default function ThptFlashcardsPage() {
                     borderRadius: '14px',
                     backgroundColor: 'var(--ds-bg-elevated)',
                     border: `1.5px solid ${listenChecked === 'correct' ? 'var(--ds-success)' : listenChecked === 'wrong' ? 'var(--ds-danger)' : 'var(--ds-border)'}`,
-                    marginBottom: '1.2rem',
+                    marginBottom: '1.1rem',
                     minHeight: '205px',
                     display: 'flex',
                     flexDirection: 'column',
@@ -363,7 +563,7 @@ export default function ThptFlashcardsPage() {
                       ) : (
                         <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
                           <KitIcon name="refresh" size={14} />
-                          <span>Chạm vào thẻ để lật xem từ vựng &amp; nghe phát âm</span>
+                          <span>Chạm vào thẻ (hoặc phím Space) để lật xem từ vựng &amp; nghe phát âm</span>
                         </span>
                       )}
                     </>
@@ -390,103 +590,207 @@ export default function ThptFlashcardsPage() {
                   )}
                 </div>
 
-                {/* Controls */}
+                {/* Primary Controls + Explicit Prev / Next Navigation */}
                 {!flipped ? (
-                  <ToeicButton
-                    variant="primary"
-                    onClick={() => {
-                      setFlipped(true);
-                      speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+                  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                    <ToeicButton variant="secondary" onClick={goPrevCard}>
+                      ← Thẻ trước
+                    </ToeicButton>
+                    <ToeicButton variant="primary" onClick={handleFlipToggle}>
+                      Lật thẻ xem đáp án
+                    </ToeicButton>
+                    <ToeicButton variant="secondary" onClick={goNextCard}>
+                      Thẻ tiếp →
+                    </ToeicButton>
+                  </div>
+                ) : (
+                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                    <div className="thpt-fc-rating-grid">
+                      <button
+                        type="button"
+                        onClick={() => handleRate(1)}
+                        style={{
+                          minHeight: '54px',
+                          padding: '0.55rem 0.5rem',
+                          borderRadius: '11px',
+                          border: '1.5px solid var(--ds-danger-border)',
+                          backgroundColor: 'var(--ds-danger-bg)',
+                          color: 'var(--ds-danger)',
+                          cursor: 'pointer',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          gap: '2px',
+                        }}
+                      >
+                        <strong style={{ fontSize: '0.86rem' }}>Quên rồi</strong>
+                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Ôn lại 15 phút</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleRate(2)}
+                        style={{
+                          minHeight: '54px',
+                          padding: '0.55rem 0.5rem',
+                          borderRadius: '11px',
+                          border: '1.5px solid var(--ds-warning-border)',
+                          backgroundColor: 'var(--ds-warning-bg)',
+                          color: 'var(--ds-warning)',
+                          cursor: 'pointer',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          gap: '2px',
+                        }}
+                      >
+                        <strong style={{ fontSize: '0.86rem' }}>Hơi khó</strong>
+                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 1 ngày</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleRate(3)}
+                        style={{
+                          minHeight: '54px',
+                          padding: '0.55rem 0.5rem',
+                          borderRadius: '11px',
+                          border: '1.5px solid var(--ds-accent-border)',
+                          backgroundColor: 'var(--ds-accent-bg)',
+                          color: 'var(--ds-accent)',
+                          cursor: 'pointer',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          gap: '2px',
+                        }}
+                      >
+                        <strong style={{ fontSize: '0.86rem' }}>Nhớ tốt</strong>
+                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 3 ngày</span>
+                      </button>
+                      <button
+                        type="button"
+                        onClick={() => handleRate(4)}
+                        style={{
+                          minHeight: '54px',
+                          padding: '0.55rem 0.5rem',
+                          borderRadius: '11px',
+                          border: '1.5px solid var(--ds-success-border)',
+                          backgroundColor: 'var(--ds-success-bg)',
+                          color: 'var(--ds-success)',
+                          cursor: 'pointer',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          alignItems: 'center',
+                          justifyContent: 'center',
+                          gap: '2px',
+                        }}
+                      >
+                        <strong style={{ fontSize: '0.86rem' }}>Rất dễ</strong>
+                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 4+ ngày</span>
+                      </button>
+                    </div>
+                    <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                      <ToeicButton variant="secondary" size="sm" onClick={goPrevCard}>
+                        ← Thẻ trước
+                      </ToeicButton>
+                      <ToeicButton variant="secondary" size="sm" onClick={handleFlipToggle}>
+                        Úp lại
+                      </ToeicButton>
+                      <ToeicButton variant="secondary" size="sm" onClick={goNextCard}>
+                        Bỏ qua / Thẻ tiếp →
+                      </ToeicButton>
+                    </div>
+                  </div>
+                )}
+
+                <div style={{ marginTop: '0.85rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                  Mẹo: Bấm nút đánh giá bên trên để hệ thống ghi nhận từ đã học và tự động nhắc ôn đúng lúc sắp quên (hoặc dùng phím ← / → / Space).
+                </div>
+              </div>
+            )}
+
+            {/* Toggleable Word List Drawer */}
+            {showWordList && cards.length > 0 && (
+              <div className="toeic-card" style={{ padding: '1.2rem', marginTop: '1rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                  <h2 style={{ margin: 0, fontSize: '1rem', fontWeight: 800, color: 'var(--ds-text-heading)' }}>
+                    Danh sách Từ vựng &amp; Trạng thái ({cards.length} từ)
+                  </h2>
+                  <button
+                    type="button"
+                    onClick={() => setShowWordList(false)}
+                    style={{
+                      padding: '4px 10px',
+                      borderRadius: '8px',
+                      border: '1px solid var(--ds-border)',
+                      backgroundColor: 'var(--ds-bg-elevated)',
+                      color: 'var(--ds-text-secondary)',
+                      fontSize: '0.75rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
                     }}
                   >
-                    Lật thẻ xem đáp án
-                  </ToeicButton>
-                ) : (
-                  <div className="thpt-fc-rating-grid">
-                    <button
-                      type="button"
-                      onClick={() => handleRate(1)}
-                      style={{
-                        minHeight: '54px',
-                        padding: '0.55rem 0.5rem',
-                        borderRadius: '11px',
-                        border: '1.5px solid var(--ds-danger-border)',
-                        backgroundColor: 'var(--ds-danger-bg)',
-                        color: 'var(--ds-danger)',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '2px',
-                      }}
-                    >
-                      <strong style={{ fontSize: '0.86rem' }}>Quên rồi</strong>
-                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Ôn lại 15 phút</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleRate(2)}
-                      style={{
-                        minHeight: '54px',
-                        padding: '0.55rem 0.5rem',
-                        borderRadius: '11px',
-                        border: '1.5px solid var(--ds-warning-border)',
-                        backgroundColor: 'var(--ds-warning-bg)',
-                        color: 'var(--ds-warning)',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '2px',
-                      }}
-                    >
-                      <strong style={{ fontSize: '0.86rem' }}>Hơi khó</strong>
-                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 1 ngày</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleRate(3)}
-                      style={{
-                        minHeight: '54px',
-                        padding: '0.55rem 0.5rem',
-                        borderRadius: '11px',
-                        border: '1.5px solid var(--ds-accent-border)',
-                        backgroundColor: 'var(--ds-accent-bg)',
-                        color: 'var(--ds-accent)',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '2px',
-                      }}
-                    >
-                      <strong style={{ fontSize: '0.86rem' }}>Nhớ tốt</strong>
-                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 3 ngày</span>
-                    </button>
-                    <button
-                      type="button"
-                      onClick={() => handleRate(4)}
-                      style={{
-                        minHeight: '54px',
-                        padding: '0.55rem 0.5rem',
-                        borderRadius: '11px',
-                        border: '1.5px solid var(--ds-success-border)',
-                        backgroundColor: 'var(--ds-success-bg)',
-                        color: 'var(--ds-success)',
-                        cursor: 'pointer',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        alignItems: 'center',
-                        justifyContent: 'center',
-                        gap: '2px',
-                      }}
-                    >
-                      <strong style={{ fontSize: '0.86rem' }}>Rất dễ</strong>
-                      <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 4+ ngày</span>
-                    </button>
+                    Đóng
+                  </button>
+                </div>
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(210px, 1fr))', gap: '0.5rem', maxHeight: '360px', overflowY: 'auto' }}>
+                  {cards.slice(0, 150).map((c, idx) => {
+                    const meta = getCardStatusMeta(progressMap[c.code], nowMs);
+                    const isActive = idx === cardIndex;
+                    return (
+                      <button
+                        key={c.code}
+                        type="button"
+                        onClick={() => {
+                          setCardIndex(idx);
+                          setFlipped(false);
+                          setTypedWord('');
+                          setListenChecked(null);
+                          window.scrollTo({ top: 0, behavior: 'smooth' });
+                        }}
+                        style={{
+                          textAlign: 'left',
+                          padding: '0.55rem 0.7rem',
+                          borderRadius: '10px',
+                          border: `1.5px solid ${isActive ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                          backgroundColor: isActive ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                          cursor: 'pointer',
+                          display: 'flex',
+                          flexDirection: 'column',
+                          gap: '2px',
+                        }}
+                      >
+                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '0.35rem' }}>
+                          <strong style={{ fontSize: '0.86rem', color: 'var(--ds-text-heading)' }}>{c.word}</strong>
+                          <span
+                            style={{
+                              fontSize: '0.68rem',
+                              fontWeight: 800,
+                              color:
+                                meta.variant === 'success'
+                                  ? 'var(--ds-success)'
+                                  : meta.variant === 'warning'
+                                  ? 'var(--ds-warning)'
+                                  : meta.variant === 'primary'
+                                  ? 'var(--ds-accent)'
+                                  : 'var(--ds-text-muted)',
+                            }}
+                          >
+                            {meta.label}
+                          </span>
+                        </div>
+                        <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-secondary)', overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>
+                          {c.meaning_vi}
+                        </span>
+                      </button>
+                    );
+                  })}
+                </div>
+                {cards.length > 150 && (
+                  <div style={{ marginTop: '0.5rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
+                    Đang hiển thị 150/{cards.length} từ đầu tiên. Chọn từng chủ đề ở trên để xem trọn từng nhóm!
                   </div>
                 )}
               </div>
