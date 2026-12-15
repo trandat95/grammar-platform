@@ -42,10 +42,10 @@ function formatVnd(amount) {
 function classifyVertical(pathOrCluster = "", title = "") {
   const s = `${pathOrCluster} ${title}`.toLowerCase();
   if (s.includes("thpt") || s.includes("/de-thi-thpt") || s.includes("/luyen-thi-thpt")) {
-    return { label: "THPT 2026–2027", tone: "success" };
+    return { label: "THPT 2027", tone: "success" };
   }
   if (s.includes("toeic") || s.includes("/tu-vung-toeic") || s.includes("/de-thi-toeic")) {
-    return { label: "TOEIC", tone: "accent" };
+    return { label: "TOEIC 2027", tone: "accent" };
   }
   return { label: "Ngữ pháp & Học thuật", tone: "neutral" };
 }
@@ -424,9 +424,12 @@ export default function AdminSeoAgentDashboard() {
                       ? "TẠM DỪNG (KILL SWITCH)"
                       : "CHỜ BẠN DUYỆT (APPROVAL)"}
                   </span>
+                  <span style={badgeStyle}>
+                    MỤC TIÊU ĐÓN ĐẦU: MÙA THI {seasonality.targetYear || 2027}
+                  </span>
                 </div>
                 <p style={{ margin: "0.22rem 0 0", fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-                  Theo dõi toàn bộ tự động hóa SEO mảng THPT GDPT 2026–2027 &amp; TOEIC trong 5 giây — không cần chuyên môn kỹ thuật SEO.
+                  Tự động cuốn chiếu sang năm thi {seasonality.targetYear || 2027} (URL không gắn chết số năm để giữ thứ hạng bền vững nhiều năm).
                 </p>
               </div>
             </div>

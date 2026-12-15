@@ -20,6 +20,7 @@ import {
   evaluateAllTwelveGuardrails,
   evaluateCircuitBreaker,
   getCurrentVnSeasonalityPlaybook,
+  getTargetSeoExamYear,
   getStagePacingLimits,
 } from "../../lib/seo-agent/guardrails-engine.js";
 import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from "../../lib/seo-agent/ai-pillar-writer.js";
@@ -989,7 +990,8 @@ server.listen(PORT, "127.0.0.1", async () => {
         let healNote = "Chưa có bài Pillar nào quá 60 ngày cần làm mới.";
         if (Array.isArray(staleRows) && staleRows[0]?.slug) {
           const row = staleRows[0];
-          const refreshPrompt = `Bạn là Tổng Biên Tập Học Thuật của GrammarPro.io.vn. Hãy làm mới sâu sắc hơn cho bài viết "${row.title}" (từ khóa: "${row.target_keyword}") bằng cách bổ sung 1 mục bẫy mới thực tế và 1 câu FAQ mới (tuyệt đối không nhắc tác giả/NXB bên thứ 3). Trả về JSON: {"answerFirst":"50-65 từ sắc nét hơn","bonusSection":{"heading":"string","paragraphs":["string"],"bullets":["string","string"]},"bonusFaq":{"question":"string","answer":"string"}}`;
+          const { targetYear } = getTargetSeoExamYear();
+          const refreshPrompt = `Bạn là Tổng Biên Tập Học Thuật của GrammarPro.io.vn. Hãy làm mới sâu sắc hơn cho bài viết "${row.title}" (từ khóa: "${row.target_keyword}") cho mùa thi năm **${targetYear}**: cập nhật mốc năm cũ (nếu có) lên **${targetYear}**, bổ sung 1 mục bẫy mới thực tế và 1 câu FAQ mới (tuyệt đối không nhắc tác giả/NXB bên thứ 3). Trả về JSON: {"title":"Tiêu đề 48-60 ký tự chuẩn mùa thi ${targetYear}","answerFirst":"50-65 từ sắc nét hơn","bonusSection":{"heading":"string","paragraphs":["string"],"bullets":["string","string"]},"bonusFaq":{"question":"string","answer":"string"}}`;
           const gemRefresh = await callGeminiWithKeyPool({ prompt: refreshPrompt, temperature: 0.4, maxOutputTokens: 1800, responseMimeType: "application/json" });
           if (gemRefresh.ok) {
             try {
@@ -1013,6 +1015,7 @@ server.listen(PORT, "127.0.0.1", async () => {
                 method: "PATCH",
                 prefer: "return=minimal",
                 body: {
+                  ...(parsedR.title ? { title: sanitizePublicText(parsedR.title) } : {}),
                   answer_first: sanitizePublicText(parsedR.answerFirst || row.answer_first),
                   sections_json: nextSections,
                   faqs_json: nextFaqs,
