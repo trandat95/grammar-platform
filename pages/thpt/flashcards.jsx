@@ -29,6 +29,82 @@ function getCardStatusMeta(progressEntry, nowMs) {
   };
 }
 
+function hashString(str = '') {
+  let h = 2166136261;
+  for (let i = 0; i < str.length; i += 1) {
+    h ^= str.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function buildQuizOptions(card, allItems = []) {
+  if (!card || !Array.isArray(allItems) || allItems.length < 4) return [];
+  const targetWord = String(card.word || '').trim().toLowerCase();
+  const samePosSameMod = [];
+  const sameMod = [];
+  const others = [];
+
+  for (const item of allItems) {
+    const w = String(item.word || '').trim();
+    if (!w || w.toLowerCase() === targetWord) continue;
+    if (item.module_id === card.module_id && item.part_of_speech === card.part_of_speech) {
+      samePosSameMod.push(item);
+    } else if (item.module_id === card.module_id) {
+      sameMod.push(item);
+    } else if (item.part_of_speech === card.part_of_speech) {
+      others.push(item);
+    }
+  }
+
+  const pool = [...samePosSameMod, ...sameMod, ...others, ...allItems];
+  const distractors = [];
+  const seen = new Set([targetWord]);
+  const seed = hashString(card.code || card.word);
+
+  // Deterministic stride selection across pool so options don't jump on re-render
+  for (let i = 0; i < pool.length && distractors.length < 3; i += 1) {
+    const pick = pool[(seed + i * 7) % pool.length];
+    const w = String(pick?.word || '').trim();
+    if (!w || seen.has(w.toLowerCase())) continue;
+    seen.add(w.toLowerCase());
+    distractors.push({
+      word: w,
+      meaning_vi: pick.meaning_vi || '',
+      isCorrect: false,
+    });
+  }
+
+  const combined = [
+    { word: card.word, meaning_vi: card.meaning_vi || '', isCorrect: true },
+    ...distractors,
+  ];
+  // Deterministic shuffle of 4 options
+  for (let i = combined.length - 1; i > 0; i -= 1) {
+    const j = (seed + i * 13) % (i + 1);
+    const tmp = combined[i];
+    combined[i] = combined[j];
+    combined[j] = tmp;
+  }
+  return combined;
+}
+
+function buildMaskedHint(word = '', level = 0) {
+  const clean = String(word || '').trim();
+  if (!clean) return '';
+  if (level <= 0) return '';
+  const chars = clean.split('');
+  return chars
+    .map((ch, idx) => {
+      if (ch === ' ' || ch === '-') return ch;
+      if (idx === 0) return ch;
+      if (level >= 2 && idx === chars.length - 1) return ch;
+      if (level >= 3 && idx % 3 === 0) return ch;
+      return '_';
+    })
+    .join(' ');
+}
+
 export default function ThptFlashcardsPage() {
   const router = useRouter();
   const { isLight, toggleTheme } = usePersistentTheme(true);
@@ -38,12 +114,14 @@ export default function ThptFlashcardsPage() {
   const [data, setData] = useState(null);
   const [loading, setLoading] = useState(true);
   const [selectedModule, setSelectedModule] = useState('ALL');
-  const [statusFilter, setStatusFilter] = useState('ALL'); // ALL | new | due | learning | mastered
+  const [statusFilter, setStatusFilter] = useState('ALL'); // ALL | new | due | learned | mastered
   const [cardIndex, setCardIndex] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [progressMap, setProgressMap] = useState({});
-  const [studyMode, setStudyMode] = useState('flip'); // 'flip' | 'listen'
+  const [studyMode, setStudyMode] = useState('learn'); // 'learn' | 'quiz' | 'listen'
+  const [quizSelected, setQuizSelected] = useState(null); // null | { word, isCorrect }
   const [typedWord, setTypedWord] = useState('');
+  const [hintLevel, setHintLevel] = useState(0);
   const [listenChecked, setListenChecked] = useState(null); // null | 'correct' | 'wrong'
   const [showWordList, setShowWordList] = useState(false);
 
@@ -58,6 +136,9 @@ export default function ThptFlashcardsPage() {
         if (Number.isInteger(saved.cardIndex) && saved.cardIndex >= 0) {
           setCardIndex(saved.cardIndex);
         }
+        if (['learn', 'quiz', 'listen'].includes(saved.studyMode)) {
+          setStudyMode(saved.studyMode);
+        }
       }
     } catch {}
   }, [userId, resumeKey]);
@@ -66,10 +147,10 @@ export default function ThptFlashcardsPage() {
     try {
       localStorage.setItem(
         resumeKey,
-        JSON.stringify({ selectedModule, cardIndex })
+        JSON.stringify({ selectedModule, cardIndex, studyMode })
       );
     } catch {}
-  }, [resumeKey, selectedModule, cardIndex]);
+  }, [resumeKey, selectedModule, cardIndex, studyMode]);
 
   useEffect(() => {
     let active = true;
@@ -135,21 +216,30 @@ export default function ThptFlashcardsPage() {
     ? getCardStatusMeta(progressMap[currentCard.code], nowMs)
     : null;
 
+  const quizOptions = useMemo(
+    () => buildQuizOptions(currentCard, data?.items || []),
+    [currentCard, data?.items]
+  );
+
+  const resetCardInteractiveState = useCallback(() => {
+    setFlipped(false);
+    setQuizSelected(null);
+    setTypedWord('');
+    setHintLevel(0);
+    setListenChecked(null);
+  }, []);
+
   const goPrevCard = useCallback(() => {
     if (cards.length === 0) return;
-    setFlipped(false);
-    setTypedWord('');
-    setListenChecked(null);
+    resetCardInteractiveState();
     setCardIndex((prev) => (prev - 1 < 0 ? cards.length - 1 : prev - 1));
-  }, [cards.length]);
+  }, [cards.length, resetCardInteractiveState]);
 
   const goNextCard = useCallback(() => {
     if (cards.length === 0) return;
-    setFlipped(false);
-    setTypedWord('');
-    setListenChecked(null);
+    resetCardInteractiveState();
     setCardIndex((prev) => (prev + 1 >= cards.length ? 0 : prev + 1));
-  }, [cards.length]);
+  }, [cards.length, resetCardInteractiveState]);
 
   const handleFlipToggle = useCallback(() => {
     if (!currentCard) return;
@@ -160,7 +250,7 @@ export default function ThptFlashcardsPage() {
     });
   }, [currentCard]);
 
-  // Keyboard shortcuts: Left / Right arrow to navigate, Space to flip (when not typing)
+  // Keyboard shortcuts: Left / Right arrow to navigate, Space to flip in 'learn' mode
   useEffect(() => {
     const onKeyDown = (e) => {
       const tag = (e.target?.tagName || '').toLowerCase();
@@ -171,7 +261,7 @@ export default function ThptFlashcardsPage() {
       } else if (e.key === 'ArrowRight') {
         e.preventDefault();
         goNextCard();
-      } else if (e.key === ' ' && studyMode === 'flip') {
+      } else if (e.key === ' ' && studyMode === 'learn') {
         e.preventDefault();
         handleFlipToggle();
       }
@@ -184,10 +274,16 @@ export default function ThptFlashcardsPage() {
     if (!currentCard) return;
     const next = reviewThptFlashcard(currentCard.code, rating, userId);
     setProgressMap({ ...next });
-    setFlipped(false);
-    setTypedWord('');
-    setListenChecked(null);
+    resetCardInteractiveState();
     setCardIndex((prev) => (prev + 1 >= cards.length ? 0 : prev + 1));
+  };
+
+  const handleSelectQuizOption = (opt) => {
+    if (!currentCard || quizSelected) return;
+    setQuizSelected(opt);
+    speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.96 });
+    const next = reviewThptFlashcard(currentCard.code, opt.isCorrect ? 3 : 1, userId);
+    setProgressMap({ ...next });
   };
 
   const handleCheckListen = (e) => {
@@ -199,6 +295,8 @@ export default function ThptFlashcardsPage() {
     setListenChecked(ok ? 'correct' : 'wrong');
     setFlipped(true);
     speakEnglish(currentCard.word, { accent: 'en-US', rate: 0.95 });
+    const next = reviewThptFlashcard(currentCard.code, ok ? 3 : 1, userId);
+    setProgressMap({ ...next });
   };
 
   const handleSelectView = (view) => {
@@ -207,13 +305,18 @@ export default function ThptFlashcardsPage() {
     router.push(`/?view=${view}`);
   };
 
+  const maskedHint = useMemo(
+    () => buildMaskedHint(currentCard?.word || '', hintLevel),
+    [currentCard?.word, hintLevel]
+  );
+
   return (
     <>
       <Head>
-        <title>703 Từ Vựng Hay Thi THPT Quốc Gia — Nhắc Ôn Nhớ Lâu | GrammarPro.io.vn</title>
+        <title>703 Từ Vựng Hay Thi THPT Quốc Gia — Học Từ Mới &amp; Nhắc Ôn | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Học 703 từ vựng tiếng Anh hay gặp nhất trong đề thi THPT Quốc Gia chia theo 10 chủ đề SGK mới, tự động nhắc ôn đúng lúc sắp quên để nhớ chắc tới ngày thi."
+          content="Học 703 từ vựng tiếng Anh hay gặp nhất trong đề thi THPT Quốc Gia với 3 chế độ: Học từ mới, Trắc nghiệm 4 đáp án ngữ cảnh và Nghe – Gõ từ có gợi ý."
         />
       </Head>
 
@@ -227,59 +330,44 @@ export default function ThptFlashcardsPage() {
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: '880px' }}>
-            {/* Top Deck Header & Progress Tracker */}
+            {/* Top Deck Header, 3 Learning Modes & Progress Tracker */}
             <div className="toeic-card" style={{ padding: '1.25rem', marginBottom: '1rem' }}>
-              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.6rem', marginBottom: '0.8rem' }}>
+              <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '0.7rem', marginBottom: '0.85rem' }}>
                 <div>
-                  <ToeicBadge variant="primary">Nhắc Ôn Đúng Lúc Sắp Quên · Thẻ Lật Nhớ Lâu</ToeicBadge>
+                  <ToeicBadge variant="primary">3 Chế Độ Học · Nhắc Ôn Đúng Lúc Sắp Quên</ToeicBadge>
                   <h1 style={{ fontSize: '1.28rem', fontWeight: 900, margin: '0.35rem 0 0', color: 'var(--ds-text-heading)' }}>
                     Từ Vựng Trọng Tâm Thi THPT Quốc Gia
                   </h1>
                 </div>
-                <div style={{ display: 'flex', gap: '0.45rem', flexWrap: 'wrap', alignItems: 'center' }}>
-                  <div style={{ display: 'inline-flex', padding: '3px', borderRadius: '999px', backgroundColor: 'var(--ds-bg-elevated)', border: '1px solid var(--ds-border)' }}>
+
+                {/* 3 Pedagogical Modes Switcher */}
+                <div style={{ display: 'inline-flex', padding: '3px', borderRadius: '999px', backgroundColor: 'var(--ds-bg-elevated)', border: '1px solid var(--ds-border)', flexWrap: 'wrap', gap: '2px' }}>
+                  {[
+                    { id: 'learn', label: '1. Học từ mới' },
+                    { id: 'quiz', label: '2. Trắc nghiệm A/B/C/D' },
+                    { id: 'listen', label: '3. Nghe – Gõ từ' },
+                  ].map((mode) => (
                     <button
+                      key={mode.id}
                       type="button"
                       onClick={() => {
-                        setStudyMode('flip');
-                        setFlipped(false);
-                        setListenChecked(null);
+                        setStudyMode(mode.id);
+                        resetCardInteractiveState();
                       }}
                       style={{
-                        padding: '4px 11px',
+                        padding: '5px 12px',
                         borderRadius: '999px',
                         border: 'none',
                         fontSize: '0.75rem',
                         fontWeight: 800,
                         cursor: 'pointer',
-                        backgroundColor: studyMode === 'flip' ? 'var(--ds-btn-primary)' : 'transparent',
-                        color: studyMode === 'flip' ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
+                        backgroundColor: studyMode === mode.id ? 'var(--ds-btn-primary)' : 'transparent',
+                        color: studyMode === mode.id ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
                       }}
                     >
-                      Thẻ Lật
+                      {mode.label}
                     </button>
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setStudyMode('listen');
-                        setFlipped(false);
-                        setTypedWord('');
-                        setListenChecked(null);
-                      }}
-                      style={{
-                        padding: '4px 11px',
-                        borderRadius: '999px',
-                        border: 'none',
-                        fontSize: '0.75rem',
-                        fontWeight: 800,
-                        cursor: 'pointer',
-                        backgroundColor: studyMode === 'listen' ? 'var(--ds-btn-primary)' : 'transparent',
-                        color: studyMode === 'listen' ? 'var(--ds-text-on-accent)' : 'var(--ds-text-secondary)',
-                      }}
-                    >
-                      Nghe – Điền Từ
-                    </button>
-                  </div>
+                  ))}
                 </div>
               </div>
 
@@ -314,7 +402,7 @@ export default function ThptFlashcardsPage() {
                   onClick={() => {
                     setSelectedModule('ALL');
                     setCardIndex(0);
-                    setFlipped(false);
+                    resetCardInteractiveState();
                   }}
                   style={{
                     minHeight: '34px',
@@ -338,7 +426,7 @@ export default function ThptFlashcardsPage() {
                     onClick={() => {
                       setSelectedModule(m.module_id);
                       setCardIndex(0);
-                      setFlipped(false);
+                      resetCardInteractiveState();
                     }}
                     style={{
                       minHeight: '34px',
@@ -374,7 +462,7 @@ export default function ThptFlashcardsPage() {
                       onClick={() => {
                         setStatusFilter(f.id);
                         setCardIndex(0);
-                        setFlipped(false);
+                        resetCardInteractiveState();
                       }}
                       style={{
                         minHeight: '30px',
@@ -422,13 +510,16 @@ export default function ThptFlashcardsPage() {
               </div>
             ) : (
               <div className="toeic-card" style={{ padding: '1.5rem', textAlign: 'center' }}>
-                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
+                <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '0.9rem', flexWrap: 'wrap', gap: '0.5rem' }}>
                   <div style={{ display: 'flex', gap: '0.4rem', flexWrap: 'wrap', alignItems: 'center' }}>
                     <ToeicBadge variant="neutral">
                       Thẻ {cardIndex + 1} / {cards.length} · {currentCard.module_name_vi}
                     </ToeicBadge>
                     {currentCardMeta && (
                       <ToeicBadge variant={currentCardMeta.variant}>{currentCardMeta.label}</ToeicBadge>
+                    )}
+                    {Number(currentCard.corpus_freq || 0) > 0 && (
+                      <ToeicBadge variant="primary">Gặp trong {currentCard.corpus_freq} đề thi thật</ToeicBadge>
                     )}
                   </div>
                   <div style={{ display: 'flex', gap: '0.4rem' }}>
@@ -503,210 +594,358 @@ export default function ThptFlashcardsPage() {
                   </button>
                 </div>
 
-                {/* Front / Listen-and-Type Card */}
-                <div
-                  onClick={() => {
-                    if (studyMode === 'flip') {
-                      handleFlipToggle();
-                    }
-                  }}
-                  style={{
-                    cursor: studyMode === 'flip' ? 'pointer' : 'default',
-                    padding: '1.65rem 1.2rem',
-                    borderRadius: '14px',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    border: `1.5px solid ${listenChecked === 'correct' ? 'var(--ds-success)' : listenChecked === 'wrong' ? 'var(--ds-danger)' : 'var(--ds-border)'}`,
-                    marginBottom: '1.1rem',
-                    minHeight: '205px',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    gap: '0.7rem',
-                  }}
-                >
-                  {!flipped ? (
-                    <>
+                {/* =========================================================
+                    MODE 1: HỌC TỪ MỚI (Word + IPA + Example -> Flip for Meaning)
+                   ========================================================= */}
+                {studyMode === 'learn' && (
+                  <>
+                    <div
+                      onClick={handleFlipToggle}
+                      style={{
+                        cursor: 'pointer',
+                        padding: '1.65rem 1.2rem',
+                        borderRadius: '14px',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        border: `1.5px solid ${flipped ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                        marginBottom: '1.1rem',
+                        minHeight: '215px',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '0.65rem',
+                      }}
+                    >
+                      {!flipped ? (
+                        <>
+                          <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
+                            Học từ mới · Nhìn từ &amp; đoán nghĩa tiếng Việt
+                          </span>
+                          <div style={{ fontSize: '2rem', fontWeight: 900, color: 'var(--ds-accent)', lineHeight: 1.2 }}>
+                            {currentCard.word}
+                          </div>
+                          <div style={{ fontSize: '0.9rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                            ({currentCard.part_of_speech || 'từ vựng'}) {currentCard.ipa_us}
+                          </div>
+                          {currentCard.example_en && (
+                            <p style={{ fontSize: '0.95rem', fontWeight: 600, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: '0.2rem 0 0', maxWidth: '640px' }}>
+                              &ldquo;{currentCard.example_en}&rdquo;
+                            </p>
+                          )}
+                          <span style={{ fontSize: '0.76rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px', marginTop: '0.2rem' }}>
+                            <KitIcon name="refresh" size={14} />
+                            <span>Chạm vào thẻ (hoặc phím Space) để lật xem nghĩa tiếng Việt</span>
+                          </span>
+                        </>
+                      ) : (
+                        <>
+                          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                            {currentCard.word}
+                          </div>
+                          <div style={{ fontSize: '0.88rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                            ({currentCard.part_of_speech}) {currentCard.ipa_us}
+                          </div>
+                          <div style={{ fontSize: '1.18rem', fontWeight: 900, color: 'var(--ds-success)' }}>
+                            {currentCard.meaning_vi}
+                          </div>
+                          {currentCard.example_en && (
+                            <p style={{ fontSize: '0.88rem', color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: '0.3rem 0 0', maxWidth: '640px' }}>
+                              {currentCard.example_en}
+                            </p>
+                          )}
+                          {currentCard.example_vi && (
+                            <p style={{ fontSize: '0.82rem', color: 'var(--ds-text-secondary)', lineHeight: 1.5, margin: 0, maxWidth: '640px', fontStyle: 'italic' }}>
+                              {currentCard.example_vi}
+                            </p>
+                          )}
+                        </>
+                      )}
+                    </div>
+
+                    {!flipped ? (
+                      <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                        <ToeicButton variant="secondary" onClick={goPrevCard}>
+                          ← Thẻ trước
+                        </ToeicButton>
+                        <ToeicButton variant="primary" onClick={handleFlipToggle}>
+                          Lật xem nghĩa tiếng Việt
+                        </ToeicButton>
+                        <ToeicButton variant="secondary" onClick={goNextCard}>
+                          Thẻ tiếp →
+                        </ToeicButton>
+                      </div>
+                    ) : (
+                      <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
+                        <div className="thpt-fc-rating-grid">
+                          <button
+                            type="button"
+                            onClick={() => handleRate(1)}
+                            style={{ minHeight: '54px', padding: '0.55rem 0.5rem', borderRadius: '11px', border: '1.5px solid var(--ds-danger-border)', backgroundColor: 'var(--ds-danger-bg)', color: 'var(--ds-danger)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '2px' }}
+                          >
+                            <strong style={{ fontSize: '0.86rem' }}>Quên rồi</strong>
+                            <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Ôn lại 15 phút</span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleRate(2)}
+                            style={{ minHeight: '54px', padding: '0.55rem 0.5rem', borderRadius: '11px', border: '1.5px solid var(--ds-warning-border)', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '2px' }}
+                          >
+                            <strong style={{ fontSize: '0.86rem' }}>Hơi khó</strong>
+                            <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 1 ngày</span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleRate(3)}
+                            style={{ minHeight: '54px', padding: '0.55rem 0.5rem', borderRadius: '11px', border: '1.5px solid var(--ds-accent-border)', backgroundColor: 'var(--ds-accent-bg)', color: 'var(--ds-accent)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '2px' }}
+                          >
+                            <strong style={{ fontSize: '0.86rem' }}>Nhớ tốt</strong>
+                            <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 3 ngày</span>
+                          </button>
+                          <button
+                            type="button"
+                            onClick={() => handleRate(4)}
+                            style={{ minHeight: '54px', padding: '0.55rem 0.5rem', borderRadius: '11px', border: '1.5px solid var(--ds-success-border)', backgroundColor: 'var(--ds-success-bg)', color: 'var(--ds-success)', cursor: 'pointer', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', gap: '2px' }}
+                          >
+                            <strong style={{ fontSize: '0.86rem' }}>Rất dễ</strong>
+                            <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 4+ ngày</span>
+                          </button>
+                        </div>
+                        <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                          <ToeicButton variant="secondary" size="sm" onClick={goPrevCard}>
+                            ← Thẻ trước
+                          </ToeicButton>
+                          <ToeicButton variant="secondary" size="sm" onClick={handleFlipToggle}>
+                            Úp lại
+                          </ToeicButton>
+                          <ToeicButton variant="secondary" size="sm" onClick={goNextCard}>
+                            Bỏ qua / Thẻ tiếp →
+                          </ToeicButton>
+                        </div>
+                      </div>
+                    )}
+                  </>
+                )}
+
+                {/* =========================================================
+                    MODE 2: TRẮC NGHIỆM 4 ĐÁP ÁN A / B / C / D (WITH MEANING HINT!)
+                   ========================================================= */}
+                {studyMode === 'quiz' && (
+                  <>
+                    <div
+                      style={{
+                        padding: '1.5rem 1.2rem',
+                        borderRadius: '14px',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        border: `1.5px solid ${quizSelected ? (quizSelected.isCorrect ? 'var(--ds-success)' : 'var(--ds-danger)') : 'var(--ds-border)'}`,
+                        marginBottom: '1.1rem',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        gap: '0.8rem',
+                      }}
+                    >
                       <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
-                        {studyMode === 'listen'
-                          ? `Nghe phát âm & gõ từ cần điền (${currentCard.part_of_speech || 'từ vựng'})`
-                          : `Điền từ vào ngữ cảnh (${currentCard.part_of_speech || 'từ vựng'})`}
+                        Chọn từ đúng điền vào chỗ trống ({currentCard.part_of_speech || 'từ vựng'})
                       </span>
                       <p style={{ fontSize: '1.12rem', fontWeight: 700, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: 0, maxWidth: '640px' }}>
                         {currentCard.cloze_sentence_en || currentCard.word}
                       </p>
-                      {studyMode === 'listen' ? (
-                        <form onSubmit={handleCheckListen} style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center', width: '100%', maxWidth: '400px', marginTop: '0.35rem' }}>
-                          <input
-                            type="text"
-                            value={typedWord}
-                            onChange={(e) => setTypedWord(e.target.value)}
-                            placeholder="Gõ từ tiếng Anh..."
-                            autoComplete="off"
-                            style={{
-                              flex: '1 1 200px',
-                              height: '42px',
-                              padding: '0 12px',
-                              borderRadius: '10px',
-                              border: '1.5px solid var(--ds-border)',
-                              backgroundColor: 'var(--ds-card)',
-                              color: 'var(--ds-text)',
-                              fontSize: '0.94rem',
-                              fontWeight: 700,
-                              textAlign: 'center',
-                            }}
-                          />
-                          <ToeicButton variant="primary" size="sm" type="submit">
-                            Kiểm tra
-                          </ToeicButton>
-                        </form>
-                      ) : (
-                        <span style={{ fontSize: '0.78rem', color: 'var(--ds-text-muted)', display: 'inline-flex', alignItems: 'center', gap: '5px' }}>
-                          <KitIcon name="refresh" size={14} />
-                          <span>Chạm vào thẻ (hoặc phím Space) để lật xem từ vựng &amp; nghe phát âm</span>
-                        </span>
-                      )}
-                    </>
-                  ) : (
-                    <>
-                      {listenChecked && (
-                        <ToeicBadge variant={listenChecked === 'correct' ? 'success' : 'warning'}>
-                          {listenChecked === 'correct' ? 'Chính xác tuyệt đối!' : `Bạn gõ "${typedWord}" · Đáp án đúng:`}
-                        </ToeicBadge>
-                      )}
-                      <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
-                        {currentCard.word}
+                      <div style={{ padding: '0.4rem 0.9rem', borderRadius: '999px', backgroundColor: 'var(--ds-card)', border: '1px solid var(--ds-border)', fontSize: '0.84rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
+                        Gợi ý nghĩa tiếng Việt: <strong style={{ color: 'var(--ds-accent)' }}>{currentCard.meaning_vi}</strong>
                       </div>
-                      <div style={{ fontSize: '0.88rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                        ({currentCard.part_of_speech}) {currentCard.ipa_us}
-                      </div>
-                      <div style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--ds-success)' }}>
-                        {currentCard.meaning_vi}
-                      </div>
-                      <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0.35rem 0 0', maxWidth: '640px' }}>
-                        {currentCard.example_en}
-                      </p>
-                    </>
-                  )}
-                </div>
 
-                {/* Primary Controls + Explicit Prev / Next Navigation */}
-                {!flipped ? (
-                  <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
-                    <ToeicButton variant="secondary" onClick={goPrevCard}>
-                      ← Thẻ trước
-                    </ToeicButton>
-                    <ToeicButton variant="primary" onClick={handleFlipToggle}>
-                      Lật thẻ xem đáp án
-                    </ToeicButton>
-                    <ToeicButton variant="secondary" onClick={goNextCard}>
-                      Thẻ tiếp →
-                    </ToeicButton>
-                  </div>
-                ) : (
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
-                    <div className="thpt-fc-rating-grid">
-                      <button
-                        type="button"
-                        onClick={() => handleRate(1)}
-                        style={{
-                          minHeight: '54px',
-                          padding: '0.55rem 0.5rem',
-                          borderRadius: '11px',
-                          border: '1.5px solid var(--ds-danger-border)',
-                          backgroundColor: 'var(--ds-danger-bg)',
-                          color: 'var(--ds-danger)',
-                          cursor: 'pointer',
-                          display: 'flex',
-                          flexDirection: 'column',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '2px',
-                        }}
-                      >
-                        <strong style={{ fontSize: '0.86rem' }}>Quên rồi</strong>
-                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Ôn lại 15 phút</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleRate(2)}
-                        style={{
-                          minHeight: '54px',
-                          padding: '0.55rem 0.5rem',
-                          borderRadius: '11px',
-                          border: '1.5px solid var(--ds-warning-border)',
-                          backgroundColor: 'var(--ds-warning-bg)',
-                          color: 'var(--ds-warning)',
-                          cursor: 'pointer',
-                          display: 'flex',
-                          flexDirection: 'column',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '2px',
-                        }}
-                      >
-                        <strong style={{ fontSize: '0.86rem' }}>Hơi khó</strong>
-                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 1 ngày</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleRate(3)}
-                        style={{
-                          minHeight: '54px',
-                          padding: '0.55rem 0.5rem',
-                          borderRadius: '11px',
-                          border: '1.5px solid var(--ds-accent-border)',
-                          backgroundColor: 'var(--ds-accent-bg)',
-                          color: 'var(--ds-accent)',
-                          cursor: 'pointer',
-                          display: 'flex',
-                          flexDirection: 'column',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '2px',
-                        }}
-                      >
-                        <strong style={{ fontSize: '0.86rem' }}>Nhớ tốt</strong>
-                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 3 ngày</span>
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => handleRate(4)}
-                        style={{
-                          minHeight: '54px',
-                          padding: '0.55rem 0.5rem',
-                          borderRadius: '11px',
-                          border: '1.5px solid var(--ds-success-border)',
-                          backgroundColor: 'var(--ds-success-bg)',
-                          color: 'var(--ds-success)',
-                          cursor: 'pointer',
-                          display: 'flex',
-                          flexDirection: 'column',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          gap: '2px',
-                        }}
-                      >
-                        <strong style={{ fontSize: '0.86rem' }}>Rất dễ</strong>
-                        <span style={{ fontSize: '0.7rem', opacity: 0.85 }}>Nhắc sau 4+ ngày</span>
-                      </button>
+                      {/* 4 Options Grid */}
+                      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: '0.6rem', width: '100%', maxWidth: '640px', marginTop: '0.25rem' }}>
+                        {quizOptions.map((opt, idx) => {
+                          const letter = ['A', 'B', 'C', 'D'][idx] || String(idx + 1);
+                          const isChosen = quizSelected?.word === opt.word;
+                          const showRight = Boolean(quizSelected) && opt.isCorrect;
+                          const showWrong = isChosen && !opt.isCorrect;
+                          return (
+                            <button
+                              key={opt.word}
+                              type="button"
+                              disabled={Boolean(quizSelected)}
+                              onClick={() => handleSelectQuizOption(opt)}
+                              style={{
+                                textAlign: 'left',
+                                padding: '0.75rem 0.95rem',
+                                borderRadius: '11px',
+                                cursor: quizSelected ? 'default' : 'pointer',
+                                border: `1.5px solid ${
+                                  showRight
+                                    ? 'var(--ds-success)'
+                                    : showWrong
+                                    ? 'var(--ds-danger)'
+                                    : 'var(--ds-border)'
+                                }`,
+                                backgroundColor: showRight
+                                  ? 'var(--ds-success-bg)'
+                                  : showWrong
+                                  ? 'var(--ds-danger-bg)'
+                                  : 'var(--ds-card)',
+                                color: 'var(--ds-text-heading)',
+                                display: 'flex',
+                                flexDirection: 'column',
+                                gap: '2px',
+                              }}
+                            >
+                              <span style={{ fontSize: '0.92rem', fontWeight: 800 }}>
+                                {letter}. {opt.word}
+                              </span>
+                              {quizSelected && (
+                                <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-secondary)' }}>
+                                  {opt.meaning_vi}
+                                </span>
+                              )}
+                            </button>
+                          );
+                        })}
+                      </div>
+
+                      {quizSelected && (
+                        <div style={{ marginTop: '0.35rem', display: 'flex', flexDirection: 'column', gap: '0.25rem', alignItems: 'center' }}>
+                          <ToeicBadge variant={quizSelected.isCorrect ? 'success' : 'warning'}>
+                            {quizSelected.isCorrect
+                              ? 'Chính xác! Đã cộng vào tiến độ Đã học.'
+                              : `Chưa đúng — Đáp án đúng là "${currentCard.word}" (${currentCard.ipa_us})`}
+                          </ToeicBadge>
+                          {currentCard.example_vi && (
+                            <span style={{ fontSize: '0.8rem', color: 'var(--ds-text-secondary)', fontStyle: 'italic' }}>
+                              {currentCard.example_vi}
+                            </span>
+                          )}
+                        </div>
+                      )}
                     </div>
-                    <div style={{ display: 'flex', justifyContent: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
-                      <ToeicButton variant="secondary" size="sm" onClick={goPrevCard}>
+
+                    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                      <ToeicButton variant="secondary" onClick={goPrevCard}>
+                        ← Câu trước
+                      </ToeicButton>
+                      <ToeicButton variant={quizSelected ? 'primary' : 'secondary'} onClick={goNextCard}>
+                        {quizSelected ? 'Câu tiếp theo →' : 'Bỏ qua →'}
+                      </ToeicButton>
+                    </div>
+                  </>
+                )}
+
+                {/* =========================================================
+                    MODE 3: NGHE – GÕ TỪ (WITH VIETNAMESE MEANING + LETTER HINTS!)
+                   ========================================================= */}
+                {studyMode === 'listen' && (
+                  <>
+                    <div
+                      style={{
+                        padding: '1.55rem 1.2rem',
+                        borderRadius: '14px',
+                        backgroundColor: 'var(--ds-bg-elevated)',
+                        border: `1.5px solid ${listenChecked === 'correct' ? 'var(--ds-success)' : listenChecked === 'wrong' ? 'var(--ds-danger)' : 'var(--ds-border)'}`,
+                        marginBottom: '1.1rem',
+                        minHeight: '215px',
+                        display: 'flex',
+                        flexDirection: 'column',
+                        alignItems: 'center',
+                        justifyContent: 'center',
+                        gap: '0.65rem',
+                      }}
+                    >
+                      {!flipped ? (
+                        <>
+                          <span style={{ fontSize: '0.74rem', fontWeight: 800, color: 'var(--ds-accent)', textTransform: 'uppercase' }}>
+                            Nghe phát âm &amp; gõ từ ({currentCard.part_of_speech || 'từ vựng'})
+                          </span>
+                          <p style={{ fontSize: '1.1rem', fontWeight: 700, color: 'var(--ds-text-heading)', lineHeight: 1.55, margin: 0, maxWidth: '640px' }}>
+                            {currentCard.cloze_sentence_en || currentCard.word}
+                          </p>
+                          <div style={{ padding: '0.38rem 0.85rem', borderRadius: '999px', backgroundColor: 'var(--ds-card)', border: '1px solid var(--ds-border)', fontSize: '0.82rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
+                            Nghĩa: <strong style={{ color: 'var(--ds-accent)' }}>{currentCard.meaning_vi}</strong>
+                            {maskedHint ? (
+                              <>
+                                {' '}· Gợi ý: <code style={{ fontWeight: 900, letterSpacing: '0.06em' }}>{maskedHint}</code> ({currentCard.word.length} chữ cái)
+                              </>
+                            ) : null}
+                          </div>
+
+                          <form onSubmit={handleCheckListen} style={{ display: 'flex', gap: '0.5rem', flexWrap: 'wrap', justifyContent: 'center', width: '100%', maxWidth: '460px', marginTop: '0.25rem' }}>
+                            <input
+                              type="text"
+                              value={typedWord}
+                              onChange={(e) => setTypedWord(e.target.value)}
+                              placeholder="Gõ từ tiếng Anh..."
+                              autoComplete="off"
+                              style={{
+                                flex: '1 1 200px',
+                                height: '42px',
+                                padding: '0 12px',
+                                borderRadius: '10px',
+                                border: '1.5px solid var(--ds-border)',
+                                backgroundColor: 'var(--ds-card)',
+                                color: 'var(--ds-text)',
+                                fontSize: '0.94rem',
+                                fontWeight: 700,
+                                textAlign: 'center',
+                              }}
+                            />
+                            <ToeicButton variant="primary" size="sm" type="submit">
+                              Kiểm tra
+                            </ToeicButton>
+                            <ToeicButton
+                              variant="secondary"
+                              size="sm"
+                              type="button"
+                              onClick={() => setHintLevel((l) => Math.min(3, l + 1))}
+                            >
+                              Gợi ý chữ cái
+                            </ToeicButton>
+                          </form>
+                        </>
+                      ) : (
+                        <>
+                          {listenChecked && (
+                            <ToeicBadge variant={listenChecked === 'correct' ? 'success' : 'warning'}>
+                              {listenChecked === 'correct' ? 'Chính xác tuyệt đối!' : `Bạn gõ "${typedWord}" · Đáp án đúng:`}
+                            </ToeicBadge>
+                          )}
+                          <div style={{ fontSize: '1.8rem', fontWeight: 900, color: 'var(--ds-accent)' }}>
+                            {currentCard.word}
+                          </div>
+                          <div style={{ fontSize: '0.88rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
+                            ({currentCard.part_of_speech}) {currentCard.ipa_us}
+                          </div>
+                          <div style={{ fontSize: '1.08rem', fontWeight: 800, color: 'var(--ds-success)' }}>
+                            {currentCard.meaning_vi}
+                          </div>
+                          <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.55, margin: '0.25rem 0 0', maxWidth: '640px' }}>
+                            {currentCard.example_en}
+                          </p>
+                          {currentCard.example_vi && (
+                            <p style={{ fontSize: '0.8rem', color: 'var(--ds-text-muted)', margin: 0, maxWidth: '640px', fontStyle: 'italic' }}>
+                              {currentCard.example_vi}
+                            </p>
+                          )}
+                        </>
+                      )}
+                    </div>
+
+                    <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', gap: '0.6rem', flexWrap: 'wrap' }}>
+                      <ToeicButton variant="secondary" onClick={goPrevCard}>
                         ← Thẻ trước
                       </ToeicButton>
-                      <ToeicButton variant="secondary" size="sm" onClick={handleFlipToggle}>
-                        Úp lại
-                      </ToeicButton>
-                      <ToeicButton variant="secondary" size="sm" onClick={goNextCard}>
-                        Bỏ qua / Thẻ tiếp →
+                      {!flipped && (
+                        <ToeicButton variant="secondary" onClick={handleFlipToggle}>
+                          Xem đáp án
+                        </ToeicButton>
+                      )}
+                      <ToeicButton variant={flipped ? 'primary' : 'secondary'} onClick={goNextCard}>
+                        {flipped ? 'Từ tiếp theo →' : 'Bỏ qua →'}
                       </ToeicButton>
                     </div>
-                  </div>
+                  </>
                 )}
 
                 <div style={{ marginTop: '0.85rem', fontSize: '0.74rem', color: 'var(--ds-text-muted)' }}>
-                  Mẹo: Bấm nút đánh giá bên trên để hệ thống ghi nhận từ đã học và tự động nhắc ôn đúng lúc sắp quên (hoặc dùng phím ← / → / Space).
+                  Mẹo: Dùng phím mũi tên <strong>←</strong> / <strong>→</strong> để chuyển thẻ nhanh, hoặc đổi giữa 3 chế độ học ở góc trên.
                 </div>
               </div>
             )}
@@ -745,9 +984,7 @@ export default function ThptFlashcardsPage() {
                         type="button"
                         onClick={() => {
                           setCardIndex(idx);
-                          setFlipped(false);
-                          setTypedWord('');
-                          setListenChecked(null);
+                          resetCardInteractiveState();
                           window.scrollTo({ top: 0, behavior: 'smooth' });
                         }}
                         style={{
