@@ -601,7 +601,8 @@ export default function AdminSeoAgentDashboard() {
                   </div>
                   <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)", lineHeight: 1.5 }}>
                     Kỳ 14 ngày trước: {tursoOrganic.organicPrev14d || 0} khách ·{" "}
-                    <strong>{Math.max(Number(attr.totalSeoVipConversions || 0), totalTursoVipUsers)} tài khoản VIP</strong> đến từ SEO
+                    <strong>Khách AI Search (90d): {tursoOrganic.aiReferral90d || 0}</strong> ·{" "}
+                    <strong>{Math.max(Number(attr.totalSeoVipConversions || 0), totalTursoVipUsers)} VIP</strong> từ SEO/AI
                     {totalTursoVipRevenue > 0 ? ` (${formatVnd(totalTursoVipRevenue)})` : ""}
                   </div>
                   <div style={{ marginTop: "0.45rem", fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 700 }}>
@@ -1640,6 +1641,64 @@ export default function AdminSeoAgentDashboard() {
                  ===================================================================== */}
               {activeTab === "health_revenue" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.1rem" }}>
+                  {/* White-Hat GEO & AI Search Referral Monitor */}
+                  <section style={cardStyle}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem", marginBottom: "0.7rem" }}>
+                      <div>
+                        <span style={badgeStyle}>WHITE-HAT GEO · AI SEARCH CITATION</span>
+                        <h2 style={{ margin: "0.35rem 0 0", fontSize: "1.04rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
+                          Kênh Giới thiệu Từ AI Search (ChatGPT · Perplexity · Gemini · Copilot · Claude)
+                        </h2>
+                      </div>
+                      <div style={{ display: "flex", gap: "0.45rem", flexWrap: "wrap" }}>
+                        <a href="/llms.txt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
+                          Xem llms.txt ↗
+                        </a>
+                        <a href="/llms-full.txt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
+                          Xem llms-full.txt ↗
+                        </a>
+                        <a href="/thong-ke-de-thi-tieng-anh-thpt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
+                          Trang Số liệu Gốc ↗
+                        </a>
+                      </div>
+                    </div>
+
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.8rem", marginBottom: "0.75rem" }}>
+                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Khách bấm từ AI (14 ngày)</div>
+                        <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
+                          {(tursoOrganic.aiReferral14d || 0).toLocaleString("vi-VN")} lượt
+                        </div>
+                      </div>
+                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Khách bấm từ AI (90 ngày)</div>
+                        <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
+                          {(tursoOrganic.aiReferral90d || 0).toLocaleString("vi-VN")} lượt
+                        </div>
+                      </div>
+                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Cổng Dữ liệu AI (0ms CPU)</div>
+                        <div style={{ fontSize: "0.85rem", fontWeight: 800, color: "var(--ds-success)", marginTop: "0.35rem" }}>
+                          Đang mở: llms-full.txt + Dataset JSON-LD + 18 cặp Phân biệt
+                        </div>
+                      </div>
+                    </div>
+
+                    {(tursoOrganic.aiSources || []).length > 0 ? (
+                      <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem", alignItems: "center" }}>
+                        <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Nguồn AI đã dẫn khách về:</span>
+                        {tursoOrganic.aiSources.map((s) => (
+                          <span key={s.engine} style={badgeStyle}>
+                            {s.engine}: {s.count} khách
+                          </span>
+                        ))}
+                      </div>
+                    ) : (
+                      <div style={{ fontSize: "0.8rem", color: "var(--ds-text-secondary)" }}>
+                        Bộ lắng nghe nguồn giới thiệu từ <code>chatgpt.com</code>, <code>perplexity.ai</code>, <code>gemini.google.com</code>, <code>copilot.microsoft.com</code> và <code>claude.ai</code> đã bật sẵn sàng.
+                      </div>
+                    )}
+                  </section>
                   {/* Real Turso 90-day SEO -> Signup -> VIP Revenue Attribution */}
                   <section style={cardStyle}>
                     <h2 style={{ margin: "0 0 0.3rem", fontSize: "1.05rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>

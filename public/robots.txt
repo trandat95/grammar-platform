@@ -1,3 +1,7 @@
+# GrammarPro.io.vn — Search & AI Answer Engine Crawl Policy (White-Hat GEO)
+# LLM Knowledge Index: https://grammarpro.io.vn/llms.txt
+# Full Structured Corpus Summary: https://grammarpro.io.vn/llms-full.txt
+
 User-Agent: *
 Allow: /
 Allow: /ngu-phap
@@ -6,6 +10,7 @@ Allow: /phan-biet
 Allow: /de-thi-toeic
 Allow: /de-thi-thpt
 Allow: /luyen-thi-thpt
+Allow: /thong-ke-de-thi-tieng-anh-thpt
 Allow: /tro-choi-tieng-anh
 Allow: /cong-cu
 Allow: /ve-chung-toi
@@ -15,6 +20,8 @@ Allow: /bao-mat
 Allow: /lich-thi-toeic
 Allow: /top-loi-ngu-phap-nguoi-viet
 Allow: /bai-viet
+Allow: /llms.txt
+Allow: /llms-full.txt
 Disallow: /api/
 Disallow: /admin
 Disallow: /auth/
@@ -22,5 +29,55 @@ Disallow: /checkout
 Disallow: /*?view=
 Disallow: /*&view=
 Disallow: /*lessonId=
+
+# Explicit White-Hat Access for Major AI Search & Citation Engines
+User-Agent: OAI-SearchBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: ChatGPT-User
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: GPTBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: PerplexityBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: ClaudeBot
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: Google-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
+
+User-Agent: Applebot-Extended
+Allow: /
+Disallow: /api/
+Disallow: /admin
+Disallow: /auth/
+Disallow: /checkout
 
 Sitemap: https://grammarpro.io.vn/sitemap.xml

@@ -173,7 +173,15 @@ async function triggerIndexNow() {
   const smRes = await fetch(`${SITE_URL}/sitemap.xml`);
   if (!smRes.ok) throw new Error(`Không đọc được sitemap.xml (HTTP ${smRes.status})`);
   const xml = await smRes.text();
-  const urls = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]).slice(0, 10000);
+  const sitemapLocs = [...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const urls = Array.from(
+    new Set([
+      `${SITE_URL}/llms.txt`,
+      `${SITE_URL}/llms-full.txt`,
+      `${SITE_URL}/thong-ke-de-thi-tieng-anh-thpt`,
+      ...sitemapLocs,
+    ])
+  ).slice(0, 10000);
 
   const pushRes = await fetch("https://api.indexnow.org/indexnow", {
     method: "POST",
@@ -200,14 +208,39 @@ async function triggerIndexNow() {
 
 async function fetchTursoOrganicSummary() {
   if (!isTursoConfigured()) {
-    return { available: false, organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
+    return {
+      available: false,
+      organicLast14d: 0,
+      organicPrev14d: 0,
+      aiReferral14d: 0,
+      aiReferral90d: 0,
+      aiSources: [],
+      topAiLandingPages: [],
+      pogoAlerts: [],
+      topOrganicPages: [],
+    };
   }
   try {
     const turso = getTursoClient();
     const now = Date.now();
     const d14 = new Date(now - 14 * 86400000).toISOString();
     const d28 = new Date(now - 28 * 86400000).toISOString();
-    const [lastRes, prevRes, pagesRes] = await Promise.all([
+    const d90 = new Date(now - 90 * 86400000).toISOString();
+    const aiWhereClause = `(
+      LOWER(COALESCE(first_referrer,'')) LIKE '%chatgpt.com%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%openai.com%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%perplexity.ai%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%gemini.google.%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%copilot.microsoft.%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%claude.ai%'
+      OR LOWER(COALESCE(first_referrer,'')) LIKE '%you.com%'
+      OR LOWER(COALESCE(first_utm_source,'')) LIKE '%chatgpt%'
+      OR LOWER(COALESCE(first_utm_source,'')) LIKE '%perplexity%'
+      OR LOWER(COALESCE(first_utm_source,'')) LIKE '%gemini%'
+      OR LOWER(COALESCE(first_utm_source,'')) LIKE '%copilot%'
+    )`;
+
+    const [lastRes, prevRes, pagesRes, aiRowsRes] = await Promise.all([
       turso.execute({
         sql: `SELECT COUNT(*) AS cnt FROM web_visitors
               WHERE last_seen_at >= ? AND (
@@ -237,7 +270,46 @@ async function fetchTursoOrganicSummary() {
               LIMIT 15`,
         args: [d14],
       }),
+      turso.execute({
+        sql: `SELECT first_referrer, first_utm_source, first_landing_path, last_seen_at
+              FROM web_visitors
+              WHERE last_seen_at >= ? AND ${aiWhereClause}
+              LIMIT 500`,
+        args: [d90],
+      }),
     ]);
+
+    let aiReferral14d = 0;
+    let aiReferral90d = 0;
+    const aiByEngine = {};
+    const aiByLanding = {};
+    for (const r of aiRowsRes.rows || []) {
+      aiReferral90d += 1;
+      if (String(r.last_seen_at || "") >= d14) aiReferral14d += 1;
+      const ref = `${r.first_referrer || ""} ${r.first_utm_source || ""}`.toLowerCase();
+      const engine = ref.includes("chatgpt") || ref.includes("openai")
+        ? "ChatGPT"
+        : ref.includes("perplexity")
+        ? "Perplexity"
+        : ref.includes("gemini")
+        ? "Google Gemini"
+        : ref.includes("copilot")
+        ? "Microsoft Copilot"
+        : ref.includes("claude")
+        ? "Claude AI"
+        : "AI Search khác";
+      aiByEngine[engine] = (aiByEngine[engine] || 0) + 1;
+      const lp = String(r.first_landing_path || "/").split("?")[0];
+      aiByLanding[lp] = (aiByLanding[lp] || 0) + 1;
+    }
+
+    const aiSources = Object.entries(aiByEngine)
+      .map(([engine, count]) => ({ engine, count }))
+      .sort((a, b) => b.count - a.count);
+    const topAiLandingPages = Object.entries(aiByLanding)
+      .map(([path, visits]) => ({ path, visits }))
+      .sort((a, b) => b.visits - a.visits)
+      .slice(0, 8);
 
     const pages = (pagesRes.rows || []).map((r) => {
       const visits = Number(r.visits || 0);
@@ -251,11 +323,25 @@ async function fetchTursoOrganicSummary() {
       available: true,
       organicLast14d: Number(lastRes.rows?.[0]?.cnt || 0),
       organicPrev14d: Number(prevRes.rows?.[0]?.cnt || 0),
+      aiReferral14d,
+      aiReferral90d,
+      aiSources,
+      topAiLandingPages,
       pogoAlerts,
       topOrganicPages: pages.slice(0, 8),
     };
   } catch {
-    return { available: false, organicLast14d: 0, organicPrev14d: 0, pogoAlerts: [], topOrganicPages: [] };
+    return {
+      available: false,
+      organicLast14d: 0,
+      organicPrev14d: 0,
+      aiReferral14d: 0,
+      aiReferral90d: 0,
+      aiSources: [],
+      topAiLandingPages: [],
+      pogoAlerts: [],
+      topOrganicPages: [],
+    };
   }
 }
 

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-17",
   "pairs": [
     {
       "slug": "affect-va-effect",
@@ -1056,6 +1056,562 @@
       "relatedVocabSlugs": [
         "invoice",
         "inventory"
+      ]
+    },
+    {
+      "slug": "despite-in-spite-of-va-although",
+      "title": "Phân biệt Despite, In spite of và Although, Though trong 3 giây",
+      "targetKeyword": "phân biệt despite in spite of và although",
+      "category": "Liên từ vs Giới từ nhượng bộ",
+      "toeicBand": "450–800",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "Although / Though / Even though là LIÊN TỪ nên bắt buộc đi với một MỆNH ĐỀ có động từ chia thì (S + V). Ngược lại, Despite / In spite of là GIỚI TỪ nên chỉ đi với CỤM DANH TỪ hoặc V-ing (hoặc cụm 'the fact that + S + V'). Tuyệt đối không viết 'Despite of'.",
+      "items": [
+        "Although / Though (+ S + V)",
+        "Despite / In spite of (+ N / V-ing)"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Từ loại ngữ pháp",
+          "values": [
+            "Liên từ phụ thuộc (Subordinating Conjunction)",
+            "Giới từ / Cụm giới từ (Preposition)"
+          ]
+        },
+        {
+          "criterion": "Theo sau trực tiếp",
+          "values": [
+            "Mệnh đề hoàn chỉnh: S + V chia thì",
+            "Cụm danh từ (Noun Phrase) hoặc Danh động từ (V-ing)"
+          ]
+        },
+        {
+          "criterion": "Mẹo giải đề 3 giây",
+          "values": [
+            "Sau chỗ trống tới dấu phẩy CÓ động từ chia thì → chọn Although",
+            "Sau chỗ trống tới dấu phẩy CHỈ có danh từ/V-ing → chọn Despite"
+          ]
+        },
+        {
+          "criterion": "Cách nối với mệnh đề",
+          "values": [
+            "Đi thẳng: Although it rained heavily...",
+            "Phải mượn cầu nối: Despite the fact that it rained..."
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Ghép thừa chữ 'of' sau Despite theo quán tính từ 'In spite of' (SAI: Despite of the rain → ĐÚNG: Despite the rain / In spite of the rain).",
+        "Nhầm V3/ed rút gọn trong cụm danh từ là động từ chia thì (VD: 'the delay caused by weather' chỉ là cụm danh từ → phải dùng Despite, không dùng Although)."
+      ],
+      "examples": [
+        {
+          "en": "Although the budget was limited, the research team completed the prototype ahead of schedule.",
+          "vi": "Mặc dù ngân sách hạn hẹp, nhóm nghiên cứu vẫn hoàn thành nguyên mẫu trước tiến độ."
+        },
+        {
+          "en": "Despite facing fierce competition, the local startup expanded into three new provinces.",
+          "vi": "Bất chấp việc đối mặt với cạnh tranh gay gắt, doanh nghiệp khởi nghiệp địa phương vẫn mở rộng sang ba tỉnh mới."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "------- the recent fluctuations in material costs, the contractor kept the original quotation unchanged.",
+          "options": {
+            "A": "Although",
+            "B": "Despite",
+            "C": "Even though",
+            "D": "However"
+          },
+          "answer": "B",
+          "explanationVi": "Từ chỗ trống đến dấu phẩy ('the recent fluctuations in material costs') là một CỤM DANH TỪ không có động từ chia thì → chọn giới từ (B) Despite."
+        },
+        {
+          "stem": "------- Ms. Lan had limited experience in logistics, she coordinated the international shipment flawlessly.",
+          "options": {
+            "A": "In spite of",
+            "B": "Despite",
+            "C": "Although",
+            "D": "Regardless of"
+          },
+          "answer": "C",
+          "explanationVi": "Sau chỗ trống là mệnh đề đầy đủ chủ ngữ và động từ chia thì ('Ms. Lan had...') → bắt buộc chọn liên từ (C) Although."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Trong câu tiếng Anh đã có Although/Despite ở vế đầu thì vế sau có dùng 'but' không?",
+          "answer": "TUYỆT ĐỐI KHÔNG. Đây là lỗi dịch từ tiếng Việt ('Mặc dù... nhưng...'). Trong tiếng Anh chuẩn, đã dùng Although hoặc Despite thì mệnh đề chính chỉ ngăn cách bằng dấu phẩy, không có 'but'."
+        },
+        {
+          "question": "Though có đứng cuối câu được không còn Although thì sao?",
+          "answer": "Trong giao tiếp và bài đọc, 'though' có thể đứng cuối câu làm trạng từ mang nghĩa 'tuy nhiên' (VD: The exam was tough. I passed it, though). 'Although' và 'Despite' không đứng một mình ở cuối câu như vậy."
+        }
+      ],
+      "relatedGrammarSlug": "cum-tu-va-menh-de-chi-su-nhuong-bo",
+      "relatedVocabSlugs": [
+        "budget",
+        "competition"
+      ]
+    },
+    {
+      "slug": "because-va-because-of",
+      "title": "Phân biệt Because và Because of / Due to / Owing to chuẩn thi",
+      "targetKeyword": "phân biệt because và because of",
+      "category": "Liên từ vs Giới từ chỉ nguyên nhân",
+      "toeicBand": "400–750",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "Because (cùng với Since / As / Now that) là LIÊN TỪ đi với mệnh đề hoàn chỉnh S + V. Còn Because of / Due to / Owing to / Thanks to là CỤM GIỚI TỪ chỉ đi với Cụm danh từ hoặc V-ing. Khi gặp mệnh đề quan hệ rút gọn đứng trong cụm danh từ, hãy đếm xem có động từ chia thì chính hay không trước khi chọn.",
+      "items": [
+        "Because / Since / As (+ S + V)",
+        "Because of / Due to (+ N / V-ing)"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Loại từ",
+          "values": [
+            "Liên từ phụ thuộc nối 2 mệnh đề",
+            "Cụm giới từ đứng trước danh ngữ"
+          ]
+        },
+        {
+          "criterion": "Cấu trúc theo sau",
+          "values": [
+            "S + V chia thì (+ O)",
+            "Cụm danh từ (a/an/the/tính từ sở hữu + N) hoặc V-ing"
+          ]
+        },
+        {
+          "criterion": "Từ đồng nghĩa trong đề thi",
+          "values": [
+            "since, as, now that, seeing that",
+            "due to, owing to, on account of, thanks to"
+          ]
+        },
+        {
+          "criterion": "Biến đổi sang nhau",
+          "values": [
+            "Because the flight was canceled...",
+            "Because of the flight cancellation..."
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Bẫy mệnh đề quan hệ ẩn: '------- the roads that were flooded yesterday, buses arrived late' — chữ 'were flooded' nằm trong mệnh đề phụ 'that...', phần chính chỉ là danh từ 'the roads' → phải chọn 'Because of / Due to' chứ không phải 'Because'!",
+        "Quên rằng 'Now that' bằng nghĩa 'Because' (bởi vì giờ đây) và luôn đi với S + V."
+      ],
+      "examples": [
+        {
+          "en": "The outdoor concert was postponed because heavy thunderstorms were forecast for the evening.",
+          "vi": "Buổi hòa nhạc ngoài trời bị hoãn vì giông lớn được dự báo vào buổi tối."
+        },
+        {
+          "en": "All domestic flights were delayed due to dense fog over the runway.",
+          "vi": "Toàn bộ chuyến bay nội địa bị hoãn do sương mù dày đặc trên đường băng."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "------- strong demand for eco-friendly packaging, the factory added a second production shift.",
+          "options": {
+            "A": "Because",
+            "B": "Now that",
+            "C": "Due to",
+            "D": "Since"
+          },
+          "answer": "C",
+          "explanationVi": "Cụm 'strong demand for eco-friendly packaging' là cụm danh từ (không có động từ chia thì) → chọn cụm giới từ (C) Due to."
+        },
+        {
+          "stem": "Many commuters switched to the metro line ------- ticket prices were reduced by twenty percent.",
+          "options": {
+            "A": "because of",
+            "B": "owing to",
+            "C": "because",
+            "D": "on account of"
+          },
+          "answer": "C",
+          "explanationVi": "Sau chỗ trống là mệnh đề S + V ('ticket prices were reduced...') → chọn liên từ (C) because."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Due to và Because of có khác gì nhau trong bài thi THPT và TOEIC không?",
+          "answer": "Trong cả đề thi Tốt nghiệp THPT và TOEIC hiện đại, 'due to', 'because of' và 'owing to' được dùng thay thế nhau theo sau bởi Cụm danh từ/V-ing (không ra đáp án bắt bẻ giữa due to và because of trong cùng một câu trắc nghiệm trừ khi một đáp án thiếu chữ 'to' hoặc 'of')."
+        }
+      ],
+      "relatedGrammarSlug": "cum-tu-va-menh-de-chi-ly-do",
+      "relatedVocabSlugs": [
+        "cancellation",
+        "demand"
+      ]
+    },
+    {
+      "slug": "during-va-while",
+      "title": "Phân biệt During và While (Bẫy thời gian trong THPT & TOEIC)",
+      "targetKeyword": "phân biệt during và while",
+      "category": "Giới từ vs Liên từ thời gian",
+      "toeicBand": "450–800",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "During là GIỚI TỪ chỉ đi với một CỤM DANH TỪ chỉ sự kiện/khoảng thời gian (during the meeting, during the summer) và tuyệt đối KHÔNG đi với V-ing. Ngược lại, While là LIÊN TỪ đi với mệnh đề S + V hoặc mệnh đề rút gọn đồng chủ ngữ V-ing / V3-ed (while reviewing the report).",
+      "items": [
+        "During (+ Cụm danh từ sự kiện)",
+        "While (+ S + V hoặc V-ing)"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Từ loại",
+          "values": [
+            "Giới từ (Preposition)",
+            "Liên từ (Conjunction)"
+          ]
+        },
+        {
+          "criterion": "Theo sau hợp lệ",
+          "values": [
+            "Cụm danh từ (the conference, my stay, the 1990s)",
+            "Mệnh đề S + V hoặc V-ing / V3-ed rút gọn"
+          ]
+        },
+        {
+          "criterion": "Đi với V-ing trực tiếp?",
+          "values": [
+            "KHÔNG BAO GIỜ (SAI: during studying)",
+            "CÓ (ĐÚNG: while studying)"
+          ]
+        },
+        {
+          "criterion": "Đi với con số khoảng thời gian?",
+          "values": [
+            "KHÔNG (dùng 'for 3 days', không dùng 'during 3 days')",
+            "KHÔNG"
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Thấy giới từ hay đi với V-ing nên chọn nhầm 'during + V-ing' (SAI: during working abroad → ĐÚNG: while working abroad).",
+        "Nhầm giữa 'during' (trong suốt một sự kiện có tên gọi) và 'for' (trong khoảng bao lâu kèm con số: for two weeks)."
+      ],
+      "examples": [
+        {
+          "en": "Please silence all mobile devices during the keynote presentation.",
+          "vi": "Vui lòng tắt chuông mọi thiết bị di động trong suốt bài thuyết trình chính."
+        },
+        {
+          "en": "While inspecting the warehouse, the supervisor noticed a damaged safety valve.",
+          "vi": "Trong khi kiểm tra nhà kho, người giám sát phát hiện một van an toàn bị hỏng."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "Guests are complimentary breakfast vouchers ------- their stay at the resort.",
+          "options": {
+            "A": "while",
+            "B": "during",
+            "C": "for",
+            "D": "when"
+          },
+          "answer": "B",
+          "explanationVi": "Sau chỗ trống là cụm danh từ 'their stay at the resort' → chọn giới từ chỉ giai đoạn sự kiện (B) during."
+        },
+        {
+          "stem": "------- attending the trade fair in Singapore, Mr. Minh signed two distribution contracts.",
+          "options": {
+            "A": "During",
+            "B": "For",
+            "C": "While",
+            "D": "Within"
+          },
+          "answer": "C",
+          "explanationVi": "Sau chỗ trống là V-ing rút gọn đồng chủ ngữ ('attending...') → tuyệt đối không dùng During, bắt buộc chọn liên từ (C) While."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Tại sao During là giới từ mà lại không đi được với V-ing?",
+          "answer": "Vì trong tiếng Anh, V-ing đứng sau giới từ đóng vai trò danh động từ chỉ hành động, trong khi 'during' chỉ chấp nhận danh từ chỉ một khoảng/sự kiện có khung thời gian xác định (the session, the winter). Để nói 'trong lúc đang làm V-ing', tiếng Anh quy ước dùng 'while + V-ing'."
+        }
+      ],
+      "relatedGrammarSlug": "gioi-tu",
+      "relatedVocabSlugs": [
+        "presentation",
+        "contract"
+      ]
+    },
+    {
+      "slug": "a-number-of-va-the-number-of",
+      "title": "Phân biệt A number of và The number of (Chia động từ ít hay nhiều?)",
+      "targetKeyword": "phân biệt a number of và the number of",
+      "category": "Hòa hợp Chủ ngữ – Động từ & Lượng từ",
+      "toeicBand": "500–850",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "Cả hai đều đi với DANH TỪ ĐẾM ĐƯỢC SỐ NHIỀU, nhưng chia động từ trái ngược nhau: 'A number of + N(s)' nghĩa là 'nhiều...' nên đi với ĐỘNG TỪ SỐ NHIỀU; còn 'The number of + N(s)' nghĩa là 'con số/số lượng...' nên đi với ĐỘNG TỪ SỐ ÍT. Với danh từ không đếm được, dùng 'An amount of / The amount of + V số ít'.",
+      "items": [
+        "A number of + N(s) → V số nhiều",
+        "The number of + N(s) → V số ít"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Nghĩa tiếng Việt",
+          "values": [
+            "Nhiều / Một số (= many / several)",
+            "Con số / Sĩ số / Tổng số lượng"
+          ]
+        },
+        {
+          "criterion": "Danh từ theo sau",
+          "values": [
+            "Danh từ đếm được số nhiều: N(s/es)",
+            "Danh từ đếm được số nhiều: N(s/es)"
+          ]
+        },
+        {
+          "criterion": "Động từ chính của câu",
+          "values": [
+            "ĐỘNG TỪ SỐ NHIỀU (are / have / V nguyên thể)",
+            "ĐỘNG TỪ SỐ ÍT (is / has / V-s/es)"
+          ]
+        },
+        {
+          "criterion": "Mẹo nhớ 3 giây",
+          "values": [
+            "A = Đa (số nhiều)",
+            "The = Đơn lẻ 1 con số thống kê (số ít)"
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Nhìn danh từ số nhiều đứng ngay trước động từ ('The number of applicants...') rồi chia nhầm động từ số nhiều 'have' thay vì 'has' — đây là câu bẫy kinh điển của cả đề THPT lẫn TOEIC Part 5!",
+        "Dùng 'a number of' cho danh từ không đếm được như information, equipment, traffic (phải dùng 'a large amount of / a great deal of')."
+      ],
+      "examples": [
+        {
+          "en": "A growing number of high school students are using interactive AI platforms to practice reading.",
+          "vi": "Ngày càng nhiều học sinh THPT đang sử dụng các nền tảng AI tương tác để luyện đọc hiểu."
+        },
+        {
+          "en": "The number of electric vehicles registered in major cities has doubled over the past two years.",
+          "vi": "Số lượng xe điện đăng ký tại các thành phố lớn đã tăng gấp đôi trong hai năm qua."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "The number of remote employees in our regional branch ------- increased significantly since January.",
+          "options": {
+            "A": "have",
+            "B": "has",
+            "C": "are",
+            "D": "were"
+          },
+          "answer": "B",
+          "explanationVi": "Chủ ngữ bắt đầu bằng 'The number of...' (con số nhân viên) luôn chia động từ số ít + có 'since January' (Hiện tại hoàn thành) → chọn (B) has."
+        },
+        {
+          "stem": "A large number of technical proposals ------- submitted before the Friday deadline.",
+          "options": {
+            "A": "was",
+            "B": "has been",
+            "C": "were",
+            "D": "is"
+          },
+          "answer": "C",
+          "explanationVi": "Chủ ngữ 'A large number of + N số nhiều' luôn chia động từ số nhiều → chọn (C) were."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Khi có tính từ xen giữa như 'A growing/large/small number of' thì chia động từ thế nào?",
+          "answer": "Chỉ cần nhìn mạo từ đầu tiên là 'A' hay 'The': 'A (large/growing) number of' vẫn chia ĐỘNG TỪ SỐ NHIỀU; 'The (total/growing) number of' vẫn chia ĐỘNG TỪ SỐ ÍT."
+        }
+      ],
+      "relatedGrammarSlug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+      "relatedVocabSlugs": [
+        "proposal",
+        "applicant"
+      ]
+    },
+    {
+      "slug": "stop-to-v-va-stop-ving",
+      "title": "Phân biệt Stop to V và Stop V-ing (kèm Try to V / Try V-ing)",
+      "targetKeyword": "phân biệt stop to v và stop ving",
+      "category": "Động từ đi với To-V vs V-ing đổi nghĩa",
+      "toeicBand": "450–750",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "Stop + V-ing nghĩa là 'DỪNG HẲN / TỪ BỎ việc đang làm' (stop smoking = bỏ thuốc, stop talking = ngừng nói chuyện). Còn Stop + to V nghĩa là 'DỪNG LẠI ĐỂ chuyển sang làm một hành động khác' ('to V' đóng vai trò chỉ mục đích: stop to buy gas = dừng xe lại để đổ xăng).",
+      "items": [
+        "Stop + V-ing (Từ bỏ / ngừng việc đang làm)",
+        "Stop + to V (Dừng lại để làm việc khác)"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Bản chất hành động",
+          "values": [
+            "Hành động V-ing đang diễn ra và bị chấm dứt",
+            "Hành động cũ tạm dừng nhằm thực hiện mục đích 'to V' mới"
+          ]
+        },
+        {
+          "criterion": "Ví dụ đối chiếu trực diện",
+          "values": [
+            "He stopped drinking coffee. (Anh ấy bỏ uống cà phê)",
+            "He stopped to drink coffee. (Anh ấy dừng chân ghé uống cà phê)"
+          ]
+        },
+        {
+          "criterion": "Cặp tương tự: TRY",
+          "values": [
+            "Try + V-ing: Thử làm gì xem kết quả ra sao (try restarting the PC)",
+            "Try + to V: Cố gắng, nỗ lực làm gì (try to meet the deadline)"
+          ]
+        },
+        {
+          "criterion": "Cặp tương tự: MEAN",
+          "values": [
+            "Mean + V-ing: Đồng nghĩa với, kéo theo hệ quả",
+            "Mean + to V: Có ý định làm gì (I didn't mean to interrupt)"
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Dịch chữ 'to' thành 'việc' nên thấy câu 'bác sĩ khuyên ngừng hút thuốc' lại khoanh nhầm 'stop to smoke' (nghĩa thật lại biến thành 'dừng tay lại để hút thuốc'!).",
+        "Nhầm giữa 'try to V' (nỗ lực vượt khó) và 'try V-ing' (thử một giải pháp/phương án mới)."
+      ],
+      "examples": [
+        {
+          "en": "The factory stopped using single-use plastic wrappers last quarter.",
+          "vi": "Nhà máy đã ngừng hẳn việc sử dụng bao bì nhựa dùng một lần từ quý trước."
+        },
+        {
+          "en": "On her way to the airport, Ms. Hoa stopped to pick up the signed contract.",
+          "vi": "Trên đường ra sân bay, cô Hoa dừng lại để lấy bản hợp đồng đã ký."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "If the printer still shows an error code, try ------- the power cable for thirty seconds.",
+          "options": {
+            "A": "unplug",
+            "B": "unplugging",
+            "C": "unplugged",
+            "D": "to unplugging"
+          },
+          "answer": "B",
+          "explanationVi": "Đưa ra gợi ý 'hãy thử rút dây nguồn xem có hết lỗi không' → dùng cấu trúc thử nghiệm giải pháp 'try + V-ing' → chọn (B) unplugging."
+        },
+        {
+          "stem": "Due to noise complaints, the construction crew had to stop ------- after 9:00 P.M.",
+          "options": {
+            "A": "to drill",
+            "B": "drilling",
+            "C": "drilled",
+            "D": "drill"
+          },
+          "answer": "B",
+          "explanationVi": "Do phàn nàn tiếng ồn nên đội thi công phải 'ngừng hẳn việc khoan' sau 9 giờ tối → dùng 'stop + V-ing' → chọn (B) drilling."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Có thể viết 'stop someone from V-ing' không?",
+          "answer": "CÓ, rất phổ biến trong cả đề THPT và TOEIC: 'stop / prevent / keep + tân ngữ + from + V-ing' nghĩa là 'ngăn cản ai/cái gì khỏi việc làm gì' (VD: Heavy rain stopped us from holding the event outdoors)."
+        }
+      ],
+      "relatedGrammarSlug": "dong-tu",
+      "relatedVocabSlugs": [
+        "complaint",
+        "contract"
+      ]
+    },
+    {
+      "slug": "remember-forget-to-v-va-ving",
+      "title": "Phân biệt Remember, Forget, Regret + to V và V-ing dễ nhớ nhất",
+      "targetKeyword": "phân biệt remember to v và ving",
+      "category": "Trục thời gian To-V vs V-ing",
+      "toeicBand": "450–800",
+      "updatedAt": "2026-12-17",
+      "answerFirst": "Quy tắc Trục thời gian duy nhất cho cả 3 động từ Remember / Forget / Regret: Đi với TO + V khi việc đó CHƯA XẢY RA (nhớ/quên nhiệm vụ phải làm, hoặc lấy làm tiếc sắp phải thông báo tin buồn). Đi với V-ING khi việc đó ĐÃ XẢY RA TRONG QUÁ KHỨ rồi (nhớ lại/quên mất kỷ niệm đã làm, hoặc hối hận vì chuyện đã lỡ làm).",
+      "items": [
+        "Remember / Forget / Regret + to V (Việc CHƯA làm / Nhiệm vụ)",
+        "Remember / Forget / Regret + V-ing (Việc ĐÃ xảy ra rồi)"
+      ],
+      "comparisonTable": [
+        {
+          "criterion": "Trục thời gian",
+          "values": [
+            "Hướng tới tương lai / nhiệm vụ tiếp theo",
+            "Ngoái lại quá khứ / sự việc đã hoàn tất"
+          ]
+        },
+        {
+          "criterion": "REMEMBER",
+          "values": [
+            "remember to lock: Nhớ phải khóa cửa (chưa khóa)",
+            "remember locking: Nhớ rõ là đã khóa cửa rồi"
+          ]
+        },
+        {
+          "criterion": "FORGET",
+          "values": [
+            "forget to attach: Quên không đính kèm file (chưa đính)",
+            "never forget meeting: Không bao giờ quên kỷ niệm đã gặp"
+          ]
+        },
+        {
+          "criterion": "REGRET",
+          "values": [
+            "We regret to inform/announce...: Chúng tôi rất tiếc phải thông báo...",
+            "regret missing the chance: Hối tiếc vì đã bỏ lỡ cơ hội"
+          ]
+        }
+      ],
+      "trapsVi": [
+        "Bẫy thư báo trong Đọc điền Tờ rơi THPT & Email TOEIC: Câu mở đầu thư từ chối luôn là 'We regret TO INFORM you that...' (sắp thông báo ngay sau đây), rất nhiều thí sinh thấy chữ regret liền khoanh nhầm 'informing'!",
+        "Câu mệnh lệnh đầu câu ('Please remember...', 'Don't forget...') 100% là nhắc nhiệm vụ chưa làm → luôn chọn 'to V'."
+      ],
+      "examples": [
+        {
+          "en": "Please remember to submit your travel expense receipts before Friday afternoon.",
+          "vi": "Vui lòng nhớ nộp hóa đơn công tác phí trước chiều thứ Sáu."
+        },
+        {
+          "en": "We regret to inform passengers that Flight VN218 has been delayed by forty minutes.",
+          "vi": "Chúng tôi rất tiếc phải thông báo tới hành khách rằng chuyến bay VN218 bị trễ 40 phút."
+        }
+      ],
+      "miniQuiz": [
+        {
+          "stem": "The organizing committee regrets ------- that tomorrow's seminar has been moved online.",
+          "options": {
+            "A": "announcing",
+            "B": "to announce",
+            "C": "announced",
+            "D": "announcement"
+          },
+          "answer": "B",
+          "explanationVi": "Cấu trúc thông báo trang trọng 'regret + to inform / to announce / to say' (rất tiếc phải thông báo tin sắp nêu) → chọn (B) to announce."
+        },
+        {
+          "stem": "I clearly remember ------- the signed agreement to the legal department last Tuesday.",
+          "options": {
+            "A": "send",
+            "B": "to send",
+            "C": "sending",
+            "D": "sent"
+          },
+          "answer": "C",
+          "explanationVi": "Có mốc quá khứ 'last Tuesday' — nhớ lại hành động đã thực hiện xong trong quá khứ → dùng 'remember + V-ing' → chọn (C) sending."
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Làm sao chốt nhanh Regret to V hay Regret V-ing chỉ trong 2 giây?",
+          "answer": "Nếu động từ theo sau là nhóm động từ phát ngôn thông báo (inform, announce, tell, say) thì 99% là 'regret + to V'. Với hầu hết các hành động khác đã xảy ra (buying, saying, not studying harder) thì dùng 'regret + V-ing' (hoặc 'regret having V3')."
+        }
+      ],
+      "relatedGrammarSlug": "dong-tu",
+      "relatedVocabSlugs": [
+        "agreement",
+        "seminar"
       ]
     }
   ]

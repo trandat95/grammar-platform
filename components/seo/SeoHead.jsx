@@ -43,6 +43,15 @@ export default function SeoHead({
       <link key="canonical" rel="canonical" href={canonicalUrl} />
       <link key="hreflang-vi" rel="alternate" hrefLang="vi-VN" href={canonicalUrl} />
       <link key="hreflang-default" rel="alternate" hrefLang="x-default" href={canonicalUrl} />
+      {!noIndex && (
+        <link
+          key="llms-txt"
+          rel="alternate"
+          type="text/plain"
+          href="https://grammarpro.io.vn/llms.txt"
+          title="GrammarPro LLM & AI Search Knowledge Index"
+        />
+      )}
       <meta
         key="robots"
         name="robots"

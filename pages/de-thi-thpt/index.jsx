@@ -112,6 +112,9 @@ export default function DeThiThptHubPage({
             <Link href="/thpt" style={secondaryBtnStyle}>
               Mở Phòng Thi Bấm Giờ 50 Phút
             </Link>
+            <Link href="/thong-ke-de-thi-tieng-anh-thpt" style={secondaryBtnStyle}>
+              Báo cáo Thống kê Ma trận 81 Đề &amp; Top Từ vựng 2027
+            </Link>
           </div>
         </header>
 
