@@ -1,14 +1,15 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import { getAllConfusablePairs } from "../../lib/seo/confusable-loader";
+import { getAllConfusablePairsWithDynamic } from "../../lib/seo/confusable-loader";
 import {
   buildBreadcrumbJsonLd,
   buildLearningResourceJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
-  const pairs = getAllConfusablePairs().map((p) => ({
+  const allPairs = await getAllConfusablePairsWithDynamic();
+  const pairs = allPairs.map((p) => ({
     slug: p.slug,
     title: p.title,
     items: p.items,
@@ -16,7 +17,7 @@ export async function getStaticProps() {
     toeicBand: p.toeicBand,
     answerFirst: p.answerFirst,
   }));
-  return { props: { pairs } };
+  return { props: { pairs }, revalidate: 86400 };
 }
 
 export default function ConfusablePairsHubPage({ pairs }) {

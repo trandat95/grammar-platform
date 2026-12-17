@@ -27,6 +27,8 @@ import { generatePillarArticleWithGemini, generateBacklogIdeasWithGemini } from 
 import { getGeminiPoolStatus, callGeminiWithKeyPool } from "../../lib/seo-agent/gemini-key-pool.js";
 import { audit404RedirectHygiene } from "../../lib/seo-agent/phase4-intelligence.js";
 import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../lib/seo-agent/corpus-loader.js";
+import { pickNextConfusableBacklogItem, generateConfusablePairWithGemini } from "../../lib/seo-agent/ai-confusable-writer.js";
+import { runDualEngineGeoCitationRadar } from "../../lib/seo-agent/geo-citation-radar.js";
 import { sanitizePublicText } from "../../lib/seo/constants.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
@@ -864,6 +866,52 @@ const server = http.createServer(async (req, res) => {
       return sendJson(500, { ok: false, error: e.message });
     }
   }
+  if (req.method === "POST" && url.pathname === "/api/generate-confusable") {
+    try {
+      const cfgs = await sbRest("seo_agent_config?id=eq.default&select=mode,confusable_burnin_approved_count,max_confusables_per_week");
+      const cfg = cfgs?.[0] || {};
+      const existingRows = await sbRest("seo_published_confusables?select=slug").catch(() => []);
+      const existingSlugs = (existingRows || []).map((r) => r.slug);
+      const picked = pickNextConfusableBacklogItem(existingSlugs);
+      if (!picked?.candidate) {
+        return sendJson(200, { ok: false, error: "ALL_CONFUSABLE_BACKLOG_COMPLETED" });
+      }
+      const gen = await generateConfusablePairWithGemini({
+        candidate: picked.candidate,
+        burnInApprovedCount: Number(cfg.confusable_burnin_approved_count || 0),
+      });
+      if (!gen.ok || !gen.record) {
+        return sendJson(500, { ok: false, error: gen.error || "CONFUSABLE_GEN_FAILED" });
+      }
+      await sbRest("seo_published_confusables?on_conflict=slug", {
+        method: "POST",
+        prefer: "resolution=merge-duplicates,return=minimal",
+        body: gen.record,
+      });
+      if (gen.autoPublished) {
+        await pingIndexNowBatchOnPc([`/phan-biet/${gen.record.slug}`, "/phan-biet", "/llms-full.txt"]);
+      }
+      addLog(
+        `[GEO M14.4] Sinh cặp /phan-biet/${gen.record.slug} (${gen.record.status} · GEO ${gen.record.geo_readiness_score}/100 · Overlap G4=${picked.cannibalizationOverlap})`
+      );
+      return sendJson(200, { ok: true, slug: gen.record.slug, status: gen.record.status, geoScore: gen.record.geo_readiness_score });
+    } catch (e) {
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
+  if (req.method === "POST" && url.pathname === "/api/run-geo-radar") {
+    try {
+      const report = await runDualEngineGeoCitationRadar({
+        sampleLimit: 8,
+        supabaseUrl: SUPABASE_URL,
+        serviceKey: SERVICE_KEY,
+        onLog: addLog,
+      });
+      return sendJson(200, report);
+    } catch (e) {
+      return sendJson(500, { ok: false, error: e.message });
+    }
+  }
   if (req.method === "POST" && url.pathname === "/api/review") {
     const body = await readBody(req);
     const statusMap = { approve: "approved", reject: "rejected", rollback: "rolled_back" };
@@ -961,6 +1009,8 @@ server.listen(PORT, "127.0.0.1", async () => {
         if (cfg.mode === "FULL_AUTO" && today >= unlockDate && Number(cfg.thpt_sitemap_limit || 0) < 81) {
           await fetch(`http://127.0.0.1:${PORT}/api/drip-thpt`, { method: "POST" });
         }
+        // Phase 14 (M14.4): Weekly Auto /phan-biet Confusable Pair (respects 3-pair Burn-In Gate)
+        await fetch(`http://127.0.0.1:${PORT}/api/generate-confusable`, { method: "POST" });
       } catch {}
     }
     // Immediate Wave-1 THPT Auto-Unlock on 2026-12-17 (15 days post Dec 2 GSC launch)
@@ -978,6 +1028,16 @@ server.listen(PORT, "127.0.0.1", async () => {
     // Sun: Competitor Radar + Phase 4 404 Hygiene + Auto-Healing Refresher (max 1 stale pillar/week) + Telegram Digest
     if (dayOfWeek === 0 && hourVn >= plan.sundayHour && state.lastRadarDate !== today) {
       await runCompetitorRadarOnPc();
+      try {
+        await runDualEngineGeoCitationRadar({
+          sampleLimit: 8,
+          supabaseUrl: SUPABASE_URL,
+          serviceKey: SERVICE_KEY,
+          onLog: addLog,
+        });
+      } catch (e) {
+        addLog(`GEO Citation Radar Sunday warning: ${e.message}`, "WARN");
+      }
       try {
         const hyg = await audit404RedirectHygiene();
         addLog(`[Phase 4 Chủ Nhật] ${hyg.summaryVi}`);

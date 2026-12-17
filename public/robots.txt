@@ -11,6 +11,7 @@ Allow: /de-thi-toeic
 Allow: /de-thi-thpt
 Allow: /luyen-thi-thpt
 Allow: /thong-ke-de-thi-tieng-anh-thpt
+Allow: /thong-ke-de-thi-toeic
 Allow: /tro-choi-tieng-anh
 Allow: /cong-cu
 Allow: /ve-chung-toi

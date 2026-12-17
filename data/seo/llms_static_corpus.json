@@ -1,0 +1,684 @@
+{
+  "generatedAt": "2026-12-17T07:16:25.418Z",
+  "totalThptExams": 81,
+  "totalToeicQuestions": 4000,
+  "totalToeicVocab": 1919,
+  "totalLessons": 53,
+  "totalChapters": 12,
+  "topThptVocab20": [
+    {
+      "word": "increase",
+      "pos": "v",
+      "ipa": "/ɪnˈkriːs/",
+      "meaningVi": "tăng lên",
+      "cefr": "B2",
+      "freq": 9
+    },
+    {
+      "word": "create",
+      "pos": "v",
+      "ipa": "/kriˈeɪt/",
+      "meaningVi": "tạo ra",
+      "cefr": "B2",
+      "freq": 8
+    },
+    {
+      "word": "reduce",
+      "pos": "v",
+      "ipa": "/rɪˈduːs/",
+      "meaningVi": "giảm",
+      "cefr": "B2",
+      "freq": 8
+    },
+    {
+      "word": "modern",
+      "pos": "adj",
+      "ipa": "/ˈmɑːdərn/",
+      "meaningVi": "hiện dai",
+      "cefr": "B2",
+      "freq": 7
+    },
+    {
+      "word": "decrease",
+      "pos": "v",
+      "ipa": "/ˈdiːkriːs/",
+      "meaningVi": "giảm bớt, làm giảm",
+      "cefr": "B2",
+      "freq": 7
+    },
+    {
+      "word": "encourage",
+      "pos": "v",
+      "ipa": "/ɪnˈkɜːrɪdʒ/",
+      "meaningVi": "khuyến khích",
+      "cefr": "B2",
+      "freq": 7
+    },
+    {
+      "word": "insignificant",
+      "pos": "adj",
+      "ipa": "/ˌɪnsɪɡˈnɪfɪkənt/",
+      "meaningVi": "không dang ké",
+      "cefr": "C1",
+      "freq": 7
+    },
+    {
+      "word": "various",
+      "pos": "adj",
+      "ipa": "/ˈveriəs/",
+      "meaningVi": "đa dang",
+      "cefr": "B2",
+      "freq": 7
+    },
+    {
+      "word": "worsen",
+      "pos": "v",
+      "ipa": "/ˈwɜːrsn/",
+      "meaningVi": "làm tệ hơn",
+      "cefr": "B2",
+      "freq": 7
+    },
+    {
+      "word": "culture",
+      "pos": "n",
+      "ipa": "/ˈkʌltʃər/",
+      "meaningVi": "văn hóa",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "innovation",
+      "pos": "n",
+      "ipa": "/ˌɪnəˈveɪʃn/",
+      "meaningVi": "sự đổi mới",
+      "cefr": "C1",
+      "freq": 6
+    },
+    {
+      "word": "innovative",
+      "pos": "adj",
+      "ipa": "/ˈɪnəveɪtɪv/",
+      "meaningVi": "đổi mới",
+      "cefr": "C1",
+      "freq": 6
+    },
+    {
+      "word": "development",
+      "pos": "n",
+      "ipa": "/dɪˈveləpmənt/",
+      "meaningVi": "sự phát triển",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "experience",
+      "pos": "n",
+      "ipa": "/ɪkˈspɪr.i.əns/",
+      "meaningVi": "kinh nghiệm, trải nghiệm",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "ignore",
+      "pos": "v",
+      "ipa": "/ɪɡˈnɔːr/",
+      "meaningVi": "bỏ qua, phot lờ",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "important",
+      "pos": "adj",
+      "ipa": "/ɪmˈpɔːrtnt/",
+      "meaningVi": "quan trong",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "prevent",
+      "pos": "v",
+      "ipa": "/prɪˈvent/",
+      "meaningVi": "ngăn chặn, phòng ngừa",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "promote",
+      "pos": "v",
+      "ipa": "/prəˈməʊt/",
+      "meaningVi": "thúc đẩy, khuyến khích",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "strengthen",
+      "pos": "v",
+      "ipa": "/ˈstreŋkθn/",
+      "meaningVi": "tan: KP",
+      "cefr": "B2",
+      "freq": 6
+    },
+    {
+      "word": "sustainable",
+      "pos": "adj",
+      "ipa": "/səˈsteɪnəbl/",
+      "meaningVi": "bền vững",
+      "cefr": "B2",
+      "freq": 5
+    }
+  ],
+  "topToeicTopics": [
+    {
+      "id": "VOC_COLLOCATION",
+      "nameVi": "Từ vựng & Cụm từ cố định trong thương mại (Business Vocabulary & Collocations)",
+      "band": 650,
+      "weight": 45,
+      "timeSec": 20,
+      "summaryVi": "Kiểm tra sự kết hợp từ tự nhiên (Collocations) giữa Động từ + Tân ngữ (conduct a survey, meet a deadline, reach an agreement, implement a policy), Tính từ + Danh từ (tentative schedule, complimentary breakfast, stringent regulations), hoặc Trạng từ + Tính từ/Phân từ (highly recommended, closely monitored,conveniently located)."
+    },
+    {
+      "id": "RC_P7_DETAIL_MAIN",
+      "nameVi": "Đọc hiểu Part 7: Ý chính & Chi tiết trực tiếp (Main Idea & Specific Details)",
+      "band": 550,
+      "weight": 25,
+      "timeSec": 45,
+      "summaryVi": "Áp dụng kỹ thuật Skimming (đọc tiêu đề, dòng đầu tiên của email/notice) cho câu hỏi mục đích/ý chính, và Scanning (tìm tên riêng, ngày tháng, con số, từ khóa) kết hợp nhận diện Paraphrasing (từ đồng nghĩa) cho câu hỏi chi tiết."
+    },
+    {
+      "id": "LC_P3_P4_CONVERSATION_TALK",
+      "nameVi": "Nghe hiểu Part 3 (Hội thoại) & Part 4 (Bài nói ngắn, Ngụ ý & Biểu đồ)",
+      "band": 650,
+      "weight": 20,
+      "timeSec": 12,
+      "summaryVi": "Đọc trước 3 câu hỏi và từ khóa trước khi băng chạy. Lắng nghe các từ chuyển hướng (However, Actually, Unfortunately, Wait, By the way) vì đáp án thường xuất hiện ngay sau đó. Với câu hỏi kết hợp biểu đồ (Graphic), nhìn cột thông tin KHÔNG xuất hiện trong 4 đáp án A/B/C/D क्योंकि băng sẽ đọc cột đó."
+    },
+    {
+      "id": "RC_P7_INFERENCE_CROSS",
+      "nameVi": "Đọc hiểu Part 7: Suy luận, Ngụ ý, Điền câu & Kết nối đa văn bản (Inference & Cross-Passage)",
+      "band": 750,
+      "weight": 15,
+      "timeSec": 60,
+      "summaryVi": "Bao gồm câu hỏi NOT/TRUE, câu hỏi suy luận (infer/suggest/most likely), câu hỏi ngụ ý trong chuỗi tin nhắn/chat (What does X mean when he writes...), và câu hỏi kết nối thông tin giữa 2–3 văn bản ở câu 176–200 (đối chiếu mã đơn hàng, ngày tháng, tên người, bảng giá)."
+    },
+    {
+      "id": "LC_P1_P2_DIRECT_INDIRECT",
+      "nameVi": "Nghe hiểu Part 1 (Mô tả tranh) & Part 2 (Hỏi - Đáp trực tiếp & gián tiếp)",
+      "band": 500,
+      "weight": 15,
+      "timeSec": 8,
+      "summaryVi": "Part 1: Phân biệt rõ hành động đang diễn ra (is/are being V3) vs. trạng thái hoàn tất (has/have been V3). Part 2: Bắt từ để hỏi đầu tiên (Who, Where, When, Why, How, Which, Yes/No, Choice, Tag, Statement) và loại trừ bẫy đồng âm/lặp từ; chú ý các câu trả lời gián tiếp ('I'm not sure', 'Check the schedule', 'Ask Sarah')."
+    },
+    {
+      "id": "COH_P6_SENTENCE_INSERT",
+      "nameVi": "Điền câu hoàn chỉnh vào đoạn văn Part 6 (Part 6 Sentence Insertion)",
+      "band": 700,
+      "weight": 8.4,
+      "timeSec": 35,
+      "summaryVi": "Đọc kỹ câu ngay trước và ngay sau chỗ trống. Tìm các từ khóa liên kết (Reference Clues): Đại từ chỉ định (This, These, That, Such + Noun), Đại từ nhân xưng (They, He, She, It), Từ nối (However, Therefore, Instead, For example), và sự lặp lại chủ đề / mốc thời gian."
+    },
+    {
+      "id": "GRM_POS_NOUN",
+      "nameVi": "Danh từ: Vị trí, Hậu tố & Danh từ ghép (Noun Positions & Compound Nouns)",
+      "band": 450,
+      "weight": 6.5,
+      "timeSec": 10,
+      "summaryVi": "Đứng sau mạo từ (a/an/the), tính từ sở hữu (his/her/their/our), tính từ, hoặc giới từ; làm chủ ngữ/tân ngữ. Hậu tố phổ biến: -tion, -sion, -ment, -ness, -ity, -ance, -ence, -er/-or/-ist (người)."
+    },
+    {
+      "id": "VOC_PHRASAL_PREP",
+      "nameVi": "Cụm động từ & Cụm giới từ cố định (Phrasal Verbs & Dependent Prepositions)",
+      "band": 700,
+      "weight": 6.5,
+      "timeSec": 18,
+      "summaryVi": "Các cụm động từ và tính từ đi kèm giới từ cố định: comply with, refrain from, account for, call off (cancel), put off (postpone), turn down (reject), look into (investigate), fill out (form), eligible for, subject to, responsible for, adjacent to."
+    },
+    {
+      "id": "GRM_POS_ADJ",
+      "nameVi": "Tính từ: Vị trí trước Danh từ & sau Linking Verbs",
+      "band": 450,
+      "weight": 5.5,
+      "timeSec": 10,
+      "summaryVi": "Đứng trước danh từ (a/an/the + [Adj] + Noun) hoặc sau động từ nối (be, become, remain, stay, seem, appear, look, feel, find/keep/make + O + Adj). Hậu tố: -able, -ible, -ive, -ous, -al, -ful, -ic, -less."
+    },
+    {
+      "id": "GRM_POS_ADV",
+      "nameVi": "Trạng từ: Bổ nghĩa Động từ, Tính từ, Phân từ & Cả câu",
+      "band": 450,
+      "weight": 5,
+      "timeSec": 10,
+      "summaryVi": "Đứng giữa trợ động từ và động từ chính (have/will/be + [Adv] + V3/V-ing), trước tính từ (be + [Adv] + Adj), đầu câu trước dấu phẩy, hoặc cuối câu sau tân ngữ."
+    },
+    {
+      "id": "GRM_CONN_PREP_VS_CONJ",
+      "nameVi": "Phân biệt Giới từ (+ Cụm danh từ/V-ing) và Liên từ (+ Mệnh đề S + V)",
+      "band": 550,
+      "weight": 3.5,
+      "timeSec": 14,
+      "summaryVi": "Nếu sau chỗ trống là Cụm Danh Từ / V-ing (không có động từ chia thì) -> chọn Giới từ (despite, in spite of, because of, due to, owing to, during, prior to, instead of). Nếu sau chỗ trống là Mệnh đề (S + V chia thì) -> chọn Liên từ (although, even though, though, because, since, now that, while, whereas, unless, provided that, as long as, once)."
+    },
+    {
+      "id": "GRM_PRON_CASE",
+      "nameVi": "Đại từ nhân xưng, Sở hữu & Phản thân (Personal, Possessive & Reflexive Pronouns)",
+      "band": 450,
+      "weight": 3,
+      "timeSec": 10,
+      "summaryVi": "Trước Verb chia thì dùng Đại từ chủ ngữ (I/he/she/they); sau Verb/Giới từ dùng Đại từ tân ngữ (me/him/her/them); trước Danh từ bắt buộc dùng Tính từ sở hữu (my/his/her/their/our/its); đứng một mình thay cho [Tính từ sở hữu + N] dùng Đại từ sở hữu (mine/his/hers/theirs/ours); nhấn mạnh 'tự chính ai làm' (by oneself) dùng Đại từ phản thân (-self/-selves)."
+    }
+  ],
+  "drills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "examWeightVi": "Chiếm cố định 5/40 câu (1.25 điểm) trong đề thi Tốt nghiệp THPT chuẩn cấu trúc mới 2027.",
+      "formulaSummaryVi": "Chốt câu mở đầu (chào hỏi / câu chủ đề không chứa đại từ thay thế this/that/they/however) → nối cặp Hỏi–Đáp hoặc Nguyên nhân–Kết quả → chốt câu kết (tóm lại / lời chúc)."
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "examWeightVi": "Chiếm 3–5/40 câu (0.75–1.25 điểm) thuộc phần Đọc điền đoạn văn 5 câu.",
+      "formulaSummaryVi": "Xác định khung câu đã có Chủ ngữ (S) và Động từ chính (V_chính) chưa: nếu CHƯA có V_chính → chọn động từ chia thì; nếu ĐÃ đủ S + V_chính → chọn Mệnh đề quan hệ hoặc Rút gọn V-ing / V3-ed."
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "examWeightVi": "Câu phân loại 8.5–9.5+ xuất hiện trong bài Đọc hiểu 10 câu chuẩn đề minh họa Bộ GD.",
+      "formulaSummaryVi": "Bám sát 2 mỏ neo trong câu cần chèn: (1) Từ nối chuyển ý (However, For example, As a result) và (2) Từ quy chiếu (this trend, such policies, these researchers) phải khớp danh từ câu ngay trước nó."
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "examWeightVi": "Chiếm 12/40 câu đầu tiên (3.0 điểm) — phần gỡ điểm chắc chắn nhất để vượt mốc 7.5+.",
+      "formulaSummaryVi": "6 chuyên đề cố định luôn ra: (1) Từ loại POS, (2) Trật tự cụm danh từ (OSASCOMP + N chính), (3) Rút gọn mệnh đề quan hệ (V-ing/V-ed), (4) Giới từ, (5) Danh động từ / To-V, (6) Lượng từ (other/another/many/much)."
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) rải đều trong bài Tờ rơi và Đọc hiểu từ vựng ngữ cảnh.",
+      "formulaSummaryVi": "Học theo cụm Động từ + Tân ngữ cố định (make an effort, raise awareness, pose a threat, take measures) và gốc tiểu từ Phrasal Verb (up = tăng/hoàn tất, off = tách/hủy, out = cạn/phát hiện, on = tiếp tục)."
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) trong 2 bài đọc dài — chốt chặn phân loại điểm 8.5–10.",
+      "formulaSummaryVi": "Đáp án Paraphrase đúng phải giữ nguyên 100% quan hệ logic (Nhân–Quả, Nhượng bộ, Điều kiện) và mức độ khẳng định (may/often ≠ always/only); loại ngay đáp án thêm thắt so sánh nhất hoặc tuyệt đối hóa."
+    }
+  ],
+  "provinces": [
+    {
+      "provinceSlug": "bac-ninh",
+      "provinceName": "Bắc Ninh",
+      "examCount": 7
+    },
+    {
+      "provinceSlug": "nghe-an",
+      "provinceName": "Nghệ An",
+      "examCount": 6
+    },
+    {
+      "provinceSlug": "thanh-hoa",
+      "provinceName": "Thanh Hóa",
+      "examCount": 6
+    },
+    {
+      "provinceSlug": "vinh-phuc",
+      "provinceName": "Vĩnh Phúc",
+      "examCount": 5
+    },
+    {
+      "provinceSlug": "hai-duong",
+      "provinceName": "Hải Dương",
+      "examCount": 4
+    },
+    {
+      "provinceSlug": "hai-phong",
+      "provinceName": "Hải Phòng",
+      "examCount": 4
+    },
+    {
+      "provinceSlug": "ninh-binh",
+      "provinceName": "Ninh Bình",
+      "examCount": 4
+    },
+    {
+      "provinceSlug": "ha-tinh",
+      "provinceName": "Hà Tĩnh",
+      "examCount": 3
+    },
+    {
+      "provinceSlug": "hung-yen",
+      "provinceName": "Hưng Yên",
+      "examCount": 3
+    },
+    {
+      "provinceSlug": "yen-bai",
+      "provinceName": "Yên Bái",
+      "examCount": 3
+    },
+    {
+      "provinceSlug": "phu-tho",
+      "provinceName": "Phú Thọ",
+      "examCount": 2
+    },
+    {
+      "provinceSlug": "quang-nam",
+      "provinceName": "Quảng Nam",
+      "examCount": 2
+    },
+    {
+      "provinceSlug": "tuyen-quang",
+      "provinceName": "Tuyên Quang",
+      "examCount": 2
+    },
+    {
+      "provinceSlug": "bac-giang",
+      "provinceName": "Bắc Giang",
+      "examCount": 1
+    },
+    {
+      "provinceSlug": "dak-lak",
+      "provinceName": "Đắk Lắk",
+      "examCount": 1
+    },
+    {
+      "provinceSlug": "ha-noi",
+      "provinceName": "Hà Nội",
+      "examCount": 1
+    },
+    {
+      "provinceSlug": "quang-binh",
+      "provinceName": "Quảng Bình",
+      "examCount": 1
+    },
+    {
+      "provinceSlug": "tp-hcm",
+      "provinceName": "TP.HCM",
+      "examCount": 1
+    }
+  ],
+  "chapters": [
+    {
+      "number": 1,
+      "titleVi": "Các thì",
+      "lessons": [
+        {
+          "slug": "thi-hien-tai-don",
+          "titleVi": "Thì hiện tại đơn"
+        },
+        {
+          "slug": "thi-hien-tai-tiep-dien",
+          "titleVi": "Thì hiện tại tiếp diễn"
+        },
+        {
+          "slug": "thi-hien-tai-hoan-thanh",
+          "titleVi": "Thì hiện tại hoàn thành"
+        },
+        {
+          "slug": "thi-hien-tai-hoan-thanh-tiep-dien",
+          "titleVi": "Thì hiện tại hoàn thành tiếp diễn"
+        },
+        {
+          "slug": "thi-qua-khu-don",
+          "titleVi": "Thì quá khứ đơn"
+        },
+        {
+          "slug": "thi-qua-khu-tiep-dien",
+          "titleVi": "Thì quá khứ tiếp diễn"
+        },
+        {
+          "slug": "thi-qua-khu-hoan-thanh-tien-qua-khu",
+          "titleVi": "Thì quá khứ hoàn thành / Tiền quá khứ"
+        },
+        {
+          "slug": "thi-qua-khu-hoan-thanh-tiep-dien",
+          "titleVi": "Thì quá khứ hoàn thành tiếp diễn"
+        },
+        {
+          "slug": "thi-tuong-lai-don",
+          "titleVi": "Thì tương lai đơn"
+        },
+        {
+          "slug": "tuong-lai-gan",
+          "titleVi": "Tương lai gần"
+        },
+        {
+          "slug": "thi-tuong-lai-tiep-dien",
+          "titleVi": "Thì tương lai tiếp diễn"
+        },
+        {
+          "slug": "thi-tuong-lai-hoan-thanh",
+          "titleVi": "Thì tương lai hoàn thành"
+        },
+        {
+          "slug": "thi-tuong-lai-hoan-thanh-tiep-dien",
+          "titleVi": "Thì tương lai hoàn thành tiếp diễn"
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "titleVi": "Sự phối hợp các thì",
+      "lessons": [
+        {
+          "slug": "su-phoi-hop-trong-menh-de-chinh-va-menh-de-phu",
+          "titleVi": "Sự phối hợp trong mệnh đề chính và mệnh đề phụ"
+        },
+        {
+          "slug": "su-phoi-hop-trong-menh-de-chinh-va-menh-de-trang-ngu-chi-thoi-gian",
+          "titleVi": "Sự phối hợp trong mệnh đề chính và mệnh đề trạng ngữ chỉ thời gian"
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "titleVi": "Mệnh đề và Cụm từ",
+      "lessons": [
+        {
+          "slug": "menh-de-chi-dieu-kien",
+          "titleVi": "Mệnh đề chỉ điều kiện"
+        },
+        {
+          "slug": "menh-de-sau-wish-if-only",
+          "titleVi": "Mệnh đề sau Wish, If Only"
+        },
+        {
+          "slug": "cum-tu-va-menh-de-chi-muc-dich",
+          "titleVi": "Cụm từ và mệnh đề chỉ mục đích"
+        },
+        {
+          "slug": "cum-tu-va-menh-de-chi-ket-qua",
+          "titleVi": "Cụm từ và mệnh đề chỉ kết quả"
+        },
+        {
+          "slug": "cum-tu-va-menh-de-chi-ly-do",
+          "titleVi": "Cụm từ và mệnh đề chỉ lý do"
+        },
+        {
+          "slug": "cum-tu-va-menh-de-chi-su-nhuong-bo",
+          "titleVi": "Cụm từ và mệnh đề chỉ sự nhượng bộ"
+        },
+        {
+          "slug": "menh-de-sau-as-if-as-though-it-s-time-would-rather",
+          "titleVi": "Mệnh đề sau As If, As Though, It's Time, Would Rather"
+        },
+        {
+          "slug": "menh-de-danh-tu",
+          "titleVi": "Mệnh đề danh từ"
+        },
+        {
+          "slug": "menh-de-quan-he",
+          "titleVi": "Mệnh đề quan hệ"
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "titleVi": "Sự diễn tả về số lượng",
+      "lessons": [
+        {
+          "slug": "some-any-mot-it-mot-vai",
+          "titleVi": "Some / Any (một ít, một vài)"
+        },
+        {
+          "slug": "most-most-of-phan-lon-da-so",
+          "titleVi": "Most / Most of (phần lớn, đa số)"
+        },
+        {
+          "slug": "much-many-a-great-deal-of-a-lot-of-nhieu",
+          "titleVi": "Much, Many, A great deal of, A lot of (nhiều)"
+        },
+        {
+          "slug": "few-a-few-little-a-little-it-mot-it-mot-vai",
+          "titleVi": "Few, A Few, Little, A Little (ít, một ít, một vài)"
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "titleVi": "Văn phong",
+      "lessons": [
+        {
+          "slug": "cac-cach-dien-dat-cau-van",
+          "titleVi": "Các cách diễn đạt câu văn"
+        },
+        {
+          "slug": "mot-so-tu-duoc-su-dung-duoi-dang-dong-tu-va-danh-tu",
+          "titleVi": "Một số từ được sử dụng dưới dạng động từ và danh từ"
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "titleVi": "Dạng nhấn mạnh",
+      "lessons": [
+        {
+          "slug": "nhan-manh-trong-phat-am",
+          "titleVi": "Nhấn mạnh trong phát âm"
+        },
+        {
+          "slug": "nhan-manh-trong-cach-viet",
+          "titleVi": "Nhấn mạnh trong cách viết"
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "titleVi": "Từ loại",
+      "lessons": [
+        {
+          "slug": "danh-tu",
+          "titleVi": "Danh từ"
+        },
+        {
+          "slug": "dai-tu",
+          "titleVi": "Đại từ"
+        },
+        {
+          "slug": "tinh-tu",
+          "titleVi": "Tính từ"
+        },
+        {
+          "slug": "trang-tu",
+          "titleVi": "Trạng từ"
+        },
+        {
+          "slug": "cac-muc-do-so-sanh-cua-tinh-tu-va-trang-tu",
+          "titleVi": "Các mức độ so sánh của tính từ và trạng từ"
+        },
+        {
+          "slug": "dong-tu",
+          "titleVi": "Động từ"
+        },
+        {
+          "slug": "so-tu",
+          "titleVi": "Số từ"
+        },
+        {
+          "slug": "gioi-tu",
+          "titleVi": "Giới từ"
+        },
+        {
+          "slug": "lien-tu",
+          "titleVi": "Liên từ"
+        },
+        {
+          "slug": "mao-tu",
+          "titleVi": "Mạo từ"
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "titleVi": "Từ vựng học",
+      "lessons": [
+        {
+          "slug": "cach-thanh-lap-tu",
+          "titleVi": "Cách thành lập từ"
+        },
+        {
+          "slug": "hinh-thuc-cua-tu",
+          "titleVi": "Hình thức của từ"
+        },
+        {
+          "slug": "tu-viet-tat-acronyms",
+          "titleVi": "Từ viết tắt (Acronyms)"
+        },
+        {
+          "slug": "thanh-ngu",
+          "titleVi": "Thành ngữ"
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "titleVi": "Lời nói gián tiếp",
+      "lessons": [
+        {
+          "slug": "thay-doi-thi-tinh-tu-va-trang-tu",
+          "titleVi": "Thay đổi thì, tính từ và trạng từ"
+        },
+        {
+          "slug": "cach-doi-cau-truc-tiep-sang-cau-gian-tiep",
+          "titleVi": "Cách đổi câu trực tiếp sang câu gián tiếp"
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "titleVi": "Câu chủ động - Câu bị động",
+      "lessons": [
+        {
+          "slug": "quy-tac-chuyen-cau-chu-dong-sang-cau-bi-dong",
+          "titleVi": "Quy tắc chuyển câu chủ động sang câu bị động"
+        },
+        {
+          "slug": "mot-so-dang-cau-bi-dong-dac-biet",
+          "titleVi": "Một số dạng câu bị động đặc biệt"
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "titleVi": "Câu",
+      "lessons": [
+        {
+          "slug": "phan-loai-cau-va-cac-loai-cau",
+          "titleVi": "Phân loại câu và Các loại câu"
+        },
+        {
+          "slug": "cac-mau-cau-co-ban",
+          "titleVi": "Các mẫu câu cơ bản"
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "titleVi": "Bài tập tổng hợp (Practice Test)",
+      "lessons": [
+        {
+          "slug": "viet-lai-cau-sao-cho-nghia-khong-doi-283-cau",
+          "titleVi": "Viết lại câu sao cho nghĩa không đổi (283 câu)"
+        }
+      ]
+    }
+  ]
+}

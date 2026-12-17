@@ -179,6 +179,7 @@ async function triggerIndexNow() {
       `${SITE_URL}/llms.txt`,
       `${SITE_URL}/llms-full.txt`,
       `${SITE_URL}/thong-ke-de-thi-tieng-anh-thpt`,
+      `${SITE_URL}/thong-ke-de-thi-toeic`,
       ...sitemapLocs,
     ])
   ).slice(0, 10000);
@@ -998,6 +999,63 @@ export default async function handler(req, res) {
         });
         return res.status(200).json({ ok: true, action, prevLimit: current, nextLimit });
       }
+      if (action === "review_confusable_item") {
+        const slug = String(req.body?.slug || "").trim();
+        const decision = String(req.body?.decision || "").trim();
+        if (!slug || !["approve", "archive"].includes(decision)) {
+          return res.status(400).json({ error: "Thiếu slug hoặc quyết định duyệt hợp lệ." });
+        }
+        const nextStatus = decision === "approve" ? "published" : "archived";
+        await serverClient
+          .from("seo_published_confusables")
+          .update({
+            status: nextStatus,
+            published_at: nextStatus === "published" ? new Date().toISOString() : null,
+            updated_at: new Date().toISOString(),
+          })
+          .eq("slug", slug);
+
+        if (nextStatus === "published") {
+          const { data: cfg } = await serverClient
+            .from("seo_agent_config")
+            .select("confusable_burnin_approved_count")
+            .eq("id", "default")
+            .maybeSingle();
+          const nextBurn = Number(cfg?.confusable_burnin_approved_count || 0) + 1;
+          await serverClient
+            .from("seo_agent_config")
+            .update({ confusable_burnin_approved_count: nextBurn })
+            .eq("id", "default");
+          try {
+            await res.revalidate(`/phan-biet/${slug}`);
+            await res.revalidate("/phan-biet");
+          } catch {}
+        }
+        return res.status(200).json({ ok: true, action, slug, status: nextStatus });
+      }
+      if (action === "trigger_pc_geo_action") {
+        const endpoint = String(req.body?.endpoint || "").trim();
+        if (!["generate-confusable", "run-geo-radar"].includes(endpoint)) {
+          return res.status(400).json({ error: "Endpoint PC GEO không hợp lệ." });
+        }
+        const { data: cfg } = await serverClient
+          .from("seo_agent_config")
+          .select("pc_tunnel_url")
+          .eq("id", "default")
+          .maybeSingle();
+        if (!cfg?.pc_tunnel_url) {
+          return res.status(200).json({ ok: false, error: "PC Primary hiện chưa bật Cloudflare Tunnel." });
+        }
+        try {
+          const pcRes = await fetch(`${cfg.pc_tunnel_url.replace(/\/+$/, "")}/api/${endpoint}`, {
+            method: "POST",
+          });
+          const pcJson = await pcRes.json().catch(() => ({}));
+          return res.status(200).json({ ok: pcRes.ok && pcJson?.ok !== false, action, endpoint, result: pcJson });
+        } catch (err) {
+          return res.status(200).json({ ok: false, error: `Không kết nối được PC Primary: ${err.message}` });
+        }
+      }
       return res.status(400).json({ error: "Hành động không hợp lệ." });
     }
 
@@ -1235,9 +1293,55 @@ export default async function handler(req, res) {
           : "Chờ PC Primary kết nối",
     };
 
+    const [geoConfRes, geoProbesRes, geoBotsRes] = await Promise.all([
+      serverClient
+        .from("seo_published_confusables")
+        .select("slug, title, items, category, quality_score, geo_readiness_score, status, published_at, created_at")
+        .order("created_at", { ascending: false })
+        .limit(50),
+      serverClient
+        .from("seo_geo_citation_probes")
+        .select("query_id, query_text, vertical, target_path, brand_mentioned, domain_cited, cited_url, competitors_cited, missing_angle_vi, bing_indexnow_ok, probed_at")
+        .order("probed_at", { ascending: false })
+        .limit(25),
+      serverClient
+        .from("seo_ai_bot_hits")
+        .select("hit_date, bot_name, endpoint, hit_count, last_seen_at")
+        .order("hit_date", { ascending: false })
+        .limit(60),
+    ]).catch(() => [{ data: [] }, { data: [] }, { data: [] }]);
+
+    const confRows = geoConfRes?.data || [];
+    const probeRows = geoProbesRes?.data || [];
+    const botRows = geoBotsRes?.data || [];
+    const brandMentions = probeRows.filter((p) => p.brand_mentioned).length;
+    const domainCitations = probeRows.filter((p) => p.domain_cited).length;
+    const sovPct = probeRows.length > 0 ? Math.round((domainCitations / probeRows.length) * 100) : 0;
+
+    const botTotalsMap = {};
+    for (const b of botRows) {
+      botTotalsMap[b.bot_name] = (botTotalsMap[b.bot_name] || 0) + Number(b.hit_count || 0);
+    }
+    const botHitsSummary = Object.entries(botTotalsMap)
+      .map(([botName, hits]) => ({ botName, hits }))
+      .sort((a, b) => b.hits - a.hits);
+
+    const geoAutonomous = {
+      sovPct,
+      totalProbes: probeRows.length,
+      brandMentions,
+      domainCitations,
+      recentProbes: probeRows.slice(0, 10),
+      botHitsSummary,
+      totalBotHits: botHitsSummary.reduce((acc, b) => acc + b.hits, 0),
+      pendingConfusables: confRows.filter((c) => c.status === "pending_approval"),
+      publishedConfusablesCount: confRows.filter((c) => c.status === "published").length,
+      burnInApprovedCount: Number(cfgSafe.confusable_burnin_approved_count || 0),
+    };
+
     return res.status(200).json({
       ok: true,
-      agentVersion: "v3.0",
+      agentVersion: "v3.5",
       memory,
       backlog,
       proposals: parseProposalsMarkdown(proposalsMd),
@@ -1250,6 +1354,7 @@ export default async function handler(req, res) {
       recentRuns: recentRuns || [],
       tursoOrganic,
       tursoRevenueAttribution,
+      geoAutonomous,
       geminiPool: effectiveGeminiPool,
       liveInventory: {
         sitemapUrlsLive: liveSitemapTotal,

@@ -35,6 +35,16 @@ const nextConfig = {
         "./data/seo/vocab_xray_enrichment.json",
         "./data/seo/thpt_seo_index.json",
       ],
+      "/llms.txt": [
+        "./data/seo/llms_static_corpus.json",
+        "./data/seo/blog_posts.json",
+        "./data/seo/confusable_pairs.json",
+      ],
+      "/llms-full.txt": [
+        "./data/seo/llms_static_corpus.json",
+        "./data/seo/blog_posts.json",
+        "./data/seo/confusable_pairs.json",
+      ],
       "/tu-vung-toeic/[slug]": [
         "./data/toeic/flashcards_lite.json",
         "./data/seo/unified_vocab_thpt_bridge.json",

@@ -4,25 +4,30 @@ import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import {
   getAllConfusableSlugs,
-  getConfusablePairBySlug,
+  getConfusablePairBySlugWithDynamic,
 } from "../../lib/seo/confusable-loader";
 import {
   buildBreadcrumbJsonLd,
+  buildDefinedTermJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticPaths() {
   return {
     paths: getAllConfusableSlugs().map((slug) => ({ params: { slug } })),
-    fallback: false,
+    fallback: "blocking",
   };
 }
 
 export async function getStaticProps({ params }) {
-  const data = getConfusablePairBySlug(params.slug);
+  const data = await getConfusablePairBySlugWithDynamic(params.slug);
   if (!data) return { notFound: true };
-  return { props: data };
+  return {
+    props: data,
+    revalidate: 86400,
+  };
 }
 
 export default function ConfusablePairDetailPage({ pair, prevPair, nextPair, relatedPairs }) {
@@ -43,6 +48,18 @@ export default function ConfusablePairDetailPage({ pair, prevPair, nextPair, rel
       description: metaDescription,
       path: pagePath,
       educationalLevel: `TOEIC ${pair.toeicBand}`,
+      dateModified: pair.updatedAt || "2026-12-17",
+    }),
+    buildDefinedTermJsonLd({
+      name: (pair.items || []).join(" vs "),
+      description: pair.answerFirst,
+      path: pagePath,
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: pair.title,
+      description: metaDescription,
+      path: pagePath,
+      dateModified: pair.updatedAt || "2026-12-17",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     ...(faqJsonLd ? [faqJsonLd] : []),
@@ -67,6 +84,7 @@ export default function ConfusablePairDetailPage({ pair, prevPair, nextPair, rel
 
           {/* Answer-First Box */}
           <div
+            className="geo-quotable-fact answer-first"
             style={{
               marginTop: "1rem",
               padding: "1rem 1.1rem",

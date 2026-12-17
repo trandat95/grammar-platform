@@ -1,0 +1,31 @@
+{
+  "version": "1.0",
+  "description": "25 Gold Benchmark Queries for Weekly Dual-Engine AI Citation Share-of-Voice (SOV) Radar across THPT 2027, TOEIC, and Core Grammar.",
+  "queries": [
+    { "id": "thpt_01", "vertical": "thpt", "query": "cấu trúc đề thi tiếng anh thpt quốc gia 2027 chuẩn gdpt 2018 gồm mấy câu", "targetPath": "/thong-ke-de-thi-tieng-anh-thpt" },
+    { "id": "thpt_02", "vertical": "thpt", "query": "từ vựng tiếng anh hay ra nhất trong đề thi thử thpt 2026 2027", "targetPath": "/thong-ke-de-thi-tieng-anh-thpt" },
+    { "id": "thpt_03", "vertical": "thpt", "query": "cách làm dạng bài sắp xếp hội thoại lá thư tiếng anh thpt 2027", "targetPath": "/luyen-thi-thpt/sap-xep-cau-hoi-thoai" },
+    { "id": "thpt_04", "vertical": "thpt", "query": "cách làm dạng điền mệnh đề vào đoạn văn tiếng anh thpt 2027", "targetPath": "/luyen-thi-thpt/dien-menh-de-vao-cho-trong" },
+    { "id": "thpt_05", "vertical": "thpt", "query": "cách làm bài điền câu vào vị trí I II III IV đọc hiểu thpt", "targetPath": "/luyen-thi-thpt/dien-cau-vao-doan-van" },
+    { "id": "thpt_06", "vertical": "thpt", "query": "web luyện đề thi thử tiếng anh thpt 2027 miễn phí có giải chi tiết", "targetPath": "/de-thi-thpt" },
+    { "id": "thpt_07", "vertical": "thpt", "query": "đề thi thử tiếng anh thpt sở giáo dục nghệ an 2026 có đáp án", "targetPath": "/de-thi-thpt/tinh/nghe-an" },
+    { "id": "thpt_08", "vertical": "thpt", "query": "đề thi thử tiếng anh thpt sở giáo dục bắc ninh 2026 có giải thích", "targetPath": "/de-thi-thpt/tinh/bac-ninh" },
+    { "id": "toeic_01", "vertical": "toeic", "query": "trọng số các chủ điểm ngữ pháp hay ra nhất trong toeic part 5", "targetPath": "/thong-ke-de-thi-toeic" },
+    { "id": "toeic_02", "vertical": "toeic", "query": "top bẫy ngữ pháp toeic reading người việt hay sai nhất", "targetPath": "/thong-ke-de-thi-toeic" },
+    { "id": "toeic_03", "vertical": "toeic", "query": "từ vựng toeic tần suất xuất hiện cao nhất kèm collocation", "targetPath": "/tu-vung-toeic" },
+    { "id": "toeic_04", "vertical": "toeic", "query": "bảng quy đổi điểm toeic 990 reading và listening chuẩn mới nhất", "targetPath": "/cong-cu/tinh-diem-toeic" },
+    { "id": "toeic_05", "vertical": "toeic", "query": "lộ trình tự học toeic từ 0 lên 650 trong 90 ngày cho người đi làm", "targetPath": "/bai-viet/lo-trinh-tu-hoc-toeic-0-len-650-trong-90-ngay" },
+    { "id": "toeic_06", "vertical": "toeic", "query": "web luyện đề toeic online miễn phí có giải thích chi tiết từng câu", "targetPath": "/de-thi-toeic" },
+    { "id": "toeic_07", "vertical": "toeic", "query": "bảng hậu tố từ loại danh từ tính từ trạng từ giải nhanh toeic part 5", "targetPath": "/bai-viet/bang-hau-to-tu-loai-part-5" },
+    { "id": "toeic_08", "vertical": "toeic", "query": "công cụ phân tích cấu trúc câu tiếng anh miễn phí cho người việt", "targetPath": "/cong-cu/phan-tich-cau" },
+    { "id": "grm_01", "vertical": "grammar", "query": "phân biệt despite in spite of và although trong tiếng anh nhanh nhất", "targetPath": "/phan-biet/despite-in-spite-of-va-although" },
+    { "id": "grm_02", "vertical": "grammar", "query": "phân biệt other another the other trong đề thi tiếng anh", "targetPath": "/phan-biet/other-another-the-other" },
+    { "id": "grm_03", "vertical": "grammar", "query": "phân biệt a number of và the number of chia động từ thế nào", "targetPath": "/phan-biet/a-number-of-va-the-number-of" },
+    { "id": "grm_04", "vertical": "grammar", "query": "phân biệt because và because of quy tắc 3 giây", "targetPath": "/phan-biet/because-va-because-of" },
+    { "id": "grm_05", "vertical": "grammar", "query": "phân biệt during và while trong tiếng anh", "targetPath": "/phan-biet/during-va-while" },
+    { "id": "grm_06", "vertical": "grammar", "query": "phân biệt stop to v và stop ving có ví dụ", "targetPath": "/phan-biet/stop-to-v-va-stop-ving" },
+    { "id": "grm_07", "vertical": "grammar", "query": "phân biệt 12 thì tiếng anh công thức dấu hiệu nhận biết dễ nhớ", "targetPath": "/ngu-phap" },
+    { "id": "grm_08", "vertical": "grammar", "query": "top lỗi ngữ pháp tiếng anh người việt hay mắc nhất", "targetPath": "/top-loi-ngu-phap-nguoi-viet" },
+    { "id": "grm_09", "vertical": "grammar", "query": "cách rút gọn mệnh đề quan hệ bằng V-ing V3 ed và To-V", "targetPath": "/ngu-phap/menh-de-quan-he" }
+  ]
+}

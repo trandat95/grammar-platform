@@ -1,0 +1,468 @@
+{
+  "schemaVersion": "1.0",
+  "publisher": "GrammarPro.io.vn",
+  "sourceUrl": "https://grammarpro.io.vn/thong-ke-de-thi-tieng-anh-thpt",
+  "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "dateModified": "2026-12-17",
+  "corpusSummary": {
+    "totalExams": 81,
+    "totalQuestionsAnalyzed": 3240,
+    "totalProvinces": 18,
+    "totalVocabCards": 703,
+    "cefrCounts": {
+      "B1": 93,
+      "B2": 486,
+      "C1": 124
+    }
+  },
+  "provinces": [
+    {
+      "provinceSlug": "bac-ninh",
+      "provinceName": "Bắc Ninh",
+      "examCount": 7,
+      "questionCount": 280
+    },
+    {
+      "provinceSlug": "nghe-an",
+      "provinceName": "Nghệ An",
+      "examCount": 6,
+      "questionCount": 240
+    },
+    {
+      "provinceSlug": "thanh-hoa",
+      "provinceName": "Thanh Hóa",
+      "examCount": 6,
+      "questionCount": 240
+    },
+    {
+      "provinceSlug": "vinh-phuc",
+      "provinceName": "Vĩnh Phúc",
+      "examCount": 5,
+      "questionCount": 200
+    },
+    {
+      "provinceSlug": "hai-duong",
+      "provinceName": "Hải Dương",
+      "examCount": 4,
+      "questionCount": 160
+    },
+    {
+      "provinceSlug": "hai-phong",
+      "provinceName": "Hải Phòng",
+      "examCount": 4,
+      "questionCount": 160
+    },
+    {
+      "provinceSlug": "ninh-binh",
+      "provinceName": "Ninh Bình",
+      "examCount": 4,
+      "questionCount": 160
+    },
+    {
+      "provinceSlug": "ha-tinh",
+      "provinceName": "Hà Tĩnh",
+      "examCount": 3,
+      "questionCount": 120
+    },
+    {
+      "provinceSlug": "hung-yen",
+      "provinceName": "Hưng Yên",
+      "examCount": 3,
+      "questionCount": 120
+    },
+    {
+      "provinceSlug": "yen-bai",
+      "provinceName": "Yên Bái",
+      "examCount": 3,
+      "questionCount": 120
+    },
+    {
+      "provinceSlug": "phu-tho",
+      "provinceName": "Phú Thọ",
+      "examCount": 2,
+      "questionCount": 80
+    },
+    {
+      "provinceSlug": "quang-nam",
+      "provinceName": "Quảng Nam",
+      "examCount": 2,
+      "questionCount": 80
+    },
+    {
+      "provinceSlug": "tuyen-quang",
+      "provinceName": "Tuyên Quang",
+      "examCount": 2,
+      "questionCount": 80
+    },
+    {
+      "provinceSlug": "bac-giang",
+      "provinceName": "Bắc Giang",
+      "examCount": 1,
+      "questionCount": 40
+    },
+    {
+      "provinceSlug": "dak-lak",
+      "provinceName": "Đắk Lắk",
+      "examCount": 1,
+      "questionCount": 40
+    },
+    {
+      "provinceSlug": "ha-noi",
+      "provinceName": "Hà Nội",
+      "examCount": 1,
+      "questionCount": 40
+    },
+    {
+      "provinceSlug": "quang-binh",
+      "provinceName": "Quảng Bình",
+      "examCount": 1,
+      "questionCount": 40
+    },
+    {
+      "provinceSlug": "tp-hcm",
+      "provinceName": "TP.HCM",
+      "examCount": 1,
+      "questionCount": 40
+    }
+  ],
+  "drills": [
+    {
+      "seoSlug": "sap-xep-cau-hoi-thoai",
+      "shortLabel": "Sắp xếp Hội thoại & Đoạn văn",
+      "examWeightVi": "Chiếm cố định 5/40 câu (1.25 điểm) trong đề thi Tốt nghiệp THPT chuẩn cấu trúc mới 2027.",
+      "totalQuestionsInPack": 120
+    },
+    {
+      "seoSlug": "dien-menh-de-vao-cho-trong",
+      "shortLabel": "Đọc điền Khuyết Mệnh đề",
+      "examWeightVi": "Chiếm 3–5/40 câu (0.75–1.25 điểm) thuộc phần Đọc điền đoạn văn 5 câu.",
+      "totalQuestionsInPack": 120
+    },
+    {
+      "seoSlug": "dien-cau-vao-doan-van",
+      "shortLabel": "Điền câu vào đoạn [I]–[IV]",
+      "examWeightVi": "Câu phân loại 8.5–9.5+ xuất hiện trong bài Đọc hiểu 10 câu chuẩn đề minh họa Bộ GD.",
+      "totalQuestionsInPack": 79
+    },
+    {
+      "seoSlug": "doc-dien-ngu-phap-to-roi-thong-bao",
+      "shortLabel": "Đọc điền Quảng cáo & Tờ rơi",
+      "examWeightVi": "Chiếm 12/40 câu đầu tiên (3.0 điểm) — phần gỡ điểm chắc chắn nhất để vượt mốc 7.5+.",
+      "totalQuestionsInPack": 150
+    },
+    {
+      "seoSlug": "cum-tu-co-dinh-va-cum-dong-tu",
+      "shortLabel": "Collocations & Cụm động từ",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) rải đều trong bài Tờ rơi và Đọc hiểu từ vựng ngữ cảnh.",
+      "totalQuestionsInPack": 150
+    },
+    {
+      "seoSlug": "viet-lai-cau-paraphrase-va-suy-luan",
+      "shortLabel": "Paraphrase & Suy luận Đọc hiểu",
+      "examWeightVi": "Chiếm 4–6/40 câu (1.0–1.5 điểm) trong 2 bài đọc dài — chốt chặn phân loại điểm 8.5–10.",
+      "totalQuestionsInPack": 120
+    }
+  ],
+  "top30Vocab": [
+    {
+      "rank": 1,
+      "word": "increase",
+      "pos": "v",
+      "ipaUs": "/ɪnˈkriːs/",
+      "meaningVi": "tăng lên",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 9
+    },
+    {
+      "rank": 2,
+      "word": "create",
+      "pos": "v",
+      "ipaUs": "/kriˈeɪt/",
+      "meaningVi": "tạo ra",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 8
+    },
+    {
+      "rank": 3,
+      "word": "reduce",
+      "pos": "v",
+      "ipaUs": "/rɪˈduːs/",
+      "meaningVi": "giảm",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 8
+    },
+    {
+      "rank": 4,
+      "word": "modern",
+      "pos": "adj",
+      "ipaUs": "/ˈmɑːdərn/",
+      "meaningVi": "hiện dai",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 7
+    },
+    {
+      "rank": 5,
+      "word": "decrease",
+      "pos": "v",
+      "ipaUs": "/ˈdiːkriːs/",
+      "meaningVi": "giảm bớt, làm giảm",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 7
+    },
+    {
+      "rank": 6,
+      "word": "encourage",
+      "pos": "v",
+      "ipaUs": "/ɪnˈkɜːrɪdʒ/",
+      "meaningVi": "khuyến khích",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 7
+    },
+    {
+      "rank": 7,
+      "word": "insignificant",
+      "pos": "adj",
+      "ipaUs": "/ˌɪnsɪɡˈnɪfɪkənt/",
+      "meaningVi": "không dang ké",
+      "cefr": "C1",
+      "scoreBand": "8.5-10.0",
+      "freq": 7
+    },
+    {
+      "rank": 8,
+      "word": "various",
+      "pos": "adj",
+      "ipaUs": "/ˈveriəs/",
+      "meaningVi": "đa dang",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 7
+    },
+    {
+      "rank": 9,
+      "word": "worsen",
+      "pos": "v",
+      "ipaUs": "/ˈwɜːrsn/",
+      "meaningVi": "làm tệ hơn",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 7
+    },
+    {
+      "rank": 10,
+      "word": "culture",
+      "pos": "n",
+      "ipaUs": "/ˈkʌltʃər/",
+      "meaningVi": "văn hóa",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 11,
+      "word": "innovation",
+      "pos": "n",
+      "ipaUs": "/ˌɪnəˈveɪʃn/",
+      "meaningVi": "sự đổi mới",
+      "cefr": "C1",
+      "scoreBand": "8.5-10.0",
+      "freq": 6
+    },
+    {
+      "rank": 12,
+      "word": "innovative",
+      "pos": "adj",
+      "ipaUs": "/ˈɪnəveɪtɪv/",
+      "meaningVi": "đổi mới",
+      "cefr": "C1",
+      "scoreBand": "8.5-10.0",
+      "freq": 6
+    },
+    {
+      "rank": 13,
+      "word": "development",
+      "pos": "n",
+      "ipaUs": "/dɪˈveləpmənt/",
+      "meaningVi": "sự phát triển",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 14,
+      "word": "experience",
+      "pos": "n",
+      "ipaUs": "/ɪkˈspɪr.i.əns/",
+      "meaningVi": "kinh nghiệm, trải nghiệm",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 15,
+      "word": "ignore",
+      "pos": "v",
+      "ipaUs": "/ɪɡˈnɔːr/",
+      "meaningVi": "bỏ qua, phot lờ",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 16,
+      "word": "important",
+      "pos": "adj",
+      "ipaUs": "/ɪmˈpɔːrtnt/",
+      "meaningVi": "quan trong",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 17,
+      "word": "prevent",
+      "pos": "v",
+      "ipaUs": "/prɪˈvent/",
+      "meaningVi": "ngăn chặn, phòng ngừa",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 18,
+      "word": "promote",
+      "pos": "v",
+      "ipaUs": "/prəˈməʊt/",
+      "meaningVi": "thúc đẩy, khuyến khích",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 19,
+      "word": "strengthen",
+      "pos": "v",
+      "ipaUs": "/ˈstreŋkθn/",
+      "meaningVi": "tan: KP",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 6
+    },
+    {
+      "rank": 20,
+      "word": "sustainable",
+      "pos": "adj",
+      "ipaUs": "/səˈsteɪnəbl/",
+      "meaningVi": "bền vững",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 21,
+      "word": "authentic",
+      "pos": "adj",
+      "ipaUs": "/ɔːˈθen.tɪk/",
+      "meaningVi": "thật",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 22,
+      "word": "avoid",
+      "pos": "v",
+      "ipaUs": "/əˈvɔɪd/",
+      "meaningVi": "tránh, né tfanh",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 23,
+      "word": "challenge",
+      "pos": "n",
+      "ipaUs": "/ˈtʃælɪndʒ/",
+      "meaningVi": "thách thức",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 24,
+      "word": "control",
+      "pos": "v",
+      "ipaUs": "/kənˈtroʊl/",
+      "meaningVi": "kiêm soát",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 25,
+      "word": "crucial",
+      "pos": "adj",
+      "ipaUs": "/ˈkruː.ʃəl/",
+      "meaningVi": "rất quan trong, then chốt",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 26,
+      "word": "limited",
+      "pos": "adj",
+      "ipaUs": "/ˈlɪmɪtɪd/",
+      "meaningVi": "hạn chế",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 27,
+      "word": "local",
+      "pos": "adj",
+      "ipaUs": "/ˈloʊkl/",
+      "meaningVi": "thuộc địa phương",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 28,
+      "word": "manage",
+      "pos": "v",
+      "ipaUs": "/ˈmæn.ɪdʒ/",
+      "meaningVi": "quan lý, xoay sở",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 29,
+      "word": "reduction",
+      "pos": "n",
+      "ipaUs": "/rɪˈdʌk.ʃən/",
+      "meaningVi": "sự giả",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    },
+    {
+      "rank": 30,
+      "word": "reliable",
+      "pos": "adj",
+      "ipaUs": "/rɪˈlaɪəbl/",
+      "meaningVi": "đáng tin cậy",
+      "cefr": "B2",
+      "scoreBand": "7.0-8.5",
+      "freq": 5
+    }
+  ]
+}

@@ -10,6 +10,7 @@ import {
   buildBreadcrumbJsonLd,
   buildCanonicalUrl,
   buildFaqJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -59,6 +60,12 @@ export default function BlogArticlePage({ post, related = [] }) {
 
   const jsonLd = [
     articleJsonLd,
+    buildSpeakableWebPageJsonLd({
+      name: post.title,
+      description: post.description,
+      path: pagePath,
+      dateModified: `${effectiveModifiedDate}T00:00:00+07:00`,
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(post.faqs || []),
   ].filter(Boolean);
@@ -83,7 +90,7 @@ export default function BlogArticlePage({ post, related = [] }) {
             <AiContentBadge label="Biên soạn & Kiểm duyệt Học thuật GrammarPro" compact />
           </div>
           <h1 style={h1Style}>{post.title}</h1>
-          <p style={leadStyle}>{post.summary}</p>
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>{post.summary}</p>
         </header>
 
         {(post.sections || []).map((sec, idx) => (

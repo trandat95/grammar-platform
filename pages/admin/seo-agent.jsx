@@ -1641,48 +1641,168 @@ export default function AdminSeoAgentDashboard() {
                  ===================================================================== */}
               {activeTab === "health_revenue" && (
                 <div style={{ display: "flex", flexDirection: "column", gap: "1.1rem" }}>
-                  {/* White-Hat GEO & AI Search Referral Monitor */}
+                  {/* White-Hat GEO & Autonomous AI Search Command Monitor (Phase 14) */}
                   <section style={cardStyle}>
-                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem", marginBottom: "0.7rem" }}>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.6rem", marginBottom: "0.75rem" }}>
                       <div>
-                        <span style={badgeStyle}>WHITE-HAT GEO · AI SEARCH CITATION</span>
+                        <span style={badgeStyle}>PHASE 14 · AUTONOMOUS WHITE-HAT GEO v3.5</span>
                         <h2 style={{ margin: "0.35rem 0 0", fontSize: "1.04rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>
-                          Kênh Giới thiệu Từ AI Search (ChatGPT · Perplexity · Gemini · Copilot · Claude)
+                          Trung Tâm AI Search (ChatGPT · Perplexity · Gemini · Copilot · Claude)
                         </h2>
                       </div>
                       <div style={{ display: "flex", gap: "0.45rem", flexWrap: "wrap" }}>
                         <a href="/llms.txt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
-                          Xem llms.txt ↗
+                          llms.txt ↗
                         </a>
                         <a href="/llms-full.txt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
-                          Xem llms-full.txt ↗
+                          llms-full.txt ↗
                         </a>
                         <a href="/thong-ke-de-thi-tieng-anh-thpt" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
-                          Trang Số liệu Gốc ↗
+                          Dataset THPT ↗
+                        </a>
+                        <a href="/thong-ke-de-thi-toeic" target="_blank" rel="noopener noreferrer" className="ds-focusable" style={secondaryBtnStyle}>
+                          Dataset TOEIC ↗
                         </a>
                       </div>
                     </div>
 
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(200px, 1fr))", gap: "0.8rem", marginBottom: "0.75rem" }}>
-                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
-                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Khách bấm từ AI (14 ngày)</div>
-                        <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
-                          {(tursoOrganic.aiReferral14d || 0).toLocaleString("vi-VN")} lượt
-                        </div>
-                      </div>
-                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
-                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Khách bấm từ AI (90 ngày)</div>
-                        <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
-                          {(tursoOrganic.aiReferral90d || 0).toLocaleString("vi-VN")} lượt
-                        </div>
-                      </div>
-                      <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
-                        <div style={{ fontSize: "0.76rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Cổng Dữ liệu AI (0ms CPU)</div>
-                        <div style={{ fontSize: "0.85rem", fontWeight: 800, color: "var(--ds-success)", marginTop: "0.35rem" }}>
-                          Đang mở: llms-full.txt + Dataset JSON-LD + 18 cặp Phân biệt
-                        </div>
-                      </div>
-                    </div>
+                    {(() => {
+                      const geo = data?.geoAutonomous || {};
+                      return (
+                        <>
+                          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: "0.75rem", marginBottom: "0.85rem" }}>
+                            <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>AI Citation SOV</div>
+                              <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
+                                {geo.sovPct || 0}% ({geo.domainCitations || 0}/{geo.totalProbes || 0})
+                              </div>
+                            </div>
+                            <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Khách từ AI (14d / 90d)</div>
+                              <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-accent)", marginTop: "0.2rem" }}>
+                                {(tursoOrganic.aiReferral14d || 0)} / {(tursoOrganic.aiReferral90d || 0)}
+                              </div>
+                            </div>
+                            <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>AI Bot Crawl (/llms*)</div>
+                              <div style={{ fontSize: "1.3rem", fontWeight: 800, color: "var(--ds-success)", marginTop: "0.2rem" }}>
+                                {(geo.totalBotHits || 0).toLocaleString("vi-VN")} lượt
+                              </div>
+                            </div>
+                            <div style={{ padding: "0.75rem 0.9rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-border)" }}>
+                              <div style={{ fontSize: "0.75rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Burn-In /phan-biet</div>
+                              <div style={{ fontSize: "1.05rem", fontWeight: 800, color: (geo.burnInApprovedCount || 0) >= 3 ? "var(--ds-success)" : "var(--ds-warning)", marginTop: "0.3rem" }}>
+                                {Math.min(3, geo.burnInApprovedCount || 0)}/3 {(geo.burnInApprovedCount || 0) >= 3 ? "· FULL_AUTO" : "· Cần duyệt tay"}
+                              </div>
+                            </div>
+                          </div>
+
+                          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.55rem", marginBottom: "0.85rem" }}>
+                            <button
+                              type="button"
+                              disabled={Boolean(busyAction)}
+                              onClick={() => runAction("trigger_pc_geo_action", { endpoint: "run-geo-radar" })}
+                              className="ds-focusable"
+                              style={primaryBtnStyle}
+                            >
+                              {busyAction === "trigger_pc_geo_action" ? "Đang chạy trên PC..." : "Chạy AI Citation SOV Radar (PC)"}
+                            </button>
+                            <button
+                              type="button"
+                              disabled={Boolean(busyAction)}
+                              onClick={() => runAction("trigger_pc_geo_action", { endpoint: "generate-confusable" })}
+                              className="ds-focusable"
+                              style={secondaryBtnStyle}
+                            >
+                              Sinh 1 cặp /phan-biet mới (PC)
+                            </button>
+                          </div>
+
+                          {(geo.pendingConfusables || []).length > 0 && (
+                            <div style={{ marginBottom: "0.85rem", padding: "0.85rem", borderRadius: "10px", backgroundColor: "var(--ds-bg-elevated)", border: "1px solid var(--ds-warning-border)" }}>
+                              <div style={{ fontSize: "0.82rem", fontWeight: 800, color: "var(--ds-warning)", marginBottom: "0.55rem" }}>
+                                Hàng đợi duyệt Burn-In /phan-biet ({geo.pendingConfusables.length} cặp chờ duyệt)
+                              </div>
+                              <div style={{ display: "flex", flexDirection: "column", gap: "0.5rem" }}>
+                                {geo.pendingConfusables.map((c) => (
+                                  <div key={c.slug} style={{ display: "flex", justifyContent: "space-between", alignItems: "center", flexWrap: "wrap", gap: "0.5rem", padding: "0.55rem 0.7rem", borderRadius: "8px", backgroundColor: "var(--ds-card)", border: "1px solid var(--ds-border)" }}>
+                                    <div>
+                                      <div style={{ fontSize: "0.84rem", fontWeight: 800, color: "var(--ds-text-heading)" }}>{c.title}</div>
+                                      <div style={{ fontSize: "0.75rem", color: "var(--ds-text-secondary)" }}>
+                                        /phan-biet/{c.slug} · Quality {c.quality_score}/100 · GEO {c.geo_readiness_score}/100
+                                      </div>
+                                    </div>
+                                    <div style={{ display: "flex", gap: "0.4rem" }}>
+                                      <button
+                                        type="button"
+                                        disabled={Boolean(busyAction)}
+                                        onClick={() => runAction("review_confusable_item", { slug: c.slug, decision: "approve" })}
+                                        style={{ ...primaryBtnStyle, padding: "0.35rem 0.7rem", fontSize: "0.76rem" }}
+                                      >
+                                        Duyệt xuất bản
+                                      </button>
+                                      <button
+                                        type="button"
+                                        disabled={Boolean(busyAction)}
+                                        onClick={() => runAction("review_confusable_item", { slug: c.slug, decision: "archive" })}
+                                        style={{ ...secondaryBtnStyle, padding: "0.35rem 0.7rem", fontSize: "0.76rem" }}
+                                      >
+                                        Bỏ qua
+                                      </button>
+                                    </div>
+                                  </div>
+                                ))}
+                              </div>
+                            </div>
+                          )}
+
+                          {(geo.botHitsSummary || []).length > 0 && (
+                            <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem", alignItems: "center", marginBottom: "0.65rem" }}>
+                              <span style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-text-secondary)" }}>Bot AI đã quét:</span>
+                              {geo.botHitsSummary.map((b) => (
+                                <span key={b.botName} style={badgeStyle}>
+                                  {b.botName}: {b.hits}
+                                </span>
+                              ))}
+                            </div>
+                          )}
+
+                          {(geo.recentProbes || []).length > 0 && (
+                            <div style={{ marginBottom: "0.75rem", overflowX: "auto" }}>
+                              <div style={{ fontSize: "0.8rem", fontWeight: 800, color: "var(--ds-text-heading)", marginBottom: "0.4rem" }}>
+                                Kết quả dò trích dẫn AI gần nhất ({geo.recentProbes.length} truy vấn)
+                              </div>
+                              <table style={{ width: "100%", borderCollapse: "collapse", fontSize: "0.78rem" }}>
+                                <thead>
+                                  <tr>
+                                    <th style={{ textAlign: "left", padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>Truy vấn vàng</th>
+                                    <th style={{ textAlign: "left", padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>Trích dẫn</th>
+                                    <th style={{ textAlign: "left", padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>Đối thủ AI nhắc</th>
+                                    <th style={{ textAlign: "left", padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>Góc dữ liệu cần bổ sung</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                  {geo.recentProbes.map((pr, idx) => (
+                                    <tr key={`${pr.query_id}_${idx}`}>
+                                      <td style={{ padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>{pr.query_text}</td>
+                                      <td style={{ padding: "0.45rem", borderBottom: "1px solid var(--ds-border)", fontWeight: 800, color: pr.domain_cited ? "var(--ds-success)" : "var(--ds-text-muted)" }}>
+                                        {pr.domain_cited ? "✓ Có link" : pr.brand_mentioned ? "• Nhắc tên" : "Chưa có"}
+                                      </td>
+                                      <td style={{ padding: "0.45rem", borderBottom: "1px solid var(--ds-border)" }}>
+                                        {(pr.competitors_cited || []).join(", ") || "—"}
+                                      </td>
+                                      <td style={{ padding: "0.45rem", borderBottom: "1px solid var(--ds-border)", color: "var(--ds-text-secondary)" }}>
+                                        {pr.missing_angle_vi || "—"}
+                                      </td>
+                                    </tr>
+                                  ))}
+                                </tbody>
+                              </table>
+                            </div>
+                          )}
+                        </>
+                      );
+                    })()}
 
                     {(tursoOrganic.aiSources || []).length > 0 ? (
                       <div style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem", alignItems: "center" }}>

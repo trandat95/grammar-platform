@@ -6,7 +6,7 @@ import { getAllVocabModuleSlugs, getGoldVocabSlugs, getSitemapVocabSlugs } from 
 import { getAllMockExamSlugs } from "../lib/seo/exam-loader";
 import { getAllBlogPostsWithDynamic } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
-import { getAllConfusablePairs } from "../lib/seo/confusable-loader";
+import { getAllConfusablePairsWithDynamic } from "../lib/seo/confusable-loader";
 import { getThptSeoIndex } from "../lib/seo/thpt-loader";
 import { supabaseServer } from "../lib/supabase/server";
 
@@ -181,7 +181,10 @@ export async function getServerSideProps({ res }) {
     })),
   ];
 
-  const confusablePairs = typeof getAllConfusablePairs === "function" ? getAllConfusablePairs() : [];
+  const confusablePairs =
+    typeof getAllConfusablePairsWithDynamic === "function"
+      ? await getAllConfusablePairsWithDynamic()
+      : [];
   const confusableHubLastmod = getLatestDate(
     confusablePairs.map((pair) => pair.updatedAt),
     CLUSTER_LASTMOD.confusable

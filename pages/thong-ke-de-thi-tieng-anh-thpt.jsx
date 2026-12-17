@@ -3,11 +3,14 @@ import path from "path";
 import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
+import GeoCitationBox from "../components/seo/GeoCitationBox";
 import {
+  SITE_URL,
   buildBreadcrumbJsonLd,
   buildDatasetJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
   sanitizePublicText,
 } from "../lib/seo/constants";
 
@@ -182,6 +185,7 @@ export default function ThptEmpiricalBenchmarkPage({
       description,
       path: pagePath,
       dateModified: "2026-12-17",
+      distributionUrl: "/data/seo/public_thpt_benchmark.json",
       keywords: [
         "cấu trúc đề thi tiếng anh thpt 2027",
         "thống kê đề thi thử tiếng anh thpt",
@@ -199,6 +203,13 @@ export default function ThptEmpiricalBenchmarkPage({
       description,
       path: pagePath,
       educationalLevel: "Lớp 12 / Ôn thi Tốt nghiệp THPT",
+      dateModified: "2026-12-17",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: `Thống Kê Ma Trận ${totalExams} Đề Tiếng Anh THPT 2027`,
+      description,
+      path: pagePath,
+      dateModified: "2026-12-17",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(faqs),
@@ -222,6 +233,7 @@ export default function ThptEmpiricalBenchmarkPage({
           </h1>
 
           <div
+            className="geo-quotable-fact answer-first"
             style={{
               marginTop: "0.95rem",
               padding: "1rem 1.15rem",
@@ -416,6 +428,14 @@ export default function ThptEmpiricalBenchmarkPage({
             ))}
           </div>
         </section>
+
+        {/* Open Data & 1-Click Citation Box */}
+        <GeoCitationBox
+          title={`Thống Kê Ma Trận ${totalExams} Đề Thi Thử Tiếng Anh THPT 2027 (${totalQuestionsAnalyzed.toLocaleString("vi-VN")} Câu Hỏi)`}
+          canonicalUrl={`${SITE_URL}${pagePath}`}
+          dateModified="2026-12-17"
+          jsonDataUrl="/data/seo/public_thpt_benchmark.json"
+        />
       </article>
     </PublicSeoLayout>
   );
