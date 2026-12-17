@@ -1,6 +1,6 @@
 {
-  "agent_version": "1.0.0",
-  "autonomy_level": "LEVEL_A_HUMAN_APPROVAL",
+  "agent_version": "3.0.0",
+  "autonomy_level": "FULL_AUTO_PC_PRIMARY_WITH_GUARDRAILS",
   "domain": "https://grammarpro.io.vn",
   "brand_entities": {
     "same_as": [
@@ -17,10 +17,10 @@
   },
   "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) trên 3 phân khu (Ngữ pháp · TOEIC AI · Thi THPT Quốc Gia) chuyển đổi sang 100 phút trải nghiệm VIP và gói VIP.",
   "created_at": "2026-12-03",
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-17",
   "site_inventory": {
-    "sitemap_urls_wave1": 404,
-    "total_reachable_seo_urls": 2222,
+    "sitemap_urls_wave1": 485,
+    "total_reachable_seo_urls": 2232,
     "clusters": [
       {
         "id": "grammar",
@@ -33,7 +33,7 @@
         "id": "vocab",
         "label": "1.859 Từ vựng TOEIC + 682 từ giao THPT (100% US IPA + ISR)",
         "path": "/tu-vung-toeic",
-        "sitemapCount": 233,
+        "sitemapCount": 253,
         "totalCount": 1872
       },
       {
@@ -45,24 +45,24 @@
       },
       {
         "id": "thpt_silo",
-        "label": "81 Đề THPT + 81 Đáp án + 10 Tỉnh + 6 Dạng bài (Mở khóa Drip 17/12)",
+        "label": "81 Đề THPT + 81 Đáp án + 18 Tỉnh + 6 Dạng bài + Thống kê Thực nghiệm Dataset",
         "path": "/de-thi-thpt",
-        "sitemapCount": 0,
-        "totalCount": 179
+        "sitemapCount": 52,
+        "totalCount": 188
       },
       {
         "id": "phan_biet",
-        "label": "12 Cặp từ dễ nhầm lẫn (Minimal Pairs)",
+        "label": "18 Cặp từ & cấu trúc dễ nhầm lẫn (Minimal Pairs)",
         "path": "/phan-biet",
-        "sitemapCount": 13,
-        "totalCount": 13
+        "sitemapCount": 19,
+        "totalCount": 19
       },
       {
         "id": "blog",
-        "label": "Pillar Blog Cẩm nang tự học",
+        "label": "Pillar Blog Cẩm nang tự học (5 tĩnh + 4 AI Pillar Supabase)",
         "path": "/bai-viet",
-        "sitemapCount": 7,
-        "totalCount": 7
+        "sitemapCount": 10,
+        "totalCount": 10
       },
       {
         "id": "games",
@@ -133,6 +133,16 @@
       "date": "2026-12-12",
       "id": "UX-PRACTICE-V2 + UX-MISTAKE-STREAK-V1",
       "summary": "Lưu trạng thái câu đang làm, Ôn nhanh 3 phút tại chỗ, gộp 1 hộp Lưu từ vựng duy nhất, bộ đếm lịch sử sai từng câu + cảnh báo sập bẫy lặp lại & huy hiệu phục thù xuyên suốt TOEIC, THPT & Ngữ pháp."
+    },
+    {
+      "date": "2026-12-15",
+      "id": "Master SEO Agent v3.0 + Dynamic Monetization",
+      "summary": "Trung tâm chỉ huy /admin/seo-agent v3.0 (PC_PRIMARY 17 Gemini keys, Corpus Grounding, HTML Table Snippets, Auto Year Rollover 2027+, Evergreen Slugs, Turso Revenue) & Công tắc Monetization động 0s (show_pricing_banner / enable_auto_payment)."
+    },
+    {
+      "date": "2026-12-17",
+      "id": "THPT Wave 1 Unlock (485 URLs) + 3-Mode Vocab + GEO AI Citation Suite",
+      "summary": "Mở van THPT Wave 1 (485 URL live trên sitemap.xml), luồng học từ vựng THPT 3 chế độ (Learn / Quiz / Guided Listen), ISR 24h + on-demand revalidate, Bing SEO polish, llms-full.txt, /thong-ke-de-thi-tieng-anh-thpt Dataset SSG, 18 cặp /phan-biet & AI Referral Tracker."
     }
   ],
   "last_audit": {
@@ -289,12 +299,18 @@
       "health_score": 100,
       "sitemap_urls": 404,
       "note": "Live audit: 10/10 trang đạt chuẩn, 404 URL trong sitemap"
+    },
+    {
+      "date": "2026-12-17",
+      "health_score": 100,
+      "sitemap_urls": 485,
+      "note": "SEO Agent v3.0 FULL_AUTO (PC_PRIMARY · 17 keys), mở van THPT Wave 1 (52 URL THPT) + GEO Suite (llms-full.txt, Dataset SSG, 18 confusables), Organic 14d tăng 5 -> 12"
     }
   ],
-  "next_scheduled_review": "2026-12-17",
+  "next_scheduled_review": "2026-12-31",
   "strategic_notes": [
-    "Mốc tự động mở Van Drip-Feed THPT Wave 1: 17/12/2026 (thpt_auto_unlock_date = '2026-12-17') — theo dõi GSC Index Coverage trước khi mở rộng thêm Wave 2.",
-    "Ưu tiên theo dõi chuyển đổi từ 3 phân khu (Ngữ pháp · TOEIC · THPT) sang 100 phút VIP trải nghiệm (30p/ngày) và lớp phủ chuyển đổi 5p/30p Zalo.",
-    "Robots.txt đã chặn /*?view= & /*&view= và 308 Redirect www -> non-www đã chuẩn 100%; theo dõi GSC hoàn tất xác thực 42 trang redirect cũ."
+    "Van Drip-Feed THPT Wave 1 đã mở tự động ngày 17/12/2026 (thpt_sitemap_limit = 13, 18 tỉnh, 6 drills, tổng 485 URL live) — duy trì nhịp xả Thứ 3 hàng tuần (+10 đề THPT, +20 từ vựng Gold) khi G10 Circuit Breaker giữ trạng thái PASS.",
+    "Theo dõi nguồn trích dẫn AI Search (ChatGPT, Perplexity, Gemini, Claude, Copilot) đổ về /thong-ke-de-thi-tieng-anh-thpt, /top-loi-ngu-phap-nguoi-viet và 18 trang /phan-biet sau khi phát hành llms-full.txt.",
+    "Công tắc Monetization động (show_pricing_banner & enable_auto_payment) đang ở chế độ OFF (VIP Key + Zalo Admin); sẵn sàng bật 0s từ Admin Dashboard bất cứ lúc nào."
   ]
 }
