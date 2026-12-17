@@ -27,15 +27,36 @@ const DICTATION_SERIES_OPTIONS = [
   },
 ];
 
+const TOPIC_PLAYLIST_OPTIONS = [
+  { slug: 'van-phong-hop-hanh', label: 'Văn Phòng & Họp Hành' },
+  { slug: 'nhan-su-tuyen-dung', label: 'Nhân Sự & Tuyển Dụng' },
+  { slug: 'khach-hang-dich-vu', label: 'Chăm Sóc Khách Hàng & Dịch Vụ' },
+  { slug: 'du-lich-san-bay', label: 'Du Lịch, Khách Sạn & Sân Bay' },
+  { slug: 'mua-sam-nha-hang', label: 'Mua Sắm, Bán Lẻ & Nhà Hàng' },
+  { slug: 'tai-chinh-ngan-sach', label: 'Tài Chính, Kế Toán & Ngân Sách' },
+  { slug: 'san-xuat-giao-van', label: 'Sản Xuất, Kho Bãi & Giao Vận' },
+  { slug: 'su-kien-hoi-thao', label: 'Sự Kiện, Hội Thảo & Truyền Thông' },
+  { slug: 'bat-dong-san-co-so', label: 'Bất Động Sản, Xây Dựng & Bảo Trì' },
+  { slug: 'cong-nghe-he-thong', label: 'Công Nghệ, Thiết Bị & Hệ Thống' },
+];
+
 export default function DictationPage() {
   const router = useRouter();
   const { isLight, toggleTheme } = usePersistentTheme(true);
+  const [browseMode, setBrowseMode] = useState('series'); // 'series' | 'topic'
   const [selectedSeries, setSelectedSeries] = useState('bo-de-2026-02');
   const [selectedTestNum, setSelectedTestNum] = useState(1);
+  const [selectedTopic, setSelectedTopic] = useState(TOPIC_PLAYLIST_OPTIONS[0].slug);
+  const [topicTracks, setTopicTracks] = useState(null);
 
   useEffect(() => {
     if (!router.isReady) return;
-    const { series, test } = router.query;
+    const { series, test, topic } = router.query;
+    if (topic && TOPIC_PLAYLIST_OPTIONS.some((t) => t.slug === topic)) {
+      setBrowseMode('topic');
+      setSelectedTopic(String(topic));
+      return;
+    }
     if (series && DICTATION_SERIES_OPTIONS.some((s) => s.id === series)) {
       setSelectedSeries(String(series));
     }
@@ -44,6 +65,22 @@ export default function DictationPage() {
       setSelectedTestNum(parsedTest);
     }
   }, [router.isReady, router.query]);
+
+  useEffect(() => {
+    if (browseMode !== 'topic') return undefined;
+    let mounted = true;
+    fetch(`/api/toeic/dictation/playlist/${selectedTopic}`)
+      .then((r) => r.json())
+      .then((d) => {
+        if (mounted && d.success && Array.isArray(d.tracks)) {
+          setTopicTracks(d.tracks);
+        }
+      })
+      .catch(() => {});
+    return () => {
+      mounted = false;
+    };
+  }, [browseMode, selectedTopic]);
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;
@@ -117,9 +154,46 @@ export default function DictationPage() {
                 Phòng Nghe Chép Chính Tả New TOEIC 2027 (1.620 Tracks)
               </h1>
 
-              {/* TEST SELECTOR WITH FREE VS VIP ACCESS CONTROL */}
+              {/* PLAYLIST MODE SWITCHER + SELECTORS */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap', width: '100%' }}>
-                {!isVip && (
+                <div style={{ display: 'inline-flex', padding: '0.2rem', borderRadius: '0.55rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)' }}>
+                  <button
+                    type="button"
+                    onClick={() => setBrowseMode('series')}
+                    style={{
+                      minHeight: '34px',
+                      padding: '0.25rem 0.7rem',
+                      borderRadius: '0.4rem',
+                      border: 'none',
+                      backgroundColor: browseMode === 'series' ? 'var(--ds-card)' : 'transparent',
+                      color: browseMode === 'series' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    Theo Bộ Đề (30 Test)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setBrowseMode('topic')}
+                    style={{
+                      minHeight: '34px',
+                      padding: '0.25rem 0.7rem',
+                      borderRadius: '0.4rem',
+                      border: 'none',
+                      backgroundColor: browseMode === 'topic' ? 'var(--ds-card)' : 'transparent',
+                      color: browseMode === 'topic' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      fontSize: '0.78rem',
+                      fontWeight: 700,
+                      cursor: 'pointer',
+                    }}
+                  >
+                    Theo 10 Chủ Đề
+                  </button>
+                </div>
+
+                {browseMode === 'series' && !isVip && (
                   <span
                     onClick={() => entitlement.openPaywall('TRG_05_DICTATION_PART34')}
                     style={{
@@ -140,71 +214,107 @@ export default function DictationPage() {
                     <KitIcon name="lock" size={12} />
                   </span>
                 )}
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 240px', minWidth: 0 }}>
-                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Bộ đề:</span>
-                  <select
-                    value={selectedSeries}
-                    onChange={handleSeriesChange}
-                    style={{
-                      flex: 1,
-                      minWidth: 0,
-                      maxWidth: '100%',
-                      minHeight: '38px',
-                      padding: '0.4rem 0.75rem',
-                      borderRadius: '0.5rem',
-                      border: '1px solid var(--ds-border)',
-                      backgroundColor: 'var(--ds-card)',
-                      color: 'var(--ds-text)',
-                      fontSize: '0.82rem',
-                      fontWeight: 700,
-                      cursor: 'pointer'
-                    }}
-                  >
-                    {DICTATION_SERIES_OPTIONS.map((opt) => (
-                      <option key={opt.id} value={opt.id}>
-                        {opt.label}
-                      </option>
-                    ))}
-                  </select>
-                </div>
 
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 220px', minWidth: 0 }}>
-                  <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Chọn Test:</span>
-                  <select
-                    value={selectedTestNum}
-                    onChange={handleTestChange}
-                    style={{
-                      flex: 1,
-                      minWidth: 0,
-                      maxWidth: '100%',
-                      minHeight: '38px',
-                      padding: '0.4rem 0.75rem',
-                      borderRadius: '0.5rem',
-                      border: '1px solid var(--ds-border)',
-                      backgroundColor: 'var(--ds-card)',
-                      color: 'var(--ds-text)',
-                      fontSize: '0.82rem',
-                      fontWeight: 700,
-                      cursor: 'pointer'
-                    }}
-                  >
-                  {Array.from({ length: 10 }, (_, i) => {
-                    const testNum = i + 1;
-                    const isLocked = !isVip && testNum > 1;
-                    return (
-                      <option key={testNum} value={testNum}>
-                        {activeSeriesMeta.shortLabel} — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
-                      </option>
-                    );
-                  })}
-                </select>
-                </div>
+                {browseMode === 'topic' ? (
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 260px', minWidth: 0 }}>
+                    <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Chủ đề:</span>
+                    <select
+                      value={selectedTopic}
+                      onChange={(e) => setSelectedTopic(e.target.value)}
+                      style={{
+                        flex: 1,
+                        minWidth: 0,
+                        maxWidth: '100%',
+                        minHeight: '38px',
+                        padding: '0.4rem 0.75rem',
+                        borderRadius: '0.5rem',
+                        border: '1px solid var(--ds-border)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-text)',
+                        fontSize: '0.82rem',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {TOPIC_PLAYLIST_OPTIONS.map((tp) => (
+                        <option key={tp.slug} value={tp.slug}>
+                          {tp.label} (Miễn phí)
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                ) : (
+                  <>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 240px', minWidth: 0 }}>
+                      <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Bộ đề:</span>
+                      <select
+                        value={selectedSeries}
+                        onChange={handleSeriesChange}
+                        style={{
+                          flex: 1,
+                          minWidth: 0,
+                          maxWidth: '100%',
+                          minHeight: '38px',
+                          padding: '0.4rem 0.75rem',
+                          borderRadius: '0.5rem',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-card)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.82rem',
+                          fontWeight: 700,
+                          cursor: 'pointer'
+                        }}
+                      >
+                        {DICTATION_SERIES_OPTIONS.map((opt) => (
+                          <option key={opt.id} value={opt.id}>
+                            {opt.label}
+                          </option>
+                        ))}
+                      </select>
+                    </div>
+
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flex: '1 1 220px', minWidth: 0 }}>
+                      <span style={{ fontSize: '0.8rem', fontWeight: 600, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>Chọn Test:</span>
+                      <select
+                        value={selectedTestNum}
+                        onChange={handleTestChange}
+                        style={{
+                          flex: 1,
+                          minWidth: 0,
+                          maxWidth: '100%',
+                          minHeight: '38px',
+                          padding: '0.4rem 0.75rem',
+                          borderRadius: '0.5rem',
+                          border: '1px solid var(--ds-border)',
+                          backgroundColor: 'var(--ds-card)',
+                          color: 'var(--ds-text)',
+                          fontSize: '0.82rem',
+                          fontWeight: 700,
+                          cursor: 'pointer'
+                        }}
+                      >
+                        {Array.from({ length: 10 }, (_, i) => {
+                          const testNum = i + 1;
+                          const isLocked = !isVip && testNum > 1;
+                          return (
+                            <option key={testNum} value={testNum}>
+                              {activeSeriesMeta.shortLabel} — Test {String(testNum).padStart(2, '0')}{isLocked ? ' [VIP]' : (testNum === 1 && !isVip ? ' (Miễn phí)' : '')}
+                            </option>
+                          );
+                        })}
+                      </select>
+                    </div>
+                  </>
+                )}
               </div>
             </div>
 
             <DictationStudio
               series={selectedSeries}
               testNum={selectedTestNum}
+              sampleTracks={browseMode === 'topic' ? topicTracks : null}
+              studioMode={browseMode === 'topic' ? 'seo' : 'app'}
+              sectionSlug={browseMode === 'topic' ? `app_topic_${selectedTopic}` : ''}
               authToken={globalAuth.activeAuthToken}
               userRole={globalAuth.currentUser?.role}
               onRequireVip={() => entitlement.openPaywall('TRG_05_DICTATION_PART34', { series: selectedSeries, requestedTest: selectedTestNum })}

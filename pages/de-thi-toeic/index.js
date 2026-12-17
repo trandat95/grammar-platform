@@ -103,6 +103,20 @@ export default function DeThiToeicHubPage({ exams }) {
           </section>
         ))}
 
+        <section style={cardStyle}>
+          <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.75rem" }}>
+            <div>
+              <h2 style={{ ...h2Style, margin: "0 0 0.35rem" }}>Luyện Nghe Chép Chính Tả TOEIC Part 1–4 Miễn Phí</h2>
+              <p style={{ margin: 0, fontSize: "0.9rem", color: "var(--ds-text-secondary)", lineHeight: 1.6 }}>
+                Cải thiện điểm Listening với Studio 3.0: gõ điền từ chấm từng ký tự, nghe chậm 0.75× và nhại Shadowing 10s.
+              </p>
+            </div>
+            <Link href="/nghe-chep-chinh-ta" className="ds-focusable" style={primaryCtaStyle}>
+              Mở Phòng Nghe Chép →
+            </Link>
+          </div>
+        </section>
+
         <ClusterSpokesStrip
           cluster="exam_hub"
           heading="Lộ trình & Kinh nghiệm luyện Đề thi TOEIC chuyên sâu"

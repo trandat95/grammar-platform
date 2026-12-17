@@ -52,6 +52,9 @@ export default function TuVungToeicHubPage({ hub }) {
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
               Xem 53 Bài Ngữ pháp
             </Link>
+            <Link href="/nghe-chep-chinh-ta" className="ds-focusable" style={secondaryCtaStyle}>
+              Nghe Chép Chính Tả
+            </Link>
           </div>
         </header>
 
