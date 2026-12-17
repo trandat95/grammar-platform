@@ -134,7 +134,7 @@ export function SectionCardWatermark({ kind = "next-lesson" }) {
     <div className={`ge-section-watermark pg-section-3d pg-section-3d--${item.tone}`} aria-hidden="true">
       <img
         src={item.src}
-        alt=""
+        alt="Biểu tượng minh họa học tập GrammarPro"
         width={112}
         height={112}
         loading="lazy"
@@ -246,7 +246,7 @@ export function HeroBannerVisual({
       {backdropSrc && (
         <img
           src={backdropSrc}
-          alt=""
+          alt="Hình nền không gian học tập GrammarPro"
           width={1440}
           height={810}
           loading={kind === "gamification" ? "lazy" : "eager"}
@@ -259,7 +259,7 @@ export function HeroBannerVisual({
         <div className="pg-hero-3d-stage">
           <img
             src={floatingObj}
-            alt=""
+            alt="Biểu tượng 3D học tập GrammarPro"
             width={160}
             height={160}
             loading={kind === "gamification" ? "lazy" : "eager"}

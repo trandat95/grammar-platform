@@ -50,7 +50,7 @@ export default function NewToeic2027CatalogPage() {
   return (
     <>
       <Head>
-        <title>20 Đề New TOEIC 2027 — Nâng Cao 750+ &amp; Chinh Phục 850+ | GrammarPro.io.vn</title>
+        <title>20 Đề New TOEIC 2027 (750+ &amp; 850+) | GrammarPro.io.vn</title>
         <meta
           name="description"
           content="Phân khu luyện thi 20 đề New TOEIC 2027 (4.000 câu hỏi, 1.080 tracks Dictation) chia 2 bộ Nâng Cao 750+ và Chinh Phục 850+ kèm Split-Passage Reader & X-Ray 2.0."

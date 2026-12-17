@@ -58,7 +58,7 @@ export default function DictationPage() {
   return (
     <>
       <Head>
-        <title>Phòng Nghe Chép Chính Tả New TOEIC 2027 (1.620 Tracks) | GrammarPro.io.vn</title>
+        <title>Phòng Nghe Chép Chính Tả New TOEIC 2027 | GrammarPro.io.vn</title>
         <meta name="description" content="Luyện nghe chép chính tả 1.620 tracks chuẩn New TOEIC 2027 (Bộ 02, Bộ 03 Nâng Cao 750+ & Bộ 04 Chinh Phục 850+) với cloze inputs và kiểm tra tức thì trên grammarpro.io.vn." />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/dictation" />
       </Head>
@@ -98,6 +98,10 @@ export default function DictationPage() {
               >
                 <span>&larr; Quay lại TOEIC Hub</span>
               </a>
+
+              <h1 style={{ width: '100%', margin: '0.1rem 0 0', fontSize: '1.35rem', fontWeight: 900, color: 'var(--ds-text-heading)' }}>
+                Phòng Nghe Chép Chính Tả New TOEIC 2027 (1.620 Tracks)
+              </h1>
 
               {/* TEST SELECTOR WITH FREE VS VIP ACCESS CONTROL */}
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap', width: '100%' }}>
