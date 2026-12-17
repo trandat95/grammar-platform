@@ -1,13 +1,27 @@
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import InlineMiniQuiz from "../../components/seo/InlineMiniQuiz";
 import SeoLessonRichBlocks from "../../components/seo/SeoLessonRichBlocks";
+import SafeVisualBox from "../../components/visuals/SafeVisualBox";
+import {
+  GrammarLessonVisual,
+  resolveGrammarLessonVisual,
+} from "../../components/visuals/GrammarLessonsVisuals53";
 import {
   getAllGrammarLessonSlugs,
   getGrammarLessonBySlug,
 } from "../../lib/seo/grammar-loader";
+
+const PrintCheatSheetButton = dynamic(
+  () =>
+    import("../../components/enhancements/ViralShareAndExport").then(
+      (m) => m.PrintCheatSheetButton
+    ),
+  { ssr: false }
+);
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -67,6 +81,7 @@ export default function GrammarLessonSeoPage({
         title={`${lesson.titleVi} — Công thức, Cách dùng & Bài tập | GrammarPro`}
         description={metaDescription}
         path={pagePath}
+        ogImage={`https://grammarpro.io.vn/api/og?type=grammar&title=${encodeURIComponent(lesson.titleVi)}&sub=${encodeURIComponent(lesson.titleEn || `Chương ${lesson.chapterNumber}: ${lesson.chapterTitleVi}`)}`}
         jsonLd={jsonLd}
       />
 
@@ -100,8 +115,19 @@ export default function GrammarLessonSeoPage({
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
               Xem tất cả 53 bài ngữ pháp
             </Link>
+            <SafeVisualBox style={{ display: "inline-flex" }}>
+              <PrintCheatSheetButton />
+            </SafeVisualBox>
           </div>
         </header>
+
+        <SafeVisualBox style={cardStyle}>
+          <div style={{ display: "flex", justifyContent: "center" }}>
+            <GrammarLessonVisual
+              lessonId={resolveGrammarLessonVisual(lesson.slug || lesson.titleVi)}
+            />
+          </div>
+        </SafeVisualBox>
 
         {lesson.cheatSheet && (lesson.cheatSheet.concept || lesson.cheatSheet.signals?.length > 0 || lesson.cheatSheet.examTip) && (
           <section style={cardStyle}>

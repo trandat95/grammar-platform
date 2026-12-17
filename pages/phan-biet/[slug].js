@@ -2,6 +2,11 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
+import SafeVisualBox from "../../components/visuals/SafeVisualBox";
+import {
+  ToeicTrapVisual,
+  resolveToeicTrapVisual,
+} from "../../components/visuals/ToeicTrapsVisuals20";
 import {
   getAllConfusableSlugs,
   getConfusablePairBySlugWithDynamic,
@@ -34,6 +39,7 @@ export default function ConfusablePairDetailPage({ pair, prevPair, nextPair, rel
   const [selectedAnswers, setSelectedAnswers] = useState({});
 
   const pagePath = `/phan-biet/${pair.slug}`;
+  const trapVisualId = resolveToeicTrapVisual(`${pair.slug} ${pair.title} ${(pair.items || []).join(" ")}`);
   const breadcrumbs = [
     { name: "Phân biệt từ dễ nhầm", path: "/phan-biet" },
     { name: pair.items.join(" vs "), path: pagePath },
@@ -108,6 +114,14 @@ export default function ConfusablePairDetailPage({ pair, prevPair, nextPair, rel
             </Link>
           </div>
         </header>
+
+        {trapVisualId && (
+          <SafeVisualBox style={cardStyle}>
+            <div style={{ display: "flex", justifyContent: "center" }}>
+              <ToeicTrapVisual trapId={trapVisualId} />
+            </div>
+          </SafeVisualBox>
+        )}
 
         {/* Comparison Table */}
         <section style={cardStyle}>

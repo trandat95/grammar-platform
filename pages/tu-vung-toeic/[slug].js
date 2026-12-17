@@ -1,12 +1,26 @@
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import AiContentBadge from "../../components/ui-2026/AiContentBadge";
+import SafeVisualBox from "../../components/visuals/SafeVisualBox";
+import {
+  VocabVisual,
+  resolveVisualArchetype,
+} from "../../components/visuals/ToeicVocabVisualsV3";
 import {
   getBalancedVocabSlugs,
   getVocabWordBySlug,
 } from "../../lib/seo/vocab-loader";
+
+const PronunciationShadowChecker = dynamic(
+  () =>
+    import("../../components/enhancements/PronunciationShadowChecker").then(
+      (m) => m.PronunciationShadowChecker
+    ),
+  { ssr: false }
+);
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
@@ -138,6 +152,7 @@ export default function VocabWordSeoPage({
         title={`${card.word} (${card.partOfSpeech || "TOEIC"}) nghĩa là gì? Ví dụ & Collocation | GrammarPro`}
         description={metaDescription}
         path={pagePath}
+        ogImage={`https://grammarpro.io.vn/api/og?type=vocab&title=${encodeURIComponent(card.word)}&pos=${encodeURIComponent(card.partOfSpeech || "")}&ipa=${encodeURIComponent(card.ipaUs || "")}&sub=${encodeURIComponent(card.meaningVi || "")}`}
         noIndex={!card.isIndexable}
         jsonLd={jsonLd}
       />
@@ -190,6 +205,22 @@ export default function VocabWordSeoPage({
               <strong>Định nghĩa:</strong> {card.definitionEn}
             </p>
           )}
+
+          <SafeVisualBox style={{ marginTop: "1.1rem", display: "flex", flexWrap: "wrap", gap: "1rem", alignItems: "center" }}>
+            <VocabVisual
+              archetype={resolveVisualArchetype({
+                word: card.word,
+                meaningVi: card.meaningVi,
+                topic: card.topicNameVi,
+              })}
+              word={card.word}
+              meaning={card.meaningVi}
+              speakOnClick
+            />
+            <div style={{ flex: "1 1 280px" }}>
+              <PronunciationShadowChecker targetText={card.word} ipa={card.ipaUs} />
+            </div>
+          </SafeVisualBox>
 
           {/* Answer-First Quick Summary Box (Featured Snippet & AI Overview ready) */}
           <div

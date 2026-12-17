@@ -3,14 +3,25 @@ import { useEffect } from "react";
 import { useRouter } from "next/router";
 import { initTrafficTracker } from "../lib/analytics/traffic-tracker";
 import { captureFirstTouchAttribution } from "../lib/analytics/seo-attribution";
+import dynamic from "next/dynamic";
 import InAppHandoffBanner from "../components/browser/InAppHandoffBanner";
 import ActiveTrialPill from "../components/monetization/ActiveTrialPill";
+import SafeVisualBox from "../components/visuals/SafeVisualBox";
 import "../styles/design-system.css";
 import "../styles/design-system-2026.css";
 import "../styles/toeic-ui-2026.css";
 import "../styles/pastel-glass-2026.css";
 import "../styles/study-zen-2026.css";
 import "../styles/toeic-exam-studio-2026.css";
+import "../styles/visual-enhancements.css";
+
+const InteractiveCheatSheetModal = dynamic(
+  () =>
+    import("../components/enhancements/InteractiveCheatSheetModal").then(
+      (m) => m.InteractiveCheatSheetModal
+    ),
+  { ssr: false }
+);
 
 export default function MyApp({ Component, pageProps }) {
   const router = useRouter();
@@ -52,6 +63,9 @@ export default function MyApp({ Component, pageProps }) {
       <InAppHandoffBanner />
       <Component {...pageProps} />
       <ActiveTrialPill />
+      <SafeVisualBox>
+        <InteractiveCheatSheetModal />
+      </SafeVisualBox>
     </>
   );
 }

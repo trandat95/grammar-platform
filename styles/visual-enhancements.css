@@ -1,0 +1,168 @@
+/* Scoped utility styles for Google Drive SVG visuals & enhancement widgets.
+   100% isolated under .gp-enh-scope so existing Design System 2026 styles are never affected. */
+
+.gp-enh-scope {
+  font-family: inherit;
+  color: var(--ge-text, #0f172a);
+}
+
+.gp-enh-scope .w-full { width: 100%; }
+.gp-enh-scope .block { display: block; }
+.gp-enh-scope .flex { display: flex; }
+.gp-enh-scope .inline-flex { display: inline-flex; }
+.gp-enh-scope .grid { display: grid; }
+.gp-enh-scope .flex-col { flex-direction: column; }
+.gp-enh-scope .flex-wrap { flex-wrap: wrap; }
+.gp-enh-scope .items-center { align-items: center; }
+.gp-enh-scope .items-start { align-items: flex-start; }
+.gp-enh-scope .justify-between { justify-content: space-between; }
+.gp-enh-scope .justify-center { justify-content: center; }
+.gp-enh-scope .grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+@media (min-width: 640px) {
+  .gp-enh-scope .sm\:grid-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+.gp-enh-scope .gap-1\.5 { gap: 0.375rem; }
+.gp-enh-scope .gap-2 { gap: 0.5rem; }
+.gp-enh-scope .gap-3 { gap: 0.75rem; }
+.gp-enh-scope .gap-4 { gap: 1rem; }
+.gp-enh-scope .space-y-2 > * + * { margin-top: 0.5rem; }
+
+.gp-enh-scope .p-3 { padding: 0.75rem; }
+.gp-enh-scope .p-4 { padding: 1rem; }
+.gp-enh-scope .pb-3 { padding-bottom: 0.75rem; }
+.gp-enh-scope .pt-20 { padding-top: 5rem; }
+.gp-enh-scope .px-1\.5 { padding-left: 0.375rem; padding-right: 0.375rem; }
+.gp-enh-scope .px-2 { padding-left: 0.5rem; padding-right: 0.5rem; }
+.gp-enh-scope .px-2\.5 { padding-left: 0.625rem; padding-right: 0.625rem; }
+.gp-enh-scope .px-3 { padding-left: 0.75rem; padding-right: 0.75rem; }
+.gp-enh-scope .px-3\.5 { padding-left: 0.875rem; padding-right: 0.875rem; }
+.gp-enh-scope .px-4 { padding-left: 1rem; padding-right: 1rem; }
+.gp-enh-scope .py-0\.5 { padding-top: 0.125rem; padding-bottom: 0.125rem; }
+.gp-enh-scope .py-1 { padding-top: 0.25rem; padding-bottom: 0.25rem; }
+.gp-enh-scope .py-1\.5 { padding-top: 0.375rem; padding-bottom: 0.375rem; }
+.gp-enh-scope .py-2\.5 { padding-top: 0.625rem; padding-bottom: 0.625rem; }
+.gp-enh-scope .py-6 { padding-top: 1.5rem; padding-bottom: 1.5rem; }
+
+.gp-enh-scope .mt-0\.5 { margin-top: 0.125rem; }
+.gp-enh-scope .mt-1 { margin-top: 0.25rem; }
+.gp-enh-scope .mt-2 { margin-top: 0.5rem; }
+.gp-enh-scope .mt-2\.5 { margin-top: 0.625rem; }
+.gp-enh-scope .mt-3 { margin-top: 0.75rem; }
+.gp-enh-scope .mt-4 { margin-top: 1rem; }
+.gp-enh-scope .my-4 { margin-top: 1rem; margin-bottom: 1rem; }
+
+.gp-enh-scope .min-w-\[520px\] { min-width: 520px; }
+.gp-enh-scope .min-w-\[540px\] { min-width: 540px; }
+.gp-enh-scope .max-w-\[520px\] { max-width: 520px; }
+.gp-enh-scope .max-w-lg { max-width: 32rem; }
+.gp-enh-scope .max-h-80 { max-height: 20rem; }
+
+.gp-enh-scope .overflow-x-auto { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.gp-enh-scope .overflow-y-auto { overflow-y: auto; }
+
+.gp-enh-scope .fixed { position: fixed; }
+.gp-enh-scope .inset-0 { top: 0; right: 0; bottom: 0; left: 0; }
+.gp-enh-scope .bottom-5 { bottom: 1.25rem; }
+.gp-enh-scope .right-5 { right: 1.25rem; }
+.gp-enh-scope .z-40 { z-index: 40; }
+.gp-enh-scope .z-50 { z-index: 50; }
+
+.gp-enh-scope .rounded { border-radius: 0.25rem; }
+.gp-enh-scope .rounded-lg { border-radius: 0.5rem; }
+.gp-enh-scope .rounded-xl { border-radius: 0.75rem; }
+.gp-enh-scope .rounded-2xl { border-radius: 1rem; }
+.gp-enh-scope .rounded-full { border-radius: 9999px; }
+
+.gp-enh-scope .border { border: 1px solid #e2e8f0; }
+.gp-enh-scope .border-b { border-bottom: 1px solid #e2e8f0; }
+.gp-enh-scope .border-slate-100 { border-color: #f1f5f9; }
+.gp-enh-scope .border-slate-200 { border-color: #e2e8f0; }
+.gp-enh-scope .border-blue-200 { border-color: #bfdbfe; }
+.gp-enh-scope .hover\:border-blue-400:hover { border-color: #60a5fa; }
+
+.gp-enh-scope .bg-transparent { background-color: transparent; }
+.gp-enh-scope .bg-white { background-color: #ffffff; }
+.gp-enh-scope .bg-white\/15 { background-color: rgba(255, 255, 255, 0.15); }
+.gp-enh-scope .bg-slate-50 { background-color: #f8fafc; }
+.gp-enh-scope .bg-slate-100 { background-color: #f1f5f9; }
+.gp-enh-scope .bg-slate-900 { background-color: #0f172a; }
+.gp-enh-scope .bg-slate-950\/60 { background-color: rgba(2, 6, 23, 0.6); }
+.gp-enh-scope .bg-blue-50 { background-color: #eff6ff; }
+.gp-enh-scope .bg-blue-50\/70 { background-color: rgba(239, 246, 255, 0.7); }
+.gp-enh-scope .bg-blue-100 { background-color: #dbeafe; }
+.gp-enh-scope .bg-amber-50 { background-color: #fffbeb; }
+.gp-enh-scope .bg-emerald-50 { background-color: #ecfdf5; }
+.gp-enh-scope .hover\:bg-blue-600:hover { background-color: #2563eb; }
+
+.gp-enh-scope .text-white { color: #ffffff; }
+.gp-enh-scope .text-slate-400 { color: #94a3b8; }
+.gp-enh-scope .text-slate-500 { color: #64748b; }
+.gp-enh-scope .text-slate-600 { color: #475569; }
+.gp-enh-scope .text-slate-700 { color: #334155; }
+.gp-enh-scope .text-slate-800 { color: #1e293b; }
+.gp-enh-scope .text-slate-900 { color: #0f172a; }
+.gp-enh-scope .text-blue-600 { color: #2563eb; }
+.gp-enh-scope .text-blue-700 { color: #1d4ed8; }
+.gp-enh-scope .text-blue-800 { color: #1e40af; }
+.gp-enh-scope .text-amber-600 { color: #d97706; }
+.gp-enh-scope .text-amber-700 { color: #b45309; }
+.gp-enh-scope .text-emerald-600 { color: #059669; }
+.gp-enh-scope .text-emerald-700 { color: #047857; }
+.gp-enh-scope .text-red-600 { color: #dc2626; }
+.gp-enh-scope .hover\:text-slate-700:hover { color: #334155; }
+
+.gp-enh-scope .text-\[10px\] { font-size: 10px; line-height: 1.4; }
+.gp-enh-scope .text-\[11px\] { font-size: 11px; line-height: 1.4; }
+.gp-enh-scope .text-xs { font-size: 0.75rem; line-height: 1rem; }
+.gp-enh-scope .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
+.gp-enh-scope .text-base { font-size: 1rem; line-height: 1.5rem; }
+.gp-enh-scope .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
+.gp-enh-scope .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+
+.gp-enh-scope .font-normal { font-weight: 400; }
+.gp-enh-scope .font-semibold { font-weight: 600; }
+.gp-enh-scope .font-bold { font-weight: 700; }
+.gp-enh-scope .font-extrabold { font-weight: 800; }
+.gp-enh-scope .font-black { font-weight: 900; }
+.gp-enh-scope .font-mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+.gp-enh-scope .italic { font-style: italic; }
+.gp-enh-scope .uppercase { text-transform: uppercase; }
+.gp-enh-scope .tracking-wider { letter-spacing: 0.05em; }
+.gp-enh-scope .text-center { text-align: center; }
+
+.gp-enh-scope .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1); }
+.gp-enh-scope .shadow-2xl { box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); }
+.gp-enh-scope .backdrop-blur-sm { backdrop-filter: blur(4px); }
+.gp-enh-scope .cursor-pointer { cursor: pointer; }
+.gp-enh-scope .outline-none { outline: none; }
+.gp-enh-scope .transition { transition: all 150ms ease; }
+.gp-enh-scope .accent-blue-600 { accent-color: #2563eb; }
+.gp-enh-scope .accent-amber-500 { accent-color: #f59e0b; }
+.gp-enh-scope .accent-emerald-600 { accent-color: #059669; }
+
+/* Dark mode support matching [data-theme="dark"] */
+[data-theme="dark"] .gp-enh-scope { color: #e2e8f0; }
+[data-theme="dark"] .gp-enh-scope .dark\:bg-slate-900 { background-color: #0f172a; }
+[data-theme="dark"] .gp-enh-scope .dark\:bg-slate-800 { background-color: #1e293b; }
+[data-theme="dark"] .gp-enh-scope .dark\:bg-slate-800\/70 { background-color: rgba(30, 41, 59, 0.7); }
+[data-theme="dark"] .gp-enh-scope .dark\:bg-blue-900\/50 { background-color: rgba(30, 58, 138, 0.5); }
+[data-theme="dark"] .gp-enh-scope .dark\:border-slate-800 { border-color: #1e293b; }
+[data-theme="dark"] .gp-enh-scope .dark\:border-slate-700 { border-color: #334155; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-white { color: #ffffff; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-slate-200 { color: #e2e8f0; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-slate-300 { color: #cbd5e1; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-slate-400 { color: #94a3b8; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-blue-300 { color: #93c5fd; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-sky-300 { color: #7dd3fc; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-sky-400 { color: #38bdf8; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-amber-400 { color: #fbbf24; }
+[data-theme="dark"] .gp-enh-scope .dark\:text-emerald-400 { color: #34d399; }
+
+@media print {
+  .gp-enh-scope .print\:hidden,
+  .gp-enh-scope.print\:hidden {
+    display: none !important;
+  }
+}

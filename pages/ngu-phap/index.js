@@ -1,10 +1,20 @@
 import { useState } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
+import SafeVisualBox from "../../components/visuals/SafeVisualBox";
 import { getGrammarHubData } from "../../lib/seo/grammar-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
+
+const InteractiveTenseLab = dynamic(
+  () =>
+    import("../../components/enhancements/InteractiveMiniLabs").then(
+      (m) => m.InteractiveTenseLab
+    ),
+  { ssr: false }
+);
 
 export async function getStaticProps() {
   const hub = getGrammarHubData();
@@ -88,6 +98,10 @@ export default function NguPhapHubPage({ hub }) {
             </Link>
           </div>
         </header>
+
+        <SafeVisualBox>
+          <InteractiveTenseLab />
+        </SafeVisualBox>
 
         {filteredChapters.length === 0 ? (
           <div style={cardStyle}>
