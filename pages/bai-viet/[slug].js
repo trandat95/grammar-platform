@@ -25,7 +25,7 @@ export async function getStaticProps({ params }) {
   if (!data) return { notFound: true };
   return {
     props: data,
-    revalidate: 3600,
+    revalidate: 86400,
   };
 }
 

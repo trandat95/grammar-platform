@@ -527,11 +527,15 @@ export default async function handler(req, res) {
             { onConflict: "path" }
           );
 
-          // Best-effort IndexNow ping for instant Bing / CocCoc discovery
+          // Best-effort IndexNow ping + On-Demand ISR revalidate (instant live refresh with 24h cache)
           let indexNowResult = null;
           try {
             indexNowResult = await pingIndexNowUrls([`${SITE_URL}${targetPath}`]);
           } catch {}
+          await Promise.allSettled([
+            res.revalidate?.("/bai-viet"),
+            res.revalidate?.(targetPath),
+          ]);
 
           return res.status(200).json({ ok: true, action, item: updated, indexNowResult, vocabSitemapLimit: cfgPatch.vocab_sitemap_limit });
         }
@@ -670,6 +674,10 @@ export default async function handler(req, res) {
             { onConflict: "slug" }
           );
           await pingIndexNowUrls([`${SITE_URL}${gen.article.targetPath}`]).catch(() => {});
+          await Promise.allSettled([
+            res.revalidate?.("/bai-viet"),
+            res.revalidate?.(gen.article.targetPath),
+          ]);
         }
 
         await serverClient.from("seo_agent_runs").insert({
@@ -848,6 +856,10 @@ export default async function handler(req, res) {
         const refreshed = await refreshPublishedPillarWithGemini({ serverClient, slug });
         if (refreshed.ok) {
           await pingIndexNowUrls([`${SITE_URL}/bai-viet/${slug}`]).catch(() => {});
+          await Promise.allSettled([
+            res.revalidate?.("/bai-viet"),
+            res.revalidate?.(`/bai-viet/${slug}`),
+          ]);
         }
         return res.status(200).json({ ok: refreshed.ok, action, refreshed, error: refreshed.error });
       }

@@ -59,7 +59,7 @@ export async function getStaticProps() {
       exams2027: exams.filter((e) => e.isExclusiveOriginal || e.year === 2027).map(projectExamCard),
       exams2025: exams.filter((e) => e.year === 2025).map(projectExamCard),
     },
-    revalidate: 3600,
+    revalidate: 86400,
   };
 }
 

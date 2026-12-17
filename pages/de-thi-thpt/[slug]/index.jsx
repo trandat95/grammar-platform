@@ -32,7 +32,7 @@ export async function getStaticProps({ params }) {
       ...data,
       isUnlockedInSitemap,
     },
-    revalidate: 3600,
+    revalidate: 86400,
   };
 }
 

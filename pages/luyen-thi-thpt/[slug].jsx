@@ -27,7 +27,7 @@ export async function getStaticProps({ params }) {
       ...data,
       thptArticles,
     },
-    revalidate: 3600,
+    revalidate: 86400,
   };
 }
 
