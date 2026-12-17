@@ -1,0 +1,373 @@
+{
+  "slug": "cho-nguoi-moi-bat-dau",
+  "title": "Nghe Chép Chính Tả Cho Người Mới Bắt Đầu (A1–A2)",
+  "totalCorpusTracks": 462,
+  "sampleCount": 8,
+  "dateModified": "2026-12-17",
+  "tracks": [
+    {
+      "id": "GP-A1-01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 14: (A)] There's a _____ clinic on Main Street, isn't there? (A) Yes, it's very _____ . (B) A _____ and toothpaste. (C) I'll have the _____ dish, thanks.",
+      "full_text": "There's a dental clinic on Main Street, isn't there? (A) Yes, it's very convenient. (B) A toothbrush and toothpaste. (C) I'll have the main dish, thanks.",
+      "blank_answers": [
+        "dental",
+        "convenient",
+        "toothbrush",
+        "main"
+      ],
+      "blank_count": 4,
+      "word_count": 26,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "convenient": {
+          "word": "convenient",
+          "ipa": "/kənˈviː.ni.ənt/",
+          "pos": "adj.",
+          "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+          "vocabSlug": "convenient",
+          "hasToeicPage": true
+        },
+        "main": {
+          "word": "main",
+          "ipa": "/meɪn/",
+          "pos": "adjective",
+          "meaning_vi": "chính, chủ yếu",
+          "vocabSlug": "main",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 18: (B)] Why haven't the _____ been _____ yet? (A) It's on the _____ shelf. (B) Because some _____ were _____ . (C) Some guests haven't received an _____ .",
+      "full_text": "Why haven't the renovations been completed yet? (A) It's on the top shelf. (B) Because some materials were delayed. (C) Some guests haven't received an invitation.",
+      "blank_answers": [
+        "renovations",
+        "completed",
+        "top",
+        "materials",
+        "delayed",
+        "invitation"
+      ],
+      "blank_count": 6,
+      "word_count": 26,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "invitation": {
+          "word": "invitation",
+          "ipa": "/ˌɪnvɪˈteɪʃən/",
+          "pos": "noun",
+          "meaning_vi": "lời mời",
+          "vocabSlug": "invitation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Didn't the _____ in Suite 234 request room _____? (A) The kitchen staff will know. (B) They have _____ in. (C) It's bigger than I had expected.",
+      "full_text": "Didn't the guests in Suite 234 request room service? (A) The kitchen staff will know. (B) They have checked in. (C) It's bigger than I had expected.",
+      "blank_answers": [
+        "guests",
+        "service",
+        "checked"
+      ],
+      "blank_count": 3,
+      "word_count": 27,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "service": {
+          "word": "service",
+          "ipa": "/ˈsɜː.vɪs/",
+          "pos": "n./v.",
+          "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+          "vocabSlug": "service",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-04",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "What is the _____ of your presentation? (A) I'll most _____ speak at 10 a.m. (B) Most of the _____ have departed. (C) Our new line of products.",
+      "full_text": "What is the topic of your presentation? (A) I'll most likely speak at 10 a.m. (B) Most of the presenters have departed. (C) Our new line of products.",
+      "blank_answers": [
+        "topic",
+        "likely",
+        "presenters"
+      ],
+      "blank_count": 3,
+      "word_count": 28,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "topic": {
+          "word": "topic",
+          "ipa": "/ˈtɑːpɪk/",
+          "pos": "noun",
+          "meaning_vi": "chủ đề",
+          "vocabSlug": "topic",
+          "hasToeicPage": true
+        },
+        "likely": {
+          "word": "likely",
+          "ipa": "/ˈlaɪkli/",
+          "pos": "adjective",
+          "meaning_vi": "có khả năng xảy ra",
+          "vocabSlug": "likely",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-05",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 21: (A)] What's the _____ for _____ my _____ report? (A) You _____ it to the _____ department. (B) The _____ of the day. (C) That's _____ .",
+      "full_text": "What's the process for submitting my expense report? (A) You send it to the finance department. (B) The end of the day. (C) That's correct.",
+      "blank_answers": [
+        "process",
+        "submitting",
+        "expense",
+        "send",
+        "finance",
+        "end",
+        "correct"
+      ],
+      "blank_count": 7,
+      "word_count": 25,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "process": {
+          "word": "process",
+          "ipa": "/ˈprɑː.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quy trình; xử lý (dữ liệu, đơn hàng)",
+          "vocabSlug": "process",
+          "hasToeicPage": true
+        },
+        "expense": {
+          "word": "expense",
+          "ipa": "/ɪkˈspɛns/",
+          "pos": "noun",
+          "meaning_vi": "chi phí",
+          "vocabSlug": "expense",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-06",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 30: (C)] Aren't we _____ with the _____ this evening? (A) No, it's on the _____ side. (B) The _____ was fixed. (C) My _____ to Japan leaves at six.",
+      "full_text": "Aren't we meeting with the client this evening? (A) No, it's on the left side. (B) The printer was fixed. (C) My flight to Japan leaves at six.",
+      "blank_answers": [
+        "meeting",
+        "client",
+        "left",
+        "printer",
+        "flight"
+      ],
+      "blank_count": 5,
+      "word_count": 28,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "client": {
+          "word": "client",
+          "ipa": "/ˈklaɪ.ənt/",
+          "pos": "n.",
+          "meaning_vi": "khách hàng (sử dụng dịch vụ chuyên nghiệp như luật, kế toán, tư vấn)",
+          "vocabSlug": "client",
+          "hasToeicPage": true
+        },
+        "flight": {
+          "word": "flight",
+          "ipa": "/flaɪt/",
+          "pos": "noun",
+          "meaning_vi": "chuyến bay",
+          "vocabSlug": "flight",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-07",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Which _____ are _____ on sale? (A) Yes, 75 percent off. (B) All of the ones on this rack. (C) Let's go _____ at the Riverton Mall.",
+      "full_text": "Which shirts are currently on sale? (A) Yes, 75 percent off. (B) All of the ones on this rack. (C) Let's go shopping at the Riverton Mall.",
+      "blank_answers": [
+        "shirts",
+        "currently",
+        "shopping"
+      ],
+      "blank_count": 3,
+      "word_count": 27,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "currently": {
+          "word": "currently",
+          "ipa": "/ˈkɜː.ənt.li/",
+          "pos": "adv.",
+          "meaning_vi": "hiện tại, hiện nay",
+          "vocabSlug": "currently",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-A1-08",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Where should I _____ with my family? (A) That's right. We spent a _____ there. (B) A clerk at Midwestern _____ Agency. (C) The Cayman Islands are popular.",
+      "full_text": "Where should I visit with my family? (A) That's right. We spent a weekend there. (B) A clerk at Midwestern Travel Agency. (C) The Cayman Islands are popular.",
+      "blank_answers": [
+        "visit",
+        "weekend",
+        "Travel"
+      ],
+      "blank_count": 3,
+      "word_count": 28,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "visit": {
+          "word": "visit",
+          "ipa": "/ˈvɪzɪt/",
+          "pos": "noun",
+          "meaning_vi": "chuyến thăm, kỳ lưu trú",
+          "vocabSlug": "visit",
+          "hasToeicPage": true
+        },
+        "travel": {
+          "word": "travel",
+          "ipa": "/ˈtrævl/",
+          "pos": "verb",
+          "meaning_vi": "di chuyển",
+          "vocabSlug": "travel",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "convenient",
+      "ipa": "/kənˈviː.ni.ənt/",
+      "pos": "adj.",
+      "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+      "vocabSlug": "convenient",
+      "hasToeicPage": true
+    },
+    {
+      "word": "main",
+      "ipa": "/meɪn/",
+      "pos": "adjective",
+      "meaning_vi": "chính, chủ yếu",
+      "vocabSlug": "main",
+      "hasToeicPage": true
+    },
+    {
+      "word": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "pos": "noun",
+      "meaning_vi": "lời mời",
+      "vocabSlug": "invitation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n./v.",
+      "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+      "vocabSlug": "service",
+      "hasToeicPage": true
+    },
+    {
+      "word": "topic",
+      "ipa": "/ˈtɑːpɪk/",
+      "pos": "noun",
+      "meaning_vi": "chủ đề",
+      "vocabSlug": "topic",
+      "hasToeicPage": true
+    },
+    {
+      "word": "likely",
+      "ipa": "/ˈlaɪkli/",
+      "pos": "adjective",
+      "meaning_vi": "có khả năng xảy ra",
+      "vocabSlug": "likely",
+      "hasToeicPage": true
+    },
+    {
+      "word": "process",
+      "ipa": "/ˈprɑː.ses/",
+      "pos": "n./v.",
+      "meaning_vi": "quy trình; xử lý (dữ liệu, đơn hàng)",
+      "vocabSlug": "process",
+      "hasToeicPage": true
+    },
+    {
+      "word": "expense",
+      "ipa": "/ɪkˈspɛns/",
+      "pos": "noun",
+      "meaning_vi": "chi phí",
+      "vocabSlug": "expense",
+      "hasToeicPage": true
+    },
+    {
+      "word": "client",
+      "ipa": "/ˈklaɪ.ənt/",
+      "pos": "n.",
+      "meaning_vi": "khách hàng (sử dụng dịch vụ chuyên nghiệp như luật, kế toán, tư vấn)",
+      "vocabSlug": "client",
+      "hasToeicPage": true
+    },
+    {
+      "word": "flight",
+      "ipa": "/flaɪt/",
+      "pos": "noun",
+      "meaning_vi": "chuyến bay",
+      "vocabSlug": "flight",
+      "hasToeicPage": true
+    },
+    {
+      "word": "currently",
+      "ipa": "/ˈkɜː.ənt.li/",
+      "pos": "adv.",
+      "meaning_vi": "hiện tại, hiện nay",
+      "vocabSlug": "currently",
+      "hasToeicPage": true
+    },
+    {
+      "word": "visit",
+      "ipa": "/ˈvɪzɪt/",
+      "pos": "noun",
+      "meaning_vi": "chuyến thăm, kỳ lưu trú",
+      "vocabSlug": "visit",
+      "hasToeicPage": true
+    },
+    {
+      "word": "travel",
+      "ipa": "/ˈtrævl/",
+      "pos": "verb",
+      "meaning_vi": "di chuyển",
+      "vocabSlug": "travel",
+      "hasToeicPage": true
+    },
+    {
+      "word": "suite",
+      "ipa": "/swiːt/",
+      "pos": "n.",
+      "meaning_vi": "phòng khách sạn hạng sang (có nhiều phòng thông nhau), bộ phần mềm (đọc giống sweet)",
+      "vocabSlug": "suite",
+      "hasToeicPage": true
+    }
+  ]
+}

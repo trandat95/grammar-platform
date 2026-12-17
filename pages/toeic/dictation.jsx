@@ -1,5 +1,6 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import Head from 'next/head';
+import { useRouter } from 'next/router';
 import AppShell2026 from '../../components/ui-2026/AppShell2026';
 import { KitIcon } from '../../components/ui-2026/KitIcon';
 import DictationStudio from '../../components/toeic/DictationStudio';
@@ -27,9 +28,22 @@ const DICTATION_SERIES_OPTIONS = [
 ];
 
 export default function DictationPage() {
+  const router = useRouter();
   const { isLight, toggleTheme } = usePersistentTheme(true);
   const [selectedSeries, setSelectedSeries] = useState('bo-de-2026-02');
   const [selectedTestNum, setSelectedTestNum] = useState(1);
+
+  useEffect(() => {
+    if (!router.isReady) return;
+    const { series, test } = router.query;
+    if (series && DICTATION_SERIES_OPTIONS.some((s) => s.id === series)) {
+      setSelectedSeries(String(series));
+    }
+    const parsedTest = parseInt(String(test || ''), 10);
+    if (Number.isInteger(parsedTest) && parsedTest >= 1 && parsedTest <= 10) {
+      setSelectedTestNum(parsedTest);
+    }
+  }, [router.isReady, router.query]);
   const globalAuth = useGlobalAuth();
   const entitlement = useToeicEntitlement(globalAuth.currentUser?.id, globalAuth.currentUser?.role);
   const isVip = entitlement.isVip;

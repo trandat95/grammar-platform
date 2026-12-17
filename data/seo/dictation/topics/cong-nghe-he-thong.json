@@ -1,0 +1,521 @@
+{
+  "slug": "cong-nghe-he-thong",
+  "title": "Công Nghệ, Thiết Bị & Hệ Thống",
+  "shortDesc": "Phần mềm, trang web, mạng nội bộ, cập nhật hệ thống và thiết bị điện tử.",
+  "totalCorpusTracks": 99,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "dong-tu-nguyen-mau",
+      "label": "Động từ nguyên mẫu & V-ing chỉ mục đích"
+    },
+    {
+      "slug": "menh-de-chi-dieu-kien",
+      "label": "Câu điều kiện (hướng dẫn xử lý lỗi)"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-CONG-01",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ has her hand on a computer. (B) They're studying x-ray _____. (C) A man is turning on a screen. (D) Some _____ are filing a document.",
+      "full_text": "(A) A woman has her hand on a computer. (B) They're studying x-ray images. (C) A man is turning on a screen. (D) Some people are filing a document.",
+      "blank_answers": [
+        "woman",
+        "images",
+        "people"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "people": {
+          "word": "people",
+          "ipa": "/ˈpipəl/",
+          "pos": "n",
+          "meaning_vi": "người",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-CONG-02",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 1: (C)] (A) She's _____ a large _____ down a hallway. (B) She's _____ at _____ on a laptop screen. (C) She's _____ paper files. (D) She's _____ a hat on top of a _____ .",
+      "full_text": "(A) She's pushing a large container down a hallway. (B) She's looking at information on a laptop screen. (C) She's sorting through paper files. (D) She's placing a hat on top of a file cabinet.",
+      "blank_answers": [
+        "pushing",
+        "container",
+        "looking",
+        "information",
+        "sorting through",
+        "placing",
+        "file cabinet"
+      ],
+      "blank_count": 7,
+      "word_count": 35,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "container": {
+          "word": "container",
+          "ipa": "/kənˈteɪnər/",
+          "pos": "noun",
+          "meaning_vi": "bình chứa",
+          "vocabSlug": "container",
+          "hasToeicPage": true
+        },
+        "information": {
+          "word": "information",
+          "ipa": "/ˌɪnfərˈmeɪʃən/",
+          "pos": "noun",
+          "meaning_vi": "thông tin",
+          "vocabSlug": "information",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-CONG-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 25: (A)] Can't you _____ the _____ today? (A) I _____ it _____ . (B) That's an _____ . (C) No, _____ me.",
+      "full_text": "Can't you update the database today? (A) I did it yesterday. (B) That's an interesting movie. (C) No, just me.",
+      "blank_answers": [
+        "update",
+        "database",
+        "did",
+        "yesterday",
+        "interesting movie",
+        "just"
+      ],
+      "blank_count": 6,
+      "word_count": 20,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-CONG-D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 92: (A), Câu 93: (B), Câu 94: (C)] Thanks for _____ in _____ this morning. I wanted to _____ you on the _____ that our _____ use. We _____ a new _____ . I've _____ that every _____ in _____ can be _____ to the _____ doors being _____ for _____ of time. This is alarming because it _____ the _____ and _____ of our food. We all know that _____ often _____ a _____ to _____ their _____ . I'll be _____ with the _____ team to _____ ways to _____ this.",
+      "full_text": "Thanks for coming in early this morning. I wanted to update you on the caf refrigerators that our customers use. We recently installed a new temperature monitoring system. I've noticed that every increase in temperature can be traced to the refrigerator doors being left open for extended periods of time. This is alarming because it compromises the freshness and safety of our food. We all know that customers often take a while to make their selection. I'll be meeting with the management team to discuss ways to address this.",
+      "blank_answers": [
+        "coming",
+        "early",
+        "update",
+        "caf refrigerators",
+        "customers",
+        "recently installed",
+        "temperature monitoring system",
+        "noticed",
+        "increase",
+        "temperature",
+        "traced",
+        "refrigerator",
+        "left open",
+        "extended periods",
+        "compromises",
+        "freshness",
+        "safety",
+        "customers",
+        "take",
+        "while",
+        "make",
+        "selection",
+        "meeting",
+        "management",
+        "discuss",
+        "address"
+      ],
+      "blank_count": 26,
+      "word_count": 89,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "early": {
+          "word": "early",
+          "ipa": "/ˈɜrli/",
+          "pos": "adverb",
+          "meaning_vi": "sớm",
+          "vocabSlug": "early",
+          "hasToeicPage": true
+        },
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "increase": {
+          "word": "increase",
+          "ipa": "/ɪnˈkriːs/",
+          "pos": "verb",
+          "meaning_vi": "tăng lên",
+          "vocabSlug": "increase",
+          "hasToeicPage": true
+        },
+        "temperature": {
+          "word": "temperature",
+          "ipa": "/ˈtɛmprətʃər/",
+          "pos": "noun",
+          "meaning_vi": "nhiệt độ",
+          "vocabSlug": "temperature",
+          "hasToeicPage": true
+        },
+        "refrigerator": {
+          "word": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒəreɪtər/",
+          "pos": "noun",
+          "meaning_vi": "tủ lạnh",
+          "vocabSlug": "refrigerator",
+          "hasToeicPage": true
+        },
+        "make": {
+          "word": "make",
+          "ipa": "/meɪk/",
+          "pos": "v",
+          "meaning_vi": "làm, chế tao",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "selection": {
+          "word": "selection",
+          "ipa": "/sɪˈlekʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự lựa chọn, danh mục hàng hóa",
+          "vocabSlug": "selection",
+          "hasToeicPage": true
+        },
+        "management": {
+          "word": "management",
+          "ipa": "/ˈmænɪdʒmənt/",
+          "pos": "noun",
+          "meaning_vi": "ban quản lý",
+          "vocabSlug": "management",
+          "hasToeicPage": true
+        },
+        "discuss": {
+          "word": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "pos": "verb",
+          "meaning_vi": "thảo luận",
+          "vocabSlug": "discuss",
+          "hasToeicPage": true
+        },
+        "address": {
+          "word": "address",
+          "ipa": "/əˈdres/",
+          "pos": "v./n.",
+          "meaning_vi": "giải quyết (vấn đề), phát biểu; địa chỉ",
+          "vocabSlug": "address",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-CONG-D-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 71: (C), Câu 72: (B), Câu 73: (A)] Welcome to your _____ of _____ at Schneider Technology. Our _____ vehicles to _____ drivers to their _____ by taking into _____ a _____ of _____ such as _____ , _____ , and _____ conditions. Moritz Schneider, the _____ of the company, will be here _____ at ten o'clock to _____ you and _____ you all about the company's _____ . But first, I'll help you _____ your _____ . Cybersecurity is very important to us, so we've added _____ steps to _____ your _____ .",
+      "full_text": "Welcome to your first day of work at Schneider Technology. Our navigation devices enable vehicles to direct drivers to their destination by taking into consideration a variety of factors such as distance, weather, and traffic conditions. Moritz Schneider, the president of the company, will be here in person at ten o'clock to welcome you and tell you all about the company's history. But first, I'll help you set up your computer accounts. Cybersecurity is very important to us, so we've added extra steps to verify your identity.",
+      "blank_answers": [
+        "first day",
+        "work",
+        "navigation devices enable",
+        "direct",
+        "destination",
+        "consideration",
+        "variety",
+        "factors",
+        "distance",
+        "weather",
+        "traffic",
+        "president",
+        "in person",
+        "welcome",
+        "tell",
+        "history",
+        "set up",
+        "computer accounts",
+        "extra",
+        "verify",
+        "identity"
+      ],
+      "blank_count": 21,
+      "word_count": 87,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "direct": {
+          "word": "direct",
+          "ipa": "/dəˈrɛkt/",
+          "pos": "verb",
+          "meaning_vi": "hướng đến, gửi đến",
+          "vocabSlug": "direct",
+          "hasToeicPage": true
+        },
+        "destination": {
+          "word": "destination",
+          "ipa": "/ˌdes.təˈneɪ.ʃən/",
+          "pos": "n.",
+          "meaning_vi": "điểm đến, nơi đến",
+          "vocabSlug": "destination",
+          "hasToeicPage": true
+        },
+        "consideration": {
+          "word": "consideration",
+          "ipa": "/kənˌsɪdəˈreɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự xem xét",
+          "vocabSlug": "consideration",
+          "hasToeicPage": true
+        },
+        "variety": {
+          "word": "variety",
+          "ipa": "/vəˈraɪ.ə.t̬i/",
+          "pos": "n.",
+          "meaning_vi": "sự đa dạng, nhiều loại khác nhau",
+          "vocabSlug": "variety",
+          "hasToeicPage": true
+        },
+        "distance": {
+          "word": "distance",
+          "ipa": "/ˈdɪstəns/",
+          "pos": "noun",
+          "meaning_vi": "khoảng cách",
+          "vocabSlug": "distance",
+          "hasToeicPage": true
+        },
+        "in person": {
+          "word": "in person",
+          "ipa": "/ɪn ˈpɜrsən/",
+          "pos": "noun",
+          "meaning_vi": "trực tiếp",
+          "vocabSlug": "in-person",
+          "hasToeicPage": true
+        },
+        "set up": {
+          "word": "set up",
+          "ipa": "/set ʌp/",
+          "pos": "phr.v.",
+          "meaning_vi": "thiết lập, cài đặt, thành lập",
+          "vocabSlug": "set-up",
+          "hasToeicPage": true
+        },
+        "verify": {
+          "word": "verify",
+          "ipa": "/ˈver.ə.faɪ/",
+          "pos": "v.",
+          "meaning_vi": "xác minh, kiểm tra tính xác thực",
+          "vocabSlug": "verify",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-CONG-D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 44: (B), Câu 45: (A), Câu 46: (A)] W: Hi. This is Giovanni Marino's _____ . I'm calling to _____ his _____ on the Sunday Morning Show. M: Right. We have him _____ to _____ on the show in July to _____ his new movie. W: Unfortunately, the movie he's _____ in is _____ , and he'll now be _____ through the end of August. M: Hmm, I see. Let me look at our _____ . I have a _____ I'm looking to _____ on September fourteenth-would that _____ ? W: Yes, that would be _____ , thanks. M: All right. I'll _____ the _____ with the new date and e-mail it to you.",
+      "full_text": "W: Hi. This is Giovanni Marino's agent. I'm calling to reschedule his planned appearance on the Sunday Morning Show. M: Right. We have him booked to appear on the show in July to promote his new movie. W: Unfortunately, the movie he's acting in is behind schedule, and he'll now be on location through the end of August. M: Hmm, I see. Let me look at our guest calendar. I have a slot I'm looking to fill on September fourteenth-would that work? W: Yes, that would be great, thanks. M: All right. I'll update the contract with the new date and e-mail it to you.",
+      "blank_answers": [
+        "agent",
+        "reschedule",
+        "planned appearance",
+        "booked",
+        "appear",
+        "promote",
+        "acting",
+        "behind schedule",
+        "on location",
+        "guest calendar",
+        "slot",
+        "fill",
+        "work",
+        "great",
+        "update",
+        "contract"
+      ],
+      "blank_count": 16,
+      "word_count": 105,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "agent": {
+          "word": "agent",
+          "ipa": "/ˈeɪ.dʒənt/",
+          "pos": "n.",
+          "meaning_vi": "đại lý (du lịch, bảo hiểm, bất động sản), nhân viên giao dịch",
+          "vocabSlug": "agent",
+          "hasToeicPage": true
+        },
+        "booked": {
+          "word": "booked",
+          "ipa": "/bʊkt/",
+          "pos": "adjective",
+          "meaning_vi": "đã được đặt chỗ trước",
+          "vocabSlug": "booked",
+          "hasToeicPage": true
+        },
+        "appear": {
+          "word": "appear",
+          "ipa": "/əˈpɪr/",
+          "pos": "v",
+          "meaning_vi": "xuất hiện",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "promote": {
+          "word": "promote",
+          "ipa": "/prəˈmoʊt/",
+          "pos": "v.",
+          "meaning_vi": "thăng chức; thúc đẩy, quảng bá",
+          "vocabSlug": "promote",
+          "hasToeicPage": true
+        },
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "contract": {
+          "word": "contract",
+          "ipa": "/ˈkɑntrækt/",
+          "pos": "noun",
+          "meaning_vi": "hợp đồng",
+          "vocabSlug": "contract",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "people",
+      "ipa": "/ˈpipəl/",
+      "pos": "n",
+      "meaning_vi": "người",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "container",
+      "ipa": "/kənˈteɪnər/",
+      "pos": "noun",
+      "meaning_vi": "bình chứa",
+      "vocabSlug": "container",
+      "hasToeicPage": true
+    },
+    {
+      "word": "information",
+      "ipa": "/ˌɪnfərˈmeɪʃən/",
+      "pos": "noun",
+      "meaning_vi": "thông tin",
+      "vocabSlug": "information",
+      "hasToeicPage": true
+    },
+    {
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "pos": "v./n.",
+      "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+      "vocabSlug": "update",
+      "hasToeicPage": true
+    },
+    {
+      "word": "early",
+      "ipa": "/ˈɜrli/",
+      "pos": "adverb",
+      "meaning_vi": "sớm",
+      "vocabSlug": "early",
+      "hasToeicPage": true
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "verb",
+      "meaning_vi": "tăng lên",
+      "vocabSlug": "increase",
+      "hasToeicPage": true
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtɛmprətʃər/",
+      "pos": "noun",
+      "meaning_vi": "nhiệt độ",
+      "vocabSlug": "temperature",
+      "hasToeicPage": true
+    },
+    {
+      "word": "refrigerator",
+      "ipa": "/rɪˈfrɪdʒəreɪtər/",
+      "pos": "noun",
+      "meaning_vi": "tủ lạnh",
+      "vocabSlug": "refrigerator",
+      "hasToeicPage": true
+    },
+    {
+      "word": "make",
+      "ipa": "/meɪk/",
+      "pos": "v",
+      "meaning_vi": "làm, chế tao",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "selection",
+      "ipa": "/sɪˈlekʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự lựa chọn, danh mục hàng hóa",
+      "vocabSlug": "selection",
+      "hasToeicPage": true
+    },
+    {
+      "word": "management",
+      "ipa": "/ˈmænɪdʒmənt/",
+      "pos": "noun",
+      "meaning_vi": "ban quản lý",
+      "vocabSlug": "management",
+      "hasToeicPage": true
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "verb",
+      "meaning_vi": "thảo luận",
+      "vocabSlug": "discuss",
+      "hasToeicPage": true
+    },
+    {
+      "word": "address",
+      "ipa": "/əˈdres/",
+      "pos": "v./n.",
+      "meaning_vi": "giải quyết (vấn đề), phát biểu; địa chỉ",
+      "vocabSlug": "address",
+      "hasToeicPage": true
+    },
+    {
+      "word": "direct",
+      "ipa": "/dəˈrɛkt/",
+      "pos": "verb",
+      "meaning_vi": "hướng đến, gửi đến",
+      "vocabSlug": "direct",
+      "hasToeicPage": true
+    }
+  ]
+}

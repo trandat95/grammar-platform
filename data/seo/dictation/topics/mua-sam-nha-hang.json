@@ -1,0 +1,396 @@
+{
+  "slug": "mua-sam-nha-hang",
+  "title": "Mua Sắm, Bán Lẻ & Nhà Hàng",
+  "shortDesc": "Đặt bàn tiệc, khuyến mãi cửa hàng, kiểm tra hóa đơn, thực đơn và đơn hàng bán lẻ.",
+  "totalCorpusTracks": 201,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "so-sanh",
+      "label": "Cấu trúc So sánh (giá cả & ưu đãi)"
+    },
+    {
+      "slug": "danh-tu",
+      "label": "Danh từ đếm được & không đếm được"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-MUA--01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Aren't _____ permits required in _____ to park here? (A) Yes, those changes are necessary. (B) The _____ was held at Hawthorne Park. (C) This lot is open to the public.",
+      "full_text": "Aren't special permits required in order to park here? (A) Yes, those changes are necessary. (B) The outing was held at Hawthorne Park. (C) This lot is open to the public.",
+      "blank_answers": [
+        "special",
+        "order",
+        "outing"
+      ],
+      "blank_count": 3,
+      "word_count": 31,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "special": {
+          "word": "special",
+          "ipa": "/ˈspɛʃəl/",
+          "pos": "adj",
+          "meaning_vi": "đặc biệt",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "order": {
+          "word": "order",
+          "ipa": "/ˈɔːr.dɚ/",
+          "pos": "n./v.",
+          "meaning_vi": "đơn đặt hàng, thứ tự; đặt hàng, ra lệnh",
+          "vocabSlug": "order",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-MUA--02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 17: (A)] The _____ price for this car _____ is higher than we _____ . (A) We'll check to see if there's a _____ rate. (B) There's another _____ station nearby. (C) The _____ garage on the corner.",
+      "full_text": "The estimated price for this car insurance is higher than we expected. (A) We'll check to see if there's a cheaper rate. (B) There's another filling station nearby. (C) The parking garage on the corner.",
+      "blank_answers": [
+        "estimated",
+        "insurance",
+        "expected",
+        "cheaper",
+        "filling",
+        "parking"
+      ],
+      "blank_count": 6,
+      "word_count": 35,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "insurance": {
+          "word": "insurance",
+          "ipa": "/ɪnˈʃʊrəns/",
+          "pos": "noun",
+          "meaning_vi": "bảo hiểm",
+          "vocabSlug": "insurance",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-MUA--03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Which _____ are _____ on sale? (A) Yes, 75 percent off. (B) All of the ones on this rack. (C) Let's go _____ at the Riverton Mall.",
+      "full_text": "Which shirts are currently on sale? (A) Yes, 75 percent off. (B) All of the ones on this rack. (C) Let's go shopping at the Riverton Mall.",
+      "blank_answers": [
+        "shirts",
+        "currently",
+        "shopping"
+      ],
+      "blank_count": 3,
+      "word_count": 27,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "currently": {
+          "word": "currently",
+          "ipa": "/ˈkɜː.ənt.li/",
+          "pos": "adv.",
+          "meaning_vi": "hiện tại, hiện nay",
+          "vocabSlug": "currently",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-MUA--D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 74: (A), Câu 75: (C), Câu 76: (B)] Attention, customers of George's Grocery . We are _____ to share the _____ of our _____ and want you to be a part of it! This new _____ offers all members _____ like _____ and _____ . _____ is easy and can be done right at the _____ when you _____ . Just _____ your driver's _____ or other _____ and you'll be _____ a _____ . Also, don't _____ that we will be _____ tomorrow in _____ of the _____ .",
+      "full_text": "Attention, customers of George's Grocery. We are pleased to share the launch of our shopper's rewards program and want you to be a part of it! This new program offers all members exclusive perks like personalized coupons and special discounts. Signing up is easy and can be done right at the register when you check out. Just present your driver's license or other identification and you'll be given a membership card. Also, don't forget that we will be closed tomorrow in honor of the national holiday.",
+      "blank_answers": [
+        "pleased",
+        "launch",
+        "shopper's rewards program",
+        "program",
+        "exclusive perks",
+        "personalized coupons",
+        "special discounts",
+        "Signing up",
+        "register",
+        "check out",
+        "present",
+        "license",
+        "identification",
+        "given",
+        "membership card",
+        "forget",
+        "closed",
+        "honor",
+        "national holiday"
+      ],
+      "blank_count": 19,
+      "word_count": 86,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "launch": {
+          "word": "launch",
+          "ipa": "/lɔntʃ/",
+          "pos": "verb",
+          "meaning_vi": "ra mắt, tung ra",
+          "vocabSlug": "launch",
+          "hasToeicPage": true
+        },
+        "program": {
+          "word": "program",
+          "ipa": "/ˈproʊɡræm/",
+          "pos": "noun",
+          "meaning_vi": "chương trình",
+          "vocabSlug": "program",
+          "hasToeicPage": true
+        },
+        "register": {
+          "word": "register",
+          "ipa": "/ˈredʒ.ɪ.stɚ/",
+          "pos": "v./n.",
+          "meaning_vi": "đăng ký, ghi danh; sổ đăng ký",
+          "vocabSlug": "register",
+          "hasToeicPage": true
+        },
+        "present": {
+          "word": "present",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning_vi": "trình bày, xuất trình, giới thiệu",
+          "vocabSlug": "present",
+          "hasToeicPage": true
+        },
+        "license": {
+          "word": "license",
+          "ipa": "/ˈlaɪ.səns/",
+          "pos": "n./v.",
+          "meaning_vi": "bằng lái xe, giấy phép hành nghề; cấp phép",
+          "vocabSlug": "license",
+          "hasToeicPage": true
+        },
+        "forget": {
+          "word": "forget",
+          "ipa": "/fərˈɡɛt/",
+          "pos": "v",
+          "meaning_vi": "quên",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "honor": {
+          "word": "honor",
+          "ipa": "/ˈɑːnər/",
+          "pos": "verb",
+          "meaning_vi": "vinh danh, tôn vinh",
+          "vocabSlug": "honor",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-MUA--D-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "M: Hello, this is Joshua Curtis from Ridley Institute. We were supposed to _____ a piece of specialty laboratory _____ from your store last _____, but it wasn't delivered. W: Oh, I apologize for that. Your item was most likely included in the recent _____, which was delayed due to bad weather. Now that weather conditions have improved, your _____ will be mailed out today. M: I hope I get the machine soon, because we'll need it for our next research _____. Do you know when the shipment will arrive here? W: It should take about three to five business days.",
+      "full_text": "M: Hello, this is Joshua Curtis from Ridley Institute. We were supposed to receive a piece of specialty laboratory equipment from your store last Friday, but it wasn't delivered. W: Oh, I apologize for that. Your item was most likely included in the recent shipment, which was delayed due to bad weather. Now that weather conditions have improved, your order will be mailed out today. M: I hope I get the machine soon, because we'll need it for our next research project. Do you know when the shipment will arrive here? W: It should take about three to five business days.",
+      "blank_answers": [
+        "receive",
+        "equipment",
+        "Friday",
+        "shipment",
+        "order",
+        "project"
+      ],
+      "blank_count": 6,
+      "word_count": 101,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "equipment": {
+          "word": "equipment",
+          "ipa": "/ɪˈkwɪpmənt/",
+          "pos": "noun",
+          "meaning_vi": "trang thiết bị",
+          "vocabSlug": "equipment",
+          "hasToeicPage": true
+        },
+        "shipment": {
+          "word": "shipment",
+          "ipa": "/ˈʃɪpmənt/",
+          "pos": "noun",
+          "meaning_vi": "lô hàng",
+          "vocabSlug": "shipment",
+          "hasToeicPage": true
+        },
+        "order": {
+          "word": "order",
+          "ipa": "/ˈɔːr.dɚ/",
+          "pos": "n./v.",
+          "meaning_vi": "đơn đặt hàng, thứ tự; đặt hàng, ra lệnh",
+          "vocabSlug": "order",
+          "hasToeicPage": true
+        },
+        "project": {
+          "word": "project",
+          "ipa": "/prəˈdʒekt/",
+          "pos": "v./n.",
+          "meaning_vi": "dự phóng, ước tính (số liệu tương lai); dự án (/ˈprɑː.dʒekt/)",
+          "vocabSlug": "project",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-MUA--D-03",
+      "part": 4,
+      "native_accent": "en-AU",
+      "cloze_text": "Hello. I'm calling from The Blue House Restaurant. Yesterday, we received a shipment for an _____ I recently made for our restaurant's glassware. However, many of the items, like the crystal wine glasses, are in poor _____. Several of them have scratches and stains, but other items are worse. All of the _____ blue pitchers are broken. I really can't believe it. We were supposed to hold our grand opening _____, but we couldn't because we didn't have enough glassware. At this point, I am seriously _____ finding another supplier. Please call me at 555-2583 before noon to discuss the solution to this problem.",
+      "full_text": "Hello. I'm calling from The Blue House Restaurant. Yesterday, we received a shipment for an order I recently made for our restaurant's glassware. However, many of the items, like the crystal wine glasses, are in poor shape. Several of them have scratches and stains, but other items are worse. All of the large blue pitchers are broken. I really can't believe it. We were supposed to hold our grand opening today, but we couldn't because we didn't have enough glassware. At this point, I am seriously considering finding another supplier. Please call me at 555-2583 before noon to discuss the solution to this problem.",
+      "blank_answers": [
+        "order",
+        "shape",
+        "large",
+        "today",
+        "considering"
+      ],
+      "blank_count": 5,
+      "word_count": 104,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "order": {
+          "word": "order",
+          "ipa": "/ˈɔːr.dɚ/",
+          "pos": "n./v.",
+          "meaning_vi": "đơn đặt hàng, thứ tự; đặt hàng, ra lệnh",
+          "vocabSlug": "order",
+          "hasToeicPage": true
+        },
+        "shape": {
+          "word": "shape",
+          "ipa": "/ʃeɪp/",
+          "pos": "v",
+          "meaning_vi": "định hình",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "special",
+      "ipa": "/ˈspɛʃəl/",
+      "pos": "adj",
+      "meaning_vi": "đặc biệt",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "order",
+      "ipa": "/ˈɔːr.dɚ/",
+      "pos": "n./v.",
+      "meaning_vi": "đơn đặt hàng, thứ tự; đặt hàng, ra lệnh",
+      "vocabSlug": "order",
+      "hasToeicPage": true
+    },
+    {
+      "word": "insurance",
+      "ipa": "/ɪnˈʃʊrəns/",
+      "pos": "noun",
+      "meaning_vi": "bảo hiểm",
+      "vocabSlug": "insurance",
+      "hasToeicPage": true
+    },
+    {
+      "word": "currently",
+      "ipa": "/ˈkɜː.ənt.li/",
+      "pos": "adv.",
+      "meaning_vi": "hiện tại, hiện nay",
+      "vocabSlug": "currently",
+      "hasToeicPage": true
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔntʃ/",
+      "pos": "verb",
+      "meaning_vi": "ra mắt, tung ra",
+      "vocabSlug": "launch",
+      "hasToeicPage": true
+    },
+    {
+      "word": "program",
+      "ipa": "/ˈproʊɡræm/",
+      "pos": "noun",
+      "meaning_vi": "chương trình",
+      "vocabSlug": "program",
+      "hasToeicPage": true
+    },
+    {
+      "word": "register",
+      "ipa": "/ˈredʒ.ɪ.stɚ/",
+      "pos": "v./n.",
+      "meaning_vi": "đăng ký, ghi danh; sổ đăng ký",
+      "vocabSlug": "register",
+      "hasToeicPage": true
+    },
+    {
+      "word": "present",
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning_vi": "trình bày, xuất trình, giới thiệu",
+      "vocabSlug": "present",
+      "hasToeicPage": true
+    },
+    {
+      "word": "license",
+      "ipa": "/ˈlaɪ.səns/",
+      "pos": "n./v.",
+      "meaning_vi": "bằng lái xe, giấy phép hành nghề; cấp phép",
+      "vocabSlug": "license",
+      "hasToeicPage": true
+    },
+    {
+      "word": "forget",
+      "ipa": "/fərˈɡɛt/",
+      "pos": "v",
+      "meaning_vi": "quên",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "honor",
+      "ipa": "/ˈɑːnər/",
+      "pos": "verb",
+      "meaning_vi": "vinh danh, tôn vinh",
+      "vocabSlug": "honor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "equipment",
+      "ipa": "/ɪˈkwɪpmənt/",
+      "pos": "noun",
+      "meaning_vi": "trang thiết bị",
+      "vocabSlug": "equipment",
+      "hasToeicPage": true
+    },
+    {
+      "word": "shipment",
+      "ipa": "/ˈʃɪpmənt/",
+      "pos": "noun",
+      "meaning_vi": "lô hàng",
+      "vocabSlug": "shipment",
+      "hasToeicPage": true
+    },
+    {
+      "word": "project",
+      "ipa": "/prəˈdʒekt/",
+      "pos": "v./n.",
+      "meaning_vi": "dự phóng, ước tính (số liệu tương lai); dự án (/ˈprɑː.dʒekt/)",
+      "vocabSlug": "project",
+      "hasToeicPage": true
+    }
+  ]
+}

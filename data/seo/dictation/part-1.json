@@ -1,0 +1,349 @@
+{
+  "slug": "part-1",
+  "title": "Nghe Chép Chính Tả Part 1 — Mô Tả Tranh",
+  "totalCorpusTracks": 180,
+  "sampleCount": 8,
+  "dateModified": "2026-12-17",
+  "tracks": [
+    {
+      "id": "GP-P1-01",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ has been situated in a plaza. (B) A group of _____ is sitting on the steps. (C) A structure is being _____ in a window. (D) A building is being constructed by a work crew.",
+      "full_text": "(A) A statue has been situated in a plaza. (B) A group of people is sitting on the steps. (C) A structure is being reflected in a window. (D) A building is being constructed by a work crew.",
+      "blank_answers": [
+        "statue",
+        "people",
+        "reflected"
+      ],
+      "blank_count": 3,
+      "word_count": 38,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "statue": {
+          "word": "statue",
+          "ipa": "/ˈstætʃu/",
+          "pos": "noun",
+          "meaning_vi": "bức tượng",
+          "vocabSlug": "statue",
+          "hasToeicPage": true
+        },
+        "people": {
+          "word": "people",
+          "ipa": "/ˈpipəl/",
+          "pos": "n",
+          "meaning_vi": "người",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-P1-02",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 5: (C)] (A) She's _____ the back of her _____ . (B) She's _____ for food on a _____ . (C) She's _____ at a _____ . (D) She's _____ food into a _____ .",
+      "full_text": "(A) She's tying the back of her apron. (B) She's reaching for food on a shelf. (C) She's working at a counter. (D) She's putting food into a refrigerator.",
+      "blank_answers": [
+        "tying",
+        "apron",
+        "reaching",
+        "shelf",
+        "working",
+        "counter",
+        "putting",
+        "refrigerator"
+      ],
+      "blank_count": 8,
+      "word_count": 29,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "refrigerator": {
+          "word": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒəreɪtər/",
+          "pos": "noun",
+          "meaning_vi": "tủ lạnh",
+          "vocabSlug": "refrigerator",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P1-03",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ is pushing a fruit cart in front of a shop. (B) Some _____ has been put on display. (C) A salesperson is assisting a _____ at a market. (D) Some baskets have been stacked in a truck.",
+      "full_text": "(A) A vendor is pushing a fruit cart in front of a shop. (B) Some produce has been put on display. (C) A salesperson is assisting a customer at a market. (D) Some baskets have been stacked in a truck.",
+      "blank_answers": [
+        "vendor",
+        "produce",
+        "customer"
+      ],
+      "blank_count": 3,
+      "word_count": 40,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "vendor": {
+          "word": "vendor",
+          "ipa": "/ˈven.dɚ/",
+          "pos": "n.",
+          "meaning_vi": "nhà cung cấp, đơn vị bán hàng",
+          "vocabSlug": "vendor",
+          "hasToeicPage": true
+        },
+        "produce": {
+          "word": "produce",
+          "ipa": "/prəˈduːs/",
+          "pos": "v",
+          "meaning_vi": "sản xuất, tạo ra",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "customer": {
+          "word": "customer",
+          "ipa": "/ˈkʌs.tə.mɚ/",
+          "pos": "n.",
+          "meaning_vi": "khách hàng (mua sản phẩm/hàng hóa)",
+          "vocabSlug": "customer",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P1-04",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 3: (C)] (A) A woman is _____ a _____ up to her _____ . (B) A woman is _____ a _____ into a glass. (C) Some _____ are hanging from the ceiling. (D) Some _____ are being _____ in a hallway.",
+      "full_text": "(A) A woman is holding a menu up to her face. (B) A woman is pouring a beverage into a glass. (C) Some lights are hanging from the ceiling. (D) Some tables are being placed in a hallway.",
+      "blank_answers": [
+        "holding",
+        "menu",
+        "face",
+        "pouring",
+        "beverage",
+        "lights",
+        "tables",
+        "placed"
+      ],
+      "blank_count": 8,
+      "word_count": 38,
+      "topic_slug": "mua-sam-nha-hang",
+      "vocab_hints": {
+        "beverage": {
+          "word": "beverage",
+          "ipa": "/ˈbev.ɚ.ɪdʒ/",
+          "pos": "n.",
+          "meaning_vi": "đồ uống, thức uống (nói chung các loại nước ngoài nước lọc)",
+          "vocabSlug": "beverage",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P1-05",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 2: (D)] (A) Some _____ bags have been _____ on a train platform. (B) Some people are _____ up to _____ train tickets. (C) A woman is _____ her _____ behind her. (D) A man is _____ against a _____ .",
+      "full_text": "(A) Some plastic bags have been placed on a train platform. (B) Some people are lining up to purchase train tickets. (C) A woman is pulling her suitcase behind her. (D) A man is leaning against a pillar.",
+      "blank_answers": [
+        "plastic",
+        "placed",
+        "lining",
+        "purchase",
+        "pulling",
+        "suitcase",
+        "leaning",
+        "pillar"
+      ],
+      "blank_count": 8,
+      "word_count": 38,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "purchase": {
+          "word": "purchase",
+          "ipa": "/ˈpɜrʧəs/",
+          "pos": "noun",
+          "meaning_vi": "sự mua hàng, món hàng mua",
+          "vocabSlug": "purchase",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P1-06",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 6: (A)] (A) He's _____ up a _____ . (B) He's _____ plates on _____ tables. (C) He's _____ some plants in a _____ . (D) He's _____ food up a _____ .",
+      "full_text": "(A) He's setting up a buffet. (B) He's putting plates on dining tables. (C) He's watering some plants in a garden. (D) He's carrying food up a stairway.",
+      "blank_answers": [
+        "setting",
+        "buffet",
+        "putting",
+        "dining",
+        "watering",
+        "garden",
+        "carrying",
+        "stairway"
+      ],
+      "blank_count": 8,
+      "word_count": 28,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {}
+    },
+    {
+      "id": "GP-P1-07",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) He's _____ a closed window. (B) He's _____ a portion of the wall. (C) He's repositioning a _____. (D) He's extending his arms upward.",
+      "full_text": "(A) He's facing a closed window. (B) He's painting a portion of the wall. (C) He's repositioning a stepladder. (D) He's extending his arms upward.",
+      "blank_answers": [
+        "facing",
+        "painting",
+        "stepladder"
+      ],
+      "blank_count": 3,
+      "word_count": 25,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {}
+    },
+    {
+      "id": "GP-P1-08",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ has her hand on a computer. (B) They're studying x-ray _____. (C) A man is turning on a screen. (D) Some _____ are filing a document.",
+      "full_text": "(A) A woman has her hand on a computer. (B) They're studying x-ray images. (C) A man is turning on a screen. (D) Some people are filing a document.",
+      "blank_answers": [
+        "woman",
+        "images",
+        "people"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "people": {
+          "word": "people",
+          "ipa": "/ˈpipəl/",
+          "pos": "n",
+          "meaning_vi": "người",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "statue",
+      "ipa": "/ˈstætʃu/",
+      "pos": "noun",
+      "meaning_vi": "bức tượng",
+      "vocabSlug": "statue",
+      "hasToeicPage": true
+    },
+    {
+      "word": "people",
+      "ipa": "/ˈpipəl/",
+      "pos": "n",
+      "meaning_vi": "người",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "refrigerator",
+      "ipa": "/rɪˈfrɪdʒəreɪtər/",
+      "pos": "noun",
+      "meaning_vi": "tủ lạnh",
+      "vocabSlug": "refrigerator",
+      "hasToeicPage": true
+    },
+    {
+      "word": "vendor",
+      "ipa": "/ˈven.dɚ/",
+      "pos": "n.",
+      "meaning_vi": "nhà cung cấp, đơn vị bán hàng",
+      "vocabSlug": "vendor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈduːs/",
+      "pos": "v",
+      "meaning_vi": "sản xuất, tạo ra",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mɚ/",
+      "pos": "n.",
+      "meaning_vi": "khách hàng (mua sản phẩm/hàng hóa)",
+      "vocabSlug": "customer",
+      "hasToeicPage": true
+    },
+    {
+      "word": "beverage",
+      "ipa": "/ˈbev.ɚ.ɪdʒ/",
+      "pos": "n.",
+      "meaning_vi": "đồ uống, thức uống (nói chung các loại nước ngoài nước lọc)",
+      "vocabSlug": "beverage",
+      "hasToeicPage": true
+    },
+    {
+      "word": "purchase",
+      "ipa": "/ˈpɜrʧəs/",
+      "pos": "noun",
+      "meaning_vi": "sự mua hàng, món hàng mua",
+      "vocabSlug": "purchase",
+      "hasToeicPage": true
+    },
+    {
+      "word": "situated",
+      "ipa": "/ˈsɪtʃueɪtɪd/",
+      "pos": "adjective",
+      "meaning_vi": "tọa lạc, nằm ở",
+      "vocabSlug": "situated",
+      "hasToeicPage": true
+    },
+    {
+      "word": "structure",
+      "ipa": "/ˈstrʌk.tʃɚ/",
+      "pos": "n./v.",
+      "meaning_vi": "công trình xây dựng, kết cấu; cấu trúc",
+      "vocabSlug": "structure",
+      "hasToeicPage": true
+    },
+    {
+      "word": "window",
+      "ipa": "/ˈwɪndoʊ/",
+      "pos": "n",
+      "meaning_vi": "cửa số",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "crew",
+      "ipa": "/kruː/",
+      "pos": "noun",
+      "meaning_vi": "thủy thủ đoàn, đội ngũ",
+      "vocabSlug": "crew",
+      "hasToeicPage": true
+    },
+    {
+      "word": "display",
+      "ipa": "/dɪˈspleɪ/",
+      "pos": "v./n.",
+      "meaning_vi": "hiển thị, trưng bày; màn hình hiển thị",
+      "vocabSlug": "display",
+      "hasToeicPage": true
+    },
+    {
+      "word": "market",
+      "ipa": "/ˈmɑːr.kɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "thị trường; tiếp thị, đưa ra thị trường",
+      "vocabSlug": "market",
+      "hasToeicPage": true
+    }
+  ]
+}

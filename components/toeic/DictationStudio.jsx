@@ -2,19 +2,21 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 import KitIcon from '../ui-2026/KitIcon';
 import AiContentBadge from '../ui-2026/AiContentBadge';
 import { ToeicBadge } from './ui';
+import DictationPostTrackCard from './DictationPostTrackCard';
 import { getSeriesMeta } from '../../lib/toeic/series-slugs';
 import { queueLinkedFlashcards } from '../../lib/toeic/flashcard-client-store';
 import { addCustomSavedVocab, incrementDailyGoal } from '../../lib/toeic/daily-goal-store';
+import { playHybridSegment, stopHybridAudio } from '../../lib/toeic/audio-driver';
 import {
   isMultiWordAnswer,
   isBlankAnswerMatch,
   getProgressiveHint,
   computeWordDiffScore,
+  computeCharDiff,
+  diagnoseAcousticBlindSpot,
+  estimateShadowingPauseMs,
   splitTrackIntoSegments,
-  pickPreferredVoice,
   getRankedVoicesForAccent,
-  normalizeTextForNaturalSpeech,
-  getInterSegmentPauseMs,
   loadDictationProgress,
   saveTrackProgress,
   buildAdaptiveCloze,
@@ -24,71 +26,30 @@ import {
   playDictationSfx,
 } from '../../lib/toeic/dictation-engine';
 
-/**
- * DictationStudio 2.0 (Phase 23: M23.1 – M23.5)
- * - Fixed multi-word Cloze answers (Space allowed for 2+ word phrases; Enter submits)
- * - Per-blank wrong feedback + Progressive Letter Hint (Alt+H)
- * - Real LCS Word-Level Diff Scorer for Full-Sentence Dictation mode
- * - Audio Pro Lab: Full track + Sentence-by-Sentence replay (Ctrl+Space) + Auto-Loop + US/UK/AU accents + Speed
- * - Transcript Deep Study: Double-click word dictionary + Save Flashcard + On-demand Vietnamese translation
- * - Persistent localStorage Track Progress + Zero-Horizontal-Scroll Track Grid Navigator
- * Strict Design Token Discipline: var(--ds-*).
- */
 const SAMPLE_FALLBACK_TRACKS = [
   {
     part: 1,
     track: 1,
     question_range: '1',
-    cloze_text: '[Part 1: Q01] (A) The woman is _____ a _____ of food. (B) The woman is _____ a _____ . (C) The woman is _____ up her _____ . (D) The woman is _____ her _____ .',
+    cloze_text: '(A) The woman is _____ a _____ of food. (B) The woman is _____ a _____ . (C) The woman is _____ up her _____ . (D) The woman is _____ her _____ .',
     full_text: '(A) The woman is carrying a tray of food. (B) The woman is throwing away a plastic item. (C) The woman is zipping up her jacket. (D) The woman is checking her phone.',
     blank_answers: ['carrying', 'tray', 'throwing away', 'plastic item', 'zipping', 'jacket', 'checking', 'phone'],
     blank_count: 8,
-    audio_duration_sec: 18,
-  },
-  {
-    part: 1,
-    track: 2,
-    question_range: '2',
-    cloze_text: '[Part 1: Q02] (A) Some men are _____ on a _____ . (B) Some people are _____ onto a _____ . (C) A vehicle is _____ into a _____ . (D) Some pedestrians are _____ a _____ .',
-    full_text: '(A) Some men are working on a roof. (B) Some people are boarding onto a bus. (C) A vehicle is turning into a driveway. (D) Some pedestrians are crossing a street.',
-    blank_answers: ['working', 'roof', 'boarding', 'bus', 'turning', 'driveway', 'crossing', 'street'],
-    blank_count: 8,
-    audio_duration_sec: 20,
   },
   {
     part: 2,
     track: 7,
     question_range: '7',
-    cloze_text: "[Part 2: Q07] Where should I _____ the extra _____ ? (A) In the _____ cabinet. (B) No, I haven't seen it. (C) By the end of _____ .",
+    cloze_text: "Where should I _____ the extra _____ ? (A) In the _____ cabinet. (B) No, I haven't seen it. (C) By the end of _____ .",
     full_text: "Where should I store the extra supplies? (A) In the storage cabinet. (B) No, I haven't seen it. (C) By the end of tomorrow.",
     blank_answers: ['store', 'supplies', 'storage', 'tomorrow'],
     blank_count: 4,
-    audio_duration_sec: 14,
-  },
-  {
-    part: 3,
-    track: 32,
-    question_range: '32-34',
-    cloze_text: '[Part 3: Q32] Good morning, Ms. Robinson. Have you _____ the new _____ for the marketing campaign? Yes, but we need to _____ the final _____ before Friday.',
-    full_text: 'Good morning, Ms. Robinson. Have you reviewed the new budget for the marketing campaign? Yes, but we need to submit the final draft before Friday.',
-    blank_answers: ['reviewed', 'budget', 'submit', 'draft'],
-    blank_count: 4,
-    audio_duration_sec: 22,
-  },
-  {
-    part: 4,
-    track: 71,
-    question_range: '71-73',
-    cloze_text: '[Part 4: Q71] Attention all passengers, the _____ to Chicago has been _____ due to severe _____ conditions.',
-    full_text: 'Attention all passengers, the flight to Chicago has been delayed due to severe weather conditions.',
-    blank_answers: ['flight', 'delayed', 'weather'],
-    blank_count: 3,
-    audio_duration_sec: 16,
   },
 ];
 
 export const formatTrackLabel = (t) => {
   if (!t) return '';
+  if (t.id && String(t.id).startsWith('GP-')) return t.id;
   const q = String(t.question_range || '');
   if (q.includes('-')) {
     const start = q.split('-')[0];
@@ -99,12 +60,27 @@ export const formatTrackLabel = (t) => {
   if (!isNaN(num)) {
     return `T${num} (Q${String(num).padStart(2, '0')})`;
   }
-  return `T${t.track} (${q})`;
+  return `T${t.track || 1}`;
 };
 
 function getTrackKey(t, fallbackIdx = 0) {
   if (!t) return `idx_${fallbackIdx}`;
+  if (t.id) return String(t.id);
   return `p${t.part || 0}_t${t.track || fallbackIdx}_${t.question_range || fallbackIdx}`;
+}
+
+function trackSeoFunnelEvent(eventName, meta = {}) {
+  if (typeof window === 'undefined') return;
+  try {
+    fetch('/api/analytics/track', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ event: eventName, metadata: meta }),
+      keepalive: true,
+    }).catch(() => {});
+  } catch {
+    // ignore
+  }
 }
 
 export default function DictationStudio({
@@ -113,16 +89,25 @@ export default function DictationStudio({
   authToken = null,
   userRole = 'FREE',
   onRequireVip = null,
+  sampleTracks = null,
+  studioMode = 'app',
+  defaultDifficulty = 'standard',
+  defaultSpeed = 1.0,
+  sectionSlug = '',
+  onTrackComplete = null,
 }) {
-  const [tracks, setTracks] = useState([]);
-  const [isLoading, setIsLoading] = useState(true);
+  const isSeoMode = studioMode === 'seo' || (Array.isArray(sampleTracks) && sampleTracks.length > 0);
+  const effectiveSeries = isSeoMode ? `seo_${sectionSlug || 'hub'}` : series;
+  const effectiveTestNum = isSeoMode ? 1 : testNum;
+
+  const [tracks, setTracks] = useState(Array.isArray(sampleTracks) ? sampleTracks : []);
+  const [isLoading, setIsLoading] = useState(!Array.isArray(sampleTracks));
   const [isVipLocked, setIsVipLocked] = useState(false);
   const [errorMsg, setErrorMsg] = useState(null);
   const [currentTrackIndex, setCurrentTrackIndex] = useState(0);
-  const [selectedPart, setSelectedPart] = useState('ALL'); // 'ALL' | 1 | 2 | 3 | 4
-  const [dictationMode, setDictationMode] = useState('cloze'); // 'cloze' | 'full'
+  const [selectedPart, setSelectedPart] = useState('ALL');
+  const [dictationMode, setDictationMode] = useState('cloze');
 
-  // Cloze state
   const [inputs, setInputs] = useState({});
   const [lockedBlanks, setLockedBlanks] = useState({});
   const [wrongBlanks, setWrongBlanks] = useState({});
@@ -130,61 +115,65 @@ export default function DictationStudio({
   const [hintLevels, setHintLevels] = useState({});
   const [focusedBlankIdx, setFocusedBlankIdx] = useState(0);
   const [isSolutionRevealed, setIsSolutionRevealed] = useState(false);
+  const [comboCount, setComboCount] = useState(0);
+  const [activeFeedback, setActiveFeedback] = useState(null);
 
-  // Phase 23B: Difficulty (easy | standard | hard), Sentence Focus Mode, Listening Mistake Bank
-  const [difficulty, setDifficulty] = useState('standard'); // 'easy' | 'standard' | 'hard'
+  const [difficulty, setDifficulty] = useState(defaultDifficulty);
   const [sentenceFocusMode, setSentenceFocusMode] = useState(false);
   const [focusedSentenceIdx, setFocusedSentenceIdx] = useState(0);
-  const [misheardWords, setMisheardWords] = useState([]); // string[] unique session words
+  const [misheardWords, setMisheardWords] = useState([]);
   const [savedMisheardAll, setSavedMisheardAll] = useState(false);
 
-  // Full Sentence Diff + Blind Sentence-by-Sentence state (Phase 23D #3)
   const [fullSentenceInput, setFullSentenceInput] = useState('');
   const [fullDiffResult, setFullDiffResult] = useState(null);
   const [blindSentenceMode, setBlindSentenceMode] = useState(false);
   const [blindSegIdx, setBlindSegIdx] = useState(0);
   const [blindInput, setBlindInput] = useState('');
-  const [blindDiffBySeg, setBlindDiffBySeg] = useState({}); // { [segIdx]: diffResult }
+  const [blindDiffBySeg, setBlindDiffBySeg] = useState({});
 
-  // Audio Lab Pro state
   const [isPlaying, setIsPlaying] = useState(false);
-  const [playbackSpeed, setPlaybackSpeed] = useState(1.0);
-  const [accent, setAccent] = useState('en-US'); // 'en-US' | 'en-GB' | 'en-AU'
+  const [playbackSpeed, setPlaybackSpeed] = useState(defaultSpeed);
+  const [accent, setAccent] = useState('en-US');
+  const [manualAccentOverride, setManualAccentOverride] = useState(false);
   const [activeSegmentIdx, setActiveSegmentIdx] = useState(0);
   const [loopSegment, setLoopSegment] = useState(false);
-  const [autoPlayOnSwitch, setAutoPlayOnSwitch] = useState(false); // Phase 23C (#2): Hands-free Auto-Play
-  const [sfxEnabled, setSfxEnabled] = useState(true); // Phase 23D (#2): Sound FX toggle
+  const [autoPlayOnSwitch, setAutoPlayOnSwitch] = useState(false);
+  const [sfxEnabled, setSfxEnabled] = useState(true);
+  const [showLabSettings, setShowLabSettings] = useState(false);
   const [voices, setVoices] = useState([]);
   const [preferredVoiceURI, setPreferredVoiceURI] = useState('');
+  const hasPlayedOnceRef = useRef(false);
   const loopRef = useRef(false);
   const stopFlagRef = useRef(false);
   const pendingAutoPlayRef = useRef(false);
 
-  // Progress & Track Grid Drawer
+  const [isShadowing, setIsShadowing] = useState(false);
+  const [shadowingSegIdx, setShadowingSegIdx] = useState(0);
+  const [shadowingPhase, setShadowingPhase] = useState('idle');
+  const shadowingTimerRef = useRef(null);
+
   const [progressMap, setProgressMap] = useState({});
   const [showTrackGrid, setShowTrackGrid] = useState(false);
-  const [trackStatusFilter, setTrackStatusFilter] = useState('all'); // 'all' | 'todo' | 'done'
+  const [trackStatusFilter, setTrackStatusFilter] = useState('all');
 
-  // Deep Study: Dictionary + Translation
   const [dictLookup, setDictLookup] = useState(null);
   const [translationVi, setTranslationVi] = useState(null);
   const [isTranslating, setIsTranslating] = useState(false);
 
   const inputRefs = useRef([]);
-  const seriesLabel = getSeriesMeta(series).label;
+  const seriesLabel = isSeoMode ? 'Phòng Luyện Miễn Phí' : getSeriesMeta(series).label;
 
   useEffect(() => {
     loopRef.current = loopSegment;
   }, [loopSegment]);
 
-  // Load available browser SpeechSynthesis voices + restore user's preferred voice
   useEffect(() => {
     if (typeof window === 'undefined' || !('speechSynthesis' in window)) return undefined;
     try {
       const savedVoice = window.localStorage.getItem('gp_dictation_voice_v1');
       if (savedVoice) setPreferredVoiceURI(savedVoice);
     } catch {
-      // ignore storage errors
+      // ignore
     }
     const loadVoices = () => {
       const list = window.speechSynthesis.getVoices() || [];
@@ -197,23 +186,25 @@ export default function DictationStudio({
     };
   }, []);
 
-  const rankedAccentVoices = useMemo(
-    () => getRankedVoicesForAccent(voices, accent),
-    [voices, accent]
-  );
-
-  // Load saved local progress for current series + test
   useEffect(() => {
-    setProgressMap(loadDictationProgress(series, testNum));
-  }, [series, testNum]);
+    setProgressMap(loadDictationProgress(effectiveSeries, effectiveTestNum));
+  }, [effectiveSeries, effectiveTestNum]);
+
+  const stopShadowing = useCallback(() => {
+    if (shadowingTimerRef.current) {
+      clearTimeout(shadowingTimerRef.current);
+      shadowingTimerRef.current = null;
+    }
+    setIsShadowing(false);
+    setShadowingPhase('idle');
+  }, []);
 
   const stopAudio = useCallback(() => {
     stopFlagRef.current = true;
-    if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
-      window.speechSynthesis.cancel();
-    }
+    stopShadowing();
+    stopHybridAudio();
     setIsPlaying(false);
-  }, []);
+  }, [stopShadowing]);
 
   const resetTrackState = useCallback(() => {
     stopAudio();
@@ -225,6 +216,8 @@ export default function DictationStudio({
     setFocusedBlankIdx(0);
     setFocusedSentenceIdx(0);
     setIsSolutionRevealed(false);
+    setComboCount(0);
+    setActiveFeedback(null);
     setFullSentenceInput('');
     setFullDiffResult(null);
     setBlindSegIdx(0);
@@ -242,8 +235,18 @@ export default function DictationStudio({
     setSavedMisheardAll(false);
   }, []);
 
-  // Fetch tracks for selected series & test
   useEffect(() => {
+    if (!Array.isArray(sampleTracks)) return;
+    setTracks(sampleTracks);
+    setCurrentTrackIndex(0);
+    setIsLoading(false);
+    setIsVipLocked(false);
+    setErrorMsg(null);
+    resetTrackState();
+  }, [sampleTracks, resetTrackState]);
+
+  useEffect(() => {
+    if (Array.isArray(sampleTracks)) return undefined;
     let isMounted = true;
     setIsLoading(true);
     setIsVipLocked(false);
@@ -281,7 +284,7 @@ export default function DictationStudio({
       isMounted = false;
       stopAudio();
     };
-  }, [series, testNum, authToken, userRole, seriesLabel, resetTrackState, stopAudio]);
+  }, [sampleTracks, series, testNum, authToken, userRole, seriesLabel, resetTrackState, stopAudio]);
 
   const filteredTracks = useMemo(
     () => (selectedPart === 'ALL' ? tracks : tracks.filter((t) => t.part === selectedPart)),
@@ -289,82 +292,64 @@ export default function DictationStudio({
   );
 
   const currentTrack = filteredTracks[currentTrackIndex] || tracks[0] || null;
+  const effectiveAccent = manualAccentOverride ? accent : (currentTrack?.native_accent || accent);
+  const rankedAccentVoices = useMemo(
+    () => getRankedVoicesForAccent(voices, effectiveAccent),
+    [voices, effectiveAccent]
+  );
   const segments = useMemo(() => splitTrackIntoSegments(currentTrack || {}), [currentTrack]);
   const connectedSpeechTraps = useMemo(
     () => detectConnectedSpeechTraps(currentTrack?.full_text || ''),
     [currentTrack]
   );
 
-  // Speak a single segment (optionally auto-looping or advancing sequentially)
   const speakSegment = useCallback(
-    (segIdx, sequential = false) => {
+    (segIdx, sequential = false, speedOverride = null) => {
       if (!segments || segments.length === 0) return;
       const safeIdx = Math.min(Math.max(0, segIdx), segments.length - 1);
       const seg = segments[safeIdx];
       if (!seg) return;
 
-      if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
-        setIsPlaying((prev) => !prev);
-        return;
+      if (!hasPlayedOnceRef.current && isSeoMode) {
+        hasPlayedOnceRef.current = true;
+        trackSeoFunnelEvent('dictation_seo_play_first', { section: sectionSlug || 'hub' });
       }
 
-      window.speechSynthesis.cancel();
       stopFlagRef.current = false;
       setActiveSegmentIdx(safeIdx);
       setIsPlaying(true);
 
-      const utt = new SpeechSynthesisUtterance(normalizeTextForNaturalSpeech(seg.speakText));
-      utt.rate = playbackSpeed;
+      const usedSpeed = speedOverride || playbackSpeed;
 
-      const chosenVoice = pickPreferredVoice(voices, accent, seg.speaker, preferredVoiceURI);
-      if (chosenVoice) {
-        utt.voice = chosenVoice;
-        utt.lang = chosenVoice.lang || accent;
-      } else {
-        utt.lang = accent;
-      }
-
-      // Keep natural pitch (1.0) whenever this speaker has a distinct voice from peer speakers;
-      // apply subtle pitch separation only when a minimal device shares the exact same voice.
-      const peerSpeakerIdx = seg.speaker === 2 ? 0 : seg.speaker === 3 ? 1 : seg.speaker === 1 ? 0 : 1;
-      const peerVoice = pickPreferredVoice(voices, accent, peerSpeakerIdx, preferredVoiceURI);
-      const sharesVoiceWithPeer = Boolean(chosenVoice && peerVoice && chosenVoice.voiceURI === peerVoice.voiceURI);
-
-      if (!sharesVoiceWithPeer) {
-        utt.pitch = 1.0;
-      } else if (seg.speaker === 2) {
-        utt.pitch = 1.08;
-      } else if (seg.speaker === 3) {
-        utt.pitch = 0.93;
-      } else {
-        utt.pitch = seg.speaker === 1 ? 1.06 : 0.94;
-      }
-
-      utt.onend = () => {
-        if (stopFlagRef.current) return;
-        if (!sequential && loopRef.current) {
-          setTimeout(() => {
-            if (!stopFlagRef.current) speakSegment(safeIdx, false);
-          }, 650);
-          return;
-        }
-        if (sequential && safeIdx + 1 < segments.length) {
-          const pauseMs = getInterSegmentPauseMs(currentTrack?.part, seg, segments[safeIdx + 1]);
-          setTimeout(() => {
-            if (!stopFlagRef.current) speakSegment(safeIdx + 1, true);
-          }, pauseMs);
-          return;
-        }
-        setIsPlaying(false);
-      };
-
-      utt.onerror = () => {
-        setIsPlaying(false);
-      };
-
-      window.speechSynthesis.speak(utt);
+      playHybridSegment({
+        audioUrl: seg.audioUrl || null,
+        speakText: seg.speakText,
+        speed: usedSpeed,
+        accent: effectiveAccent,
+        speaker: seg.speaker,
+        voices,
+        preferredVoiceURI,
+        onEnd: () => {
+          if (stopFlagRef.current) return;
+          if (!sequential && loopRef.current) {
+            setTimeout(() => {
+              if (!stopFlagRef.current) speakSegment(safeIdx, false, speedOverride);
+            }, 650);
+            return;
+          }
+          if (sequential && safeIdx + 1 < segments.length) {
+            const pauseMs = currentTrack?.part === 3 && seg.speaker !== segments[safeIdx + 1]?.speaker ? 520 : 440;
+            setTimeout(() => {
+              if (!stopFlagRef.current) speakSegment(safeIdx + 1, true, speedOverride);
+            }, pauseMs);
+            return;
+          }
+          setIsPlaying(false);
+        },
+        onError: () => setIsPlaying(false),
+      });
     },
-    [segments, accent, playbackSpeed, voices, preferredVoiceURI, currentTrack?.part]
+    [segments, effectiveAccent, playbackSpeed, voices, preferredVoiceURI, currentTrack?.part, isSeoMode, sectionSlug]
   );
 
   const handlePlayFullTrack = useCallback(() => {
@@ -379,7 +364,61 @@ export default function DictationStudio({
     speakSegment(activeSegmentIdx, false);
   }, [speakSegment, activeSegmentIdx]);
 
-  // Adaptive Cloze (easy | standard | hard) & Sentence Focus units
+  const handleSlowMoActiveSegment = useCallback(() => {
+    speakSegment(activeSegmentIdx, false, 0.75);
+  }, [speakSegment, activeSegmentIdx]);
+
+  const runShadowingStep = useCallback(
+    (segIdx) => {
+      if (!segments || segIdx >= segments.length) {
+        stopShadowing();
+        setIsPlaying(false);
+        return;
+      }
+      const seg = segments[segIdx];
+      setIsShadowing(true);
+      setShadowingSegIdx(segIdx);
+      setShadowingPhase('listening');
+      setActiveSegmentIdx(segIdx);
+      setIsPlaying(true);
+      stopFlagRef.current = false;
+
+      playHybridSegment({
+        speakText: seg.speakText,
+        speed: playbackSpeed,
+        accent: effectiveAccent,
+        speaker: seg.speaker,
+        voices,
+        preferredVoiceURI,
+        onEnd: () => {
+          if (stopFlagRef.current) return;
+          setIsPlaying(false);
+          setShadowingPhase('speaking');
+          const waitMs = estimateShadowingPauseMs(seg.speakText, playbackSpeed);
+          shadowingTimerRef.current = setTimeout(() => {
+            if (!stopFlagRef.current) {
+              runShadowingStep(segIdx + 1);
+            }
+          }, waitMs);
+        },
+        onError: () => {
+          stopShadowing();
+          setIsPlaying(false);
+        },
+      });
+    },
+    [segments, playbackSpeed, effectiveAccent, voices, preferredVoiceURI, stopShadowing]
+  );
+
+  const handleToggleShadowing = useCallback(() => {
+    if (isShadowing) {
+      stopAudio();
+      return;
+    }
+    if (isSeoMode) trackSeoFunnelEvent('dictation_shadowing_start', { section: sectionSlug || 'hub' });
+    runShadowingStep(0);
+  }, [isShadowing, stopAudio, runShadowingStep, isSeoMode, sectionSlug]);
+
   const adaptiveCloze = useMemo(
     () => buildAdaptiveCloze(currentTrack || {}, difficulty),
     [currentTrack, difficulty]
@@ -402,17 +441,18 @@ export default function DictationStudio({
   const totalBlanks = activeBlankAnswers.length;
   const correctCount = Object.keys(lockedBlanks).filter((k) => lockedBlanks[k]).length;
   const isClozeCompleted = totalBlanks > 0 && !isSolutionRevealed && correctCount === totalBlanks;
+  const hintsUsedCount = Object.keys(hintLevels).length;
+  const estAcc = Math.max(70, 100 - hintsUsedCount * 5);
 
-  // Save track completion when Cloze hits 100%
   useEffect(() => {
     if (!isClozeCompleted || !currentTrack) return;
     const key = getTrackKey(currentTrack, currentTrackIndex);
-    const hintsUsed = Object.keys(hintLevels).length;
-    const estAcc = Math.max(70, 100 - hintsUsed * 5);
-    const updated = saveTrackProgress(series, testNum, key, estAcc);
+    const updated = saveTrackProgress(effectiveSeries, effectiveTestNum, key, estAcc);
     setProgressMap(updated);
-    incrementDailyGoal('dictationTracks', 1);
-  }, [isClozeCompleted, currentTrack, currentTrackIndex, series, testNum, hintLevels]);
+    if (!isSeoMode) incrementDailyGoal('dictationTracks', 1);
+    else trackSeoFunnelEvent('dictation_seo_track_complete', { section: sectionSlug || 'hub', accuracy: estAcc });
+    if (onTrackComplete) onTrackComplete(key, estAcc, updated);
+  }, [isClozeCompleted, currentTrack, currentTrackIndex, effectiveSeries, effectiveTestNum, estAcc, isSeoMode, sectionSlug, onTrackComplete]);
 
   const handleInputChange = (blankIdx, value) => {
     setInputs((prev) => ({ ...prev, [blankIdx]: value }));
@@ -433,8 +473,9 @@ export default function DictationStudio({
       setInputs((prev) => ({ ...prev, [blankIdx]: expectedVal }));
       setLockedBlanks(nextLocked);
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: false }));
+      setComboCount((c) => c + 1);
+      setActiveFeedback(null);
 
-      // In Sentence Focus Mode: if all blanks in current sentence are now solved, auto-advance & speak next sentence!
       if (sentenceFocusMode && sentenceUnits[safeSentenceIdx]) {
         const curUnit = sentenceUnits[safeSentenceIdx];
         const allCurSolved = curUnit.blankIndices.every((bi) => Boolean(nextLocked[bi]));
@@ -453,7 +494,6 @@ export default function DictationStudio({
         }
       }
 
-      // Auto-focus next unlocked blank
       for (let next = blankIdx + 1; next < totalBlanks; next++) {
         if (!nextLocked[next] && inputRefs.current[next]) {
           inputRefs.current[next].focus();
@@ -464,8 +504,12 @@ export default function DictationStudio({
     } else if (userVal.trim().length > 0) {
       if (sfxEnabled) playDictationSfx('wrong');
       setWrongBlanks((prev) => ({ ...prev, [blankIdx]: true }));
+      setComboCount(0);
       const nextCount = (wrongAttemptCounts[blankIdx] || 0) + 1;
       setWrongAttemptCounts((prev) => ({ ...prev, [blankIdx]: nextCount }));
+      const charDiff = computeCharDiff(userVal, expectedVal);
+      const diagnosis = diagnoseAcousticBlindSpot(userVal, expectedVal);
+      setActiveFeedback({ blankIdx, attempt: nextCount, charDiff, diagnosis, expectedVal });
       if (nextCount >= 2 && expectedVal) {
         recordMisheardWord(expectedVal);
       }
@@ -473,7 +517,6 @@ export default function DictationStudio({
   };
 
   const handleBlankKeyDown = (blankIdx, e) => {
-    // Phase 23D (#2): Tab skips cleanly to next unlocked blank without getting stuck
     if (e.key === 'Tab') {
       e.preventDefault();
       for (let step = 1; step <= totalBlanks; step++) {
@@ -484,21 +527,11 @@ export default function DictationStudio({
           return;
         }
       }
-      if (sentenceFocusMode && safeSentenceIdx + 1 < sentenceUnits.length) {
-        const nextSIdx = safeSentenceIdx + 1;
-        setFocusedSentenceIdx(nextSIdx);
-        const nextFirst = sentenceUnits[nextSIdx]?.blankIndices?.[0];
-        if (nextFirst !== undefined) {
-          setFocusedBlankIdx(nextFirst);
-          setTimeout(() => inputRefs.current[nextFirst]?.focus(), 80);
-        }
-      }
       return;
     }
 
     const expectedVal = activeBlankAnswers[blankIdx] || '';
     const allowSpaceInside = isMultiWordAnswer(expectedVal);
-
     if (e.key === 'Enter' || (e.key === ' ' && !allowSpaceInside)) {
       e.preventDefault();
       checkBlank(blankIdx);
@@ -521,20 +554,13 @@ export default function DictationStudio({
     if (activeBlankAnswers[targetIdx]) {
       recordMisheardWord(activeBlankAnswers[targetIdx]);
     }
-    if (inputRefs.current[targetIdx]) {
-      inputRefs.current[targetIdx].focus();
-    }
+    inputRefs.current[targetIdx]?.focus();
   }, [currentTrack, dictationMode, focusedBlankIdx, sentenceFocusMode, sentenceUnits, safeSentenceIdx, lockedBlanks, totalBlanks, activeBlankAnswers, recordMisheardWord]);
 
   const handleRevealAll = () => {
     if (!currentTrack) return;
     if (isSolutionRevealed) {
-      setInputs({});
-      setLockedBlanks({});
-      setWrongBlanks({});
-      setHintLevels({});
-      setIsSolutionRevealed(false);
-      setFullDiffResult(null);
+      resetTrackState();
       return;
     }
     const newInputs = {};
@@ -547,35 +573,42 @@ export default function DictationStudio({
     setInputs(newInputs);
     setLockedBlanks(newLocked);
     setWrongBlanks({});
+    setActiveFeedback(null);
     setIsSolutionRevealed(true);
   };
 
   const handleSaveAllMisheardFlashcards = () => {
     if (misheardWords.length === 0) return;
     try {
-      const items = misheardWords.map((w) => ({
-        id: `dict_misheard_${w.replace(/\s+/g, '_')}`,
-        word: w,
-        meaning_vi: 'Từ hay nghe nhầm trong Dictation Studio',
-        source: 'dictation_misheard_bank',
-      }));
+      const items = misheardWords.map((w) => {
+        const hint = currentTrack?.vocab_hints?.[w.toLowerCase()];
+        return {
+          id: `dict_misheard_${w.replace(/\s+/g, '_')}`,
+          word: w,
+          phonetic: hint?.ipa || '',
+          part_of_speech: hint?.pos || '',
+          meaning_vi: hint?.meaning_vi || 'Từ hay nghe nhầm trong Dictation Studio',
+          source: 'dictation_misheard_bank',
+        };
+      });
       queueLinkedFlashcards(items);
       addCustomSavedVocab(items);
       setSavedMisheardAll(true);
     } catch {
-      // ignore storage errors
+      // ignore
     }
   };
 
-  const speakSingleWord = (word) => {
-    if (typeof window === 'undefined' || !('speechSynthesis' in window) || !word) return;
-    window.speechSynthesis.cancel();
-    const u = new SpeechSynthesisUtterance(word);
-    u.lang = accent;
-    u.rate = Math.min(1.0, playbackSpeed);
-    const v = pickPreferredVoice(voices, accent, 0, preferredVoiceURI);
-    if (v) u.voice = v;
-    window.speechSynthesis.speak(u);
+  const speakSingleWord = (word, speedVal = null) => {
+    if (!word) return;
+    playHybridSegment({
+      speakText: word,
+      speed: speedVal || Math.min(1.0, playbackSpeed),
+      accent: effectiveAccent,
+      speaker: 0,
+      voices,
+      preferredVoiceURI,
+    });
   };
 
   const handleScoreFullSentence = () => {
@@ -585,13 +618,13 @@ export default function DictationStudio({
     if (sfxEnabled) playDictationSfx(diff.accuracyPct >= 80 ? 'complete' : 'wrong');
     if (diff.accuracyPct >= 80) {
       const key = getTrackKey(currentTrack, currentTrackIndex);
-      const updated = saveTrackProgress(series, testNum, key, diff.accuracyPct);
+      const updated = saveTrackProgress(effectiveSeries, effectiveTestNum, key, diff.accuracyPct);
       setProgressMap(updated);
-      incrementDailyGoal('dictationTracks', 1);
+      if (!isSeoMode) incrementDailyGoal('dictationTracks', 1);
+      if (onTrackComplete) onTrackComplete(key, diff.accuracyPct, updated);
     }
   };
 
-  // Phase 23D (#3): Score a single sentence in Blind Sentence-by-Sentence mode
   const handleScoreBlindSentence = () => {
     const seg = segments[blindSegIdx];
     if (!seg) return;
@@ -600,7 +633,6 @@ export default function DictationStudio({
     setBlindDiffBySeg(nextMap);
     if (sfxEnabled) playDictationSfx(diff.accuracyPct >= 80 ? 'correct' : 'wrong');
 
-    // If all segments scored with avg >= 80%, mark track completed!
     if (Object.keys(nextMap).length === segments.length && currentTrack) {
       const avg = Math.round(
         Object.values(nextMap).reduce((sum, d) => sum + (d.accuracyPct || 0), 0) / segments.length
@@ -608,9 +640,10 @@ export default function DictationStudio({
       if (avg >= 75) {
         if (sfxEnabled) playDictationSfx('complete');
         const key = getTrackKey(currentTrack, currentTrackIndex);
-        const updated = saveTrackProgress(series, testNum, key, avg);
+        const updated = saveTrackProgress(effectiveSeries, effectiveTestNum, key, avg);
         setProgressMap(updated);
-        incrementDailyGoal('dictationTracks', 1);
+        if (!isSeoMode) incrementDailyGoal('dictationTracks', 1);
+        if (onTrackComplete) onTrackComplete(key, avg, updated);
       }
     }
   };
@@ -620,36 +653,34 @@ export default function DictationStudio({
       if (nextIdx < 0 || nextIdx >= filteredTracks.length) return;
       setCurrentTrackIndex(nextIdx);
       resetTrackState();
-      if (autoPlayOnSwitch) {
-        pendingAutoPlayRef.current = true;
-      }
+      if (autoPlayOnSwitch) pendingAutoPlayRef.current = true;
     },
     [filteredTracks.length, resetTrackState, autoPlayOnSwitch]
   );
 
-  // Trigger hands-free Auto-Play right after switching track
   useEffect(() => {
     if (!pendingAutoPlayRef.current || segments.length === 0) return undefined;
     pendingAutoPlayRef.current = false;
-    const t = setTimeout(() => {
-      speakSegment(0, true);
-    }, 260);
+    const t = setTimeout(() => speakSegment(0, true), 260);
     return () => clearTimeout(t);
   }, [currentTrackIndex, segments, speakSegment]);
 
-  // Jump directly to first uncompleted track in filteredTracks (Phase 23C #3)
   const firstUnfinishedIdx = useMemo(
     () => filteredTracks.findIndex((t, idx) => !progressMap[getTrackKey(t, idx)]?.completed),
     [filteredTracks, progressMap]
   );
 
-  // Global keyboard shortcuts: Space (Play/Pause), Ctrl+Space (Replay segment), Alt+H (Hint), Alt+ArrowLeft/Right (Prev/Next track)
   useEffect(() => {
     const onKeyDown = (e) => {
       const isTyping = e.target?.tagName === 'INPUT' || e.target?.tagName === 'TEXTAREA';
       if (e.ctrlKey && e.code === 'Space') {
         e.preventDefault();
         handleReplayActiveSegment();
+        return;
+      }
+      if (e.shiftKey && e.code === 'Space') {
+        e.preventDefault();
+        handleSlowMoActiveSegment();
         return;
       }
       if (e.altKey && (e.key === 'h' || e.key === 'H')) {
@@ -674,9 +705,8 @@ export default function DictationStudio({
     };
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
-  }, [handlePlayFullTrack, handleReplayActiveSegment, handleHintForFocusedBlank, currentTrackIndex, filteredTracks.length, goToTrack]);
+  }, [handlePlayFullTrack, handleReplayActiveSegment, handleSlowMoActiveSegment, handleHintForFocusedBlank, currentTrackIndex, filteredTracks.length, goToTrack]);
 
-  // Double-click word lookup inside revealed/completed transcript
   const handleTranscriptDoubleClick = async () => {
     if (typeof window === 'undefined') return;
     const rawSel = window.getSelection ? window.getSelection().toString() : '';
@@ -710,7 +740,7 @@ export default function DictationStudio({
       addCustomSavedVocab([entry]);
       setDictLookup((prev) => (prev ? { ...prev, saved: true } : prev));
     } catch {
-      // ignore storage errors
+      // ignore
     }
   };
 
@@ -736,75 +766,70 @@ export default function DictationStudio({
     }
   };
 
-  // Overall progress metrics for current test
-  const completedKeys = Object.keys(progressMap).filter((k) => progressMap[k]?.completed);
   const completedTrackCount = tracks.filter((t, i) => progressMap[getTrackKey(t, i)]?.completed).length;
-  const avgAccuracy =
-    completedKeys.length > 0
-      ? Math.round(completedKeys.reduce((acc, k) => acc + (progressMap[k]?.bestAccuracy || 100), 0) / completedKeys.length)
-      : 0;
-
   const isBlindAllScored = blindSentenceMode && segments.length > 0 && Object.keys(blindDiffBySeg).length >= segments.length;
   const showTranscriptPanel = isClozeCompleted || isSolutionRevealed || Boolean(fullDiffResult) || isBlindAllScored;
 
   return (
-    <div className="toeic-card" style={{ padding: '1.2rem', marginBottom: '1.5rem', overflow: 'visible' }}>
-      {/* 1. HEADER & OVERALL PROGRESS */}
-      <div className="toeic-flex-between" style={{ paddingBottom: '0.9rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.65rem' }}>
+    <div className="toeic-card" style={{ padding: '1.15rem', marginBottom: '1.5rem', overflow: 'visible' }}>
+      {/* 1. COMPACT HEADER */}
+      <div className="toeic-flex-between" style={{ paddingBottom: '0.85rem', borderBottom: '1px solid var(--ds-border)', marginBottom: '0.95rem', flexWrap: 'wrap', gap: '0.6rem' }}>
         <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.3rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.25rem' }}>
             <ToeicBadge variant="primary" icon="headphones">
-              Dictation Studio 2.0 • {seriesLabel}
+              Studio 3.0 · {seriesLabel}
             </ToeicBadge>
             <ToeicBadge variant="muted">
-              Test {String(testNum).padStart(2, '0')} • {completedTrackCount}/{tracks.length || 54} hoàn thành
-              {avgAccuracy > 0 ? ` • TB ${avgAccuracy}%` : ''}
+              {completedTrackCount}/{tracks.length || 0} bài xong
             </ToeicBadge>
-            <AiContentBadge label="Kịch bản & âm thanh tạo bởi AI" compact />
+            {comboCount >= 2 && (
+              <span
+                style={{
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.22rem',
+                  padding: '0.18rem 0.55rem',
+                  borderRadius: '999px',
+                  backgroundColor: 'var(--ds-warning-bg)',
+                  border: '1px solid var(--ds-warning)',
+                  color: 'var(--ds-warning)',
+                  fontSize: '0.72rem',
+                  fontWeight: 900,
+                }}
+              >
+                <KitIcon name="flame" size={12} color="var(--ds-warning)" />
+                <span>Combo ×{comboCount}</span>
+              </span>
+            )}
+            {!isSeoMode && <AiContentBadge label="Kịch bản & âm thanh tạo bởi AI" compact />}
           </div>
-          <h2 style={{ fontSize: '1.15rem', fontWeight: 800, margin: 0, color: 'var(--ds-text)' }}>
-            Luyện Nghe Chép Chính Tả Chuẩn Phòng Lab
+          <h2 style={{ fontSize: '1.1rem', fontWeight: 800, margin: 0, color: 'var(--ds-text)' }}>
+            {currentTrack ? `Bài ${currentTrackIndex + 1}/${filteredTracks.length} — Part ${currentTrack.part}` : 'Phòng Luyện Nghe Chép Chính Tả'}
           </h2>
         </div>
 
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-          {/* Mode Switcher */}
-          <div style={{ display: 'flex', padding: '0.2rem', backgroundColor: 'var(--ds-bg-elevated)', borderRadius: '0.5rem', border: '1px solid var(--ds-border)' }}>
-            <button
-              type="button"
-              onClick={() => setDictationMode('cloze')}
-              style={{
-                minHeight: '34px',
-                padding: '0.3rem 0.7rem',
-                borderRadius: '0.35rem',
-                fontSize: '0.76rem',
-                fontWeight: 700,
-                border: 'none',
-                backgroundColor: dictationMode === 'cloze' ? 'var(--ds-card)' : 'transparent',
-                color: dictationMode === 'cloze' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                cursor: 'pointer',
-              }}
-            >
-              Điền Từ Khuyết
-            </button>
-            <button
-              type="button"
-              onClick={() => setDictationMode('full')}
-              style={{
-                minHeight: '34px',
-                padding: '0.3rem 0.7rem',
-                borderRadius: '0.35rem',
-                fontSize: '0.76rem',
-                fontWeight: 700,
-                border: 'none',
-                backgroundColor: dictationMode === 'full' ? 'var(--ds-card)' : 'transparent',
-                color: dictationMode === 'full' ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                cursor: 'pointer',
-              }}
-            >
-              Chép Trọn Câu
-            </button>
-          </div>
+          <button
+            type="button"
+            onClick={() => setShowLabSettings((v) => !v)}
+            style={{
+              minHeight: '36px',
+              padding: '0.32rem 0.75rem',
+              borderRadius: 'var(--ds-radius-sm)',
+              border: `1px solid ${showLabSettings ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+              backgroundColor: showLabSettings ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
+              color: showLabSettings ? 'var(--ds-accent)' : 'var(--ds-text)',
+              fontSize: '0.76rem',
+              fontWeight: 700,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.35rem',
+              cursor: 'pointer',
+            }}
+          >
+            <KitIcon name="sliders" size={14} color={showLabSettings ? 'var(--ds-accent)' : 'var(--ds-text-secondary)'} />
+            <span>Cài đặt Lab</span>
+          </button>
 
           <button
             type="button"
@@ -817,7 +842,7 @@ export default function DictationStudio({
         </div>
       </div>
 
-      {/* 2. AUDIO PRO LAB: PLAY FULL + REPLAY SEGMENT + LOOP + US/UK/AU + SPEED */}
+      {/* 2. MAIN AUDIO DOCK */}
       <div
         style={{
           padding: '0.9rem 1rem',
@@ -827,17 +852,17 @@ export default function DictationStudio({
           marginBottom: '1rem',
           display: 'flex',
           flexDirection: 'column',
-          gap: '0.75rem',
+          gap: '0.7rem',
         }}
       >
-        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.65rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.55rem', flexWrap: 'wrap' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.6rem' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', flexWrap: 'wrap' }}>
             <button
               type="button"
               onClick={handlePlayFullTrack}
               style={{
-                minHeight: '40px',
-                padding: '0 1rem',
+                minHeight: '42px',
+                padding: '0 1.05rem',
                 borderRadius: '999px',
                 backgroundColor: 'var(--ds-accent)',
                 color: 'var(--ds-text-on-accent)',
@@ -847,11 +872,11 @@ export default function DictationStudio({
                 gap: '0.4rem',
                 cursor: 'pointer',
                 fontWeight: 800,
-                fontSize: '0.8rem',
+                fontSize: '0.82rem',
               }}
               title="Phát / Dừng cả bài (Phím Space)"
             >
-              <KitIcon name={isPlaying ? 'pause' : 'play'} size={15} style={{ color: 'var(--ds-text-on-accent)' }} />
+              <KitIcon name={isPlaying ? 'pause' : 'play'} size={15} color="var(--ds-text-on-accent)" />
               <span>{isPlaying ? 'Dừng' : 'Nghe cả bài'}</span>
             </button>
 
@@ -859,8 +884,8 @@ export default function DictationStudio({
               type="button"
               onClick={handleReplayActiveSegment}
               style={{
-                minHeight: '38px',
-                padding: '0 0.8rem',
+                minHeight: '40px',
+                padding: '0 0.85rem',
                 borderRadius: 'var(--ds-radius-sm)',
                 border: '1px solid var(--ds-border)',
                 backgroundColor: 'var(--ds-card)',
@@ -868,109 +893,342 @@ export default function DictationStudio({
                 fontSize: '0.76rem',
                 fontWeight: 700,
                 cursor: 'pointer',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.3rem',
               }}
-              title="Nghe lại riêng câu đang chọn (Ctrl + Space)"
+              title="Nghe lại câu đang chọn (Ctrl + Space)"
             >
-              ↺ Lặp câu {activeSegmentIdx + 1}
+              <KitIcon name="refresh" size={13} color="var(--ds-text-secondary)" />
+              <span>Lặp câu {activeSegmentIdx + 1}</span>
             </button>
 
             <button
               type="button"
-              onClick={() => setLoopSegment((v) => !v)}
+              onClick={handleSlowMoActiveSegment}
               style={{
-                minHeight: '38px',
-                padding: '0 0.72rem',
+                minHeight: '40px',
+                padding: '0 0.82rem',
                 borderRadius: 'var(--ds-radius-sm)',
-                border: `1px solid ${loopSegment ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                backgroundColor: loopSegment ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                color: loopSegment ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                fontSize: '0.74rem',
-                fontWeight: 700,
+                border: '1px solid var(--ds-accent)',
+                backgroundColor: 'var(--ds-accent-bg)',
+                color: 'var(--ds-accent)',
+                fontSize: '0.76rem',
+                fontWeight: 800,
                 cursor: 'pointer',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: '0.3rem',
               }}
+              title="Nghe chậm 0.75× riêng câu này (Shift + Space)"
             >
-              {loopSegment ? '✓ Tự lặp: BẬT' : 'Tự lặp'}
+              <KitIcon name="tool-audio" size={13} color="var(--ds-accent)" />
+              <span>0.75× Chậm</span>
             </button>
 
-            <button
-              type="button"
-              onClick={() => setAutoPlayOnSwitch((v) => !v)}
-              title="Bật chế độ rảnh tay: tự động phát audio ngay khi chuyển sang Track mới"
-              style={{
-                minHeight: '38px',
-                padding: '0 0.72rem',
-                borderRadius: 'var(--ds-radius-sm)',
-                border: `1px solid ${autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-border)'}`,
-                backgroundColor: autoPlayOnSwitch ? 'var(--ds-success-bg)' : 'var(--ds-card)',
-                color: autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
-                fontSize: '0.74rem',
-                fontWeight: 700,
-                cursor: 'pointer',
-              }}
-            >
-              {autoPlayOnSwitch ? '✓ Tự phát: BẬT' : 'Tự phát'}
-            </button>
-
-            <button
-              type="button"
-              onClick={() => setSfxEnabled((v) => !v)}
-              title="Bật / Tắt hiệu ứng âm thanh phản hồi khi gõ đúng hoặc sai"
-              style={{
-                minHeight: '38px',
-                padding: '0 0.72rem',
-                borderRadius: 'var(--ds-radius-sm)',
-                border: `1px solid ${sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                backgroundColor: sfxEnabled ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                color: sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-text-muted)',
-                fontSize: '0.74rem',
-                fontWeight: 700,
-                cursor: 'pointer',
-              }}
-            >
-              {sfxEnabled ? '🔊 Âm báo' : '🔇 Tắt âm'}
-            </button>
+            {dictationMode === 'cloze' && (
+              <button
+                type="button"
+                onClick={handleHintForFocusedBlank}
+                style={{
+                  minHeight: '40px',
+                  padding: '0 0.8rem',
+                  borderRadius: 'var(--ds-radius-sm)',
+                  border: '1px solid var(--ds-border)',
+                  backgroundColor: 'var(--ds-card)',
+                  color: 'var(--ds-accent)',
+                  fontSize: '0.76rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                  display: 'inline-flex',
+                  alignItems: 'center',
+                  gap: '0.3rem',
+                }}
+                title="Gợi ý thêm 1 chữ cái cho ô đang gõ (Alt + H)"
+              >
+                <KitIcon name="tool-spark" size={13} color="var(--ds-accent)" />
+                <span>Gợi ý (Alt+H)</span>
+              </button>
+            )}
           </div>
 
-          {/* Accent (US / UK / AU / CA) & Speed Controls */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', flexWrap: 'wrap' }}>
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-              <span style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 700 }}>Giọng:</span>
-              {[
-                { code: 'en-US', label: 'US' },
-                { code: 'en-GB', label: 'UK' },
-                { code: 'en-AU', label: 'AU' },
-                { code: 'en-CA', label: 'CA' },
-              ].map((ac) => (
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem' }}>
+            <svg width="46" height="22" viewBox="0 0 46 22" aria-hidden="true">
+              {[4, 12, 20, 28, 36].map((x, idx) => {
+                const idleH = [6, 12, 16, 10, 8][idx];
+                const h = isPlaying ? [16, 20, 12, 19, 14][idx] : idleH;
+                const y = (22 - h) / 2;
+                return (
+                  <rect
+                    key={x}
+                    x={x}
+                    y={y}
+                    width="4"
+                    height={h}
+                    rx="2"
+                    fill={isPlaying ? 'var(--ds-accent)' : 'var(--ds-border-strong)'}
+                    style={{ transition: 'all 0.2s ease' }}
+                  />
+                );
+              })}
+            </svg>
+            <span
+              style={{
+                padding: '0.2rem 0.5rem',
+                borderRadius: '999px',
+                border: '1px solid var(--ds-border)',
+                backgroundColor: 'var(--ds-card)',
+                color: 'var(--ds-text-secondary)',
+                fontSize: '0.72rem',
+                fontWeight: 800,
+              }}
+            >
+              {effectiveAccent.replace('en-', '')} · {playbackSpeed}×
+            </span>
+          </div>
+        </div>
+
+        {segments.length > 1 && (
+          <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap', paddingTop: '0.35rem', borderTop: '1px dashed var(--ds-border-subtle)' }}>
+            <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Chọn câu:</span>
+            {segments.map((seg) => {
+              const blk = structuredBlocks[seg.index];
+              const isSegSolved = blk && blk.blankIndices.length > 0 && blk.blankIndices.every((bi) => Boolean(lockedBlanks[bi]));
+              const isActive = activeSegmentIdx === seg.index;
+              return (
                 <button
-                  key={ac.code}
+                  key={seg.index}
+                  type="button"
+                  onClick={() => speakSegment(seg.index, false)}
+                  style={{
+                    padding: '0.22rem 0.55rem',
+                    borderRadius: '999px',
+                    fontSize: '0.72rem',
+                    fontWeight: 700,
+                    border: `1px solid ${isActive ? 'var(--ds-accent)' : isSegSolved ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                    backgroundColor: isActive ? 'var(--ds-accent-bg)' : isSegSolved ? 'var(--ds-success-bg)' : 'var(--ds-card)',
+                    color: isActive ? 'var(--ds-accent)' : isSegSolved ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                    cursor: 'pointer',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '0.22rem',
+                  }}
+                >
+                  <KitIcon name="play" size={10} color={isActive ? 'var(--ds-accent)' : isSegSolved ? 'var(--ds-success)' : 'var(--ds-text-muted)'} />
+                  <span>{seg.label}</span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+
+        {showLabSettings && (
+          <div
+            style={{
+              padding: '0.75rem',
+              borderRadius: 'var(--ds-radius-sm)',
+              border: '1px solid var(--ds-border)',
+              backgroundColor: 'var(--ds-card)',
+              display: 'flex',
+              flexDirection: 'column',
+              gap: '0.65rem',
+            }}
+          >
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.65rem', alignItems: 'center' }}>
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+                <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Chế độ:</span>
+                {[
+                  { id: 'cloze', label: 'Điền từ khuyết' },
+                  { id: 'full', label: 'Chép trọn câu' },
+                ].map((m) => (
+                  <button
+                    key={m.id}
+                    type="button"
+                    onClick={() => setDictationMode(m.id)}
+                    style={{
+                      padding: '0.24rem 0.58rem',
+                      borderRadius: '6px',
+                      fontSize: '0.72rem',
+                      fontWeight: 700,
+                      border: `1px solid ${dictationMode === m.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: dictationMode === m.id ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                      color: dictationMode === m.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    {m.label}
+                  </button>
+                ))}
+              </div>
+
+              {dictationMode === 'cloze' && (
+                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Độ khó:</span>
+                  {[
+                    { id: 'easy', label: 'Cơ bản' },
+                    { id: 'standard', label: 'Chuẩn đề' },
+                    { id: 'hard', label: 'Thử thách' },
+                  ].map((d) => (
+                    <button
+                      key={d.id}
+                      type="button"
+                      onClick={() => {
+                        setDifficulty(d.id);
+                        setInputs({});
+                        setLockedBlanks({});
+                        setWrongBlanks({});
+                        setHintLevels({});
+                        setIsSolutionRevealed(false);
+                        setFocusedSentenceIdx(0);
+                      }}
+                      style={{
+                        padding: '0.24rem 0.58rem',
+                        borderRadius: '999px',
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                        border: `1px solid ${difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                        backgroundColor: difficulty === d.id ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                        color: difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                        cursor: 'pointer',
+                      }}
+                    >
+                      {d.label}
+                    </button>
+                  ))}
+                </div>
+              )}
+
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Giọng:</span>
+                {[
+                  { code: 'en-US', label: 'US' },
+                  { code: 'en-GB', label: 'UK' },
+                  { code: 'en-AU', label: 'AU' },
+                  { code: 'en-CA', label: 'CA' },
+                ].map((ac) => (
+                  <button
+                    key={ac.code}
+                    type="button"
+                    onClick={() => {
+                      setAccent(ac.code);
+                      setManualAccentOverride(true);
+                      setPreferredVoiceURI('');
+                    }}
+                    style={{
+                      padding: '0.2rem 0.48rem',
+                      borderRadius: '0.35rem',
+                      fontSize: '0.72rem',
+                      fontWeight: 800,
+                      border: `1px solid ${effectiveAccent === ac.code ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: effectiveAccent === ac.code ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                      color: effectiveAccent === ac.code ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    {ac.label}
+                  </button>
+                ))}
+              </div>
+
+              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
+                <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Tốc độ:</span>
+                {[0.75, 0.85, 1.0, 1.25].map((spd) => (
+                  <button
+                    key={spd}
+                    type="button"
+                    onClick={() => setPlaybackSpeed(spd)}
+                    style={{
+                      padding: '0.2rem 0.48rem',
+                      borderRadius: '0.35rem',
+                      fontSize: '0.72rem',
+                      fontWeight: 800,
+                      border: `1px solid ${playbackSpeed === spd ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                      backgroundColor: playbackSpeed === spd ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                      color: playbackSpeed === spd ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                      cursor: 'pointer',
+                    }}
+                  >
+                    {spd}×
+                  </button>
+                ))}
+              </div>
+            </div>
+
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.45rem', alignItems: 'center' }}>
+              <button
+                type="button"
+                onClick={() => setLoopSegment((v) => !v)}
+                style={{
+                  padding: '0.25rem 0.6rem',
+                  borderRadius: '6px',
+                  border: `1px solid ${loopSegment ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                  backgroundColor: loopSegment ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                  color: loopSegment ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                  fontSize: '0.72rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                {loopSegment ? 'Tự lặp câu: BẬT' : 'Tự lặp câu'}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setAutoPlayOnSwitch((v) => !v)}
+                style={{
+                  padding: '0.25rem 0.6rem',
+                  borderRadius: '6px',
+                  border: `1px solid ${autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                  backgroundColor: autoPlayOnSwitch ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                  color: autoPlayOnSwitch ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
+                  fontSize: '0.72rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                {autoPlayOnSwitch ? 'Tự phát khi đổi bài: BẬT' : 'Tự phát khi đổi bài'}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => setSfxEnabled((v) => !v)}
+                style={{
+                  padding: '0.25rem 0.6rem',
+                  borderRadius: '6px',
+                  border: `1px solid ${sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
+                  backgroundColor: sfxEnabled ? 'var(--ds-accent-bg)' : 'var(--ds-bg-elevated)',
+                  color: sfxEnabled ? 'var(--ds-accent)' : 'var(--ds-text-muted)',
+                  fontSize: '0.72rem',
+                  fontWeight: 700,
+                  cursor: 'pointer',
+                }}
+              >
+                {sfxEnabled ? 'Âm báo SFX: BẬT' : 'Âm báo SFX: TẮT'}
+              </button>
+
+              {sentenceUnits.length > 1 && dictationMode === 'cloze' && (
+                <button
                   type="button"
                   onClick={() => {
-                    setAccent(ac.code);
-                    setPreferredVoiceURI('');
-                    try {
-                      window.localStorage.removeItem('gp_dictation_voice_v1');
-                    } catch {
-                      // ignore
-                    }
+                    setSentenceFocusMode((v) => !v);
+                    setFocusedSentenceIdx(0);
                   }}
                   style={{
-                    padding: '0.2rem 0.48rem',
-                    borderRadius: '0.35rem',
+                    padding: '0.25rem 0.6rem',
+                    borderRadius: '6px',
+                    border: `1px solid ${sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-border)'}`,
+                    backgroundColor: sentenceFocusMode ? 'var(--ds-success-bg)' : 'var(--ds-bg-elevated)',
+                    color: sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
                     fontSize: '0.72rem',
-                    fontWeight: 800,
-                    border: `1px solid ${accent === ac.code ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                    backgroundColor: accent === ac.code ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                    color: accent === ac.code ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
+                    fontWeight: 700,
                     cursor: 'pointer',
                   }}
                 >
-                  {ac.label}
+                  {sentenceFocusMode ? 'Chế độ 1 câu (Focus): BẬT' : 'Chế độ 1 câu (Focus)'}
                 </button>
-              ))}
-            </div>
+              )}
 
-            {rankedAccentVoices.length > 0 && (
-              <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem' }}>
+              {rankedAccentVoices.length > 0 && (
                 <select
                   aria-label="Chọn giọng đọc tự nhiên"
                   value={preferredVoiceURI}
@@ -986,114 +1244,83 @@ export default function DictationStudio({
                   }}
                   style={{
                     maxWidth: '185px',
-                    padding: '0.22rem 0.45rem',
-                    borderRadius: '0.35rem',
+                    padding: '0.24rem 0.45rem',
+                    borderRadius: '6px',
                     fontSize: '0.72rem',
                     fontWeight: 600,
                     border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)',
+                    backgroundColor: 'var(--ds-bg-elevated)',
                     color: 'var(--ds-text)',
                     cursor: 'pointer',
                   }}
                 >
                   <option value="">
-                    Auto ({rankedAccentVoices[0].score >= 80 ? '★ Natural' : rankedAccentVoices[0].voice.name.split(' ').slice(0, 2).join(' ')})
+                    Auto ({rankedAccentVoices[0].score >= 80 ? 'Natural' : rankedAccentVoices[0].voice.name.split(' ').slice(0, 2).join(' ')})
                   </option>
-                  {rankedAccentVoices.slice(0, 12).map(({ voice, score }) => (
+                  {rankedAccentVoices.slice(0, 10).map(({ voice, score }) => (
                     <option key={voice.voiceURI} value={voice.voiceURI}>
-                      {score >= 80 ? '★ ' : ''}{voice.name.replace(/^Microsoft\s+/i, '').replace(/\s*\(Natural\)/i, ' Natural')}
+                      {score >= 80 ? '[AI] ' : ''}{voice.name.replace(/^Microsoft\s+/i, '').replace(/\s*\(Natural\)/i, ' Natural')}
                     </option>
                   ))}
                 </select>
-              </div>
-            )}
-
-            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.25rem' }}>
-              <span style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', fontWeight: 700 }}>Tốc độ:</span>
-              {[0.75, 0.9, 1.0, 1.25].map((spd) => (
-                <button
-                  key={spd}
-                  type="button"
-                  onClick={() => setPlaybackSpeed(spd)}
-                  style={{
-                    padding: '0.2rem 0.48rem',
-                    borderRadius: '0.35rem',
-                    fontSize: '0.72rem',
-                    fontWeight: 800,
-                    border: `1px solid ${playbackSpeed === spd ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                    backgroundColor: playbackSpeed === spd ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                    color: playbackSpeed === spd ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                    cursor: 'pointer',
-                  }}
-                >
-                  {spd}x
-                </button>
-              ))}
+              )}
             </div>
-          </div>
-        </div>
-
-        {/* Sentence-by-Sentence Replay Chips (Zero horizontal scroll — clean wrap!) */}
-        {segments.length > 1 && (
-          <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap', paddingTop: '0.45rem', borderTop: '1px dashed var(--ds-border-subtle)' }}>
-            <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Nghe từng câu:</span>
-            {segments.map((seg) => (
-              <button
-                key={seg.index}
-                type="button"
-                onClick={() => speakSegment(seg.index, false)}
-                style={{
-                  padding: '0.22rem 0.55rem',
-                  borderRadius: '999px',
-                  fontSize: '0.72rem',
-                  fontWeight: 700,
-                  border: `1px solid ${activeSegmentIdx === seg.index ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                  backgroundColor: activeSegmentIdx === seg.index ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                  color: activeSegmentIdx === seg.index ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                  cursor: 'pointer',
-                }}
-              >
-                ▶ {seg.label}
-              </button>
-            ))}
-          </div>
-        )}
-
-        {rankedAccentVoices.length > 0 && rankedAccentVoices[0].score < 70 && (
-          <div style={{ fontSize: '0.72rem', color: 'var(--ds-text-muted)', display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
-            <span>💡 Trình duyệt hiện tại chỉ có giọng hệ thống cơ bản. Mẹo: Mở bằng <strong>Microsoft Edge</strong> để nghe miễn phí giọng <strong>★ AI Natural</strong> siêu thật.</span>
           </div>
         )}
       </div>
 
-      {/* 3. PART FILTER + ZERO-HORIZONTAL-SCROLL TRACK NAVIGATOR */}
-      <div style={{ marginBottom: '1rem', display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
+      {/* 3. PART FILTER & TRACK NAVIGATOR */}
+      <div style={{ marginBottom: '0.9rem', display: 'flex', flexDirection: 'column', gap: '0.6rem' }}>
         <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between' }}>
-          <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
-            {[
-              { id: 'ALL', label: `Tất cả (${tracks.length})` },
-              { id: 1, label: `Part 1 (${tracks.filter((t) => t.part === 1).length})` },
-              { id: 2, label: `Part 2 (${tracks.filter((t) => t.part === 2).length})` },
-              { id: 3, label: `Part 3 (${tracks.filter((t) => t.part === 3).length})` },
-              { id: 4, label: `Part 4 (${tracks.filter((t) => t.part === 4).length})` },
-            ].map((p) => (
-              <button
-                key={p.id}
-                type="button"
-                onClick={() => {
-                  setSelectedPart(p.id);
-                  setCurrentTrackIndex(0);
-                  resetTrackState();
-                }}
-                className={`toeic-target-chip ${selectedPart === p.id ? 'active' : ''}`}
-                style={{ padding: '0.28rem 0.65rem', fontSize: '0.76rem' }}
-              >
-                {p.label}
-              </button>
-            ))}
-          </div>
+          {!isSeoMode ? (
+            <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
+              {[
+                { id: 'ALL', label: `Tất cả (${tracks.length})` },
+                { id: 1, label: `Part 1 (${tracks.filter((t) => t.part === 1).length})` },
+                { id: 2, label: `Part 2 (${tracks.filter((t) => t.part === 2).length})` },
+                { id: 3, label: `Part 3 (${tracks.filter((t) => t.part === 3).length})` },
+                { id: 4, label: `Part 4 (${tracks.filter((t) => t.part === 4).length})` },
+              ].map((p) => (
+                <button
+                  key={p.id}
+                  type="button"
+                  onClick={() => {
+                    setSelectedPart(p.id);
+                    setCurrentTrackIndex(0);
+                    resetTrackState();
+                  }}
+                  className={`toeic-target-chip ${selectedPart === p.id ? 'active' : ''}`}
+                  style={{ padding: '0.28rem 0.65rem', fontSize: '0.76rem' }}
+                >
+                  {p.label}
+                </button>
+              ))}
+            </div>
+          ) : (
+            <div style={{ display: 'flex', gap: '0.35rem', flexWrap: 'wrap' }}>
+              {filteredTracks.map((t, idx) => {
+                const isDone = Boolean(progressMap[getTrackKey(t, idx)]?.completed);
+                const isActive = idx === currentTrackIndex;
+                return (
+                  <button
+                    key={idx}
+                    type="button"
+                    onClick={() => goToTrack(idx)}
+                    className={`toeic-target-chip ${isActive ? 'active' : ''}`}
+                    style={{
+                      padding: '0.28rem 0.65rem',
+                      fontSize: '0.76rem',
+                      borderColor: isDone && !isActive ? 'var(--ds-success)' : undefined,
+                    }}
+                  >
+                    {isDone ? '✓ ' : ''}Bài {idx + 1}
+                  </button>
+                );
+              })}
+            </div>
+          )}
 
-          {!isLoading && !isVipLocked && filteredTracks.length > 0 && (
+          {!isSeoMode && !isLoading && !isVipLocked && filteredTracks.length > 0 && (
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
               {firstUnfinishedIdx !== -1 && firstUnfinishedIdx !== currentTrackIndex && (
                 <button
@@ -1110,7 +1337,7 @@ export default function DictationStudio({
                     cursor: 'pointer',
                   }}
                 >
-                  ▶ Tiếp tục bài dở ({formatTrackLabel(filteredTracks[firstUnfinishedIdx])})
+                  Tiếp tục bài dở ({formatTrackLabel(filteredTracks[firstUnfinishedIdx])})
                 </button>
               )}
               <button
@@ -1127,7 +1354,7 @@ export default function DictationStudio({
                   cursor: 'pointer',
                 }}
               >
-                {showTrackGrid ? 'Thu gọn danh sách Track' : `Chọn Track (${currentTrackIndex + 1}/${filteredTracks.length}) ▾`}
+                {showTrackGrid ? 'Thu gọn Track' : `Chọn Track (${currentTrackIndex + 1}/${filteredTracks.length})`}
               </button>
             </div>
           )}
@@ -1143,7 +1370,7 @@ export default function DictationStudio({
               padding: '1.15rem 1rem',
               backgroundColor: 'var(--ds-bg-elevated)',
               borderRadius: '0.75rem',
-              border: '1px solid var(--ds-warning-border, rgba(234, 88, 12, 0.25))',
+              border: '1px solid var(--ds-warning)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'space-between',
@@ -1153,7 +1380,7 @@ export default function DictationStudio({
           >
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', fontWeight: 800, fontSize: '0.9rem', color: 'var(--ds-warning)' }}>
-                <KitIcon name="lock" size={14} />
+                <KitIcon name="lock" size={14} color="var(--ds-warning)" />
                 <span>Nội dung thuộc gói VIP Premium</span>
               </div>
               <div style={{ fontSize: '0.8rem', color: 'var(--ds-text-secondary)', marginTop: '0.2rem' }}>
@@ -1167,13 +1394,13 @@ export default function DictationStudio({
                 className="toeic-btn toeic-btn-primary"
                 style={{ padding: '0.45rem 1rem', fontSize: '0.8rem', fontWeight: 700 }}
               >
-                <KitIcon name="sparkles" size={14} />
+                <KitIcon name="sparkles" size={14} color="var(--ds-text-on-accent)" />
                 <span>Mở khóa VIP</span>
               </button>
             )}
           </div>
         ) : (
-          showTrackGrid && (() => {
+          !isSeoMode && showTrackGrid && (() => {
             const doneTotal = filteredTracks.filter((t, idx) => Boolean(progressMap[getTrackKey(t, idx)]?.completed)).length;
             const todoTotal = filteredTracks.length - doneTotal;
             const visibleEntries = filteredTracks
@@ -1218,65 +1445,30 @@ export default function DictationStudio({
                       </button>
                     ))}
                   </div>
-                  {firstUnfinishedIdx !== -1 && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        goToTrack(firstUnfinishedIdx);
-                        setShowTrackGrid(false);
-                      }}
-                      style={{
-                        border: 'none',
-                        background: 'transparent',
-                        color: 'var(--ds-accent)',
-                        fontSize: '0.74rem',
-                        fontWeight: 800,
-                        cursor: 'pointer',
-                      }}
-                    >
-                      Nhảy tới Track chưa làm &rarr;
-                    </button>
-                  )}
                 </div>
-
-                <div
-                  style={{
-                    display: 'grid',
-                    gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))',
-                    gap: '0.4rem',
-                    maxHeight: '210px',
-                    overflowY: 'auto',
-                  }}
-                >
-                  {visibleEntries.length === 0 ? (
-                    <div style={{ gridColumn: '1 / -1', textAlign: 'center', padding: '0.75rem', fontSize: '0.8rem', color: 'var(--ds-text-muted)' }}>
-                      Không có Track nào trong bộ lọc này.
-                    </div>
-                  ) : (
-                    visibleEntries.map(({ t, idx, isDone }) => {
-                      const isActive = idx === currentTrackIndex;
-                      return (
-                        <button
-                          key={idx}
-                          type="button"
-                          onClick={() => {
-                            goToTrack(idx);
-                            setShowTrackGrid(false);
-                          }}
-                          className={`toeic-target-chip ${isActive ? 'active' : ''}`}
-                          style={{
-                            fontSize: '0.72rem',
-                            padding: '0.35rem 0.45rem',
-                            justifyContent: 'center',
-                            borderColor: isDone && !isActive ? 'var(--ds-success)' : undefined,
-                          }}
-                        >
-                          {isDone ? '✓ ' : ''}
-                          {formatTrackLabel(t)}
-                        </button>
-                      );
-                    })
-                  )}
+                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(92px, 1fr))', gap: '0.4rem', maxHeight: '210px', overflowY: 'auto' }}>
+                  {visibleEntries.map(({ t, idx, isDone }) => {
+                    const isActive = idx === currentTrackIndex;
+                    return (
+                      <button
+                        key={idx}
+                        type="button"
+                        onClick={() => {
+                          goToTrack(idx);
+                          setShowTrackGrid(false);
+                        }}
+                        className={`toeic-target-chip ${isActive ? 'active' : ''}`}
+                        style={{
+                          fontSize: '0.72rem',
+                          padding: '0.35rem 0.45rem',
+                          justifyContent: 'center',
+                          borderColor: isDone && !isActive ? 'var(--ds-success)' : undefined,
+                        }}
+                      >
+                        {isDone ? '✓ ' : ''}{formatTrackLabel(t)}
+                      </button>
+                    );
+                  })}
                 </div>
               </div>
             );
@@ -1284,101 +1476,19 @@ export default function DictationStudio({
         )}
       </div>
 
-      {/* 4. INTERACTIVE WORKSPACE: SMART CLOZE OR FULL-SENTENCE DIFF */}
+      {/* 4. INTERACTIVE WORKSPACE */}
       {currentTrack && !isVipLocked && (
-        <div style={{ padding: '1.25rem', borderRadius: '0.9rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', marginBottom: '1rem' }}>
+        <div style={{ padding: '1.1rem', borderRadius: '0.9rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', marginBottom: '1rem' }}>
           {dictationMode === 'cloze' ? (
             <>
-              {/* Phase 23B Toolbar: 3 Difficulty Levels + Sentence Focus Mode + Hint */}
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem', marginBottom: '0.9rem', paddingBottom: '0.65rem', borderBottom: '1px dashed var(--ds-border-subtle)' }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
-                  <span style={{ fontSize: '0.72rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Độ khó:</span>
-                  {[
-                    { id: 'easy', label: 'Cơ bản' },
-                    { id: 'standard', label: 'Chuẩn đề' },
-                    { id: 'hard', label: 'Thử thách' },
-                  ].map((d) => (
-                    <button
-                      key={d.id}
-                      type="button"
-                      onClick={() => {
-                        setDifficulty(d.id);
-                        setInputs({});
-                        setLockedBlanks({});
-                        setWrongBlanks({});
-                        setHintLevels({});
-                        setIsSolutionRevealed(false);
-                        setFocusedSentenceIdx(0);
-                      }}
-                      style={{
-                        padding: '0.24rem 0.58rem',
-                        borderRadius: '999px',
-                        fontSize: '0.72rem',
-                        fontWeight: 800,
-                        border: `1px solid ${difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-border)'}`,
-                        backgroundColor: difficulty === d.id ? 'var(--ds-accent-bg)' : 'var(--ds-card)',
-                        color: difficulty === d.id ? 'var(--ds-accent)' : 'var(--ds-text-secondary)',
-                        cursor: 'pointer',
-                      }}
-                    >
-                      {d.label}
-                    </button>
-                  ))}
-
-                  {sentenceUnits.length > 1 && (
-                    <button
-                      type="button"
-                      onClick={() => {
-                        setSentenceFocusMode((v) => !v);
-                        setFocusedSentenceIdx(0);
-                      }}
-                      style={{
-                        padding: '0.24rem 0.62rem',
-                        borderRadius: '999px',
-                        fontSize: '0.72rem',
-                        fontWeight: 800,
-                        border: `1px solid ${sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-border)'}`,
-                        backgroundColor: sentenceFocusMode ? 'var(--ds-success-bg)' : 'var(--ds-card)',
-                        color: sentenceFocusMode ? 'var(--ds-success)' : 'var(--ds-text-secondary)',
-                        cursor: 'pointer',
-                        marginLeft: '0.2rem',
-                      }}
-                    >
-                      {sentenceFocusMode ? '✓ Từng câu (Focus): BẬT' : 'Từng câu (Focus)'}
-                    </button>
-                  )}
-                </div>
-
-                <button
-                  type="button"
-                  onClick={handleHintForFocusedBlank}
-                  style={{
-                    padding: '0.28rem 0.65rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-card)',
-                    color: 'var(--ds-accent)',
-                    fontSize: '0.74rem',
-                    fontWeight: 700,
-                    cursor: 'pointer',
-                  }}
-                  title="Hiện thêm 1 chữ cái cho ô đang gõ (Alt + H)"
-                >
-                  💡 Gợi ý chữ cái (Alt+H)
-                </button>
-              </div>
-
               {sentenceFocusMode && sentenceUnits[safeSentenceIdx] ? (
-                /* PHASE 23B (#1): SENTENCE FOCUS MODE — 1 sentence at a time + auto-play */
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
                   <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.45rem' }}>
-                    <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-                      <ToeicBadge variant="primary">
-                        {sentenceUnits[safeSentenceIdx]?.label
-                          ? `${sentenceUnits[safeSentenceIdx].label} • ${safeSentenceIdx + 1}/${sentenceUnits.length}`
-                          : `Câu ${safeSentenceIdx + 1} / ${sentenceUnits.length}`}
-                      </ToeicBadge>
-                    </div>
+                    <ToeicBadge variant="primary">
+                      {sentenceUnits[safeSentenceIdx]?.label
+                        ? `${sentenceUnits[safeSentenceIdx].label} · ${safeSentenceIdx + 1}/${sentenceUnits.length}`
+                        : `Câu ${safeSentenceIdx + 1} / ${sentenceUnits.length}`}
+                    </ToeicBadge>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.35rem' }}>
                       <button
                         type="button"
@@ -1394,7 +1504,7 @@ export default function DictationStudio({
                           cursor: 'pointer',
                         }}
                       >
-                        ▶ Nghe câu này
+                        Nghe câu này
                       </button>
                       <button
                         type="button"
@@ -1412,7 +1522,7 @@ export default function DictationStudio({
                           cursor: safeSentenceIdx === 0 ? 'default' : 'pointer',
                         }}
                       >
-                        ←
+                        &larr;
                       </button>
                       <button
                         type="button"
@@ -1430,12 +1540,12 @@ export default function DictationStudio({
                           cursor: safeSentenceIdx >= sentenceUnits.length - 1 ? 'default' : 'pointer',
                         }}
                       >
-                        →
+                        &rarr;
                       </button>
                     </div>
                   </div>
 
-                  <div style={{ padding: '1rem 1.1rem', borderRadius: 'var(--ds-radius-md)', backgroundColor: 'var(--ds-card)', border: '1px solid var(--ds-border)', fontSize: '1.12rem', lineHeight: 2.35, fontWeight: 500, color: 'var(--ds-text)' }}>
+                  <div style={{ padding: '1rem 1.1rem', borderRadius: 'var(--ds-radius-md)', backgroundColor: 'var(--ds-card)', border: '1px solid var(--ds-border)', fontSize: '1.08rem', lineHeight: 2.3, fontWeight: 500, color: 'var(--ds-text)' }}>
                     {sentenceUnits[safeSentenceIdx].pieces.map((piece, pIdx) => {
                       const isLastPiece = pIdx === sentenceUnits[safeSentenceIdx].pieces.length - 1;
                       const gIdx = sentenceUnits[safeSentenceIdx].blankIndices[pIdx];
@@ -1450,9 +1560,7 @@ export default function DictationStudio({
                           <span>{piece}</span>
                           {!isLastPiece && gIdx !== undefined && (
                             <input
-                              ref={(el) => {
-                                inputRefs.current[gIdx] = el;
-                              }}
+                              ref={(el) => { inputRefs.current[gIdx] = el; }}
                               type="text"
                               disabled={isLocked}
                               value={inputs[gIdx] || ''}
@@ -1467,8 +1575,9 @@ export default function DictationStudio({
                               onKeyDown={(e) => handleBlankKeyDown(gIdx, e)}
                               className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
                               style={{
-                                width: `${Math.max(82, Math.min(210, (expectedVal.length + 3) * 11))}px`,
+                                width: `${Math.max(84, Math.min(210, (expectedVal.length + 3) * 11))}px`,
                                 margin: '0 0.3rem',
+                                fontSize: '1rem',
                                 borderColor: isWrong ? 'var(--ds-danger)' : undefined,
                                 backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
                               }}
@@ -1488,13 +1597,12 @@ export default function DictationStudio({
                     const isHighlighted = isActiveAudio || isFocusedRow;
                     const isRowSolved = blk.blankIndices.length > 0 && blk.blankIndices.every((bi) => Boolean(lockedBlanks[bi]));
 
-                    // Speaker-coded accent palette (strictly var(--ds-*) tokens)
                     const speakerTone = isDialogue
                       ? blk.speaker === 1
                         ? { accent: 'var(--ds-accent)', bg: 'var(--ds-accent-bg)' }
                         : blk.speaker === 0
-                        ? { accent: 'var(--ds-success)', bg: 'var(--ds-success-bg)' }
-                        : { accent: 'var(--ds-warning)', bg: 'var(--ds-warning-bg)' }
+                          ? { accent: 'var(--ds-success)', bg: 'var(--ds-success-bg)' }
+                          : { accent: 'var(--ds-warning)', bg: 'var(--ds-warning-bg)' }
                       : { accent: 'var(--ds-accent)', bg: 'var(--ds-accent-bg)' };
 
                     return (
@@ -1534,7 +1642,7 @@ export default function DictationStudio({
                             gap: '0.25rem',
                           }}
                         >
-                          <span>{isActiveAudio ? '❚❚' : '▶'}</span>
+                          <KitIcon name={isActiveAudio ? 'pause' : 'play'} size={11} color={isDialogue || isHighlighted ? speakerTone.accent : 'var(--ds-text-secondary)'} />
                           <span>{blk.label}</span>
                         </button>
 
@@ -1554,9 +1662,7 @@ export default function DictationStudio({
                                 <span>{piece}</span>
                                 {!isLastPiece && gIdx !== undefined && (
                                   <input
-                                    ref={(el) => {
-                                      inputRefs.current[gIdx] = el;
-                                    }}
+                                    ref={(el) => { inputRefs.current[gIdx] = el; }}
                                     type="text"
                                     disabled={isLocked}
                                     value={inputs[gIdx] || ''}
@@ -1574,9 +1680,10 @@ export default function DictationStudio({
                                     onKeyDown={(e) => handleBlankKeyDown(gIdx, e)}
                                     className={`toeic-cloze-input ${isLocked ? 'correct' : ''}`}
                                     style={{
-                                      width: `${Math.max(82, Math.min(205, (expectedVal.length + 3) * 10.5))}px`,
+                                      width: `${Math.max(84, Math.min(205, (expectedVal.length + 3) * 10.5))}px`,
                                       marginLeft: '0.28rem',
                                       marginRight: nextStartsWithPunct ? '0.08rem' : '0.28rem',
+                                      fontSize: '1rem',
                                       borderColor: isWrong ? 'var(--ds-danger)' : undefined,
                                       backgroundColor: isWrong ? 'var(--ds-danger-bg)' : undefined,
                                     }}
@@ -1588,17 +1695,8 @@ export default function DictationStudio({
                         </div>
 
                         {isRowSolved && (
-                          <span
-                            title="Đã điền đúng tất cả ô trong câu này"
-                            style={{
-                              flexShrink: 0,
-                              marginTop: '0.4rem',
-                              fontSize: '0.82rem',
-                              fontWeight: 900,
-                              color: 'var(--ds-success)',
-                            }}
-                          >
-                            ✓
+                          <span title="Đã điền đúng tất cả ô trong câu này" style={{ flexShrink: 0, marginTop: '0.4rem' }}>
+                            <KitIcon name="check-circle" size={16} color="var(--ds-success)" />
                           </span>
                         )}
                       </div>
@@ -1607,18 +1705,73 @@ export default function DictationStudio({
                 </div>
               )}
 
-              {Object.values(wrongBlanks).some(Boolean) && (
-                <div style={{ marginTop: '0.65rem', fontSize: '0.78rem', fontWeight: 700, color: 'var(--ds-danger)' }}>
-                  ✕ Ô viền đỏ chưa chính xác — nghe lại câu (Ctrl+Space), bấm Tab để nhảy qua ô khó, hoặc Gợi ý chữ cái (Alt+H).
+              {activeFeedback && wrongBlanks[activeFeedback.blankIdx] && (
+                <div
+                  style={{
+                    marginTop: '0.75rem',
+                    padding: '0.72rem 0.9rem',
+                    borderRadius: 'var(--ds-radius-sm)',
+                    border: '1px solid var(--ds-danger)',
+                    backgroundColor: 'var(--ds-danger-bg)',
+                    display: 'flex',
+                    flexDirection: 'column',
+                    gap: '0.35rem',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.4rem' }}>
+                    <span style={{ fontSize: '0.78rem', fontWeight: 800, color: 'var(--ds-danger)' }}>
+                      {activeFeedback.diagnosis?.label || 'Chưa khớp'} · Độ dài {activeFeedback.expectedVal.length} ký tự (chữ đầu: &ldquo;{activeFeedback.expectedVal.slice(0, 1)}&rdquo;)
+                    </span>
+                    <button
+                      type="button"
+                      onClick={handleSlowMoActiveSegment}
+                      style={{
+                        padding: '0.18rem 0.55rem',
+                        borderRadius: '6px',
+                        border: '1px solid var(--ds-danger)',
+                        backgroundColor: 'var(--ds-card)',
+                        color: 'var(--ds-danger)',
+                        fontSize: '0.72rem',
+                        fontWeight: 700,
+                        cursor: 'pointer',
+                      }}
+                    >
+                      Nghe chậm 0.75×
+                    </button>
+                  </div>
+
+                  {activeFeedback.attempt >= 2 && (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '0.2rem', flexWrap: 'wrap', fontFamily: 'monospace', fontSize: '0.92rem', fontWeight: 800 }}>
+                      <span style={{ fontFamily: 'inherit', fontSize: '0.74rem', color: 'var(--ds-text-secondary)', marginRight: '0.25rem' }}>Soi ký tự:</span>
+                      {activeFeedback.charDiff.map((cd, ci) => (
+                        <span
+                          key={ci}
+                          style={{
+                            padding: '0 0.16rem',
+                            borderRadius: '3px',
+                            color: cd.status === 'match' ? 'var(--ds-success)' : cd.status === 'missing' ? 'var(--ds-warning)' : 'var(--ds-danger)',
+                            textDecoration: cd.status === 'wrong' || cd.status === 'extra' ? 'underline' : 'none',
+                            backgroundColor: 'var(--ds-card)',
+                          }}
+                        >
+                          {cd.char}
+                        </span>
+                      ))}
+                    </div>
+                  )}
+
+                  {activeFeedback.diagnosis?.tip && (
+                    <div style={{ fontSize: '0.76rem', color: 'var(--ds-text-secondary)' }}>
+                      <strong>Mẹo tai nghe:</strong> {activeFeedback.diagnosis.tip}
+                    </div>
+                  )}
                 </div>
               )}
             </>
           ) : (
-            /* FULL SENTENCE DICTATION + BLIND SENTENCE-BY-SENTENCE MODE (PHASE 23D) */
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
                 <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
-                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>Kiểu chép:</span>
                   <button
                     type="button"
                     onClick={() => setBlindSentenceMode(false)}
@@ -1653,15 +1806,9 @@ export default function DictationStudio({
                       cursor: 'pointer',
                     }}
                   >
-                    Nghe mù từng câu (Blind)
+                    Nghe mù từng câu
                   </button>
                 </div>
-
-                {blindSentenceMode && segments.length > 0 && (
-                  <span style={{ fontSize: '0.74rem', fontWeight: 700, color: 'var(--ds-text-muted)' }}>
-                    Đã chấm {Object.keys(blindDiffBySeg).length}/{segments.length} câu
-                  </span>
-                )}
               </div>
 
               {blindSentenceMode && segments.length > 0 ? (
@@ -1670,99 +1817,27 @@ export default function DictationStudio({
                   const activeBlindDiff = blindDiffBySeg[safeBlindIdx] || null;
                   const canGoNextBlind = safeBlindIdx + 1 < segments.length;
 
-                  const jumpBlindSegment = (targetIdx, shouldAutoPlay = false) => {
-                    const clamped = Math.max(0, Math.min(segments.length - 1, targetIdx));
-                    setBlindSegIdx(clamped);
-                    setBlindInput('');
-                    if (shouldAutoPlay) {
-                      speakSegment(clamped, false);
-                    }
-                  };
-
                   return (
-                    <div
-                      style={{
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '0.75rem',
-                        padding: '0.9rem',
-                        borderRadius: 'var(--ds-radius-md)',
-                        border: '1px solid var(--ds-border)',
-                        backgroundColor: 'var(--ds-card)',
-                      }}
-                    >
+                    <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', padding: '0.9rem', borderRadius: 'var(--ds-radius-md)', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)' }}>
                       <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
-                          <span
-                            style={{
-                              padding: '0.2rem 0.6rem',
-                              borderRadius: '999px',
-                              fontSize: '0.74rem',
-                              fontWeight: 800,
-                              backgroundColor: 'var(--ds-accent-bg)',
-                              color: 'var(--ds-accent)',
-                            }}
-                          >
-                            Câu {safeBlindIdx + 1} / {segments.length}
-                          </span>
-                          <button
-                            type="button"
-                            onClick={() => speakSegment(safeBlindIdx, false)}
-                            style={{
-                              padding: '0.28rem 0.72rem',
-                              borderRadius: '999px',
-                              border: '1px solid var(--ds-accent)',
-                              backgroundColor: 'var(--ds-card)',
-                              color: 'var(--ds-accent)',
-                              fontSize: '0.75rem',
-                              fontWeight: 800,
-                              cursor: 'pointer',
-                            }}
-                          >
-                            ▶ Nghe câu {safeBlindIdx + 1}
-                          </button>
-                        </div>
-
-                        <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem' }}>
-                          <button
-                            type="button"
-                            disabled={safeBlindIdx === 0}
-                            onClick={() => jumpBlindSegment(safeBlindIdx - 1, false)}
-                            style={{
-                              padding: '0.24rem 0.55rem',
-                              borderRadius: 'var(--ds-radius-sm)',
-                              border: '1px solid var(--ds-border)',
-                              backgroundColor: 'var(--ds-bg-elevated)',
-                              color: 'var(--ds-text)',
-                              fontSize: '0.74rem',
-                              fontWeight: 700,
-                              cursor: safeBlindIdx === 0 ? 'not-allowed' : 'pointer',
-                              opacity: safeBlindIdx === 0 ? 0.45 : 1,
-                            }}
-                          >
-                            ← Câu trước
-                          </button>
-                          <button
-                            type="button"
-                            disabled={!canGoNextBlind}
-                            onClick={() => jumpBlindSegment(safeBlindIdx + 1, false)}
-                            style={{
-                              padding: '0.24rem 0.55rem',
-                              borderRadius: 'var(--ds-radius-sm)',
-                              border: '1px solid var(--ds-border)',
-                              backgroundColor: 'var(--ds-bg-elevated)',
-                              color: 'var(--ds-text)',
-                              fontSize: '0.74rem',
-                              fontWeight: 700,
-                              cursor: !canGoNextBlind ? 'not-allowed' : 'pointer',
-                              opacity: !canGoNextBlind ? 0.45 : 1,
-                            }}
-                          >
-                            Câu sau →
-                          </button>
-                        </div>
+                        <ToeicBadge variant="primary">Câu {safeBlindIdx + 1} / {segments.length}</ToeicBadge>
+                        <button
+                          type="button"
+                          onClick={() => speakSegment(safeBlindIdx, false)}
+                          style={{
+                            padding: '0.28rem 0.72rem',
+                            borderRadius: '999px',
+                            border: '1px solid var(--ds-accent)',
+                            backgroundColor: 'var(--ds-accent-bg)',
+                            color: 'var(--ds-accent)',
+                            fontSize: '0.75rem',
+                            fontWeight: 800,
+                            cursor: 'pointer',
+                          }}
+                        >
+                          Nghe câu {safeBlindIdx + 1}
+                        </button>
                       </div>
-
                       <textarea
                         value={blindInput}
                         onChange={(e) => setBlindInput(e.target.value)}
@@ -1772,128 +1847,32 @@ export default function DictationStudio({
                             handleScoreBlindSentence();
                           }
                         }}
-                        placeholder={`Nghe mù hoàn toàn (không gợi ý độ dài) — gõ trọn câu ${safeBlindIdx + 1} rồi nhấn Enter để chấm ngay...`}
+                        placeholder={`Gõ trọn câu ${safeBlindIdx + 1} rồi nhấn Enter...`}
                         rows={2}
-                        autoCapitalize="none"
-                        autoCorrect="off"
-                        autoComplete="off"
-                        spellCheck={false}
-                        style={{
-                          width: '100%',
-                          padding: '0.8rem 0.95rem',
-                          borderRadius: '0.65rem',
-                          border: '1px solid var(--ds-border)',
-                          backgroundColor: 'var(--ds-bg-elevated)',
-                          color: 'var(--ds-text)',
-                          fontSize: '0.98rem',
-                          fontFamily: 'inherit',
-                          lineHeight: 1.55,
-                          boxSizing: 'border-box',
-                        }}
+                        style={{ width: '100%', padding: '0.8rem', borderRadius: '0.65rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', color: 'var(--ds-text)', fontSize: '1rem', fontFamily: 'inherit', boxSizing: 'border-box' }}
                       />
-
-                      <div style={{ display: 'flex', justifyContent: 'flex-end', flexWrap: 'wrap', gap: '0.5rem' }}>
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setBlindInput('');
-                            setBlindDiffBySeg((prev) => {
-                              const next = { ...prev };
-                              delete next[safeBlindIdx];
-                              return next;
-                            });
-                          }}
-                          className="toeic-btn toeic-btn-secondary"
-                          style={{ fontSize: '0.78rem', padding: '0.42rem 0.85rem' }}
-                        >
-                          Xóa gõ lại
-                        </button>
-                        <button
-                          type="button"
-                          onClick={handleScoreBlindSentence}
-                          className="toeic-btn toeic-btn-primary"
-                          style={{ fontSize: '0.78rem', padding: '0.42rem 0.95rem', fontWeight: 800 }}
-                        >
+                      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
+                        <button type="button" onClick={handleScoreBlindSentence} className="toeic-btn toeic-btn-primary" style={{ fontSize: '0.78rem', padding: '0.42rem 0.95rem', fontWeight: 800 }}>
                           Chấm Câu Này
                         </button>
                         {activeBlindDiff && canGoNextBlind && (
                           <button
                             type="button"
-                            onClick={() => jumpBlindSegment(safeBlindIdx + 1, true)}
-                            style={{
-                              fontSize: '0.78rem',
-                              padding: '0.42rem 0.95rem',
-                              fontWeight: 800,
-                              borderRadius: 'var(--ds-radius-sm)',
-                              border: '1px solid var(--ds-success)',
-                              backgroundColor: 'var(--ds-success-bg)',
-                              color: 'var(--ds-success)',
-                              cursor: 'pointer',
+                            onClick={() => {
+                              setBlindSegIdx(safeBlindIdx + 1);
+                              setBlindInput('');
+                              speakSegment(safeBlindIdx + 1, false);
                             }}
+                            className="toeic-btn toeic-btn-secondary"
+                            style={{ fontSize: '0.78rem', padding: '0.42rem 0.95rem', fontWeight: 800 }}
                           >
-                            Câu tiếp theo →
+                            Câu tiếp theo &rarr;
                           </button>
                         )}
                       </div>
-
                       {activeBlindDiff && (
-                        <div
-                          style={{
-                            padding: '0.85rem 0.95rem',
-                            borderRadius: 'var(--ds-radius-md)',
-                            border: `1.5px solid ${activeBlindDiff.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`,
-                            backgroundColor: 'var(--ds-bg-elevated)',
-                            display: 'flex',
-                            flexDirection: 'column',
-                            gap: '0.55rem',
-                          }}
-                        >
-                          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                            <span
-                              style={{
-                                fontWeight: 800,
-                                fontSize: '0.88rem',
-                                color: activeBlindDiff.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)',
-                              }}
-                            >
-                              Độ chính xác: {activeBlindDiff.accuracyPct}% ({activeBlindDiff.matchedCount}/{activeBlindDiff.totalWords} từ đúng)
-                            </span>
-                            <span style={{ fontSize: '0.74rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                              Sai: {activeBlindDiff.wrongCount} • Thiếu: {activeBlindDiff.missingCount}
-                            </span>
-                          </div>
-
-                          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.32rem', lineHeight: 1.8, fontSize: '0.92rem' }}>
-                            {activeBlindDiff.diffItems.map((item, di) => {
-                              if (item.status === 'correct') {
-                                return (
-                                  <span key={di} style={{ color: 'var(--ds-success)', fontWeight: 600 }}>
-                                    {item.word}
-                                  </span>
-                                );
-                              }
-                              if (item.status === 'wrong') {
-                                return (
-                                  <span key={di} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', padding: '0 0.3rem', borderRadius: '4px', backgroundColor: 'var(--ds-danger-bg)' }}>
-                                    <s style={{ color: 'var(--ds-danger)' }}>{item.typed}</s>
-                                    <strong style={{ color: 'var(--ds-success)' }}>{item.expected}</strong>
-                                  </span>
-                                );
-                              }
-                              if (item.status === 'missing') {
-                                return (
-                                  <span key={di} style={{ padding: '0 0.35rem', borderRadius: '4px', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', fontWeight: 700 }}>
-                                    +{item.expected}
-                                  </span>
-                                );
-                              }
-                              return (
-                                <s key={di} style={{ color: 'var(--ds-text-muted)', opacity: 0.7 }}>
-                                  {item.typed}
-                                </s>
-                              );
-                            })}
-                          </div>
+                        <div style={{ padding: '0.75rem', borderRadius: '8px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-bg-elevated)', fontSize: '0.86rem' }}>
+                          <strong>Độ chính xác: {activeBlindDiff.accuracyPct}%</strong> ({activeBlindDiff.matchedCount}/{activeBlindDiff.totalWords} từ)
                         </div>
                       )}
                     </div>
@@ -1904,32 +1883,14 @@ export default function DictationStudio({
                   <textarea
                     value={fullSentenceInput}
                     onChange={(e) => setFullSentenceInput(e.target.value)}
-                    placeholder="Nghe audio (có thể nghe từng câu ở trên) và gõ trọn vẹn đoạn tiếng Anh vào đây..."
+                    placeholder="Nghe audio và gõ trọn vẹn đoạn tiếng Anh vào đây..."
                     rows={4}
-                    autoCapitalize="none"
-                    autoCorrect="off"
-                    autoComplete="off"
-                    spellCheck={false}
-                    style={{
-                      width: '100%',
-                      padding: '0.9rem 1rem',
-                      borderRadius: '0.75rem',
-                      border: '1px solid var(--ds-border)',
-                      backgroundColor: 'var(--ds-card)',
-                      color: 'var(--ds-text)',
-                      fontSize: '0.98rem',
-                      fontFamily: 'inherit',
-                      lineHeight: 1.6,
-                      boxSizing: 'border-box',
-                    }}
+                    style={{ width: '100%', padding: '0.9rem', borderRadius: '0.75rem', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)', color: 'var(--ds-text)', fontSize: '1rem', fontFamily: 'inherit', lineHeight: 1.6, boxSizing: 'border-box' }}
                   />
                   <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.5rem' }}>
                     <button
                       type="button"
-                      onClick={() => {
-                        setFullSentenceInput('');
-                        setFullDiffResult(null);
-                      }}
+                      onClick={() => { setFullSentenceInput(''); setFullDiffResult(null); }}
                       className="toeic-btn toeic-btn-secondary"
                       style={{ fontSize: '0.8rem', padding: '0.45rem 0.9rem' }}
                     >
@@ -1944,65 +1905,9 @@ export default function DictationStudio({
                       Chấm Điểm Từng Từ
                     </button>
                   </div>
-
                   {fullDiffResult && (
-                    <div
-                      style={{
-                        padding: '0.9rem 1rem',
-                        borderRadius: 'var(--ds-radius-md)',
-                        border: `1.5px solid ${fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`,
-                        backgroundColor: 'var(--ds-card)',
-                        display: 'flex',
-                        flexDirection: 'column',
-                        gap: '0.6rem',
-                      }}
-                    >
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                        <span
-                          style={{
-                            fontWeight: 800,
-                            fontSize: '0.92rem',
-                            color: fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)',
-                          }}
-                        >
-                          Độ chính xác: {fullDiffResult.accuracyPct}% ({fullDiffResult.matchedCount}/{fullDiffResult.totalWords} từ đúng)
-                        </span>
-                        <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                          Sai: {fullDiffResult.wrongCount} • Thiếu: {fullDiffResult.missingCount}
-                        </span>
-                      </div>
-
-                      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.32rem', lineHeight: 1.8, fontSize: '0.92rem' }}>
-                        {fullDiffResult.diffItems.map((item, di) => {
-                          if (item.status === 'correct') {
-                            return (
-                              <span key={di} style={{ color: 'var(--ds-success)', fontWeight: 600 }}>
-                                {item.word}
-                              </span>
-                            );
-                          }
-                          if (item.status === 'wrong') {
-                            return (
-                              <span key={di} style={{ display: 'inline-flex', alignItems: 'center', gap: '0.2rem', padding: '0 0.3rem', borderRadius: '4px', backgroundColor: 'var(--ds-danger-bg)' }}>
-                                <s style={{ color: 'var(--ds-danger)' }}>{item.typed}</s>
-                                <strong style={{ color: 'var(--ds-success)' }}>{item.expected}</strong>
-                              </span>
-                            );
-                          }
-                          if (item.status === 'missing') {
-                            return (
-                              <span key={di} style={{ padding: '0 0.35rem', borderRadius: '4px', backgroundColor: 'var(--ds-warning-bg)', color: 'var(--ds-warning)', fontWeight: 700 }}>
-                                +{item.expected}
-                              </span>
-                            );
-                          }
-                          return (
-                            <s key={di} style={{ color: 'var(--ds-text-muted)', opacity: 0.7 }}>
-                              {item.typed}
-                            </s>
-                          );
-                        })}
-                      </div>
+                    <div style={{ padding: '0.85rem', borderRadius: 'var(--ds-radius-md)', border: `1.5px solid ${fullDiffResult.accuracyPct >= 80 ? 'var(--ds-success)' : 'var(--ds-warning)'}`, backgroundColor: 'var(--ds-card)', fontSize: '0.9rem' }}>
+                      <strong>Độ chính xác: {fullDiffResult.accuracyPct}%</strong> ({fullDiffResult.matchedCount}/{fullDiffResult.totalWords} từ đúng)
                     </div>
                   )}
                 </>
@@ -2010,251 +1915,31 @@ export default function DictationStudio({
             </div>
           )}
 
-          {/* PHASE 23B (#3): LISTENING MISTAKE BANK -> ONLY SHOW AFTER TRACK COMPLETED/REVEALED (ZERO SPOILER!) */}
-          {showTranscriptPanel && misheardWords.length > 0 && (
-            <div
-              role="region"
-              aria-label="Sổ tay từ hay nghe nhầm"
-              style={{
-                marginTop: '1rem',
-                padding: '0.85rem 1rem',
-                borderRadius: 'var(--ds-radius-md)',
-                border: '1px solid var(--ds-warning)',
-                backgroundColor: 'var(--ds-warning-bg)',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: '0.55rem',
-              }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                <span style={{ fontSize: '0.8rem', fontWeight: 800, color: 'var(--ds-warning)' }}>
-                  Từ hay nghe nhầm trong phiên này ({misheardWords.length} từ — bấm để nghe phát âm):
-                </span>
-                <button
-                  type="button"
-                  disabled={savedMisheardAll}
-                  onClick={handleSaveAllMisheardFlashcards}
-                  style={{
-                    padding: '0.28rem 0.7rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: `1px solid ${savedMisheardAll ? 'var(--ds-success)' : 'var(--ds-accent)'}`,
-                    backgroundColor: savedMisheardAll ? 'var(--ds-success-bg)' : 'var(--ds-card)',
-                    color: savedMisheardAll ? 'var(--ds-success)' : 'var(--ds-accent)',
-                    fontSize: '0.74rem',
-                    fontWeight: 800,
-                    cursor: savedMisheardAll ? 'default' : 'pointer',
-                  }}
-                >
-                  {savedMisheardAll ? `✓ Đã lưu ${misheardWords.length} từ vào Flashcard` : '+ Lưu tất cả vào Flashcard SRS'}
-                </button>
-              </div>
-              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
-                {misheardWords.map((w) => (
-                  <button
-                    key={w}
-                    type="button"
-                    onClick={() => speakSingleWord(w)}
-                    style={{
-                      padding: '0.2rem 0.6rem',
-                      borderRadius: '999px',
-                      border: '1px solid var(--ds-border)',
-                      backgroundColor: 'var(--ds-card)',
-                      color: 'var(--ds-text)',
-                      fontSize: '0.78rem',
-                      fontWeight: 700,
-                      cursor: 'pointer',
-                    }}
-                    title="Bấm để nghe phát âm chuẩn"
-                  >
-                    🔊 {w}
-                  </button>
-                ))}
-              </div>
-            </div>
-          )}
-
-          {/* DEEP STUDY TRANSCRIPT + DOUBLE-CLICK DICTIONARY + TRANSLATION */}
           {showTranscriptPanel && (
-            <div
-              onDoubleClick={handleTranscriptDoubleClick}
-              style={{
-                marginTop: '1.1rem',
-                padding: '0.95rem 1rem',
-                borderRadius: 'var(--ds-radius-md)',
-                border: '1px solid var(--ds-border)',
-                backgroundColor: 'var(--ds-card)',
-                display: 'flex',
-                flexDirection: 'column',
-                gap: '0.6rem',
-              }}
-            >
-              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '0.5rem' }}>
-                <span style={{ display: 'inline-flex', alignItems: 'center', gap: '0.35rem', fontWeight: 800, fontSize: '0.82rem', color: 'var(--ds-success)' }}>
-                  <KitIcon name="check-circle" size={15} color="var(--ds-success)" />
-                  <span>TRANSCRIPT CHUẨN ({formatTrackLabel(currentTrack)}) — Nhấp đúp từ bất kỳ để tra &amp; lưu Flashcard</span>
-                </span>
-                <button
-                  type="button"
-                  onClick={handleTranslateTranscript}
-                  disabled={isTranslating}
-                  style={{
-                    padding: '0.25rem 0.65rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: '1px solid var(--ds-border)',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    color: 'var(--ds-accent)',
-                    fontSize: '0.74rem',
-                    fontWeight: 700,
-                    cursor: 'pointer',
-                  }}
-                >
-                  {isTranslating ? 'Đang dịch...' : translationVi ? 'Ẩn bản dịch' : 'Dịch tiếng Việt'}
-                </button>
-              </div>
-
-              {/* Instant Double-Click Dictionary Card */}
-              {dictLookup && (
-                <div
-                  style={{
-                    padding: '0.65rem 0.85rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    border: '1.5px solid var(--ds-accent)',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'space-between',
-                    flexWrap: 'wrap',
-                    gap: '0.5rem',
-                  }}
-                >
-                  <div style={{ fontSize: '0.84rem', color: 'var(--ds-text)' }}>
-                    <strong style={{ color: 'var(--ds-accent)' }}>{dictLookup.word}</strong>{' '}
-                    {dictLookup.data?.phonetic && <span style={{ color: 'var(--ds-text-muted)', fontFamily: 'monospace' }}>{dictLookup.data.phonetic}</span>}{' '}
-                    {dictLookup.loading ? '— Đang tra...' : dictLookup.error ? `— ${dictLookup.error}` : `— ${dictLookup.data?.vietnamese || dictLookup.data?.englishDefinition || ''}`}
-                  </div>
-                  <div style={{ display: 'flex', gap: '0.35rem' }}>
-                    {dictLookup.data && (
-                      <button
-                        type="button"
-                        disabled={dictLookup.saved}
-                        onClick={handleSaveDictFlashcard}
-                        style={{
-                          padding: '0.2rem 0.55rem',
-                          borderRadius: '6px',
-                          border: `1px solid ${dictLookup.saved ? 'var(--ds-success)' : 'var(--ds-accent)'}`,
-                          backgroundColor: dictLookup.saved ? 'var(--ds-success-bg)' : 'var(--ds-accent-bg)',
-                          color: dictLookup.saved ? 'var(--ds-success)' : 'var(--ds-accent)',
-                          fontSize: '0.72rem',
-                          fontWeight: 800,
-                          cursor: dictLookup.saved ? 'default' : 'pointer',
-                        }}
-                      >
-                        {dictLookup.saved ? '✓ Đã lưu' : '+ Lưu Flashcard'}
-                      </button>
-                    )}
-                    <button
-                      type="button"
-                      onClick={() => setDictLookup(null)}
-                      style={{ padding: '0.18rem 0.45rem', borderRadius: '6px', border: '1px solid var(--ds-border)', backgroundColor: 'var(--ds-card)', color: 'var(--ds-text-muted)', fontSize: '0.72rem', cursor: 'pointer' }}
-                    >
-                      ✕
-                    </button>
-                  </div>
-                </div>
-              )}
-
-              {/* Structured Segment Transcript */}
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.45rem', fontSize: '0.92rem', lineHeight: 1.65, color: 'var(--ds-text)' }}>
-                {segments.map((seg) => (
-                  <div
-                    key={seg.index}
-                    style={{
-                      display: 'flex',
-                      alignItems: 'baseline',
-                      gap: '0.5rem',
-                      padding: currentTrack.part === 3 ? '0.4rem 0.65rem' : '0.15rem 0',
-                      borderLeft: currentTrack.part === 3 ? `3px solid ${seg.speaker === 1 ? 'var(--ds-success)' : 'var(--ds-accent)'}` : 'none',
-                      backgroundColor: currentTrack.part === 3 ? 'var(--ds-bg-elevated)' : 'transparent',
-                      borderRadius: currentTrack.part === 3 ? '6px' : 0,
-                    }}
-                  >
-                    <button
-                      type="button"
-                      onClick={() => speakSegment(seg.index, false)}
-                      title={`Nghe lại ${seg.label}`}
-                      style={{
-                        border: 'none',
-                        background: 'transparent',
-                        color: 'var(--ds-accent)',
-                        fontWeight: 800,
-                        fontSize: '0.76rem',
-                        cursor: 'pointer',
-                        padding: 0,
-                        flexShrink: 0,
-                      }}
-                    >
-                      ▶ {seg.label}
-                    </button>
-                    <span>{seg.text}</span>
-                  </div>
-                ))}
-              </div>
-
-              {/* Phase 23C (#4): Connected Speech & -ed Ending Traps Inspector */}
-              {connectedSpeechTraps.length > 0 && (
-                <div
-                  role="region"
-                  aria-label="Bẫy nối âm và âm đuôi TOEIC"
-                  style={{
-                    padding: '0.65rem 0.8rem',
-                    borderRadius: 'var(--ds-radius-sm)',
-                    backgroundColor: 'var(--ds-bg-elevated)',
-                    border: '1px dashed var(--ds-border)',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    gap: '0.4rem',
-                  }}
-                >
-                  <span style={{ fontSize: '0.75rem', fontWeight: 800, color: 'var(--ds-accent)' }}>
-                    Bẫy nối âm &amp; âm đuôi cần chú ý trong bài này (bấm để nghe chuẩn):
-                  </span>
-                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.35rem' }}>
-                    {connectedSpeechTraps.map((trap, ti) => (
-                      <button
-                        key={ti}
-                        type="button"
-                        onClick={() => speakSingleWord(trap.speakText)}
-                        title={trap.note}
-                        style={{
-                          padding: '0.2rem 0.58rem',
-                          borderRadius: '999px',
-                          border: '1px solid var(--ds-border)',
-                          backgroundColor: 'var(--ds-card)',
-                          color: 'var(--ds-text)',
-                          fontSize: '0.75rem',
-                          fontWeight: 700,
-                          cursor: 'pointer',
-                          display: 'inline-flex',
-                          alignItems: 'center',
-                          gap: '0.3rem',
-                        }}
-                      >
-                        <span>🔊 {trap.display}</span>
-                        <span style={{ fontSize: '0.68rem', color: 'var(--ds-text-muted)', fontWeight: 600 }}>
-                          • {trap.note}
-                        </span>
-                      </button>
-                    ))}
-                  </div>
-                </div>
-              )}
-
-              {translationVi && (
-                <div style={{ padding: '0.6rem 0.8rem', borderRadius: 'var(--ds-radius-sm)', backgroundColor: 'var(--ds-bg-elevated)', borderLeft: '3px solid var(--ds-accent)', fontSize: '0.84rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6 }}>
-                  <strong>Bản dịch tiếng Việt:</strong> {translationVi}
-                </div>
-              )}
-            </div>
+            <DictationPostTrackCard
+              currentTrack={currentTrack}
+              trackLabel={formatTrackLabel(currentTrack)}
+              segments={segments}
+              accuracyPct={fullDiffResult ? fullDiffResult.accuracyPct : estAcc}
+              hintsUsed={hintsUsedCount}
+              misheardWords={misheardWords}
+              savedMisheardAll={savedMisheardAll}
+              onSaveAllMisheard={handleSaveAllMisheardFlashcards}
+              onSpeakSingleWord={speakSingleWord}
+              onSpeakSegment={(idx, seq) => speakSegment(idx, seq)}
+              connectedSpeechTraps={connectedSpeechTraps}
+              dictLookup={dictLookup}
+              onCloseDictLookup={() => setDictLookup(null)}
+              onSaveDictFlashcard={handleSaveDictFlashcard}
+              onTranscriptDoubleClick={handleTranscriptDoubleClick}
+              translationVi={translationVi}
+              isTranslating={isTranslating}
+              onTranslateTranscript={handleTranslateTranscript}
+              isShadowing={isShadowing}
+              shadowingSegIdx={shadowingSegIdx}
+              shadowingPhase={shadowingPhase}
+              onToggleShadowing={handleToggleShadowing}
+            />
           )}
         </div>
       )}
@@ -2268,15 +1953,13 @@ export default function DictationStudio({
           className="toeic-btn toeic-btn-secondary"
           style={{ opacity: currentTrackIndex === 0 ? 0.4 : 1, cursor: currentTrackIndex === 0 ? 'default' : 'pointer', fontSize: '0.8rem' }}
         >
-          &larr; Track trước (Alt+&larr;)
+          &larr; Bài trước
         </button>
 
         <span style={{ fontSize: '0.8rem', fontWeight: 700, color: 'var(--ds-text-secondary)' }}>
           {dictationMode === 'cloze'
-            ? `Tiến độ bài này: ${correctCount}/${totalBlanks} ô chính xác`
-            : fullDiffResult
-              ? `Độ chính xác: ${fullDiffResult.accuracyPct}%`
-              : `Track ${currentTrackIndex + 1} / ${filteredTracks.length}`}
+            ? `Tiến độ: ${correctCount}/${totalBlanks} ô đúng`
+            : `Bài ${currentTrackIndex + 1} / ${filteredTracks.length}`}
         </span>
 
         {currentTrackIndex < filteredTracks.length - 1 && (
@@ -2286,20 +1969,25 @@ export default function DictationStudio({
             className="toeic-btn toeic-btn-primary"
             style={{ fontSize: '0.8rem', fontWeight: 800 }}
           >
-            Track tiếp theo (Alt+&rarr;) &rarr;
+            Bài tiếp theo &rarr;
           </button>
         )}
       </div>
 
-      {/* 6. MOBILE STICKY MINI AUDIO PLAYER BAR */}
+      {/* 6. STICKY MOBILE MINI BAR */}
       {currentTrack && !isVipLocked && (
-        <div className="ge-dictation-mini-bar" role="region" aria-label="Điều khiển nghe nhanh trên điện thoại">
+        <div
+          className="ge-dictation-mini-bar"
+          role="region"
+          aria-label="Điều khiển nghe nhanh trên điện thoại"
+          style={isSeoMode ? { bottom: 'calc(12px + env(safe-area-inset-bottom, 0px))' } : undefined}
+        >
           <button
             type="button"
             onClick={handlePlayFullTrack}
             style={{
               minWidth: '44px',
-              minHeight: '42px',
+              minHeight: '44px',
               borderRadius: '999px',
               border: 'none',
               backgroundColor: 'var(--ds-accent)',
@@ -2307,7 +1995,7 @@ export default function DictationStudio({
               display: 'inline-flex',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: '0.35rem',
+              gap: '0.3rem',
               padding: '0 0.85rem',
               fontSize: '0.78rem',
               fontWeight: 800,
@@ -2315,7 +2003,7 @@ export default function DictationStudio({
               flexShrink: 0,
             }}
           >
-            <KitIcon name={isPlaying ? 'pause' : 'play'} size={15} style={{ color: 'var(--ds-text-on-accent)' }} />
+            <KitIcon name={isPlaying ? 'pause' : 'play'} size={15} color="var(--ds-text-on-accent)" />
             <span>{isPlaying ? 'Dừng' : 'Nghe'}</span>
           </button>
 
@@ -2323,31 +2011,50 @@ export default function DictationStudio({
             type="button"
             onClick={handleReplayActiveSegment}
             style={{
-              minHeight: '38px',
+              minHeight: '42px',
               padding: '0 0.65rem',
               borderRadius: '8px',
               border: '1px solid var(--ds-border)',
               backgroundColor: 'var(--ds-bg-elevated)',
               color: 'var(--ds-text)',
-              fontSize: '0.75rem',
+              fontSize: '0.74rem',
+              fontWeight: 800,
+              cursor: 'pointer',
+              flexShrink: 0,
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.25rem',
+            }}
+          >
+            <KitIcon name="refresh" size={13} color="var(--ds-text-secondary)" />
+            <span>Câu {activeSegmentIdx + 1}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={handleSlowMoActiveSegment}
+            style={{
+              minHeight: '42px',
+              padding: '0 0.58rem',
+              borderRadius: '8px',
+              border: '1px solid var(--ds-accent)',
+              backgroundColor: 'var(--ds-accent-bg)',
+              color: 'var(--ds-accent)',
+              fontSize: '0.74rem',
               fontWeight: 800,
               cursor: 'pointer',
               flexShrink: 0,
             }}
           >
-            ↺ Câu {activeSegmentIdx + 1}
+            0.75×
           </button>
-
-          <span style={{ fontSize: '0.75rem', fontWeight: 700, color: 'var(--ds-text-muted)', whiteSpace: 'nowrap' }}>
-            {correctCount}/{totalBlanks} ô
-          </span>
 
           <button
             type="button"
             onClick={dictationMode === 'cloze' ? handleHintForFocusedBlank : handleScoreFullSentence}
             style={{
-              minHeight: '38px',
-              padding: '0 0.7rem',
+              minHeight: '42px',
+              padding: '0 0.68rem',
               borderRadius: '8px',
               border: '1px solid var(--ds-border)',
               backgroundColor: 'var(--ds-card)',
@@ -2357,9 +2064,13 @@ export default function DictationStudio({
               cursor: 'pointer',
               marginLeft: 'auto',
               whiteSpace: 'nowrap',
+              display: 'inline-flex',
+              alignItems: 'center',
+              gap: '0.25rem',
             }}
           >
-            {dictationMode === 'cloze' ? '💡 Gợi ý' : 'Chấm điểm'}
+            <KitIcon name="tool-spark" size={13} color="var(--ds-accent)" />
+            <span>{dictationMode === 'cloze' ? 'Gợi ý' : 'Chấm'}</span>
           </button>
         </div>
       )}

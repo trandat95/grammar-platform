@@ -1,0 +1,356 @@
+{
+  "schemaVersion": "1.0",
+  "source": "GrammarPro.io.vn Empirical Listening Corpus",
+  "license": "CC BY-NC 4.0",
+  "dateModified": "2026-12-17",
+  "corpusStats": {
+    "totalTracksAnalyzed": 1620,
+    "totalSpokenWords": 101026,
+    "partBreakdown": {
+      "1": 180,
+      "2": 750,
+      "3": 390,
+      "4": 300
+    },
+    "accentBreakdown": {
+      "en-US": 1566,
+      "en-GB": 21,
+      "en-AU": 15,
+      "en-CA": 18
+    },
+    "edEndings": {
+      "total": 2202,
+      "t_count": 446,
+      "d_count": 991,
+      "id_count": 765,
+      "t_pct": 20.3,
+      "d_pct": 45,
+      "id_pct": 34.7
+    },
+    "topLinkingPhrases": [
+      {
+        "phrase": "for‿a",
+        "speakText": "for a",
+        "count": 130
+      },
+      {
+        "phrase": "lot‿of",
+        "speakText": "lot of",
+        "count": 57
+      },
+      {
+        "phrase": "look‿at",
+        "speakText": "look at",
+        "count": 40
+      },
+      {
+        "phrase": "set‿up",
+        "speakText": "set up",
+        "count": 38
+      },
+      {
+        "phrase": "all‿of",
+        "speakText": "all of",
+        "count": 38
+      },
+      {
+        "phrase": "interested‿in",
+        "speakText": "interested in",
+        "count": 35
+      },
+      {
+        "phrase": "end‿of",
+        "speakText": "end of",
+        "count": 34
+      },
+      {
+        "phrase": "get‿a",
+        "speakText": "get a",
+        "count": 28
+      },
+      {
+        "phrase": "pick‿up",
+        "speakText": "pick up",
+        "count": 24
+      },
+      {
+        "phrase": "number‿of",
+        "speakText": "number of",
+        "count": 22
+      },
+      {
+        "phrase": "working‿on",
+        "speakText": "working on",
+        "count": 22
+      },
+      {
+        "phrase": "percent‿off",
+        "speakText": "percent off",
+        "count": 21
+      },
+      {
+        "phrase": "most‿of",
+        "speakText": "most of",
+        "count": 21
+      },
+      {
+        "phrase": "information‿about",
+        "speakText": "information about",
+        "count": 20
+      },
+      {
+        "phrase": "list‿of",
+        "speakText": "list of",
+        "count": 19
+      },
+      {
+        "phrase": "front‿of",
+        "speakText": "front of",
+        "count": 19
+      },
+      {
+        "phrase": "work‿on",
+        "speakText": "work on",
+        "count": 18
+      },
+      {
+        "phrase": "talk‿about",
+        "speakText": "talk about",
+        "count": 17
+      },
+      {
+        "phrase": "for‿an",
+        "speakText": "for an",
+        "count": 17
+      },
+      {
+        "phrase": "sign‿up",
+        "speakText": "sign up",
+        "count": 17
+      },
+      {
+        "phrase": "holding‿a",
+        "speakText": "holding a",
+        "count": 15
+      },
+      {
+        "phrase": "just‿a",
+        "speakText": "just a",
+        "count": 15
+      },
+      {
+        "phrase": "out‿of",
+        "speakText": "out of",
+        "count": 15
+      },
+      {
+        "phrase": "received‿a",
+        "speakText": "received a",
+        "count": 14
+      },
+      {
+        "phrase": "head‿of",
+        "speakText": "head of",
+        "count": 12
+      }
+    ],
+    "topContractions": [
+      {
+        "token": "i'm",
+        "count": 488
+      },
+      {
+        "token": "i'll",
+        "count": 341
+      },
+      {
+        "token": "it's",
+        "count": 267
+      },
+      {
+        "token": "that's",
+        "count": 189
+      },
+      {
+        "token": "don't",
+        "count": 177
+      },
+      {
+        "token": "i'd",
+        "count": 176
+      },
+      {
+        "token": "i've",
+        "count": 116
+      },
+      {
+        "token": "we're",
+        "count": 111
+      },
+      {
+        "token": "we'll",
+        "count": 108
+      },
+      {
+        "token": "you're",
+        "count": 102
+      },
+      {
+        "token": "you'll",
+        "count": 94
+      },
+      {
+        "token": "let's",
+        "count": 87
+      },
+      {
+        "token": "they're",
+        "count": 78
+      },
+      {
+        "token": "we've",
+        "count": 75
+      },
+      {
+        "token": "there's",
+        "count": 68
+      },
+      {
+        "token": "he's",
+        "count": 67
+      },
+      {
+        "token": "can't",
+        "count": 62
+      },
+      {
+        "token": "she's",
+        "count": 62
+      },
+      {
+        "token": "won't",
+        "count": 62
+      },
+      {
+        "token": "didn't",
+        "count": 54
+      }
+    ],
+    "topicBreakdown": [
+      {
+        "slug": "van-phong-hop-hanh",
+        "title": "Văn Phòng & Họp Hành",
+        "shortDesc": "Hội thoại phòng họp, báo cáo tiến độ, lịch trình dự án và điều phối công việc nội bộ.",
+        "totalCorpusTracks": 715,
+        "sampleCount": 6
+      },
+      {
+        "slug": "nhan-su-tuyen-dung",
+        "title": "Nhân Sự & Tuyển Dụng",
+        "shortDesc": "Phỏng vấn ứng viên, đào tạo nhân viên mới, chính sách phúc lợi và thăng tiến.",
+        "totalCorpusTracks": 105,
+        "sampleCount": 6
+      },
+      {
+        "slug": "khach-hang-dich-vu",
+        "title": "Chăm Sóc Khách Hàng & Dịch Vụ",
+        "shortDesc": "Xử lý khiếu nại, bảo hành sản phẩm, đặt lịch hẹn và hỗ trợ kỹ thuật qua điện thoại.",
+        "totalCorpusTracks": 115,
+        "sampleCount": 6
+      },
+      {
+        "slug": "du-lich-san-bay",
+        "title": "Du Lịch, Khách Sạn & Sân Bay",
+        "shortDesc": "Đặt vé máy bay, làm thủ tục check-in, trễ chuyến, đặt phòng khách sạn và chỉ đường.",
+        "totalCorpusTracks": 108,
+        "sampleCount": 6
+      },
+      {
+        "slug": "mua-sam-nha-hang",
+        "title": "Mua Sắm, Bán Lẻ & Nhà Hàng",
+        "shortDesc": "Đặt bàn tiệc, khuyến mãi cửa hàng, kiểm tra hóa đơn, thực đơn và đơn hàng bán lẻ.",
+        "totalCorpusTracks": 201,
+        "sampleCount": 6
+      },
+      {
+        "slug": "tai-chinh-ngan-sach",
+        "title": "Tài Chính, Kế Toán & Ngân Sách",
+        "shortDesc": "Ngân sách quý, thanh toán hóa đơn, phí dịch vụ, đầu tư và báo cáo doanh thu.",
+        "totalCorpusTracks": 54,
+        "sampleCount": 6
+      },
+      {
+        "slug": "san-xuat-giao-van",
+        "title": "Sản Xuất, Kho Bãi & Giao Vận",
+        "shortDesc": "Vận chuyển hàng hóa, kiểm kê kho, đóng gói, nhà máy và lịch giao nhận.",
+        "totalCorpusTracks": 65,
+        "sampleCount": 6
+      },
+      {
+        "slug": "su-kien-hoi-thao",
+        "title": "Sự Kiện, Hội Thảo & Truyền Thông",
+        "shortDesc": "Tổ chức hội nghị, triển lãm, phát thanh truyền hình, tạp chí và diễn giả khách mời.",
+        "totalCorpusTracks": 73,
+        "sampleCount": 6
+      },
+      {
+        "slug": "bat-dong-san-co-so",
+        "title": "Bất Động Sản, Xây Dựng & Bảo Trì",
+        "shortDesc": "Thuê văn phòng, sửa chữa tòa nhà, thi công, bãi đỗ xe và cảnh quan đô thị.",
+        "totalCorpusTracks": 85,
+        "sampleCount": 6
+      },
+      {
+        "slug": "cong-nghe-he-thong",
+        "title": "Công Nghệ, Thiết Bị & Hệ Thống",
+        "shortDesc": "Phần mềm, trang web, mạng nội bộ, cập nhật hệ thống và thiết bị điện tử.",
+        "totalCorpusTracks": 99,
+        "sampleCount": 6
+      }
+    ]
+  },
+  "vietnameseBlindSpots": [
+    {
+      "id": "ending_ed_s",
+      "name": "Bỏ sót phụ âm cuối & đuôi -ed / -s",
+      "examples": "worked /t/, planned /d/, contacted /ɪd/",
+      "frequencyNote": "2.202 động từ/tính từ đuôi -ed xuất hiện trong 1620 bài nghe",
+      "fixTip": "Nghe chậm 0.75× và chú ý phụ âm bật hơi nhẹ sau động từ."
+    },
+    {
+      "id": "cv_linking",
+      "name": "Nối âm Phụ âm – Nguyên âm (C‿V Linking)",
+      "examples": "for‿a, lot‿of, look‿at, set‿up",
+      "frequencyNote": "708 lượt nối âm trong Top 25 cụm phổ biến",
+      "fixTip": "Tách cụm 2 từ thành 1 khối âm thanh liền mạch thay vì chờ nghe từng từ rời."
+    },
+    {
+      "id": "weak_forms_contractions",
+      "name": "Dạng rút gọn & Weak Forms",
+      "examples": "i'm, i'll, it's, that's, don't",
+      "frequencyNote": "2.784 lượt viết tắt trong hội thoại thực chiến",
+      "fixTip": "Luyện nhận diện âm lướt /ə/ ở các từ chức năng (to, for, of, can)."
+    },
+    {
+      "id": "minimal_pairs",
+      "name": "Nhầm nguyên âm ngắn – dài (Minimal Pairs)",
+      "examples": "live /ɪ/ vs leave /iː/, fill vs feel, ship vs sheep",
+      "frequencyNote": "Phổ biến nhất trong bẫy mô tả tranh Part 1 & hỏi đáp Part 2",
+      "fixTip": "Đối chiếu khẩu hình và kiểm tra ngữ cảnh ngữ pháp ngay trong câu."
+    },
+    {
+      "id": "flap_t",
+      "name": "Âm Flap-T giọng Mỹ (/t/ đọc gần /d/)",
+      "examples": "water, meeting, later, better, computer",
+      "frequencyNote": "Chiếm tỷ trọng lớn trong 1566 tracks giọng Mỹ",
+      "fixTip": "Chuyển đổi qua lại giọng US và UK ngay trong Studio 3.0 để quen tai cả hai."
+    },
+    {
+      "id": "homophones",
+      "name": "Bẫy đồng âm & lặp từ Part 2",
+      "examples": "copy / coffee, hire / higher, board / bored, write / right",
+      "frequencyNote": "Xuất hiện dày đặc trong 750 bài nghe Part 2",
+      "fixTip": "Nghe 3 từ đầu câu hỏi (Wh-word / Trợ động từ) trước khi nghe đáp án (A)-(C)."
+    }
+  ]
+}

@@ -1,0 +1,450 @@
+{
+  "slug": "khach-hang-dich-vu",
+  "title": "Chăm Sóc Khách Hàng & Dịch Vụ",
+  "shortDesc": "Xử lý khiếu nại, bảo hành sản phẩm, đặt lịch hẹn và hỗ trợ kỹ thuật qua điện thoại.",
+  "totalCorpusTracks": 115,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "menh-de-chi-dieu-kien",
+      "label": "Câu điều kiện (chính sách bảo hành & đổi trả)"
+    },
+    {
+      "slug": "cau-gian-tiep",
+      "label": "Câu gián tiếp (ghi nhận phản hồi khách hàng)"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-KHAC-01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "When do I need to _____ this manual to you? (A) I _____ to speak at a _____. (B) He'll look at the instructions. (C) By noon at the latest.",
+      "full_text": "When do I need to return this manual to you? (A) I expect to speak at a seminar. (B) He'll look at the instructions. (C) By noon at the latest.",
+      "blank_answers": [
+        "return",
+        "expect",
+        "seminar"
+      ],
+      "blank_count": 3,
+      "word_count": 30,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "return": {
+          "word": "return",
+          "ipa": "/rɪˈtɜːn/",
+          "pos": "n./v.",
+          "meaning_vi": "tỷ suất sinh lời, lợi nhuận thu về; hoàn trả",
+          "vocabSlug": "return",
+          "hasToeicPage": true
+        },
+        "expect": {
+          "word": "expect",
+          "ipa": "/ɪkˈspekt/",
+          "pos": "v.",
+          "meaning_vi": "mong đợi, dự kiến, kỳ vọng",
+          "vocabSlug": "expect",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-KHAC-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "I have an _____ with Mr. Khan in 10 _____. (A) Yes, he's been expecting you. (B) I've been _____ team leader. (C) We were too busy at the time.",
+      "full_text": "I have an appointment with Mr. Khan in 10 minutes. (A) Yes, he's been expecting you. (B) I've been appointed team leader. (C) We were too busy at the time.",
+      "blank_answers": [
+        "appointment",
+        "minutes",
+        "appointed"
+      ],
+      "blank_count": 3,
+      "word_count": 30,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "appointment": {
+          "word": "appointment",
+          "ipa": "/əˈpɔɪnt.mənt/",
+          "pos": "n.",
+          "meaning_vi": "cuộc hẹn (khám bệnh, làm việc), sự bổ nhiệm chức vụ",
+          "vocabSlug": "appointment",
+          "hasToeicPage": true
+        },
+        "minutes": {
+          "word": "minutes",
+          "ipa": "/ˈmɪn.ɪts/",
+          "pos": "n.",
+          "meaning_vi": "biên bản cuộc họp (luôn ở dạng số nhiều)",
+          "vocabSlug": "minutes",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-KHAC-03",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ is pushing a fruit cart in front of a shop. (B) Some _____ has been put on display. (C) A salesperson is assisting a _____ at a market. (D) Some baskets have been stacked in a truck.",
+      "full_text": "(A) A vendor is pushing a fruit cart in front of a shop. (B) Some produce has been put on display. (C) A salesperson is assisting a customer at a market. (D) Some baskets have been stacked in a truck.",
+      "blank_answers": [
+        "vendor",
+        "produce",
+        "customer"
+      ],
+      "blank_count": 3,
+      "word_count": 40,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "vendor": {
+          "word": "vendor",
+          "ipa": "/ˈven.dɚ/",
+          "pos": "n.",
+          "meaning_vi": "nhà cung cấp, đơn vị bán hàng",
+          "vocabSlug": "vendor",
+          "hasToeicPage": true
+        },
+        "produce": {
+          "word": "produce",
+          "ipa": "/prəˈduːs/",
+          "pos": "v",
+          "meaning_vi": "sản xuất, tạo ra",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "customer": {
+          "word": "customer",
+          "ipa": "/ˈkʌs.tə.mɚ/",
+          "pos": "n.",
+          "meaning_vi": "khách hàng (mua sản phẩm/hàng hóa)",
+          "vocabSlug": "customer",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-KHAC-D-01",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 44: (C), Câu 45: (C), Câu 46: (A)] W: Jamestown Recycling Facility. How can I help you? M: Hi. I'm _____ to _____ soon, and I have some _____ , such as televisions and computers, that I'd like to _____ before I put my house on the _____ . W: Yes, that's right. We'll take all _____ . M: Great. I just have one question. Do you _____ a _____ ? W: No, unfortunately you'll have to _____ everything here _____ . W: However, on our Web site we _____ a number of companies that can _____ and dispose of the items for you.",
+      "full_text": "W: Jamestown Recycling Facility. How can I help you? M: Hi. I'm preparing to move soon, and I have some electronics, such as televisions and computers, that I'd like to get rid of before I put my house on the market My friend mentioned. W: Yes, that's right. We'll take all electronics. M: Great. I just have one question. Do you provide a pickup service? W: No, unfortunately you'll have to bring everything here yourself. W: However, on our Web site we list a number of companies that can remove and dispose of the items for you.",
+      "blank_answers": [
+        "preparing",
+        "move",
+        "electronics",
+        "get rid of",
+        "market My friend mentioned",
+        "electronics",
+        "provide",
+        "pickup service",
+        "bring",
+        "yourself",
+        "list",
+        "remove"
+      ],
+      "blank_count": 12,
+      "word_count": 97,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "electronics": {
+          "word": "electronics",
+          "ipa": "/ɪˌlɛkˈtrɑnɪks/",
+          "pos": "noun",
+          "meaning_vi": "đồ điện tử",
+          "vocabSlug": "electronics",
+          "hasToeicPage": true
+        },
+        "get rid of": {
+          "word": "get rid of",
+          "ipa": "/ɡɛt rɪd ʌv/",
+          "pos": "idiom",
+          "meaning_vi": "loại bỏ",
+          "vocabSlug": "get-rid-of",
+          "hasToeicPage": true
+        },
+        "bring": {
+          "word": "bring",
+          "ipa": "/brɪŋ/",
+          "pos": "v",
+          "meaning_vi": "mang",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "list": {
+          "word": "list",
+          "ipa": "/lɪst/",
+          "pos": "n./v.",
+          "meaning_vi": "danh sách; liệt kê, niêm yết (trên thực đơn/sàn chứng khoán)",
+          "vocabSlug": "list",
+          "hasToeicPage": true
+        },
+        "remove": {
+          "word": "remove",
+          "ipa": "/riˈmuv/",
+          "pos": "v",
+          "meaning_vi": "loại bo",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-KHAC-D-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 92: (B), Câu 93: (A), Câu 94: (D)] As _____ manager, I want to _____ the use of a more _____ system in our cosmetics stores. This system would _____ any sales _____ to take customer _____ from a _____ anywhere in the store. Why should we do this? The main _____ about shopping at our stores is _____ in long lines to pay. A lot of our stores could _____ from this, but I've decided to _____ a _____ at our store in the Center City Mall. By far, that's our _____ location.",
+      "full_text": "As regional sales manager, I want to explore the use of a more modernized payment system in our cosmetics stores. This system would allow any sales associate to take customer payments from a tablet anywhere in the store. Why should we do this? The main complaint about shopping at our stores is waiting in long lines to pay. A lot of our stores could benefit from this, but I've decided to conduct a trial run at our store in the Center City Mall. By far, that's our busiest location.",
+      "blank_answers": [
+        "regional sales",
+        "explore",
+        "modernized payment",
+        "allow",
+        "associate",
+        "payments",
+        "tablet",
+        "complaint",
+        "waiting",
+        "benefit",
+        "conduct",
+        "trial run",
+        "busiest"
+      ],
+      "blank_count": 13,
+      "word_count": 89,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "explore": {
+          "word": "explore",
+          "ipa": "/ɪkˈsplɔːr/",
+          "pos": "v.",
+          "meaning_vi": "khảo sát, tìm hiểu, khám phá (cơ hội mới)",
+          "vocabSlug": "explore",
+          "hasToeicPage": true
+        },
+        "allow": {
+          "word": "allow",
+          "ipa": "/əˈlaʊ/",
+          "pos": "v.",
+          "meaning_vi": "cho phép, cấp cho (mức chi trả, thời gian)",
+          "vocabSlug": "allow",
+          "hasToeicPage": true
+        },
+        "associate": {
+          "word": "associate",
+          "ipa": "/əˈsoʊʃieɪt/",
+          "pos": "noun",
+          "meaning_vi": "nhân viên, cộng sự",
+          "vocabSlug": "associate",
+          "hasToeicPage": true
+        },
+        "complaint": {
+          "word": "complaint",
+          "ipa": "/kəmˈpleɪnt/",
+          "pos": "noun",
+          "meaning_vi": "lời phàn nàn",
+          "vocabSlug": "complaint",
+          "hasToeicPage": true
+        },
+        "benefit": {
+          "word": "benefit",
+          "ipa": "/ˈben.ə.fɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "phúc lợi (nhân viên), lợi ích; hưởng lợi",
+          "vocabSlug": "benefit",
+          "hasToeicPage": true
+        },
+        "conduct": {
+          "word": "conduct",
+          "ipa": "/kənˈdʌkt/",
+          "pos": "v./n.",
+          "meaning_vi": "tiến hành, tổ chức; hạnh kiểm, cách cư xử",
+          "vocabSlug": "conduct",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-KHAC-D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "M: Can I help the next _____ in line? W: Hello. I bought these bed sheets at your _____ last week, but they're not the correct size for my mattress. So, I'd like to _____ them. M: Of course. Did you bring the _____ for the purchase with you? W: Um, I lost it. Does that mean that I can't get a refund? M: Do you have the same _____ card you bought the items with? I can look up the _____ using the number. W: Yes, I have it in my wallet. Uh . . . let me just get it.",
+      "full_text": "M: Can I help the next customer in line? W: Hello. I bought these bed sheets at your store last week, but they're not the correct size for my mattress. So, I'd like to return them. M: Of course. Did you bring the receipt for the purchase with you? W: Um, I lost it. Does that mean that I can't get a refund? M: Do you have the same credit card you bought the items with? I can look up the transaction using the number. W: Yes, I have it in my wallet. Uh . . . let me just get it.",
+      "blank_answers": [
+        "customer",
+        "store",
+        "return",
+        "receipt",
+        "credit",
+        "transaction"
+      ],
+      "blank_count": 6,
+      "word_count": 102,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "customer": {
+          "word": "customer",
+          "ipa": "/ˈkʌs.tə.mɚ/",
+          "pos": "n.",
+          "meaning_vi": "khách hàng (mua sản phẩm/hàng hóa)",
+          "vocabSlug": "customer",
+          "hasToeicPage": true
+        },
+        "store": {
+          "word": "store",
+          "ipa": "/stɔːr/",
+          "pos": "v./n.",
+          "meaning_vi": "lưu trữ (dữ liệu, hàng hóa); cửa hàng",
+          "vocabSlug": "store",
+          "hasToeicPage": true
+        },
+        "return": {
+          "word": "return",
+          "ipa": "/rɪˈtɜːn/",
+          "pos": "n./v.",
+          "meaning_vi": "tỷ suất sinh lời, lợi nhuận thu về; hoàn trả",
+          "vocabSlug": "return",
+          "hasToeicPage": true
+        },
+        "receipt": {
+          "word": "receipt",
+          "ipa": "/rɪˈsiːt/",
+          "pos": "n.",
+          "meaning_vi": "biên lai, hóa đơn thanh toán; sự nhận được",
+          "vocabSlug": "receipt",
+          "hasToeicPage": true
+        },
+        "credit": {
+          "word": "credit",
+          "ipa": "/ˈkred.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "tín dụng, khoản ghi có; ghi có vào tài khoản",
+          "vocabSlug": "credit",
+          "hasToeicPage": true
+        },
+        "transaction": {
+          "word": "transaction",
+          "ipa": "/trænˈzæk.ʃən/",
+          "pos": "n.",
+          "meaning_vi": "giao dịch (ngân hàng, thương mại)",
+          "vocabSlug": "transaction",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "return",
+      "ipa": "/rɪˈtɜːn/",
+      "pos": "n./v.",
+      "meaning_vi": "tỷ suất sinh lời, lợi nhuận thu về; hoàn trả",
+      "vocabSlug": "return",
+      "hasToeicPage": true
+    },
+    {
+      "word": "expect",
+      "ipa": "/ɪkˈspekt/",
+      "pos": "v.",
+      "meaning_vi": "mong đợi, dự kiến, kỳ vọng",
+      "vocabSlug": "expect",
+      "hasToeicPage": true
+    },
+    {
+      "word": "appointment",
+      "ipa": "/əˈpɔɪnt.mənt/",
+      "pos": "n.",
+      "meaning_vi": "cuộc hẹn (khám bệnh, làm việc), sự bổ nhiệm chức vụ",
+      "vocabSlug": "appointment",
+      "hasToeicPage": true
+    },
+    {
+      "word": "minutes",
+      "ipa": "/ˈmɪn.ɪts/",
+      "pos": "n.",
+      "meaning_vi": "biên bản cuộc họp (luôn ở dạng số nhiều)",
+      "vocabSlug": "minutes",
+      "hasToeicPage": true
+    },
+    {
+      "word": "vendor",
+      "ipa": "/ˈven.dɚ/",
+      "pos": "n.",
+      "meaning_vi": "nhà cung cấp, đơn vị bán hàng",
+      "vocabSlug": "vendor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "produce",
+      "ipa": "/prəˈduːs/",
+      "pos": "v",
+      "meaning_vi": "sản xuất, tạo ra",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "customer",
+      "ipa": "/ˈkʌs.tə.mɚ/",
+      "pos": "n.",
+      "meaning_vi": "khách hàng (mua sản phẩm/hàng hóa)",
+      "vocabSlug": "customer",
+      "hasToeicPage": true
+    },
+    {
+      "word": "electronics",
+      "ipa": "/ɪˌlɛkˈtrɑnɪks/",
+      "pos": "noun",
+      "meaning_vi": "đồ điện tử",
+      "vocabSlug": "electronics",
+      "hasToeicPage": true
+    },
+    {
+      "word": "get rid of",
+      "ipa": "/ɡɛt rɪd ʌv/",
+      "pos": "idiom",
+      "meaning_vi": "loại bỏ",
+      "vocabSlug": "get-rid-of",
+      "hasToeicPage": true
+    },
+    {
+      "word": "bring",
+      "ipa": "/brɪŋ/",
+      "pos": "v",
+      "meaning_vi": "mang",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "list",
+      "ipa": "/lɪst/",
+      "pos": "n./v.",
+      "meaning_vi": "danh sách; liệt kê, niêm yết (trên thực đơn/sàn chứng khoán)",
+      "vocabSlug": "list",
+      "hasToeicPage": true
+    },
+    {
+      "word": "remove",
+      "ipa": "/riˈmuv/",
+      "pos": "v",
+      "meaning_vi": "loại bo",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "explore",
+      "ipa": "/ɪkˈsplɔːr/",
+      "pos": "v.",
+      "meaning_vi": "khảo sát, tìm hiểu, khám phá (cơ hội mới)",
+      "vocabSlug": "explore",
+      "hasToeicPage": true
+    },
+    {
+      "word": "allow",
+      "ipa": "/əˈlaʊ/",
+      "pos": "v.",
+      "meaning_vi": "cho phép, cấp cho (mức chi trả, thời gian)",
+      "vocabSlug": "allow",
+      "hasToeicPage": true
+    }
+  ]
+}

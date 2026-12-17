@@ -1,0 +1,445 @@
+{
+  "slug": "bat-dong-san-co-so",
+  "title": "Bất Động Sản, Xây Dựng & Bảo Trì",
+  "shortDesc": "Thuê văn phòng, sửa chữa tòa nhà, thi công, bãi đỗ xe và cảnh quan đô thị.",
+  "totalCorpusTracks": 85,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "thi-hien-tai-hoan-thanh",
+      "label": "Bị động hoàn thành (has been + V3)"
+    },
+    {
+      "slug": "gioi-tu",
+      "label": "Giới từ chỉ vị trí không gian"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-BAT--01",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "(A) A _____ has been situated in a plaza. (B) A group of _____ is sitting on the steps. (C) A structure is being _____ in a window. (D) A building is being constructed by a work crew.",
+      "full_text": "(A) A statue has been situated in a plaza. (B) A group of people is sitting on the steps. (C) A structure is being reflected in a window. (D) A building is being constructed by a work crew.",
+      "blank_answers": [
+        "statue",
+        "people",
+        "reflected"
+      ],
+      "blank_count": 3,
+      "word_count": 38,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "statue": {
+          "word": "statue",
+          "ipa": "/ˈstætʃu/",
+          "pos": "noun",
+          "meaning_vi": "bức tượng",
+          "vocabSlug": "statue",
+          "hasToeicPage": true
+        },
+        "people": {
+          "word": "people",
+          "ipa": "/ˈpipəl/",
+          "pos": "n",
+          "meaning_vi": "người",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-BAT--02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 20: (C)] Why aren't there any _____ in the _____ ? (A) No, I haven't _____ my _____ e-mail yet. (B) My _____ coat. (C) Because someone just _____ the _____ .",
+      "full_text": "Why aren't there any brochures in the lobby? (A) No, I haven't received my confirmation e-mail yet. (B) My winter coat. (C) Because someone just took the last one.",
+      "blank_answers": [
+        "brochures",
+        "lobby",
+        "received",
+        "confirmation",
+        "winter",
+        "took",
+        "last one"
+      ],
+      "blank_count": 7,
+      "word_count": 29,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "lobby": {
+          "word": "lobby",
+          "ipa": "/ˈlɑː.bi/",
+          "pos": "n./v.",
+          "meaning_vi": "sảnh chờ (tòa nhà, khách sạn); vận động hành lang",
+          "vocabSlug": "lobby",
+          "hasToeicPage": true
+        },
+        "confirmation": {
+          "word": "confirmation",
+          "ipa": "/ˌkɑːnfərˈmeɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự xác nhận",
+          "vocabSlug": "confirmation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-BAT--03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 14: (A)] There's a _____ clinic on Main Street, isn't there? (A) Yes, it's very _____ . (B) A _____ and toothpaste. (C) I'll have the _____ dish, thanks.",
+      "full_text": "There's a dental clinic on Main Street, isn't there? (A) Yes, it's very convenient. (B) A toothbrush and toothpaste. (C) I'll have the main dish, thanks.",
+      "blank_answers": [
+        "dental",
+        "convenient",
+        "toothbrush",
+        "main"
+      ],
+      "blank_count": 4,
+      "word_count": 26,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "convenient": {
+          "word": "convenient",
+          "ipa": "/kənˈviː.ni.ənt/",
+          "pos": "adj.",
+          "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+          "vocabSlug": "convenient",
+          "hasToeicPage": true
+        },
+        "main": {
+          "word": "main",
+          "ipa": "/meɪn/",
+          "pos": "adjective",
+          "meaning_vi": "chính, chủ yếu",
+          "vocabSlug": "main",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-BAT--D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 83: (B), Câu 84: (D), Câu 85: (D)] Hi, Mr. Flores. This is Susana, the _____ of the _____ crew working on your _____ project. I'm calling because we've _____ into an _____ with the front window _____ . Your house was built a long time ago and has _____ over the years. Unfortunately, this has _____ some frame _____ issues. We will not be able to _____ the new _____ window you requested for the front room without more _____ work than the _____ will cover. Our work is done for today, but we'll need to know how to _____ by tomorrow. I'll be _____ for the next couple of hours.",
+      "full_text": "Hi, Mr. Flores. This is Susana, the supervisor of the construction crew working on your renovation project. I'm calling because we've run into an issue with the front window replacements. Your house was built a long time ago and has settled over the years. Unfortunately, this has caused some frame alignment issues. We will not be able to install the new bay window you requested for the front room without more extensive work than the budget will cover. Our work is done for today, but we'll need to know how to proceed by tomorrow. I'll be available for the next couple of hours.",
+      "blank_answers": [
+        "supervisor",
+        "construction",
+        "renovation",
+        "run",
+        "issue",
+        "replacements",
+        "settled",
+        "caused",
+        "alignment",
+        "install",
+        "bay",
+        "extensive",
+        "budget",
+        "proceed",
+        "available"
+      ],
+      "blank_count": 15,
+      "word_count": 103,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "supervisor": {
+          "word": "supervisor",
+          "ipa": "/ˈsuː.pɚ.vaɪ.zɚ/",
+          "pos": "n.",
+          "meaning_vi": "người giám sát, quản đốc",
+          "vocabSlug": "supervisor",
+          "hasToeicPage": true
+        },
+        "construction": {
+          "word": "construction",
+          "ipa": "/kənˈstrʌkʃən/",
+          "pos": "noun",
+          "meaning_vi": "việc xây dựng",
+          "vocabSlug": "construction",
+          "hasToeicPage": true
+        },
+        "renovation": {
+          "word": "renovation",
+          "ipa": "/ˌrenəˈveɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự cải tạo, sửa chữa",
+          "vocabSlug": "renovation",
+          "hasToeicPage": true
+        },
+        "run": {
+          "word": "run",
+          "ipa": "/rʌn/",
+          "pos": "v./n.",
+          "meaning_vi": "vận hành, quản lý, chạy (máy móc/chương trình)",
+          "vocabSlug": "run",
+          "hasToeicPage": true
+        },
+        "issue": {
+          "word": "issue",
+          "ipa": "/ˈɪʃ.uː/",
+          "pos": "n./v.",
+          "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+          "vocabSlug": "issue",
+          "hasToeicPage": true
+        },
+        "install": {
+          "word": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "pos": "v.",
+          "meaning_vi": "cài đặt (phần mềm), lắp đặt (thiết bị)",
+          "vocabSlug": "install",
+          "hasToeicPage": true
+        },
+        "extensive": {
+          "word": "extensive",
+          "ipa": "/ɪkˈstɛnsɪv/",
+          "pos": "adjective",
+          "meaning_vi": "rộng rãi, bao quát, quy mô lớn",
+          "vocabSlug": "extensive",
+          "hasToeicPage": true
+        },
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "proceed": {
+          "word": "proceed",
+          "ipa": "/prəˈsid/",
+          "pos": "verb",
+          "meaning_vi": "tiến hành",
+          "vocabSlug": "proceed",
+          "hasToeicPage": true
+        },
+        "available": {
+          "word": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adjective",
+          "meaning_vi": "có sẵn",
+          "vocabSlug": "available",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-BAT--D-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 47: (A), Câu 48: (D), Câu 49: (C)] M: Zaina! What a _____ ! I haven't seen you since we took that class for _____ together last year. How are you? W: Great, thanks. I was just in the _____ and thought I'd _____ for a cookie or a piece of cake. You have so many _____ baked goods here. M: Thank you! It's been a good year for _____ . I'm even considering _____ a _____ . W: Really? Well, I noticed that Sunnyvale Restaurant _____ , and the building's up for _____ . It's very close to the local university. You'd probably get a lot of _____ customers.",
+      "full_text": "M: Zaina! What a surprise! I haven't seen you since we took that class for business owners together last year. How are you? W: Great, thanks. I was just in the neighborhood and thought I'd stop in for a cookie or a piece of cake. You have so many delicious baked goods here. M: Thank you! It's been a good year for business. I'm even considering opening a second location. W: Really? Well, I noticed that Sunnyvale Restaurant went out of business, and the building's up for lease. It's very close to the local university. You'd probably get a lot of walk-in customers.",
+      "blank_answers": [
+        "surprise",
+        "business owners",
+        "neighborhood",
+        "stop in",
+        "delicious",
+        "business",
+        "opening",
+        "second location",
+        "went out of business",
+        "lease",
+        "walk-in"
+      ],
+      "blank_count": 11,
+      "word_count": 103,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "neighborhood": {
+          "word": "neighborhood",
+          "ipa": "/ˈneɪ.bɚ.hʊd/",
+          "pos": "n.",
+          "meaning_vi": "khu phố, vùng lân cận",
+          "vocabSlug": "neighborhood",
+          "hasToeicPage": true
+        },
+        "opening": {
+          "word": "opening",
+          "ipa": "/ˈoʊpənɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "vị trí trống, việc làm trống",
+          "vocabSlug": "opening",
+          "hasToeicPage": true
+        },
+        "lease": {
+          "word": "lease",
+          "ipa": "/liːs/",
+          "pos": "n./v.",
+          "meaning_vi": "hợp đồng thuê (bất động sản, thiết bị dài hạn); cho thuê/thuê",
+          "vocabSlug": "lease",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-BAT--D-03",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 95: (A), Câu 96: (C), Câu 97: (D)] In local news, the downtown Reston _____ is completed. The most _____ of the building is its beautiful _____ , located in the lobby. Reston's _____ office has _____ the _____ list for the building. And we _____ the _____ of Barnum Financial Services about its new offices. He said he and his team are _____ to move in in January. A _____ of the full _____ is available on our Web site.",
+      "full_text": "In local news, the downtown Reston Office Tower is completed. The most extraordinary feature of the building is its beautiful garden, located in the lobby. Reston's management office has confirmed the tenant list for the building. And we interviewed the CEO of Barnum Financial Services about its new offices. He said he and his team are excited to move in in January. A recording of the full interview with the CEO is available on our Web site.",
+      "blank_answers": [
+        "Office Tower",
+        "extraordinary feature",
+        "garden",
+        "management",
+        "confirmed",
+        "tenant",
+        "interviewed",
+        "CEO",
+        "excited",
+        "recording",
+        "interview with the CEO"
+      ],
+      "blank_count": 11,
+      "word_count": 77,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "management": {
+          "word": "management",
+          "ipa": "/ˈmænɪdʒmənt/",
+          "pos": "noun",
+          "meaning_vi": "ban quản lý",
+          "vocabSlug": "management",
+          "hasToeicPage": true
+        },
+        "tenant": {
+          "word": "tenant",
+          "ipa": "/ˈten.ənt/",
+          "pos": "n.",
+          "meaning_vi": "người thuê, công ty thuê mặt bằng",
+          "vocabSlug": "tenant",
+          "hasToeicPage": true
+        },
+        "excited": {
+          "word": "excited",
+          "ipa": "/ɪkˈsaɪtɪd/",
+          "pos": "adj",
+          "meaning_vi": "hào hứng",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "statue",
+      "ipa": "/ˈstætʃu/",
+      "pos": "noun",
+      "meaning_vi": "bức tượng",
+      "vocabSlug": "statue",
+      "hasToeicPage": true
+    },
+    {
+      "word": "people",
+      "ipa": "/ˈpipəl/",
+      "pos": "n",
+      "meaning_vi": "người",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "lobby",
+      "ipa": "/ˈlɑː.bi/",
+      "pos": "n./v.",
+      "meaning_vi": "sảnh chờ (tòa nhà, khách sạn); vận động hành lang",
+      "vocabSlug": "lobby",
+      "hasToeicPage": true
+    },
+    {
+      "word": "confirmation",
+      "ipa": "/ˌkɑːnfərˈmeɪʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự xác nhận",
+      "vocabSlug": "confirmation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "convenient",
+      "ipa": "/kənˈviː.ni.ənt/",
+      "pos": "adj.",
+      "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+      "vocabSlug": "convenient",
+      "hasToeicPage": true
+    },
+    {
+      "word": "main",
+      "ipa": "/meɪn/",
+      "pos": "adjective",
+      "meaning_vi": "chính, chủ yếu",
+      "vocabSlug": "main",
+      "hasToeicPage": true
+    },
+    {
+      "word": "supervisor",
+      "ipa": "/ˈsuː.pɚ.vaɪ.zɚ/",
+      "pos": "n.",
+      "meaning_vi": "người giám sát, quản đốc",
+      "vocabSlug": "supervisor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "construction",
+      "ipa": "/kənˈstrʌkʃən/",
+      "pos": "noun",
+      "meaning_vi": "việc xây dựng",
+      "vocabSlug": "construction",
+      "hasToeicPage": true
+    },
+    {
+      "word": "renovation",
+      "ipa": "/ˌrenəˈveɪʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự cải tạo, sửa chữa",
+      "vocabSlug": "renovation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "pos": "v./n.",
+      "meaning_vi": "vận hành, quản lý, chạy (máy móc/chương trình)",
+      "vocabSlug": "run",
+      "hasToeicPage": true
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "n./v.",
+      "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+      "vocabSlug": "issue",
+      "hasToeicPage": true
+    },
+    {
+      "word": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "pos": "v.",
+      "meaning_vi": "cài đặt (phần mềm), lắp đặt (thiết bị)",
+      "vocabSlug": "install",
+      "hasToeicPage": true
+    },
+    {
+      "word": "extensive",
+      "ipa": "/ɪkˈstɛnsɪv/",
+      "pos": "adjective",
+      "meaning_vi": "rộng rãi, bao quát, quy mô lớn",
+      "vocabSlug": "extensive",
+      "hasToeicPage": true
+    },
+    {
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+      "vocabSlug": "budget",
+      "hasToeicPage": true
+    }
+  ]
+}

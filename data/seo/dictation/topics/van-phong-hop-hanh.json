@@ -1,0 +1,512 @@
+{
+  "slug": "van-phong-hop-hanh",
+  "title": "Văn Phòng & Họp Hành",
+  "shortDesc": "Hội thoại phòng họp, báo cáo tiến độ, lịch trình dự án và điều phối công việc nội bộ.",
+  "totalCorpusTracks": 715,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "thi-hien-tai-hoan-thanh",
+      "label": "Thì Hiện tại Hoàn thành (báo cáo tiến độ)"
+    },
+    {
+      "slug": "dong-tu-khuyet-thieu",
+      "label": "Động từ khuyết thiếu (đề xuất & yêu cầu)"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-VAN--01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 29: (C)] You're taking the _____ in the _____ , aren't you? (A) The new _____ of the _____ department. (B) No, I take my _____ . (C) Well, it _____ on my _____ .",
+      "full_text": "You're taking the training in the afternoon, aren't you? (A) The new head of the accounting department. (B) No, I take my coffee black. (C) Well, it depends on my schedule.",
+      "blank_answers": [
+        "training",
+        "afternoon",
+        "head",
+        "accounting",
+        "coffee black",
+        "depends",
+        "schedule"
+      ],
+      "blank_count": 7,
+      "word_count": 31,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "training": {
+          "word": "training",
+          "ipa": "/ˈtreɪ.nɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "sự đào tạo, huấn luyện",
+          "vocabSlug": "training",
+          "hasToeicPage": true
+        },
+        "accounting": {
+          "word": "accounting",
+          "ipa": "/əˈkaʊn.t̬ɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "ngành kế toán, công tác kế toán",
+          "vocabSlug": "accounting",
+          "hasToeicPage": true
+        },
+        "schedule": {
+          "word": "schedule",
+          "ipa": "/ˈskedʒ.uːl/",
+          "pos": "n./v.",
+          "meaning_vi": "lịch trình, thời gian biểu; lên lịch, sắp xếp thời gian",
+          "vocabSlug": "schedule",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-VAN--02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Did you ever e-mail our _____ about the _____? (A) I'm going to deal with that. (B) The CEO missed the _____. (C) Every box should be mailed now.",
+      "full_text": "Did you ever e-mail our manager about the budget? (A) I'm going to deal with that. (B) The CEO missed the luncheon. (C) Every box should be mailed now.",
+      "blank_answers": [
+        "manager",
+        "budget",
+        "luncheon"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "manager": {
+          "word": "manager",
+          "ipa": "/ˈmænɪdʒər/",
+          "pos": "noun",
+          "meaning_vi": "quản lý",
+          "vocabSlug": "manager",
+          "hasToeicPage": true
+        },
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "luncheon": {
+          "word": "luncheon",
+          "ipa": "/ˈlʌntʃən/",
+          "pos": "noun",
+          "meaning_vi": "bữa tiệc trưa",
+          "vocabSlug": "luncheon",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-VAN--03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "When was an _____ last conducted at your establishment? (A) Just over a _____ ago, I believe. (B) The inspector left the _____. (C) I looked at it closely.",
+      "full_text": "When was an inspection last conducted at your establishment? (A) Just over a month ago, I believe. (B) The inspector left the message. (C) I looked at it closely.",
+      "blank_answers": [
+        "inspection",
+        "month",
+        "message"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "inspection": {
+          "word": "inspection",
+          "ipa": "/ɪnˈspekʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự kiểm tra, thanh tra",
+          "vocabSlug": "inspection",
+          "hasToeicPage": true
+        },
+        "message": {
+          "word": "message",
+          "ipa": "/ˈmɛsɪʤ/",
+          "pos": "noun",
+          "meaning_vi": "tin nhắn, lời nhắn",
+          "vocabSlug": "message",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-VAN--D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 89: (B), Câu 90: (C), Câu 91: (A)] Hello. You've reached Ji-Soo Yoon at the _____ center of the Pine Valley Nature Preserve. I am _____ out of the office. Please be _____ that visitor _____ to the park will be _____ during the month of March while our _____ are undergoing _____ . If you are calling for information about helping to _____ our hiking _____ , please refer to the _____ page on our Web site. We _____ the _____ of motivated individuals. For all other _____ , please leave a message after the _____ .",
+      "full_text": "Hello. You've reached Ji-Soo Yoon at the visitor center of the Pine Valley Nature Preserve. I am currently out of the office. Please be aware that visitor access to the park will be limited during the month of March while our facilities are undergoing renovations. If you are calling for information about helping to maintain our hiking trails, please refer to the volunteer page on our Web site. We welcome the assistance of motivated individuals. For all other inquiries, please leave a message after the tone.",
+      "blank_answers": [
+        "visitor",
+        "currently",
+        "aware",
+        "access",
+        "limited",
+        "facilities",
+        "renovations",
+        "maintain",
+        "trails",
+        "volunteer",
+        "welcome",
+        "assistance",
+        "inquiries",
+        "tone"
+      ],
+      "blank_count": 14,
+      "word_count": 86,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "currently": {
+          "word": "currently",
+          "ipa": "/ˈkɜː.ənt.li/",
+          "pos": "adv.",
+          "meaning_vi": "hiện tại, hiện nay",
+          "vocabSlug": "currently",
+          "hasToeicPage": true
+        },
+        "aware": {
+          "word": "aware",
+          "ipa": "/əˈwer/",
+          "pos": "adj.",
+          "meaning_vi": "nhận thức được, có ý thức về (đi với of)",
+          "vocabSlug": "aware",
+          "hasToeicPage": true
+        },
+        "access": {
+          "word": "access",
+          "ipa": "/ˈæk.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quyền truy cập, lối vào; truy cập",
+          "vocabSlug": "access",
+          "hasToeicPage": true
+        },
+        "limited": {
+          "word": "limited",
+          "ipa": "/ˈlɪmɪtɪd/",
+          "pos": "adj",
+          "meaning_vi": "hạn chế",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "maintain": {
+          "word": "maintain",
+          "ipa": "/meɪnˈteɪn/",
+          "pos": "v.",
+          "meaning_vi": "duy trì, giữ gìn, bảo dưỡng",
+          "vocabSlug": "maintain",
+          "hasToeicPage": true
+        },
+        "volunteer": {
+          "word": "volunteer",
+          "ipa": "/ˌvɑː.lənˈtɪr/",
+          "pos": "n./v.",
+          "meaning_vi": "tình nguyện viên (thử nghiệm lâm sàng, sự kiện); xung phong tình nguyện",
+          "vocabSlug": "volunteer",
+          "hasToeicPage": true
+        },
+        "assistance": {
+          "word": "assistance",
+          "ipa": "/əˈsɪstəns/",
+          "pos": "noun",
+          "meaning_vi": "sự hỗ trợ, giúp đỡ",
+          "vocabSlug": "assistance",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-VAN--D-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 41: (B), Câu 42: (B), Câu 43: (D)] W: Marcel, I don't know if you _____ the _____ report. Unfortunately, our sales are _____ to _____ . M: Yes, _____ is at an _____ high. More and more companies are selling clothing and _____ for _____ recreation. W: We need _____ ways to make our _____ stand out. M: Well, we could probably _____ from having more _____ input from _____ who use our gear. I was thinking maybe we could _____ a professional rock climber to _____ with our designers. W: That's an _____ idea. Is there anyone you have in _____ ? M: I'll _____ you a list this afternoon.",
+      "full_text": "W: Marcel, I don't know if you reviewed the latest report. Unfortunately, our sales are continuing to drop. M: Yes, competition is at an all-time high. More and more companies are selling clothing and gear for outdoor recreation. W: We need better ways to make our brand stand out. M: Well, we could probably benefit from having more direct input from athletes who use our gear. I was thinking maybe we could hire a professional rock climber to consult with our designers. W: That's an interesting idea. Is there anyone you have in mind? M: I'll e-mail you a list this afternoon.",
+      "blank_answers": [
+        "reviewed",
+        "latest",
+        "continuing",
+        "drop",
+        "competition",
+        "all-time",
+        "gear",
+        "outdoor",
+        "better",
+        "brand",
+        "benefit",
+        "direct",
+        "athletes",
+        "hire",
+        "consult",
+        "interesting",
+        "mind",
+        "e-mail"
+      ],
+      "blank_count": 18,
+      "word_count": 102,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "latest": {
+          "word": "latest",
+          "ipa": "/ˈleɪ.tɪst/",
+          "pos": "adjective",
+          "meaning_vi": "mới nhất",
+          "vocabSlug": "latest",
+          "hasToeicPage": true
+        },
+        "competition": {
+          "word": "competition",
+          "ipa": "/ˌkɑːm.pəˈtɪʃ.ən/",
+          "pos": "n.",
+          "meaning_vi": "sự cạnh tranh, đối thủ cạnh tranh",
+          "vocabSlug": "competition",
+          "hasToeicPage": true
+        },
+        "gear": {
+          "word": "gear",
+          "ipa": "/ɡɪr/",
+          "pos": "noun",
+          "meaning_vi": "đồ dùng, trang thiết bị",
+          "vocabSlug": "gear",
+          "hasToeicPage": true
+        },
+        "brand": {
+          "word": "brand",
+          "ipa": "/brænd/",
+          "pos": "n./v.",
+          "meaning_vi": "thương hiệu, nhãn hiệu; xây dựng thương hiệu",
+          "vocabSlug": "brand",
+          "hasToeicPage": true
+        },
+        "benefit": {
+          "word": "benefit",
+          "ipa": "/ˈben.ə.fɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "phúc lợi (nhân viên), lợi ích; hưởng lợi",
+          "vocabSlug": "benefit",
+          "hasToeicPage": true
+        },
+        "direct": {
+          "word": "direct",
+          "ipa": "/dəˈrɛkt/",
+          "pos": "verb",
+          "meaning_vi": "hướng đến, gửi đến",
+          "vocabSlug": "direct",
+          "hasToeicPage": true
+        },
+        "hire": {
+          "word": "hire",
+          "ipa": "/haɪr/",
+          "pos": "v./n.",
+          "meaning_vi": "thuê, tuyển dụng; nhân viên mới",
+          "vocabSlug": "hire",
+          "hasToeicPage": true
+        },
+        "consult": {
+          "word": "consult",
+          "ipa": "/kənˈsʌlt/",
+          "pos": "v.",
+          "meaning_vi": "tham khảo ý kiến, hỏi tư vấn (bác sĩ, dược sĩ, tài liệu)",
+          "vocabSlug": "consult",
+          "hasToeicPage": true
+        },
+        "interesting": {
+          "word": "interesting",
+          "ipa": "/ˈɪntrəstɪŋ/",
+          "pos": "adj",
+          "meaning_vi": "thú vi, hap dẫn",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-VAN--D-03",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 86: (A), Câu 87: (B), Câu 88: (C)] I'm calling about the work my _____ team's doing to _____ your company _____ . I've just _____ two _____ for you to _____ . The first is a _____ design with _____ colors and _____ . The second image _____ the _____ of your _____ and its logo. It's less _____ , but it doesn't _____ much from the _____ , which you may prefer. Take your time to think about which one you'd like to choose. I'll be on _____ all next week, but if you call the office, my _____ will set up a meeting for when I get back.",
+      "full_text": "I'm calling about the work my design team's doing to update your company logo. I've just e-mailed two versions for you to review. The first is a modern design with bold colors and simple lettering. The second image reflects the history of your brand and its logo. It's less trendy, but it doesn't depart much from the original, which you may prefer. Take your time to think about which one you'd like to choose. I'll be on vacation all next week, but if you call the office, my assistant will set up a meeting for when I get back.",
+      "blank_answers": [
+        "design",
+        "update",
+        "logo",
+        "e-mailed",
+        "versions",
+        "review",
+        "modern",
+        "bold",
+        "simple lettering",
+        "reflects",
+        "history",
+        "brand",
+        "trendy",
+        "depart",
+        "original",
+        "vacation",
+        "assistant"
+      ],
+      "blank_count": 17,
+      "word_count": 99,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "review": {
+          "word": "review",
+          "ipa": "/rɪˈvjuː/",
+          "pos": "n./v.",
+          "meaning_vi": "bài phê bình/đánh giá (phim, sách, sản phẩm); xem xét lại",
+          "vocabSlug": "review",
+          "hasToeicPage": true
+        },
+        "modern": {
+          "word": "modern",
+          "ipa": "/ˈmɑːdərn/",
+          "pos": "adj",
+          "meaning_vi": "hiện dai",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "brand": {
+          "word": "brand",
+          "ipa": "/brænd/",
+          "pos": "n./v.",
+          "meaning_vi": "thương hiệu, nhãn hiệu; xây dựng thương hiệu",
+          "vocabSlug": "brand",
+          "hasToeicPage": true
+        },
+        "depart": {
+          "word": "depart",
+          "ipa": "/dɪˈpɑːrt/",
+          "pos": "v.",
+          "meaning_vi": "khởi hành, xuất phát",
+          "vocabSlug": "depart",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "vocabSlug": "training",
+      "hasToeicPage": true
+    },
+    {
+      "word": "accounting",
+      "ipa": "/əˈkaʊn.t̬ɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "ngành kế toán, công tác kế toán",
+      "vocabSlug": "accounting",
+      "hasToeicPage": true
+    },
+    {
+      "word": "schedule",
+      "ipa": "/ˈskedʒ.uːl/",
+      "pos": "n./v.",
+      "meaning_vi": "lịch trình, thời gian biểu; lên lịch, sắp xếp thời gian",
+      "vocabSlug": "schedule",
+      "hasToeicPage": true
+    },
+    {
+      "word": "manager",
+      "ipa": "/ˈmænɪdʒər/",
+      "pos": "noun",
+      "meaning_vi": "quản lý",
+      "vocabSlug": "manager",
+      "hasToeicPage": true
+    },
+    {
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+      "vocabSlug": "budget",
+      "hasToeicPage": true
+    },
+    {
+      "word": "luncheon",
+      "ipa": "/ˈlʌntʃən/",
+      "pos": "noun",
+      "meaning_vi": "bữa tiệc trưa",
+      "vocabSlug": "luncheon",
+      "hasToeicPage": true
+    },
+    {
+      "word": "inspection",
+      "ipa": "/ɪnˈspekʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự kiểm tra, thanh tra",
+      "vocabSlug": "inspection",
+      "hasToeicPage": true
+    },
+    {
+      "word": "message",
+      "ipa": "/ˈmɛsɪʤ/",
+      "pos": "noun",
+      "meaning_vi": "tin nhắn, lời nhắn",
+      "vocabSlug": "message",
+      "hasToeicPage": true
+    },
+    {
+      "word": "currently",
+      "ipa": "/ˈkɜː.ənt.li/",
+      "pos": "adv.",
+      "meaning_vi": "hiện tại, hiện nay",
+      "vocabSlug": "currently",
+      "hasToeicPage": true
+    },
+    {
+      "word": "aware",
+      "ipa": "/əˈwer/",
+      "pos": "adj.",
+      "meaning_vi": "nhận thức được, có ý thức về (đi với of)",
+      "vocabSlug": "aware",
+      "hasToeicPage": true
+    },
+    {
+      "word": "access",
+      "ipa": "/ˈæk.ses/",
+      "pos": "n./v.",
+      "meaning_vi": "quyền truy cập, lối vào; truy cập",
+      "vocabSlug": "access",
+      "hasToeicPage": true
+    },
+    {
+      "word": "limited",
+      "ipa": "/ˈlɪmɪtɪd/",
+      "pos": "adj",
+      "meaning_vi": "hạn chế",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "maintain",
+      "ipa": "/meɪnˈteɪn/",
+      "pos": "v.",
+      "meaning_vi": "duy trì, giữ gìn, bảo dưỡng",
+      "vocabSlug": "maintain",
+      "hasToeicPage": true
+    },
+    {
+      "word": "volunteer",
+      "ipa": "/ˌvɑː.lənˈtɪr/",
+      "pos": "n./v.",
+      "meaning_vi": "tình nguyện viên (thử nghiệm lâm sàng, sự kiện); xung phong tình nguyện",
+      "vocabSlug": "volunteer",
+      "hasToeicPage": true
+    }
+  ]
+}

@@ -1,0 +1,391 @@
+{
+  "slug": "su-kien-hoi-thao",
+  "title": "Sự Kiện, Hội Thảo & Truyền Thông",
+  "shortDesc": "Tổ chức hội nghị, triển lãm, phát thanh truyền hình, tạp chí và diễn giả khách mời.",
+  "totalCorpusTracks": 73,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "menh-de-quan-he",
+      "label": "Mệnh đề quan hệ (giới thiệu diễn giả)"
+    },
+    {
+      "slug": "lien-tu",
+      "label": "Liên từ nối ý trong bài diễn văn"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-SU-K-01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 18: (B)] Why haven't the _____ been _____ yet? (A) It's on the _____ shelf. (B) Because some _____ were _____ . (C) Some guests haven't received an _____ .",
+      "full_text": "Why haven't the renovations been completed yet? (A) It's on the top shelf. (B) Because some materials were delayed. (C) Some guests haven't received an invitation.",
+      "blank_answers": [
+        "renovations",
+        "completed",
+        "top",
+        "materials",
+        "delayed",
+        "invitation"
+      ],
+      "blank_count": 6,
+      "word_count": 26,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "invitation": {
+          "word": "invitation",
+          "ipa": "/ˌɪnvɪˈteɪʃən/",
+          "pos": "noun",
+          "meaning_vi": "lời mời",
+          "vocabSlug": "invitation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SU-K-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Hasn't the _____ fixed our network yet? (A) We met him at the _____ event. (B) No, he's still _____ on it. (C) I'm glad we solved it together.",
+      "full_text": "Hasn't the technician fixed our network yet? (A) We met him at the networking event. (B) No, he's still working on it. (C) I'm glad we solved it together.",
+      "blank_answers": [
+        "technician",
+        "networking",
+        "working"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "technician": {
+          "word": "technician",
+          "ipa": "/tekˈnɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "kỹ thuật viên",
+          "vocabSlug": "technician",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SU-K-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 16: (B)] Would you be _____ to write the _____ for the _____ ? (A) That was a _____ . (B) OK, I'd be _____ . (C) He doesn't have _____ .",
+      "full_text": "Would you be able to write the introduction for the workshop? (A) That was a great book. (B) OK, I'd be happy to. (C) He doesn't have any more.",
+      "blank_answers": [
+        "able",
+        "introduction",
+        "workshop",
+        "great book",
+        "happy to",
+        "any more"
+      ],
+      "blank_count": 6,
+      "word_count": 29,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "introduction": {
+          "word": "introduction",
+          "ipa": "/ˌɪntrəˈdʌkʃən/",
+          "pos": "noun",
+          "meaning_vi": "lời giới thiệu",
+          "vocabSlug": "introduction",
+          "hasToeicPage": true
+        },
+        "workshop": {
+          "word": "workshop",
+          "ipa": "/ˈwɜrkˌʃɑp/",
+          "pos": "noun",
+          "meaning_vi": "hội thảo",
+          "vocabSlug": "workshop",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SU-K-D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 98: (C), Câu 99: (A), Câu 100: (D)] Hello, everyone! We're _____ to announce that the February _____ education _____ here at the community center were very _____ . Thank you for working so hard to make sure they _____ smoothly. Every workshop was _____ full. In fact, we had to _____ a waiting list for the Monday night workshop. Beginning in March, we'll _____ that same workshop on Fridays. Now, many _____ complained about the _____ of _____ machines in the building. Bianca will be _____ vending services next week to ask about _____ .",
+      "full_text": "Hello, everyone! We're happy to announce that the February continuing education workshops here at the community center were very successful. Thank you for working so hard to make sure they ran smoothly. Every workshop was completely full. In fact, we had to create a waiting list for the Monday night workshop. Beginning in March, we'll offer that same workshop on Fridays. Now, many participants complained about the lack of vending machines in the building. Bianca will be contacting vending services next week to ask about pricing.",
+      "blank_answers": [
+        "happy",
+        "continuing",
+        "workshops",
+        "successful",
+        "ran",
+        "completely",
+        "create",
+        "offer",
+        "participants",
+        "lack",
+        "vending",
+        "contacting",
+        "pricing"
+      ],
+      "blank_count": 13,
+      "word_count": 86,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "completely": {
+          "word": "completely",
+          "ipa": "/kəmˈpliːtli/",
+          "pos": "adverb",
+          "meaning_vi": "hoàn toàn",
+          "vocabSlug": "completely",
+          "hasToeicPage": true
+        },
+        "create": {
+          "word": "create",
+          "ipa": "/kriˈeɪt/",
+          "pos": "verb",
+          "meaning_vi": "tạo ra",
+          "vocabSlug": "create",
+          "hasToeicPage": true
+        },
+        "offer": {
+          "word": "offer",
+          "ipa": "/ˈɑː.fɚ/",
+          "pos": "v./n.",
+          "meaning_vi": "đề nghị, cung cấp; lời đề nghị, ưu đãi",
+          "vocabSlug": "offer",
+          "hasToeicPage": true
+        },
+        "pricing": {
+          "word": "pricing",
+          "ipa": "/ˈpraɪsɪŋ/",
+          "pos": "noun",
+          "meaning_vi": "sự định giá, chính sách giá",
+          "vocabSlug": "pricing",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SU-K-D-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 83: (B), Câu 84: (D), Câu 85: (A)] I called this meeting today because I wanted to talk about _____ to how our company _____ new employees. It came to my _____ that some people were _____ when reading about these new _____ policies in the latest company _____ . I posted a _____ in the meeting invitation to this information, and I asked you to bring your _____ so that you can follow along on your own _____ . After we _____ the policies, you can see Sumit in the back of the room if you'd like a _____ copy. He has several of them.",
+      "full_text": "I called this meeting today because I wanted to talk about changes to how our company hires new employees. It came to my attention that some people were confused when reading about these new hiring policies in the latest company newsletter. I posted a link in the meeting invitation to this information, and I asked you to bring your laptops so that you can follow along on your own screen. After we review the policies, you can see Sumit in the back of the room if you'd like a printed copy. He has several of them.",
+      "blank_answers": [
+        "changes",
+        "hires",
+        "attention",
+        "confused",
+        "hiring",
+        "newsletter",
+        "link",
+        "laptops",
+        "screen",
+        "review",
+        "printed"
+      ],
+      "blank_count": 11,
+      "word_count": 96,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "confused": {
+          "word": "confused",
+          "ipa": "/kənˈfjuːzd/",
+          "pos": "adjective",
+          "meaning_vi": "bối rối",
+          "vocabSlug": "confused",
+          "hasToeicPage": true
+        },
+        "link": {
+          "word": "link",
+          "ipa": "/lɪŋk/",
+          "pos": "n./v.",
+          "meaning_vi": "đường dẫn (website), mối liên hệ; kết nối",
+          "vocabSlug": "link",
+          "hasToeicPage": true
+        },
+        "review": {
+          "word": "review",
+          "ipa": "/rɪˈvjuː/",
+          "pos": "n./v.",
+          "meaning_vi": "bài phê bình/đánh giá (phim, sách, sản phẩm); xem xét lại",
+          "vocabSlug": "review",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SU-K-D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 47: (D), Câu 48: (C), Câu 49: (B)] W: Thanks for coming in, Marcos. I just got the _____ from the _____ we hired. They have some ideas about how we can _____ of our _____ . M: I hope so. What does our _____ want? W: Well, they think it's time we _____ our _____ with new _____ or colors. M: You know, it takes a lot of _____ to _____ and _____ new styles. W: Yes. But, if we don't do it, another company will. M: You're right. I'll ask Junko to _____ with some new _____ for us to _____ .",
+      "full_text": "W: Thanks for coming in, Marcos. I just got the results from the consulting firm we hired. They have some ideas about how we can increase sales of our denim blue jeans. M: I hope so. What does our target audience want? W: Well, they think it's time we updated our brand with new styles or colors. M: You know, it takes a lot of effort to develop and launch new styles. W: Yes. But, if we don't do it, another company will. M: You're right. I'll ask Junko to come up with some new designs for us to consider.",
+      "blank_answers": [
+        "results",
+        "consulting firm",
+        "increase sales",
+        "denim blue jeans",
+        "target audience",
+        "updated",
+        "brand",
+        "styles",
+        "effort",
+        "develop",
+        "launch",
+        "come up",
+        "designs",
+        "consider"
+      ],
+      "blank_count": 14,
+      "word_count": 100,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "brand": {
+          "word": "brand",
+          "ipa": "/brænd/",
+          "pos": "n./v.",
+          "meaning_vi": "thương hiệu, nhãn hiệu; xây dựng thương hiệu",
+          "vocabSlug": "brand",
+          "hasToeicPage": true
+        },
+        "develop": {
+          "word": "develop",
+          "ipa": "/dɪˈvel.əp/",
+          "pos": "v.",
+          "meaning_vi": "phát triển, xây dựng (kế hoạch, sản phẩm)",
+          "vocabSlug": "develop",
+          "hasToeicPage": true
+        },
+        "launch": {
+          "word": "launch",
+          "ipa": "/lɔntʃ/",
+          "pos": "verb",
+          "meaning_vi": "ra mắt, tung ra",
+          "vocabSlug": "launch",
+          "hasToeicPage": true
+        },
+        "consider": {
+          "word": "consider",
+          "ipa": "/kənˈsɪd.ɚ/",
+          "pos": "v.",
+          "meaning_vi": "cân nhắc, xem xét, coi như",
+          "vocabSlug": "consider",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "pos": "noun",
+      "meaning_vi": "lời mời",
+      "vocabSlug": "invitation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "technician",
+      "ipa": "/tekˈnɪʃn/",
+      "pos": "noun",
+      "meaning_vi": "kỹ thuật viên",
+      "vocabSlug": "technician",
+      "hasToeicPage": true
+    },
+    {
+      "word": "introduction",
+      "ipa": "/ˌɪntrəˈdʌkʃən/",
+      "pos": "noun",
+      "meaning_vi": "lời giới thiệu",
+      "vocabSlug": "introduction",
+      "hasToeicPage": true
+    },
+    {
+      "word": "workshop",
+      "ipa": "/ˈwɜrkˌʃɑp/",
+      "pos": "noun",
+      "meaning_vi": "hội thảo",
+      "vocabSlug": "workshop",
+      "hasToeicPage": true
+    },
+    {
+      "word": "completely",
+      "ipa": "/kəmˈpliːtli/",
+      "pos": "adverb",
+      "meaning_vi": "hoàn toàn",
+      "vocabSlug": "completely",
+      "hasToeicPage": true
+    },
+    {
+      "word": "create",
+      "ipa": "/kriˈeɪt/",
+      "pos": "verb",
+      "meaning_vi": "tạo ra",
+      "vocabSlug": "create",
+      "hasToeicPage": true
+    },
+    {
+      "word": "offer",
+      "ipa": "/ˈɑː.fɚ/",
+      "pos": "v./n.",
+      "meaning_vi": "đề nghị, cung cấp; lời đề nghị, ưu đãi",
+      "vocabSlug": "offer",
+      "hasToeicPage": true
+    },
+    {
+      "word": "pricing",
+      "ipa": "/ˈpraɪsɪŋ/",
+      "pos": "noun",
+      "meaning_vi": "sự định giá, chính sách giá",
+      "vocabSlug": "pricing",
+      "hasToeicPage": true
+    },
+    {
+      "word": "confused",
+      "ipa": "/kənˈfjuːzd/",
+      "pos": "adjective",
+      "meaning_vi": "bối rối",
+      "vocabSlug": "confused",
+      "hasToeicPage": true
+    },
+    {
+      "word": "link",
+      "ipa": "/lɪŋk/",
+      "pos": "n./v.",
+      "meaning_vi": "đường dẫn (website), mối liên hệ; kết nối",
+      "vocabSlug": "link",
+      "hasToeicPage": true
+    },
+    {
+      "word": "review",
+      "ipa": "/rɪˈvjuː/",
+      "pos": "n./v.",
+      "meaning_vi": "bài phê bình/đánh giá (phim, sách, sản phẩm); xem xét lại",
+      "vocabSlug": "review",
+      "hasToeicPage": true
+    },
+    {
+      "word": "brand",
+      "ipa": "/brænd/",
+      "pos": "n./v.",
+      "meaning_vi": "thương hiệu, nhãn hiệu; xây dựng thương hiệu",
+      "vocabSlug": "brand",
+      "hasToeicPage": true
+    },
+    {
+      "word": "develop",
+      "ipa": "/dɪˈvel.əp/",
+      "pos": "v.",
+      "meaning_vi": "phát triển, xây dựng (kế hoạch, sản phẩm)",
+      "vocabSlug": "develop",
+      "hasToeicPage": true
+    },
+    {
+      "word": "launch",
+      "ipa": "/lɔntʃ/",
+      "pos": "verb",
+      "meaning_vi": "ra mắt, tung ra",
+      "vocabSlug": "launch",
+      "hasToeicPage": true
+    }
+  ]
+}

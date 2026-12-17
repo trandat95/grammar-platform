@@ -8,6 +8,11 @@ import { getAllBlogPostsWithDynamic } from "../lib/seo/blog-loader";
 import { getAllArcadeGameSlugs } from "../lib/seo/arcade-loader";
 import { getAllConfusablePairsWithDynamic } from "../lib/seo/confusable-loader";
 import { getThptSeoIndex } from "../lib/seo/thpt-loader";
+import {
+  CORE_DICTATION_SECTIONS,
+  WAVE_1_DICTATION_TOPICS,
+  getAllDictationTopicSlugs,
+} from "../lib/seo/dictation-loader";
 import { supabaseServer } from "../lib/supabase/server";
 
 /**
@@ -240,6 +245,27 @@ export async function getServerSideProps({ res }) {
     }
   }
 
+  // Dictation Silo Wave 1 (5 Core Sections + 4 Priority Topics, expandable via drip-feed)
+  const allDictTopics = getAllDictationTopicSlugs();
+  const dictationTopicRoutes = WAVE_1_DICTATION_TOPICS
+    .filter((slug) => allDictTopics.includes(slug))
+    .map((slug) => ({
+      path: `/nghe-chep-chinh-ta/chu-de/${slug}`,
+      changefreq: "monthly",
+      priority: "0.8",
+      lastmod: "2026-12-17",
+    }));
+
+  const dictationRoutes = [
+    ...CORE_DICTATION_SECTIONS.map((slug) => ({
+      path: `/nghe-chep-chinh-ta/${slug}`,
+      changefreq: "weekly",
+      priority: "0.8",
+      lastmod: "2026-12-17",
+    })),
+    ...dictationTopicRoutes,
+  ];
+
   const xml = generateSitemapXml([
     ...coreRoutes,
     ...grammarRoutes,
@@ -247,6 +273,7 @@ export async function getServerSideProps({ res }) {
     ...confusableRoutes,
     ...examRoutes,
     ...thptRoutes,
+    ...dictationRoutes,
     ...blogRoutes,
     ...arcadeRoutes,
   ]);

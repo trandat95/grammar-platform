@@ -7,6 +7,7 @@ import { SITE_OWNER, LEGAL_POLICY_LINKS } from "../../lib/legal/site-owner";
 const SEO_NAV_LINKS = [
   { href: "/ngu-phap", label: "Ngữ pháp" },
   { href: "/tu-vung-toeic", label: "Từ vựng" },
+  { href: "/nghe-chep-chinh-ta", label: "Nghe chép" },
   { href: "/phan-biet", label: "Phân biệt từ" },
   { href: "/de-thi-toeic", label: "Đề TOEIC" },
   { href: "/thpt", label: "Thi THPT" },

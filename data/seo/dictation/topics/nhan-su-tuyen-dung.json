@@ -1,0 +1,407 @@
+{
+  "slug": "nhan-su-tuyen-dung",
+  "title": "Nhân Sự & Tuyển Dụng",
+  "shortDesc": "Phỏng vấn ứng viên, đào tạo nhân viên mới, chính sách phúc lợi và thăng tiến.",
+  "totalCorpusTracks": 105,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "cau-bi-dong",
+      "label": "Câu bị động (thông báo tuyển dụng & bổ nhiệm)"
+    },
+    {
+      "slug": "menh-de-quan-he",
+      "label": "Mệnh đề quan hệ (mô tả ứng viên)"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-NHAN-01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Didn't the _____ in Suite 234 request room _____? (A) The kitchen staff will know. (B) They have _____ in. (C) It's bigger than I had expected.",
+      "full_text": "Didn't the guests in Suite 234 request room service? (A) The kitchen staff will know. (B) They have checked in. (C) It's bigger than I had expected.",
+      "blank_answers": [
+        "guests",
+        "service",
+        "checked"
+      ],
+      "blank_count": 3,
+      "word_count": 27,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "service": {
+          "word": "service",
+          "ipa": "/ˈsɜː.vɪs/",
+          "pos": "n./v.",
+          "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+          "vocabSlug": "service",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-NHAN-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Have you _____ about our product _____? (A) No, I'll take this item instead. (B) Call him back after the _____. (C) Yes, Ms. Jones informed me this morning.",
+      "full_text": "Have you heard about our product recall? (A) No, I'll take this item instead. (B) Call him back after the interview. (C) Yes, Ms. Jones informed me this morning.",
+      "blank_answers": [
+        "heard",
+        "recall",
+        "interview"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "recall": {
+          "word": "recall",
+          "ipa": "/rɪˈkɑːl/",
+          "pos": "v./n.",
+          "meaning_vi": "thu hồi (sản phẩm lỗi trên thị trường), nhớ lại; lệnh thu hồi",
+          "vocabSlug": "recall",
+          "hasToeicPage": true
+        },
+        "interview": {
+          "word": "interview",
+          "ipa": "/ˈɪntərvju/",
+          "pos": "noun",
+          "meaning_vi": "cuộc phỏng vấn",
+          "vocabSlug": "interview",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-NHAN-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 22: (C)] Our team _____ session was _____ attended, wasn't it? (A) They were _____ yesterday. (B) No, just _____ the hall. (C) Actually, not _____ was there.",
+      "full_text": "Our team training session was well attended, wasn't it? (A) They were delivered yesterday. (B) No, just down the hall. (C) Actually, not everyone was there.",
+      "blank_answers": [
+        "training",
+        "well",
+        "delivered",
+        "down",
+        "everyone"
+      ],
+      "blank_count": 5,
+      "word_count": 26,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "training": {
+          "word": "training",
+          "ipa": "/ˈtreɪ.nɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "sự đào tạo, huấn luyện",
+          "vocabSlug": "training",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-NHAN-D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 74: (B), Câu 75: (D), Câu 76: (A)] Welcome, new employees! My name is Diego, and I _____ all _____ . Before we start today, you will need to _____ your employee _____ . If you look at the first page of your _____ , you'll see your _____ and a _____ . Please open the _____ you were given this morning and _____ using those _____ . You will then be _____ to _____ your own password. Once that's complete, you'll have _____ to all your department's _____ . Please note that you can only _____ them from your company computer.",
+      "full_text": "Welcome, new employees! My name is Diego, and I facilitate all orientation sessions. Before we start today, you will need to set up your employee account. If you look at the first page of your training binder, you'll see your username and a temporary password. Please open the laptops you were given this morning and log in using those credentials. You will then be prompted to create your own password. Once that's complete, you'll have access to all your department's files. Please note that you can only access them from your company computer.",
+      "blank_answers": [
+        "facilitate",
+        "orientation sessions",
+        "set up",
+        "account",
+        "training binder",
+        "username",
+        "temporary password",
+        "laptops",
+        "log in",
+        "credentials",
+        "prompted",
+        "create",
+        "access",
+        "files",
+        "access"
+      ],
+      "blank_count": 15,
+      "word_count": 93,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "facilitate": {
+          "word": "facilitate",
+          "ipa": "/fəˈsɪl.ə.teɪt/",
+          "pos": "v.",
+          "meaning_vi": "tạo điều kiện thuận lợi, làm cho dễ dàng",
+          "vocabSlug": "facilitate",
+          "hasToeicPage": true
+        },
+        "set up": {
+          "word": "set up",
+          "ipa": "/set ʌp/",
+          "pos": "phr.v.",
+          "meaning_vi": "thiết lập, cài đặt, thành lập",
+          "vocabSlug": "set-up",
+          "hasToeicPage": true
+        },
+        "log in": {
+          "word": "log in",
+          "ipa": "/lɔːɡ ɪn/",
+          "pos": "phrasal v",
+          "meaning_vi": "đăng nhập",
+          "vocabSlug": "log-in",
+          "hasToeicPage": true
+        },
+        "create": {
+          "word": "create",
+          "ipa": "/kriˈeɪt/",
+          "pos": "verb",
+          "meaning_vi": "tạo ra",
+          "vocabSlug": "create",
+          "hasToeicPage": true
+        },
+        "access": {
+          "word": "access",
+          "ipa": "/ˈæk.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quyền truy cập, lối vào; truy cập",
+          "vocabSlug": "access",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-NHAN-D-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 59: (A), Câu 60: (C), Câu 61: (B)] M: Many of our _____ have expressed interest in _____ their skills. I'd like to _____ a peer-training program, where learners _____ more-experienced employees and _____ how they do their jobs. W: I'm afraid that might become a _____ for our long-time employees. They'll have to _____ their work to explain what they're doing. M: What if we _____ experienced employees doing _____ ? High-quality video can be recorded and _____ with a smartphone. W: I like that idea. It would allow us to _____ our workers' _____ without slowing down the _____ .",
+      "full_text": "M: Many of our factory workers have expressed interest in learning new their skills. I'd like to implement a peer-training program, where learners shadow more-experienced employees and observe how they do their jobs. W: I'm afraid that might become a burden for our long-time employees. They'll have to slow down their work to explain what they're doing. M: What if we videotaped experienced employees doing specific tasks? High-quality video can be recorded and edited with a smartphone. W: I like that idea. It would allow us to share our workers' expertise without slowing down the production line.",
+      "blank_answers": [
+        "factory workers",
+        "learning new",
+        "implement",
+        "shadow",
+        "observe",
+        "burden",
+        "slow down",
+        "videotaped",
+        "specific tasks",
+        "edited",
+        "share",
+        "expertise",
+        "production line"
+      ],
+      "blank_count": 13,
+      "word_count": 97,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "implement": {
+          "word": "implement",
+          "ipa": "/ˈɪmpləˌmɛnt/",
+          "pos": "verb",
+          "meaning_vi": "thực hiện, thi hành",
+          "vocabSlug": "implement",
+          "hasToeicPage": true
+        },
+        "observe": {
+          "word": "observe",
+          "ipa": "/əbˈzɜrv/",
+          "pos": "verb",
+          "meaning_vi": "tuân thủ, quan sát",
+          "vocabSlug": "observe",
+          "hasToeicPage": true
+        },
+        "burden": {
+          "word": "burden",
+          "ipa": "/ˈbɜːrdən/",
+          "pos": "v",
+          "meaning_vi": "đè nang, làm gánh nang",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "expertise": {
+          "word": "expertise",
+          "ipa": "/ˌek.spɜːˈtiːz/",
+          "pos": "n.",
+          "meaning_vi": "chuyên môn sâu, sự tinh thông",
+          "vocabSlug": "expertise",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-NHAN-D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 41: (A), Câu 42: (C), Câu 43: (A)] M: Our company has seen a _____ in sales ever since it _____ the _____ program for customers. With the rebate, customers get money back. And they're telling their friends, _____ our sales. W: Yes. The rebate's been great for our company because now more _____ have an _____ to _____ solar panels on their properties, since they're _____ for the _____ their solar panels produce. But our _____ can't _____ with the high demand. M: You're right. I'm planning to _____ more technicians. I've already received some _____ from potential _____ .",
+      "full_text": "M: Our company has seen a huge spike in sales ever since it launched the rebate program for customers. With the rebate, customers get money back. And they're telling their friends, increasing our sales. W: Yes. The rebate's been great for our company because now more homeowners have an incentive to install solar panels on their properties, since they're rewarded for the electricity their solar panels produce. But our technicians can't keep up with the high demand. M: You're right. I'm planning to hire more technicians. I've already received some r sum s from potential candidates.",
+      "blank_answers": [
+        "huge spike",
+        "launched",
+        "rebate",
+        "increasing",
+        "homeowners",
+        "incentive",
+        "install",
+        "rewarded",
+        "electricity",
+        "technicians",
+        "keep up",
+        "hire",
+        "r sum s",
+        "candidates"
+      ],
+      "blank_count": 14,
+      "word_count": 96,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "rebate": {
+          "word": "rebate",
+          "ipa": "/ˈriː.beɪt/",
+          "pos": "n",
+          "meaning_vi": "khoản tiền hoàn lại, trợ giá",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "incentive": {
+          "word": "incentive",
+          "ipa": "/ɪnˈsen.t̬ɪv/",
+          "pos": "n.",
+          "meaning_vi": "tiền thưởng khuyến khích, động lực thúc đẩy",
+          "vocabSlug": "incentive",
+          "hasToeicPage": true
+        },
+        "install": {
+          "word": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "pos": "v.",
+          "meaning_vi": "cài đặt (phần mềm), lắp đặt (thiết bị)",
+          "vocabSlug": "install",
+          "hasToeicPage": true
+        },
+        "hire": {
+          "word": "hire",
+          "ipa": "/haɪr/",
+          "pos": "v./n.",
+          "meaning_vi": "thuê, tuyển dụng; nhân viên mới",
+          "vocabSlug": "hire",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "service",
+      "ipa": "/ˈsɜː.vɪs/",
+      "pos": "n./v.",
+      "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+      "vocabSlug": "service",
+      "hasToeicPage": true
+    },
+    {
+      "word": "recall",
+      "ipa": "/rɪˈkɑːl/",
+      "pos": "v./n.",
+      "meaning_vi": "thu hồi (sản phẩm lỗi trên thị trường), nhớ lại; lệnh thu hồi",
+      "vocabSlug": "recall",
+      "hasToeicPage": true
+    },
+    {
+      "word": "interview",
+      "ipa": "/ˈɪntərvju/",
+      "pos": "noun",
+      "meaning_vi": "cuộc phỏng vấn",
+      "vocabSlug": "interview",
+      "hasToeicPage": true
+    },
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "vocabSlug": "training",
+      "hasToeicPage": true
+    },
+    {
+      "word": "facilitate",
+      "ipa": "/fəˈsɪl.ə.teɪt/",
+      "pos": "v.",
+      "meaning_vi": "tạo điều kiện thuận lợi, làm cho dễ dàng",
+      "vocabSlug": "facilitate",
+      "hasToeicPage": true
+    },
+    {
+      "word": "set up",
+      "ipa": "/set ʌp/",
+      "pos": "phr.v.",
+      "meaning_vi": "thiết lập, cài đặt, thành lập",
+      "vocabSlug": "set-up",
+      "hasToeicPage": true
+    },
+    {
+      "word": "log in",
+      "ipa": "/lɔːɡ ɪn/",
+      "pos": "phrasal v",
+      "meaning_vi": "đăng nhập",
+      "vocabSlug": "log-in",
+      "hasToeicPage": true
+    },
+    {
+      "word": "create",
+      "ipa": "/kriˈeɪt/",
+      "pos": "verb",
+      "meaning_vi": "tạo ra",
+      "vocabSlug": "create",
+      "hasToeicPage": true
+    },
+    {
+      "word": "access",
+      "ipa": "/ˈæk.ses/",
+      "pos": "n./v.",
+      "meaning_vi": "quyền truy cập, lối vào; truy cập",
+      "vocabSlug": "access",
+      "hasToeicPage": true
+    },
+    {
+      "word": "implement",
+      "ipa": "/ˈɪmpləˌmɛnt/",
+      "pos": "verb",
+      "meaning_vi": "thực hiện, thi hành",
+      "vocabSlug": "implement",
+      "hasToeicPage": true
+    },
+    {
+      "word": "observe",
+      "ipa": "/əbˈzɜrv/",
+      "pos": "verb",
+      "meaning_vi": "tuân thủ, quan sát",
+      "vocabSlug": "observe",
+      "hasToeicPage": true
+    },
+    {
+      "word": "burden",
+      "ipa": "/ˈbɜːrdən/",
+      "pos": "v",
+      "meaning_vi": "đè nang, làm gánh nang",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "expertise",
+      "ipa": "/ˌek.spɜːˈtiːz/",
+      "pos": "n.",
+      "meaning_vi": "chuyên môn sâu, sự tinh thông",
+      "vocabSlug": "expertise",
+      "hasToeicPage": true
+    },
+    {
+      "word": "rebate",
+      "ipa": "/ˈriː.beɪt/",
+      "pos": "n",
+      "meaning_vi": "khoản tiền hoàn lại, trợ giá",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    }
+  ]
+}

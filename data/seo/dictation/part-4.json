@@ -1,0 +1,682 @@
+{
+  "slug": "part-4",
+  "title": "Nghe Chép Chính Tả Part 4 — Bài Nói Ngắn",
+  "totalCorpusTracks": 300,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "tracks": [
+    {
+      "id": "GP-P4-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 83: (B), Câu 84: (D), Câu 85: (D)] Hi, Mr. Flores. This is Susana, the _____ of the _____ crew working on your _____ project. I'm calling because we've _____ into an _____ with the front window _____ . Your house was built a long time ago and has _____ over the years. Unfortunately, this has _____ some frame _____ issues. We will not be able to _____ the new _____ window you requested for the front room without more _____ work than the _____ will cover. Our work is done for today, but we'll need to know how to _____ by tomorrow. I'll be _____ for the next couple of hours.",
+      "full_text": "Hi, Mr. Flores. This is Susana, the supervisor of the construction crew working on your renovation project. I'm calling because we've run into an issue with the front window replacements. Your house was built a long time ago and has settled over the years. Unfortunately, this has caused some frame alignment issues. We will not be able to install the new bay window you requested for the front room without more extensive work than the budget will cover. Our work is done for today, but we'll need to know how to proceed by tomorrow. I'll be available for the next couple of hours.",
+      "blank_answers": [
+        "supervisor",
+        "construction",
+        "renovation",
+        "run",
+        "issue",
+        "replacements",
+        "settled",
+        "caused",
+        "alignment",
+        "install",
+        "bay",
+        "extensive",
+        "budget",
+        "proceed",
+        "available"
+      ],
+      "blank_count": 15,
+      "word_count": 103,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "supervisor": {
+          "word": "supervisor",
+          "ipa": "/ˈsuː.pɚ.vaɪ.zɚ/",
+          "pos": "n.",
+          "meaning_vi": "người giám sát, quản đốc",
+          "vocabSlug": "supervisor",
+          "hasToeicPage": true
+        },
+        "construction": {
+          "word": "construction",
+          "ipa": "/kənˈstrʌkʃən/",
+          "pos": "noun",
+          "meaning_vi": "việc xây dựng",
+          "vocabSlug": "construction",
+          "hasToeicPage": true
+        },
+        "renovation": {
+          "word": "renovation",
+          "ipa": "/ˌrenəˈveɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự cải tạo, sửa chữa",
+          "vocabSlug": "renovation",
+          "hasToeicPage": true
+        },
+        "run": {
+          "word": "run",
+          "ipa": "/rʌn/",
+          "pos": "v./n.",
+          "meaning_vi": "vận hành, quản lý, chạy (máy móc/chương trình)",
+          "vocabSlug": "run",
+          "hasToeicPage": true
+        },
+        "issue": {
+          "word": "issue",
+          "ipa": "/ˈɪʃ.uː/",
+          "pos": "n./v.",
+          "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+          "vocabSlug": "issue",
+          "hasToeicPage": true
+        },
+        "install": {
+          "word": "install",
+          "ipa": "/ɪnˈstɔːl/",
+          "pos": "v.",
+          "meaning_vi": "cài đặt (phần mềm), lắp đặt (thiết bị)",
+          "vocabSlug": "install",
+          "hasToeicPage": true
+        },
+        "extensive": {
+          "word": "extensive",
+          "ipa": "/ɪkˈstɛnsɪv/",
+          "pos": "adjective",
+          "meaning_vi": "rộng rãi, bao quát, quy mô lớn",
+          "vocabSlug": "extensive",
+          "hasToeicPage": true
+        },
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "proceed": {
+          "word": "proceed",
+          "ipa": "/prəˈsid/",
+          "pos": "verb",
+          "meaning_vi": "tiến hành",
+          "vocabSlug": "proceed",
+          "hasToeicPage": true
+        },
+        "available": {
+          "word": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adjective",
+          "meaning_vi": "có sẵn",
+          "vocabSlug": "available",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P4-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 92: (A), Câu 93: (B), Câu 94: (C)] Thanks for _____ in _____ this morning. I wanted to _____ you on the _____ that our _____ use. We _____ a new _____ . I've _____ that every _____ in _____ can be _____ to the _____ doors being _____ for _____ of time. This is alarming because it _____ the _____ and _____ of our food. We all know that _____ often _____ a _____ to _____ their _____ . I'll be _____ with the _____ team to _____ ways to _____ this.",
+      "full_text": "Thanks for coming in early this morning. I wanted to update you on the caf refrigerators that our customers use. We recently installed a new temperature monitoring system. I've noticed that every increase in temperature can be traced to the refrigerator doors being left open for extended periods of time. This is alarming because it compromises the freshness and safety of our food. We all know that customers often take a while to make their selection. I'll be meeting with the management team to discuss ways to address this.",
+      "blank_answers": [
+        "coming",
+        "early",
+        "update",
+        "caf refrigerators",
+        "customers",
+        "recently installed",
+        "temperature monitoring system",
+        "noticed",
+        "increase",
+        "temperature",
+        "traced",
+        "refrigerator",
+        "left open",
+        "extended periods",
+        "compromises",
+        "freshness",
+        "safety",
+        "customers",
+        "take",
+        "while",
+        "make",
+        "selection",
+        "meeting",
+        "management",
+        "discuss",
+        "address"
+      ],
+      "blank_count": 26,
+      "word_count": 89,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "early": {
+          "word": "early",
+          "ipa": "/ˈɜrli/",
+          "pos": "adverb",
+          "meaning_vi": "sớm",
+          "vocabSlug": "early",
+          "hasToeicPage": true
+        },
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "increase": {
+          "word": "increase",
+          "ipa": "/ɪnˈkriːs/",
+          "pos": "verb",
+          "meaning_vi": "tăng lên",
+          "vocabSlug": "increase",
+          "hasToeicPage": true
+        },
+        "temperature": {
+          "word": "temperature",
+          "ipa": "/ˈtɛmprətʃər/",
+          "pos": "noun",
+          "meaning_vi": "nhiệt độ",
+          "vocabSlug": "temperature",
+          "hasToeicPage": true
+        },
+        "refrigerator": {
+          "word": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒəreɪtər/",
+          "pos": "noun",
+          "meaning_vi": "tủ lạnh",
+          "vocabSlug": "refrigerator",
+          "hasToeicPage": true
+        },
+        "make": {
+          "word": "make",
+          "ipa": "/meɪk/",
+          "pos": "v",
+          "meaning_vi": "làm, chế tao",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "selection": {
+          "word": "selection",
+          "ipa": "/sɪˈlekʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự lựa chọn, danh mục hàng hóa",
+          "vocabSlug": "selection",
+          "hasToeicPage": true
+        },
+        "management": {
+          "word": "management",
+          "ipa": "/ˈmænɪdʒmənt/",
+          "pos": "noun",
+          "meaning_vi": "ban quản lý",
+          "vocabSlug": "management",
+          "hasToeicPage": true
+        },
+        "discuss": {
+          "word": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "pos": "verb",
+          "meaning_vi": "thảo luận",
+          "vocabSlug": "discuss",
+          "hasToeicPage": true
+        },
+        "address": {
+          "word": "address",
+          "ipa": "/əˈdres/",
+          "pos": "v./n.",
+          "meaning_vi": "giải quyết (vấn đề), phát biểu; địa chỉ",
+          "vocabSlug": "address",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P4-03",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 89: (B), Câu 90: (C), Câu 91: (A)] Hello. You've reached Ji-Soo Yoon at the _____ center of the Pine Valley Nature Preserve. I am _____ out of the office. Please be _____ that visitor _____ to the park will be _____ during the month of March while our _____ are undergoing _____ . If you are calling for information about helping to _____ our hiking _____ , please refer to the _____ page on our Web site. We _____ the _____ of motivated individuals. For all other _____ , please leave a message after the _____ .",
+      "full_text": "Hello. You've reached Ji-Soo Yoon at the visitor center of the Pine Valley Nature Preserve. I am currently out of the office. Please be aware that visitor access to the park will be limited during the month of March while our facilities are undergoing renovations. If you are calling for information about helping to maintain our hiking trails, please refer to the volunteer page on our Web site. We welcome the assistance of motivated individuals. For all other inquiries, please leave a message after the tone.",
+      "blank_answers": [
+        "visitor",
+        "currently",
+        "aware",
+        "access",
+        "limited",
+        "facilities",
+        "renovations",
+        "maintain",
+        "trails",
+        "volunteer",
+        "welcome",
+        "assistance",
+        "inquiries",
+        "tone"
+      ],
+      "blank_count": 14,
+      "word_count": 86,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "currently": {
+          "word": "currently",
+          "ipa": "/ˈkɜː.ənt.li/",
+          "pos": "adv.",
+          "meaning_vi": "hiện tại, hiện nay",
+          "vocabSlug": "currently",
+          "hasToeicPage": true
+        },
+        "aware": {
+          "word": "aware",
+          "ipa": "/əˈwer/",
+          "pos": "adj.",
+          "meaning_vi": "nhận thức được, có ý thức về (đi với of)",
+          "vocabSlug": "aware",
+          "hasToeicPage": true
+        },
+        "access": {
+          "word": "access",
+          "ipa": "/ˈæk.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quyền truy cập, lối vào; truy cập",
+          "vocabSlug": "access",
+          "hasToeicPage": true
+        },
+        "limited": {
+          "word": "limited",
+          "ipa": "/ˈlɪmɪtɪd/",
+          "pos": "adj",
+          "meaning_vi": "hạn chế",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "maintain": {
+          "word": "maintain",
+          "ipa": "/meɪnˈteɪn/",
+          "pos": "v.",
+          "meaning_vi": "duy trì, giữ gìn, bảo dưỡng",
+          "vocabSlug": "maintain",
+          "hasToeicPage": true
+        },
+        "volunteer": {
+          "word": "volunteer",
+          "ipa": "/ˌvɑː.lənˈtɪr/",
+          "pos": "n./v.",
+          "meaning_vi": "tình nguyện viên (thử nghiệm lâm sàng, sự kiện); xung phong tình nguyện",
+          "vocabSlug": "volunteer",
+          "hasToeicPage": true
+        },
+        "assistance": {
+          "word": "assistance",
+          "ipa": "/əˈsɪstəns/",
+          "pos": "noun",
+          "meaning_vi": "sự hỗ trợ, giúp đỡ",
+          "vocabSlug": "assistance",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P4-04",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 74: (B), Câu 75: (D), Câu 76: (A)] Welcome, new employees! My name is Diego, and I _____ all _____ . Before we start today, you will need to _____ your employee _____ . If you look at the first page of your _____ , you'll see your _____ and a _____ . Please open the _____ you were given this morning and _____ using those _____ . You will then be _____ to _____ your own password. Once that's complete, you'll have _____ to all your department's _____ . Please note that you can only _____ them from your company computer.",
+      "full_text": "Welcome, new employees! My name is Diego, and I facilitate all orientation sessions. Before we start today, you will need to set up your employee account. If you look at the first page of your training binder, you'll see your username and a temporary password. Please open the laptops you were given this morning and log in using those credentials. You will then be prompted to create your own password. Once that's complete, you'll have access to all your department's files. Please note that you can only access them from your company computer.",
+      "blank_answers": [
+        "facilitate",
+        "orientation sessions",
+        "set up",
+        "account",
+        "training binder",
+        "username",
+        "temporary password",
+        "laptops",
+        "log in",
+        "credentials",
+        "prompted",
+        "create",
+        "access",
+        "files",
+        "access"
+      ],
+      "blank_count": 15,
+      "word_count": 93,
+      "topic_slug": "nhan-su-tuyen-dung",
+      "vocab_hints": {
+        "facilitate": {
+          "word": "facilitate",
+          "ipa": "/fəˈsɪl.ə.teɪt/",
+          "pos": "v.",
+          "meaning_vi": "tạo điều kiện thuận lợi, làm cho dễ dàng",
+          "vocabSlug": "facilitate",
+          "hasToeicPage": true
+        },
+        "set up": {
+          "word": "set up",
+          "ipa": "/set ʌp/",
+          "pos": "phr.v.",
+          "meaning_vi": "thiết lập, cài đặt, thành lập",
+          "vocabSlug": "set-up",
+          "hasToeicPage": true
+        },
+        "log in": {
+          "word": "log in",
+          "ipa": "/lɔːɡ ɪn/",
+          "pos": "phrasal v",
+          "meaning_vi": "đăng nhập",
+          "vocabSlug": "log-in",
+          "hasToeicPage": true
+        },
+        "create": {
+          "word": "create",
+          "ipa": "/kriˈeɪt/",
+          "pos": "verb",
+          "meaning_vi": "tạo ra",
+          "vocabSlug": "create",
+          "hasToeicPage": true
+        },
+        "access": {
+          "word": "access",
+          "ipa": "/ˈæk.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quyền truy cập, lối vào; truy cập",
+          "vocabSlug": "access",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P4-05",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 92: (B), Câu 93: (A), Câu 94: (D)] As _____ manager, I want to _____ the use of a more _____ system in our cosmetics stores. This system would _____ any sales _____ to take customer _____ from a _____ anywhere in the store. Why should we do this? The main _____ about shopping at our stores is _____ in long lines to pay. A lot of our stores could _____ from this, but I've decided to _____ a _____ at our store in the Center City Mall. By far, that's our _____ location.",
+      "full_text": "As regional sales manager, I want to explore the use of a more modernized payment system in our cosmetics stores. This system would allow any sales associate to take customer payments from a tablet anywhere in the store. Why should we do this? The main complaint about shopping at our stores is waiting in long lines to pay. A lot of our stores could benefit from this, but I've decided to conduct a trial run at our store in the Center City Mall. By far, that's our busiest location.",
+      "blank_answers": [
+        "regional sales",
+        "explore",
+        "modernized payment",
+        "allow",
+        "associate",
+        "payments",
+        "tablet",
+        "complaint",
+        "waiting",
+        "benefit",
+        "conduct",
+        "trial run",
+        "busiest"
+      ],
+      "blank_count": 13,
+      "word_count": 89,
+      "topic_slug": "khach-hang-dich-vu",
+      "vocab_hints": {
+        "explore": {
+          "word": "explore",
+          "ipa": "/ɪkˈsplɔːr/",
+          "pos": "v.",
+          "meaning_vi": "khảo sát, tìm hiểu, khám phá (cơ hội mới)",
+          "vocabSlug": "explore",
+          "hasToeicPage": true
+        },
+        "allow": {
+          "word": "allow",
+          "ipa": "/əˈlaʊ/",
+          "pos": "v.",
+          "meaning_vi": "cho phép, cấp cho (mức chi trả, thời gian)",
+          "vocabSlug": "allow",
+          "hasToeicPage": true
+        },
+        "associate": {
+          "word": "associate",
+          "ipa": "/əˈsoʊʃieɪt/",
+          "pos": "noun",
+          "meaning_vi": "nhân viên, cộng sự",
+          "vocabSlug": "associate",
+          "hasToeicPage": true
+        },
+        "complaint": {
+          "word": "complaint",
+          "ipa": "/kəmˈpleɪnt/",
+          "pos": "noun",
+          "meaning_vi": "lời phàn nàn",
+          "vocabSlug": "complaint",
+          "hasToeicPage": true
+        },
+        "benefit": {
+          "word": "benefit",
+          "ipa": "/ˈben.ə.fɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "phúc lợi (nhân viên), lợi ích; hưởng lợi",
+          "vocabSlug": "benefit",
+          "hasToeicPage": true
+        },
+        "conduct": {
+          "word": "conduct",
+          "ipa": "/kənˈdʌkt/",
+          "pos": "v./n.",
+          "meaning_vi": "tiến hành, tổ chức; hạnh kiểm, cách cư xử",
+          "vocabSlug": "conduct",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P4-06",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 83: (C), Câu 84: (A), Câu 85: (B)] Thank you for _____ me the _____ to _____ at this _____ meeting. On _____ the _____ department, I'd like to _____ a _____ to _____ the _____ of all 350 _____ in our city. We feel this is a _____ because the _____ shelters aren't in _____ . Many of them have _____ and _____ . We want to _____ Urban Retreat because its shelters are _____ of _____ . While less _____ options are available, its models include a _____ for _____ . These shelters could _____ the city with a _____ .",
+      "full_text": "Thank you for allowing me the opportunity to speak at this city council meeting. On behalf of the transportation department, I'd like to present a proposal to fund the replacement of all 350 bus-stop shelters in our city. We feel this is a worthwhile investment because the current shelters aren't in good shape. Many of them have cracked glass and broken benches. We want to go with Urban Retreat because its shelters are made of durable materials. While less expensive options are available, its models include a display for advertisements. These shelters could provide the city with a new source of income.",
+      "blank_answers": [
+        "allowing",
+        "opportunity",
+        "speak",
+        "city council",
+        "behalf of",
+        "transportation",
+        "present",
+        "proposal",
+        "fund",
+        "replacement",
+        "bus-stop shelters",
+        "worthwhile investment",
+        "current",
+        "good shape",
+        "cracked glass",
+        "broken benches",
+        "go with",
+        "made",
+        "durable materials",
+        "expensive",
+        "display",
+        "advertisements",
+        "provide",
+        "new source of income"
+      ],
+      "blank_count": 24,
+      "word_count": 102,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "opportunity": {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "meaning_vi": "cơ hội",
+          "vocabSlug": "opportunity",
+          "hasToeicPage": true
+        },
+        "city council": {
+          "word": "city council",
+          "ipa": "/ˈsɪti ˈkaʊnsɪl/",
+          "pos": "noun",
+          "meaning_vi": "hội đồng thành phố",
+          "vocabSlug": "city-council",
+          "hasToeicPage": true
+        },
+        "present": {
+          "word": "present",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning_vi": "trình bày, xuất trình, giới thiệu",
+          "vocabSlug": "present",
+          "hasToeicPage": true
+        },
+        "proposal": {
+          "word": "proposal",
+          "ipa": "/prəˈpoʊzəl/",
+          "pos": "noun",
+          "meaning_vi": "bản đề xuất",
+          "vocabSlug": "proposal",
+          "hasToeicPage": true
+        },
+        "fund": {
+          "word": "fund",
+          "ipa": "/fʌnd/",
+          "pos": "n./v.",
+          "meaning_vi": "quỹ tiền tệ; tài trợ, cấp vốn",
+          "vocabSlug": "fund",
+          "hasToeicPage": true
+        },
+        "replacement": {
+          "word": "replacement",
+          "ipa": "/rɪˈpleɪs.mənt/",
+          "pos": "n.",
+          "meaning_vi": "sự thay thế, sản phẩm/người thay thế",
+          "vocabSlug": "replacement",
+          "hasToeicPage": true
+        },
+        "expensive": {
+          "word": "expensive",
+          "ipa": "/ɪkˈspen.sɪv/",
+          "pos": "adj.",
+          "meaning_vi": "đắt đỏ, tốn nhiều tiền",
+          "vocabSlug": "expensive",
+          "hasToeicPage": true
+        },
+        "display": {
+          "word": "display",
+          "ipa": "/dɪˈspleɪ/",
+          "pos": "v./n.",
+          "meaning_vi": "hiển thị, trưng bày; màn hình hiển thị",
+          "vocabSlug": "display",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "supervisor",
+      "ipa": "/ˈsuː.pɚ.vaɪ.zɚ/",
+      "pos": "n.",
+      "meaning_vi": "người giám sát, quản đốc",
+      "vocabSlug": "supervisor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "construction",
+      "ipa": "/kənˈstrʌkʃən/",
+      "pos": "noun",
+      "meaning_vi": "việc xây dựng",
+      "vocabSlug": "construction",
+      "hasToeicPage": true
+    },
+    {
+      "word": "renovation",
+      "ipa": "/ˌrenəˈveɪʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự cải tạo, sửa chữa",
+      "vocabSlug": "renovation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "run",
+      "ipa": "/rʌn/",
+      "pos": "v./n.",
+      "meaning_vi": "vận hành, quản lý, chạy (máy móc/chương trình)",
+      "vocabSlug": "run",
+      "hasToeicPage": true
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "n./v.",
+      "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+      "vocabSlug": "issue",
+      "hasToeicPage": true
+    },
+    {
+      "word": "install",
+      "ipa": "/ɪnˈstɔːl/",
+      "pos": "v.",
+      "meaning_vi": "cài đặt (phần mềm), lắp đặt (thiết bị)",
+      "vocabSlug": "install",
+      "hasToeicPage": true
+    },
+    {
+      "word": "extensive",
+      "ipa": "/ɪkˈstɛnsɪv/",
+      "pos": "adjective",
+      "meaning_vi": "rộng rãi, bao quát, quy mô lớn",
+      "vocabSlug": "extensive",
+      "hasToeicPage": true
+    },
+    {
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+      "vocabSlug": "budget",
+      "hasToeicPage": true
+    },
+    {
+      "word": "proceed",
+      "ipa": "/prəˈsid/",
+      "pos": "verb",
+      "meaning_vi": "tiến hành",
+      "vocabSlug": "proceed",
+      "hasToeicPage": true
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adjective",
+      "meaning_vi": "có sẵn",
+      "vocabSlug": "available",
+      "hasToeicPage": true
+    },
+    {
+      "word": "early",
+      "ipa": "/ˈɜrli/",
+      "pos": "adverb",
+      "meaning_vi": "sớm",
+      "vocabSlug": "early",
+      "hasToeicPage": true
+    },
+    {
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "pos": "v./n.",
+      "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+      "vocabSlug": "update",
+      "hasToeicPage": true
+    },
+    {
+      "word": "increase",
+      "ipa": "/ɪnˈkriːs/",
+      "pos": "verb",
+      "meaning_vi": "tăng lên",
+      "vocabSlug": "increase",
+      "hasToeicPage": true
+    },
+    {
+      "word": "temperature",
+      "ipa": "/ˈtɛmprətʃər/",
+      "pos": "noun",
+      "meaning_vi": "nhiệt độ",
+      "vocabSlug": "temperature",
+      "hasToeicPage": true
+    }
+  ]
+}

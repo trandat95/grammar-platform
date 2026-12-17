@@ -1,0 +1,477 @@
+{
+  "slug": "tai-chinh-ngan-sach",
+  "title": "Tài Chính, Kế Toán & Ngân Sách",
+  "shortDesc": "Ngân sách quý, thanh toán hóa đơn, phí dịch vụ, đầu tư và báo cáo doanh thu.",
+  "totalCorpusTracks": 54,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "tinh-tu",
+      "label": "Tính từ & Trạng từ mô tả số liệu"
+    },
+    {
+      "slug": "tu-han-dinh",
+      "label": "Từ định lượng & chỉ số tài chính"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-TAI--01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 31: (C)] They _____ me to the _____ , didn't they? (A) I plan to _____ my _____ . (B) A _____ fee. (C) Check your _____ .",
+      "full_text": "They invited me to the reception, didn't they? (A) I plan to renew my subscription. (B) A registration fee. (C) Check your e-mail.",
+      "blank_answers": [
+        "invited",
+        "reception",
+        "renew",
+        "subscription",
+        "registration",
+        "e-mail"
+      ],
+      "blank_count": 6,
+      "word_count": 23,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "renew": {
+          "word": "renew",
+          "ipa": "/rɪˈnuː/",
+          "pos": "v.",
+          "meaning_vi": "gia hạn, làm mới (hợp đồng, giấy phép)",
+          "vocabSlug": "renew",
+          "hasToeicPage": true
+        },
+        "subscription": {
+          "word": "subscription",
+          "ipa": "/səbˈskrɪpʃən/",
+          "pos": "noun",
+          "meaning_vi": "gói thuê bao",
+          "vocabSlug": "subscription",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-TAI--02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 22: (A)] Can we _____ the _____ today? (A) We haven't _____ the _____ from Marketing. (B) No, I don't _____ from the store. (C) A _____ from the bank.",
+      "full_text": "Can we finalize the budget today? (A) We haven't received the report from Marketing. (B) No, I don't need anything from the store. (C) A representative from the bank.",
+      "blank_answers": [
+        "finalize",
+        "budget",
+        "received",
+        "report",
+        "need anything",
+        "representative"
+      ],
+      "blank_count": 6,
+      "word_count": 29,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "finalize": {
+          "word": "finalize",
+          "ipa": "/ˈfaɪnəˌlaɪz/",
+          "pos": "verb",
+          "meaning_vi": "hoàn thiện, chốt lại",
+          "vocabSlug": "finalize",
+          "hasToeicPage": true
+        },
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "report": {
+          "word": "report",
+          "ipa": "/rɪˈpɔrt/",
+          "pos": "verb",
+          "meaning_vi": "báo cáo, đưa tin",
+          "vocabSlug": "report",
+          "hasToeicPage": true
+        },
+        "representative": {
+          "word": "representative",
+          "ipa": "/ˌrɛprəˈzɛntətɪv/",
+          "pos": "noun",
+          "meaning_vi": "người đại diện",
+          "vocabSlug": "representative",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-TAI--03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Do you want me to look over our _____ _____? (A) Over 100 attendees. (B) Thanks. That would help a lot. (C) To the _____ division.",
+      "full_text": "Do you want me to look over our budget figures? (A) Over 100 attendees. (B) Thanks. That would help a lot. (C) To the accounting division.",
+      "blank_answers": [
+        "budget",
+        "figures",
+        "accounting"
+      ],
+      "blank_count": 3,
+      "word_count": 26,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "accounting": {
+          "word": "accounting",
+          "ipa": "/əˈkaʊn.t̬ɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "ngành kế toán, công tác kế toán",
+          "vocabSlug": "accounting",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-TAI--D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 83: (C), Câu 84: (A), Câu 85: (B)] Thank you for _____ me the _____ to _____ at this _____ meeting. On _____ the _____ department, I'd like to _____ a _____ to _____ the _____ of all 350 _____ in our city. We feel this is a _____ because the _____ shelters aren't in _____ . Many of them have _____ and _____ . We want to _____ Urban Retreat because its shelters are _____ of _____ . While less _____ options are available, its models include a _____ for _____ . These shelters could _____ the city with a _____ .",
+      "full_text": "Thank you for allowing me the opportunity to speak at this city council meeting. On behalf of the transportation department, I'd like to present a proposal to fund the replacement of all 350 bus-stop shelters in our city. We feel this is a worthwhile investment because the current shelters aren't in good shape. Many of them have cracked glass and broken benches. We want to go with Urban Retreat because its shelters are made of durable materials. While less expensive options are available, its models include a display for advertisements. These shelters could provide the city with a new source of income.",
+      "blank_answers": [
+        "allowing",
+        "opportunity",
+        "speak",
+        "city council",
+        "behalf of",
+        "transportation",
+        "present",
+        "proposal",
+        "fund",
+        "replacement",
+        "bus-stop shelters",
+        "worthwhile investment",
+        "current",
+        "good shape",
+        "cracked glass",
+        "broken benches",
+        "go with",
+        "made",
+        "durable materials",
+        "expensive",
+        "display",
+        "advertisements",
+        "provide",
+        "new source of income"
+      ],
+      "blank_count": 24,
+      "word_count": 102,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "opportunity": {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "meaning_vi": "cơ hội",
+          "vocabSlug": "opportunity",
+          "hasToeicPage": true
+        },
+        "city council": {
+          "word": "city council",
+          "ipa": "/ˈsɪti ˈkaʊnsɪl/",
+          "pos": "noun",
+          "meaning_vi": "hội đồng thành phố",
+          "vocabSlug": "city-council",
+          "hasToeicPage": true
+        },
+        "present": {
+          "word": "present",
+          "ipa": "/prɪˈzent/",
+          "pos": "v.",
+          "meaning_vi": "trình bày, xuất trình, giới thiệu",
+          "vocabSlug": "present",
+          "hasToeicPage": true
+        },
+        "proposal": {
+          "word": "proposal",
+          "ipa": "/prəˈpoʊzəl/",
+          "pos": "noun",
+          "meaning_vi": "bản đề xuất",
+          "vocabSlug": "proposal",
+          "hasToeicPage": true
+        },
+        "fund": {
+          "word": "fund",
+          "ipa": "/fʌnd/",
+          "pos": "n./v.",
+          "meaning_vi": "quỹ tiền tệ; tài trợ, cấp vốn",
+          "vocabSlug": "fund",
+          "hasToeicPage": true
+        },
+        "replacement": {
+          "word": "replacement",
+          "ipa": "/rɪˈpleɪs.mənt/",
+          "pos": "n.",
+          "meaning_vi": "sự thay thế, sản phẩm/người thay thế",
+          "vocabSlug": "replacement",
+          "hasToeicPage": true
+        },
+        "expensive": {
+          "word": "expensive",
+          "ipa": "/ɪkˈspen.sɪv/",
+          "pos": "adj.",
+          "meaning_vi": "đắt đỏ, tốn nhiều tiền",
+          "vocabSlug": "expensive",
+          "hasToeicPage": true
+        },
+        "display": {
+          "word": "display",
+          "ipa": "/dɪˈspleɪ/",
+          "pos": "v./n.",
+          "meaning_vi": "hiển thị, trưng bày; màn hình hiển thị",
+          "vocabSlug": "display",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-TAI--D-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 77: (C), Câu 78: (C), Câu 79: (D)] Welcome to Impact Unlocked , the podcast for businesses wanting to _____ their _____ with new technology. In today's episode, I'll talk about how to _____ money by _____ social media applications to get _____ . I could focus on _____ applications, but these things are _____ changing. Instead, I'll speak _____ about how these types of applications can help you _____ with _____ donors. Some organizations keep using the same familiar _____ strategies. I see this often, but it's _____ to also _____ the latest _____ .",
+      "full_text": "Welcome to Impact Unlocked, the podcast for businesses wanting to streamline their operations with new technology. In today's episode, I'll talk about how to raise money by leveraging social media applications to get donations. I could focus on specific applications, but these things are constantly changing. Instead, I'll speak generally about how these types of applications can help you connect with potential donors. Some organizations keep using the same familiar fund-raising strategies. I see this often, but it's important to also incorporate the latest approaches.",
+      "blank_answers": [
+        "streamline",
+        "operations",
+        "raise",
+        "leveraging",
+        "donations",
+        "specific",
+        "constantly",
+        "generally",
+        "connect",
+        "potential",
+        "fund-raising",
+        "important",
+        "incorporate",
+        "approaches"
+      ],
+      "blank_count": 14,
+      "word_count": 85,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "operations": {
+          "word": "operations",
+          "ipa": "/ˌɑpəˈreɪʃənz/",
+          "pos": "noun",
+          "meaning_vi": "vận hành, hoạt động",
+          "vocabSlug": "operations",
+          "hasToeicPage": true
+        },
+        "raise": {
+          "word": "raise",
+          "ipa": "/reɪz/",
+          "pos": "n./v.",
+          "meaning_vi": "sự tăng lương; nâng lên, quyên góp",
+          "vocabSlug": "raise",
+          "hasToeicPage": true
+        },
+        "specific": {
+          "word": "specific",
+          "ipa": "/spəˈsɪf.ɪk/",
+          "pos": "adj.",
+          "meaning_vi": "cụ thể, rõ ràng, chi tiết",
+          "vocabSlug": "specific",
+          "hasToeicPage": true
+        },
+        "constantly": {
+          "word": "constantly",
+          "ipa": "/ˈkɑːn.stənt.li/",
+          "pos": "adv.",
+          "meaning_vi": "liên tục, luôn luôn",
+          "vocabSlug": "constantly",
+          "hasToeicPage": true
+        },
+        "potential": {
+          "word": "potential",
+          "ipa": "/pəˈten.ʃəl/",
+          "pos": "adj./n.",
+          "meaning_vi": "tiềm ẩn, có khả năng xảy ra (tác dụng phụ, rủi ro, khách hàng); tiềm năng",
+          "vocabSlug": "potential",
+          "hasToeicPage": true
+        },
+        "important": {
+          "word": "important",
+          "ipa": "/ɪmˈpɔːrtnt/",
+          "pos": "adj",
+          "meaning_vi": "quan trong",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-TAI--D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 53: (C), Câu 54: (A), Câu 55: (C)] M: Our _____ firm has been asked to _____ the corporate _____ budget by twenty percent, but it won't be easy. The engineering _____ have to travel to meet with _____ . W: Right, and they often travel on _____ . Flight _____ made at the last minute are _____ , especially for _____ flights. It would be _____ if they took _____ flights. M: Yes, but that can _____ a lot of time. W: True. Maybe we can _____ for the cost of the flights by _____ on hotels. Let's look into that.",
+      "full_text": "M: Our engineering firm has been asked to cut the corporate travel budget by twenty percent, but it won't be easy. The engineering consultants have to travel to meet with clients. W: Right, and they often travel on short notice. Flight arrangements made at the last minute are expensive, especially for nonstop flights. It would be cheaper if they took connecting flights. M: Yes, but that can take a lot of time. W: True. Maybe we can make up for the cost of the flights by economizing on hotels. Let's look into that.",
+      "blank_answers": [
+        "engineering",
+        "cut",
+        "travel",
+        "consultants",
+        "clients",
+        "short notice",
+        "arrangements",
+        "expensive",
+        "nonstop",
+        "cheaper",
+        "connecting",
+        "take",
+        "make up",
+        "economizing"
+      ],
+      "blank_count": 14,
+      "word_count": 93,
+      "topic_slug": "tai-chinh-ngan-sach",
+      "vocab_hints": {
+        "travel": {
+          "word": "travel",
+          "ipa": "/ˈtrævl/",
+          "pos": "verb",
+          "meaning_vi": "di chuyển",
+          "vocabSlug": "travel",
+          "hasToeicPage": true
+        },
+        "expensive": {
+          "word": "expensive",
+          "ipa": "/ɪkˈspen.sɪv/",
+          "pos": "adj.",
+          "meaning_vi": "đắt đỏ, tốn nhiều tiền",
+          "vocabSlug": "expensive",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "renew",
+      "ipa": "/rɪˈnuː/",
+      "pos": "v.",
+      "meaning_vi": "gia hạn, làm mới (hợp đồng, giấy phép)",
+      "vocabSlug": "renew",
+      "hasToeicPage": true
+    },
+    {
+      "word": "subscription",
+      "ipa": "/səbˈskrɪpʃən/",
+      "pos": "noun",
+      "meaning_vi": "gói thuê bao",
+      "vocabSlug": "subscription",
+      "hasToeicPage": true
+    },
+    {
+      "word": "finalize",
+      "ipa": "/ˈfaɪnəˌlaɪz/",
+      "pos": "verb",
+      "meaning_vi": "hoàn thiện, chốt lại",
+      "vocabSlug": "finalize",
+      "hasToeicPage": true
+    },
+    {
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+      "vocabSlug": "budget",
+      "hasToeicPage": true
+    },
+    {
+      "word": "report",
+      "ipa": "/rɪˈpɔrt/",
+      "pos": "verb",
+      "meaning_vi": "báo cáo, đưa tin",
+      "vocabSlug": "report",
+      "hasToeicPage": true
+    },
+    {
+      "word": "representative",
+      "ipa": "/ˌrɛprəˈzɛntətɪv/",
+      "pos": "noun",
+      "meaning_vi": "người đại diện",
+      "vocabSlug": "representative",
+      "hasToeicPage": true
+    },
+    {
+      "word": "accounting",
+      "ipa": "/əˈkaʊn.t̬ɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "ngành kế toán, công tác kế toán",
+      "vocabSlug": "accounting",
+      "hasToeicPage": true
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɑːpərˈtuːnəti/",
+      "pos": "noun",
+      "meaning_vi": "cơ hội",
+      "vocabSlug": "opportunity",
+      "hasToeicPage": true
+    },
+    {
+      "word": "city council",
+      "ipa": "/ˈsɪti ˈkaʊnsɪl/",
+      "pos": "noun",
+      "meaning_vi": "hội đồng thành phố",
+      "vocabSlug": "city-council",
+      "hasToeicPage": true
+    },
+    {
+      "word": "present",
+      "ipa": "/prɪˈzent/",
+      "pos": "v.",
+      "meaning_vi": "trình bày, xuất trình, giới thiệu",
+      "vocabSlug": "present",
+      "hasToeicPage": true
+    },
+    {
+      "word": "proposal",
+      "ipa": "/prəˈpoʊzəl/",
+      "pos": "noun",
+      "meaning_vi": "bản đề xuất",
+      "vocabSlug": "proposal",
+      "hasToeicPage": true
+    },
+    {
+      "word": "fund",
+      "ipa": "/fʌnd/",
+      "pos": "n./v.",
+      "meaning_vi": "quỹ tiền tệ; tài trợ, cấp vốn",
+      "vocabSlug": "fund",
+      "hasToeicPage": true
+    },
+    {
+      "word": "replacement",
+      "ipa": "/rɪˈpleɪs.mənt/",
+      "pos": "n.",
+      "meaning_vi": "sự thay thế, sản phẩm/người thay thế",
+      "vocabSlug": "replacement",
+      "hasToeicPage": true
+    },
+    {
+      "word": "expensive",
+      "ipa": "/ɪkˈspen.sɪv/",
+      "pos": "adj.",
+      "meaning_vi": "đắt đỏ, tốn nhiều tiền",
+      "vocabSlug": "expensive",
+      "hasToeicPage": true
+    }
+  ]
+}

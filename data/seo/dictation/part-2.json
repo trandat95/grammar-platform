@@ -1,0 +1,406 @@
+{
+  "slug": "part-2",
+  "title": "Nghe Chép Chính Tả Part 2 — Hỏi Đáp Nhanh",
+  "totalCorpusTracks": 750,
+  "sampleCount": 8,
+  "dateModified": "2026-12-17",
+  "tracks": [
+    {
+      "id": "GP-P2-01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 29: (C)] You're taking the _____ in the _____ , aren't you? (A) The new _____ of the _____ department. (B) No, I take my _____ . (C) Well, it _____ on my _____ .",
+      "full_text": "You're taking the training in the afternoon, aren't you? (A) The new head of the accounting department. (B) No, I take my coffee black. (C) Well, it depends on my schedule.",
+      "blank_answers": [
+        "training",
+        "afternoon",
+        "head",
+        "accounting",
+        "coffee black",
+        "depends",
+        "schedule"
+      ],
+      "blank_count": 7,
+      "word_count": 31,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "training": {
+          "word": "training",
+          "ipa": "/ˈtreɪ.nɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "sự đào tạo, huấn luyện",
+          "vocabSlug": "training",
+          "hasToeicPage": true
+        },
+        "accounting": {
+          "word": "accounting",
+          "ipa": "/əˈkaʊn.t̬ɪŋ/",
+          "pos": "n.",
+          "meaning_vi": "ngành kế toán, công tác kế toán",
+          "vocabSlug": "accounting",
+          "hasToeicPage": true
+        },
+        "schedule": {
+          "word": "schedule",
+          "ipa": "/ˈskedʒ.uːl/",
+          "pos": "n./v.",
+          "meaning_vi": "lịch trình, thời gian biểu; lên lịch, sắp xếp thời gian",
+          "vocabSlug": "schedule",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "Did you ever e-mail our _____ about the _____? (A) I'm going to deal with that. (B) The CEO missed the _____. (C) Every box should be mailed now.",
+      "full_text": "Did you ever e-mail our manager about the budget? (A) I'm going to deal with that. (B) The CEO missed the luncheon. (C) Every box should be mailed now.",
+      "blank_answers": [
+        "manager",
+        "budget",
+        "luncheon"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "manager": {
+          "word": "manager",
+          "ipa": "/ˈmænɪdʒər/",
+          "pos": "noun",
+          "meaning_vi": "quản lý",
+          "vocabSlug": "manager",
+          "hasToeicPage": true
+        },
+        "budget": {
+          "word": "budget",
+          "ipa": "/ˈbʌdʒ.ɪt/",
+          "pos": "n./v.",
+          "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+          "vocabSlug": "budget",
+          "hasToeicPage": true
+        },
+        "luncheon": {
+          "word": "luncheon",
+          "ipa": "/ˈlʌntʃən/",
+          "pos": "noun",
+          "meaning_vi": "bữa tiệc trưa",
+          "vocabSlug": "luncheon",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "When was an _____ last conducted at your establishment? (A) Just over a _____ ago, I believe. (B) The inspector left the _____. (C) I looked at it closely.",
+      "full_text": "When was an inspection last conducted at your establishment? (A) Just over a month ago, I believe. (B) The inspector left the message. (C) I looked at it closely.",
+      "blank_answers": [
+        "inspection",
+        "month",
+        "message"
+      ],
+      "blank_count": 3,
+      "word_count": 29,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "inspection": {
+          "word": "inspection",
+          "ipa": "/ɪnˈspekʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự kiểm tra, thanh tra",
+          "vocabSlug": "inspection",
+          "hasToeicPage": true
+        },
+        "message": {
+          "word": "message",
+          "ipa": "/ˈmɛsɪʤ/",
+          "pos": "noun",
+          "meaning_vi": "tin nhắn, lời nhắn",
+          "vocabSlug": "message",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-04",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 20: (C)] Why aren't there any _____ in the _____ ? (A) No, I haven't _____ my _____ e-mail yet. (B) My _____ coat. (C) Because someone just _____ the _____ .",
+      "full_text": "Why aren't there any brochures in the lobby? (A) No, I haven't received my confirmation e-mail yet. (B) My winter coat. (C) Because someone just took the last one.",
+      "blank_answers": [
+        "brochures",
+        "lobby",
+        "received",
+        "confirmation",
+        "winter",
+        "took",
+        "last one"
+      ],
+      "blank_count": 7,
+      "word_count": 29,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "lobby": {
+          "word": "lobby",
+          "ipa": "/ˈlɑː.bi/",
+          "pos": "n./v.",
+          "meaning_vi": "sảnh chờ (tòa nhà, khách sạn); vận động hành lang",
+          "vocabSlug": "lobby",
+          "hasToeicPage": true
+        },
+        "confirmation": {
+          "word": "confirmation",
+          "ipa": "/ˌkɑːnfərˈmeɪʃn/",
+          "pos": "noun",
+          "meaning_vi": "sự xác nhận",
+          "vocabSlug": "confirmation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-05",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 26: (B)] How are we going to _____ the _____ in that closet? (A) I've already _____ . (B) Natalie's in _____ of _____ . (C) It's the _____ at the _____ of the hallway.",
+      "full_text": "How are we going to fit the extra supplies in that closet? (A) I've already read them. (B) Natalie's in charge of supplies. (C) It's the door at the end of the hallway.",
+      "blank_answers": [
+        "fit",
+        "extra supplies",
+        "read them",
+        "charge",
+        "supplies",
+        "door",
+        "end"
+      ],
+      "blank_count": 7,
+      "word_count": 33,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "charge": {
+          "word": "charge",
+          "ipa": "/tʃɑːrdʒ/",
+          "pos": "v./n.",
+          "meaning_vi": "tính phí, thu tiền; chi phí, khoản phí",
+          "vocabSlug": "charge",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-06",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 14: (A)] There's a _____ clinic on Main Street, isn't there? (A) Yes, it's very _____ . (B) A _____ and toothpaste. (C) I'll have the _____ dish, thanks.",
+      "full_text": "There's a dental clinic on Main Street, isn't there? (A) Yes, it's very convenient. (B) A toothbrush and toothpaste. (C) I'll have the main dish, thanks.",
+      "blank_answers": [
+        "dental",
+        "convenient",
+        "toothbrush",
+        "main"
+      ],
+      "blank_count": 4,
+      "word_count": 26,
+      "topic_slug": "bat-dong-san-co-so",
+      "vocab_hints": {
+        "convenient": {
+          "word": "convenient",
+          "ipa": "/kənˈviː.ni.ənt/",
+          "pos": "adj.",
+          "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+          "vocabSlug": "convenient",
+          "hasToeicPage": true
+        },
+        "main": {
+          "word": "main",
+          "ipa": "/meɪn/",
+          "pos": "adjective",
+          "meaning_vi": "chính, chủ yếu",
+          "vocabSlug": "main",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-07",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 18: (B)] Why haven't the _____ been _____ yet? (A) It's on the _____ shelf. (B) Because some _____ were _____ . (C) Some guests haven't received an _____ .",
+      "full_text": "Why haven't the renovations been completed yet? (A) It's on the top shelf. (B) Because some materials were delayed. (C) Some guests haven't received an invitation.",
+      "blank_answers": [
+        "renovations",
+        "completed",
+        "top",
+        "materials",
+        "delayed",
+        "invitation"
+      ],
+      "blank_count": 6,
+      "word_count": 26,
+      "topic_slug": "su-kien-hoi-thao",
+      "vocab_hints": {
+        "invitation": {
+          "word": "invitation",
+          "ipa": "/ˌɪnvɪˈteɪʃən/",
+          "pos": "noun",
+          "meaning_vi": "lời mời",
+          "vocabSlug": "invitation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P2-08",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 19: (C)] I'll give you my _____ number in case you have _____ about the data. (A) The theater is _____ for that date. (B) The _____ cabinet needs to be _____ . (C) Thanks—I _____ that.",
+      "full_text": "I'll give you my office number in case you have questions about the data. (A) The theater is reserved for that date. (B) The file cabinet needs to be moved. (C) Thanks—I appreciate that.",
+      "blank_answers": [
+        "office",
+        "questions",
+        "reserved",
+        "file",
+        "moved",
+        "appreciate"
+      ],
+      "blank_count": 6,
+      "word_count": 34,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "file": {
+          "word": "file",
+          "ipa": "/faɪl/",
+          "pos": "v./n.",
+          "meaning_vi": "nộp (tờ khai thuế, đơn kiện), lưu hồ sơ; tệp hồ sơ",
+          "vocabSlug": "file",
+          "hasToeicPage": true
+        },
+        "appreciate": {
+          "word": "appreciate",
+          "ipa": "/əˈpriː.ʃi.eɪt/",
+          "pos": "v.",
+          "meaning_vi": "đánh giá cao, cảm kích; tăng giá trị",
+          "vocabSlug": "appreciate",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "training",
+      "ipa": "/ˈtreɪ.nɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "sự đào tạo, huấn luyện",
+      "vocabSlug": "training",
+      "hasToeicPage": true
+    },
+    {
+      "word": "accounting",
+      "ipa": "/əˈkaʊn.t̬ɪŋ/",
+      "pos": "n.",
+      "meaning_vi": "ngành kế toán, công tác kế toán",
+      "vocabSlug": "accounting",
+      "hasToeicPage": true
+    },
+    {
+      "word": "schedule",
+      "ipa": "/ˈskedʒ.uːl/",
+      "pos": "n./v.",
+      "meaning_vi": "lịch trình, thời gian biểu; lên lịch, sắp xếp thời gian",
+      "vocabSlug": "schedule",
+      "hasToeicPage": true
+    },
+    {
+      "word": "manager",
+      "ipa": "/ˈmænɪdʒər/",
+      "pos": "noun",
+      "meaning_vi": "quản lý",
+      "vocabSlug": "manager",
+      "hasToeicPage": true
+    },
+    {
+      "word": "budget",
+      "ipa": "/ˈbʌdʒ.ɪt/",
+      "pos": "n./v.",
+      "meaning_vi": "ngân sách; lập ngân sách, phân bổ chi tiêu",
+      "vocabSlug": "budget",
+      "hasToeicPage": true
+    },
+    {
+      "word": "luncheon",
+      "ipa": "/ˈlʌntʃən/",
+      "pos": "noun",
+      "meaning_vi": "bữa tiệc trưa",
+      "vocabSlug": "luncheon",
+      "hasToeicPage": true
+    },
+    {
+      "word": "inspection",
+      "ipa": "/ɪnˈspekʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự kiểm tra, thanh tra",
+      "vocabSlug": "inspection",
+      "hasToeicPage": true
+    },
+    {
+      "word": "message",
+      "ipa": "/ˈmɛsɪʤ/",
+      "pos": "noun",
+      "meaning_vi": "tin nhắn, lời nhắn",
+      "vocabSlug": "message",
+      "hasToeicPage": true
+    },
+    {
+      "word": "lobby",
+      "ipa": "/ˈlɑː.bi/",
+      "pos": "n./v.",
+      "meaning_vi": "sảnh chờ (tòa nhà, khách sạn); vận động hành lang",
+      "vocabSlug": "lobby",
+      "hasToeicPage": true
+    },
+    {
+      "word": "confirmation",
+      "ipa": "/ˌkɑːnfərˈmeɪʃn/",
+      "pos": "noun",
+      "meaning_vi": "sự xác nhận",
+      "vocabSlug": "confirmation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "charge",
+      "ipa": "/tʃɑːrdʒ/",
+      "pos": "v./n.",
+      "meaning_vi": "tính phí, thu tiền; chi phí, khoản phí",
+      "vocabSlug": "charge",
+      "hasToeicPage": true
+    },
+    {
+      "word": "convenient",
+      "ipa": "/kənˈviː.ni.ənt/",
+      "pos": "adj.",
+      "meaning_vi": "thuận tiện, tiện lợi (vị trí, thời gian, dịch vụ)",
+      "vocabSlug": "convenient",
+      "hasToeicPage": true
+    },
+    {
+      "word": "main",
+      "ipa": "/meɪn/",
+      "pos": "adjective",
+      "meaning_vi": "chính, chủ yếu",
+      "vocabSlug": "main",
+      "hasToeicPage": true
+    },
+    {
+      "word": "invitation",
+      "ipa": "/ˌɪnvɪˈteɪʃən/",
+      "pos": "noun",
+      "meaning_vi": "lời mời",
+      "vocabSlug": "invitation",
+      "hasToeicPage": true
+    }
+  ]
+}

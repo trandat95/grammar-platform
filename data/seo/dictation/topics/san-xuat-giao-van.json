@@ -1,0 +1,391 @@
+{
+  "slug": "san-xuat-giao-van",
+  "title": "Sản Xuất, Kho Bãi & Giao Vận",
+  "shortDesc": "Vận chuyển hàng hóa, kiểm kê kho, đóng gói, nhà máy và lịch giao nhận.",
+  "totalCorpusTracks": 65,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "thi-hien-tai-tiep-dien",
+      "label": "Thì Hiện tại Tiếp diễn (mô tả thao tác)"
+    },
+    {
+      "slug": "cau-bi-dong",
+      "label": "Bị động với quá trình vận chuyển"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-SAN--01",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 26: (B)] How are we going to _____ the _____ in that closet? (A) I've already _____ . (B) Natalie's in _____ of _____ . (C) It's the _____ at the _____ of the hallway.",
+      "full_text": "How are we going to fit the extra supplies in that closet? (A) I've already read them. (B) Natalie's in charge of supplies. (C) It's the door at the end of the hallway.",
+      "blank_answers": [
+        "fit",
+        "extra supplies",
+        "read them",
+        "charge",
+        "supplies",
+        "door",
+        "end"
+      ],
+      "blank_count": 7,
+      "word_count": 33,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "charge": {
+          "word": "charge",
+          "ipa": "/tʃɑːrdʒ/",
+          "pos": "v./n.",
+          "meaning_vi": "tính phí, thu tiền; chi phí, khoản phí",
+          "vocabSlug": "charge",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SAN--02",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 5: (A)] (A) _____ have been _____ out on the floor. (B) He's _____ a _____ down on a _____. (C) He's _____ a _____ of paint by its _____ . (D) Cans of paint have been _____ on a _____ stool.",
+      "full_text": "(A) Painting supplies have been laid out on the floor. (B) He's laying a brush down on a windowsill. (C) He's lifting a can of paint by its handle. (D) Cans of paint have been placed on a step stool.",
+      "blank_answers": [
+        "Painting supplies",
+        "laid",
+        "laying",
+        "brush",
+        "windowsill",
+        "lifting",
+        "can",
+        "handle",
+        "placed",
+        "step"
+      ],
+      "blank_count": 10,
+      "word_count": 40,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "handle": {
+          "word": "handle",
+          "ipa": "/ˈhændəl/",
+          "pos": "verb",
+          "meaning_vi": "xử lý, đảm nhận",
+          "vocabSlug": "handle",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SAN--03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 17: (B)] I _____ some flowers for Tunji's _____ . (A) No, _____ any day. (B) That was _____ . (C) A _____ .",
+      "full_text": "I picked up some flowers for Tunji's retirement party. (A) No, pick any day. (B) That was thoughtful. (C) A delivery driver.",
+      "blank_answers": [
+        "picked up",
+        "retirement party",
+        "pick",
+        "thoughtful",
+        "delivery driver"
+      ],
+      "blank_count": 5,
+      "word_count": 22,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "thoughtful": {
+          "word": "thoughtful",
+          "ipa": "/ˈθɔtfəl/",
+          "pos": "adj",
+          "meaning_vi": "chu đáo, sâu sắc",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        }
+      }
+    },
+    {
+      "id": "GP-SAN--D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "I want to _____ you on the progress of our labor negotiations with management. I'm happy to _____ that talks are going smoothly. We have already agreed to limit the _____ of work hours per week to a maximum of 45. Moreover, management has agreed to offer _____ benefits and make improvements to the working environment of the factory. The only _____ yet to be addressed is how much wages will be increased. However, we are making a lot of headway on this _____. If things continue to go well, all matters should be resolved by this upcoming Monday.",
+      "full_text": "I want to update you on the progress of our labor negotiations with management. I'm happy to announce that talks are going smoothly. We have already agreed to limit the number of work hours per week to a maximum of 45. Moreover, management has agreed to offer additional benefits and make improvements to the working environment of the factory. The only issue yet to be addressed is how much wages will be increased. However, we are making a lot of headway on this situation. If things continue to go well, all matters should be resolved by this upcoming Monday.",
+      "blank_answers": [
+        "update",
+        "announce",
+        "number",
+        "additional",
+        "issue",
+        "situation"
+      ],
+      "blank_count": 6,
+      "word_count": 99,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "announce": {
+          "word": "announce",
+          "ipa": "/əˈnaʊns/",
+          "pos": "verb",
+          "meaning_vi": "thông báo",
+          "vocabSlug": "announce",
+          "hasToeicPage": true
+        },
+        "number": {
+          "word": "number",
+          "ipa": "/ˈnʌmbər/",
+          "pos": "n",
+          "meaning_vi": "số lượng",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "additional": {
+          "word": "additional",
+          "ipa": "/əˈdɪʃənəl/",
+          "pos": "adjective",
+          "meaning_vi": "bổ sung, thêm",
+          "vocabSlug": "additional",
+          "hasToeicPage": true
+        },
+        "issue": {
+          "word": "issue",
+          "ipa": "/ˈɪʃ.uː/",
+          "pos": "n./v.",
+          "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+          "vocabSlug": "issue",
+          "hasToeicPage": true
+        },
+        "situation": {
+          "word": "situation",
+          "ipa": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+          "pos": "n.",
+          "meaning_vi": "tình huống, hoàn cảnh, vị trí địa lý",
+          "vocabSlug": "situation",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SAN--D-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 56: (B), Câu 57: (A), Câu 58: (C)] W: Good morning! Welcome to Jasper Bank. M1: Thanks for _____ with us to _____ a _____ for our business. W: Why don't you tell me more about your business? I understand it's a _____ ? M2: Well, ten years ago, we opened as a _____ , but after a few years, we also started _____ snowmobiles and other _____ equipment. M1: Yes, and because _____ has increased recently, we'd like to _____ our space so that we can carry more inventory.",
+      "full_text": "W: Good morning! Welcome to Jasper Bank. M1: Thanks for meeting with us to discuss a loan for our business. W: Why don't you tell me more about your business? I understand it's a repair shop? M2: Well, ten years ago, we opened as a repair shop, but after a few years, we also started renting out snowmobiles and other sports equipment. M1: Yes, and because winter tourism has increased recently, we'd like to expand our space so that we can carry more inventory.",
+      "blank_answers": [
+        "meeting",
+        "discuss",
+        "loan",
+        "repair shop",
+        "repair shop",
+        "renting out",
+        "sports",
+        "winter tourism",
+        "expand"
+      ],
+      "blank_count": 9,
+      "word_count": 84,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "discuss": {
+          "word": "discuss",
+          "ipa": "/dɪˈskʌs/",
+          "pos": "verb",
+          "meaning_vi": "thảo luận",
+          "vocabSlug": "discuss",
+          "hasToeicPage": true
+        },
+        "expand": {
+          "word": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "pos": "v.",
+          "meaning_vi": "mở rộng (quy mô, chi nhánh, dòng sản phẩm)",
+          "vocabSlug": "expand",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-SAN--D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 35: (D), Câu 36: (C), Câu 37: (B)] W: Welcome to Reynold's _____ . I'm so glad that you'll be _____ our _____ team. M: Thanks! I'm _____ to work with the rest of the group. W: Great! I saw on your _____ that you _____ did _____ at a similar factory. M: Yes. I _____ a lot about _____ there. W: Then you'll already be _____ with the _____ we do. We test at the _____ of each _____ to make sure all the _____ has been _____ and _____ .",
+      "full_text": "W: Welcome to Reynold's Ice Cream Factory. I'm so glad that you'll be joining our quality assurance team. M: Thanks! I'm excited to work with the rest of the group. W: Great! I saw on your r sum that you previously did quality control at a similar factory. M: Yes. I learned a lot about food manufacturing regulations there. W: Then you'll already be familiar with the testing we do. We test at the beginning of each shift to make sure all the equipment has been cleaned and sanitized.",
+      "blank_answers": [
+        "Ice Cream Factory",
+        "joining",
+        "quality assurance",
+        "excited",
+        "r sum",
+        "previously",
+        "quality control",
+        "learned",
+        "food manufacturing regulations",
+        "familiar",
+        "testing",
+        "beginning",
+        "shift",
+        "equipment",
+        "cleaned",
+        "sanitized"
+      ],
+      "blank_count": 16,
+      "word_count": 89,
+      "topic_slug": "san-xuat-giao-van",
+      "vocab_hints": {
+        "excited": {
+          "word": "excited",
+          "ipa": "/ɪkˈsaɪtɪd/",
+          "pos": "adj",
+          "meaning_vi": "hào hứng",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "previously": {
+          "word": "previously",
+          "ipa": "/ˈpriː.vi.əs.li/",
+          "pos": "adverb",
+          "meaning_vi": "trước đây",
+          "vocabSlug": "previously",
+          "hasToeicPage": true
+        },
+        "familiar": {
+          "word": "familiar",
+          "ipa": "/fəˈmɪl.i.ɚ/",
+          "pos": "adj.",
+          "meaning_vi": "quen thuộc, am hiểu (đi với with hoặc to)",
+          "vocabSlug": "familiar",
+          "hasToeicPage": true
+        },
+        "equipment": {
+          "word": "equipment",
+          "ipa": "/ɪˈkwɪpmənt/",
+          "pos": "noun",
+          "meaning_vi": "trang thiết bị",
+          "vocabSlug": "equipment",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "charge",
+      "ipa": "/tʃɑːrdʒ/",
+      "pos": "v./n.",
+      "meaning_vi": "tính phí, thu tiền; chi phí, khoản phí",
+      "vocabSlug": "charge",
+      "hasToeicPage": true
+    },
+    {
+      "word": "handle",
+      "ipa": "/ˈhændəl/",
+      "pos": "verb",
+      "meaning_vi": "xử lý, đảm nhận",
+      "vocabSlug": "handle",
+      "hasToeicPage": true
+    },
+    {
+      "word": "thoughtful",
+      "ipa": "/ˈθɔtfəl/",
+      "pos": "adj",
+      "meaning_vi": "chu đáo, sâu sắc",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "pos": "v./n.",
+      "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+      "vocabSlug": "update",
+      "hasToeicPage": true
+    },
+    {
+      "word": "announce",
+      "ipa": "/əˈnaʊns/",
+      "pos": "verb",
+      "meaning_vi": "thông báo",
+      "vocabSlug": "announce",
+      "hasToeicPage": true
+    },
+    {
+      "word": "number",
+      "ipa": "/ˈnʌmbər/",
+      "pos": "n",
+      "meaning_vi": "số lượng",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "additional",
+      "ipa": "/əˈdɪʃənəl/",
+      "pos": "adjective",
+      "meaning_vi": "bổ sung, thêm",
+      "vocabSlug": "additional",
+      "hasToeicPage": true
+    },
+    {
+      "word": "issue",
+      "ipa": "/ˈɪʃ.uː/",
+      "pos": "n./v.",
+      "meaning_vi": "ấn số phát hành (của tạp chí/báo), vấn đề; phát hành, cấp (hộ chiếu, hóa đơn)",
+      "vocabSlug": "issue",
+      "hasToeicPage": true
+    },
+    {
+      "word": "situation",
+      "ipa": "/ˌsɪtʃ.uˈeɪ.ʃən/",
+      "pos": "n.",
+      "meaning_vi": "tình huống, hoàn cảnh, vị trí địa lý",
+      "vocabSlug": "situation",
+      "hasToeicPage": true
+    },
+    {
+      "word": "discuss",
+      "ipa": "/dɪˈskʌs/",
+      "pos": "verb",
+      "meaning_vi": "thảo luận",
+      "vocabSlug": "discuss",
+      "hasToeicPage": true
+    },
+    {
+      "word": "expand",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "v.",
+      "meaning_vi": "mở rộng (quy mô, chi nhánh, dòng sản phẩm)",
+      "vocabSlug": "expand",
+      "hasToeicPage": true
+    },
+    {
+      "word": "excited",
+      "ipa": "/ɪkˈsaɪtɪd/",
+      "pos": "adj",
+      "meaning_vi": "hào hứng",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "previously",
+      "ipa": "/ˈpriː.vi.əs.li/",
+      "pos": "adverb",
+      "meaning_vi": "trước đây",
+      "vocabSlug": "previously",
+      "hasToeicPage": true
+    },
+    {
+      "word": "familiar",
+      "ipa": "/fəˈmɪl.i.ɚ/",
+      "pos": "adj.",
+      "meaning_vi": "quen thuộc, am hiểu (đi với with hoặc to)",
+      "vocabSlug": "familiar",
+      "hasToeicPage": true
+    }
+  ]
+}

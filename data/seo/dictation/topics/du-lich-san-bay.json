@@ -1,0 +1,440 @@
+{
+  "slug": "du-lich-san-bay",
+  "title": "Du Lịch, Khách Sạn & Sân Bay",
+  "shortDesc": "Đặt vé máy bay, làm thủ tục check-in, trễ chuyến, đặt phòng khách sạn và chỉ đường.",
+  "totalCorpusTracks": 108,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "grammarLinks": [
+    {
+      "slug": "gioi-tu",
+      "label": "Giới từ chỉ nơi chốn & thời gian"
+    },
+    {
+      "slug": "thi-tuong-lai-don",
+      "label": "Thì Tương lai & lịch trình di chuyển"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "GP-DU-L-01",
+      "part": 1,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 2: (D)] (A) Some _____ bags have been _____ on a train platform. (B) Some people are _____ up to _____ train tickets. (C) A woman is _____ her _____ behind her. (D) A man is _____ against a _____ .",
+      "full_text": "(A) Some plastic bags have been placed on a train platform. (B) Some people are lining up to purchase train tickets. (C) A woman is pulling her suitcase behind her. (D) A man is leaning against a pillar.",
+      "blank_answers": [
+        "plastic",
+        "placed",
+        "lining",
+        "purchase",
+        "pulling",
+        "suitcase",
+        "leaning",
+        "pillar"
+      ],
+      "blank_count": 8,
+      "word_count": 38,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "purchase": {
+          "word": "purchase",
+          "ipa": "/ˈpɜrʧəs/",
+          "pos": "noun",
+          "meaning_vi": "sự mua hàng, món hàng mua",
+          "vocabSlug": "purchase",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-DU-L-02",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 12: (C)] The tour _____ at noon today, doesn't it? (A) Please _____ this _____ machine. (B) He's _____ a folk tune. (C) No—it's been _____ an hour.",
+      "full_text": "The tour starts at noon today, doesn't it? (A) Please start this washing machine. (B) He's playing a folk tune. (C) No—it's been postponed an hour.",
+      "blank_answers": [
+        "starts",
+        "start",
+        "washing",
+        "playing",
+        "postponed"
+      ],
+      "blank_count": 5,
+      "word_count": 26,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {}
+    },
+    {
+      "id": "GP-DU-L-03",
+      "part": 2,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 14: (C)] The sales team _____ how to use the _____ , don't they? (A) It's on the _____ . (B) A twelve-thirty _____ . (C) I haven't seen them _____ it yet.",
+      "full_text": "The sales team knows how to use the tracking software, don't they? (A) It's on the lower shelf. (B) A twelve-thirty departure. (C) I haven't seen them using it yet.",
+      "blank_answers": [
+        "knows",
+        "tracking software",
+        "lower shelf",
+        "departure",
+        "using"
+      ],
+      "blank_count": 5,
+      "word_count": 30,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "departure": {
+          "word": "departure",
+          "ipa": "/dɪˈpɑːr.tʃɚ/",
+          "pos": "n.",
+          "meaning_vi": "sự khởi hành, giờ khởi hành; sự khác biệt/rời bỏ",
+          "vocabSlug": "departure",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-DU-L-D-01",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 98: (C), Câu 99: (C), Câu 100: (A)] Thank you for calling the Wilson Park _____ . Due to the _____ of _____ in the summer, as well as _____ , we _____ everyone to _____ the _____ to the park. Most of the _____ are _____ for today, but we still have _____ for the _____ tour. And _____ , there are _____ of things you can _____ around the park on your _____ . As you _____ the park, _____ are _____ with _____ of all the _____ located _____ the park.",
+      "full_text": "Thank you for calling the Wilson Park visitor center. Due to the high volume of visitors in the summer, as well as limited parking, we encourage everyone to take the city bus to the park. Most of the tours are booked for today, but we still have spots open for the mountain bike tour. And remember, there are plenty of things you can do around the park on your own. As you enter the park, brochures are available with maps of all the hiking trails located throughout the park.",
+      "blank_answers": [
+        "visitor center",
+        "high volume",
+        "visitors",
+        "limited parking",
+        "encourage",
+        "take",
+        "city bus",
+        "tours",
+        "booked",
+        "spots open",
+        "mountain bike",
+        "remember",
+        "plenty",
+        "do",
+        "own",
+        "enter",
+        "brochures",
+        "available",
+        "maps",
+        "hiking trails",
+        "throughout"
+      ],
+      "blank_count": 21,
+      "word_count": 89,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "visitor center": {
+          "word": "visitor center",
+          "ipa": "/ˈvɪzɪtər ˈsɛntər/",
+          "pos": "noun",
+          "meaning_vi": "trung tâm du khách",
+          "vocabSlug": "visitor-center",
+          "hasToeicPage": true
+        },
+        "encourage": {
+          "word": "encourage",
+          "ipa": "/ɪnˈkɜːrɪdʒ/",
+          "pos": "v",
+          "meaning_vi": "khuyến khích",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "booked": {
+          "word": "booked",
+          "ipa": "/bʊkt/",
+          "pos": "adjective",
+          "meaning_vi": "đã được đặt chỗ trước",
+          "vocabSlug": "booked",
+          "hasToeicPage": true
+        },
+        "remember": {
+          "word": "remember",
+          "ipa": "/rɪˈmem.bɚ/",
+          "pos": "v.",
+          "meaning_vi": "ghi nhớ, nhớ làm gì (+ to V)",
+          "vocabSlug": "remember",
+          "hasToeicPage": true
+        },
+        "do": {
+          "word": "do",
+          "ipa": "/duː/",
+          "pos": "v",
+          "meaning_vi": "làm",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "available": {
+          "word": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adjective",
+          "meaning_vi": "có sẵn",
+          "vocabSlug": "available",
+          "hasToeicPage": true
+        },
+        "throughout": {
+          "word": "throughout",
+          "ipa": "/θruːˈaʊt/",
+          "pos": "preposition",
+          "meaning_vi": "khắp, suốt",
+          "vocabSlug": "throughout",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-DU-L-D-02",
+      "part": 4,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 71: (D), Câu 72: (B), Câu 73: (A)] Welcome _____ Sunshine Cruises . On today's tour, you'll have the _____ to see _____ of the city's most _____ from the Camille River. Our _____ along the river _____ a great _____ of the _____ . And we also have a _____ on _____ the boat who is _____ to take your _____ for a small _____ . OK, it's time for us to _____ . Please _____ for _____ .",
+      "full_text": "Welcome aboard Sunshine Cruises. On today's tour, you'll have the opportunity to see several of the city's most famous buildings directly from the Camille River. Our route along the river provides a great view of the architecture. And we also have a professional photographer on board the boat who is available to take your picture for a small fee. OK, it's time for us to get going. Please take your seats for departure.",
+      "blank_answers": [
+        "aboard",
+        "opportunity",
+        "several",
+        "famous buildings directly",
+        "route",
+        "provides",
+        "view",
+        "architecture",
+        "professional photographer",
+        "board",
+        "available",
+        "picture",
+        "fee",
+        "get going",
+        "take your seats",
+        "departure"
+      ],
+      "blank_count": 16,
+      "word_count": 73,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "aboard": {
+          "word": "aboard",
+          "ipa": "/əˈbɔrd/",
+          "pos": "prep/adv",
+          "meaning_vi": "trên tàu, trên xe, trên máy bay",
+          "vocabSlug": "aboard",
+          "hasToeicPage": true
+        },
+        "opportunity": {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "meaning_vi": "cơ hội",
+          "vocabSlug": "opportunity",
+          "hasToeicPage": true
+        },
+        "route": {
+          "word": "route",
+          "ipa": "/rut/",
+          "pos": "noun",
+          "meaning_vi": "tuyến đường",
+          "vocabSlug": "route",
+          "hasToeicPage": true
+        },
+        "architecture": {
+          "word": "architecture",
+          "ipa": "/ˈɑːrkɪtektʃər/",
+          "pos": "noun",
+          "meaning_vi": "kiến trúc",
+          "vocabSlug": "architecture",
+          "hasToeicPage": true
+        },
+        "board": {
+          "word": "board",
+          "ipa": "/bɔːrd/",
+          "pos": "v./n.",
+          "meaning_vi": "lên (máy bay, tàu, xe buýt); bảng thông báo, hội đồng",
+          "vocabSlug": "board",
+          "hasToeicPage": true
+        },
+        "available": {
+          "word": "available",
+          "ipa": "/əˈveɪləbl/",
+          "pos": "adjective",
+          "meaning_vi": "có sẵn",
+          "vocabSlug": "available",
+          "hasToeicPage": true
+        },
+        "fee": {
+          "word": "fee",
+          "ipa": "/fi/",
+          "pos": "noun",
+          "meaning_vi": "lệ phí, phí",
+          "vocabSlug": "fee",
+          "hasToeicPage": true
+        },
+        "departure": {
+          "word": "departure",
+          "ipa": "/dɪˈpɑːr.tʃɚ/",
+          "pos": "n.",
+          "meaning_vi": "sự khởi hành, giờ khởi hành; sự khác biệt/rời bỏ",
+          "vocabSlug": "departure",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-DU-L-D-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 62: (C), Câu 63: (C), Câu 64: (D)] W: Hi, Suresh. I'm at the airport _____ for my _____ . I want to meet with a _____ while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information. M: OK. Which day would you _____ to meet with her? W: How about _____ my meeting with the Chicago staff? M: OK. By the way, did you see that our company _____ an _____ for our _____ to the community? It was just announced this morning.",
+      "full_text": "W: Hi, Suresh. I'm at the airport waiting for my flight. I want to meet with a potential investor while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information. M: OK. Which day would you prefer to meet with her? W: How about right after my meeting with the Chicago staff? M: OK. By the way, did you see that our company won an award for our service to the community? It was just announced this morning.",
+      "blank_answers": [
+        "waiting",
+        "flight",
+        "potential investor",
+        "prefer",
+        "right after",
+        "won",
+        "award",
+        "service"
+      ],
+      "blank_count": 8,
+      "word_count": 82,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "flight": {
+          "word": "flight",
+          "ipa": "/flaɪt/",
+          "pos": "noun",
+          "meaning_vi": "chuyến bay",
+          "vocabSlug": "flight",
+          "hasToeicPage": true
+        },
+        "award": {
+          "word": "award",
+          "ipa": "/əˈwɔrd/",
+          "pos": "n",
+          "meaning_vi": "giải thường",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "service": {
+          "word": "service",
+          "ipa": "/ˈsɜː.vɪs/",
+          "pos": "n./v.",
+          "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+          "vocabSlug": "service",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "purchase",
+      "ipa": "/ˈpɜrʧəs/",
+      "pos": "noun",
+      "meaning_vi": "sự mua hàng, món hàng mua",
+      "vocabSlug": "purchase",
+      "hasToeicPage": true
+    },
+    {
+      "word": "departure",
+      "ipa": "/dɪˈpɑːr.tʃɚ/",
+      "pos": "n.",
+      "meaning_vi": "sự khởi hành, giờ khởi hành; sự khác biệt/rời bỏ",
+      "vocabSlug": "departure",
+      "hasToeicPage": true
+    },
+    {
+      "word": "visitor center",
+      "ipa": "/ˈvɪzɪtər ˈsɛntər/",
+      "pos": "noun",
+      "meaning_vi": "trung tâm du khách",
+      "vocabSlug": "visitor-center",
+      "hasToeicPage": true
+    },
+    {
+      "word": "encourage",
+      "ipa": "/ɪnˈkɜːrɪdʒ/",
+      "pos": "v",
+      "meaning_vi": "khuyến khích",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "booked",
+      "ipa": "/bʊkt/",
+      "pos": "adjective",
+      "meaning_vi": "đã được đặt chỗ trước",
+      "vocabSlug": "booked",
+      "hasToeicPage": true
+    },
+    {
+      "word": "remember",
+      "ipa": "/rɪˈmem.bɚ/",
+      "pos": "v.",
+      "meaning_vi": "ghi nhớ, nhớ làm gì (+ to V)",
+      "vocabSlug": "remember",
+      "hasToeicPage": true
+    },
+    {
+      "word": "do",
+      "ipa": "/duː/",
+      "pos": "v",
+      "meaning_vi": "làm",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "available",
+      "ipa": "/əˈveɪləbl/",
+      "pos": "adjective",
+      "meaning_vi": "có sẵn",
+      "vocabSlug": "available",
+      "hasToeicPage": true
+    },
+    {
+      "word": "throughout",
+      "ipa": "/θruːˈaʊt/",
+      "pos": "preposition",
+      "meaning_vi": "khắp, suốt",
+      "vocabSlug": "throughout",
+      "hasToeicPage": true
+    },
+    {
+      "word": "aboard",
+      "ipa": "/əˈbɔrd/",
+      "pos": "prep/adv",
+      "meaning_vi": "trên tàu, trên xe, trên máy bay",
+      "vocabSlug": "aboard",
+      "hasToeicPage": true
+    },
+    {
+      "word": "opportunity",
+      "ipa": "/ˌɑːpərˈtuːnəti/",
+      "pos": "noun",
+      "meaning_vi": "cơ hội",
+      "vocabSlug": "opportunity",
+      "hasToeicPage": true
+    },
+    {
+      "word": "route",
+      "ipa": "/rut/",
+      "pos": "noun",
+      "meaning_vi": "tuyến đường",
+      "vocabSlug": "route",
+      "hasToeicPage": true
+    },
+    {
+      "word": "architecture",
+      "ipa": "/ˈɑːrkɪtektʃər/",
+      "pos": "noun",
+      "meaning_vi": "kiến trúc",
+      "vocabSlug": "architecture",
+      "hasToeicPage": true
+    },
+    {
+      "word": "board",
+      "ipa": "/bɔːrd/",
+      "pos": "v./n.",
+      "meaning_vi": "lên (máy bay, tàu, xe buýt); bảng thông báo, hội đồng",
+      "vocabSlug": "board",
+      "hasToeicPage": true
+    }
+  ]
+}

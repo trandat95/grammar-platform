@@ -1,0 +1,484 @@
+{
+  "slug": "part-3",
+  "title": "Nghe Chép Chính Tả Part 3 — Hội Thoại Công Sở",
+  "totalCorpusTracks": 390,
+  "sampleCount": 6,
+  "dateModified": "2026-12-17",
+  "tracks": [
+    {
+      "id": "GP-P3-01",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 53: (C), Câu 54: (D), Câu 55: (B)] W: The first item on today's _____ is our _____ to _____ the Morrisville Bridge. Do we have an _____ on that yet? M1: Yes—unfortunately we didn't get the _____ . M2: Yes, the only _____ given was that another _____ company _____ a _____ with a _____ . W: So, what do we know about this _____ ? Have they worked on other _____ ? M1: The only thing I heard was their name—CDQ Construction Company. W: Well, I'd like to _____ about them. Can you two do some _____ before our next meeting?",
+      "full_text": "W: The first item on today's meeting agenda is our bid to renovate the Morrisville Bridge. Do we have an update on that yet? M1: Yes—unfortunately we didn't get the contract. M2: Yes, the only explanation given was that another construction company submitted a proposal with a shorter timeline. W: So, what do we know about this competitor? Have they worked on other local projects? M1: The only thing I heard was their name—CDQ Construction Company. W: Well, I'd like to know more about them. Can you two do some research before our next meeting?",
+      "blank_answers": [
+        "meeting agenda",
+        "bid",
+        "renovate",
+        "update",
+        "contract",
+        "explanation",
+        "construction",
+        "submitted",
+        "proposal",
+        "shorter timeline",
+        "competitor",
+        "local projects",
+        "know more",
+        "research"
+      ],
+      "blank_count": 14,
+      "word_count": 95,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "renovate": {
+          "word": "renovate",
+          "ipa": "/ˈren.ə.veɪt/",
+          "pos": "v.",
+          "meaning_vi": "cải tạo, nâng cấp, tân trang lại (tòa nhà, văn phòng)",
+          "vocabSlug": "renovate",
+          "hasToeicPage": true
+        },
+        "update": {
+          "word": "update",
+          "ipa": "/ˌʌpˈdeɪt/",
+          "pos": "v./n.",
+          "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+          "vocabSlug": "update",
+          "hasToeicPage": true
+        },
+        "contract": {
+          "word": "contract",
+          "ipa": "/ˈkɑntrækt/",
+          "pos": "noun",
+          "meaning_vi": "hợp đồng",
+          "vocabSlug": "contract",
+          "hasToeicPage": true
+        },
+        "construction": {
+          "word": "construction",
+          "ipa": "/kənˈstrʌkʃən/",
+          "pos": "noun",
+          "meaning_vi": "việc xây dựng",
+          "vocabSlug": "construction",
+          "hasToeicPage": true
+        },
+        "proposal": {
+          "word": "proposal",
+          "ipa": "/prəˈpoʊzəl/",
+          "pos": "noun",
+          "meaning_vi": "bản đề xuất",
+          "vocabSlug": "proposal",
+          "hasToeicPage": true
+        },
+        "competitor": {
+          "word": "competitor",
+          "ipa": "/kəmˈpɛtətər/",
+          "pos": "noun",
+          "meaning_vi": "đối thủ cạnh tranh",
+          "vocabSlug": "competitor",
+          "hasToeicPage": true
+        },
+        "research": {
+          "word": "research",
+          "ipa": "/ˈriː.sɜːtʃ/",
+          "pos": "n./v.",
+          "meaning_vi": "nghiên cứu; tiến hành nghiên cứu",
+          "vocabSlug": "research",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P3-02",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 47: (B), Câu 48: (D), Câu 49: (C)] M: Dr. Fuentes, sorry to _____ . Do you have a minute? W: Yes. My nine o'clock _____ patient just _____ . M: I know you're looking for a new _____ . I'd like to _____ someone for the _____ . W: Oh. Who do you have in _____ ? M: Well, a _____ colleague of mine has just _____ back to town. Her name's Kelly Graham, and she has several years of _____ . W: OK. Could you tell Kelly to _____ me her _____ ? I'd be happy to _____ it over.",
+      "full_text": "M: Dr. Fuentes, sorry to interrupt. Do you have a minute? W: Yes. My nine o'clock dental cleaning patient just canceled. M: I know you're looking for a new receptionist. I'd like to recommend someone for the position. W: Oh. Who do you have in mind? M: Well, a former colleague of mine has just moved back to town. Her name's Kelly Graham, and she has several years of experience. W: OK. Could you tell Kelly to send me her r sum? I'd be happy to look it over.",
+      "blank_answers": [
+        "interrupt",
+        "dental cleaning",
+        "canceled",
+        "receptionist",
+        "recommend",
+        "position",
+        "mind",
+        "former",
+        "moved",
+        "experience",
+        "send",
+        "r sum",
+        "look"
+      ],
+      "blank_count": 13,
+      "word_count": 89,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "canceled": {
+          "word": "canceled",
+          "ipa": "/ˈkænsəld/",
+          "pos": "adjective",
+          "meaning_vi": "bị hủy",
+          "vocabSlug": "canceled",
+          "hasToeicPage": true
+        },
+        "recommend": {
+          "word": "recommend",
+          "ipa": "/ˌrek.əˈmend/",
+          "pos": "v.",
+          "meaning_vi": "khuyến nghị, khuyên dùng, giới thiệu",
+          "vocabSlug": "recommend",
+          "hasToeicPage": true
+        },
+        "position": {
+          "word": "position",
+          "ipa": "/pəˈzɪʃ.ən/",
+          "pos": "n./v.",
+          "meaning_vi": "tư thế, vị trí, chức vụ; đặt vào đúng vị trí",
+          "vocabSlug": "position",
+          "hasToeicPage": true
+        },
+        "experience": {
+          "word": "experience",
+          "ipa": "/ɪkˈspɪr.i.əns/",
+          "pos": "n./v.",
+          "meaning_vi": "trải nghiệm, kinh nghiệm; trải qua, tận hưởng",
+          "vocabSlug": "experience",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P3-03",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 38: (A), Câu 39: (D), Câu 40: (A)] W: Thanks for _____ to help me _____ the library's _____ dinner, Klaus. We hope the event _____ in enough money to _____ our children's book section. M: What _____ would you like me to _____ with? W: Well, I could use some help _____ out the _____ . M: OK, I can _____ that. Is there a _____ of _____ available? W: It's in my computer _____ . I'll _____ it to you.",
+      "full_text": "W: Thanks for agreeing to help me organize the library's annual fund-raising dinner, Klaus. We hope the event brings in enough money to expand our children's book section. M: What task would you like me to start with? W: Well, I could use some help sending out the invitations. M: OK, I can take care of that. Is there a list of attendees available? W: It's in my computer files. I'll e-mail it to you.",
+      "blank_answers": [
+        "agreeing",
+        "organize",
+        "annual fund-raising",
+        "brings",
+        "expand",
+        "task",
+        "start",
+        "sending",
+        "invitations",
+        "take care of",
+        "list",
+        "attendees",
+        "files",
+        "e-mail"
+      ],
+      "blank_count": 14,
+      "word_count": 75,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "expand": {
+          "word": "expand",
+          "ipa": "/ɪkˈspænd/",
+          "pos": "v.",
+          "meaning_vi": "mở rộng (quy mô, chi nhánh, dòng sản phẩm)",
+          "vocabSlug": "expand",
+          "hasToeicPage": true
+        },
+        "take care of": {
+          "word": "take care of",
+          "ipa": "/teɪk kɛr ʌv/",
+          "pos": "vocab",
+          "meaning_vi": "chăm sóc",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "list": {
+          "word": "list",
+          "ipa": "/lɪst/",
+          "pos": "n./v.",
+          "meaning_vi": "danh sách; liệt kê, niêm yết (trên thực đơn/sàn chứng khoán)",
+          "vocabSlug": "list",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P3-04",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 62: (C), Câu 63: (C), Câu 64: (D)] W: Hi, Suresh. I'm at the airport _____ for my _____ . I want to meet with a _____ while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information. M: OK. Which day would you _____ to meet with her? W: How about _____ my meeting with the Chicago staff? M: OK. By the way, did you see that our company _____ an _____ for our _____ to the community? It was just announced this morning.",
+      "full_text": "W: Hi, Suresh. I'm at the airport waiting for my flight. I want to meet with a potential investor while I'm in Chicago. Her name's Marta Gomez. I can send you her contact information. M: OK. Which day would you prefer to meet with her? W: How about right after my meeting with the Chicago staff? M: OK. By the way, did you see that our company won an award for our service to the community? It was just announced this morning.",
+      "blank_answers": [
+        "waiting",
+        "flight",
+        "potential investor",
+        "prefer",
+        "right after",
+        "won",
+        "award",
+        "service"
+      ],
+      "blank_count": 8,
+      "word_count": 82,
+      "topic_slug": "du-lich-san-bay",
+      "vocab_hints": {
+        "flight": {
+          "word": "flight",
+          "ipa": "/flaɪt/",
+          "pos": "noun",
+          "meaning_vi": "chuyến bay",
+          "vocabSlug": "flight",
+          "hasToeicPage": true
+        },
+        "award": {
+          "word": "award",
+          "ipa": "/əˈwɔrd/",
+          "pos": "n",
+          "meaning_vi": "giải thường",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "service": {
+          "word": "service",
+          "ipa": "/ˈsɜː.vɪs/",
+          "pos": "n./v.",
+          "meaning_vi": "dịch vụ (phục vụ phòng, chăm sóc khách hàng); bảo dưỡng",
+          "vocabSlug": "service",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P3-05",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 44: (A), Câu 45: (D), Câu 46: (A)] M: Fernanda, I was just looking at the _____ , and I noticed that the national _____ trade show is coming up soon. W: Oh, that's right! It'll be a great _____ for us to _____ the product that we've been _____ —our new _____ vacuum cleaner. M: We'll need to _____ who we want to send to _____ our company at the _____ . W: Well, I know just the _____ person—Kavi. Kavi does a good job of _____ explaining highly _____ concepts in a way that everyone can _____ .",
+      "full_text": "M: Fernanda, I was just looking at the company calendar, and I noticed that the national electronics trade show is coming up soon. W: Oh, that's right! It'll be a great opportunity for us to showcase the product that we've been developing —our new robotic vacuum cleaner. M: We'll need to decide who we want to send to represent our company at the trade show. W: Well, I know just the right person—Kavi. Kavi does a good job of clearly explaining highly technical concepts in a way that everyone can understand.",
+      "blank_answers": [
+        "company calendar",
+        "electronics",
+        "opportunity",
+        "showcase",
+        "developing",
+        "robotic",
+        "decide",
+        "represent",
+        "trade show",
+        "right",
+        "clearly",
+        "technical",
+        "understand"
+      ],
+      "blank_count": 13,
+      "word_count": 91,
+      "topic_slug": "van-phong-hop-hanh",
+      "vocab_hints": {
+        "electronics": {
+          "word": "electronics",
+          "ipa": "/ɪˌlɛkˈtrɑnɪks/",
+          "pos": "noun",
+          "meaning_vi": "đồ điện tử",
+          "vocabSlug": "electronics",
+          "hasToeicPage": true
+        },
+        "opportunity": {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "meaning_vi": "cơ hội",
+          "vocabSlug": "opportunity",
+          "hasToeicPage": true
+        },
+        "showcase": {
+          "word": "showcase",
+          "ipa": "/ˈʃoʊˌkeɪs/",
+          "pos": "noun",
+          "meaning_vi": "buổi triển lãm, giới thiệu sản phẩm",
+          "vocabSlug": "showcase",
+          "hasToeicPage": true
+        }
+      }
+    },
+    {
+      "id": "GP-P3-06",
+      "part": 3,
+      "native_accent": "en-US",
+      "cloze_text": "[Câu 41: (C), Câu 42: (A), Câu 43: (C)] M: Nisreen? This is Lewis. I heard you're going to be _____ for our company _____ , in the New Zealand office. What a great _____ ! W: Yes, thank you. I _____ next month, and I'm really _____ . M: I'm calling to _____ with you about some of our _____ . It's time to _____ the _____ , and I wanted to ask you to _____ of that before you left. W: No problem. I know where those _____ are _____ on our _____ . I'll just need the _____ to _____ them.",
+      "full_text": "M: Nisreen? This is Lewis. I heard you're going to be working for our company overseas, in the New Zealand office. What a great opportunity! W: Yes, thank you. I start next month, and I'm really excited. M: I'm calling to touch base with you about some of our vendor contracts. It's time to renew the contracts, and I wanted to ask you to take care of that before you left. W: No problem. I know where those files are located on our shared computer drive. I'll just need the password to access them.",
+      "blank_answers": [
+        "working",
+        "overseas",
+        "opportunity",
+        "start",
+        "excited",
+        "touch base",
+        "vendor contracts",
+        "renew",
+        "contracts",
+        "take care",
+        "files",
+        "located",
+        "shared computer drive",
+        "password",
+        "access"
+      ],
+      "blank_count": 15,
+      "word_count": 94,
+      "topic_slug": "cong-nghe-he-thong",
+      "vocab_hints": {
+        "overseas": {
+          "word": "overseas",
+          "ipa": "/ˌoʊvərˈsiːz/",
+          "pos": "adjective",
+          "meaning_vi": "ở nước ngoài",
+          "vocabSlug": "overseas",
+          "hasToeicPage": true
+        },
+        "opportunity": {
+          "word": "opportunity",
+          "ipa": "/ˌɑːpərˈtuːnəti/",
+          "pos": "noun",
+          "meaning_vi": "cơ hội",
+          "vocabSlug": "opportunity",
+          "hasToeicPage": true
+        },
+        "excited": {
+          "word": "excited",
+          "ipa": "/ɪkˈsaɪtɪd/",
+          "pos": "adj",
+          "meaning_vi": "hào hứng",
+          "vocabSlug": null,
+          "hasToeicPage": false
+        },
+        "renew": {
+          "word": "renew",
+          "ipa": "/rɪˈnuː/",
+          "pos": "v.",
+          "meaning_vi": "gia hạn, làm mới (hợp đồng, giấy phép)",
+          "vocabSlug": "renew",
+          "hasToeicPage": true
+        },
+        "access": {
+          "word": "access",
+          "ipa": "/ˈæk.ses/",
+          "pos": "n./v.",
+          "meaning_vi": "quyền truy cập, lối vào; truy cập",
+          "vocabSlug": "access",
+          "hasToeicPage": true
+        }
+      }
+    }
+  ],
+  "coreVocab": [
+    {
+      "word": "renovate",
+      "ipa": "/ˈren.ə.veɪt/",
+      "pos": "v.",
+      "meaning_vi": "cải tạo, nâng cấp, tân trang lại (tòa nhà, văn phòng)",
+      "vocabSlug": "renovate",
+      "hasToeicPage": true
+    },
+    {
+      "word": "update",
+      "ipa": "/ˌʌpˈdeɪt/",
+      "pos": "v./n.",
+      "meaning_vi": "cập nhật; bản cập nhật, thông tin mới nhất",
+      "vocabSlug": "update",
+      "hasToeicPage": true
+    },
+    {
+      "word": "contract",
+      "ipa": "/ˈkɑntrækt/",
+      "pos": "noun",
+      "meaning_vi": "hợp đồng",
+      "vocabSlug": "contract",
+      "hasToeicPage": true
+    },
+    {
+      "word": "construction",
+      "ipa": "/kənˈstrʌkʃən/",
+      "pos": "noun",
+      "meaning_vi": "việc xây dựng",
+      "vocabSlug": "construction",
+      "hasToeicPage": true
+    },
+    {
+      "word": "proposal",
+      "ipa": "/prəˈpoʊzəl/",
+      "pos": "noun",
+      "meaning_vi": "bản đề xuất",
+      "vocabSlug": "proposal",
+      "hasToeicPage": true
+    },
+    {
+      "word": "competitor",
+      "ipa": "/kəmˈpɛtətər/",
+      "pos": "noun",
+      "meaning_vi": "đối thủ cạnh tranh",
+      "vocabSlug": "competitor",
+      "hasToeicPage": true
+    },
+    {
+      "word": "research",
+      "ipa": "/ˈriː.sɜːtʃ/",
+      "pos": "n./v.",
+      "meaning_vi": "nghiên cứu; tiến hành nghiên cứu",
+      "vocabSlug": "research",
+      "hasToeicPage": true
+    },
+    {
+      "word": "canceled",
+      "ipa": "/ˈkænsəld/",
+      "pos": "adjective",
+      "meaning_vi": "bị hủy",
+      "vocabSlug": "canceled",
+      "hasToeicPage": true
+    },
+    {
+      "word": "recommend",
+      "ipa": "/ˌrek.əˈmend/",
+      "pos": "v.",
+      "meaning_vi": "khuyến nghị, khuyên dùng, giới thiệu",
+      "vocabSlug": "recommend",
+      "hasToeicPage": true
+    },
+    {
+      "word": "position",
+      "ipa": "/pəˈzɪʃ.ən/",
+      "pos": "n./v.",
+      "meaning_vi": "tư thế, vị trí, chức vụ; đặt vào đúng vị trí",
+      "vocabSlug": "position",
+      "hasToeicPage": true
+    },
+    {
+      "word": "experience",
+      "ipa": "/ɪkˈspɪr.i.əns/",
+      "pos": "n./v.",
+      "meaning_vi": "trải nghiệm, kinh nghiệm; trải qua, tận hưởng",
+      "vocabSlug": "experience",
+      "hasToeicPage": true
+    },
+    {
+      "word": "expand",
+      "ipa": "/ɪkˈspænd/",
+      "pos": "v.",
+      "meaning_vi": "mở rộng (quy mô, chi nhánh, dòng sản phẩm)",
+      "vocabSlug": "expand",
+      "hasToeicPage": true
+    },
+    {
+      "word": "take care of",
+      "ipa": "/teɪk kɛr ʌv/",
+      "pos": "vocab",
+      "meaning_vi": "chăm sóc",
+      "vocabSlug": null,
+      "hasToeicPage": false
+    },
+    {
+      "word": "list",
+      "ipa": "/lɪst/",
+      "pos": "n./v.",
+      "meaning_vi": "danh sách; liệt kê, niêm yết (trên thực đơn/sàn chứng khoán)",
+      "vocabSlug": "list",
+      "hasToeicPage": true
+    }
+  ]
+}

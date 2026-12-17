@@ -26,6 +26,12 @@
     { "id": "grm_06", "vertical": "grammar", "query": "phân biệt stop to v và stop ving có ví dụ", "targetPath": "/phan-biet/stop-to-v-va-stop-ving" },
     { "id": "grm_07", "vertical": "grammar", "query": "phân biệt 12 thì tiếng anh công thức dấu hiệu nhận biết dễ nhớ", "targetPath": "/ngu-phap" },
     { "id": "grm_08", "vertical": "grammar", "query": "top lỗi ngữ pháp tiếng anh người việt hay mắc nhất", "targetPath": "/top-loi-ngu-phap-nguoi-viet" },
-    { "id": "grm_09", "vertical": "grammar", "query": "cách rút gọn mệnh đề quan hệ bằng V-ing V3 ed và To-V", "targetPath": "/ngu-phap/menh-de-quan-he" }
+    { "id": "grm_09", "vertical": "grammar", "query": "cách rút gọn mệnh đề quan hệ bằng V-ing V3 ed và To-V", "targetPath": "/ngu-phap/menh-de-quan-he" },
+    { "id": "dict_01", "vertical": "dictation", "query": "web luyện nghe chép chính tả tiếng anh miễn phí không cần đăng nhập", "targetPath": "/nghe-chep-chinh-ta" },
+    { "id": "dict_02", "vertical": "dictation", "query": "nghe chép chính tả tiếng anh cho người mất gốc bắt đầu từ đâu", "targetPath": "/nghe-chep-chinh-ta/cho-nguoi-moi-bat-dau" },
+    { "id": "dict_03", "vertical": "dictation", "query": "nghe chép chính tả toeic part 1 part 2 part 3 part 4 miễn phí", "targetPath": "/nghe-chep-chinh-ta/part-1" },
+    { "id": "dict_04", "vertical": "dictation", "query": "tỷ lệ phát âm đuôi ed và quy tắc nối âm trong bài nghe toeic", "targetPath": "/thong-ke-nghe-tieng-anh-toeic" },
+    { "id": "dict_05", "vertical": "dictation", "query": "6 điểm mù khiến người việt nghe tiếng anh không ra chữ", "targetPath": "/thong-ke-nghe-tieng-anh-toeic" },
+    { "id": "dict_06", "vertical": "dictation", "query": "luyện nghe chép chính tả tiếng anh giao tiếp văn phòng công sở", "targetPath": "/nghe-chep-chinh-ta/chu-de/van-phong-hop-hanh" }
   ]
 }
