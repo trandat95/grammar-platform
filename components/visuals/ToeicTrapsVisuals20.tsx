@@ -233,7 +233,7 @@ export const ToeicTrapVisual: React.FC<{
       <svg
         viewBox="0 0 300 180"
         width={size}
-        height="auto"
+        style={{ height: "auto", maxWidth: "100%" }}
         role="img"
         aria-label={`Phân biệt bẫy TOEIC: ${meta.pair} — ${meta.tip}`}
         className={`w-full max-w-[320px] rounded-2xl p-2 ${

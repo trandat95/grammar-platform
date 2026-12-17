@@ -2577,7 +2577,7 @@ export const VocabVisual: React.FC<VocabVisualProps> = ({
         <svg
           viewBox="0 0 280 180"
           width={size}
-          height="auto"
+          style={{ height: "auto", maxWidth: "100%" }}
           role="img"
           aria-label={ariaLabel}
           className={`w-full rounded-2xl p-2 transition-all duration-300 hover:scale-[1.02] ${

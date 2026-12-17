@@ -427,7 +427,7 @@ export const GrammarVisual: React.FC<GrammarVisualProps> = ({
       <svg
         viewBox="0 0 300 180"
         width={size}
-        height="auto"
+        style={{ height: "auto", maxWidth: "100%" }}
         role="img"
         aria-label={ariaLabel}
         className={`w-full max-w-[320px] rounded-2xl p-2 transition-transform duration-300 hover:scale-[1.02] ${

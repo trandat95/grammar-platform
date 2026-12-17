@@ -166,7 +166,7 @@ export default async function handler(req: Request) {
     {
       width: 1200,
       height: 630,
-      fonts,
+      ...(fonts.length ? { fonts } : {}),
       headers: {
         "Cache-Control":
           "public, immutable, no-transform, s-maxage=31536000, max-age=31536000",
