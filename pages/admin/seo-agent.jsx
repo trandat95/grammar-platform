@@ -1700,17 +1700,17 @@ export default function AdminSeoAgentDashboard() {
                           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.55rem", marginBottom: "0.85rem" }}>
                             <button
                               type="button"
-                              disabled={Boolean(busyAction)}
-                              onClick={() => runAction("trigger_pc_geo_action", { endpoint: "run-geo-radar" })}
+                              disabled={Boolean(actionBusy)}
+                              onClick={() => triggerAdminAction("trigger_pc_geo_action", { endpoint: "run-geo-radar" })}
                               className="ds-focusable"
                               style={primaryBtnStyle}
                             >
-                              {busyAction === "trigger_pc_geo_action" ? "Đang chạy trên PC..." : "Chạy AI Citation SOV Radar (PC)"}
+                              {actionBusy === "trigger_pc_geo_action" ? "Đang chạy trên PC..." : "Chạy AI Citation SOV Radar (PC)"}
                             </button>
                             <button
                               type="button"
-                              disabled={Boolean(busyAction)}
-                              onClick={() => runAction("trigger_pc_geo_action", { endpoint: "generate-confusable" })}
+                              disabled={Boolean(actionBusy)}
+                              onClick={() => triggerAdminAction("trigger_pc_geo_action", { endpoint: "generate-confusable" })}
                               className="ds-focusable"
                               style={secondaryBtnStyle}
                             >
@@ -1735,16 +1735,16 @@ export default function AdminSeoAgentDashboard() {
                                     <div style={{ display: "flex", gap: "0.4rem" }}>
                                       <button
                                         type="button"
-                                        disabled={Boolean(busyAction)}
-                                        onClick={() => runAction("review_confusable_item", { slug: c.slug, decision: "approve" })}
+                                        disabled={Boolean(actionBusy)}
+                                        onClick={() => triggerAdminAction("review_confusable_item", { slug: c.slug, decision: "approve" })}
                                         style={{ ...primaryBtnStyle, padding: "0.35rem 0.7rem", fontSize: "0.76rem" }}
                                       >
                                         Duyệt xuất bản
                                       </button>
                                       <button
                                         type="button"
-                                        disabled={Boolean(busyAction)}
-                                        onClick={() => runAction("review_confusable_item", { slug: c.slug, decision: "archive" })}
+                                        disabled={Boolean(actionBusy)}
+                                        onClick={() => triggerAdminAction("review_confusable_item", { slug: c.slug, decision: "archive" })}
                                         style={{ ...secondaryBtnStyle, padding: "0.35rem 0.7rem", fontSize: "0.76rem" }}
                                       >
                                         Bỏ qua
