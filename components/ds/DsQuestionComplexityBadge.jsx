@@ -94,7 +94,7 @@ export default function DsQuestionComplexityBadge({ questionId, isLight = false,
           }}
         >
           <KitIcon name="bolt" size={12} color="var(--ds-accent)" />
-          <span>{twins.length} Câu sinh đôi cùng bẫy</span>
+          <span>{twins.length} Câu tương tự cùng bẫy</span>
         </button>
       )}
     </div>

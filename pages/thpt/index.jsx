@@ -192,7 +192,7 @@ export default function ThptHubPage() {
         ? 'Nền tảng'
         : rawBand.includes('Nâng cao') || rawBand.includes('Vận dụng')
         ? 'Nâng cao'
-        : 'Chuẩn 2026';
+        : 'Chuẩn 2027';
       return {
         chip: `Đề ${numStr}`,
         title: `Đề Độc Quyền #${numStr} · ${levelTag}`,

@@ -1572,7 +1572,7 @@ export default function SentenceXRayCard({
                   }}
                 >
                   <KitIcon name="target" size={13} />
-                  <span>Làm ngay Câu Sinh Đôi gỡ điểm tại đây</span>
+                  <span>Làm ngay Câu Tương Tự gỡ điểm tại đây</span>
                 </button>
                 <button
                   type="button"
@@ -1640,7 +1640,7 @@ export default function SentenceXRayCard({
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.8rem', padding: '0.38rem 0.75rem' }}
             >
               <KitIcon name="target" size={13} />
-              <span>Câu Sinh Đôi <span className="ge-hide-mobile">Twin-Questions (State 4)</span></span>
+              <span>Câu Tương Tự <span className="ge-hide-mobile">Twin-Questions (State 4)</span></span>
             </button>
           </div>
 
@@ -1697,7 +1697,7 @@ export default function SentenceXRayCard({
                 <div className="toeic-formula-box standard">
                   <div className="toeic-formula-title" style={{ display: 'flex', alignItems: 'center', gap: '0.35rem', flexWrap: 'wrap' }}>
                     <KitIcon name="check-circle" size={14} />
-                    <span>GIẢI THÍCH LOGIC SOI CÂU X-RAY:</span>
+                    <span>GIẢI THÍCH LOGIC PHÂN TÍCH CÂU X-RAY:</span>
                     {keyClueText && (
                       <ToeicBadge variant="primary">{keyClueText}</ToeicBadge>
                     )}
@@ -2196,7 +2196,7 @@ export default function SentenceXRayCard({
                   <div className="toeic-flex-between" style={{ marginBottom: '0.75rem', flexWrap: 'wrap', gap: '0.5rem' }}>
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap' }}>
                       <ToeicBadge variant="warning" icon="target">
-                        Câu Sinh Đôi #{activeTwinIdx + 1}/{twinQuestions.length}
+                        Câu Tương Tự #{activeTwinIdx + 1}/{twinQuestions.length}
                       </ToeicBadge>
                       <span style={{ fontSize: '0.75rem', color: 'var(--ds-text-muted)', fontWeight: 700 }}>
                         #{currentTwin.id}
@@ -2332,7 +2332,7 @@ export default function SentenceXRayCard({
                             }}
                           >
                             {currentTwinAnswer === currentTwin.correct_answer
-                              ? '✓ Xuất sắc! Bạn đã gỡ điểm thành công ở câu sinh đôi này!'
+                              ? '✓ Xuất sắc! Bạn đã gỡ điểm thành công ở câu tương tự này!'
                               : `✗ Đáp án đúng là (${currentTwin.correct_answer}) "${currentTwin.options?.[currentTwin.correct_answer]}".`}
                           </span>
                           {currentTwin?.id && (
@@ -2351,7 +2351,7 @@ export default function SentenceXRayCard({
                             className="toeic-btn toeic-btn-sm toeic-btn-primary"
                             style={{ padding: '0.3rem 0.75rem', fontSize: '0.76rem', fontWeight: 800 }}
                           >
-                            Luyện tiếp Câu sinh đôi #{activeTwinIdx + 2} &rarr;
+                            Luyện tiếp Câu tương tự #{activeTwinIdx + 2} &rarr;
                           </button>
                         )}
                       </div>

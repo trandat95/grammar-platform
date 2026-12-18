@@ -5747,7 +5747,7 @@ export default function Home() {
                     <div>
                       <span className="pg-fc-pill pg-fc-pill--gold">
                         <KitIcon name="books" size={12} />
-                        <span>1,000 Từ TOEIC</span>
+                        <span>1.919 Từ TOEIC</span>
                       </span>
                       <div className="pg-fc-title" style={{ marginTop: "0.42rem" }}>
                         Flashcard 3D · Ôn từ sắp quên

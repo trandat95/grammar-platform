@@ -39,7 +39,7 @@ export default function DsMinimalPairDrillCard({ questionId, isLight = false }) 
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", flexWrap: "wrap", gap: "0.4rem" }}>
         <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", color: T.accent, fontSize: "0.76rem", fontWeight: 900 }}>
           <KitIcon name="bolt" size={14} color={T.accent} />
-          <span>THỬ THÁCH CÂU ĐỐI CHỨNG (MINIMAL PAIR · DS-4)</span>
+          <span>THỬ THÁCH CÂU ĐỐI CHỨNG</span>
         </div>
         <span style={{ fontSize: "0.7rem", fontWeight: 700, color: T.textMuted }}>
           Đảo 1 chi tiết cú pháp → Đáp án đổi ngược
