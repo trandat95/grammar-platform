@@ -78,7 +78,7 @@ function getBandDiagnosis(total, readingScore, listeningScore) {
         "Ngữ pháp nền tảng của bạn đã chắc. Để vượt ngưỡng 800+, trọng tâm chuyển sang nhận diện Paraphrase ở Part 3–4–7, rút gọn mệnh đề nâng cao và quản trị thời gian 75 phút Reading.",
       dnaFocus: [
         "Giảm thời gian làm Part 5 + 6 xuống dưới 20 phút để dành trọn 55 phút cho Part 7.",
-        "Ôn trọn 1.000 từ vựng & collocation văn phòng theo ngữ cảnh bằng FSRS-4.5.",
+        "Ôn trọn 1.919 từ vựng & collocation văn phòng theo ngữ cảnh bằng FSRS-4.5.",
         "Tập trung các chủ điểm nâng cao: Đảo ngữ, Câu điều kiện hỗn hợp, Mệnh đề phân từ.",
       ],
       primaryLink: { href: "/de-thi-toeic", label: "Luyện Đề Mô phỏng nâng cao" },

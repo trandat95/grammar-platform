@@ -877,7 +877,7 @@ export default function ThptExamStudio({
                 Phòng Thi Thật (Tập Trung 50 Phút)
               </h2>
               <p style={{ fontSize: '0.86rem', color: 'var(--ds-text-secondary)', lineHeight: 1.6, margin: '0 0 0.75rem 0' }}>
-                Đồng hồ đếm ngược 50 phút chuẩn phòng thi, ẩn thanh điều hướng để tập trung tối đa 100%, tự động chấm thang điểm 10.0 và vẽ biểu đồ 6 kỹ năng chuẩn 2026 sau khi nộp bài.
+                Đồng hồ đếm ngược 50 phút chuẩn phòng thi, ẩn thanh điều hướng để tập trung tối đa 100%, tự động chấm thang điểm 10.0 và vẽ biểu đồ 6 kỹ năng chuẩn 2027 sau khi nộp bài.
               </p>
               <ul style={{ margin: 0, paddingLeft: '1.15rem', fontSize: '0.82rem', color: 'var(--ds-text-muted)', lineHeight: 1.7 }}>
                 <li>Màn hình chia đôi bài đọc chuẩn giấy in + phiếu 40 câu</li>

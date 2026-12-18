@@ -23,7 +23,7 @@ const VIP_BENEFITS = [
   },
   {
     icon: "brain",
-    title: "1.000 Từ vựng FSRS-4.5 & 540 Audio Dictation",
+    title: "1.919 Từ vựng FSRS-4.5 & 1.620 Audio Dictation",
     desc: "Ôn tập giãn cách thông minh không giới hạn thẻ, luyện nghe chép chính tả đa tốc độ US/UK.",
   },
 ];

@@ -48,7 +48,7 @@ export default function DsStaminaDecayCard({ summary, isLight = false }) {
         <div style={{ display: "flex", alignItems: "center", gap: "0.45rem" }}>
           <KitIcon name="bolt" size={16} color={T.accent} />
           <span style={{ fontSize: "0.92rem", fontWeight: 800, color: T.textHeading }}>
-            Phân Tích Nhịp Độ & Thể Lực Làm Bài (DS-2)
+            Phân Tích Nhịp Độ & Thể Lực Làm Bài
           </span>
         </div>
         {hasFatigue ? (

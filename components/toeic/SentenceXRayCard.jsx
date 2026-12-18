@@ -1640,7 +1640,7 @@ export default function SentenceXRayCard({
               style={{ display: 'inline-flex', alignItems: 'center', gap: '0.3rem', fontSize: '0.8rem', padding: '0.38rem 0.75rem' }}
             >
               <KitIcon name="target" size={13} />
-              <span>Câu Tương Tự <span className="ge-hide-mobile">Twin-Questions (State 4)</span></span>
+              <span>Câu Tương Tự</span>
             </button>
           </div>
 

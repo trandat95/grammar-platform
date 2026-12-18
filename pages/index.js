@@ -8784,7 +8784,7 @@ export default function Home() {
                                 cursor: "pointer",
                               }}
                             >
-                              ⚡ Ôn Câu Sinh Đôi
+                              ⚡ Ôn Câu Tương Tự
                             </button>
                             <button
                             onClick={() => removeMistakeRecord(item.id)}
@@ -9015,7 +9015,7 @@ export default function Home() {
         }}
         onAwardXp={(xpAmt) => {
           persistTracker((prev) => ({ ...prev, xp: (prev.xp || 0) + xpAmt }));
-          triggerXpGain(xpAmt, `Phá bẫy Câu Sinh Đôi: +${xpAmt} XP!`);
+          triggerXpGain(xpAmt, `Phá bẫy Câu Tương Tự: +${xpAmt} XP!`);
         }}
       />
     </AppShell2026>

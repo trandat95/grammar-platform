@@ -198,7 +198,7 @@ export default function SeoLessonRichBlocks({ enrichment }) {
       {/* 6. Contrastive Minimal Pair ("Change 1 Word -> Answer Flips") */}
       {hasMinimalPair && (
         <section style={cardStyle}>
-          <span style={pillStyle}>ĐỐI CHỨNG MINIMAL PAIR (ĐỔI 1 TỪ — LẬT ĐÁP ÁN)</span>
+          <span style={pillStyle}>CÂU ĐỐI CHỨNG (ĐỔI 1 TỪ — LẬT ĐÁP ÁN)</span>
           <h2 style={{ ...h2Style, marginTop: "0.45rem" }}>
             🔄 Cảnh Giác Khi Đề Thi Đổi Ngữ Cảnh Chỉ 1 Từ
           </h2>

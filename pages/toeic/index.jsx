@@ -100,7 +100,7 @@ export default function ToeicHubPage() {
     },
     {
       id: 'practice',
-      title: 'Luyện 24 Dạng Bài (Soi Câu X-Ray)',
+      title: 'Luyện 24 Dạng Bài (Phân Tích Câu X-Ray)',
       desc: 'Đánh dấu từ khóa trước/sau chỗ trống để chọn nhanh và luyện lại câu cùng dạng.',
       badge: '2.371 câu • 24 Chủ Điểm',
       badgeVariant: 'success',

@@ -54,7 +54,7 @@ export default function AiPowerShowcase2026({
       id: "xray",
       iconName: "tool-xray",
       label: "1. Soi Cấu Trúc Câu (X-Ray)",
-      shortLabel: "1. Soi Câu X-Ray",
+      shortLabel: "1. Phân Tích Câu X-Ray",
       tag: "Giải trong 3s",
     },
     {

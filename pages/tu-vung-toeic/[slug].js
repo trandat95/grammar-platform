@@ -263,7 +263,7 @@ export default function VocabWordSeoPage({
               Ngữ pháp liên quan: {relatedGrammar.label}
             </Link>
             <Link href="/tu-vung-toeic" className="ds-focusable" style={secondaryCtaStyle}>
-              Xem đủ 1.000 từ vựng TOEIC
+              Xem đủ 1.919 từ vựng TOEIC
             </Link>
           </div>
         </header>

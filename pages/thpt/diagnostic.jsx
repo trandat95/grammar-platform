@@ -198,7 +198,7 @@ export default function ThptDiagnosticPage() {
         <title>Đo Trình Độ Tiếng Anh THPT 15 Phút — Chấm Điểm Thang 10 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Làm bài kiểm tra nhanh 20 câu trong 15 phút phủ đủ 6 dạng bài thi THPT Quốc Gia chuẩn 2026. Nhận ngay điểm dự kiến thang 10.0 và lộ trình ôn thi cá nhân hóa."
+          content="Làm bài kiểm tra nhanh 20 câu trong 15 phút phủ đủ 6 dạng bài thi THPT Quốc Gia chuẩn 2027. Nhận ngay điểm dự kiến thang 10.0 và lộ trình ôn thi cá nhân hóa."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt/diagnostic" />
       </Head>

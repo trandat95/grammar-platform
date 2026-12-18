@@ -283,10 +283,10 @@ export default function ThptHubPage() {
   return (
     <>
       <Head>
-        <title>Thi THPT Quốc Gia Tiếng Anh 2026–2027 — 81 Đề Chuẩn Mới 2026 | GrammarPro.io.vn</title>
+        <title>Thi THPT Quốc Gia Tiếng Anh 2026–2027 — 81 Đề Chuẩn Mới 2027 | GrammarPro.io.vn</title>
         <meta
           name="description"
-          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2026 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi."
+          content="Phòng thi thử THPT Quốc Gia tiếng Anh chuẩn cấu trúc mới 2027 (40 câu · 50 phút · thang điểm 10): 20 đề độc quyền 2027, 61 đề Sở/Trường 2025–2026, 6 gói luyện dạng bài và 703 từ vựng hay thi."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/thpt" />
       </Head>
@@ -346,7 +346,7 @@ export default function ThptHubPage() {
                 <div style={{ maxWidth: '610px', flex: '1 1 300px' }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.55rem' }}>
                     <ToeicBadge variant="warning">Còn {countdown.daysLeft} ngày tới Kỳ thi THPT {countdown.targetYear}</ToeicBadge>
-                    <ToeicBadge variant="primary">81 Đề Chuẩn 2026 · 40 Câu / 50p</ToeicBadge>
+                    <ToeicBadge variant="primary">81 Đề Chuẩn 2027 · 40 Câu / 50p</ToeicBadge>
                   </div>
 
                   <h1
