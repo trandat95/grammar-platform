@@ -40,7 +40,7 @@ export default async function handler(req, res) {
     const fcId = Number.parseInt(String(flashcardId), 10);
     const parsedRating = Number.parseInt(String(rating), 10);
 
-    if (!Number.isInteger(fcId) || fcId < 1 || fcId > 1000) {
+    if (!Number.isInteger(fcId) || fcId < 1 || fcId > 2500) {
       return res.status(422).json({ success: false, error: "Mã thẻ flashcardId không hợp lệ.", correlationId });
     }
     if (!Number.isInteger(parsedRating) || parsedRating < 1 || parsedRating > 4) {

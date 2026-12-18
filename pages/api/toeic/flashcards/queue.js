@@ -46,7 +46,7 @@ export default async function handler(req, res) {
     const candidateSet = new Set();
     for (const rawId of Array.isArray(flashcardIds) ? flashcardIds : []) {
       const n = Number.parseInt(String(rawId), 10);
-      if (Number.isInteger(n) && n >= 1 && n <= 1000) candidateSet.add(n);
+      if (Number.isInteger(n) && n >= 1 && n <= 2500) candidateSet.add(n);
     }
     for (const rawW of Array.isArray(words) ? words : []) {
       const fc = FlashcardRepository.findByWord(rawW);
