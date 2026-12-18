@@ -3,7 +3,11 @@ import Link from "next/link";
 import { KitIcon } from "../../ui-2026/KitIcon";
 import { ToeicBadge } from "../ui";
 import DsVocabPmiCard from "../../ds/DsVocabPmiCard";
+import HandcraftedVocabSvg from "../../visuals/HandcraftedVocabSvg";
+import { SVG_ENHANCEMENTS_ENABLED } from "../../visuals/SafeVisualBox";
 import { buildClientOfflineFlashcardSvgDataUri } from "../../../lib/toeic/flashcard-client-store";
+
+const _flashcardSvgCache = new Map();
 import { FSRS_STATES, previewAllRatings } from "../../../lib/toeic/flashcard-fsrs";
 
 const SRS_STATE_BADGES = {
@@ -31,6 +35,7 @@ export default function ToeicFlashcard3D({
 }) {
   const [imgSrc, setImgSrc] = useState("");
   const [preferSvgCard, setPreferSvgCard] = useState(false);
+  const [handcraftedSvg, setHandcraftedSvg] = useState(null);
   const [isSpeaking, setIsSpeaking] = useState(false);
   const [studyMode, setStudyMode] = useState("flashcard"); // 'flashcard' | 'cloze'
   const [clozeInput, setClozeInput] = useState("");
@@ -55,7 +60,32 @@ export default function ToeicFlashcard3D({
     setClozeChecked(null);
     setNoteOpen(false);
     setNoteDraft(srsRecord?.personal_mnemonic_note || "");
-  }, [card?.id, srsRecord?.custom_image_url, srsRecord?.personal_mnemonic_note, fallbackSvg, isVocabCard]);
+
+    if (!SVG_ENHANCEMENTS_ENABLED || !card?.word) {
+      setHandcraftedSvg(null);
+      return;
+    }
+    const cacheKey = String(card.word).toLowerCase().trim();
+    if (_flashcardSvgCache.has(cacheKey)) {
+      setHandcraftedSvg(_flashcardSvgCache.get(cacheKey));
+      return;
+    }
+    let cancelled = false;
+    fetch(`/api/toeic/flashcards/svg?word=${encodeURIComponent(card.word)}`)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data) => {
+        if (cancelled) return;
+        const entry = data?.svg || null;
+        _flashcardSvgCache.set(cacheKey, entry);
+        setHandcraftedSvg(entry);
+      })
+      .catch(() => {
+        if (!cancelled) setHandcraftedSvg(null);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [card?.id, card?.word, srsRecord?.custom_image_url, srsRecord?.personal_mnemonic_note, fallbackSvg, isVocabCard]);
 
   useEffect(() => {
     return () => {
@@ -243,18 +273,27 @@ export default function ToeicFlashcard3D({
           <div className="toeic-flashcard-front">
             {/* 4-Layer Visual Media Header */}
             <div className="toeic-fc-media-wrap">
-              <img
-                src={preferSvgCard ? fallbackSvg : imgSrc || fallbackSvg}
-                alt={`${card.word} - ${card.visual_media?.visual_scene_keywords || ""}`}
-                onError={() => {
-                  if (imgSrc !== fallbackSvg) {
-                    setImgSrc(fallbackSvg);
-                  }
-                }}
-                className="toeic-fc-media-img"
-                loading="lazy"
-                referrerPolicy="no-referrer"
-              />
+              {handcraftedSvg ? (
+                <HandcraftedVocabSvg
+                  svgEntry={handcraftedSvg}
+                  word={card.word}
+                  meaning={card.meaning_vi}
+                  compact
+                />
+              ) : (
+                <img
+                  src={preferSvgCard ? fallbackSvg : imgSrc || fallbackSvg}
+                  alt={`${card.word} - ${card.visual_media?.visual_scene_keywords || ""}`}
+                  onError={() => {
+                    if (imgSrc !== fallbackSvg) {
+                      setImgSrc(fallbackSvg);
+                    }
+                  }}
+                  className="toeic-fc-media-img"
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                />
+              )}
               <div className="toeic-fc-media-scrim" />
 
               {/* Top Left Badge: Module & Topic */}
