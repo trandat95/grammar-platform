@@ -48,6 +48,7 @@ const nextConfig = {
       "/tu-vung-toeic/[slug]": [
         "./data/toeic/flashcards_lite.json",
         "./data/seo/unified_vocab_thpt_bridge.json",
+        "./data/toeic/vocab_svg_handcrafted.json",
       ],
       "/de-thi-thpt/[slug]": [
         "./data/seo/thpt_seo_index.json",

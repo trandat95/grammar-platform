@@ -5,6 +5,7 @@ import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import SafeVisualBox from "../../components/visuals/SafeVisualBox";
+import HandcraftedVocabSvg from "../../components/visuals/HandcraftedVocabSvg";
 import {
   VocabVisual,
   resolveVisualArchetype,
@@ -76,6 +77,7 @@ export default function VocabWordSeoPage({
   thptBridge = null,
   wordFamily = [],
   relatedConfusablePairs = [],
+  handcraftedSvg = null,
   prevWord,
   nextWord,
   siblingWords,
@@ -207,16 +209,24 @@ export default function VocabWordSeoPage({
           )}
 
           <SafeVisualBox style={{ marginTop: "1.1rem", display: "flex", flexWrap: "wrap", gap: "1rem", alignItems: "center" }}>
-            <VocabVisual
-              archetype={resolveVisualArchetype({
-                word: card.word,
-                meaningVi: card.meaningVi,
-                topic: card.topicNameVi,
-              })}
-              word={card.word}
-              meaning={card.meaningVi}
-              speakOnClick
-            />
+            {handcraftedSvg ? (
+              <HandcraftedVocabSvg
+                svgEntry={handcraftedSvg}
+                word={card.word}
+                meaning={card.meaningVi}
+              />
+            ) : (
+              <VocabVisual
+                archetype={resolveVisualArchetype({
+                  word: card.word,
+                  meaningVi: card.meaningVi,
+                  topic: card.topicNameVi,
+                })}
+                word={card.word}
+                meaning={card.meaningVi}
+                speakOnClick
+              />
+            )}
             <div style={{ flex: "1 1 280px" }}>
               <PronunciationShadowChecker targetText={card.word} ipa={card.ipaUs} />
             </div>
