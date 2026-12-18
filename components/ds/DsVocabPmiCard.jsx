@@ -60,12 +60,12 @@ export default function DsVocabPmiCard({ flashcardId, isLight = false }) {
       {colls.length > 0 && (
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0.35rem", alignItems: "center" }}>
           <span style={{ fontSize: "0.72rem", fontWeight: 800, color: "var(--ds-text-secondary)" }}>
-            Cụm hay đi kèm (PMI):
+            Cụm hay đi kèm:
           </span>
           {colls.map((c, idx) => (
             <span
               key={idx}
-              title={`PMI: ${c.pmi} · Tần suất: ${c.freq} lần`}
+              title={`Độ gắn kết: ${c.pmi} · Tần suất: ${c.freq} lần`}
               style={{
                 padding: "0.18rem 0.5rem",
                 borderRadius: "8px",

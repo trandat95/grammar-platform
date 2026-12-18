@@ -44,14 +44,14 @@ export default async function handler(req: Request) {
   const pos = sanitizePublicText(searchParams.get("pos") || "").slice(0, 20);
   const ipa = sanitizePublicText(searchParams.get("ipa") || "").slice(0, 40);
   const sub = sanitizePublicText(
-    searchParams.get("sub") || "Học Ngữ Pháp Tiếng Anh & Luyện Thi TOEIC Chuẩn FSRS-4.5"
+    searchParams.get("sub") || "Học Ngữ Pháp Tiếng Anh & Luyện Thi TOEIC Thông Minh"
   ).slice(0, 120);
 
   const t = THEMES[themeKey] ?? THEMES.gradient;
   const badgeMap = {
     vocab: "Từ vựng TOEIC",
     grammar: "12 Chuyên đề Ngữ pháp",
-    diagnostic: "Test Trình Độ AI IRT 3PL",
+    diagnostic: "Test Trình Độ AI Thích Ứng",
     blog: "Cẩm Nang Tự Học TOEIC",
   };
 
@@ -159,7 +159,7 @@ export default async function handler(req: Request) {
           }}
         >
           <span>Ví dụ song ngữ • Word Family • Collocation • Bài tập TOEIC</span>
-          <span style={{ color: t.accent, fontWeight: 700 }}>FSRS-4.5 &amp; AI IRT 3PL</span>
+          <span style={{ color: t.accent, fontWeight: 700 }}>Ôn Tập Thông Minh &amp; AI Thích Ứng</span>
         </div>
       </div>
     ),

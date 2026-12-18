@@ -26,17 +26,17 @@ export default function ToeicDiagnosticPage() {
   return (
     <>
       <Head>
-        <title>Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Miễn Phí (AI IRT 3PL) | GrammarPro</title>
+        <title>Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Miễn Phí (AI Thích Ứng) | GrammarPro</title>
         <meta
           name="description"
           content="Làm bài kiểm tra năng lực ngữ pháp và TOEIC thích ứng 3 chặng miễn phí không cần đăng nhập — trả ngay band điểm và Bản đồ Lỗi sai Error DNA tại GrammarPro."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/diagnostic" />
-        <meta key="og:title" property="og:title" content="Kiểm Tra Trình Độ Tiếng Anh & TOEIC Miễn Phí (AI IRT 3PL) | GrammarPro" />
+        <meta key="og:title" property="og:title" content="Kiểm Tra Trình Độ Tiếng Anh & TOEIC Miễn Phí (AI Thích Ứng) | GrammarPro" />
         <meta
           key="og:description"
           property="og:description"
-          content="Đánh giá năng lực ngữ pháp & TOEIC miễn phí không cần đăng nhập theo mô hình IRT 3PL & Bản đồ Lỗi sai Error DNA."
+          content="Đánh giá năng lực ngữ pháp & TOEIC miễn phí không cần đăng nhập theo lộ trình AI thích ứng & Bản đồ Lỗi sai."
         />
         <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/toeic/diagnostic" />
         <script
@@ -45,7 +45,7 @@ export default function ToeicDiagnosticPage() {
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "LearningResource",
-              name: "Kiểm Tra Trình Độ Tiếng Anh & TOEIC Thích Ứng AI IRT 3PL",
+              name: "Kiểm Tra Trình Độ Tiếng Anh & TOEIC Thích Ứng AI",
               description: "Bài kiểm tra đầu vào thích ứng miễn phí giúp xác định band điểm và bản đồ lỗ hổng ngữ pháp cá nhân.",
               url: "https://grammarpro.io.vn/toeic/diagnostic",
               inLanguage: "vi",
@@ -85,7 +85,7 @@ export default function ToeicDiagnosticPage() {
             </div>
 
             <h1 style={{ margin: '0 0 0.75rem', fontSize: '1.35rem', fontWeight: 900, color: 'var(--ds-text-heading)' }}>
-              Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Thích Ứng Miễn Phí (AI IRT 3PL)
+              Kiểm Tra Trình Độ Tiếng Anh &amp; TOEIC Thích Ứng Miễn Phí (AI Thông Minh)
             </h1>
 
             <ToeicDiagnosticSession

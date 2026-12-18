@@ -311,7 +311,7 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
               </li>
               <li>
                 <Link href="/tu-vung-toeic" style={footerLinkStyle}>
-                  1.919 Từ vựng TOEIC (FSRS)
+                  1.919 Từ vựng TOEIC
                 </Link>
               </li>
               <li>

@@ -383,7 +383,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
     if (currentIndex < displayedDeck.length - 1) {
       setCurrentIndex((prev) => prev + 1);
     } else {
-      showToast("Hoàn thành lượt ôn tập bộ thẻ này! Dữ liệu FSRS-4.5 đã được lưu.");
+      showToast("Hoàn thành lượt ôn tập bộ thẻ này! Tiến độ đã được lưu.");
       setCurrentIndex(0);
     }
   };
@@ -445,7 +445,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
   return (
     <>
       <Head>
-        <title>Kho 1.919 Flashcard New TOEIC 2027 &amp; Ôn Tập FSRS-4.5 | GrammarPro</title>
+        <title>Kho 1.919 Flashcard New TOEIC 2027 &amp; Ôn Tập Thông Minh | GrammarPro</title>
         <meta name="robots" content="noindex, follow" />
         <meta
           name="description"
@@ -459,7 +459,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
         onSelectView={handleSelectView}
         isLight={isLight}
         onToggleTheme={toggleTheme}
-        currentChapterTitle="1.919 Flashcard TOEIC (FSRS-4.5)"
+        currentChapterTitle="1.919 Flashcard TOEIC Thông Minh"
       >
         <div className="toeic-page-wrap">
           <div className="toeic-container" style={{ maxWidth: "860px" }}>
@@ -483,7 +483,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
               <div style={{ display: "flex", alignItems: "center", gap: "0.4rem", flexWrap: "wrap" }}>
                 <ToeicBadge variant={isVip ? "success" : "muted"} icon={isVip ? "crown" : "book"}>
                   {isVip
-                    ? "VIP · Mở khóa 1.919 thẻ FSRS"
+                    ? "VIP · Mở khóa 1.919 thẻ ôn tập"
                     : `Miễn phí: ${srsSummary.tracked}/${FREE_TIER_LIMITS.maxSrsCards} thẻ đang theo dõi`}
                 </ToeicBadge>
               </div>
@@ -626,7 +626,7 @@ export default function MistakesSrsPage({ initialTab = "due" }) {
             {loading ? (
               <div className="toeic-card" style={{ padding: "3rem 1.5rem", textAlign: "center" }}>
                 <p style={{ margin: 0, fontWeight: 700, color: "var(--ds-text-muted)" }}>
-                  Đang nạp bộ 1.919 Flashcard New TOEIC 2027 &amp; lịch FSRS-4.5...
+                  Đang nạp bộ 1.919 Flashcard New TOEIC 2027 &amp; lịch ôn tập...
                 </p>
               </div>
             ) : activeTab === "audio_quiz" ? (

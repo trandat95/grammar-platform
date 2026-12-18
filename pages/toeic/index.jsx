@@ -312,7 +312,7 @@ export default function ToeicHubPage() {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.45rem', flexWrap: 'wrap', marginBottom: '0.25rem' }}>
                       <KitIcon name="books" size={16} color="var(--ds-accent)" />
                       <span style={{ fontSize: '0.96rem', fontWeight: 800, color: 'var(--ds-text)' }}>
-                        Kho 1.919 Từ Vựng New TOEIC 2027 &amp; Flashcard 3D (FSRS-4.5)
+                        Kho 1.919 Từ Vựng New TOEIC 2027 &amp; Flashcard 3D Thông Minh
                       </span>
                       <ToeicBadge variant="primary">12 Modules · 59 Chủ Đề</ToeicBadge>
                     </div>
@@ -333,7 +333,7 @@ export default function ToeicHubPage() {
                       className="toeic-btn toeic-btn-secondary"
                       style={{ textDecoration: 'none', fontSize: '0.82rem', padding: '0.55rem 0.9rem' }}
                     >
-                      Ôn FSRS Hôm Nay
+                      Ôn Tập Hôm Nay
                     </Link>
                   </div>
                 </div>

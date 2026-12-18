@@ -97,7 +97,7 @@ export default function DiagnosticRadarDashboard({
           <div>
             <div style={{ display: 'inline-flex', alignItems: 'center', gap: '0.5rem', marginBottom: '0.5rem' }}>
               <ToeicBadge variant="primary" icon="target">
-                Kết Quả Đánh Giá Năng Lực AI (IRT 3PL)
+                Kết Quả Đánh Giá Năng Lực AI
               </ToeicBadge>
             </div>
             <h2 style={{ fontSize: '1.75rem', fontWeight: 800, margin: '0 0 0.5rem 0', color: 'var(--ds-text)', letterSpacing: '-0.02em' }}>
@@ -468,7 +468,7 @@ export default function DiagnosticRadarDashboard({
           weakTopics={topFocusTopics}
           errorPatterns={detectedErrorPatterns}
           title="Lộ Trình Vá Lỗ Hổng Ngữ Pháp Bằng Quest 3 Phút"
-          subtitle="Dựa trên kết quả chẩn đoán IRT 3PL & 15 mẫu lỗi nhận thức, hệ thống đã xếp sẵn các bài Quest 3 phút phù hợp nhất cho bạn."
+          subtitle="Dựa trên kết quả chẩn đoán AI thích ứng & 15 mẫu lỗi thường gặp, hệ thống đã xếp sẵn các bài Quest 3 phút phù hợp nhất cho bạn."
         />
       )}
 

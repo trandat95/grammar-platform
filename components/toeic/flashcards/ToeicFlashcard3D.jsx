@@ -930,8 +930,8 @@ export default function ToeicFlashcard3D({
                 }}
               >
                 <span>
-                  FSRS-4.5 · Độ ổn định (S): {Number(srsRecord?.stability || card.spaced_repetition_defaults?.initial_stability || 1).toFixed(1)}d
-                  {" · "}Độ khó (D): {Number(srsRecord?.difficulty || card.spaced_repetition_defaults?.initial_difficulty || 5).toFixed(1)}
+                  Ôn tập thông minh · Độ bền ghi nhớ: {Number(srsRecord?.stability || card.spaced_repetition_defaults?.initial_stability || 1).toFixed(1)} ngày
+                  {" · "}Mức độ khó: {Number(srsRecord?.difficulty || card.spaced_repetition_defaults?.initial_difficulty || 5).toFixed(1)}
                 </span>
                 <span>Lượt ôn: {srsRecord?.reps || 0} · Quên: {srsRecord?.lapses || 0}</span>
               </div>

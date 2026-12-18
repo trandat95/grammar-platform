@@ -320,7 +320,7 @@ export default function ToeicDiagnosticSession({
             : `Đang phân tích Chặng ${currentStage} & chuẩn bị câu hỏi thích ứng Chặng ${currentStage + 1}...`}
         </h3>
         <p style={{ fontSize: '0.85rem', color: 'var(--ds-text-muted)' }}>
-          Hệ thống AI ước lượng năng lực IRT 3PL theo thời gian thực
+          Hệ thống AI đang ước lượng năng lực theo thời gian thực
         </p>
       </div>
     );
@@ -567,7 +567,7 @@ export default function ToeicDiagnosticSession({
                     disabled={isSubmitting}
                   >
                     {isSubmitting
-                      ? 'Đang tính điểm IRT...'
+                      ? 'Đang tính điểm năng lực...'
                       : currentStage === 3
                       ? 'Hoàn thành & Xem kết quả'
                       : `Nộp Chặng ${currentStage} & Chuyển Chặng ${currentStage + 1}`}
