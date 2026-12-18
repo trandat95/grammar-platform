@@ -30,7 +30,7 @@
   min-height: calc(100vh - var(--ds-header-h, 56px));
   background-color: var(--ds-bg);
   color: var(--ds-text);
-  font-family: 'Be Vietnam Pro', system-ui, -apple-system, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, -apple-system, sans-serif;
   padding: 1.25rem 0.75rem calc(5.5rem + env(safe-area-inset-bottom, 0px)) 0.75rem;
   box-sizing: border-box;
   overflow-x: clip;
@@ -238,7 +238,7 @@
 }
 
 .toeic-hero-title {
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 1.75rem;
   font-weight: 800;
   line-height: 1.25;
@@ -332,7 +332,7 @@
 }
 
 .toeic-stat-val {
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 1.4rem;
   font-weight: 800;
   color: var(--ds-accent);
@@ -481,7 +481,7 @@
    6. 24 TOPIC DISCOVERY & MASTERY CARDS
    ========================================================================== */
 .toeic-topic-group-title {
-  font-family: 'Be Vietnam Pro', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
   font-size: 1.2rem;
   font-weight: 800;
   color: var(--ds-text-heading, var(--ds-text));
@@ -578,7 +578,7 @@
   gap: 0.35rem;
   padding: 0.45rem 0.9rem;
   border-radius: 9999px;
-  font-family: 'Be Vietnam Pro', monospace, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', monospace, sans-serif;
   font-size: 0.9rem;
   font-weight: 800;
   min-height: 38px;
@@ -907,7 +907,7 @@
 .toeic-formula-box.tip .toeic-formula-title { color: var(--ds-success); }
 
 .toeic-formula-text {
-  font-family: 'Be Vietnam Pro', monospace, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', monospace, sans-serif;
   font-size: 1rem;
   font-weight: 700;
   color: var(--ds-text-heading, var(--ds-text));
@@ -1587,7 +1587,7 @@
   background-color: var(--ds-card);
   border: 1.5px solid var(--ds-card-border);
   box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
-  font-family: 'Be Vietnam Pro', 'Inter', 'Noto Sans', 'Segoe UI', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans', 'Segoe UI', system-ui, sans-serif;
 }
 
 .toeic-flashcard-front {
