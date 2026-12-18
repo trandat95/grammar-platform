@@ -4,7 +4,7 @@
  * - Never traps HTML navigation behind stale HTTP cache (cache: "no-store" Network-First)
  */
 
-const CACHE_VERSION = "grammar-engine-v3.2-perf";
+const CACHE_VERSION = "grammar-engine-v3.3-flashcards-1919";
 const STATIC_SHELL = [
   "/manifest.json",
 ];
