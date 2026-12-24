@@ -1,5 +1,4 @@
 import { useState } from "react";
-import { toPublicSeriesSlug } from "../../../lib/toeic/series-slugs";
 import Link from "next/link";
 import PublicSeoLayout from "../../../components/layout/PublicSeoLayout";
 import SeoHead from "../../../components/seo/SeoHead";
@@ -25,26 +24,27 @@ export async function getStaticProps({ params }) {
   return { props: data };
 }
 
-export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, nextExam, siblingExams }) {
+export default function MockExamSeoPage({
+  exam,
+  sampleQuestions = [],
+  grammarMatrix = [],
+  bandDistribution = null,
+  readingContexts = [],
+  featuredVocab = [],
+  dynamicFaqs = [],
+  prevExam,
+  nextExam,
+  siblingExams,
+}) {
   const [selected, setSelected] = useState({});
 
   const pagePath = `/de-thi-toeic/${exam.slug}`;
   const breadcrumbs = [
-    { name: "20 Đề Mô phỏng TOEIC", path: "/de-thi-toeic" },
+    { name: "40 Đề Mô phỏng TOEIC", path: "/de-thi-toeic" },
     { name: exam.shortTitle, path: pagePath },
   ];
 
-  const faqs = [
-    {
-      question: `${exam.shortTitle} gồm bao nhiêu câu hỏi và làm trong bao lâu?`,
-      answer: `Đề gồm trọn bộ ${exam.totalQuestions} câu (${exam.listeningQuestions} câu Nghe trong 45 phút và ${exam.readingQuestions} câu Đọc trong 75 phút), tổng thời gian ${exam.durationMinutes} phút theo cấu trúc Format Mới 2026.`,
-    },
-    {
-      question: "Sau khi nộp bài trên GrammarPro tôi nhận được phân tích gì?",
-      answer:
-        "Hệ thống chấm điểm tự động ngay lập tức, phân tích chi tiết từng câu bằng Sentence X-Ray, chỉ ra Top bẫy lỗi Error DNA và tự động gom từ vựng sai vào hàng đợi ôn tập FSRS-4.5.",
-    },
-  ];
+  const faqs = dynamicFaqs && dynamicFaqs.length > 0 ? dynamicFaqs : [];
 
   const jsonLd = [
     buildLearningResourceJsonLd({
@@ -54,8 +54,10 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
       educationalLevel: `TOEIC ${exam.targetBand}`,
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
-    buildFaqJsonLd(faqs),
+    faqs.length > 0 ? buildFaqJsonLd(faqs) : null,
   ].filter(Boolean);
+
+  const testRunHref = `/toeic/tests/${exam.publicSeriesSlug || "bo-de-2026-01"}/${exam.testInSet || 1}`;
 
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
@@ -70,50 +72,96 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
         <header style={cardStyle}>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
             <span style={{ ...badgeStyle, marginBottom: 0 }}>{exam.setLabel}</span>
-            <AiContentBadge label="Đề mô phỏng & lời giải tạo bởi AI" compact />
+            <AiContentBadge label="Phân tích ngữ pháp & từ vựng theo từng đề" compact />
           </div>
           <h1 style={h1Style}>{exam.title}</h1>
           <p style={leadStyle}>{exam.description}</p>
 
-          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))", gap: "0.75rem", marginTop: "1.25rem" }}>
-            {[
-              ["Tổng số câu", `${exam.totalQuestions} câu`],
-              ["Thời gian", `${exam.durationMinutes} phút`],
-              ["Mục tiêu điểm", exam.targetBand],
-              ["Chế độ", "Thi thật & Luyện từng phần"],
-            ].map(([k, v]) => (
-              <div
-                key={k}
-                style={{
-                  padding: "0.85rem",
-                  borderRadius: "var(--ds-radius-lg, 12px)",
-                  backgroundColor: "var(--ds-bg-elevated)",
-                  border: "1px solid var(--ds-border)",
-                }}
-              >
-                <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)" }}>{k}</div>
-                <div style={{ fontSize: "1rem", fontWeight: 800, color: "var(--ds-text-heading)", marginTop: "0.2rem" }}>{v}</div>
-              </div>
-            ))}
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              gap: "0.6rem 1.25rem",
+              marginTop: "1rem",
+              padding: "0.75rem 1rem",
+              borderRadius: "var(--ds-radius-lg, 12px)",
+              backgroundColor: "var(--ds-bg-elevated)",
+              border: "1px solid var(--ds-border)",
+              fontSize: "0.86rem",
+              color: "var(--ds-text-secondary)",
+            }}
+          >
+            <span><strong style={{ color: "var(--ds-text-heading)" }}>{exam.totalQuestions} câu</strong> · {exam.durationMinutes} phút</span>
+            <span>Mục tiêu <strong style={{ color: "var(--ds-text-heading)" }}>{exam.targetBand}</strong></span>
+            {bandDistribution && (
+              <span>
+                Phân bổ Reading: <strong style={{ color: "var(--ds-text-heading)" }}>{bandDistribution.foundation}</strong> nền tảng ·{" "}
+                <strong style={{ color: "var(--ds-text-heading)" }}>{bandDistribution.intermediate}</strong> trung cấp ·{" "}
+                <strong style={{ color: "var(--ds-text-heading)" }}>{bandDistribution.advanced}</strong> nâng cao
+              </span>
+            )}
           </div>
 
-          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href={`/toeic/tests/${toPublicSeriesSlug(exam.series)}/${exam.testNumber}`} className="ds-focusable" style={primaryCtaStyle}>
+          <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.2rem" }}>
+            <Link href={testRunHref} className="ds-focusable" style={primaryCtaStyle}>
               Bắt đầu làm {exam.shortTitle}
             </Link>
             <Link href={`/de-thi-toeic/${exam.slug}/dap-an`} className="ds-focusable" style={secondaryCtaStyle}>
-              Xem đáp án &amp; 5 câu bẫy X-Ray →
+              Đáp án &amp; 5 câu bẫy khó nhất →
             </Link>
             <Link href="/de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>
-              Xem đủ 40 đề mô phỏng
+              Thư viện 40 đề
             </Link>
           </div>
         </header>
 
+        {grammarMatrix.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Ma trận Ngữ pháp thực tế của {exam.shortTitle}</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.7rem" }}>
+              {grammarMatrix.map((item) => (
+                <Link
+                  key={item.topicId}
+                  href={`/ngu-phap/${item.slug}`}
+                  className="ds-focusable"
+                  style={{
+                    display: "flex",
+                    justifyContent: "space-between",
+                    alignItems: "center",
+                    gap: "0.6rem",
+                    padding: "0.8rem 0.95rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-bg-elevated)",
+                    border: "1px solid var(--ds-border)",
+                    textDecoration: "none",
+                  }}
+                >
+                  <span style={{ fontSize: "0.9rem", fontWeight: 700, color: "var(--ds-text-heading)", lineHeight: 1.35 }}>
+                    {item.label}
+                  </span>
+                  <span
+                    style={{
+                      flexShrink: 0,
+                      padding: "0.2rem 0.55rem",
+                      borderRadius: "9999px",
+                      backgroundColor: "var(--ds-accent-bg)",
+                      border: "1px solid var(--ds-accent-border)",
+                      color: "var(--ds-accent)",
+                      fontSize: "0.78rem",
+                      fontWeight: 800,
+                    }}
+                  >
+                    {item.count} câu
+                  </span>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
+
         {sampleQuestions.length > 0 && (
           <section style={cardStyle}>
-            <span style={badgeStyle}>XEM TRƯỚC & THỬ SỨC NGAY · KHÔNG CẦN TÀI KHOẢN</span>
-            <h2 style={h2Style}>3 Câu Part 5 trích từ {exam.shortTitle}</h2>
+            <h2 style={h2Style}>Thử sức nhanh {sampleQuestions.length} câu Part 5 trong {exam.shortTitle}</h2>
             <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
               {sampleQuestions.map((q) => {
                 const picked = selected[q.number] || "";
@@ -122,19 +170,20 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
                   <div
                     key={q.number}
                     style={{
-                      padding: "1.1rem",
+                      padding: "1.05rem",
                       borderRadius: "var(--ds-radius-lg, 12px)",
                       backgroundColor: "var(--ds-bg-elevated)",
                       border: "1px solid var(--ds-border)",
                     }}
                   >
-                    <div style={{ fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-accent)", marginBottom: "0.35rem" }}>
-                      Câu {q.number} · Part 5
+                    <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "0.4rem", fontSize: "0.78rem", fontWeight: 700, color: "var(--ds-accent)", marginBottom: "0.35rem" }}>
+                      <span>Câu {q.number} · {q.topicLabel}</span>
+                      <span style={{ color: "var(--ds-text-secondary)" }}>Band {q.band}+</span>
                     </div>
-                    <p style={{ margin: "0 0 0.85rem", fontSize: "0.98rem", fontWeight: 600, color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                    <p style={{ margin: "0 0 0.8rem", fontSize: "0.96rem", fontWeight: 600, color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
                       {q.stem}
                     </p>
-                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "0.5rem" }}>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(175px, 1fr))", gap: "0.5rem" }}>
                       {["A", "B", "C", "D"].map((optKey) => {
                         const isChosen = picked === optKey;
                         const isAnswer = picked && optKey === q.correctAnswer;
@@ -166,7 +215,7 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
                     {picked && (
                       <div
                         style={{
-                          marginTop: "0.85rem",
+                          marginTop: "0.8rem",
                           padding: "0.8rem 1rem",
                           borderRadius: "var(--ds-radius-md, 8px)",
                           backgroundColor: "var(--ds-card)",
@@ -176,12 +225,12 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
                         }}
                       >
                         <div style={{ fontWeight: 700, color: "var(--ds-text-heading)", marginBottom: "0.25rem" }}>
-                          {isRight ? "Chính xác!" : "Chưa chính xác."} Đáp án đúng:{" "}
+                          {isRight ? "Chính xác!" : "Chưa chính xác."} Đáp án:{" "}
                           <span style={{ color: "var(--ds-accent)" }}>({q.correctAnswer}) {q.options[q.correctAnswer]}</span>
                         </div>
                         {q.keyClue && (
                           <div style={{ color: "var(--ds-text-secondary)" }}>
-                            <strong>Từ khóa nhận diện:</strong> {q.keyClue}
+                            <strong>Dấu hiệu nhận diện:</strong> {q.keyClue}
                           </div>
                         )}
                         {q.explanationVi && (
@@ -198,64 +247,107 @@ export default function MockExamSeoPage({ exam, sampleQuestions = [], prevExam, 
           </section>
         )}
 
-        <section style={cardStyle}>
-          <h2 style={h2Style}>Cấu trúc 7 phần & Trọng tâm ôn luyện</h2>
-          <p style={{ margin: "0 0 0.85rem", fontSize: "0.95rem", color: "var(--ds-text-secondary)", lineHeight: 1.65 }}>
-            <strong>Trọng tâm đề này:</strong> {exam.focusLabel}.
-          </p>
-          <ul style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.5rem", fontSize: "0.92rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-            <li><strong>Listening (Part 1–4 · 100 câu · 45 phút):</strong> Mô tả tranh, Hỏi–Đáp, Hội thoại ngắn và Bài nói chuyện có hỗ trợ luyện chép chính tả Dictation.</li>
-            <li><strong>Reading (Part 5–7 · 100 câu · 75 phút):</strong> Hoàn thành câu, Hoàn thành đoạn văn và Đọc hiểu đơn/đa văn bản với giao diện chia đôi màn hình Split-Passage Reader.</li>
-          </ul>
+        {readingContexts.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Bối cảnh Đọc hiểu Part 6 &amp; Part 7 trong {exam.shortTitle}</h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.85rem" }}>
+              {readingContexts.map((ctx, idx) => (
+                <div
+                  key={`${ctx.part}-${ctx.questionRange}-${idx}`}
+                  style={{
+                    padding: "0.95rem 1.05rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-bg-elevated)",
+                    border: "1px solid var(--ds-border)",
+                  }}
+                >
+                  <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", alignItems: "center", marginBottom: "0.4rem" }}>
+                    <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "var(--ds-accent)" }}>
+                      Part {ctx.part} · {ctx.questionRange}
+                    </span>
+                    <span style={{ fontSize: "0.82rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                      {ctx.docType}
+                    </span>
+                  </div>
+                  <p style={{ margin: 0, fontSize: "0.9rem", lineHeight: 1.6, color: "var(--ds-text-secondary)", fontStyle: "italic" }}>
+                    &ldquo;{ctx.excerptEn}&rdquo;
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
-          {exam.grammarLinks && exam.grammarLinks.length > 0 && (
-            <div style={{ marginTop: "1rem" }}>
-              <div style={{ fontSize: "0.88rem", fontWeight: 700, color: "var(--ds-text-heading)", marginBottom: "0.45rem" }}>
-                Chuyên đề ngữ pháp nên ôn trước khi làm đề:
-              </div>
-              <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem" }}>
-                {exam.grammarLinks.map((g) => (
+        {featuredVocab.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Từ vựng trọng điểm xuất hiện trong {exam.shortTitle}</h2>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.65rem" }}>
+              {featuredVocab.map((v) => {
+                const inner = (
+                  <>
+                    <div style={{ display: "flex", justifyContent: "space-between", alignItems: "baseline", gap: "0.4rem" }}>
+                      <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{v.word}</strong>
+                      <span style={{ fontSize: "0.74rem", color: "var(--ds-accent)", fontWeight: 700 }}>
+                        {v.questionNumber ? `Câu ${v.questionNumber}` : v.pos}
+                      </span>
+                    </div>
+                    <div style={{ fontSize: "0.84rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem", lineHeight: 1.45 }}>
+                      {v.pos ? `(${v.pos}) ` : ""}{v.meaningVi}
+                    </div>
+                  </>
+                );
+
+                return v.slug ? (
                   <Link
-                    key={g.slug}
-                    href={`/ngu-phap/${g.slug}`}
+                    key={v.word}
+                    href={`/tu-vung-toeic/${v.slug}`}
                     className="ds-focusable"
                     style={{
-                      display: "inline-flex",
-                      alignItems: "center",
-                      minHeight: "40px",
-                      padding: "0.35rem 0.8rem",
+                      display: "block",
+                      padding: "0.75rem 0.9rem",
                       borderRadius: "var(--ds-radius-md, 8px)",
-                      backgroundColor: "var(--ds-accent-bg)",
-                      border: "1px solid var(--ds-accent-border)",
-                      color: "var(--ds-accent)",
-                      fontSize: "0.86rem",
-                      fontWeight: 700,
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
                       textDecoration: "none",
                     }}
                   >
-                    {g.label} →
+                    {inner}
                   </Link>
-                ))}
-              </div>
+                ) : (
+                  <div
+                    key={v.word}
+                    style={{
+                      padding: "0.75rem 0.9rem",
+                      borderRadius: "var(--ds-radius-md, 8px)",
+                      backgroundColor: "var(--ds-bg-elevated)",
+                      border: "1px solid var(--ds-border)",
+                    }}
+                  >
+                    {inner}
+                  </div>
+                );
+              })}
             </div>
-          )}
-        </section>
+          </section>
+        )}
 
-        <section style={cardStyle}>
-          <h2 style={h2Style}>Câu hỏi thường gặp</h2>
-          <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
-            {faqs.map((faq) => (
-              <div key={faq.question}>
-                <h3 style={{ margin: "0 0 0.3rem", fontSize: "1rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
-                  {faq.question}
-                </h3>
-                <p style={{ margin: 0, fontSize: "0.92rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-                  {faq.answer}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
+        {faqs.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>Giải đáp nhanh về {exam.shortTitle}</h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
+              {faqs.map((faq) => (
+                <div key={faq.question}>
+                  <h3 style={{ margin: "0 0 0.3rem", fontSize: "1rem", fontWeight: 700, color: "var(--ds-text-heading)" }}>
+                    {faq.question}
+                  </h3>
+                  <p style={{ margin: 0, fontSize: "0.92rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+                    {faq.answer}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         <nav aria-label="Điều hướng đề thi" style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "0.85rem" }}>
           {prevExam ? (
