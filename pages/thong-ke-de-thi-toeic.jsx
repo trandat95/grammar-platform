@@ -4,6 +4,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import GeoCitationBox from "../components/seo/GeoCitationBox";
+import { isVocabSlugIndexable } from "../lib/seo/vocab-loader";
 import {
   SITE_URL,
   buildBreadcrumbJsonLd,
@@ -16,13 +17,47 @@ import {
 export async function getStaticProps() {
   const benchPath = path.join(process.cwd(), "public", "data", "seo", "public_toeic_benchmark.json");
   const raw = JSON.parse(fs.readFileSync(benchPath, "utf8"));
+  const cs = raw.corpusSummary || {};
   return {
     props: {
-      dateModified: raw.dateModified || "2026-12-17",
-      corpusSummary: raw.corpusSummary || {},
-      grammarTopics: raw.grammarTopics || [],
-      errorPatterns: raw.errorPatterns || [],
-      topVocab: (raw.top30Vocab || []).slice(0, 25),
+      dateModified: raw.dateModified || "2026-12-28",
+      corpusSummary: {
+        totalQuestionsAnalyzed: Number(cs.totalQuestionsAnalyzed || 4000),
+        totalMockTests: Number(cs.totalMockTests || 40),
+        totalVocabCards: Number(cs.totalVocabCards || 1919),
+        tierS: Number(cs.tierBreakdown?.S || 379),
+      },
+      grammarTopics: (raw.grammarTopics || []).map((t) => ({
+        id: t.id,
+        rank: t.rank,
+        nameVi: t.nameVi,
+        targetBand: t.targetBand,
+        weightPct: t.weightPct,
+        recommendedTimeSec: t.recommendedTimeSec,
+        commonTrapsVi: t.commonTrapsVi,
+      })),
+      errorPatterns: (raw.errorPatterns || []).map((ep) => ({
+        code: ep.code,
+        rank: ep.rank,
+        nameVi: ep.nameVi,
+        diagnosisVi: ep.diagnosisVi,
+        remediationVi: ep.remediationVi,
+      })),
+      topVocab: (raw.top30Vocab || []).slice(0, 25).map((w) => {
+        const slug = String(w.word || "").toLowerCase().trim().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+        return {
+          rank: w.rank,
+          word: w.word,
+          slug,
+          isIndexable: isVocabSlugIndexable(slug),
+          pos: w.pos || "",
+          ipaUs: w.ipaUs || "",
+          meaningVi: w.meaningVi || "",
+          topCollocation: w.topCollocation || "",
+          freq: Number(w.freq || 0),
+          topPct: Math.max(1, Math.round(100 - Number(w.percentile || 99))),
+        };
+      }),
     },
   };
 }
@@ -36,10 +71,10 @@ export default function ThongKeDeThiToeicPage({
 }) {
   const pagePath = "/thong-ke-de-thi-toeic";
   const canonicalUrl = `${SITE_URL}${pagePath}`;
-  const totalQuestions = Number(corpusSummary.totalQuestionsAnalyzed || 4000);
-  const totalTests = Number(corpusSummary.totalMockTests || 40);
-  const totalVocab = Number(corpusSummary.totalVocabCards || 1919);
-  const tierS = Number(corpusSummary.tierBreakdown?.S || 0);
+  const totalQuestions = corpusSummary.totalQuestionsAnalyzed;
+  const totalTests = corpusSummary.totalMockTests;
+  const totalVocab = corpusSummary.totalVocabCards;
+  const tierS = corpusSummary.tierS;
 
   const breadcrumbs = [
     { name: "Đề thi thử TOEIC", path: "/de-thi-toeic" },
@@ -110,6 +145,12 @@ export default function ThongKeDeThiToeicPage({
         jsonLd={jsonLd}
       />
 
+      <style>{`
+        .gp-bench-tbl{width:100%;border-collapse:collapse;font-size:.85rem}
+        .gp-bench-tbl th{text-align:left;padding:.62rem .7rem;border-bottom:2px solid var(--ds-border);background:var(--ds-bg-elevated);color:var(--ds-text-heading);font-weight:800;white-space:nowrap}
+        .gp-bench-tbl td{padding:.6rem .7rem;border-bottom:1px solid var(--ds-border);color:var(--ds-text);vertical-align:top;line-height:1.5}
+      `}</style>
+
       <article style={{ display: "flex", flexDirection: "column", gap: "1.55rem" }}>
         <header style={cardStyle}>
           <span style={badgeStyle}>
@@ -163,41 +204,43 @@ export default function ThongKeDeThiToeicPage({
               Test chẩn đoán lỗ hổng TOEIC (30 câu) &rarr;
             </Link>
             <Link href="/de-thi-toeic" className="ds-focusable" style={secondaryBtnStyle}>
-              Mở Kho {totalTests} Đề Mô Phỏng TOEIC
+              Kho {totalTests} Đề Mô Phỏng TOEIC
             </Link>
-            <Link href="/tu-vung-toeic" className="ds-focusable" style={secondaryBtnStyle}>
-              Tra cứu {totalVocab.toLocaleString("vi-VN")} Từ vựng TOEIC
+            <Link href="/thong-ke-nghe-tieng-anh-toeic" className="ds-focusable" style={secondaryBtnStyle}>
+              Báo cáo 1.620 Bài Nghe TOEIC
+            </Link>
+            <Link href="/thong-ke-de-thi-tieng-anh-thpt" className="ds-focusable" style={secondaryBtnStyle}>
+              Báo cáo Ma trận 81 Đề THPT
             </Link>
           </div>
         </header>
 
-        {/* Table 1: Grammar Taxonomy Weights */}
         <section style={cardStyle}>
           <h2 style={h2Style}>1. Bảng Trọng Số {grammarTopics.length} Chủ Điểm Ngữ Pháp TOEIC Reading</h2>
           <p style={pStyle}>
-            Sắp xếp theo tỷ trọng xuất hiện thực tế trong đề thi (`weight_in_toeic`) kèm mức điểm mục tiêu và thời gian giải khuyến nghị mỗi câu.
+            Sắp xếp theo tỷ trọng xuất hiện thực tế trong đề thi kèm mức điểm mục tiêu và thời gian giải khuyến nghị mỗi câu.
           </p>
           <div style={{ overflowX: "auto" }}>
-            <table style={tableStyle}>
+            <table className="gp-bench-tbl">
               <thead>
                 <tr>
-                  <th style={thStyle}>#</th>
-                  <th style={thStyle}>Chủ điểm ngữ pháp</th>
-                  <th style={thStyle}>Band</th>
-                  <th style={thStyle}>Trọng số</th>
-                  <th style={thStyle}>Nhịp chuẩn</th>
-                  <th style={thStyle}>Bẫy hay gặp nhất</th>
+                  <th>#</th>
+                  <th>Chủ điểm ngữ pháp</th>
+                  <th>Band</th>
+                  <th>Trọng số</th>
+                  <th>Nhịp chuẩn</th>
+                  <th>Bẫy hay gặp nhất</th>
                 </tr>
               </thead>
               <tbody>
                 {grammarTopics.map((t) => (
                   <tr key={t.id}>
-                    <td style={tdStyle}>{t.rank}</td>
-                    <td style={tdStyle}><strong>{t.nameVi}</strong></td>
-                    <td style={tdStyle}>{t.targetBand}+</td>
-                    <td style={tdStyle}><strong>{t.weightPct}%</strong></td>
-                    <td style={tdStyle}>{t.recommendedTimeSec}s</td>
-                    <td style={tdStyle}>{t.commonTrapsVi}</td>
+                    <td>{t.rank}</td>
+                    <td><strong>{t.nameVi}</strong></td>
+                    <td>{t.targetBand}+</td>
+                    <td><strong>{t.weightPct}%</strong></td>
+                    <td>{t.recommendedTimeSec}s</td>
+                    <td>{t.commonTrapsVi}</td>
                   </tr>
                 ))}
               </tbody>
@@ -205,29 +248,28 @@ export default function ThongKeDeThiToeicPage({
           </div>
         </section>
 
-        {/* Table 2: 15 Error DNA Traps */}
         <section style={cardStyle}>
           <h2 style={h2Style}>2. Hệ Thống {errorPatterns.length} Mẫu Bẫy Nhận Thức (Error DNA) Trong TOEIC</h2>
           <p style={pStyle}>
             Phân loại nguyên nhân gốc khiến thí sinh chọn nhầm đáp án nhiễu và hành động vá lỗ hổng trực tiếp bằng Sentence X-Ray.
           </p>
           <div style={{ overflowX: "auto" }}>
-            <table style={tableStyle}>
+            <table className="gp-bench-tbl">
               <thead>
                 <tr>
-                  <th style={thStyle}>#</th>
-                  <th style={thStyle}>Tên mẫu bẫy nhận thức</th>
-                  <th style={thStyle}>Chẩn đoán nguyên nhân</th>
-                  <th style={thStyle}>Cách khắc phục 10 giây</th>
+                  <th>#</th>
+                  <th>Tên mẫu bẫy nhận thức</th>
+                  <th>Chẩn đoán nguyên nhân</th>
+                  <th>Cách khắc phục 10 giây</th>
                 </tr>
               </thead>
               <tbody>
                 {errorPatterns.map((ep) => (
                   <tr key={ep.code}>
-                    <td style={tdStyle}>{ep.rank}</td>
-                    <td style={tdStyle}><strong>{ep.nameVi}</strong></td>
-                    <td style={tdStyle}>{ep.diagnosisVi}</td>
-                    <td style={tdStyle}>{ep.remediationVi}</td>
+                    <td>{ep.rank}</td>
+                    <td><strong>{ep.nameVi}</strong></td>
+                    <td>{ep.diagnosisVi}</td>
+                    <td>{ep.remediationVi}</td>
                   </tr>
                 ))}
               </tbody>
@@ -235,41 +277,44 @@ export default function ThongKeDeThiToeicPage({
           </div>
         </section>
 
-        {/* Table 3: Top 25 High-Frequency TOEIC Vocab */}
         <section style={cardStyle}>
           <h2 style={h2Style}>3. Top 25 Từ Vựng TOEIC Tier-S Tần Suất Xuất Hiện Cao Nhất</h2>
           <p style={pStyle}>
             Xếp hạng dựa trên tần suất xuất hiện thực tế trong kho 4.000 câu TOEIC kèm cụm từ cố định (Collocation) có độ gắn kết PMI cao nhất.
           </p>
           <div style={{ overflowX: "auto" }}>
-            <table style={tableStyle}>
+            <table className="gp-bench-tbl">
               <thead>
                 <tr>
-                  <th style={thStyle}>#</th>
-                  <th style={thStyle}>Từ vựng &amp; IPA US</th>
-                  <th style={thStyle}>Nghĩa tiếng Việt</th>
-                  <th style={thStyle}>Cụm Collocation hay gặp</th>
-                  <th style={thStyle}>Tần suất</th>
+                  <th>#</th>
+                  <th>Từ vựng &amp; IPA US</th>
+                  <th>Nghĩa tiếng Việt</th>
+                  <th>Cụm Collocation hay gặp</th>
+                  <th>Tần suất</th>
                 </tr>
               </thead>
               <tbody>
                 {topVocab.map((w) => (
                   <tr key={w.word}>
-                    <td style={tdStyle}>{w.rank}</td>
-                    <td style={tdStyle}>
-                      <Link
-                        href={`/tu-vung-toeic/${encodeURIComponent(w.word.toLowerCase().replace(/\s+/g, "-"))}`}
-                        style={{ fontWeight: 800, color: "var(--ds-accent)", textDecoration: "none" }}
-                      >
-                        {w.word}
-                      </Link>{" "}
+                    <td>{w.rank}</td>
+                    <td>
+                      {w.isIndexable ? (
+                        <Link
+                          href={`/tu-vung-toeic/${w.slug}`}
+                          style={{ fontWeight: 800, color: "var(--ds-accent)", textDecoration: "none" }}
+                        >
+                          {w.word}
+                        </Link>
+                      ) : (
+                        <strong>{w.word}</strong>
+                      )}{" "}
                       <span style={{ fontSize: "0.78rem", color: "var(--ds-text-muted)" }}>
                         ({w.pos}) {w.ipaUs}
                       </span>
                     </td>
-                    <td style={tdStyle}>{w.meaningVi}</td>
-                    <td style={tdStyle}><em>{w.topCollocation || "—"}</em></td>
-                    <td style={tdStyle}><strong>{w.freq} lượt</strong> (Top {Math.max(1, Math.round(100 - w.percentile))}%)</td>
+                    <td>{w.meaningVi}</td>
+                    <td><em>{w.topCollocation || "—"}</em></td>
+                    <td><strong>{w.freq} lượt</strong> (Top {w.topPct}%)</td>
                   </tr>
                 ))}
               </tbody>
@@ -277,7 +322,6 @@ export default function ThongKeDeThiToeicPage({
           </div>
         </section>
 
-        {/* FAQ Section */}
         <section style={cardStyle}>
           <h2 style={h2Style}>4. Câu Hỏi Thường Gặp Về Cấu Trúc &amp; Trọng Số TOEIC</h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
@@ -302,7 +346,6 @@ export default function ThongKeDeThiToeicPage({
           </div>
         </section>
 
-        {/* Open Data & 1-Click Citation Box */}
         <GeoCitationBox
           title={`Thống Kê Thực Nghiệm ${totalQuestions.toLocaleString("vi-VN")} Câu Hỏi TOEIC Reading`}
           canonicalUrl={canonicalUrl}
@@ -390,25 +433,4 @@ const secondaryBtnStyle = {
   fontWeight: 700,
   fontSize: "0.84rem",
   textDecoration: "none",
-};
-const tableStyle = {
-  width: "100%",
-  borderCollapse: "collapse",
-  fontSize: "0.85rem",
-};
-const thStyle = {
-  textAlign: "left",
-  padding: "0.65rem 0.7rem",
-  borderBottom: "2px solid var(--ds-border)",
-  backgroundColor: "var(--ds-bg-elevated)",
-  color: "var(--ds-text-heading)",
-  fontWeight: 800,
-  whiteSpace: "nowrap",
-};
-const tdStyle = {
-  padding: "0.62rem 0.7rem",
-  borderBottom: "1px solid var(--ds-border)",
-  color: "var(--ds-text)",
-  verticalAlign: "top",
-  lineHeight: 1.5,
 };

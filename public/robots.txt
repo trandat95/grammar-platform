@@ -1,4 +1,4 @@
-# GrammarPro.io.vn — Search & AI Answer Engine Crawl Policy (White-Hat GEO)
+# GrammarPro.io.vn — Search & AI Answer Engine Crawl Policy (White-Hat SEO + GEO v3.0)
 # LLM Knowledge Index: https://grammarpro.io.vn/llms.txt
 # Full Structured Corpus Summary: https://grammarpro.io.vn/llms-full.txt
 
@@ -10,10 +10,12 @@ Allow: /phan-biet
 Allow: /de-thi-toeic
 Allow: /de-thi-thpt
 Allow: /luyen-thi-thpt
+Allow: /nghe-chep-chinh-ta
 Allow: /thong-ke-de-thi-tieng-anh-thpt
 Allow: /thong-ke-de-thi-toeic
-Allow: /tro-choi-tieng-anh
+Allow: /thong-ke-nghe-tieng-anh-toeic
 Allow: /cong-cu
+Allow: /toeic/diagnostic
 Allow: /ve-chung-toi
 Allow: /lien-he
 Allow: /dieu-khoan
@@ -27,6 +29,14 @@ Disallow: /api/
 Disallow: /admin
 Disallow: /auth/
 Disallow: /checkout
+Disallow: /toeic/tests/
+Disallow: /toeic/practice/
+Disallow: /toeic/remediation/
+Disallow: /toeic/milestones/
+Disallow: /toeic/mistakes-srs
+Disallow: /thpt/tests/
+Disallow: /thpt/practice/
+Disallow: /thpt/mistakes
 Disallow: /*?view=
 Disallow: /*&view=
 Disallow: /*lessonId=

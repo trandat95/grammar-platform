@@ -2,7 +2,6 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import InlineMiniQuiz from "../../components/seo/InlineMiniQuiz";
 import SeoLessonRichBlocks from "../../components/seo/SeoLessonRichBlocks";
 import SafeVisualBox from "../../components/visuals/SafeVisualBox";
@@ -26,6 +25,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -62,7 +62,7 @@ export default function GrammarLessonSeoPage({
     { name: lesson.titleVi, path: pagePath },
   ];
 
-  const metaDescription = `${lesson.titleVi}${lesson.titleEn ? ` (${lesson.titleEn})` : ""}: tổng hợp ${lesson.rules.length || "đầy đủ"} công thức, cách dùng, dấu hiệu nhận biết, ${lesson.examples.length || ""} ví dụ song ngữ và bài tập thực hành có lời giải chi tiết.`;
+  const metaDescription = `${lesson.titleVi}${lesson.titleEn ? ` (${lesson.titleEn})` : ""}: tổng hợp ${lesson.rules.length || "đầy đủ"} công thức, dấu hiệu nhận biết 5 giây, ${lesson.examples.length || ""} ví dụ song ngữ và bài tập thực hành có lời giải.`.slice(0, 158);
 
   const jsonLd = [
     buildLearningResourceJsonLd({
@@ -71,6 +71,13 @@ export default function GrammarLessonSeoPage({
       path: pagePath,
       educationalLevel: `Chương ${lesson.chapterNumber}: ${lesson.chapterTitleVi}`,
     }),
+    lesson.isIndexable !== false
+      ? buildSpeakableWebPageJsonLd({
+          name: lesson.seoTitle || lesson.titleVi,
+          description: metaDescription,
+          path: pagePath,
+        })
+      : null,
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(faqs),
   ].filter(Boolean);
@@ -78,9 +85,10 @@ export default function GrammarLessonSeoPage({
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title={`${lesson.titleVi} — Công thức, Cách dùng & Bài tập | GrammarPro`}
+        title={`${lesson.seoTitle || `${lesson.titleVi} — Công thức, Cách dùng & Bài tập`} | GrammarPro`}
         description={metaDescription}
         path={pagePath}
+        noIndex={lesson.isIndexable === false}
         ogImage={`https://grammarpro.io.vn/api/og?type=grammar&title=${encodeURIComponent(lesson.titleVi)}&sub=${encodeURIComponent(lesson.titleEn || `Chương ${lesson.chapterNumber}: ${lesson.chapterTitleVi}`)}`}
         jsonLd={jsonLd}
       />
@@ -91,7 +99,6 @@ export default function GrammarLessonSeoPage({
             <span style={{ ...badgeStyle, marginBottom: 0 }}>
               CHƯƠNG {lesson.chapterNumber} · {lesson.chapterTitleVi.toUpperCase()}
             </span>
-            <AiContentBadge label="Nội dung tạo bởi AI" compact />
           </div>
           <h1 style={h1Style}>
             {lesson.titleVi}
@@ -101,7 +108,26 @@ export default function GrammarLessonSeoPage({
               </span>
             ) : null}
           </h1>
-          <p style={leadStyle}>{lesson.overview}</p>
+
+          {lesson.geoCapsuleVi ? (
+            <div
+              className="geo-quotable-fact answer-first"
+              style={{
+                margin: "0.75rem 0 0",
+                padding: "0.95rem 1.1rem",
+                borderRadius: "var(--ds-radius-lg, 12px)",
+                backgroundColor: "var(--ds-bg-elevated)",
+                borderLeft: "4px solid var(--ds-accent)",
+                fontSize: "0.95rem",
+                lineHeight: 1.68,
+                color: "var(--ds-text)",
+              }}
+            >
+              {lesson.geoCapsuleVi}
+            </div>
+          ) : (
+            <p style={leadStyle}>{lesson.overview}</p>
+          )}
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link
@@ -113,7 +139,10 @@ export default function GrammarLessonSeoPage({
               Luyện trọn bộ bài tập chuyên đề này
             </Link>
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
-              Xem tất cả 53 bài ngữ pháp
+              Xem hệ thống Ngữ pháp
+            </Link>
+            <Link href="/top-loi-ngu-phap-nguoi-viet" className="ds-focusable" style={secondaryCtaStyle}>
+              Top 15 Bẫy Ngữ pháp Người Việt Hay Sai
             </Link>
             <SafeVisualBox style={{ display: "inline-flex" }}>
               <PrintCheatSheetButton />
@@ -250,6 +279,39 @@ export default function GrammarLessonSeoPage({
                 </li>
               ))}
             </ul>
+          </section>
+        )}
+
+        {Array.isArray(lesson.workedTransformations) && lesson.workedTransformations.length > 0 && (
+          <section style={cardStyle}>
+            <h2 style={h2Style}>
+              Bài Tập Viết Lại Câu Có Đáp Án Mẫu ({lesson.workedTransformations.length} câu chọn lọc từ ngân hàng 283 câu)
+            </h2>
+            <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
+              {lesson.workedTransformations.map((wq, wIdx) => (
+                <div
+                  key={wq.id || wIdx}
+                  style={{
+                    padding: "0.9rem 1rem",
+                    borderRadius: "var(--ds-radius-md, 8px)",
+                    backgroundColor: "var(--ds-bg-elevated)",
+                    border: "1px solid var(--ds-border)",
+                  }}
+                >
+                  <div style={{ fontWeight: 700, fontSize: "0.95rem", color: "var(--ds-text-heading)", lineHeight: 1.55 }}>
+                    Câu {wIdx + 1}: {wq.stem}
+                  </div>
+                  <div style={{ fontSize: "0.9rem", color: "var(--ds-accent)", fontWeight: 700, marginTop: "0.3rem" }}>
+                    → Đáp án chuẩn: {Array.isArray(wq.answers) ? wq.answers[0] : ""}
+                  </div>
+                  {wq.pedagogy?.rule && (
+                    <div style={{ fontSize: "0.84rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                      Quy tắc: {wq.pedagogy.rule}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
           </section>
         )}
 

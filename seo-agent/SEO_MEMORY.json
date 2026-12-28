@@ -1,6 +1,6 @@
 {
-  "agent_version": "3.0.0",
-  "autonomy_level": "FULL_AUTO_PC_PRIMARY_WITH_GUARDRAILS",
+  "agent_version": "3.1.0",
+  "autonomy_level": "APPROVAL_BURNIN_WITH_GSC_VELOCITY_GUARDRAILS",
   "domain": "https://grammarpro.io.vn",
   "brand_entities": {
     "same_as": [
@@ -17,66 +17,66 @@
   },
   "mission": "Tăng trưởng organic traffic chất lượng cao (Google, Bing, Cốc Cốc, AI Search) trên 3 phân khu (Ngữ pháp · TOEIC AI · Thi THPT Quốc Gia) chuyển đổi sang 100 phút trải nghiệm VIP và gói VIP.",
   "created_at": "2026-12-03",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-28",
   "site_inventory": {
-    "sitemap_urls_wave1": 485,
+    "sitemap_urls_wave1": 265,
     "total_reachable_seo_urls": 2232,
     "clusters": [
       {
         "id": "grammar",
-        "label": "53 Bài Ngữ pháp (SSG + Confusion Matrix + Câu thi thật)",
+        "label": "50 Bài Ngữ pháp Indexable + Hộp trích dẫn GEO 45-65 từ + Speakable (3 phụ lục noindex)",
         "path": "/ngu-phap",
-        "sitemapCount": 54,
+        "sitemapCount": 51,
         "totalCount": 54
       },
       {
         "id": "vocab",
-        "label": "1.859 Từ vựng TOEIC + 682 từ giao THPT (100% US IPA + ISR)",
+        "label": "40 Từ vựng Gold (Bẫy giới từ / Confusable / Word Family) + 10 Silo Module (chống Google Translate OneBox)",
         "path": "/tu-vung-toeic",
-        "sitemapCount": 253,
+        "sitemapCount": 51,
         "totalCount": 1872
       },
       {
         "id": "exams_toeic",
-        "label": "40 Đề Mô phỏng TOEIC + 40 Trang Đáp án",
+        "label": "40 Đề Mô phỏng TOEIC + Top 20 Trang Đáp án giàu 8 câu bẫy Part 5-6",
         "path": "/de-thi-toeic",
-        "sitemapCount": 81,
+        "sitemapCount": 61,
         "totalCount": 81
       },
       {
         "id": "thpt_silo",
-        "label": "81 Đề THPT + 81 Đáp án + 18 Tỉnh + 6 Dạng bài + Thống kê Thực nghiệm Dataset",
+        "label": "30 Đề THPT Sở/Trường tinh tuyển + Top 18 Đáp án + 9 Tỉnh (>=3 đề) + 6 Dạng bài + Dataset Thực nghiệm",
         "path": "/de-thi-thpt",
-        "sitemapCount": 52,
-        "totalCount": 188
+        "sitemapCount": 65,
+        "totalCount": 180
+      },
+      {
+        "id": "dictation_geo",
+        "label": "Silo Nghe chép chính tả 3.0 (Hub + 5 Core + 4 Chủ đề Wave 1) + 3 Trang GEO Dataset (<88 KB HTML)",
+        "path": "/nghe-chep-chinh-ta",
+        "sitemapCount": 13,
+        "totalCount": 19
       },
       {
         "id": "phan_biet",
-        "label": "18 Cặp từ & cấu trúc dễ nhầm lẫn (Minimal Pairs)",
+        "label": "Top 6 Cặp từ & cấu trúc dễ nhầm lẫn cốt lõi (Minimal Pairs)",
         "path": "/phan-biet",
-        "sitemapCount": 19,
+        "sitemapCount": 7,
         "totalCount": 19
       },
       {
         "id": "blog",
-        "label": "Pillar Blog Cẩm nang tự học (5 tĩnh + 4 AI Pillar Supabase)",
+        "label": "Pillar Blog Cẩm nang tự học (5 tĩnh + 1 BoFU đối chiếu 5 tiêu chí khách quan)",
         "path": "/bai-viet",
-        "sitemapCount": 10,
+        "sitemapCount": 7,
         "totalCount": 10
-      },
-      {
-        "id": "games",
-        "label": "5 Trò chơi Tiếng Anh tương tác",
-        "path": "/tro-choi-tieng-anh",
-        "sitemapCount": 6,
-        "totalCount": 6
       },
       {
         "id": "tools_trust",
-        "label": "Công cụ miễn phí (X-Ray, Tính điểm TOEIC, Diagnostic) & Pháp lý",
+        "label": "Công cụ miễn phí (X-Ray, Tính điểm TOEIC, Diagnostic SSR, Trò chơi) & Pháp lý E-E-A-T",
         "path": "/cong-cu/phan-tich-cau",
         "sitemapCount": 10,
-        "totalCount": 10
+        "totalCount": 16
       }
     ]
   },
@@ -143,21 +143,25 @@
       "date": "2026-12-17",
       "id": "THPT Wave 1 Unlock (485 URLs) + 3-Mode Vocab + GEO AI Citation Suite",
       "summary": "Mở van THPT Wave 1 (485 URL live trên sitemap.xml), luồng học từ vựng THPT 3 chế độ (Learn / Quiz / Guided Listen), ISR 24h + on-demand revalidate, Bing SEO polish, llms-full.txt, /thong-ke-de-thi-tieng-anh-thpt Dataset SSG, 18 cặp /phan-biet & AI Referral Tracker."
+    },
+    {
+      "date": "2026-12-28",
+      "id": "Unified Google SEO + Multi-Engine GEO Rescue v3.0 (9/9 Gates PASS)",
+      "summary": "Phẫu thuật phục hồi Google Search & GEO: khóa mode=APPROVAL + GSC sc-domain Velocity Circuit Breaker; siết sitemap 540 -> 265 URL tinh nhuệ (0 rò rỉ noindex trên 3.179 internal links); giảm Jaccard HTML xuống 13,51%-19,13%; tắt inline font CSS giảm >60% HTML 3 trang GEO Dataset (43,52-87,60 KB); gắn capsule GEO 45-65 từ + Speakable cho 50/50 bài Ngữ pháp; Dual-Mode Grounded GEO Radar + Edge AI-Bot Telemetry."
     }
   ],
   "last_audit": {
-    "timestamp": "2026-12-13T05:25:58.395Z",
+    "timestamp": "2026-12-28T07:25:54.184Z",
     "health_score": 100,
     "hygiene_checks_passed": 6063,
     "hygiene_violations": 0,
-    "warehouse_gates_passed": "12/12 PASS (81 THPT exams, 10 provinces, 6 drills, 682 bridged words, max Jaccard 0.1723)",
-    "sitemap_urls_live": 404,
+    "sitemap_urls_live": 540,
     "pages": [
       {
         "route": "/",
         "status": 200,
-        "ms": 1673,
-        "htmlKB": 128.9,
+        "ms": 1147,
+        "htmlKB": 129.1,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 56,
@@ -168,8 +172,8 @@
       {
         "route": "/ngu-phap",
         "status": 200,
-        "ms": 1615,
-        "htmlKB": 166.9,
+        "ms": 272,
+        "htmlKB": 167.3,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 67,
@@ -180,8 +184,8 @@
       {
         "route": "/ngu-phap/thi-hien-tai-don",
         "status": 200,
-        "ms": 263,
-        "htmlKB": 157.9,
+        "ms": 770,
+        "htmlKB": 161.3,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 66,
@@ -192,8 +196,8 @@
       {
         "route": "/tu-vung-toeic",
         "status": 200,
-        "ms": 241,
-        "htmlKB": 163.6,
+        "ms": 250,
+        "htmlKB": 164.4,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 54,
@@ -204,8 +208,8 @@
       {
         "route": "/tu-vung-toeic/nhom/m01",
         "status": 200,
-        "ms": 229,
-        "htmlKB": 186,
+        "ms": 240,
+        "htmlKB": 186.5,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 63,
@@ -214,34 +218,46 @@
         "passed": true
       },
       {
-        "route": "/tu-vung-toeic/abide-by",
+        "route": "/tu-vung-toeic/agreement",
         "status": 200,
-        "ms": 1824,
-        "htmlKB": 118.2,
+        "ms": 302,
+        "htmlKB": 139.8,
         "hasLangVi": true,
         "hasCanonical": true,
-        "titleLen": 63,
-        "descLen": 116,
+        "titleLen": 64,
+        "descLen": 137,
         "jsonLdCount": 3,
         "passed": true
       },
       {
         "route": "/de-thi-toeic/de-mo-phong-01",
         "status": 200,
-        "ms": 474,
-        "htmlKB": 121.2,
+        "ms": 542,
+        "htmlKB": 145.5,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 59,
-        "descLen": 239,
+        "descLen": 289,
+        "jsonLdCount": 3,
+        "passed": true
+      },
+      {
+        "route": "/de-thi-thpt",
+        "status": 200,
+        "ms": 238,
+        "htmlKB": 219.8,
+        "hasLangVi": true,
+        "hasCanonical": true,
+        "titleLen": 54,
+        "descLen": 175,
         "jsonLdCount": 3,
         "passed": true
       },
       {
         "route": "/cong-cu/phan-tich-cau",
         "status": 200,
-        "ms": 401,
-        "htmlKB": 112.6,
+        "ms": 390,
+        "htmlKB": 113.1,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 44,
@@ -252,25 +268,13 @@
       {
         "route": "/bai-viet",
         "status": 200,
-        "ms": 779,
-        "htmlKB": 110.1,
+        "ms": 199,
+        "htmlKB": 121.1,
         "hasLangVi": true,
         "hasCanonical": true,
         "titleLen": 63,
         "descLen": 130,
         "jsonLdCount": 1,
-        "passed": true
-      },
-      {
-        "route": "/bang-gia",
-        "status": 200,
-        "ms": 195,
-        "htmlKB": 128.9,
-        "hasLangVi": true,
-        "hasCanonical": true,
-        "titleLen": 56,
-        "descLen": 136,
-        "jsonLdCount": 2,
         "passed": true
       }
     ]
@@ -305,12 +309,18 @@
       "health_score": 100,
       "sitemap_urls": 485,
       "note": "SEO Agent v3.0 FULL_AUTO (PC_PRIMARY · 17 keys), mở van THPT Wave 1 (52 URL THPT) + GEO Suite (llms-full.txt, Dataset SSG, 18 confusables), Organic 14d tăng 5 -> 12"
+    },
+    {
+      "date": "2026-12-28",
+      "health_score": 100,
+      "sitemap_urls": 265,
+      "note": "SEO + GEO Surgical Rescue v3.0: 9/9 Gates PASS, 265 URL tinh nhuệ (0 noindex leak), Jaccard 13.51%-19.13%, 3 GEO Datasets 43.52-87.60 KB, 50/50 Grammar GEO Capsules"
     }
   ],
-  "next_scheduled_review": "2026-12-31",
+  "next_scheduled_review": "2027-01-11",
   "strategic_notes": [
-    "Van Drip-Feed THPT Wave 1 đã mở tự động ngày 17/12/2026 (thpt_sitemap_limit = 13, 18 tỉnh, 6 drills, tổng 485 URL live) — duy trì nhịp xả Thứ 3 hàng tuần (+10 đề THPT, +20 từ vựng Gold) khi G10 Circuit Breaker giữ trạng thái PASS.",
-    "Theo dõi nguồn trích dẫn AI Search (ChatGPT, Perplexity, Gemini, Claude, Copilot) đổ về /thong-ke-de-thi-tieng-anh-thpt, /top-loi-ngu-phap-nguoi-viet và 18 trang /phan-biet sau khi phát hành llms-full.txt.",
-    "Công tắc Monetization động (show_pricing_banner & enable_auto_payment) đang ở chế độ OFF (VIP Key + Zalo Admin); sẵn sàng bật 0s từ Admin Dashboard bất cứ lúc nào."
+    "Đang trong pha Phục hồi Tín nhiệm Google Search & GEO (28/12/2026 - 11/01/2027): seo_agent_config giữ mode='APPROVAL', vocab_sitemap_limit=40, sitemap 265 URL 100% indexable. Chỉ nới thêm van từ vựng khi CTR 14 ngày trên sc-domain:grammarpro.io.vn vượt >= 1.5% và tỷ lệ Indexed/Submitted >= 60%.",
+    "Theo dõi song song bảng public.seo_ai_bot_hits (lượt đọc thật của OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended, Bingbot ghi từ Edge middleware) và Dual-Mode GEO Citation Radar sau khi import GSC sang Bing Webmaster Tools.",
+    "Công tắc Monetization động (show_pricing_banner & enable_auto_payment) vẫn giữ linh hoạt 0s từ Admin Dashboard."
   ]
 }

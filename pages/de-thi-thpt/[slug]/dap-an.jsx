@@ -4,7 +4,6 @@ import SeoHead from "../../../components/seo/SeoHead";
 import {
   getAllThptExamSeoSlugs,
   getThptExamShardBySeoSlug,
-  getUnlockedThptSitemapLimit,
 } from "../../../lib/seo/thpt-loader";
 import {
   buildBreadcrumbJsonLd,
@@ -13,8 +12,7 @@ import {
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
-  // Pre-render Top 13 Sở GD 2026 answer keys; remaining render on-demand via ISR
-  const slugs = getAllThptExamSeoSlugs(13);
+  const slugs = getAllThptExamSeoSlugs(15, { indexableOnly: true });
   return {
     paths: slugs.map((slug) => ({ params: { slug } })),
     fallback: "blocking",
@@ -24,18 +22,13 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const data = getThptExamShardBySeoSlug(params.slug);
   if (!data) return { notFound: true };
-  const unlockedLimit = await getUnlockedThptSitemapLimit();
-  const isUnlockedInSitemap = data.examRankIndex >= 0 && data.examRankIndex < unlockedLimit;
   return {
-    props: {
-      ...data,
-      isUnlockedInSitemap,
-    },
+    props: data,
     revalidate: 86400,
   };
 }
 
-export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam, isUnlockedInSitemap = true }) {
+export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) {
   const examPath = `/de-thi-thpt/${shard.seoSlug}`;
   const pagePath = `${examPath}/dap-an`;
   const breadcrumbs = [
@@ -75,7 +68,7 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam, is
         title={seoTitle}
         description={description}
         path={pagePath}
-        noIndex={!isUnlockedInSitemap}
+        noIndex={!shard.isIndexable}
         jsonLd={jsonLd}
       />
 

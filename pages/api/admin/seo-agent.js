@@ -476,10 +476,11 @@ export default async function handler(req, res) {
       }
       if (action === "run_daily_cycle") {
         const t0 = Date.now();
-        const [{ data: cfg }, liveAudit, tursoOrganic, { data: recentQueue }] = await Promise.all([
+        const [{ data: cfg }, liveAudit, tursoOrganic, gscOverview, { data: recentQueue }] = await Promise.all([
           serverClient.from("seo_agent_config").select("*").eq("id", "default").maybeSingle(),
           runLiveAudit(),
           fetchTursoOrganicSummary(),
+          fetchGscLivePerformanceOverview().catch(() => null),
           serverClient.from("seo_content_queue").select("status, task_type, created_at").order("created_at", { ascending: false }).limit(20),
         ]);
 
@@ -490,12 +491,17 @@ export default async function handler(req, res) {
         const liveErrors = (liveAudit.pages || []).filter((p) => !p.passed).length;
         const reviewed10 = (recentQueue || []).filter((q) => q.status === "approved" || q.status === "published" || q.status === "rejected").slice(0, 10);
         const rejectPct = reviewed10.length >= 5 ? Math.round((reviewed10.filter((q) => q.status === "rejected").length / reviewed10.length) * 100) : 0;
+        const v7 = gscOverview?.velocity7d || {};
 
         const cb = evaluateCircuitBreaker({
           liveAuditErrors: liveErrors,
           organicClicksLast14d: tursoOrganic.organicLast14d,
           organicClicksPrev14d: tursoOrganic.organicPrev14d,
           recentRejectRatePct: rejectPct,
+          gscImpressionsLast7d: v7.impressionsLast7d,
+          gscImpressionsPrev7d: v7.impressionsPrev7d,
+          gscImpressionsLast14d: v7.impressionsLast14d,
+          gscCtrPctLast14d: v7.ctrPctLast14d,
         });
 
         if (cb.triggered) {

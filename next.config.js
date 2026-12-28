@@ -3,6 +3,7 @@ const nextConfig = {
   reactStrictMode: true,
   poweredByHeader: false,
   compress: true,
+  optimizeFonts: false,
   images: {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2592000,
@@ -70,6 +71,33 @@ const nextConfig = {
     },
   },
   async redirects() {
+    const thptDupRedirects = [
+      ["2026-kscl-so-gd-hung-yen-ma-de-le-1109", "2026-kscl-so-gd-hung-yen"],
+      ["2026-so-gd-bac-ninh-de-le", "2026-so-gd-bac-ninh"],
+      ["2026-so-gd-dt-bac-ninh-ma-de-chan", "2026-so-gd-bac-ninh"],
+      ["2026-so-ninh-binh-l1", "2026-so-gd-ninh-binh"],
+      ["2025-lien-truong-thpt-nghe-an-ma-de-le", "2025-lien-truong-thpt-nghe-an-ma-de-chan"],
+      ["2025-so-giao-duc-va-dao-tao-tuyen-quang-ma-de-le", "2025-so-giao-duc-va-dao-tao-tuyen-quang-ma-de-chan"],
+      ["2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-902", "2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-901"],
+      ["2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-904", "2025-so-giao-duc-va-dao-tao-vinh-phuc-ma-de-901"],
+    ].flatMap(([oldSlug, newSlug]) => [
+      { source: `/de-thi-thpt/${oldSlug}`, destination: `/de-thi-thpt/${newSlug}`, permanent: true },
+      { source: `/de-thi-thpt/${oldSlug}/dap-an`, destination: `/de-thi-thpt/${newSlug}/dap-an`, permanent: true },
+    ]);
+
+    const grammarShortAliasRedirects = [
+      { source: "/ngu-phap/cau-dieu-kien", destination: "/ngu-phap/menh-de-chi-dieu-kien", permanent: true },
+      { source: "/ngu-phap/cau-bi-dong", destination: "/ngu-phap/quy-tac-chuyen-cau-chu-dong-sang-cau-bi-dong", permanent: true },
+      { source: "/ngu-phap/cau-bi-dong-dac-biet", destination: "/ngu-phap/mot-so-dang-cau-bi-dong-dac-biet", permanent: true },
+      { source: "/ngu-phap/cau-tuong-thuat", destination: "/ngu-phap/cach-doi-cau-truc-tiep-sang-cau-gian-tiep", permanent: true },
+      { source: "/ngu-phap/cau-gian-tiep", destination: "/ngu-phap/cach-doi-cau-truc-tiep-sang-cau-gian-tiep", permanent: true },
+      { source: "/ngu-phap/cau-so-sanh", destination: "/ngu-phap/cac-muc-do-so-sanh-cua-tinh-tu-va-trang-tu", permanent: true },
+      { source: "/ngu-phap/cau-uoc-wish", destination: "/ngu-phap/menh-de-sau-wish-if-only", permanent: true },
+      { source: "/ngu-phap/cau-che", destination: "/ngu-phap/nhan-manh-trong-cach-viet", permanent: true },
+      { source: "/ngu-phap/tu-loai", destination: "/ngu-phap/hinh-thuc-cua-tu", permanent: true },
+      { source: "/ngu-phap/viet-lai-cau", destination: "/ngu-phap/viet-lai-cau-sao-cho-nghia-khong-doi-283-cau", permanent: true },
+    ];
+
     return [
       { source: "/bang-gia", destination: "/", permanent: true },
       { source: "/chinh-sach-thanh-toan", destination: "/dieu-khoan", permanent: true },
@@ -80,6 +108,8 @@ const nextConfig = {
         destination: "/tu-vung-toeic/:word",
         permanent: true,
       },
+      ...thptDupRedirects,
+      ...grammarShortAliasRedirects,
     ];
   },
   async headers() {

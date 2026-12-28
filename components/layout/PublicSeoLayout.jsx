@@ -6,11 +6,11 @@ import { SITE_OWNER, LEGAL_POLICY_LINKS } from "../../lib/legal/site-owner";
 
 const SEO_NAV_LINKS = [
   { href: "/ngu-phap", label: "Ngữ pháp" },
-  { href: "/tu-vung-toeic", label: "Từ vựng" },
-  { href: "/nghe-chep-chinh-ta", label: "Nghe chép" },
-  { href: "/phan-biet", label: "Phân biệt từ" },
+  { href: "/de-thi-thpt", label: "Đề THPT" },
   { href: "/de-thi-toeic", label: "Đề TOEIC" },
-  { href: "/thpt", label: "Thi THPT" },
+  { href: "/tu-vung-toeic", label: "Từ vựng" },
+  { href: "/phan-biet", label: "Phân biệt từ" },
+  { href: "/nghe-chep-chinh-ta", label: "Nghe chép" },
   { href: "/cong-cu/phan-tich-cau", label: "Bóc tách câu" },
   { href: "/bai-viet", label: "Bài viết" },
 ];
@@ -292,75 +292,105 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
           </div>
 
           <div>
-            <h2 style={footerHeadingStyle}>Học tập</h2>
+            <h2 style={footerHeadingStyle}>Học liệu cốt lõi</h2>
             <ul style={footerListStyle}>
               <li>
                 <Link href="/ngu-phap" style={footerLinkStyle}>
-                  12 Chuyên đề Ngữ pháp (53 bài)
+                  12 Chuyên đề Ngữ pháp (50 bài)
                 </Link>
               </li>
               <li>
-                <Link href="/toeic/diagnostic" style={footerLinkStyle}>
-                  Chẩn đoán trình độ AI
+                <Link href="/de-thi-thpt" style={footerLinkStyle}>
+                  58 Đề Sở GD &amp; Chuyên THPT 2027
                 </Link>
               </li>
               <li>
                 <Link href="/de-thi-toeic" style={footerLinkStyle}>
-                  20 Đề Mô phỏng TOEIC
+                  40 Đề Mô phỏng TOEIC
                 </Link>
               </li>
               <li>
                 <Link href="/tu-vung-toeic" style={footerLinkStyle}>
-                  1.919 Từ vựng TOEIC
+                  1.919 Từ vựng TOEIC IPA US
                 </Link>
               </li>
               <li>
-                <Link href="/cong-cu/phan-tich-cau" style={footerLinkStyle}>
-                  X-Quang Câu miễn phí
+                <Link href="/phan-biet" style={footerLinkStyle}>
+                  Phân biệt Cặp từ Dễ nhầm
                 </Link>
               </li>
               <li>
-                <Link href="/cong-cu/tinh-diem-toeic" style={footerLinkStyle}>
-                  Tính điểm quy đổi TOEIC
+                <Link href="/nghe-chep-chinh-ta" style={footerLinkStyle}>
+                  Nghe chép Chính tả Studio 3.0
+                </Link>
+              </li>
+              <li>
+                <Link href="/bai-viet" style={footerLinkStyle}>
+                  Cẩm nang &amp; Lộ trình Ôn thi
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 style={footerHeadingStyle}>Số liệu thực nghiệm &amp; Công cụ</h2>
+            <ul style={footerListStyle}>
+              <li>
+                <Link href="/thong-ke-de-thi-tieng-anh-thpt" style={footerLinkStyle}>
+                  Thống kê Ma trận 81 Đề THPT
+                </Link>
+              </li>
+              <li>
+                <Link href="/thong-ke-de-thi-toeic" style={footerLinkStyle}>
+                  Thống kê 4.000 Câu TOEIC Reading
+                </Link>
+              </li>
+              <li>
+                <Link href="/thong-ke-nghe-tieng-anh-toeic" style={footerLinkStyle}>
+                  Thống kê 1.620 Bài Nghe &amp; Nối Âm
                 </Link>
               </li>
               <li>
                 <Link href="/top-loi-ngu-phap-nguoi-viet" style={footerLinkStyle}>
-                  Top 15 Bẫy Ngữ pháp
+                  Top 15 Bẫy Ngữ pháp Người Việt
+                </Link>
+              </li>
+              <li>
+                <Link href="/toeic/diagnostic" style={footerLinkStyle}>
+                  Test Chẩn đoán Trình độ TOEIC
+                </Link>
+              </li>
+              <li>
+                <Link href="/cong-cu/phan-tich-cau" style={footerLinkStyle}>
+                  Bóc tách Cấu trúc Câu X-Ray
+                </Link>
+              </li>
+              <li>
+                <Link href="/cong-cu/tinh-diem-toeic" style={footerLinkStyle}>
+                  Tính điểm Quy đổi TOEIC 990
+                </Link>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h2 style={footerHeadingStyle}>Về GrammarPro &amp; Pháp lý</h2>
+            <ul style={footerListStyle}>
+              <li>
+                <Link href="/ve-chung-toi" style={footerLinkStyle}>
+                  Ban Biên soạn &amp; Phương pháp
                 </Link>
               </li>
               <li>
                 <Link href="/lich-thi-toeic" style={footerLinkStyle}>
-                  Lịch thi & Chiến thuật TOEIC
-                </Link>
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h2 style={footerHeadingStyle}>Về GrammarPro</h2>
-            <ul style={footerListStyle}>
-              <li>
-                <Link href="/ve-chung-toi" style={footerLinkStyle}>
-                  Về chúng tôi
-                </Link>
-              </li>
-              <li>
-                <Link href="/?view=vip" rel="nofollow" style={footerLinkStyle}>
-                  Mở khóa VIP
+                  Lịch thi TOEIC cập nhật
                 </Link>
               </li>
               <li>
                 <Link href="/lien-he" style={footerLinkStyle}>
-                  Góp ý & Liên hệ
+                  Góp ý &amp; Liên hệ
                 </Link>
               </li>
-            </ul>
-          </div>
-
-          <div>
-            <h2 style={footerHeadingStyle}>Pháp lý &amp; Chính sách</h2>
-            <ul style={footerListStyle}>
               {LEGAL_POLICY_LINKS.map((item) => (
                 <li key={item.href}>
                   <Link href={item.href} style={footerLinkStyle}>
@@ -413,9 +443,9 @@ export default function PublicSeoLayout({ children, breadcrumbs = [] }) {
             <span>© 2026 {SITE_OWNER.brandName}</span>
           </div>
           <div style={{ fontSize: "0.76rem", color: "var(--ds-text-muted)", paddingTop: "0.25rem" }}>
-            ✦ <strong>Minh bạch nội dung AI:</strong> {SITE_OWNER.aiDisclosureShort}{" "}
-            <Link href="/dieu-khoan#minh-bach-ai" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
-              Xem chi tiết
+            {SITE_OWNER.aiDisclosureShort}{" "}
+            <Link href="/ve-chung-toi#phuong-phap-bien-soan" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>
+              Quy chuẩn biên soạn &amp; dữ liệu
             </Link>
           </div>
         </div>

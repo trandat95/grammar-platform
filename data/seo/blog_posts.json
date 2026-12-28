@@ -250,7 +250,7 @@
     ],
     "ctaLinks": [
       { "label": "Tra cứu 1.432 Từ vựng TOEIC Gold", "href": "/tu-vung-toeic" },
-      { "label": "Mở Sổ Flashcard FSRS-4.5", "href": "/toeic/flashcards" },
+      { "label": "Thống kê 4.000 Câu TOEIC & Từ vựng Tier-S", "href": "/thong-ke-de-thi-toeic" },
       { "label": "Học theo 10 Nhóm Chủ đề (M01–M10)", "href": "/tu-vung-toeic/nhom/m01" },
       { "label": "Test vốn từ & trình độ đầu vào", "href": "/toeic/diagnostic" }
     ],
@@ -337,7 +337,7 @@
     ],
     "ctaLinks": [
       { "label": "Test chẩn đoán TOEIC 30 câu miễn phí", "href": "/toeic/diagnostic" },
-      { "label": "Đo trình độ THPT 15 phút miễn phí", "href": "/thpt/diagnostic" },
+      { "label": "Thống kê Ma trận 81 Đề THPT 2027", "href": "/thong-ke-de-thi-tieng-anh-thpt" },
       { "label": "Công cụ Bóc tách câu Sentence X-Ray", "href": "/cong-cu/phan-tich-cau" },
       { "label": "Lộ trình 53 Bài Ngữ pháp Tiếng Anh", "href": "/ngu-phap" }
     ],

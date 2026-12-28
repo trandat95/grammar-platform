@@ -4,6 +4,7 @@ import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
 import GeoCitationBox from "../components/seo/GeoCitationBox";
+import { getThptSeoIndex } from "../lib/seo/thpt-loader";
 import {
   SITE_URL,
   buildBreadcrumbJsonLd,
@@ -20,27 +21,28 @@ export async function getStaticProps() {
   const fcPath = path.join(process.cwd(), "public", "data", "thpt", "thpt_flashcards_lite.json");
 
   const idxRaw = JSON.parse(fs.readFileSync(idxPath, "utf8"));
+  const cleanIndex = getThptSeoIndex();
   const drillsRaw = JSON.parse(fs.readFileSync(drillsPath, "utf8"));
   const fcRaw = JSON.parse(fs.readFileSync(fcPath, "utf8"));
 
-  const exams = idxRaw.exams || [];
-  const totalExams = exams.length;
+  const rawExams = idxRaw.exams || [];
+  const totalExams = rawExams.length;
   const totalQuestionsAnalyzed = totalExams * 40;
-  const exams2027Count = exams.filter((e) => Number(e.year) === 2027).length;
-  const exams2026Count = exams.filter((e) => Number(e.year) === 2026).length;
-  const exams2025Count = exams.filter((e) => Number(e.year) === 2025).length;
+  const exams2027Count = rawExams.filter((e) => Number(e.year) === 2027).length;
+  const exams2026Count = rawExams.filter((e) => Number(e.year) === 2026).length;
+  const exams2025Count = rawExams.filter((e) => Number(e.year) === 2025).length;
 
-  const provinces = (idxRaw.provinces || []).map((p) => ({
+  const provinces = (cleanIndex.provinces || []).map((p) => ({
     provinceSlug: p.provinceSlug,
     provinceName: sanitizePublicText(p.provinceName || ""),
     examCount: Number(p.examCount || 0),
     questionCount: Number(p.examCount || 0) * 40,
+    isIndexable: Boolean(p.isIndexable),
   }));
 
   const drills = (drillsRaw.drills || []).map((d) => ({
     seoSlug: d.seoSlug,
     shortLabel: sanitizePublicText(d.shortLabel || ""),
-    examWeightVi: sanitizePublicText(d.examWeightVi || ""),
     formulaSummaryVi: sanitizePublicText(d.formulaSummaryVi || ""),
     totalQuestionsInPack: Number(d.totalQuestionsInPack || 0),
   }));
@@ -88,48 +90,48 @@ export async function getStaticProps() {
 const STANDARD_EXAM_STRUCTURE = [
   {
     part: "Phần 1 (Câu 1 – 6)",
-    format: "Đọc điền Quảng cáo / Thông báo ngắn (Announcement & Ad Cloze)",
-    questions: "6 câu (1,50 điểm)",
+    format: "Đọc điền Quảng cáo / Thông báo ngắn",
+    questions: "6 câu (1,50đ)",
     pct: "15,0%",
     recommendedTime: "5 – 6 phút",
     coreSkills: "Từ loại (POS), Trật tự tính từ OSASCOMP, Rút gọn mệnh đề V-ing/V3-ed, Giới từ",
   },
   {
     part: "Phần 2 (Câu 7 – 12)",
-    format: "Đọc điền Tờ rơi / Hướng dẫn thực tế (Leaflet Cloze)",
-    questions: "6 câu (1,50 điểm)",
+    format: "Đọc điền Tờ rơi / Hướng dẫn thực tế",
+    questions: "6 câu (1,50đ)",
     pct: "15,0%",
     recommendedTime: "6 – 7 phút",
     coreSkills: "Lượng từ (other/another/the others), Cụm động từ (Phrasal Verbs), Liên từ, Từ vựng ngữ cảnh",
   },
   {
     part: "Phần 3 (Câu 13 – 17)",
-    format: "Sắp xếp Hội thoại, Lá thư & Đoạn văn logic (Arrangement)",
-    questions: "5 câu (1,25 điểm)",
+    format: "Sắp xếp Hội thoại, Lá thư & Đoạn văn",
+    questions: "5 câu (1,25đ)",
     pct: "12,5%",
     recommendedTime: "5 – 6 phút",
     coreSkills: "Mạch liên kết hội thoại, Đại từ quy chiếu (this/these/such), Từ nối chuyển ý (however/therefore)",
   },
   {
     part: "Phần 4 (Câu 18 – 22)",
-    format: "Đọc điền khuyết Mệnh đề & Câu hoàn chỉnh (Clause/Sentence Cloze)",
-    questions: "5 câu (1,25 điểm)",
+    format: "Đọc điền khuyết Mệnh đề & Câu hoàn chỉnh",
+    questions: "5 câu (1,25đ)",
     pct: "12,5%",
     recommendedTime: "6 – 7 phút",
     coreSkills: "Động từ chia thì chính (Finite Verb), Mệnh đề quan hệ, Mệnh đề phân từ đồng chủ ngữ",
   },
   {
     part: "Phần 5 (Câu 23 – 30)",
-    format: "Đọc hiểu Đoạn văn 8 câu (Chủ đề Xã hội / Văn hóa / Môi trường)",
-    questions: "8 câu (2,00 điểm)",
+    format: "Đọc hiểu Đoạn văn 8 câu (Xã hội / Môi trường)",
+    questions: "8 câu (2,00đ)",
     pct: "20,0%",
     recommendedTime: "10 – 11 phút",
-    coreSkills: "Tìm thông tin chi tiết (TRUE/NOT MENTIONED), Từ đồng nghĩa/trái nghĩa, Viết lại câu (Paraphrasing)",
+    coreSkills: "Tìm thông tin chi tiết (TRUE/NOT MENTIONED), Từ đồng nghĩa/trái nghĩa, Paraphrasing",
   },
   {
     part: "Phần 6 (Câu 31 – 40)",
-    format: "Đọc hiểu Chuyên sâu 10 câu (Điền vị trí [I]–[IV] & Suy luận B2–C1)",
-    questions: "10 câu (2,50 điểm)",
+    format: "Đọc hiểu Chuyên sâu 10 câu ([I]–[IV] & Suy luận)",
+    questions: "10 câu (2,50đ)",
     pct: "25,0%",
     recommendedTime: "13 – 15 phút",
     coreSkills: "Điền câu vào vị trí [I][II][III][IV], Tóm tắt ý chính đoạn/bài, Suy luận sâu (Inferred)",
@@ -184,7 +186,7 @@ export default function ThptEmpiricalBenchmarkPage({
       name: `Thống kê Thực nghiệm Ma trận ${totalExams} Đề Thi Thử Tiếng Anh THPT (${totalQuestionsAnalyzed} Câu Hỏi) — Mùa Thi 2027`,
       description,
       path: pagePath,
-      dateModified: "2026-12-17",
+      dateModified: "2026-12-28",
       distributionUrl: "/data/seo/public_thpt_benchmark.json",
       keywords: [
         "cấu trúc đề thi tiếng anh thpt 2027",
@@ -203,13 +205,13 @@ export default function ThptEmpiricalBenchmarkPage({
       description,
       path: pagePath,
       educationalLevel: "Lớp 12 / Ôn thi Tốt nghiệp THPT",
-      dateModified: "2026-12-17",
+      dateModified: "2026-12-28",
     }),
     buildSpeakableWebPageJsonLd({
       name: `Thống Kê Ma Trận ${totalExams} Đề Tiếng Anh THPT 2027`,
       description,
       path: pagePath,
-      dateModified: "2026-12-17",
+      dateModified: "2026-12-28",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(faqs),
@@ -224,8 +226,13 @@ export default function ThptEmpiricalBenchmarkPage({
         jsonLd={jsonLd}
       />
 
+      <style>{`
+        .gp-bench-tbl{width:100%;border-collapse:collapse;font-size:.85rem}
+        .gp-bench-tbl th{text-align:left;padding:.62rem .7rem;border-bottom:2px solid var(--ds-border);background:var(--ds-bg-elevated);color:var(--ds-text-heading);font-weight:800;white-space:nowrap}
+        .gp-bench-tbl td{padding:.6rem .7rem;border-bottom:1px solid var(--ds-border);color:var(--ds-text);vertical-align:top;line-height:1.5}
+      `}</style>
+
       <article style={{ display: "flex", flexDirection: "column", gap: "1.55rem" }}>
-        {/* Header + Answer-First Citation Block */}
         <header style={cardStyle}>
           <span style={badgeStyle}>BÁO CÁO SỐ LIỆU THỰC NGHIỆM · {totalQuestionsAnalyzed.toLocaleString("vi-VN")} CÂU HỎI ĐỀ THẬT</span>
           <h1 style={h1Style}>
@@ -251,11 +258,10 @@ export default function ThptEmpiricalBenchmarkPage({
             <strong>45% số điểm (18 câu)</strong> quyết định phân hóa 8,0 – 10,0 nằm ở 2 bài Đọc hiểu học thuật mức B2–C1.
           </div>
 
-          {/* 4 Empirical KPI Cards */}
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))", gap: "0.8rem", marginTop: "1.1rem" }}>
             {[
               { label: "Quy mô mẫu phân tích", val: `${totalExams} đề (${totalQuestionsAnalyzed.toLocaleString("vi-VN")} câu)`, sub: `${exams2026Count} đề Sở 2026 · ${exams2027Count} đề 2027 · ${exams2025Count} đề Chuyên/Sở` },
-              { label: "Độ phủ địa phương", val: `${provinces.length} Tỉnh / Sở GD`, sub: "Bắc Ninh, Nghệ An, Hà Nội, TP.HCM, Thanh Hóa..." },
+              { label: "Độ phủ địa phương", val: `${provinces.length} Tỉnh / Sở GD`, sub: "Bắc Ninh, Nghệ An, Thanh Hóa, Hải Phòng, Vĩnh Phúc..." },
               { label: "Ngân hàng luyện dạng", val: `${totalDrillItems} câu chuyên đề`, sub: "Chia đều cho 6 dạng bài bắt buộc trong 50 phút" },
               { label: "Phân bố từ vựng lõi", val: `${totalVocabAnalyzed} từ trọng tâm`, sub: `B1: ${cefrCounts.B1} · B2: ${cefrCounts.B2} · C1: ${cefrCounts.C1} từ` },
             ].map((k) => (
@@ -269,41 +275,46 @@ export default function ThptEmpiricalBenchmarkPage({
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.7rem", marginTop: "1.15rem" }}>
             <Link href="/de-thi-thpt" className="ds-focusable" style={primaryBtnStyle}>
-              Luyện ngay Kho {totalExams} Đề THPT Có Giải X-Ray →
+              Luyện ngay Kho Đề THPT Có Giải X-Ray →
             </Link>
-            <Link href="/thpt/diagnostic" className="ds-focusable" style={secondaryBtnStyle}>
+            <Link href="/thpt/diagnostic" rel="nofollow" className="ds-focusable" style={secondaryBtnStyle}>
               Đo trình độ THPT 15 phút (Miễn phí)
+            </Link>
+            <Link href="/thong-ke-de-thi-toeic" className="ds-focusable" style={secondaryBtnStyle}>
+              Báo cáo 4.000 Câu TOEIC
+            </Link>
+            <Link href="/thong-ke-nghe-tieng-anh-toeic" className="ds-focusable" style={secondaryBtnStyle}>
+              Báo cáo 1.620 Bài Nghe
             </Link>
           </div>
         </header>
 
-        {/* Table 1: Official 40-Question / 50-Minute Structure & Time Allocation */}
         <section style={cardStyle}>
           <h2 style={h2Style}>1. Bảng Tỷ Trọng 6 Phần Thi &amp; Định Mức Thời Gian Chuẩn (40 Câu / 50 Phút)</h2>
           <p style={pStyle}>
-            Khác hoàn toàn cấu trúc 50 câu cũ (2018–2024), đề thi Tốt nghiệp THPT môn Tiếng Anh giai đoạn 2025–2027+ kiểm tra 100% năng lực xử lý ngôn ngữ trong văn bản hoàn chỉnh. Bảng dưới đây tổng hợp tỷ trọng điểm và phân bổ thời gian tối ưu (chừa 3 phút cuối rà phiếu tô):
+            Đề thi Tốt nghiệp THPT môn Tiếng Anh giai đoạn 2025–2027+ kiểm tra 100% năng lực xử lý ngôn ngữ trong văn bản hoàn chỉnh. Bảng dưới đây tổng hợp tỷ trọng điểm và phân bổ thời gian tối ưu (chừa 3 phút cuối rà phiếu tô):
           </p>
           <div style={{ overflowX: "auto" }}>
-            <table style={tableStyle}>
+            <table className="gp-bench-tbl">
               <thead>
-                <tr style={theadRowStyle}>
-                  <th style={thStyle}>Phần thi</th>
-                  <th style={thStyle}>Dạng văn bản</th>
-                  <th style={thStyle}>Số câu &amp; Điểm</th>
-                  <th style={thStyle}>Tỷ trọng</th>
-                  <th style={thStyle}>Thời gian chuẩn</th>
-                  <th style={thStyle}>Trọng tâm kiến thức hay ra nhất</th>
+                <tr>
+                  <th>Phần thi</th>
+                  <th>Dạng văn bản</th>
+                  <th>Số câu &amp; Điểm</th>
+                  <th>Tỷ trọng</th>
+                  <th>Thời gian</th>
+                  <th>Trọng tâm kiến thức hay ra nhất</th>
                 </tr>
               </thead>
               <tbody>
                 {STANDARD_EXAM_STRUCTURE.map((row) => (
-                  <tr key={row.part} style={trStyle}>
-                    <td style={{ ...tdStyle, fontWeight: 800, whiteSpace: "nowrap" }}>{row.part}</td>
-                    <td style={{ ...tdStyle, fontWeight: 700 }}>{row.format}</td>
-                    <td style={{ ...tdStyle, whiteSpace: "nowrap", color: "var(--ds-accent)", fontWeight: 800 }}>{row.questions}</td>
-                    <td style={{ ...tdStyle, fontWeight: 700 }}>{row.pct}</td>
-                    <td style={{ ...tdStyle, whiteSpace: "nowrap" }}>{row.recommendedTime}</td>
-                    <td style={tdStyle}>{row.coreSkills}</td>
+                  <tr key={row.part}>
+                    <td><strong>{row.part}</strong></td>
+                    <td><strong>{row.format}</strong></td>
+                    <td><strong>{row.questions}</strong></td>
+                    <td>{row.pct}</td>
+                    <td>{row.recommendedTime}</td>
+                    <td>{row.coreSkills}</td>
                   </tr>
                 ))}
               </tbody>
@@ -311,50 +322,46 @@ export default function ThptEmpiricalBenchmarkPage({
           </div>
         </section>
 
-        {/* Table 2: Top 25 Highest-Frequency Academic Vocabulary in Real THPT Exams */}
         <section style={cardStyle}>
           <h2 style={h2Style}>2. Top 25 Từ Vựng Học Thuật Xuất Hiện Nhiều Nhất Qua {totalExams} Đề Thi Thật</h2>
           <p style={pStyle}>
-            Dữ liệu dưới đây được trích xuất tự động từ tần suất xuất hiện thực tế trong các đề khảo sát Sở GD&amp;ĐT và Trường Chuyên trên toàn quốc, tập trung vào 3 chủ đề nóng nhất: <em>Môi trường &amp; Phát triển bền vững</em>, <em>Trí tuệ nhân tạo &amp; Chuyển đổi số</em>, và <em>Đô thị hóa &amp; Di sản văn hóa</em>.
+            Trích xuất tự động từ tần suất xuất hiện thực tế trong các đề khảo sát Sở GD&amp;ĐT và Trường Chuyên trên toàn quốc, tập trung vào 3 chủ đề: <em>Môi trường &amp; Phát triển bền vững</em>, <em>Trí tuệ nhân tạo &amp; Chuyển đổi số</em>, và <em>Đô thị hóa &amp; Di sản văn hóa</em>.
           </p>
           <div style={{ overflowX: "auto" }}>
-            <table style={tableStyle}>
+            <table className="gp-bench-tbl">
               <thead>
-                <tr style={theadRowStyle}>
-                  <th style={thStyle}>#</th>
-                  <th style={thStyle}>Từ vựng</th>
-                  <th style={thStyle}>Loại từ &amp; IPA</th>
-                  <th style={thStyle}>Nghĩa trọng tâm trong đề</th>
-                  <th style={thStyle}>CEFR</th>
-                  <th style={thStyle}>Mốc điểm</th>
-                  <th style={thStyle}>Số đề gặp</th>
+                <tr>
+                  <th>#</th>
+                  <th>Từ vựng</th>
+                  <th>Loại từ &amp; IPA</th>
+                  <th>Nghĩa trọng tâm trong đề</th>
+                  <th>CEFR</th>
+                  <th>Mốc điểm</th>
+                  <th>Số đề gặp</th>
                 </tr>
               </thead>
               <tbody>
                 {topFreqVocab.map((v) => (
-                  <tr key={v.word} style={trStyle}>
-                    <td style={{ ...tdStyle, fontWeight: 700 }}>{v.rank}</td>
-                    <td style={{ ...tdStyle, fontWeight: 800, color: "var(--ds-text-heading)" }}>{v.word}</td>
-                    <td style={{ ...tdStyle, whiteSpace: "nowrap", color: "var(--ds-text-secondary)" }}>
-                      ({v.pos}) {v.ipa}
-                    </td>
-                    <td style={tdStyle}>{v.meaningVi}</td>
-                    <td style={{ ...tdStyle, fontWeight: 700 }}>{v.cefr}</td>
-                    <td style={{ ...tdStyle, whiteSpace: "nowrap" }}>{v.scoreBand}đ</td>
-                    <td style={{ ...tdStyle, fontWeight: 800, color: "var(--ds-accent)" }}>{v.freq} đề</td>
+                  <tr key={v.word}>
+                    <td>{v.rank}</td>
+                    <td><strong>{v.word}</strong></td>
+                    <td>({v.pos}) {v.ipa}</td>
+                    <td>{v.meaningVi}</td>
+                    <td><strong>{v.cefr}</strong></td>
+                    <td>{v.scoreBand}đ</td>
+                    <td><strong>{v.freq} đề</strong></td>
                   </tr>
                 ))}
               </tbody>
             </table>
           </div>
           <div style={{ marginTop: "0.95rem" }}>
-            <Link href="/thpt/flashcards" className="ds-focusable" style={secondaryBtnStyle}>
-              Ôn trọn bộ {totalVocabAnalyzed} từ vựng THPT (3 chế độ Học mới · Trắc nghiệm · Nghe gõ) →
+            <Link href="/thpt/flashcards" rel="nofollow" className="ds-focusable" style={secondaryBtnStyle}>
+              Ôn trọn bộ {totalVocabAnalyzed} từ vựng THPT (Học mới · Trắc nghiệm · Nghe gõ) →
             </Link>
           </div>
         </section>
 
-        {/* Section 3: 6 Drill Packs Breakdown */}
         <section style={cardStyle}>
           <h2 style={h2Style}>3. Công Thức Giải Nhanh 6 Chuyên Đề Trọng Tâm ({totalDrillItems} Câu Thực Chiến)</h2>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(290px, 1fr))", gap: "0.85rem" }}>
@@ -379,30 +386,35 @@ export default function ThptEmpiricalBenchmarkPage({
           </div>
         </section>
 
-        {/* Table 3: 18 Province Benchmarks */}
         {provinces.length > 0 && (
           <section style={cardStyle}>
-            <h2 style={h2Style}>4. Thống Kê Ngân Hàng Đề Khảo Sát Theo {provinces.length} Sở GD&amp;ĐT Trọng Điểm</h2>
+            <h2 style={h2Style}>4. Thống Kê Ngân Hàng Đề Khảo Sát Theo Sở GD&amp;ĐT Trọng Điểm</h2>
             <div style={{ overflowX: "auto" }}>
-              <table style={tableStyle}>
+              <table className="gp-bench-tbl">
                 <thead>
-                  <tr style={theadRowStyle}>
-                    <th style={thStyle}>Sở GD&amp;ĐT / Tỉnh thành</th>
-                    <th style={thStyle}>Số đề khảo sát</th>
-                    <th style={thStyle}>Tổng số câu hỏi</th>
-                    <th style={thStyle}>Truy cập bộ đề &amp; đáp án</th>
+                  <tr>
+                    <th>Sở GD&amp;ĐT / Tỉnh thành</th>
+                    <th>Số đề khảo sát (không trùng mã)</th>
+                    <th>Tổng câu hỏi</th>
+                    <th>Truy cập bộ đề &amp; đáp án</th>
                   </tr>
                 </thead>
                 <tbody>
                   {provinces.map((p) => (
-                    <tr key={p.provinceSlug} style={trStyle}>
-                      <td style={{ ...tdStyle, fontWeight: 800 }}>{p.provinceName}</td>
-                      <td style={tdStyle}>{p.examCount} đề</td>
-                      <td style={tdStyle}>{p.questionCount} câu</td>
-                      <td style={tdStyle}>
-                        <Link href={`/de-thi-thpt/tinh/${p.provinceSlug}`} style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
-                          Xem đề Sở {p.provinceName} →
-                        </Link>
+                    <tr key={p.provinceSlug}>
+                      <td><strong>{p.provinceName}</strong></td>
+                      <td>{p.examCount} đề</td>
+                      <td>{p.questionCount} câu</td>
+                      <td>
+                        {p.isIndexable ? (
+                          <Link href={`/de-thi-thpt/tinh/${p.provinceSlug}`} style={{ fontWeight: 700, color: "var(--ds-accent)", textDecoration: "none" }}>
+                            Xem bộ đề {p.provinceName} →
+                          </Link>
+                        ) : (
+                          <span style={{ color: "var(--ds-text-secondary)", fontSize: "0.82rem" }}>
+                            Có trong thư viện chung /de-thi-thpt
+                          </span>
+                        )}
                       </td>
                     </tr>
                   ))}
@@ -412,7 +424,6 @@ export default function ThptEmpiricalBenchmarkPage({
           </section>
         )}
 
-        {/* FAQs */}
         <section style={cardStyle}>
           <h2 style={h2Style}>5. Câu Hỏi Thường Gặp Về Ma Trận Đề Tiếng Anh THPT 2027</h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.9rem" }}>
@@ -429,11 +440,10 @@ export default function ThptEmpiricalBenchmarkPage({
           </div>
         </section>
 
-        {/* Open Data & 1-Click Citation Box */}
         <GeoCitationBox
           title={`Thống Kê Ma Trận ${totalExams} Đề Thi Thử Tiếng Anh THPT 2027 (${totalQuestionsAnalyzed.toLocaleString("vi-VN")} Câu Hỏi)`}
           canonicalUrl={`${SITE_URL}${pagePath}`}
-          dateModified="2026-12-17"
+          dateModified="2026-12-28"
           jsonDataUrl="/data/seo/public_thpt_benchmark.json"
         />
       </article>
@@ -448,92 +458,56 @@ const cardStyle = {
   padding: "1.4rem 1.55rem",
   boxShadow: "var(--ds-shadow-sm)",
 };
-
 const badgeStyle = {
   display: "inline-block",
-  padding: "0.22rem 0.68rem",
-  borderRadius: "9999px",
-  backgroundColor: "var(--ds-accent-bg)",
-  border: "1px solid var(--ds-accent-border)",
-  color: "var(--ds-accent)",
-  fontSize: "0.74rem",
+  fontSize: "0.73rem",
   fontWeight: 800,
+  padding: "0.22rem 0.65rem",
+  borderRadius: "999px",
+  backgroundColor: "var(--ds-accent-bg)",
+  color: "var(--ds-accent)",
+  border: "1px solid var(--ds-accent-border)",
+  marginBottom: "0.65rem",
 };
-
 const h1Style = {
-  margin: "0.55rem 0 0",
-  fontSize: "1.6rem",
+  margin: "0 0 0.4rem 0",
+  fontSize: "clamp(1.38rem, 2.5vw, 1.85rem)",
   fontWeight: 900,
   color: "var(--ds-text-heading)",
   lineHeight: 1.3,
 };
-
 const h2Style = {
-  margin: "0 0 0.65rem",
-  fontSize: "1.14rem",
+  margin: "0 0 0.55rem 0",
+  fontSize: "1.18rem",
   fontWeight: 800,
   color: "var(--ds-text-heading)",
 };
-
 const pStyle = {
-  margin: "0 0 0.9rem",
-  fontSize: "0.92rem",
-  lineHeight: 1.65,
+  margin: "0 0 0.95rem 0",
+  fontSize: "0.9rem",
   color: "var(--ds-text-secondary)",
+  lineHeight: 1.65,
 };
-
-const tableStyle = {
-  width: "100%",
-  borderCollapse: "collapse",
-  fontSize: "0.85rem",
-};
-
-const theadRowStyle = {
-  borderBottom: "2px solid var(--ds-border)",
-  textAlign: "left",
-  backgroundColor: "var(--ds-bg-elevated)",
-};
-
-const trStyle = {
-  borderBottom: "1px solid var(--ds-border)",
-};
-
-const thStyle = {
-  padding: "0.65rem 0.7rem",
-  fontWeight: 800,
-  color: "var(--ds-text-heading)",
-};
-
-const tdStyle = {
-  padding: "0.6rem 0.7rem",
-  lineHeight: 1.5,
-};
-
 const primaryBtnStyle = {
   display: "inline-flex",
   alignItems: "center",
-  justifyContent: "center",
-  minHeight: "42px",
-  padding: "0.55rem 1.1rem",
-  borderRadius: "var(--ds-radius-md, 8px)",
-  backgroundColor: "var(--ds-btn-primary)",
-  color: "var(--ds-text-on-accent)",
+  padding: "0.58rem 1.05rem",
+  borderRadius: "10px",
+  backgroundColor: "var(--ds-accent)",
+  color: "#ffffff",
   fontWeight: 800,
-  fontSize: "0.86rem",
+  fontSize: "0.85rem",
   textDecoration: "none",
 };
-
 const secondaryBtnStyle = {
   display: "inline-flex",
   alignItems: "center",
-  justifyContent: "center",
-  minHeight: "42px",
-  padding: "0.55rem 1.05rem",
-  borderRadius: "var(--ds-radius-md, 8px)",
-  border: "1px solid var(--ds-border)",
+  padding: "0.58rem 1rem",
+  borderRadius: "10px",
   backgroundColor: "var(--ds-bg-elevated)",
-  color: "var(--ds-text-heading)",
+  color: "var(--ds-text)",
+  border: "1px solid var(--ds-border)",
   fontWeight: 700,
-  fontSize: "0.86rem",
+  fontSize: "0.84rem",
   textDecoration: "none",
 };

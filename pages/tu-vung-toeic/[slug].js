@@ -3,7 +3,6 @@ import dynamic from "next/dynamic";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import SafeVisualBox from "../../components/visuals/SafeVisualBox";
 import HandcraftedVocabSvg from "../../components/visuals/HandcraftedVocabSvg";
 import {
@@ -26,6 +25,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -93,28 +93,63 @@ export default function VocabWordSeoPage({
     { name: card.word, path: pagePath },
   ];
 
-  const metaDescription = `${card.word} (${card.partOfSpeech || "TOEIC"}) nghĩa là "${card.meaningVi}". Xem collocation${toeicQuestions.length > 0 ? `, ${toeicQuestions.length} câu đề TOEIC X-Ray thật` : ""} & bài tập miễn phí.`.slice(0, 155);
+  const prepMatch = (card.collocation || "").match(
+    /\b(with|to|for|from|in|on|at|of|into|upon|about|against|under|over|between|among)\b/i
+  );
+  const wfPreview = wordFamily.slice(0, 3).map((w) => w.word).join(", ");
+  let seoTitle;
+  let h1Text;
+  if (prepMatch && card.collocation) {
+    seoTitle = `${card.word} đi với giới từ gì? Cấu trúc "${card.collocation}" & Bẫy TOEIC`.slice(0, 65);
+    h1Text = `${card.word} (${card.partOfSpeech || "TOEIC"}): Nghĩa "${card.meaningVi}" & Cụm "${card.collocation}"`;
+  } else if (wordFamily.length >= 2) {
+    seoTitle = `Họ từ (Word Family) của ${card.word}: Phân biệt ${wfPreview} trong TOEIC`.slice(0, 65);
+    h1Text = `${card.word} (${card.partOfSpeech || "TOEIC"}) — Nghĩa "${card.meaningVi}" & Họ Từ (${wfPreview})`;
+  } else {
+    seoTitle = `Cách dùng ${card.word} (${card.partOfSpeech || "TOEIC"}) trong TOEIC: Collocation & Part 5`.slice(0, 65);
+    h1Text = `${card.word} (${card.partOfSpeech || "TOEIC"}): Nghĩa "${card.meaningVi}" & Ngữ Cảnh Đề Thi`;
+  }
 
+  const metaDescription = `${card.word} (${card.partOfSpeech || "TOEIC"}): nghĩa "${card.meaningVi}"${card.collocation ? `, cụm "${card.collocation}"` : ""}${wordFamily.length > 0 ? `, họ từ ${wfPreview}` : ""}${toeicQuestions.length > 0 ? ` và ${toeicQuestions.length} câu TOEIC Part 5 X-Ray` : ""}.`.slice(0, 155);
+
+  const vIdx = Math.abs(Number(card.id || card.word.length)) % 4;
+  const firstClue = toeicQuestions[0]?.keyClue || card.collocation || card.exampleEn || "";
   const faqs = [
-    {
-      question: `"${card.word}" trong TOEIC nghĩa là gì và thuộc từ loại nào?`,
-      answer: `"${card.word}" ${card.ipaUs ? `(phát âm ${card.ipaUs}) ` : ""}là ${card.partOfSpeech || "từ vựng TOEIC"} mang nghĩa "${card.meaningVi}", thường xuất hiện ở mức điểm TOEIC ${card.toeicScoreBand || "500–800"} thuộc chủ đề ${card.topicNameVi || card.moduleNameVi}.${card.collocation ? ` Cụm từ đi kèm chuẩn cần nhớ: "${card.collocation}".` : ""}`,
-    },
-    {
-      question: `Cách nhận diện và dùng "${card.word}" trong đề thi TOEIC Part 5 & Part 6?`,
-      answer: `Trong bài thi TOEIC, "${card.word}" thường được kiểm tra ở dạng ${relatedGrammar.label.toLowerCase()} hoặc kết hợp từ (collocation).${card.exampleEn ? ` Ví dụ thực tế: "${card.exampleEn}" (${card.exampleVi || card.meaningVi}).` : ""}${wordFamily.length > 0 ? ` Lưu ý phân biệt với các từ cùng họ: ${wordFamily.map((w) => `${w.word} (${w.partOfSpeech})`).join(", ")}.` : ""}`,
-    },
-    {
-      question: `Làm sao ghi nhớ từ "${card.word}" lâu dài không bị quên?`,
-      answer: `Thay vì học vẹt nghĩa đơn lẻ, hãy gắn "${card.word}" với cụm "${card.collocation || card.exampleEn || card.meaningVi}", luyện đọc to câu ví dụ và ôn lặp lại ngắt quãng theo thuật toán FSRS-4.5 ngay trên GrammarPro.`,
-    },
+    [
+      {
+        question: `${card.word} đi với cụm từ (collocation) nào và nghĩa trong TOEIC là gì?`,
+        answer: `${card.word}${card.ipaUs ? ` (${card.ipaUs})` : ""} thuộc loại từ ${card.partOfSpeech || "TOEIC"}, nghĩa là "${card.meaningVi}" (chủ đề ${card.topicNameVi || card.moduleNameVi}).${card.collocation ? ` Cụm kết hợp chuẩn: "${card.collocation}".` : ""}`,
+      },
+      {
+        question: `Ngữ nghĩa và từ loại của "${card.word}" trong tiếng Anh thương mại?`,
+        answer: `Trong văn cảnh ${card.moduleNameVi}, "${card.word}" (${card.partOfSpeech || "từ vựng"}) mang nghĩa "${card.meaningVi}"${card.definitionEn ? ` (${card.definitionEn})` : ""}.${card.collocation ? ` Hay đi trong cụm "${card.collocation}".` : ""}`,
+      },
+      {
+        question: `"${card.word}" xuất hiện ở band điểm nào và kết hợp từ ra sao?`,
+        answer: `"${card.word}" nằm trong nhóm mục tiêu TOEIC ${card.toeicScoreBand || "550–800"} (${card.topicNameVi}), nghĩa tiếng Việt là "${card.meaningVi}"${card.collocation ? `, thường gặp ở cấu trúc "${card.collocation}"` : ""}.`,
+      },
+      {
+        question: `Cấu trúc "${card.word}" cần nhớ khi đọc văn bản công sở là gì?`,
+        answer: `"${card.word}" (${card.partOfSpeech || "TOEIC"}) có nghĩa "${card.meaningVi}".${card.exampleEn ? ` Câu mẫu chuẩn: "${card.exampleEn}".` : ""}`,
+      },
+    ][vIdx],
+    [
+      {
+        question: `Mẹo phân biệt "${card.word}" trong câu hỏi từ loại TOEIC Part 5?`,
+        answer: `${wordFamily.length > 0 ? `Cần tách rõ vị trí của ${card.word} (${card.partOfSpeech}) với họ từ ${wordFamily.map((w) => `${w.word} (${w.partOfSpeech})`).join(", ")}.` : `Xác định theo ${relatedGrammar.label.toLowerCase()}.`}${firstClue ? ` Mỏ neo nhận diện nhanh: "${firstClue}".` : ""}`,
+      },
+      {
+        question: `Dấu hiệu chọn đáp án "${card.word}" ở Part 5 & Part 6 là gì?`,
+        answer: `${firstClue ? `Dấu hiệu ngữ cảnh trong đề thật: "${firstClue}". ` : ""}Kiểm tra vai trò ${relatedGrammar.label.toLowerCase()}${card.synonyms?.length ? ` và các từ gần nghĩa (${card.synonyms.slice(0, 3).join(", ")})` : ""}.`,
+      },
+    ][vIdx % 2],
   ];
 
   const faqJsonLd = buildFaqJsonLd(faqs);
 
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: `Từ vựng TOEIC: ${card.word} (${card.meaningVi})`,
+      name: h1Text,
       description: metaDescription,
       path: pagePath,
       educationalLevel: card.toeicScoreBand ? `TOEIC ${card.toeicScoreBand}` : "TOEIC",
@@ -125,6 +160,11 @@ export default function VocabWordSeoPage({
         description: card.meaningVi,
         inLanguage: "en",
       },
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: h1Text,
+      description: metaDescription,
+      path: pagePath,
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     ...(faqJsonLd ? [faqJsonLd] : []),
@@ -151,7 +191,7 @@ export default function VocabWordSeoPage({
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title={`${card.word} (${card.partOfSpeech || "TOEIC"}) nghĩa là gì? Ví dụ & Collocation | GrammarPro`}
+        title={seoTitle}
         description={metaDescription}
         path={pagePath}
         ogImage={`https://grammarpro.io.vn/api/og?type=vocab&title=${encodeURIComponent(card.word)}&pos=${encodeURIComponent(card.partOfSpeech || "")}&ipa=${encodeURIComponent(card.ipaUs || "")}&sub=${encodeURIComponent(card.meaningVi || "")}`}
@@ -167,20 +207,12 @@ export default function VocabWordSeoPage({
             {card.toeicScoreBand && <span style={badgeStyle}>Band {card.toeicScoreBand}</span>}
             {card.cefrLevel && <span style={badgeStyle}>CEFR {card.cefrLevel}</span>}
             {Array.isArray(card.examTags) && card.examTags.includes("THPT") && (
-              <span style={{ ...badgeStyle, fontWeight: 800 }}>Trọng tâm cả TOEIC &amp; TN THPT</span>
+              <span style={{ ...badgeStyle, fontWeight: 800 }}>TOEIC &amp; TN THPT</span>
             )}
-            <AiContentBadge label="Ví dụ & tổng hợp tạo bởi AI" compact />
           </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.85rem" }}>
-            <h1 style={h1Style}>
-              {card.word}{" "}
-              {card.partOfSpeech && (
-                <span style={{ fontSize: "1.1rem", fontWeight: 600, color: "var(--ds-accent)" }}>
-                  ({card.partOfSpeech})
-                </span>
-              )}
-            </h1>
+            <h1 style={h1Style}>{h1Text}</h1>
             <button
               type="button"
               onClick={() => speakWord(card.word)}
@@ -234,6 +266,7 @@ export default function VocabWordSeoPage({
 
           {/* Answer-First Quick Summary Box (Featured Snippet & AI Overview ready) */}
           <div
+            className="geo-quotable-fact answer-first"
             style={{
               marginTop: "1rem",
               padding: "0.9rem 1.05rem",
@@ -245,25 +278,23 @@ export default function VocabWordSeoPage({
               color: "var(--ds-text)",
             }}
           >
-            <strong>Tóm tắt nhanh 5 giây:</strong>{" "}
-            <strong>{card.word}</strong> ({card.partOfSpeech || "TOEIC"}) có nghĩa là{" "}
-            <strong>{card.meaningVi}</strong>
-            {card.collocation ? `, thường gặp nhất trong cụm "${card.collocation}"` : ""}
-            {card.toeicScoreBand ? ` (mục tiêu TOEIC ${card.toeicScoreBand})` : ""}.{" "}
-            {toeicQuestions.length > 0
-              ? `Bên dưới có ${toeicQuestions.length} câu hỏi TOEIC thực tế kèm giải thích X-Ray giúp bạn nắm chắc cách dùng ngay.`
-              : `Kết hợp luyện điền từ và ôn bằng FSRS-4.5 để nhớ sâu trong ngữ cảnh công sở.`}
+            <strong>Chốt nhanh:</strong>{" "}
+            <strong>{card.word}</strong>{card.ipaUs ? ` (${card.ipaUs})` : ""} là {card.partOfSpeech || "từ vựng"} mang nghĩa{" "}
+            <strong>&ldquo;{card.meaningVi}&rdquo;</strong>
+            {card.collocation ? `, kết hợp chuẩn trong cụm "${card.collocation}"` : ""}
+            {wordFamily.length > 0 ? `; họ từ cùng gốc: ${wordFamily.map((w) => `${w.word} (${w.partOfSpeech})`).join(", ")}` : ""}
+            {card.exampleEn ? `. Ví dụ: "${card.exampleEn}".` : "."}
           </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
-              Ôn từ này bằng Flashcard FSRS-4.5
+            <Link href="/toeic/flashcards" rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
+              Ôn Flashcard FSRS-4.5
             </Link>
             <Link href={`/ngu-phap/${relatedGrammar.slug}`} className="ds-focusable" style={secondaryCtaStyle}>
-              Ngữ pháp liên quan: {relatedGrammar.label}
+              {relatedGrammar.label}
             </Link>
-            <Link href="/tu-vung-toeic" className="ds-focusable" style={secondaryCtaStyle}>
-              Xem đủ 1.919 từ vựng TOEIC
+            <Link href={`/tu-vung-toeic/nhom/${(card.moduleId || "m01").toLowerCase()}`} className="ds-focusable" style={secondaryCtaStyle}>
+              Nhóm {card.moduleNameVi}
             </Link>
           </div>
         </header>
@@ -448,38 +479,47 @@ export default function VocabWordSeoPage({
 
         {wordFamily && wordFamily.length > 0 && (
           <section style={cardStyle}>
-            <h2 style={h2Style}>Họ từ (Word Family) hay bị bẫy trong TOEIC Part 5</h2>
-            <p style={{ margin: "0 0 0.85rem", fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
-              Đề TOEIC rất hay đặt 4 dạng từ loại cùng gốc vào 4 đáp án A, B, C, D. Nhấn vào từng từ bên dưới để phân biệt vị trí đứng:
-            </p>
+            <h2 style={h2Style}>Họ từ (Word Family) của &ldquo;{card.word}&rdquo;</h2>
             <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "0.65rem" }}>
-              {wordFamily.map((wf) => (
-                <Link
-                  key={wf.slug}
-                  href={`/tu-vung-toeic/${wf.slug}`}
-                  className="ds-focusable"
-                  style={{
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "0.2rem",
-                    padding: "0.75rem 0.9rem",
-                    borderRadius: "var(--ds-radius-lg, 12px)",
-                    backgroundColor: "var(--ds-bg-elevated)",
-                    border: "1px solid var(--ds-border)",
-                    textDecoration: "none",
-                  }}
-                >
-                  <div style={{ display: "flex", alignItems: "center", gap: "0.45rem" }}>
-                    <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{wf.word}</strong>
-                    {wf.partOfSpeech && (
-                      <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 700 }}>
-                        ({wf.partOfSpeech})
-                      </span>
-                    )}
+              {wordFamily.map((wf) => {
+                const wfStyle = {
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "0.2rem",
+                  padding: "0.75rem 0.9rem",
+                  borderRadius: "var(--ds-radius-lg, 12px)",
+                  backgroundColor: "var(--ds-bg-elevated)",
+                  border: "1px solid var(--ds-border)",
+                  textDecoration: "none",
+                };
+                const wfInner = (
+                  <>
+                    <div style={{ display: "flex", alignItems: "center", gap: "0.45rem" }}>
+                      <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{wf.word}</strong>
+                      {wf.partOfSpeech && (
+                        <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 700 }}>
+                          ({wf.partOfSpeech})
+                        </span>
+                      )}
+                    </div>
+                    <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>{wf.meaningVi}</span>
+                  </>
+                );
+                return wf.isIndexable ? (
+                  <Link
+                    key={wf.slug || wf.word}
+                    href={`/tu-vung-toeic/${wf.slug}`}
+                    className="ds-focusable"
+                    style={wfStyle}
+                  >
+                    {wfInner}
+                  </Link>
+                ) : (
+                  <div key={wf.slug || wf.word} style={wfStyle}>
+                    {wfInner}
                   </div>
-                  <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>{wf.meaningVi}</span>
-                </Link>
-              ))}
+                );
+              })}
             </div>
           </section>
         )}
@@ -487,11 +527,8 @@ export default function VocabWordSeoPage({
         {toeicQuestions && toeicQuestions.length > 0 && (
           <section style={cardStyle}>
             <h2 style={h2Style}>
-              Ứng dụng "{card.word}" trong đề TOEIC thực tế ({toeicQuestions.length} câu kèm X-Ray)
+              Câu hỏi TOEIC thực chiến với &ldquo;{card.word}&rdquo; ({toeicQuestions.length} câu)
             </h2>
-            <p style={{ margin: "0 0 1rem", fontSize: "0.88rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
-              Chọn đáp án A, B, C hoặc D để tự kiểm tra ngay. Hệ thống sẽ mở khóa giải thích X-Ray chi tiết chỉ rõ dấu hiệu nhận diện trong câu:
-            </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "1rem" }}>
               {toeicQuestions.map((q, idx) => {
                 const chosen = selectedAnswers[idx];
@@ -585,7 +622,7 @@ export default function VocabWordSeoPage({
                       }}
                     >
                       <summary style={{ cursor: "pointer", fontWeight: 700, color: "var(--ds-accent)" }}>
-                        Xem phân tích X-Ray &amp; Dấu hiệu nhận biết
+                        Giải thích Câu {idx + 1} ({card.word})
                       </summary>
                       {q.keyClue && (
                         <div style={{ marginTop: "0.45rem", color: "var(--ds-text-heading)" }}>

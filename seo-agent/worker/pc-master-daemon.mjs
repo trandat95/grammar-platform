@@ -29,6 +29,7 @@ import { audit404RedirectHygiene } from "../../lib/seo-agent/phase4-intelligence
 import { loadFullSiteSeoCorpus, selectNextSmartBacklogItem } from "../../lib/seo-agent/corpus-loader.js";
 import { pickNextConfusableBacklogItem, generateConfusablePairWithGemini } from "../../lib/seo-agent/ai-confusable-writer.js";
 import { runDualEngineGeoCitationRadar } from "../../lib/seo-agent/geo-citation-radar.js";
+import { fetchGscLivePerformanceOverview } from "../../lib/seo-agent/gsc-optimizer.js";
 import { sanitizePublicText } from "../../lib/seo/constants.js";
 
 const PORT = Number(process.env.SEO_PC_PORT || 3855);
@@ -325,16 +326,24 @@ async function runDailyCycleOnPc() {
       if (!resp.ok) liveErrors += 1;
     }
 
-    const tursoOrg = await fetchTursoOrganic();
+    const [tursoOrg, gscOverview] = await Promise.all([
+      fetchTursoOrganic(),
+      fetchGscLivePerformanceOverview().catch(() => null),
+    ]);
     const recentQueue = (await sbRest("seo_content_queue?order=created_at.desc&limit=20")) || [];
     const reviewed10 = recentQueue.filter((q) => ["approved", "published", "rejected"].includes(q.status)).slice(0, 10);
     const rejectPct = reviewed10.length >= 5 ? Math.round((reviewed10.filter((q) => q.status === "rejected").length / reviewed10.length) * 100) : 0;
+    const v7 = gscOverview?.velocity7d || {};
 
     const cb = evaluateCircuitBreaker({
       liveAuditErrors: liveErrors,
       organicClicksLast14d: tursoOrg.organicLast14d,
       organicClicksPrev14d: tursoOrg.organicPrev14d,
       recentRejectRatePct: rejectPct,
+      gscImpressionsLast7d: v7.impressionsLast7d,
+      gscImpressionsPrev7d: v7.impressionsPrev7d,
+      gscImpressionsLast14d: v7.impressionsLast14d,
+      gscCtrPctLast14d: v7.ctrPctLast14d,
     });
 
     if (cb.triggered) {

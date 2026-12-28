@@ -2,7 +2,6 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../../components/layout/PublicSeoLayout";
 import SeoHead from "../../../components/seo/SeoHead";
-import AiContentBadge from "../../../components/ui-2026/AiContentBadge";
 import { getAllMockExamSlugs, getMockExamBySlug } from "../../../lib/seo/exam-loader";
 import {
   buildBreadcrumbJsonLd,
@@ -72,7 +71,6 @@ export default function MockExamSeoPage({
         <header style={cardStyle}>
           <div style={{ display: "flex", flexWrap: "wrap", alignItems: "center", gap: "0.5rem", marginBottom: "0.5rem" }}>
             <span style={{ ...badgeStyle, marginBottom: 0 }}>{exam.setLabel}</span>
-            <AiContentBadge label="Phân tích ngữ pháp & từ vựng theo từng đề" compact />
           </div>
           <h1 style={h1Style}>{exam.title}</h1>
           <p style={leadStyle}>{exam.description}</p>
@@ -103,14 +101,14 @@ export default function MockExamSeoPage({
           </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.2rem" }}>
-            <Link href={testRunHref} className="ds-focusable" style={primaryCtaStyle}>
+            <Link href={testRunHref} rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
               Bắt đầu làm {exam.shortTitle}
             </Link>
             <Link href={`/de-thi-toeic/${exam.slug}/dap-an`} className="ds-focusable" style={secondaryCtaStyle}>
-              Đáp án &amp; 5 câu bẫy khó nhất →
+              Đáp án &amp; 8 câu bẫy khó nhất →
             </Link>
-            <Link href="/de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>
-              Thư viện 40 đề
+            <Link href="/thong-ke-de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>
+              Thống kê 4.000 câu TOEIC
             </Link>
           </div>
         </header>

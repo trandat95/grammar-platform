@@ -3264,19 +3264,19 @@ export default function Home() {
   return (
     <div data-theme={isLight ? "light" : "dark"} className={isLight ? "theme-light" : "theme-dark"}>
       <Head>
-        <title key="title">GrammarPro — Ngữ pháp Tiếng Anh &amp; Luyện thi TOEIC AI</title>
+        <title key="title">GrammarPro — Ngữ Pháp Tiếng Anh, Đề Thi THPT 2027 &amp; Luyện Thi TOEIC</title>
         <meta
           key="description"
           name="description"
-          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI. 100 phút đầu trải nghiệm VIP."
+          content="Nền tảng tự học 53 bài Ngữ pháp Tiếng Anh chuẩn hóa, 58+ đề Sở GD & Chuyên THPT 2027, 40 đề TOEIC, 1.919 từ vựng FSRS-4.5 và 3 bộ dữ liệu thống kê thực nghiệm gốc."
         />
         <link key="canonical" rel="canonical" href="https://grammarpro.io.vn/" />
         <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/" />
-        <meta key="og:title" property="og:title" content="GrammarPro — Ngữ pháp Tiếng Anh & Luyện thi TOEIC AI" />
+        <meta key="og:title" property="og:title" content="GrammarPro — Ngữ Pháp Tiếng Anh, Đề Thi THPT 2027 & Luyện Thi TOEIC" />
         <meta
           key="og:description"
           property="og:description"
-          content="Tự học Ngữ pháp Tiếng Anh 12 chuyên đề (53 bài), 1.000 từ vựng FSRS-4.5 và luyện 20 đề TOEIC thích ứng AI."
+          content="Tự học 53 bài Ngữ pháp Tiếng Anh, 58+ đề Sở GD THPT 2027, 40 đề TOEIC, 1.919 từ vựng IPA US FSRS-4.5 và bóc tách câu Sentence X-Ray."
         />
         <script
           type="application/ld+json"
@@ -8971,20 +8971,28 @@ export default function Home() {
               gap: "0.75rem",
             }}
           >
-            <nav aria-label="Liên kết thư viện học tập" style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem 1rem", alignItems: "center" }}>
-              <a href="/ngu-phap" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>53 Bài Ngữ pháp</a>
-              <a href="/tu-vung-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>1.919 Từ vựng TOEIC</a>
-              <a href="/de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>40 Đề Mô phỏng</a>
-              <a href="/tro-choi-tieng-anh" style={{ color: "var(--ds-accent)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>5 Trò chơi Tiếng Anh</a>
-              <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bóc tách câu</a>
-              <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Top 15 Bẫy Ngữ pháp</a>
-              <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Lịch thi TOEIC</a>
-              <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bài viết</a>
-              <a href="/?view=vip" rel="nofollow" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Mở khóa VIP</a>
-              <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Về chúng tôi</a>
-              <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bảo mật (Zero-PII)</a>
-              <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Điều khoản</a>
-              <a href="/lien-he" style={{ color: "var(--ds-text-secondary)", textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Liên hệ</a>
+            <nav aria-label="Liên kết thư viện học tập" style={{ display: "flex", flexWrap: "wrap", gap: "0.45rem 0.95rem", alignItems: "center" }}>
+              <a href="/ngu-phap" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Ngữ pháp Tiếng Anh</a>
+              <a href="/de-thi-thpt" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Đề thi THPT 2027</a>
+              <a href="/de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>40 Đề TOEIC</a>
+              <a href="/tu-vung-toeic" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>1.919 Từ vựng TOEIC</a>
+              <a href="/phan-biet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Phân biệt từ</a>
+              <a href="/nghe-chep-chinh-ta" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Nghe chép chính tả</a>
+              <a href="/cong-cu/phan-tich-cau" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bóc tách câu X-Ray</a>
+              <a href="/bai-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Bài viết chuyên sâu</a>
+              <a href="/toeic/diagnostic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none", display: "inline-flex", alignItems: "center", minHeight: "34px" }}>Test trình độ TOEIC</a>
+            </nav>
+            <nav aria-label="Nghiên cứu và Số liệu thực nghiệm gốc" style={{ width: "100%", display: "flex", flexWrap: "wrap", gap: "0.45rem 1rem", alignItems: "center", paddingTop: "0.35rem" }}>
+              <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.8rem" }}>Số liệu thực nghiệm gốc (Open Data):</strong>
+              <a href="/thong-ke-de-thi-tieng-anh-thpt" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none" }}>Thống kê Ma trận 81 Đề THPT 2027 (3.240 câu)</a>
+              <span>·</span>
+              <a href="/thong-ke-de-thi-toeic" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none" }}>Thống kê 4.000 Câu TOEIC &amp; 15 Bẫy Error DNA</a>
+              <span>·</span>
+              <a href="/thong-ke-nghe-tieng-anh-toeic" style={{ color: "var(--ds-accent)", fontWeight: 700, textDecoration: "none" }}>Thống kê 1.620 Bài Nghe &amp; Nối Âm C‿V</a>
+              <span>·</span>
+              <a href="/top-loi-ngu-phap-nguoi-viet" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Top 15 Bẫy Ngữ pháp Người Việt</a>
+              <span>·</span>
+              <a href="/lich-thi-toeic" style={{ color: "var(--ds-text)", fontWeight: 600, textDecoration: "none" }}>Lịch thi TOEIC</a>
             </nav>
             <div style={{ width: "100%", paddingTop: "0.65rem", marginTop: "0.25rem", borderTop: "1px solid var(--ds-border)", display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "0.35rem 1rem", fontSize: "0.78rem", lineHeight: 1.6 }}>
               <span style={{ display: "inline-flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center" }}>
@@ -8996,12 +9004,16 @@ export default function Home() {
                 <a href="https://www.tiktok.com/@grammarpro7" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>TikTok</a>
                 <span>·</span>
                 <a href="https://zalo.me/0901569147" target="_blank" rel="noopener noreferrer" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Zalo Admin</a>
+                <span>·</span>
+                <a href="/ve-chung-toi" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Về chúng tôi</a>
+                <span>·</span>
+                <a href="/bao-mat" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Bảo mật (Zero-PII)</a>
+                <span>·</span>
+                <a href="/dieu-khoan" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Điều khoản</a>
+                <span>·</span>
+                <a href="/lien-he" style={{ color: "var(--ds-text-secondary)", textDecoration: "none" }}>Liên hệ</a>
               </span>
-              <span>© 2026 GrammarPro.io.vn</span>
-              <span style={{ width: "100%", fontSize: "0.74rem", color: "var(--ds-text-muted)" }}>
-                ✦ <strong>Minh bạch nội dung AI:</strong> Toàn bộ bài học, câu hỏi mô phỏng, lời giải, ví dụ từ vựng và âm thanh luyện nghe trên GrammarPro.io.vn được tạo lập bởi hệ thống AI chuyên biệt phục vụ mục đích tự học.{" "}
-                <a href="/dieu-khoan#minh-bach-ai" style={{ color: "var(--ds-accent)", textDecoration: "none", fontWeight: 600 }}>Xem chi tiết</a>
-              </span>
+              <span>© 2026 GrammarPro.io.vn — Ban Biên soạn &amp; Khoa học Dữ liệu Học thuật</span>
             </div>
           </div>
         </footer>

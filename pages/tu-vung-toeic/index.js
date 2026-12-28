@@ -3,16 +3,24 @@ import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getVocabHubSummary } from "../../lib/seo/vocab-loader";
+import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
   const hub = getVocabHubSummary();
+  const articles = await getClusterBlogArticles("vocab_hub", 6);
+  const clusterLinks = articles.map((a) => ({
+    href: `/bai-viet/${a.slug}`,
+    label: a.title,
+    tag: a.category || "Phương pháp từ vựng",
+  }));
   return {
-    props: { hub },
+    props: { hub, clusterLinks },
+    revalidate: 86400,
   };
 }
 
-export default function TuVungToeicHubPage({ hub }) {
+export default function TuVungToeicHubPage({ hub, clusterLinks = [] }) {
   const totalWordsLabel = (hub.totalWords || 1919).toLocaleString("vi-VN");
   const totalModules = hub.totalModules || 12;
   const totalTopics = hub.totalTopics || 59;
@@ -46,7 +54,7 @@ export default function TuVungToeicHubPage({ hub }) {
           </p>
 
           <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-            <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/flashcards" rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
               Mở bộ Flashcard FSRS-4.5
             </Link>
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
@@ -137,6 +145,7 @@ export default function TuVungToeicHubPage({ hub }) {
         <ClusterSpokesStrip
           cluster="vocab_hub"
           heading="Cẩm nang học Từ vựng TOEIC & FSRS-4.5 chuyên sâu"
+          initialLinks={clusterLinks}
         />
       </div>
     </PublicSeoLayout>

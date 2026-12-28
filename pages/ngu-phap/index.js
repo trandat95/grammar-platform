@@ -6,6 +6,7 @@ import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import SafeVisualBox from "../../components/visuals/SafeVisualBox";
 import { getGrammarHubData } from "../../lib/seo/grammar-loader";
+import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
 const InteractiveTenseLab = dynamic(
@@ -18,12 +19,19 @@ const InteractiveTenseLab = dynamic(
 
 export async function getStaticProps() {
   const hub = getGrammarHubData();
+  const articles = await getClusterBlogArticles("grammar_hub", 6);
+  const clusterLinks = articles.map((a) => ({
+    href: `/bai-viet/${a.slug}`,
+    label: a.title,
+    tag: a.category || "Ngữ pháp chuyên sâu",
+  }));
   return {
-    props: { hub },
+    props: { hub, clusterLinks },
+    revalidate: 86400,
   };
 }
 
-export default function NguPhapHubPage({ hub }) {
+export default function NguPhapHubPage({ hub, clusterLinks = [] }) {
   const [query, setQuery] = useState("");
   const normQuery = query.trim().toLowerCase();
 
@@ -131,41 +139,54 @@ export default function NguPhapHubPage({ hub }) {
                   gap: "0.85rem",
                 }}
               >
-                {ch.lessons.map((lesson) => (
-                  <Link
-                    key={lesson.slug}
-                    href={`/ngu-phap/${lesson.slug}`}
-                    className="ds-focusable"
-                    style={{
-                      display: "flex",
-                      flexDirection: "column",
-                      justifyContent: "space-between",
-                      gap: "0.4rem",
-                      minHeight: "88px",
-                      padding: "1rem",
-                      borderRadius: "var(--ds-radius-lg, 12px)",
-                      backgroundColor: "var(--ds-bg-elevated)",
-                      border: "1px solid var(--ds-border)",
-                      textDecoration: "none",
-                      color: "var(--ds-text)",
-                    }}
-                  >
-                    <div>
-                      <div style={{ fontWeight: 700, fontSize: "0.98rem", color: "var(--ds-text-heading)", lineHeight: 1.35 }}>
-                        {lesson.titleVi}
-                      </div>
-                      {lesson.titleEn && (
-                        <div style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
-                          {lesson.titleEn}
+                {ch.lessons.map((lesson) => {
+                  const cardBoxStyle = {
+                    display: "flex",
+                    flexDirection: "column",
+                    justifyContent: "space-between",
+                    gap: "0.4rem",
+                    minHeight: "88px",
+                    padding: "1rem",
+                    borderRadius: "var(--ds-radius-lg, 12px)",
+                    backgroundColor: "var(--ds-bg-elevated)",
+                    border: "1px solid var(--ds-border)",
+                    textDecoration: "none",
+                    color: "var(--ds-text)",
+                  };
+                  const inner = (
+                    <>
+                      <div>
+                        <div style={{ fontWeight: 700, fontSize: "0.98rem", color: "var(--ds-text-heading)", lineHeight: 1.35 }}>
+                          {lesson.titleVi}
                         </div>
-                      )}
+                        {lesson.titleEn && (
+                          <div style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)", marginTop: "0.2rem" }}>
+                            {lesson.titleEn}
+                          </div>
+                        )}
+                      </div>
+                      <div style={{ fontSize: "0.78rem", color: "var(--ds-accent)", fontWeight: 600 }}>
+                        {lesson.rulesCount > 0 ? `${lesson.rulesCount} quy tắc` : "Lý thuyết & ví dụ"}
+                        {lesson.examplesCount > 0 ? ` · ${lesson.examplesCount} ví dụ` : ""}
+                        {lesson.isIndexable !== false ? " →" : " (Phụ lục tra cứu)"}
+                      </div>
+                    </>
+                  );
+                  return lesson.isIndexable !== false ? (
+                    <Link
+                      key={lesson.slug}
+                      href={`/ngu-phap/${lesson.slug}`}
+                      className="ds-focusable"
+                      style={cardBoxStyle}
+                    >
+                      {inner}
+                    </Link>
+                  ) : (
+                    <div key={lesson.slug} style={cardBoxStyle}>
+                      {inner}
                     </div>
-                    <div style={{ fontSize: "0.78rem", color: "var(--ds-accent)", fontWeight: 600 }}>
-                      {lesson.rulesCount > 0 ? `${lesson.rulesCount} quy tắc` : "Lý thuyết & ví dụ"}
-                      {lesson.examplesCount > 0 ? ` · ${lesson.examplesCount} ví dụ` : ""} →
-                    </div>
-                  </Link>
-                ))}
+                  );
+                })}
               </div>
             </section>
           ))
@@ -174,6 +195,7 @@ export default function NguPhapHubPage({ hub }) {
         <ClusterSpokesStrip
           cluster="grammar_hub"
           heading="Cẩm nang & Bài hướng dẫn Ngữ pháp chuyên sâu"
+          initialLinks={clusterLinks}
         />
       </div>
     </PublicSeoLayout>

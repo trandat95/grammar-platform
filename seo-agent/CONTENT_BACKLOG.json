@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-28",
   "scoring_formula": "priority_score = (search_intent * 0.4) + (vip_conversion * 0.4) + (ease_to_rank * 0.2)",
   "items": [
     {
@@ -14,8 +14,8 @@
       "vip_conversion": 98,
       "ease_to_rank": 78,
       "priority_score": 93,
-      "status": "planned",
-      "rationale": "Bài BoFU cuối phễu chốt đơn VIP cao nhất: khách đang chủ động tìm nền tảng tự học TOEIC online."
+      "status": "completed",
+      "rationale": "Bài BoFU cuối phễu chốt đơn VIP cao nhất: đã biên tập lại mở bài & bảng đánh giá theo 5 tiêu chí khách quan ngày 28/12/2026."
     },
     {
       "id": "BOFU-002",
@@ -134,15 +134,15 @@
     {
       "id": "OPT-001",
       "type": "technical_seo",
-      "title": "Mở rộng Sitemap Đợt 2: SEO_VOCAB_SITEMAP_LIMIT từ 200 lên 500 (sau 14 ngày GSC xanh)",
-      "target_keyword": "từ vựng toeic công sở",
+      "title": "Nới dần Sitemap Từ vựng Đợt 2: vocab_sitemap_limit từ 40 lên 100 từ bẫy giới từ/họ từ (chỉ mở khi GSC 14d CTR >= 1.5% & Indexed >= 60%)",
+      "target_keyword": "từ vựng toeic đi với giới từ gì",
       "target_path": "/sitemap.xml",
       "search_intent": 85,
       "vip_conversion": 75,
       "ease_to_rank": 90,
       "priority_score": 82,
       "status": "waiting_gsc_data",
-      "rationale": "Mở rộng dần crawl budget sau khi Google đã index ổn định >60% số URL Đợt 1."
+      "rationale": "Sau phẫu thuật 28/12/2026 (hạ về 40 từ Gold chống Google Translate OneBox), chỉ mở tiếp từng đợt +30 từ khi CTR toàn site phục hồi >= 1.5%."
     },
     {
       "id": "TOOL-002",

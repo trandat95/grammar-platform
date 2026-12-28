@@ -3,17 +3,26 @@ import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getAllMockExams } from "../../lib/seo/exam-loader";
+import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
 import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
+  const articles = await getClusterBlogArticles("exam_hub", 6);
+  const clusterLinks = articles.map((a) => ({
+    href: `/bai-viet/${a.slug}`,
+    label: a.title,
+    tag: a.category || "Chiến thuật luyện đề",
+  }));
   return {
     props: {
       exams: getAllMockExams(),
+      clusterLinks,
     },
+    revalidate: 86400,
   };
 }
 
-export default function DeThiToeicHubPage({ exams }) {
+export default function DeThiToeicHubPage({ exams, clusterLinks = [] }) {
   const set1 = exams.filter((e) => e.setNumber === 1);
   const set2 = exams.filter((e) => e.setNumber === 2);
   const set3 = exams.filter((e) => e.setNumber === 3);
@@ -47,11 +56,14 @@ export default function DeThiToeicHubPage({ exams }) {
             Mỗi đề gồm đủ 200 câu (Listening 100 câu · Reading 100 câu, 120 phút) chia thành 4 bộ đề New TOEIC 2027 chuẩn hóa tích hợp chế độ luyện tập theo từng phần, chấm điểm tự động, bóc tách câu Sentence X-Ray và lập lộ trình bù đắp lỗ hổng liên đề.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
-            <Link href="/toeic/tests" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/tests" rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
               Mở phòng luyện đề ngay
             </Link>
             <Link href="/toeic/diagnostic" className="ds-focusable" style={secondaryCtaStyle}>
               Test nhanh trình độ TOEIC
+            </Link>
+            <Link href="/thong-ke-de-thi-toeic" className="ds-focusable" style={secondaryCtaStyle}>
+              Báo cáo Thống kê 4.000 Câu TOEIC &amp; 15 Bẫy Error DNA
             </Link>
           </div>
         </header>
@@ -120,6 +132,7 @@ export default function DeThiToeicHubPage({ exams }) {
         <ClusterSpokesStrip
           cluster="exam_hub"
           heading="Lộ trình & Kinh nghiệm luyện Đề thi TOEIC chuyên sâu"
+          initialLinks={clusterLinks}
         />
       </div>
     </PublicSeoLayout>

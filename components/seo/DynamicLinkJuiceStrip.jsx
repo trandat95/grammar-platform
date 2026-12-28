@@ -2,10 +2,10 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 
 const INITIAL_LINKS = [
-  { href: "/phan-biet/affect-va-effect", label: "Phân biệt Affect và Effect (Bảng 3 giây)", tag: "Phân biệt từ" },
-  { href: "/phan-biet/economic-va-economical", label: "Phân biệt Economic và Economical (Part 5)", tag: "Phân biệt từ" },
-  { href: "/de-thi-toeic/de-mo-phong-01/dap-an", label: "Đáp án Đề Mô phỏng 01 & 5 câu bẫy X-Ray", tag: "Đáp án TOEIC" },
-  { href: "/phan-biet/rise-va-raise", label: "Phân biệt Rise và Raise (Nội / Ngoại động từ)", tag: "Phân biệt từ" },
+  { href: "/thong-ke-de-thi-tieng-anh-thpt", label: "Thống kê Ma trận 81 Đề Tiếng Anh THPT 2027 (3.240 câu)", tag: "Số liệu THPT 2027" },
+  { href: "/thong-ke-de-thi-toeic", label: "Thống kê 4.000 Câu TOEIC Reading & 15 Bẫy Error DNA", tag: "Số liệu TOEIC" },
+  { href: "/thong-ke-nghe-tieng-anh-toeic", label: "Thống kê 1.620 Bài Nghe TOEIC, Nối Âm C‿V & Đuôi -ed", tag: "Số liệu Nghe" },
+  { href: "/de-thi-thpt", label: "Kho 58 Đề Sở GD & Trường Chuyên THPT Có Đáp Án X-Ray", tag: "Đề THPT 2026–2027" },
 ];
 
 /**

@@ -9,10 +9,12 @@ import Link from "next/link";
 export default function ClusterSpokesStrip({
   cluster = "grammar_hub",
   heading = "Cẩm nang & Bài hướng dẫn chuyên sâu trong chủ đề này",
+  initialLinks = [],
 }) {
-  const [links, setLinks] = useState([]);
+  const [links, setLinks] = useState(Array.isArray(initialLinks) ? initialLinks : []);
 
   useEffect(() => {
+    if (Array.isArray(initialLinks) && initialLinks.length > 0) return;
     let active = true;
     fetch(`/api/seo/featured-links?cluster=${encodeURIComponent(cluster)}`)
       .then((r) => (r.ok ? r.json() : null))
@@ -25,7 +27,7 @@ export default function ClusterSpokesStrip({
     return () => {
       active = false;
     };
-  }, [cluster]);
+  }, [cluster, initialLinks]);
 
   if (links.length === 0) return null;
 

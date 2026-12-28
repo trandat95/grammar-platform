@@ -5,17 +5,17 @@ import SeoHead from "../../../components/seo/SeoHead";
 import {
   getAllThptExamSeoSlugs,
   getThptExamShardBySeoSlug,
-  getUnlockedThptSitemapLimit,
 } from "../../../lib/seo/thpt-loader";
 import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
-  // Pre-render Top 33 priority exams (13 Sở GD 2026 + 20 Exclusive 2027); remaining 48 render via ISR
-  const topSlugs = getAllThptExamSeoSlugs(33);
+  // Pre-render all 58 indexable unique real & flagship 2027 exams; remaining render via ISR
+  const topSlugs = getAllThptExamSeoSlugs(null, { indexableOnly: true });
   return {
     paths: topSlugs.map((slug) => ({ params: { slug } })),
     fallback: "blocking",
@@ -25,12 +25,25 @@ export async function getStaticPaths() {
 export async function getStaticProps({ params }) {
   const data = getThptExamShardBySeoSlug(params.slug);
   if (!data) return { notFound: true };
-  const unlockedLimit = await getUnlockedThptSitemapLimit();
-  const isUnlockedInSitemap = data.examRankIndex >= 0 && data.examRankIndex < unlockedLimit;
+  const sampleNums = new Set((data.shard.sampleQuestions || []).map((q) => q.number));
+  const extraHighlights = (data.shard.hardestSolutions || [])
+    .filter((q) => !sampleNums.has(q.number) && (q.contextSentence || q.stem))
+    .slice(0, 3)
+    .map((q) => ({
+      number: q.number,
+      calibratedBand: q.calibratedBand,
+      correctAnswer: q.correctAnswer,
+      excerpt: q.contextSentence || q.stem,
+      keyClue: q.keyClue || "",
+    }));
+  const { answerKey, hardestSolutions, ...slimShard } = data.shard;
   return {
     props: {
       ...data,
-      isUnlockedInSitemap,
+      shard: {
+        ...slimShard,
+        extraHighlights,
+      },
     },
     revalidate: 86400,
   };
@@ -42,7 +55,6 @@ export default function ThptExamSeoDetailPage({
   nextExam,
   siblingExams = [],
   hasProvinceSilo = false,
-  isUnlockedInSitemap = true,
 }) {
   const [picked, setPicked] = useState({});
   const pagePath = `/de-thi-thpt/${shard.seoSlug}`;
@@ -61,6 +73,11 @@ export default function ThptExamSeoDetailPage({
       path: pagePath,
       educationalLevel: `Lớp 12 / Tốt nghiệp THPT (${shard.targetBand})`,
     }),
+    buildSpeakableWebPageJsonLd({
+      name: shard.displayTitle,
+      description: shard.metaDescription,
+      path: pagePath,
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(shard.faqs || []),
   ].filter(Boolean);
@@ -71,7 +88,7 @@ export default function ThptExamSeoDetailPage({
         title={shard.seoTitle}
         description={shard.metaDescription}
         path={pagePath}
-        noIndex={!isUnlockedInSitemap}
+        noIndex={!shard.isIndexable}
         jsonLd={jsonLd}
       />
 
@@ -88,36 +105,36 @@ export default function ThptExamSeoDetailPage({
             {shard.displayTitle}
           </h1>
 
-          <p style={{ margin: 0, fontSize: "0.95rem", lineHeight: 1.65, color: "var(--ds-text)" }}>
-            <strong>Tóm tắt cấu trúc đề:</strong> {shard.answerFirstVi}
+          <p className="geo-quotable-fact answer-first" style={{ margin: 0, fontSize: "0.95rem", lineHeight: 1.65, color: "var(--ds-text)" }}>
+            <strong>Tóm tắt đề thi:</strong> {shard.geoCapsuleVi || shard.answerFirstVi}
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.15rem" }}>
             <Link href={`/thpt/tests/${shard.examSlug}`} rel="nofollow" style={primaryBtnStyle}>
-              Vào Phòng Thi Bấm Giờ 50 Phút →
+              Bấm Giờ Làm Đề 50 Phút →
             </Link>
             <Link href={`/de-thi-thpt/${shard.seoSlug}/dap-an`} style={secondaryBtnStyle}>
-              Xem Bảng 40 Đáp Án &amp; 8 Câu Bẫy Khó
+              Bảng 40 Đáp Án &amp; 8 Câu Phân Loại
             </Link>
           </div>
         </header>
 
         {/* READING THEMES & SECTION BREAKDOWN */}
         <section style={cardStyle}>
-          <h2 style={h2Style}>Chủ Đề Đọc Hiểu &amp; Ma Trận 40 Câu Trong Đề</h2>
+          <h2 style={h2Style}>Chủ Đề Văn Bản &amp; Phân Bổ 40 Câu — {shard.provinceName} ({shard.year})</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginBottom: "1rem" }}>
             {(shard.readingThemes || []).map((th, idx) => (
               <span key={idx} style={themeChipStyle}>
-                📖 Chủ đề {idx + 1}: {th}
+                📖 Văn bản {idx + 1}: {th}
               </span>
             ))}
           </div>
           <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(210px, 1fr))", gap: "0.65rem" }}>
-            {Object.entries(shard.sectionBreakdown || {}).map(([secKey, cnt]) => (
-              <div key={secKey} style={statBoxStyle}>
-                <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)", fontWeight: 700 }}>{secKey}</div>
+            {(shard.sectionBreakdownVi || []).map((sec) => (
+              <div key={sec.key} style={statBoxStyle}>
+                <div style={{ fontSize: "0.78rem", color: "var(--ds-text-secondary)", fontWeight: 700 }}>{sec.labelVi}</div>
                 <div style={{ fontSize: "1.05rem", fontWeight: 900, color: "var(--ds-text-heading)", marginTop: "0.15rem" }}>
-                  {cnt} câu hỏi
+                  {sec.count} câu ({(sec.count * 0.25).toFixed(2).replace(/\.00$/, "")} điểm)
                 </div>
               </div>
             ))}
@@ -126,9 +143,9 @@ export default function ThptExamSeoDetailPage({
 
         {/* 5 INTERACTIVE SAMPLE QUESTIONS WITH STATIC X-RAY & IRT BAND */}
         <section style={cardStyle}>
-          <span style={pillStyle}>TRÍCH ĐOẠN THỰC CHIẾN · SENTENCE X-RAY 5 TẦNG</span>
+          <span style={pillStyle}>TRÍCH ĐOẠN THỰC CHIẾN · IRT &amp; X-RAY</span>
           <h2 style={{ ...h2Style, marginTop: "0.45rem" }}>
-            Làm Thử {shard.sampleQuestions.length} Câu Tiêu Biểu Trong Đề (Kèm Mức Điểm IRT &amp; X-Ray)
+            {shard.sampleQuestions.length} Câu Tiêu Biểu Trích Từ {shard.displayTitle}
           </h2>
 
           <div style={{ display: "flex", flexDirection: "column", gap: "1.1rem" }}>
@@ -139,10 +156,10 @@ export default function ThptExamSeoDetailPage({
                 <div key={q.number || qIdx} style={questionBoxStyle}>
                   <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "space-between", gap: "0.5rem", marginBottom: "0.5rem" }}>
                     <span style={{ fontSize: "0.8rem", fontWeight: 800, color: "var(--ds-accent)" }}>
-                      Câu {q.number} · {q.sectionLabelVi}
+                      Câu {q.number} · {q.topicNameVi || q.sectionLabelVi}
                     </span>
                     <span style={{ fontSize: "0.78rem", fontWeight: 800, color: "var(--ds-text-secondary)" }}>
-                      Mức phân loại IRT: {q.calibratedBand}/10
+                      IRT {q.calibratedBand}/10
                     </span>
                   </div>
 
@@ -206,39 +223,19 @@ export default function ThptExamSeoDetailPage({
                         ? userChoice === q.correctAnswer
                           ? `✓ Chính xác! Đáp án (${q.correctAnswer}) — Phân tích X-Ray`
                           : `✕ Chưa đúng (Đáp án chuẩn: ${q.correctAnswer}) — Xem bẫy X-Ray`
-                        : "Xem Đáp án, Công thức & Mỏ neo X-Ray"}
+                        : `Giải thích Câu ${q.number}`}
                     </summary>
                     <div style={{ marginTop: "0.55rem", display: "flex", flexDirection: "column", gap: "0.4rem", lineHeight: 1.6 }}>
                       <div>
-                        <strong>Đáp án đúng: ({q.correctAnswer})</strong>
-                        {q.keyClue ? ` · Mỏ neo nhận diện: "${q.keyClue}"` : ""}
+                        <strong>({q.correctAnswer})</strong>
+                        {q.keyClue ? ` — "${q.keyClue}"` : ""}
                       </div>
                       {q.sentenceXray && (q.sentenceXray.leftAnchor || q.sentenceXray.rightAnchor) && (
                         <div style={xrayStripStyle}>
-                          {q.sentenceXray.leftAnchor && (
-                            <span>
-                              [{q.sentenceXray.leftBadge || "TRƯỚC"}: <strong>{q.sentenceXray.leftAnchor}</strong>] →{" "}
-                            </span>
-                          )}
+                          {q.sentenceXray.leftAnchor ? <span><strong>{q.sentenceXray.leftAnchor}</strong> → </span> : null}
                           <strong style={{ color: "var(--ds-accent)" }}>[{q.sentenceXray.blankSlot || q.correctAnswer}]</strong>
-                          {q.sentenceXray.rightAnchor && (
-                            <span>
-                              {" "}→ [{q.sentenceXray.rightBadge || "SAU"}: <strong>{q.sentenceXray.rightAnchor}</strong>]
-                            </span>
-                          )}
-                          {q.sentenceXray.requiredRole && (
-                            <span> · Vai trò cần điền: <strong>{q.sentenceXray.requiredRole}</strong></span>
-                          )}
-                        </div>
-                      )}
-                      {q.microRuleFormulaVi && (
-                        <div>
-                          <strong>Công thức cốt lõi:</strong> {q.microRuleFormulaVi}
-                        </div>
-                      )}
-                      {q.commonTrapWarningVi && (
-                        <div style={{ color: "var(--ds-danger)" }}>
-                          <strong>⚠️ Cảnh báo bẫy hay sai:</strong> {q.commonTrapWarningVi}
+                          {q.sentenceXray.rightAnchor ? <span> → <strong>{q.sentenceXray.rightAnchor}</strong></span> : null}
+                          {q.sentenceXray.requiredRole ? <span> ({q.sentenceXray.requiredRole})</span> : null}
                         </div>
                       )}
                       {q.explanationVi && (
@@ -250,11 +247,27 @@ export default function ThptExamSeoDetailPage({
               );
             })}
           </div>
+
+          {Array.isArray(shard.extraHighlights) && shard.extraHighlights.length > 0 && (
+            <div style={{ marginTop: "1rem", paddingTop: "0.9rem", borderTop: "1px solid var(--ds-border)" }}>
+              <div style={{ fontSize: "0.86rem", fontWeight: 800, color: "var(--ds-text-heading)", marginBottom: "0.5rem" }}>
+                Điểm nhấn phân loại 8.5+ khác trong {shard.displayTitle}:
+              </div>
+              <div style={{ display: "flex", flexDirection: "column", gap: "0.45rem" }}>
+                {shard.extraHighlights.map((hl) => (
+                  <div key={hl.number} style={{ fontSize: "0.85rem", color: "var(--ds-text-secondary)", lineHeight: 1.55 }}>
+                    <strong style={{ color: "var(--ds-accent)" }}>Câu {hl.number} (IRT {hl.calibratedBand}/10 · {hl.correctAnswer}):</strong>{" "}
+                    {hl.excerpt}
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </section>
 
         {/* INTERNAL LINK GRAPH: GRAMMAR, VOCAB & DRILLS */}
         <section style={cardStyle}>
-          <h2 style={h2Style}>Kiến Thức Ngữ Pháp, Từ Vựng &amp; Dạng Bài Trọng Tâm Trong Đề Này</h2>
+          <h2 style={h2Style}>Chuyên Đề Ngữ Pháp &amp; Từ Vựng Xuất Hiện Trong Đề</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.55rem" }}>
             {(shard.relatedGrammarLessons || []).map((ls) => (
               <Link key={ls.slug} href={`/ngu-phap/${ls.slug}`} style={linkPillStyle}>
@@ -266,17 +279,26 @@ export default function ThptExamSeoDetailPage({
                 🎯 {dr.shortLabel}
               </Link>
             ))}
-            {(shard.relatedVocabWords || []).map((vw) => (
-              <Link key={vw.slug} href={`/tu-vung-toeic/${vw.slug}`} style={linkPillStyle}>
-                🔤 {vw.word}: {vw.meaningVi}
-              </Link>
-            ))}
+            {(shard.relatedVocabWords || []).map((vw) =>
+              vw.isIndexable ? (
+                <Link key={vw.slug} href={`/tu-vung-toeic/${vw.slug}`} style={linkPillStyle}>
+                  🔤 {vw.word}: {vw.meaningVi}
+                </Link>
+              ) : (
+                <span key={vw.slug} style={linkPillStyle}>
+                  🔤 {vw.word}: {vw.meaningVi}
+                </span>
+              )
+            )}
+            <Link href="/thong-ke-de-thi-tieng-anh-thpt" style={linkPillStyle}>
+              📊 Thống kê Ma trận 81 Đề THPT 2027
+            </Link>
           </div>
         </section>
 
         {/* FAQs */}
         <section style={cardStyle}>
-          <h2 style={h2Style}>Câu Hỏi Thường Gặp Về Đề Thi Này</h2>
+          <h2 style={h2Style}>Giải Đáp Về {shard.displayTitle}</h2>
           <div style={{ display: "flex", flexDirection: "column", gap: "0.75rem" }}>
             {(shard.faqs || []).map((f, idx) => (
               <div key={idx} style={questionBoxStyle}>

@@ -38,33 +38,37 @@ function projectExamCard(e) {
 
 export async function getStaticProps() {
   const index = getThptSeoIndex();
-  const exams = index.exams || [];
+  const exams = (index.exams || []).filter((e) => e.isIndexable);
   const thptArticles = await getClusterBlogArticles("thpt_exam_hub", 4);
   return {
     props: {
-      totalExams: index.totalExams || 81,
+      totalRawExams: index.totalRawExams || 81,
+      totalExams: exams.length,
       thptArticles,
-      provinces: (index.provinces || []).map((p) => ({
-        provinceSlug: p.provinceSlug,
-        provinceName: p.provinceName,
-        examCount: p.examCount || 0,
-      })),
+      provinces: (index.provinces || [])
+        .filter((p) => p.isIndexable)
+        .map((p) => ({
+          provinceSlug: p.provinceSlug,
+          provinceName: p.provinceName,
+          examCount: p.examCount || 0,
+        })),
       drills: (index.drills || []).map((d) => ({
         seoSlug: d.seoSlug,
         totalQuestionsInPack: d.totalQuestionsInPack || 0,
         shortLabel: d.shortLabel || "",
         examWeightVi: d.examWeightVi || "",
       })),
-      exams2026: exams.filter((e) => e.year === 2026).map(projectExamCard),
+      exams2026: exams.filter((e) => e.year === 2026 && !e.isExclusiveOriginal).map(projectExamCard),
       exams2027: exams.filter((e) => e.isExclusiveOriginal || e.year === 2027).map(projectExamCard),
-      exams2025: exams.filter((e) => e.year === 2025).map(projectExamCard),
+      exams2025: exams.filter((e) => e.year === 2025 && !e.isExclusiveOriginal).map(projectExamCard),
     },
     revalidate: 86400,
   };
 }
 
 export default function DeThiThptHubPage({
-  totalExams = 81,
+  totalRawExams = 81,
+  totalExams = 58,
   thptArticles = [],
   provinces = [],
   drills = [],
@@ -101,16 +105,16 @@ export default function DeThiThptHubPage({
           <h1 style={{ margin: "0.55rem 0 0.65rem", fontSize: "1.65rem", fontWeight: 900, color: "var(--ds-text-heading)", lineHeight: 1.3 }}>
             Kho {totalExams} Đề Thi Thử Tốt Nghiệp THPT Tiếng Anh 2026–2027 Có Đáp Án &amp; Giải Chi Tiết
           </h1>
-          <p style={{ margin: 0, fontSize: "0.96rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-            <strong>Tóm tắt nhanh:</strong> Hệ thống tổng hợp {exams2026.length} đề khảo sát Sở GD &amp; Liên trường 2026 mới nhất,{" "}
-            {exams2027.length} đề Độc quyền Song ngữ 2027 và {exams2025.length} đề Sở GD/Trường Chuyên chọn lọc — tất cả đều có xem trước câu mẫu X-Ray, bảng 40 đáp án và phòng thi bấm giờ 50 phút chấm điểm thang 10.
+          <p className="geo-quotable-fact answer-first" style={{ margin: 0, fontSize: "0.96rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+            <strong>Tóm tắt kho đề:</strong> Tuyển tập {totalExams} đề thi thử Tiếng Anh THPT chọn lọc không trùng mã đề ({exams2026.length} đề khảo sát Sở GD &amp; Liên trường 2026,{" "}
+            {exams2025.length} đề Sở GD/Trường Chuyên 2025 và {exams2027.length} đề mẫu cấu trúc mới 2027 song ngữ; toàn bộ kho {totalRawExams} đề mở đầy đủ trong phòng thi bấm giờ 50 phút) kèm bảng 40 đáp án và giải thích X-Ray 5 tầng.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.15rem" }}>
-            <Link href="/thpt/diagnostic" style={primaryBtnStyle}>
+            <Link href="/thpt/diagnostic" rel="nofollow" style={primaryBtnStyle}>
               Đo trình độ THPT 15 phút (Miễn phí) →
             </Link>
-            <Link href="/thpt" style={secondaryBtnStyle}>
-              Mở Phòng Thi Bấm Giờ 50 Phút
+            <Link href="/thpt" rel="nofollow" style={secondaryBtnStyle}>
+              Mở Phòng Thi Bấm Giờ 50 Phút ({totalRawExams} đề)
             </Link>
             <Link href="/thong-ke-de-thi-tieng-anh-thpt" style={secondaryBtnStyle}>
               Báo cáo Thống kê Ma trận 81 Đề &amp; Top Từ vựng 2027
@@ -160,7 +164,7 @@ export default function DeThiThptHubPage({
 
         {/* 2027 Exclusive */}
         <ExamGroupSection
-          title={`Bộ Đề Dự Đoán Độc Quyền GrammarPro 2027 — Có Dịch Song Ngữ (${exams2027.length} đề)`}
+          title={`Đề Thi Thử THPT Tiếng Anh 2027 Chuẩn Cấu Trúc Mới — Có Dịch Song Ngữ (${exams2027.length} đề tiêu biểu)`}
           exams={exams2027}
         />
 

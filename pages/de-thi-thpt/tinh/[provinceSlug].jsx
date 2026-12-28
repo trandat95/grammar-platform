@@ -57,6 +57,7 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
         title={province.seoTitle}
         description={province.metaDescription}
         path={pagePath}
+        noIndex={!province.isIndexable}
         jsonLd={jsonLd}
       />
 
@@ -108,7 +109,7 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
               Các đề khảo sát chất lượng lớp 12 tại <strong>{province.provinceName}</strong> tuân thủ chặt chẽ cấu trúc đề minh họa Tốt nghiệp THPT mới 2027: <strong>12 câu Đọc điền Tờ rơi &amp; Quảng cáo</strong> (kiểm tra từ loại, trật tự từ OSASCOMP, rút gọn mệnh đề, collocations), <strong>5 câu Sắp xếp Hội thoại/Đoạn văn</strong>, <strong>5 câu Đọc điền Mệnh đề</strong> và <strong>18 câu Đọc hiểu học thuật</strong> (có câu chèn vị trí [I]–[IV] và Paraphrase).
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", marginBottom: "1.1rem" }}>
-              <Link href="/thpt/diagnostic" style={btnPrimaryStyle}>
+              <Link href="/thpt/diagnostic" rel="nofollow" style={btnPrimaryStyle}>
                 Đo trình độ THPT 15 phút miễn phí →
               </Link>
               <Link href="/luyen-thi-thpt/sap-xep-cau-hoi-thoai" style={btnOutlineStyle}>

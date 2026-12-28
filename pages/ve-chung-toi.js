@@ -4,55 +4,78 @@ import SeoHead from "../components/seo/SeoHead";
 import {
   buildBreadcrumbJsonLd,
   buildOrganizationJsonLd,
+  buildSpeakableWebPageJsonLd,
   buildWebsiteJsonLd,
 } from "../lib/seo/constants";
 
 export default function VeChungToiPage() {
   const breadcrumbs = [{ name: "Về chúng tôi", path: "/ve-chung-toi" }];
+  const description =
+    "Ban Biên soạn & Khoa học Dữ liệu Học thuật GrammarPro.io.vn: phương pháp nghiên cứu thực nghiệm trên 3.240 câu đề Sở GD THPT, 4.000 câu TOEIC Reading, 1.620 bài nghe và 53 bài ngữ pháp chuẩn hóa.";
+
   const jsonLd = [
     buildWebsiteJsonLd(),
     buildOrganizationJsonLd(),
+    buildSpeakableWebPageJsonLd({
+      name: "Về Ban Biên Soạn & Phương Pháp Nghiên Cứu Thực Nghiệm GrammarPro",
+      description,
+      path: "/ve-chung-toi",
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
   ];
 
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Về chúng tôi — Hệ thống Tự học Ngữ pháp Tiếng Anh & Luyện thi TOEIC"
-        description="GrammarPro.io.vn là nền tảng tự học Ngữ pháp Tiếng Anh chuẩn hóa và luyện thi TOEIC thích ứng ứng dụng AI & Data Science dành cho người Việt."
+        title="Về Chúng Tôi — Ban Biên Soạn & Khoa Học Dữ Liệu Học Thuật GrammarPro"
+        description={description}
         path="/ve-chung-toi"
         jsonLd={jsonLd}
       />
 
-      <article style={{ display: "flex", flexDirection: "column", gap: "2rem" }}>
+      <article style={{ display: "flex", flexDirection: "column", gap: "1.85rem" }}>
         <header style={cardStyle}>
-          <span style={badgeStyle}>VỀ GRAMMARPRO.IO.VN</span>
+          <span style={badgeStyle}>BAN BIÊN SOẠN &amp; KHOA HỌC DỮ LIỆU HỌC THUẬT</span>
           <h1 style={h1Style}>
-            Học Ngữ pháp Tiếng Anh có hệ thống — Luyện thi TOEIC bằng Khoa học Dữ liệu
+            Học Ngữ Pháp Tiếng Anh Chuẩn Hóa — Luyện Thi THPT 2027 &amp; TOEIC Trên Nền Tảng Số Liệu Thực Nghiệm
           </h1>
-          <p style={leadStyle}>
-            <strong>GrammarPro.io.vn</strong> được xây dựng dành riêng cho người Việt tự học tiếng Anh — từ học sinh, sinh viên đến người đi làm bận rộn. Thay vì học thuộc lòng rời rạc, nền tảng kết hợp <strong>cấu trúc ngữ pháp chuẩn hóa</strong>, <strong>sơ đồ trực quan</strong>, <strong>thuật toán ghi nhớ giãn cách FSRS-4.5</strong> và <strong>phân tích lỗ hổng Error DNA</strong> để bạn biết chính xác mình đang yếu ở đâu và cần sửa gì trước.
-          </p>
+          <div
+            className="geo-quotable-fact answer-first"
+            style={{
+              padding: "1rem 1.15rem",
+              borderRadius: "12px",
+              backgroundColor: "var(--ds-bg-elevated)",
+              borderLeft: "4px solid var(--ds-accent)",
+              fontSize: "0.95rem",
+              lineHeight: 1.68,
+              color: "var(--ds-text)",
+            }}
+          >
+            <strong>GrammarPro.io.vn</strong> là nền tảng học liệu và nghiên cứu dữ liệu tiếng Anh thực nghiệm dành cho người học Việt Nam. Hệ thống kết hợp kho ngữ liệu đã kiểm chứng (<strong>53 bài ngữ pháp chuẩn hóa</strong>, <strong>81 đề khảo sát Sở GD &amp; Chuyên THPT 2027</strong>, <strong>40 đề mô phỏng TOEIC</strong>, <strong>1.919 từ vựng IPA US</strong> và <strong>1.620 bản ghi âm luyện nghe</strong>) với công nghệ bóc tách câu Sentence X-Ray, định chuẩn độ khó IRT và lặp lại giãn cách FSRS-4.5.
+          </div>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/toeic/diagnostic" className="ds-focusable" style={primaryCtaStyle}>
-              Làm bài chẩn đoán trình độ miễn phí
+              Test chẩn đoán trình độ 30 câu miễn phí
             </Link>
             <Link href="/ngu-phap" className="ds-focusable" style={secondaryCtaStyle}>
-              Khám phá 12 Chuyên đề Ngữ pháp
+              Hệ thống 12 Chuyên đề Ngữ pháp
+            </Link>
+            <Link href="/de-thi-thpt" className="ds-focusable" style={secondaryCtaStyle}>
+              Kho 58 Đề Sở GD &amp; Chuyên THPT 2027
             </Link>
           </div>
         </header>
 
         <section style={{ display: "grid", gridTemplateColumns: "repeat(auto-fit, minmax(220px, 1fr))", gap: "1rem" }}>
           {[
-            { num: "12 Chuyên đề · 53 Bài", desc: "Lộ trình ngữ pháp từ nền tảng đến nâng cao kèm công thức & sơ đồ trực quan." },
-            { num: "2.939+ Câu thực hành", desc: "Lời giải sư phạm chuẩn hóa theo 3 cấp độ kèm phân loại lỗi sai." },
-            { num: "1.000 Từ vựng FSRS-4.5", desc: "50 chủ đề tiếng Anh công sở & luyện thi, nhắc ôn đúng thời điểm sắp quên." },
-            { num: "20 Đề Mô phỏng Format Mới", desc: "Phân tích Sentence X-Ray, bản đồ 4 góc phần tư tốc độ × độ chính xác." },
+            { num: "12 Chương · 53 Bài Ngữ pháp", desc: "215 quy tắc chuẩn hóa, 82 công thức cú pháp, sơ đồ trực quan và 2.939 câu bài tập phân tầng." },
+            { num: "81 Đề THPT · 3.240 Câu", desc: "Tuyển tập đề khảo sát Sở GD&ĐT, Trường Chuyên & đề song ngữ cấu trúc mới 2027 (40 câu/50 phút)." },
+            { num: "40 Đề TOEIC · 4.000 Câu Reading", desc: "Phân tích trọng số 24 chủ điểm ngữ pháp, 15 mẫu bẫy nhận thức Error DNA & 8 câu bẫy X-Ray mỗi đề." },
+            { num: "1.919 Từ vựng & 1.620 Bài Nghe", desc: "Từ vựng IPA US học theo cụm giới từ/họ từ bằng FSRS-4.5 và phòng Nghe chép chính tả Studio 3.0." },
           ].map((stat) => (
             <div key={stat.num} style={miniCardStyle}>
-              <div style={{ fontSize: "1.1rem", fontWeight: 800, color: "var(--ds-accent)", marginBottom: "0.4rem" }}>
+              <div style={{ fontSize: "1.06rem", fontWeight: 800, color: "var(--ds-accent)", marginBottom: "0.4rem" }}>
                 {stat.num}
               </div>
               <p style={{ margin: 0, fontSize: "0.875rem", lineHeight: 1.6, color: "var(--ds-text-secondary)" }}>
@@ -62,27 +85,33 @@ export default function VeChungToiPage() {
           ))}
         </section>
 
-        <section style={cardStyle}>
-          <h2 style={h2Style}>3 Bước tự học hiệu quả trên GrammarPro</h2>
-          <ol style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "1rem", lineHeight: 1.7 }}>
+        <section id="phuong-phap-bien-soan" style={cardStyle}>
+          <h2 style={h2Style}>Quy Chuẩn Biên Soạn Học Thuật, Dữ Liệu Mở &amp; Vai Trò Công Nghệ AI</h2>
+          <p style={{ margin: "0 0 0.9rem", fontSize: "0.94rem", lineHeight: 1.7, color: "var(--ds-text)" }}>
+            Để đảm bảo độ chính xác sư phạm tuyệt đối cho học sinh ôn thi Tốt nghiệp THPT và người đi làm luyện thi TOEIC, mọi học liệu và bảng thống kê trên GrammarPro tuân thủ quy trình kiểm định 3 lớp rõ ràng:
+          </p>
+          <ol style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.85rem", lineHeight: 1.7, fontSize: "0.93rem" }}>
             <li>
-              <strong>Bước 1 — Chẩn đoán chính xác lỗ hổng:</strong> Hoàn thành bài kiểm tra chẩn đoán ngắn để hệ thống xác định gốc rễ kiến thức còn hổng trên đồ thị 53 bài học (Knowledge Graph) và đề xuất lộ trình 4 tuần cá nhân hóa.
+              <strong>Lớp 1 — Đo lường định lượng từ ngữ liệu đề thi thực tế:</strong> Toàn bộ trọng số chuyên đề, tần suất từ vựng B1–C1/Tier-S và tỷ lệ âm đuôi <code>-ed</code> hay nối âm <code>C‿V</code> đều được tính toán trực tiếp trên tập mẫu lớn và công bố minh bạch dưới dạng{" "}
+              <strong>Open Data JSON (CC BY-NC 4.0)</strong> tại 3 báo cáo nghiên cứu gốc:{" "}
+              <Link href="/thong-ke-de-thi-tieng-anh-thpt" style={inlineLinkStyle}>Thống kê 81 Đề THPT</Link>,{" "}
+              <Link href="/thong-ke-de-thi-toeic" style={inlineLinkStyle}>Thống kê 4.000 Câu TOEIC</Link> và{" "}
+              <Link href="/thong-ke-nghe-tieng-anh-toeic" style={inlineLinkStyle}>Thống kê 1.620 Bài Nghe</Link>.
             </li>
             <li>
-              <strong>Bước 2 — Hiểu bản chất qua Sơ đồ & Sentence X-Ray:</strong> Tiếp cận 8 mô hình trực quan hóa ngữ pháp (trục thời gian 13 thì, cây quyết định câu điều kiện, sơ đồ chuyển đổi bị động, câu gián tiếp…) kết hợp bóc tách cấu trúc câu giúp nhớ lâu không cần học vẹt.
+              <strong>Lớp 2 — Chuẩn hóa công thức &amp; đối chiếu bẫy người Việt hay sai:</strong> Các quy tắc ngữ pháp, bảng lùi thì, cấu trúc viết lại câu và cặp từ dễ nhầm (<Link href="/phan-biet" style={inlineLinkStyle}>/phan-biet</Link>) được biên tập theo khung chương trình GDPT 2018 và chuẩn tiếng Anh thương mại quốc tế.
             </li>
             <li>
-              <strong>Bước 3 — Ôn đúng lúc sắp quên & Kiểm chứng tiến bộ:</strong> Hệ thống FSRS-4.5 tự động gom câu sai và từ vựng sắp quên thành phiên ôn ngắn mỗi ngày; khi thi thử đề kế tiếp, nền tảng đo trực tiếp mức tăng điểm và độ vững từng chủ điểm.
+              <strong>Lớp 3 — Ứng dụng AI &amp; Thuật toán đúng vai trò hỗ trợ cá nhân hóa:</strong> Trí tuệ nhân tạo và mô hình toán học (IRT, FSRS-4.5) được sử dụng làm công cụ bóc tách thành phần câu <em>Sentence X-Ray</em>, chẩn đoán mẫu lỗi sai <em>Error DNA</em> và tính lịch nhắc ôn từ vựng đúng thời điểm não sắp quên — giúp rút ngắn 40% thời gian ôn tập lặp lại.
             </li>
           </ol>
         </section>
 
         <section style={cardStyle}>
-          <h2 style={h2Style}>Nguyên tắc xây dựng sản phẩm</h2>
-          <ul style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.75rem", lineHeight: 1.7 }}>
-            <li><strong>Chính xác & dễ hiểu trước:</strong> Giải thích ngữ pháp trực diện, ngắn gọn, có ví dụ song ngữ và chỉ rõ bẫy sai thường gặp của người Việt.</li>
-            <li><strong>Học ngay không rào cản:</strong> Hỗ trợ chế độ Offline-first (PWA) lưu tiến độ ngay trên trình duyệt, đồng bộ đám mây an toàn khi đăng nhập.</li>
-            <li><strong>Tôn trọng quyền riêng tư (Zero-PII):</strong> Không thu thập email thật, họ tên thật hay số điện thoại cá nhân; cho phép người học chủ động tự xóa toàn bộ tài khoản và dữ liệu bất kỳ lúc nào.</li>
+          <h2 style={h2Style}>Cam Kết Minh Bạch &amp; Bảo Vệ Quyền Riêng Tư (Zero-PII)</h2>
+          <ul style={{ margin: 0, paddingLeft: "1.25rem", display: "flex", flexDirection: "column", gap: "0.75rem", lineHeight: 1.7, fontSize: "0.93rem" }}>
+            <li><strong>Mở truy cập học liệu cốt lõi không rào cản:</strong> Người học tra cứu toàn bộ bài ngữ pháp, từ vựng, báo cáo số liệu, công cụ bóc tách câu và làm bài chẩn đoán hoàn toàn miễn phí không cần đăng nhập.</li>
+            <li><strong>Kiến trúc Zero-PII:</strong> Hệ thống đăng nhập bằng biệt danh tự chọn và mã khôi phục, không thu thập email cá nhân, họ tên thật hay số điện thoại; người dùng toàn quyền tự xóa tài khoản bất cứ lúc nào.</li>
           </ul>
         </section>
       </article>
@@ -94,7 +123,7 @@ const cardStyle = {
   backgroundColor: "var(--ds-card)",
   border: "1px solid var(--ds-card-border)",
   borderRadius: "var(--ds-radius-xl, 16px)",
-  padding: "2rem 1.75rem",
+  padding: "1.85rem 1.75rem",
   boxShadow: "var(--ds-shadow-sm)",
 };
 
@@ -119,24 +148,23 @@ const badgeStyle = {
 
 const h1Style = {
   margin: "0 0 0.85rem",
-  fontSize: "clamp(1.6rem, 3vw, 2.15rem)",
+  fontSize: "clamp(1.55rem, 3vw, 2.05rem)",
   fontWeight: 800,
   color: "var(--ds-text-heading)",
-  lineHeight: 1.25,
+  lineHeight: 1.28,
 };
 
 const h2Style = {
-  margin: "0 0 1rem",
-  fontSize: "1.25rem",
+  margin: "0 0 0.85rem",
+  fontSize: "1.22rem",
   fontWeight: 800,
   color: "var(--ds-text-heading)",
 };
 
-const leadStyle = {
-  margin: 0,
-  fontSize: "1rem",
-  lineHeight: 1.7,
-  color: "var(--ds-text-secondary)",
+const inlineLinkStyle = {
+  color: "var(--ds-accent)",
+  fontWeight: 700,
+  textDecoration: "none",
 };
 
 const primaryCtaStyle = {

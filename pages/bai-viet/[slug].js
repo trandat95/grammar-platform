@@ -1,7 +1,6 @@
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import AiContentBadge from "../../components/ui-2026/AiContentBadge";
 import { getAllBlogSlugs, getBlogPostBySlugWithDynamic } from "../../lib/seo/blog-loader";
 import { resolveTopicCluster } from "../../lib/seo/topic-clusters";
 import {
@@ -85,9 +84,8 @@ export default function BlogArticlePage({ post, related = [] }) {
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.6rem", alignItems: "center", marginBottom: "0.65rem" }}>
             <span style={badgeStyle}>{post.category}</span>
             <span style={{ fontSize: "0.82rem", color: "var(--ds-text-secondary)" }}>
-              Cập nhật {effectiveModifiedDate} · {post.readMinutes} phút đọc
+              Cập nhật {effectiveModifiedDate} · {post.readMinutes} phút đọc · Ban Biên soạn Học thuật GrammarPro
             </span>
-            <AiContentBadge label="Biên soạn & Kiểm duyệt Học thuật GrammarPro" compact />
           </div>
           <h1 style={h1Style}>{post.title}</h1>
           <p className="geo-quotable-fact answer-first" style={leadStyle}>{post.summary}</p>
@@ -196,7 +194,7 @@ export default function BlogArticlePage({ post, related = [] }) {
           <h2 style={h2Style}>Áp dụng ngay &amp; Luyện tập thực tế trên GrammarPro</h2>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
             {clusterHub?.conversionCta && (
-              <Link href={clusterHub.trackedConversionHref || clusterHub.conversionCta.href} className="ds-focusable" style={primaryCtaStyle}>
+              <Link href={clusterHub.trackedConversionHref || clusterHub.conversionCta.href} rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
                 {clusterHub.conversionCta.label}
               </Link>
             )}

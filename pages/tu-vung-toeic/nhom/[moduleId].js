@@ -124,7 +124,7 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
             >
               {hideMeaning ? "Hiện nghĩa tiếng Việt" : "Tự dò: Ẩn nghĩa"}
             </button>
-            <Link href="/toeic/flashcards" className="ds-focusable" style={primaryCtaStyle}>
+            <Link href="/toeic/flashcards" rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>
               Ôn nhóm này bằng FSRS-4.5
             </Link>
           </div>
@@ -149,44 +149,56 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
                 marginTop: "0.85rem",
               }}
             >
-              {topic.words.map((w) => (
-                <Link
-                  key={w.slug}
-                  href={`/tu-vung-toeic/${w.slug}`}
-                  className="ds-focusable"
-                  style={{
-                    display: "flex",
-                    flexDirection: "column",
-                    gap: "0.2rem",
-                    padding: "0.75rem 0.9rem",
-                    borderRadius: "var(--ds-radius-md, 8px)",
-                    backgroundColor: "var(--ds-bg-elevated)",
-                    border: "1px solid var(--ds-border)",
-                    textDecoration: "none",
-                  }}
-                >
-                  <div style={{ display: "flex", alignItems: "baseline", gap: "0.4rem" }}>
-                    <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{w.word}</strong>
-                    {w.partOfSpeech && (
-                      <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 600 }}>
-                        {w.partOfSpeech}
-                      </span>
-                    )}
-                  </div>
-                  <span
-                    style={{
-                      fontSize: "0.82rem",
-                      color: "var(--ds-text-secondary)",
-                      lineHeight: 1.4,
-                      filter: hideMeaning ? "blur(5px)" : "none",
-                      userSelect: hideMeaning ? "none" : "auto",
-                      transition: "filter 0.15s ease",
-                    }}
+              {topic.words.map((w) => {
+                const boxStyle = {
+                  display: "flex",
+                  flexDirection: "column",
+                  gap: "0.2rem",
+                  padding: "0.75rem 0.9rem",
+                  borderRadius: "var(--ds-radius-md, 8px)",
+                  backgroundColor: "var(--ds-bg-elevated)",
+                  border: "1px solid var(--ds-border)",
+                  textDecoration: "none",
+                };
+                const inner = (
+                  <>
+                    <div style={{ display: "flex", alignItems: "baseline", gap: "0.4rem" }}>
+                      <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{w.word}</strong>
+                      {w.partOfSpeech && (
+                        <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 600 }}>
+                          {w.partOfSpeech}
+                        </span>
+                      )}
+                    </div>
+                    <span
+                      style={{
+                        fontSize: "0.82rem",
+                        color: "var(--ds-text-secondary)",
+                        lineHeight: 1.4,
+                        filter: hideMeaning ? "blur(5px)" : "none",
+                        userSelect: hideMeaning ? "none" : "auto",
+                        transition: "filter 0.15s ease",
+                      }}
+                    >
+                      {w.meaningVi}
+                    </span>
+                  </>
+                );
+                return w.isIndexable ? (
+                  <Link
+                    key={w.slug}
+                    href={`/tu-vung-toeic/${w.slug}`}
+                    className="ds-focusable"
+                    style={boxStyle}
                   >
-                    {w.meaningVi}
-                  </span>
-                </Link>
-              ))}
+                    {inner}
+                  </Link>
+                ) : (
+                  <div key={w.slug} style={boxStyle}>
+                    {inner}
+                  </div>
+                );
+              })}
             </div>
           </section>
         ))}
