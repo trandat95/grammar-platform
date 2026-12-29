@@ -226,7 +226,7 @@ export default function NgheChepChinhTaHubPage({
                 Chuyển sang Phòng Lab TOEIC đầy đủ để lưu tiến độ liên tục, mở khóa bộ lọc Part 1–4 và đồng bộ từ vựng nghe nhầm sang Flashcard FSRS.
               </p>
             </div>
-            <Link href="/toeic/dictation" style={ctaBtnStyle}>
+            <Link href="/toeic/dictation" rel="nofollow" style={ctaBtnStyle}>
               Mở Phòng Lab 1.620 Bài &rarr;
             </Link>
           </div>

@@ -4,7 +4,11 @@ import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getVocabHubSummary } from "../../lib/seo/vocab-loader";
 import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
-import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../../lib/seo/constants";
 
 export async function getStaticProps() {
   const hub = getVocabHubSummary();
@@ -27,8 +31,13 @@ export default function TuVungToeicHubPage({ hub, clusterLinks = [] }) {
   const breadcrumbs = [{ name: `${totalWordsLabel} Từ vựng TOEIC`, path: "/tu-vung-toeic" }];
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: `${totalWordsLabel} Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC 2026 – New TOEIC 2027 (${totalModules} Nhóm)`,
-      description: `Học ${totalWordsLabel} từ vựng TOEIC 2026 & New TOEIC 2027 cốt lõi chia theo ${totalModules} nhóm và ${totalTopics} chủ đề: IPA, collocation, ví dụ song ngữ và ôn giãn cách FSRS-4.5.`,
+      name: `${totalWordsLabel} Từ vựng Tiếng Anh Công sở & Luyện thi TOEIC 2027 (${totalModules} Nhóm)`,
+      description: `Học ${totalWordsLabel} từ vựng TOEIC 2027 cốt lõi chia theo ${totalModules} nhóm và ${totalTopics} chủ đề: IPA Mỹ, bẫy giới từ, họ từ và ôn giãn cách FSRS-4.5.`,
+      path: "/tu-vung-toeic",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: `${totalWordsLabel} Từ vựng Tiếng Anh Công sở & TOEIC 2027`,
+      description: `Kho ${totalWordsLabel} từ vựng TOEIC chuẩn hóa IPA Mỹ chia ${totalModules} nhóm và ${totalTopics} chủ đề công sở kèm bẫy giới từ, Word Family và câu hỏi Part 5.`,
       path: "/tu-vung-toeic",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -49,8 +58,8 @@ export default function TuVungToeicHubPage({ hub, clusterLinks = [] }) {
             {totalWordsLabel} TỪ VỰNG · {totalModules} NHÓM · {totalTopics} CHỦ ĐỀ
           </span>
           <h1 style={h1Style}>{totalWordsLabel} Từ vựng Tiếng Anh Công sở &amp; Luyện thi TOEIC</h1>
-          <p style={leadStyle}>
-            Chọn 1 trong {totalModules} nhóm chủ đề ({totalTopics} chủ đề chuyên sâu TOEIC 2026 &amp; New TOEIC 2027) bên dưới để học kèm phiên âm IPA, collocation, ví dụ song ngữ và bài điền từ tự kiểm tra ngay trên trang.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Kho {totalWordsLabel} từ vựng TOEIC:</strong> Phân bổ thành <strong>{totalModules} nhóm ({totalTopics} chủ đề giao tiếp &amp; công sở thực tế)</strong> với 100% phiên âm IPA Mỹ, cụm từ đi kèm giới từ (collocations), bảng họ từ loại (Word Family) và bài tập điền từ Part 5 tự kiểm tra miễn phí.
           </p>
 
           <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>

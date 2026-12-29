@@ -1,7 +1,12 @@
 import Link from "next/link";
 import PublicSeoLayout from "../components/layout/PublicSeoLayout";
 import SeoHead from "../components/seo/SeoHead";
-import { buildBreadcrumbJsonLd, buildFaqJsonLd } from "../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildFaqJsonLd,
+  buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../lib/seo/constants";
 
 const FAQS = [
   {
@@ -24,23 +29,38 @@ const FAQS = [
 export default function LichThiToeicPage() {
   const pagePath = "/lich-thi-toeic";
   const breadcrumbs = [{ name: "Lịch thi & Kinh nghiệm thi TOEIC", path: pagePath }];
-  const jsonLd = [buildBreadcrumbJsonLd(breadcrumbs), buildFaqJsonLd(FAQS)].filter(Boolean);
+  const description =
+    "Cấu trúc đề thi TOEIC 200 câu (120 phút), lịch thi tại Việt Nam, bảng chiến thuật phân bổ thời gian Part 5–7 trên máy tính và checklist 7 ngày trước thi.";
+  const jsonLd = [
+    buildLearningResourceJsonLd({
+      name: "Cấu trúc Đề thi TOEIC, Lịch thi & Chiến thuật 120 Phút Phòng thi",
+      description,
+      path: pagePath,
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Cấu trúc Đề thi TOEIC & Chiến thuật Phân bổ 120 Phút",
+      description,
+      path: pagePath,
+    }),
+    buildBreadcrumbJsonLd(breadcrumbs),
+    buildFaqJsonLd(FAQS),
+  ].filter(Boolean);
 
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Lịch thi TOEIC, Cấu trúc đề & Chiến thuật phòng thi 2026 | GrammarPro"
-        description="Tổng hợp thông tin kỳ thi TOEIC tại Việt Nam, cấu trúc 200 câu Format Mới, chiến thuật chia thời gian Part 5–7 trên máy tính và checklist chuẩn bị trước ngày thi."
+        title="Lịch Thi TOEIC, Cấu Trúc Đề & Chiến Thuật Phòng Thi 2027"
+        description={description}
         path={pagePath}
         jsonLd={jsonLd}
       />
 
       <article style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
         <header style={cardStyle}>
-          <span style={badgeStyle}>CẨM NANG PHÒNG THI TOEIC 2026</span>
+          <span style={badgeStyle}>CẨM NANG PHÒNG THI TOEIC 2027</span>
           <h1 style={h1Style}>Lịch thi TOEIC, Cấu trúc đề & Chiến thuật kịp giờ</h1>
-          <p style={leadStyle}>
-            Các đợt thi TOEIC Listening & Reading trên máy tính tại Hà Nội, TP.HCM và Đà Nẵng được tổ chức liên tục hàng tuần. Dưới đây là cấu trúc đề chuẩn, chiến thuật phân bổ thời gian thực chiến và danh mục ôn nước rút trước ngày thi.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Chiến thuật 120 phút phòng thi TOEIC:</strong> Đề thi TOEIC Listening &amp; Reading gồm 200 câu (45 phút cho 100 câu Nghe Part 1–4 và 75 phút cho 100 câu Đọc Part 5–7). Để không cháy giờ ở cuối bài, thí sinh cần xử lý gọn 30 câu Part 5 trong 10–12 phút, 16 câu Part 6 trong 8–10 phút và dành trọn 53–55 phút cho 54 câu đọc hiểu Part 7.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/de-thi-toeic" className="ds-focusable" style={primaryCtaStyle}>

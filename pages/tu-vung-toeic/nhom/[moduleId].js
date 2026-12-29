@@ -9,6 +9,7 @@ import {
 import {
   buildBreadcrumbJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -57,17 +58,32 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
       description: metaDescription,
       path: pagePath,
     }),
+    buildSpeakableWebPageJsonLd({
+      name: `Từ vựng TOEIC Nhóm ${moduleData.moduleId}: ${moduleData.moduleNameVi}`,
+      description: metaDescription,
+      path: pagePath,
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
   ];
 
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title={`Từ vựng TOEIC: ${moduleData.moduleNameVi} | GrammarPro`}
+        title={`Từ vựng TOEIC: ${moduleData.moduleNameVi}`}
         description={metaDescription}
         path={pagePath}
         jsonLd={jsonLd}
       />
+
+      <style>{`
+        .gp-vmod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.65rem;margin-top:.85rem}
+        .gp-vmod-card{display:flex;flex-direction:column;gap:.2rem;padding:.75rem .9rem;border-radius:var(--ds-radius-md,8px);background:var(--ds-bg-elevated);border:1px solid var(--ds-border);text-decoration:none}
+        .gp-vmod-row{display:flex;align-items:baseline;gap:.4rem}
+        .gp-vmod-w{color:var(--ds-text-heading);font-size:.95rem;font-weight:700}
+        .gp-vmod-pos{font-size:.76rem;color:var(--ds-accent);font-weight:600}
+        .gp-vmod-vi{font-size:.82rem;color:var(--ds-text-secondary);line-height:1.4;transition:filter .15s ease}
+        .gp-vmod-vi.is-blur{filter:blur(5px);user-select:none}
+      `}</style>
 
       <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
         <header style={cardStyle}>
@@ -82,6 +98,13 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
               </span>
             ) : null}
           </h1>
+
+          <p className="geo-quotable-fact answer-first" style={{ margin: "0.7rem 0 0", fontSize: "0.93rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+            <strong>Tổng quan nhóm {moduleData.moduleId}:</strong> Gồm <strong>{moduleData.wordCount} từ vựng TOEIC</strong> thuộc chủ điểm <strong>{moduleData.moduleNameVi}</strong> chia thành {moduleData.topics.length} nhóm tình huống công sở, chuẩn hóa phiên âm IPA Mỹ và ôn tập lặp lại ngắt quãng FSRS-4.5.
+            {moduleData.displayedCount && moduleData.displayedCount < moduleData.wordCount
+              ? ` Dưới đây là ${moduleData.displayedCount} từ trọng tâm tần suất xuất hiện cao nhất trong đề thi (trọn bộ ${moduleData.wordCount} thẻ mở đầy đủ trong Phòng Flashcard FSRS-4.5).`
+              : ""}
+          </p>
 
           <div style={{ marginTop: "1rem", display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>
             <input
@@ -141,60 +164,23 @@ export default function VocabModuleSiloPage({ moduleData, prevMod, nextMod }) {
               ) : null}
             </h2>
 
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fill, minmax(220px, 1fr))",
-                gap: "0.65rem",
-                marginTop: "0.85rem",
-              }}
-            >
+            <div className="gp-vmod-grid">
               {topic.words.map((w) => {
-                const boxStyle = {
-                  display: "flex",
-                  flexDirection: "column",
-                  gap: "0.2rem",
-                  padding: "0.75rem 0.9rem",
-                  borderRadius: "var(--ds-radius-md, 8px)",
-                  backgroundColor: "var(--ds-bg-elevated)",
-                  border: "1px solid var(--ds-border)",
-                  textDecoration: "none",
-                };
                 const inner = (
                   <>
-                    <div style={{ display: "flex", alignItems: "baseline", gap: "0.4rem" }}>
-                      <strong style={{ color: "var(--ds-text-heading)", fontSize: "0.95rem" }}>{w.word}</strong>
-                      {w.partOfSpeech && (
-                        <span style={{ fontSize: "0.76rem", color: "var(--ds-accent)", fontWeight: 600 }}>
-                          {w.partOfSpeech}
-                        </span>
-                      )}
+                    <div className="gp-vmod-row">
+                      <strong className="gp-vmod-w">{w.word}</strong>
+                      {w.partOfSpeech && <span className="gp-vmod-pos">{w.partOfSpeech}</span>}
                     </div>
-                    <span
-                      style={{
-                        fontSize: "0.82rem",
-                        color: "var(--ds-text-secondary)",
-                        lineHeight: 1.4,
-                        filter: hideMeaning ? "blur(5px)" : "none",
-                        userSelect: hideMeaning ? "none" : "auto",
-                        transition: "filter 0.15s ease",
-                      }}
-                    >
-                      {w.meaningVi}
-                    </span>
+                    <span className={hideMeaning ? "gp-vmod-vi is-blur" : "gp-vmod-vi"}>{w.meaningVi}</span>
                   </>
                 );
                 return w.isIndexable ? (
-                  <Link
-                    key={w.slug}
-                    href={`/tu-vung-toeic/${w.slug}`}
-                    className="ds-focusable"
-                    style={boxStyle}
-                  >
+                  <Link key={w.slug} href={`/tu-vung-toeic/${w.slug}`} className="ds-focusable gp-vmod-card">
                     {inner}
                   </Link>
                 ) : (
-                  <div key={w.slug} style={boxStyle}>
+                  <div key={w.slug} className="gp-vmod-card">
                     {inner}
                   </div>
                 );

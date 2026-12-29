@@ -4,7 +4,11 @@ import SeoHead from "../../components/seo/SeoHead";
 import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import { getAllMockExams } from "../../lib/seo/exam-loader";
 import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
-import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../../lib/seo/constants";
 
 export async function getStaticProps() {
   const articles = await getClusterBlogArticles("exam_hub", 6);
@@ -33,7 +37,13 @@ export default function DeThiToeicHubPage({ exams, clusterLinks = [] }) {
     buildLearningResourceJsonLd({
       name: "Ngân hàng 40 Đề Luyện thi New TOEIC 2027",
       description:
-        "Trọn bộ 40 đề luyện thi mô phỏng New TOEIC 2027 (8.000 câu hỏi, 120 phút/đề) gồm Bộ 01 Chuẩn Nền Tảng, Bộ 02 Bám Sát Thực Chiến, Bộ 03 Nâng Cao 750+ và Bộ 04 Chinh Phục 850+ trên GrammarPro: chấm điểm tự động, phân tích Sentence X-Ray và chẩn đoán lỗ hổng Error DNA.",
+        "Trọn bộ 40 đề luyện thi mô phỏng New TOEIC 2027 (8.000 câu hỏi, 120 phút/đề) gồm Bộ 01 Chuẩn Nền Tảng, Bộ 02 Bám Sát Thực Chiến, Bộ 03 Nâng Cao 750+ và Bộ 04 Chinh Phục 850+ trên GrammarPro.",
+      path: "/de-thi-toeic",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Ngân hàng 40 Đề Luyện thi New TOEIC 2027",
+      description:
+        "Trọn bộ 40 đề mô phỏng New TOEIC 2027 (200 câu / 120 phút mỗi đề) chia 4 cấp độ từ Nền tảng đến 850+ kèm giải thích Sentence X-Ray.",
       path: "/de-thi-toeic",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -52,8 +62,8 @@ export default function DeThiToeicHubPage({ exams, clusterLinks = [] }) {
         <header style={cardStyle}>
           <span style={badgeStyle}>NEW TOEIC 2027 · 40 ĐỀ MÔ PHỎNG · 8.000 CÂU HỎI</span>
           <h1 style={h1Style}>Ngân hàng 40 Đề Luyện thi New TOEIC 2027</h1>
-          <p style={leadStyle}>
-            Mỗi đề gồm đủ 200 câu (Listening 100 câu · Reading 100 câu, 120 phút) chia thành 4 bộ đề New TOEIC 2027 chuẩn hóa tích hợp chế độ luyện tập theo từng phần, chấm điểm tự động, bóc tách câu Sentence X-Ray và lập lộ trình bù đắp lỗ hổng liên đề.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Cấu trúc 40 đề TOEIC 2027:</strong> Mỗi đề gồm đủ 200 câu (100 câu Listening 45 phút · 100 câu Reading 75 phút) chia thành 4 bộ cấp độ từ Nền tảng 450+ đến Chinh phục 850+, tích hợp bảng đáp án, phân tích nguyên văn 8 câu bẫy Part 5–6 khó nhất và chẩn đoán lỗ hổng Error DNA.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.25rem" }}>
             <Link href="/toeic/tests" rel="nofollow" className="ds-focusable" style={primaryCtaStyle}>

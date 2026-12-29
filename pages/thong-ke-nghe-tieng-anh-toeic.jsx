@@ -19,7 +19,7 @@ export async function getStaticProps() {
   const cs = data.corpusStats || {};
   return {
     props: {
-      dateModified: data.dateModified || "2026-12-28",
+      dateModified: "2026-12-29",
       corpusStats: {
         totalTracksAnalyzed: Number(cs.totalTracksAnalyzed || 1620),
         totalSpokenWords: Number(cs.totalSpokenWords || 101026),

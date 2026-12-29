@@ -5,6 +5,7 @@ import { getAllConfusablePairsWithDynamic } from "../../lib/seo/confusable-loade
 import {
   buildBreadcrumbJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticProps() {
@@ -23,14 +24,19 @@ export async function getStaticProps() {
 export default function ConfusablePairsHubPage({ pairs }) {
   const breadcrumbs = [{ name: "Phân biệt từ & cấu trúc dễ nhầm", path: "/phan-biet" }];
   const description =
-    "Tổng hợp 12+ cặp từ và cấu trúc tiếng Anh dễ nhầm nhất trong đề TOEIC Part 5 & giao tiếp: bảng so sánh 3 giây, bẫy người Việt hay mắc và bài tập X-Ray miễn phí.";
+    `Tổng hợp ${pairs.length} cặp từ và cấu trúc tiếng Anh dễ nhầm nhất trong đề TOEIC Part 5 & THPT: bảng so sánh 3 giây, bẫy người Việt hay mắc và bài tập X-Ray.`;
 
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "Phân biệt Từ vựng & Cấu trúc Tiếng Anh dễ nhầm (TOEIC Part 5)",
+      name: "Phân biệt Từ vựng & Cấu trúc Tiếng Anh dễ nhầm (TOEIC & THPT)",
       description,
       path: "/phan-biet",
-      educationalLevel: "TOEIC 450–850",
+      educationalLevel: "TOEIC 450–850 / THPT",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Phân biệt Từ vựng & Cấu trúc Tiếng Anh dễ nhầm",
+      description,
+      path: "/phan-biet",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
   ];
@@ -48,8 +54,8 @@ export default function ConfusablePairsHubPage({ pairs }) {
         <header style={cardStyle}>
           <span style={badgeStyle}>CỤM CHUYÊN ĐỀ TOEIC PART 5 · MẸO NHỚ 3 GIÂY</span>
           <h1 style={h1Style}>Phân biệt Từ vựng &amp; Cấu trúc Tiếng Anh Dễ Nhầm</h1>
-          <p style={{ margin: "0.75rem 0 0", fontSize: "1rem", color: "var(--ds-text-secondary)", lineHeight: 1.65 }}>
-            Mỗi trang tổng hợp <strong>quy tắc phân biệt trong 3 giây</strong>, bảng so sánh đối chiếu, bẫy người Việt hay mất điểm nhất và bài tập trắc nghiệm TOEIC có giải thích X-Ray chi tiết.
+          <p className="geo-quotable-fact answer-first" style={{ margin: "0.75rem 0 0", fontSize: "1rem", color: "var(--ds-text-secondary)", lineHeight: 1.65 }}>
+            <strong>Cẩm nang {pairs.length} cặp dễ nhầm:</strong> Mỗi chuyên đề đối chiếu trực diện các cặp từ loại, lượng từ và liên từ dễ mất điểm nhất trong TOEIC Part 5 &amp; đề thi THPT bằng <strong>quy tắc chốt đáp án trong 3 giây</strong>, bảng so sánh song song và bài tập trắc nghiệm có giải thích X-Ray.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.65rem", marginTop: "1.1rem" }}>
             <Link href="/bai-viet/phan-biet-although-despite-va-because-because-of" className="ds-focusable" style={secondaryBtnStyle}>

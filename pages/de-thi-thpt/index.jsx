@@ -7,6 +7,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 const HUB_FAQS = [
@@ -85,6 +86,11 @@ export default function DeThiThptHubPage({
       description,
       path: "/de-thi-thpt",
       educationalLevel: "Lớp 12 / Ôn thi Tốt nghiệp THPT",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: `Kho ${totalExams} Đề Thi Thử TN THPT Tiếng Anh 2027 Có Đáp Án`,
+      description,
+      path: "/de-thi-thpt",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(HUB_FAQS),

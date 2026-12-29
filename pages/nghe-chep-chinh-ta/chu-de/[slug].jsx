@@ -119,7 +119,7 @@ export default function DictationTopicPage({ shard, otherTopics }) {
                 Mở miễn phí toàn bộ Test 01 (54 bài/bộ đề) hoặc nâng cấp VIP để mở khóa đủ 30 bộ đề chuẩn.
               </p>
             </div>
-            <Link href="/toeic/dictation" style={ctaBtnStyle}>
+            <Link href="/toeic/dictation" rel="nofollow" style={ctaBtnStyle}>
               Mở Phòng Lab Đầy Đủ &rarr;
             </Link>
           </div>
@@ -146,7 +146,7 @@ export default function DictationTopicPage({ shard, otherTopics }) {
                   {shard.coreVocab.map((v) => (
                     <tr key={v.word}>
                       <td style={tdStyle}>
-                        {v.hasToeicPage && v.vocabSlug ? (
+                        {v.isVocabIndexable && v.vocabSlug ? (
                           <Link href={`/tu-vung-toeic/${v.vocabSlug}`} style={{ color: 'var(--ds-accent)', fontWeight: 700, textDecoration: 'none' }}>
                             {v.word}
                           </Link>

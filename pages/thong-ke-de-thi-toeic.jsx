@@ -20,7 +20,7 @@ export async function getStaticProps() {
   const cs = raw.corpusSummary || {};
   return {
     props: {
-      dateModified: raw.dateModified || "2026-12-28",
+      dateModified: "2026-12-29",
       corpusSummary: {
         totalQuestionsAnalyzed: Number(cs.totalQuestionsAnalyzed || 4000),
         totalMockTests: Number(cs.totalMockTests || 40),

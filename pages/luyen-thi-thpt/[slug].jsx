@@ -8,6 +8,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -46,6 +47,11 @@ export default function ThptDrillGuideSeoPage({ drill, otherDrills = [], thptArt
       path: pagePath,
       educationalLevel: "Lớp 12 / Tốt nghiệp THPT (Cấu trúc mới 2027)",
     }),
+    buildSpeakableWebPageJsonLd({
+      name: drill.title,
+      description: drill.metaDescription,
+      path: pagePath,
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(drill.faqs || []),
   ].filter(Boolean);
@@ -61,10 +67,10 @@ export default function ThptDrillGuideSeoPage({ drill, otherDrills = [], thptArt
             {drill.title}
           </h1>
           <p style={{ margin: "0 0 0.7rem", fontSize: "0.94rem", color: "var(--ds-accent)", fontWeight: 700 }}>
-            📌 Tỷ trọng trong đề thi: {drill.examWeightVi}
+            Tỷ trọng trong đề thi: {drill.examWeightVi}
           </p>
-          <div style={formulaBoxStyle}>
-            <strong>⚡ Công thức cốt lõi 5 giây:</strong> {drill.formulaSummaryVi}
+          <div className="geo-quotable-fact answer-first" style={formulaBoxStyle}>
+            <strong>Công thức cốt lõi 5 giây ({drill.shortLabel}):</strong> {drill.formulaSummaryVi}
           </div>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.15rem" }}>
             <Link href={`/thpt/practice/${drill.drillId}`} rel="nofollow" style={primaryBtnStyle}>

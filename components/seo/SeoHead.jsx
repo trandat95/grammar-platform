@@ -4,6 +4,7 @@ import {
   SITE_DISPLAY_NAME,
   DEFAULT_OG_IMAGE,
   buildCanonicalUrl,
+  buildSiteEntityGraphJsonLd,
   sanitizePublicText,
 } from "../../lib/seo/constants";
 
@@ -12,6 +13,28 @@ import {
  * - Deterministic Canonical URL, OpenGraph, Twitter Card & JSON-LD
  * - Automatic IP Hygiene sanitization on title & description
  */
+function clampSeoTitle(rawTitle, maxChars = 65) {
+  let clean = String(rawTitle || "").replace(/\s+/g, " ").trim();
+  if (clean.length <= maxChars) return clean;
+  // Strip redundant trailing brand suffix first before trimming core keyword phrase
+  clean = clean.replace(/\s*[|—–-]\s*GrammarPro(?:\.io\.vn)?$/i, "").trim();
+  if (clean.length <= maxChars) return clean;
+  const sliced = clean.slice(0, maxChars);
+  const candidates = [
+    sliced.lastIndexOf(": "),
+    sliced.lastIndexOf(" — "),
+    sliced.lastIndexOf(" – "),
+    sliced.lastIndexOf(" ("),
+    sliced.lastIndexOf(", "),
+    sliced.lastIndexOf(" & "),
+  ].filter((idx) => idx >= 34);
+  if (candidates.length > 0) {
+    return sliced.slice(0, Math.max(...candidates)).replace(/[,;:\s–-]+$/, "").trim();
+  }
+  const sp = sliced.lastIndexOf(" ");
+  return (sp >= 30 ? sliced.slice(0, sp) : sliced).replace(/[,;:\s–(-]+$/, "").trim();
+}
+
 function clampMetaDescription(rawText, maxChars = 155) {
   const clean = String(rawText || "").replace(/\s+/g, " ").trim();
   if (clean.length <= maxChars) return clean;
@@ -40,15 +63,21 @@ export default function SeoHead({
   if (!/grammarpro/i.test(safeTitle)) {
     if (safeTitle.length <= 44) {
       fullTitle = `${safeTitle} | ${SITE_DISPLAY_NAME}`;
-    } else if (safeTitle.length <= 49) {
+    } else if (safeTitle.length <= 51) {
       fullTitle = `${safeTitle} | ${SITE_NAME}`;
     }
   }
+  fullTitle = clampSeoTitle(fullTitle, 65);
   const safeDescription = clampMetaDescription(sanitizePublicText(description || ""), 155);
   const canonicalUrl = buildCanonicalUrl(path);
   const resolvedOgImage = ogImage && ogImage.startsWith("http") ? ogImage : DEFAULT_OG_IMAGE;
 
-  const jsonLdList = Array.isArray(jsonLd) ? jsonLd.filter(Boolean) : jsonLd ? [jsonLd] : [];
+  const rawJsonLdList = Array.isArray(jsonLd) ? jsonLd.filter(Boolean) : jsonLd ? [jsonLd] : [];
+  const hasEntityGraph = rawJsonLdList.some((item) => {
+    const s = JSON.stringify(item || {});
+    return s.includes('"@type":"Organization"') && s.includes("#organization") && s.includes('"@type":"WebSite"');
+  });
+  const jsonLdList = hasEntityGraph ? rawJsonLdList : [buildSiteEntityGraphJsonLd(), ...rawJsonLdList];
 
   return (
     <Head>

@@ -7,7 +7,11 @@ import ClusterSpokesStrip from "../../components/seo/ClusterSpokesStrip";
 import SafeVisualBox from "../../components/visuals/SafeVisualBox";
 import { getGrammarHubData } from "../../lib/seo/grammar-loader";
 import { getClusterBlogArticles } from "../../lib/seo/blog-loader";
-import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../../lib/seo/constants";
 
 const InteractiveTenseLab = dynamic(
   () =>
@@ -55,9 +59,15 @@ export default function NguPhapHubPage({ hub, clusterLinks = [] }) {
   const breadcrumbs = [{ name: "Ngữ pháp Tiếng Anh", path: "/ngu-phap" }];
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "Hệ thống Ngữ pháp Tiếng Anh Chuẩn hóa — 12 Chuyên đề, 53 Bài học",
+      name: "Hệ thống Ngữ pháp Tiếng Anh Chuẩn hóa — 12 Chuyên đề, 50 Bài Trọng Tâm",
       description:
-        "Trọn bộ 12 chuyên đề và 53 bài học Ngữ pháp Tiếng Anh đầy đủ công thức, dấu hiệu nhận biết, ví dụ song ngữ và bài tập thực hành có lời giải.",
+        "Trọn bộ 12 chuyên đề và 50 bài học Ngữ pháp Tiếng Anh trọng tâm: công thức chuẩn, dấu hiệu 5 giây, ví dụ song ngữ và bài tập thực hành có lời giải.",
+      path: "/ngu-phap",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Hệ thống Ngữ pháp Tiếng Anh Chuẩn hóa — 12 Chuyên đề",
+      description:
+        "Trọn bộ 12 chuyên đề và 50 bài học Ngữ pháp Tiếng Anh trọng tâm kèm công thức, dấu hiệu nhận biết và bài tập tương tác miễn phí.",
       path: "/ngu-phap",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -78,8 +88,8 @@ export default function NguPhapHubPage({ hub, clusterLinks = [] }) {
             {hub.totalChapters} CHUYÊN ĐỀ · {hub.totalLessons} BÀI HỌC CHUẨN HÓA
           </span>
           <h1 style={h1Style}>Hệ thống Ngữ pháp Tiếng Anh Chuẩn hóa</h1>
-          <p style={leadStyle}>
-            Mỗi bài học được biên soạn gọn gàng gồm công thức, dấu hiệu nhận biết, ví dụ song ngữ và 3 câu thực hành ngay trên trang — học miễn phí, chưa cần đăng nhập.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Tổng quan chương trình:</strong> Hệ thống hóa trọn bộ <strong>{hub.totalChapters} chuyên đề ({hub.totalLessons} bài học Ngữ pháp Tiếng Anh trọng tâm)</strong> từ 12 thì, mệnh đề, từ loại đến câu điều kiện, bị động và viết lại câu — mỗi bài đều có công thức khung, dấu hiệu nhận biết 5 giây, ví dụ song ngữ và câu hỏi tự kiểm tra miễn phí không cần đăng nhập.
           </p>
 
           <div style={{ marginTop: "1.25rem", display: "flex", flexWrap: "wrap", gap: "0.75rem", alignItems: "center" }}>

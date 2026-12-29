@@ -7,6 +7,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -52,6 +53,11 @@ export default function MockExamSeoPage({
       path: pagePath,
       educationalLevel: `TOEIC ${exam.targetBand}`,
     }),
+    buildSpeakableWebPageJsonLd({
+      name: exam.title,
+      description: exam.description,
+      path: pagePath,
+    }),
     buildBreadcrumbJsonLd(breadcrumbs),
     faqs.length > 0 ? buildFaqJsonLd(faqs) : null,
   ].filter(Boolean);
@@ -73,7 +79,7 @@ export default function MockExamSeoPage({
             <span style={{ ...badgeStyle, marginBottom: 0 }}>{exam.setLabel}</span>
           </div>
           <h1 style={h1Style}>{exam.title}</h1>
-          <p style={leadStyle}>{exam.description}</p>
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>{exam.description}</p>
 
           <div
             style={{

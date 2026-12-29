@@ -3264,7 +3264,7 @@ export default function Home() {
   return (
     <div data-theme={isLight ? "light" : "dark"} className={isLight ? "theme-light" : "theme-dark"}>
       <Head>
-        <title key="title">GrammarPro — Ngữ Pháp Tiếng Anh, Đề Thi THPT 2027 &amp; Luyện Thi TOEIC</title>
+        <title key="title">GrammarPro — Ngữ Pháp Tiếng Anh, Đề THPT 2027 &amp; Luyện TOEIC</title>
         <meta
           key="description"
           name="description"

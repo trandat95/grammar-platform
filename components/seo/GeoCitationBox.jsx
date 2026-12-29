@@ -8,7 +8,7 @@ import { KitIcon } from "../ui-2026/KitIcon";
 export default function GeoCitationBox({
   title,
   canonicalUrl,
-  dateModified = "2026-12-17",
+  dateModified = "2026-12-29",
   jsonDataUrl = "",
 }) {
   const [copiedMode, setCopiedMode] = useState("");

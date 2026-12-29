@@ -2,7 +2,10 @@ import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
 import { getAllBlogPostsWithDynamic } from "../../lib/seo/blog-loader";
-import { buildBreadcrumbJsonLd } from "../../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../../lib/seo/constants";
 
 export async function getStaticProps() {
   const posts = (await getAllBlogPostsWithDynamic()).map((p) => ({
@@ -22,18 +25,25 @@ export default function BaiVietHubPage({ posts }) {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Bài viết & Kinh nghiệm tự học Tiếng Anh, TOEIC | GrammarPro"
-        description="Tổng hợp cẩm nang lộ trình tự học TOEIC, mẹo tránh bẫy ngữ pháp người Việt hay sai, phương pháp FSRS-4.5 và chiến thuật phòng thi."
+        title="Cẩm Nang Tự Học Tiếng Anh, THPT 2027 & TOEIC"
+        description="Tổng hợp cẩm nang lộ trình tự học tiếng Anh, chiến thuật giải đề THPT 2027 & TOEIC, mẹo tránh bẫy ngữ pháp người Việt hay sai và phương pháp FSRS-4.5."
         path="/bai-viet"
-        jsonLd={buildBreadcrumbJsonLd(breadcrumbs)}
+        jsonLd={[
+          buildSpeakableWebPageJsonLd({
+            name: "Cẩm Nang Tự Học Tiếng Anh, THPT 2027 & TOEIC",
+            description: "Hệ thống bài viết chuyên sâu về lộ trình tự học tiếng Anh, chiến thuật phòng thi THPT 2027 & TOEIC và phương pháp ôn tập FSRS-4.5.",
+            path: "/bai-viet",
+          }),
+          buildBreadcrumbJsonLd(breadcrumbs),
+        ]}
       />
 
       <div style={{ display: "flex", flexDirection: "column", gap: "1.5rem" }}>
         <header style={cardStyle}>
           <span style={badgeStyle}>CẨM NANG TỰ HỌC · GRAMMARPRO</span>
           <h1 style={h1Style}>Bài viết & Kinh nghiệm tự học Tiếng Anh</h1>
-          <p style={leadStyle}>
-            Các hướng dẫn thực chiến về lộ trình tự học, cách nhận diện bẫy ngữ pháp kinh điển, phương pháp ghi nhớ từ vựng giãn cách FSRS-4.5 và chiến thuật quản lý thời gian phòng thi.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Thư viện {posts.length} chuyên đề chiến thuật:</strong> Tổng hợp lộ trình tự học từ mất gốc lên 650+ TOEIC &amp; 8.0+ Tiếng Anh THPT 2027, phân tích bẫy ngữ pháp thực nghiệm, phương pháp ghi nhớ từ vựng giãn cách FSRS-4.5 và kỹ thuật phân bổ thời gian phòng thi.
           </p>
         </header>
 

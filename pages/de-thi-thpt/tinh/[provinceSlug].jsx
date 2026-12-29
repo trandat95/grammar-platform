@@ -6,6 +6,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -47,6 +48,15 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
       path: pagePath,
       educationalLevel: "Lớp 12 / Tốt nghiệp THPT",
     }),
+    ...(province.isIndexable
+      ? [
+          buildSpeakableWebPageJsonLd({
+            name: province.seoTitle,
+            description: province.metaDescription,
+            path: pagePath,
+          }),
+        ]
+      : []),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(faqs),
   ].filter(Boolean);
@@ -67,9 +77,9 @@ export default function ThptProvinceSiloPage({ province, otherProvinces = [] }) 
           <h1 style={{ margin: "0.5rem 0 0.6rem", fontSize: "1.55rem", fontWeight: 900, color: "var(--ds-text-heading)" }}>
             {province.seoTitle} (Chuẩn cấu trúc mới 2027)
           </h1>
-          <p style={{ margin: 0, fontSize: "0.95rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-            Tổng hợp <strong>{province.examCount} đề thi thử môn Tiếng Anh</strong> chính thức từ Sở GD&amp;ĐT và các trường THPT tại{" "}
-            <strong>{province.provinceName}</strong>. Mỗi đề gồm 40 câu / 50 phút, có xem trước câu mẫu X-Ray, bảng đáp án nhanh và phòng thi chấm điểm tự động.
+          <p className="geo-quotable-fact answer-first" style={{ margin: 0, fontSize: "0.95rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+            <strong>Tổng quan bộ đề {province.provinceName}:</strong> Tuyển tập <strong>{province.examCount} đề thi thử môn Tiếng Anh</strong> chính thức không trùng mã đề từ Sở GD&amp;ĐT và các trường THPT tại{" "}
+            <strong>{province.provinceName}</strong> theo đúng cấu trúc 40 câu / 50 phút GDPT 2018 (0,25 điểm/câu), đầy đủ câu mẫu X-Ray, bảng 40 đáp án và phòng thi chấm điểm tự động.
           </p>
         </header>
 

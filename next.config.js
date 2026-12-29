@@ -38,11 +38,15 @@ const nextConfig = {
       ],
       "/llms.txt": [
         "./data/seo/llms_static_corpus.json",
+        "./data/seo/thpt_seo_index.json",
+        "./public/data/seo/public_dictation_benchmark.json",
         "./data/seo/blog_posts.json",
         "./data/seo/confusable_pairs.json",
       ],
       "/llms-full.txt": [
         "./data/seo/llms_static_corpus.json",
+        "./data/seo/thpt_seo_index.json",
+        "./public/data/seo/public_dictation_benchmark.json",
         "./data/seo/blog_posts.json",
         "./data/seo/confusable_pairs.json",
       ],
@@ -96,6 +100,11 @@ const nextConfig = {
       { source: "/ngu-phap/cau-che", destination: "/ngu-phap/nhan-manh-trong-cach-viet", permanent: true },
       { source: "/ngu-phap/tu-loai", destination: "/ngu-phap/hinh-thuc-cua-tu", permanent: true },
       { source: "/ngu-phap/viet-lai-cau", destination: "/ngu-phap/viet-lai-cau-sao-cho-nghia-khong-doi-283-cau", permanent: true },
+      { source: "/ngu-phap/cau-hoi-duoi", destination: "/ngu-phap/phan-loai-cau-va-cac-loai-cau", permanent: true },
+      { source: "/ngu-phap/dong-tu-khuyet-thieu", destination: "/ngu-phap/dong-tu", permanent: true },
+      { source: "/ngu-phap/dong-tu-nguyen-mau", destination: "/ngu-phap/hinh-thuc-cua-tu", permanent: true },
+      { source: "/ngu-phap/so-sanh", destination: "/ngu-phap/cac-muc-do-so-sanh-cua-tinh-tu-va-trang-tu", permanent: true },
+      { source: "/ngu-phap/tu-han-dinh", destination: "/ngu-phap/much-many-a-great-deal-of-a-lot-of-nhieu", permanent: true },
     ];
 
     return [

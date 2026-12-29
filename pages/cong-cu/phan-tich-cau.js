@@ -2,7 +2,11 @@ import { useState } from "react";
 import Link from "next/link";
 import PublicSeoLayout from "../../components/layout/PublicSeoLayout";
 import SeoHead from "../../components/seo/SeoHead";
-import { buildBreadcrumbJsonLd, buildLearningResourceJsonLd } from "../../lib/seo/constants";
+import {
+  buildBreadcrumbJsonLd,
+  buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
+} from "../../lib/seo/constants";
 
 const SAMPLE_SENTENCES = [
   "The marketing manager who reviewed the quarterly report has already approved the new budget.",
@@ -111,11 +115,17 @@ export default function PhanTichCauPage() {
   const structures = detectGrammarStructures(analyzed);
 
   const breadcrumbs = [{ name: "Bóc tách câu tiếng Anh", path: "/cong-cu/phan-tich-cau" }];
+  const toolDesc =
+    "Công cụ bóc tách câu tiếng Anh miễn phí (Sentence X-Ray): dán câu để nghe đọc chuẩn Mỹ, gắn nhãn từ loại từng từ và nhận diện cấu trúc ngữ pháp.";
   const jsonLd = [
     buildLearningResourceJsonLd({
       name: "Công cụ Bóc tách câu Tiếng Anh miễn phí (Sentence X-Ray)",
-      description:
-        "Dán câu tiếng Anh bất kỳ để nghe phát âm, tách từng từ theo từ loại (Danh từ, Động từ, Tính từ, Trạng từ, Giới từ, Liên từ) và nhận diện cấu trúc ngữ pháp ngay lập tức.",
+      description: toolDesc,
+      path: "/cong-cu/phan-tich-cau",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Công cụ Bóc tách câu Tiếng Anh miễn phí (Sentence X-Ray)",
+      description: toolDesc,
       path: "/cong-cu/phan-tich-cau",
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
@@ -145,8 +155,8 @@ export default function PhanTichCauPage() {
         <header style={cardStyle}>
           <span style={badgeStyle}>CÔNG CỤ MIỄN PHÍ · SENTENCE X-RAY</span>
           <h1 style={h1Style}>Bóc tách câu Tiếng Anh tức thì</h1>
-          <p style={leadStyle}>
-            Dán một câu tiếng Anh bất kỳ — công cụ sẽ <strong>đọc to chuẩn Mỹ</strong>, gắn nhãn <strong>từ loại & vai trò từng từ</strong> và tự động chỉ ra <strong>cấu trúc ngữ pháp</strong> đang xuất hiện trong câu. Miễn phí, chưa cần đăng nhập.
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Sentence X-Ray miễn phí:</strong> Dán một câu tiếng Anh bất kỳ để hệ thống tự động tách nhãn <strong>từ loại &amp; vai trò ngữ pháp từng từ</strong> (Danh từ, Động từ, Tính từ, Trạng từ, Giới từ, Liên từ), phát âm chuẩn Mỹ và chỉ ra cấu trúc câu bị động, điều kiện, mệnh đề quan hệ trong 1 giây không cần đăng nhập.
           </p>
 
           <div style={{ marginTop: "1.25rem", display: "flex", flexDirection: "column", gap: "0.75rem" }}>
@@ -279,7 +289,7 @@ export default function PhanTichCauPage() {
               Mở phòng luyện tập thích ứng trên GrammarPro để xem phân tích 4 đáp án A/B/C/D và chẩn đoán Error DNA.
             </p>
           </div>
-          <Link href="/toeic/practice" className="ds-focusable" style={primaryBtnStyle}>
+          <Link href="/toeic/practice" rel="nofollow" className="ds-focusable" style={primaryBtnStyle}>
             Mở Sentence X-Ray Pro
           </Link>
         </section>

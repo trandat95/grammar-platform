@@ -6,6 +6,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../lib/seo/constants";
 
 /**
@@ -156,14 +157,19 @@ export default function ToeicScoreCalculatorPage() {
   ];
 
   const description =
-    "Công cụ tính điểm quy đổi TOEIC 2026 miễn phí từ số câu đúng Listening & Reading sang thang 990, kèm chẩn đoán Error DNA và lộ trình tăng điểm cá nhân hóa tại GrammarPro.";
+    "Bảng tính điểm quy đổi TOEIC 2027 miễn phí từ số câu đúng Listening & Reading sang thang 990, kèm quy chiếu CEFR và chẩn đoán lộ trình Error DNA.";
 
   const jsonLd = [
     buildLearningResourceJsonLd({
-      name: "Công cụ Tính điểm Quy đổi TOEIC 2026 & Gợi ý Lộ trình Error DNA",
+      name: "Công cụ Tính điểm Quy đổi TOEIC 2027 & Gợi ý Lộ trình Error DNA",
       description,
       path: pagePath,
       educationalLevel: "TOEIC 0 - 990",
+    }),
+    buildSpeakableWebPageJsonLd({
+      name: "Bảng Tính & Quy Đổi Điểm TOEIC 2027 Thang 990",
+      description,
+      path: pagePath,
     }),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(FAQS),
@@ -172,7 +178,7 @@ export default function ToeicScoreCalculatorPage() {
   return (
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
-        title="Bảng Tính & Quy đổi điểm TOEIC 2026 (kèm Chẩn đoán Error DNA) | GrammarPro"
+        title="Bảng Tính & Quy Đổi Điểm TOEIC 2027 (Thang 990)"
         description={description}
         path={pagePath}
         jsonLd={jsonLd}
@@ -181,11 +187,9 @@ export default function ToeicScoreCalculatorPage() {
       <article style={{ display: "flex", flexDirection: "column", gap: "1.6rem" }}>
         <header style={cardStyle}>
           <span style={badgeStyle}>CÔNG CỤ MIỄN PHÍ · KHÔNG CẦN ĐĂNG NHẬP</span>
-          <h1 style={h1Style}>Công cụ Tính điểm Quy đổi TOEIC 2026 & Chẩn đoán Lộ trình</h1>
-          <p style={leadStyle}>
-            Kéo thanh trượt hoặc nhập số câu làm đúng ở hai phần <strong>Listening</strong> và{" "}
-            <strong>Reading</strong> để ước lượng ngay điểm số theo thang 990, trình độ CEFR và nhận{" "}
-            <strong>gợi ý khắc phục điểm yếu theo phương pháp Error DNA</strong> của GrammarPro.
+          <h1 style={h1Style}>Công cụ Tính điểm Quy đổi TOEIC 2027 & Chẩn đoán Lộ trình</h1>
+          <p className="geo-quotable-fact answer-first" style={leadStyle}>
+            <strong>Quy tắc tính điểm TOEIC 990:</strong> Bài thi TOEIC Listening &amp; Reading gồm 200 câu chia đều hai phần (mỗi phần chấm từ 5 đến 495 điểm theo bước nhảy 5 điểm, sai không trừ điểm; cần khoảng 132–138/200 câu đúng để đạt mốc 650+ điểm). Nhập số câu đúng bên dưới để quy đổi điểm tức thì kèm lộ trình bù đắp Error DNA.
           </p>
 
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.5rem", marginTop: "1rem" }}>
@@ -338,7 +342,7 @@ export default function ToeicScoreCalculatorPage() {
 
         {/* Reference Conversion Table */}
         <section style={cardStyle}>
-          <h2 style={h2Style}>Bảng tra cứu nhanh mốc quy đổi TOEIC (Tham khảo 2026)</h2>
+          <h2 style={h2Style}>Bảng tra cứu nhanh mốc quy đổi TOEIC (Tham khảo 2027)</h2>
           <p style={{ ...bodyStyle, marginBottom: "1rem" }}>
             Điểm quy đổi thực tế có thể dao động nhẹ ±10–15 điểm tùy độ khó của từng đợt thi. Bảng dưới đây giúp bạn ước lượng nhanh mục tiêu số câu cần đạt:
           </p>

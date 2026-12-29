@@ -9,6 +9,7 @@ import {
   buildBreadcrumbJsonLd,
   buildFaqJsonLd,
   buildLearningResourceJsonLd,
+  buildSpeakableWebPageJsonLd,
 } from "../../../lib/seo/constants";
 
 export async function getStaticPaths() {
@@ -58,6 +59,15 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) 
       path: pagePath,
       educationalLevel: "Lớp 12 / Tốt nghiệp THPT",
     }),
+    ...(shard.isIndexable
+      ? [
+          buildSpeakableWebPageJsonLd({
+            name: `Đáp Án 40 Câu — ${shard.displayTitle}`,
+            description,
+            path: pagePath,
+          }),
+        ]
+      : []),
     buildBreadcrumbJsonLd(breadcrumbs),
     buildFaqJsonLd(faqs),
   ].filter(Boolean);
@@ -78,9 +88,9 @@ export default function ThptExamAnswerKeySeoPage({ shard, prevExam, nextExam }) 
           <h1 style={{ margin: "0.5rem 0 0.6rem", fontSize: "1.5rem", fontWeight: 900, color: "var(--ds-text-heading)", lineHeight: 1.32 }}>
             Đáp Án &amp; Phân Tích Câu Phân Loại — {shard.displayTitle}
           </h1>
-          <p style={{ margin: 0, fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
-            Dưới đây là bảng tra nhanh toàn bộ <strong>40 đáp án A/B/C/D</strong> kèm ngưỡng điểm phân loại IRT và lời giải X-Ray chuyên sâu cho{" "}
-            <strong>{shard.hardestSolutions.length} câu bẫy khó nhất</strong> trong đề.
+          <p className="geo-quotable-fact answer-first" style={{ margin: 0, fontSize: "0.94rem", lineHeight: 1.65, color: "var(--ds-text-secondary)" }}>
+            <strong>Tóm tắt bảng đáp án {shard.displayTitle}:</strong> Gồm đủ <strong>40 đáp án chính thức A/B/C/D</strong> (0,25 điểm/câu, thang điểm 10 cấu trúc mới 2027) kèm ngưỡng độ khó IRT và phân tích giải thích X-Ray chi tiết cho{" "}
+            <strong>{shard.hardestSolutions.length} câu phân loại khó nhất</strong> ở mức điểm 8,0 – 9,5+.
           </p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", marginTop: "1.1rem" }}>
             <Link href={`/thpt/tests/${shard.examSlug}`} rel="nofollow" style={primaryBtnStyle}>

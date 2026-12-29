@@ -66,7 +66,7 @@ const SECTION_EDITORIAL = {
       { trap: 'Bẫy vật – người trong tranh', example: 'Some people are... vs Merchandise is...', tip: 'Chốt ngay danh từ chủ ngữ ở 2 từ đầu câu để loại đáp án sai đối tượng.' },
     ],
     grammarLinks: [
-      { slug: 'cau-bi-dong', label: 'Câu bị động (Passive Voice: be + being + V3/ed)' },
+      { slug: 'quy-tac-chuyen-cau-chu-dong-sang-cau-bi-dong', label: 'Câu bị động (Passive Voice: be + being + V3/ed)' },
       { slug: 'thi-hien-tai-tiep-dien', label: 'Thì Hiện tại Tiếp diễn mô tả hành động' },
     ],
     faqs: [
@@ -98,8 +98,8 @@ const SECTION_EDITORIAL = {
       { trap: 'Câu trả lời gián tiếp (Indirect Answer)', example: 'Who is in charge? -> Let me check the schedule.', tip: 'Đáp án đúng thường né trả lời thẳng hoặc chuyển trách nhiệm sang người/tài liệu khác.' },
     ],
     grammarLinks: [
-      { slug: 'cau-hoi-duoi', label: 'Câu hỏi đuôi & Câu hỏi Phủ định (Tag/Negative Questions)' },
-      { slug: 'dong-tu-khuyet-thieu', label: 'Câu đề nghị & yêu cầu với Modal Verbs' },
+      { slug: 'phan-loai-cau-va-cac-loai-cau', label: 'Câu hỏi đuôi & Các loại câu hỏi (Tag/Negative Questions)' },
+      { slug: 'dong-tu', label: 'Câu đề nghị & yêu cầu với Modal Verbs' },
     ],
     faqs: [
       {
@@ -265,7 +265,7 @@ export default function CoreDictationSectionPage({ sectionSlug, shard }) {
                 Mở Phòng Lab TOEIC để luyện tiếp Test 01 miễn phí (54 bài) và trọn bộ 1.620 bài nghe có bộ lọc theo Part.
               </p>
             </div>
-            <Link href="/toeic/dictation" style={ctaBtnStyle}>
+            <Link href="/toeic/dictation" rel="nofollow" style={ctaBtnStyle}>
               Vào Phòng Lab Đầy Đủ &rarr;
             </Link>
           </div>
@@ -318,7 +318,7 @@ export default function CoreDictationSectionPage({ sectionSlug, shard }) {
                   {shard.coreVocab.map((v) => (
                     <tr key={v.word}>
                       <td style={tdStyle}>
-                        {v.hasToeicPage && v.vocabSlug ? (
+                        {v.isVocabIndexable && v.vocabSlug ? (
                           <Link href={`/tu-vung-toeic/${v.vocabSlug}`} style={{ color: 'var(--ds-accent)', fontWeight: 700, textDecoration: 'none' }}>
                             {v.word}
                           </Link>
