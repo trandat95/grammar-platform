@@ -58,6 +58,7 @@ export default function ThongKeNgheTiengAnhToeicPage({
   ];
 
   const description = `Báo cáo thống kê thực nghiệm trên ${totalTracks.toLocaleString("vi-VN")} bài nghe tiếng Anh TOEIC (${totalWords.toLocaleString("vi-VN")} từ nói): phân bố đuôi -ed (/d/ ${ed.d_pct}%, /ɪd/ ${ed.id_pct}%, /t/ ${ed.t_pct}%), Top cụm nối âm C‿V và 6 điểm mù của người Việt.`;
+  const metaDescription = `Thống kê ${totalTracks.toLocaleString("vi-VN")} bài nghe TOEIC (${totalWords.toLocaleString("vi-VN")} từ nói): tỷ lệ đuôi -ed (/d/ ${ed.d_pct}%, /ɪd/ ${ed.id_pct}%, /t/ ${ed.t_pct}%), Top cụm nối âm C‿V và 6 điểm mù người Việt.`;
 
   const faqs = [
     {
@@ -116,7 +117,7 @@ export default function ThongKeNgheTiengAnhToeicPage({
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
         title="Thống Kê 1.620 Bài Nghe TOEIC: Nối Âm, -ed & 6 Điểm Mù"
-        description={description}
+        description={metaDescription}
         path={pagePath}
         jsonLd={jsonLd}
       />

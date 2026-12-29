@@ -82,6 +82,7 @@ export default function ThongKeDeThiToeicPage({
   ];
 
   const description = `Báo cáo thống kê thực nghiệm trên ${totalQuestions.toLocaleString("vi-VN")} câu hỏi TOEIC Reading (${totalTests} đề): trọng số ${grammarTopics.length} chủ điểm ngữ pháp, ${errorPatterns.length} bẫy Error DNA và Top 25 từ vựng Tier-S tần suất cao nhất.`;
+  const metaDescription = `Thống kê thực nghiệm ${totalQuestions.toLocaleString("vi-VN")} câu hỏi TOEIC Reading (${totalTests} đề): trọng số ${grammarTopics.length} chủ điểm ngữ pháp, ${errorPatterns.length} bẫy Error DNA và Top 25 từ vựng Tier-S hay gặp.`;
 
   const faqs = [
     {
@@ -140,7 +141,7 @@ export default function ThongKeDeThiToeicPage({
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
         title="Thống Kê 4.000 Câu TOEIC Reading: 24 Chủ Điểm & 15 Bẫy"
-        description={description}
+        description={metaDescription}
         path={pagePath}
         jsonLd={jsonLd}
       />

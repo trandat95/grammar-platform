@@ -79,16 +79,16 @@ export default function ToeicDiagnosticPage() {
   return (
     <>
       <Head>
-        <title>Test Trình Độ Tiếng Anh &amp; TOEIC Online Miễn Phí (30 Câu Không Đăng Nhập) | GrammarPro</title>
+        <title>Test Trình Độ Tiếng Anh &amp; TOEIC Miễn Phí (30 Câu) | GrammarPro</title>
         <meta
           name="description"
-          content="Làm bài test trình độ tiếng Anh và TOEIC online miễn phí (30 câu thích ứng IRT trong 15 phút, không cần đăng nhập): nhận ngay band điểm 990 và Bản đồ Lỗi sai Error DNA."
+          content="Test trình độ tiếng Anh & TOEIC online miễn phí (30 câu thích ứng trong 15 phút, không đăng nhập): nhận ngay điểm dự đoán và Bản đồ Lỗi sai."
         />
         <link rel="canonical" href="https://grammarpro.io.vn/toeic/diagnostic" />
         <meta
           key="og:title"
           property="og:title"
-          content="Test Trình Độ Tiếng Anh & TOEIC Online Miễn Phí (30 Câu Không Đăng Nhập) | GrammarPro"
+          content="Test Trình Độ Tiếng Anh & TOEIC Miễn Phí (30 Câu) | GrammarPro"
         />
         <meta
           key="og:description"

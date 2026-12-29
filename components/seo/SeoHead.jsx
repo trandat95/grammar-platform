@@ -12,6 +12,20 @@ import {
  * - Deterministic Canonical URL, OpenGraph, Twitter Card & JSON-LD
  * - Automatic IP Hygiene sanitization on title & description
  */
+function clampMetaDescription(rawText, maxChars = 155) {
+  const clean = String(rawText || "").replace(/\s+/g, " ").trim();
+  if (clean.length <= maxChars) return clean;
+  const sliced = clean.slice(0, maxChars - 1);
+  const lastBreak = Math.max(
+    sliced.lastIndexOf(". "),
+    sliced.lastIndexOf("; "),
+    sliced.lastIndexOf(", "),
+    sliced.lastIndexOf(" ")
+  );
+  const trimmed = (lastBreak >= 95 ? sliced.slice(0, lastBreak) : sliced).replace(/[,;:\s–-]+$/, "");
+  return trimmed.endsWith(".") ? trimmed : `${trimmed}.`;
+}
+
 export default function SeoHead({
   title,
   description,
@@ -30,7 +44,7 @@ export default function SeoHead({
       fullTitle = `${safeTitle} | ${SITE_NAME}`;
     }
   }
-  const safeDescription = sanitizePublicText(description || "");
+  const safeDescription = clampMetaDescription(sanitizePublicText(description || ""), 155);
   const canonicalUrl = buildCanonicalUrl(path);
   const resolvedOgImage = ogImage && ogImage.startsWith("http") ? ogImage : DEFAULT_OG_IMAGE;
 

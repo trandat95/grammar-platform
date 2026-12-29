@@ -180,6 +180,7 @@ export default function ThptEmpiricalBenchmarkPage({
   ];
 
   const description = `Báo cáo thống kê thực nghiệm từ ${totalExams} đề thi thử Tiếng Anh THPT (${totalQuestionsAnalyzed.toLocaleString("vi-VN")} câu hỏi, ${provinces.length} tỉnh thành): tỷ trọng 6 dạng bài mới 2027, phân bố B1–C1 và Top 25 từ vựng xuất hiện nhiều nhất.`;
+  const metaDescription = `Thống kê thực nghiệm ${totalExams} đề thi thử Tiếng Anh THPT 2027 (${totalQuestionsAnalyzed.toLocaleString("vi-VN")} câu): tỷ trọng 6 dạng bài mới, phân bố từ vựng B1–C1 và Top 25 từ hay ra nhất.`;
 
   const jsonLd = [
     buildDatasetJsonLd({
@@ -221,7 +222,7 @@ export default function ThptEmpiricalBenchmarkPage({
     <PublicSeoLayout breadcrumbs={breadcrumbs}>
       <SeoHead
         title="Thống Kê Ma Trận 81 Đề Tiếng Anh THPT 2027 (3.240 Câu)"
-        description={description}
+        description={metaDescription}
         path={pagePath}
         jsonLd={jsonLd}
       />

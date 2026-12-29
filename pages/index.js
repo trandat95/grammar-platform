@@ -3268,7 +3268,7 @@ export default function Home() {
         <meta
           key="description"
           name="description"
-          content="Nền tảng tự học 53 bài Ngữ pháp Tiếng Anh chuẩn hóa, 58+ đề Sở GD & Chuyên THPT 2027, 40 đề TOEIC, 1.919 từ vựng FSRS-4.5 và 3 bộ dữ liệu thống kê thực nghiệm gốc."
+          content="Nền tảng tự học 53 bài Ngữ pháp Tiếng Anh, 58+ đề Sở GD THPT 2027, 40 đề TOEIC, 1.919 từ vựng FSRS-4.5 và 3 bộ dữ liệu thống kê thực nghiệm."
         />
         <link key="canonical" rel="canonical" href="https://grammarpro.io.vn/" />
         <meta key="og:url" property="og:url" content="https://grammarpro.io.vn/" />
